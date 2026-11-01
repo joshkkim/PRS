@@ -340,7 +340,7 @@ Items from Operative Techniques Part 2 Ch. 29 and Part 7 Ch. 11, and Green's Ch.
 Donor-site risks from Grabb Ch. 107 and Operative Techniques; allograft and BMP entries carried from the earlier version of this page.[^gs107][^optech711][^optech229]
 
 ## Related
-- Pathology: [[Distal Radius Fracture (Pathology)]]
+- Pathology: [[Distal Radius Fracture (Pathology)]] · [[Scaphoid Fracture (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Facial Fracture ORIF (Procedure)]] · [[Fibula Free Flap (Procedure)]]
 - Pre-reorganization version: [[Bone Graft (Procedure) (Long Form)|Long Form]]
 

@@ -157,7 +157,8 @@ tags:
 > `OPNOTETRAGUS` is Dr. Hoppe's template and is already built into [[#Steps]]. No other attending's accessory-tragus phrase is on file.
 
 ## Related
-- Procedures: [[Earlobe Repair (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
+- Pathology: [[Microtia (Pathology)]]
+- Procedures: [[Earlobe Repair (Procedure)]] · [[Otoplasty (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]]
 - Pre-reorganization version: [[Accessory Tragus Excision (Procedure) (Long Form)|Long Form]]
 

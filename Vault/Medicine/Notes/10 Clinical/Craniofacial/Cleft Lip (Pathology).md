@@ -149,7 +149,7 @@ Grabb Table 22.1.[^grabb22]
 - Highest CL/P incidence: Native Americans; lowest: African descent.[^grabb22]
 
 ## Related
-- Pathology: [[Craniofacial Clefts (Pathology)]]
+- Pathology: [[Cleft Palate (Pathology)]] · [[Craniofacial Clefts (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Lip Repair (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 - Pre-reorganization version: [[Cleft Lip (Pathology) (Long Form)|Long Form]]
 

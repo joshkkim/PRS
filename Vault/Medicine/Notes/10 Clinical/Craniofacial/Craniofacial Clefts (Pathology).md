@@ -89,7 +89,7 @@ Goals: secure airway, protect vital structures, restore skeleton, separate oral,
 - Cranial number = 14 minus facial number for the paired extensions
 
 ## Related
-- Pathology: [[Cleft Lip (Pathology)]] · [[Craniosynostosis (Pathology)]] · [[Dermoid Cyst (Pathology)]]
+- Pathology: [[Cleft Lip (Pathology)]] · [[Cleft Palate (Pathology)]] · [[Craniosynostosis (Pathology)]] · [[Dermoid Cyst (Pathology)]] · [[Microtia (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 
 ## Sources

@@ -96,7 +96,7 @@ tags:
 
 ## Related
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Lymphedema (Pathology)]]
-- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Skin Graft (Procedure)]]
+- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Local Facial Flaps (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Paramedian Forehead Flap (Procedure)]] · [[Skin Graft (Procedure)]]
 
 ## Sources
 - Grabb 9e, Ch 17: Benign and Malignant Dermatologic Conditions

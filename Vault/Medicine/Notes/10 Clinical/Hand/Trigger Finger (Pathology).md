@@ -170,7 +170,7 @@ tags:
 - No trigger-finger phrase is signed by a listed attending.
 
 ## Related
-- Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[De Quervain Tenosynovitis (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]]
+- Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[De Quervain Tenosynovitis (Pathology)]] · [[Ganglion Cyst (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]] · [[Trigger Finger Release (Procedure)]]
 - Pre-reorganization version: [[Trigger Finger (Pathology) (Long Form)|Long Form]]
 

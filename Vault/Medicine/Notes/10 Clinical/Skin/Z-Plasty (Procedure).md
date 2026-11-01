@@ -102,6 +102,7 @@ tags:
 
 ## Related
 - Pathology: [[Keloid (Pathology)]] · [[Scar (Pathology)]]
+- Procedures: [[Dupuytren Fasciectomy (Procedure)]] · [[Local Facial Flaps (Procedure)]]
 - Consults: [[Burns (Consult)]]
 
 ## Sources

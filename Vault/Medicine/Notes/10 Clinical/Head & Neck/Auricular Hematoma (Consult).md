@@ -201,8 +201,8 @@ tags:
 *Comparative data on aspiration vs. incision and on bolster types belong here when sourced; none in the current textbook set.*
 
 ## Related
-- Pathology: [[Facial Trauma (Pathology)]]
-- Procedures: [[Earlobe Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
+- Pathology: [[Facial Trauma (Pathology)]] · [[Microtia (Pathology)]]
+- Procedures: [[Earlobe Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Otoplasty (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]]
 - Pre-reorganization version: [[Auricular Hematoma (Consult) (Long Form)|Long Form]]
 

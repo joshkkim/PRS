@@ -1,0 +1,122 @@
+---
+type: procedure
+region: hand
+status: complete
+setting: or
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Dupuytren Fasciectomy
+- Limited Fasciectomy
+- Needle Aponeurotomy
+- Collagenase Injection
+- Dermofasciectomy
+source:
+- Grabb 98
+- Green's 4
+- Neligan V6-17
+- Janis 97
+- OpTech P6-57
+- Michigan 43
+attendings: []
+tags:
+- hand/dupuytren
+---
+## Indications
+- Contracture causing loss of function or a positive **Hueston tabletop test**[^janis97]
+- **MCP >30°** is the classic threshold[^janis97]
+- **Any PIP contracture** (harder to correct; intervene earlier)[^janis97]
+
+#### Decision Making
+| Option | Best for | Recurrence | Notes |
+|---|---|---|---|
+| **Collagenase** | Palpable cord, MCP > PIP | MCP ~40%, PIP 60–70% at 5 years | Adults only; injections 30 days apart; tendon rupture 0.3%; 45–65% near-full extension |
+| **Needle aponeurotomy** | Discrete palmar cord, elderly | Up to 85% | Office; nerve risk with spiral cord |
+| **Limited fasciectomy** | Most surgical cases | Lower than nonsurgical | Standard operation |
+| Open palm (McCash) | Severe palm disease | | Leave palm open; less hematoma |
+| **Dermofasciectomy + FTSG** | Recurrent disease, scarred skin, diathesis | Lowest | Graft as a firebreak |
+| Radical fasciectomy | Historical | No benefit | More complications |
+
+*Sources:* [^janis97]
+- Disease cannot be cured; recurrence is common with any treatment[^janis97]
+
+## Contraindications
+- Active infection; uncontrolled CRPS
+- Unrealistic expectations for a fixed PIP (counsel residual flexion)
+
+## Anatomy
+> [!info] Cords[^janis97]
+> - **MCP:** pretendinous cord (or pretendinous part of the spiral cord)
+> - **PIP:** central, spiral, lateral cords
+> - **Web:** natatory cord
+> - **DIP (rare):** retrovascular cord
+> - **Spiral cord** = pretendinous band + spiral band + lateral digital sheet + Grayson's ligament
+
+> [!warning] Neurovascular bundle
+> - A spiral cord pushes the bundle **superficial and toward the midline**[^janis97]
+> - Diseased fascia can look like nerve and vice versa; start in the palm and go distal[^janis97]
+
+## Setup
+#### Preop
+- Measure MCP and PIP contracture in degrees[^janis97]
+- PIP: flex the MCP fully to slacken the cord, then extend the PIP; persistent lag = capsular or ligamentous component[^janis97]
+- Diathesis features (young, family history, bilateral, ectopic disease) predict recurrence[^janis97]
+
+#### Equipment
+- Hand tray, loupes, tenotomy scissors, Ragnell retractors; FTSG supplies for dermofasciectomy
+
+#### OR
+- Supine, hand table, upper-arm tourniquet; regional or WALANT [verify: WALANT use]
+
+## Steps
+1. Incision: Bruner zigzag or midline longitudinal closed with Z-plasties; transverse palmar for McCash[^janis97]
+	- ⚠ Narrow skin flaps → necrosis[^janis97]
+2. Raise skin flaps off the cord (skin is adherent)
+3. Find the neurovascular bundles **proximally in the palm** where normal; follow distally[^janis97]
+	- ⚠ Spiral cord: bundle is superficial and central
+4. Excise the diseased cords (pretendinous, natatory, central, spiral, lateral)
+5. Extend the joints; if the PIP still will not straighten, release in sequence and stop when it extends[^janis97]
+	- Check-rein ligaments → volar capsule → collateral ligaments
+	- Added capsuloligamentous release may not help and adds complications[^janis97]
+6. **Deflate the tourniquet before closure;** hemostasis[^janis97]
+7. White finger in full extension: splint in the least flexion that stays pink; extend over 1–2 weeks in clinic[^janis97]
+8. Close with Z-plasties; leave areas open if tight (McCash)[^janis97]
+9. Dermofasciectomy: excise skin with the fascia; FTSG[^janis97]
+
+#### Collagenase (Clinic)
+1. Inject the cord at the point of maximal bowstringing, away from the flexor tendon
+2. Manipulate the next day (or per protocol) under local; repeat injections 30 days apart as needed[^janis97]
+	- ⚠ Too-deep injection → flexor tendon rupture (0.3%)[^janis97]
+
+## Pitfalls
+- Dissecting distal to proximal → bundle injury
+- Closing under tension → flap necrosis[^janis97]
+- Forcing full PIP extension → arterial spasm or ischemia[^janis97]
+
+## Postop
+- Change dressing at **2–4 days**; sutures out **2–3 weeks**; daily dressings for open wounds[^janis97]
+- Thermoplastic extension splint at the first visit; **night splinting up to 3 months**; active motion by day[^janis97]
+- Hand therapy from the first visit[^janis97]
+
+## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Hematoma | Swelling, flap threat | Hemostasis before closure; open palm reduces risk[^janis97] |
+| Digital nerve or artery injury | Numbness; white finger | Repair; flex the finger[^janis97] |
+| Skin flap necrosis | Dark flap edge | Wound care; plan incisions[^janis97] |
+| **Flare reaction** | Swelling, redness, stiffness, worsening contracture | Early, frequent therapy; may be CRPS[^janis97] |
+| Recurrence | New cord in the operated field | Dermofasciectomy + graft |
+
+## Related
+- Pathology: [[Dupuytren Disease (Pathology)]]
+- Procedures: [[Hand Splinting (Procedure)]] · [[Skin Graft (Procedure)]] · [[Z-Plasty (Procedure)]]
+
+## Sources
+- Grabb 9e, Ch 98: Dupuytren Disease
+- Green's 8e, Ch 4: Dupuytren Disease
+- Neligan 5e, Ch V6-17: Dupuytren's disease
+- Janis 3e, Ch 97: Dupuytren's Disease
+- Operative Techniques 3e, Ch P6-57: Dupuytren Contracture
+- Michigan Manual 2e, Ch 43: Rheumatoid Arthritis, Osteoarthritis, and Dupuytren's Contracture
+
+[^janis97]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 97, Dupuytren's Disease. Cords by joint, exam, indications, collagenase and needle outcomes, limited, open palm, radical, dermofasciectomy, PIP release sequence, finger ischemia, postoperative care, complications.

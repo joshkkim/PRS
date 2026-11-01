@@ -95,7 +95,7 @@ High risk for recurrence (BCC and SCC)[^janis20]
 
 ## Related
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Melanoma (Pathology)]]
-- Procedures: [[Melanocytic Lesion Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]]
+- Procedures: [[Eyelid Reconstruction (Procedure)]] · [[Lip Reconstruction (Procedure)]] · [[Local Facial Flaps (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Paramedian Forehead Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]]
 
 ## Sources
 - Grabb 9e, Ch 17: Benign and Malignant Dermatologic Conditions

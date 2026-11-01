@@ -89,7 +89,7 @@ tags:
 | Conspicuous donor scar | | Counsel[^flaps47] |
 
 ## Related
-- Procedures: [[ALT Free Flap (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]]
+- Procedures: [[ALT Free Flap (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Lip Reconstruction (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]]
 
 ## Sources
 - Grabb 9e, Ch 43: Reconstruction of the Oral Cavity, Pharynx, and Esophagus

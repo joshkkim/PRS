@@ -357,7 +357,7 @@ tags:
 
 ## Related
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Facial Paralysis (Pathology)]] · [[Orbital Fracture (Pathology)]]
-- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Rhinoplasty (Procedure)]]
+- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Eyelid Reconstruction (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Rhinoplasty (Procedure)]]
 - Pre-reorganization version: [[Blepharoplasty (Procedure) (Long Form)|Long Form]]
 
 ## Sources

@@ -1,0 +1,101 @@
+---
+type: pathology
+region: hand
+status: complete
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Ganglion Cyst
+- Dorsal Wrist Ganglion
+- Volar Wrist Ganglion
+- Mucous Cyst
+- Retinacular Cyst
+source:
+- Grabb 99
+- Green's 58
+- Green's 59
+- Neligan V6-16
+- Janis 96
+- OpTech P6-71
+- Michigan 44
+attendings: []
+tags:
+- hand/mass
+---
+## Overview
+- **Most common hand mass (50–70%)**; 2–3× more common in women, ages 20s–40s[^janis96]
+- Mucoid degeneration of joint capsule or tendon sheath; no true epithelial lining[^janis96]
+- About **38–58%** regress spontaneously in adults[^janis96]
+- Definitive treatment: excision of the **entire cyst wall and stalk down to the joint**[^janis96]
+
+## Anatomy
+| Type | Location | Notes |
+|---|---|---|
+| **Dorsal carpal** | Over the **scapholunate ligament** | Most common (60–70% of symptomatic) |
+| **Volar carpal** | Between **FCR and radial artery** (radiocarpal or STT) | Artery is wrapped around it |
+| **Flexor sheath (retinacular)** | A1 or A2 pulley | Small, firm, tender pea |
+| **Mucous cyst** | Dorsal DIP | Older women; DIP osteoarthritis and osteophytes |
+| Occult dorsal ganglion | Under the extensors | Wrist pain without a mass; US or MRI |
+
+*Sources:* [^janis96]
+
+## Presentation
+- Mobile, firm mass; size fluctuates; may ache with loading
+- ~10% follow a specific trauma[^janis96]
+- Mucous cyst: nail plate grooving; thin skin; may drain (septic DIP risk)
+
+## Physical Exam
+- **Transilluminates**; smooth, mobile, may move with a tendon[^janis96]
+- Volar wrist: Allen test before surgery
+- Mucous cyst: Heberden nodes, DIP motion
+
+## Workup
+- XR: not diagnostic; rule out bony causes, osteophytes (mucous cyst), SL widening[^janis96]
+- Ultrasound or MRI for occult or atypical masses
+
+#### Differential
+- **Giant cell tumor of tendon sheath** (second most common hand tumor; fixed to deep tissue, does not transilluminate)[^janis96]
+- Lipoma, epidermoid cyst, schwannoma, extensor tenosynovitis (RA), carpal boss
+
+## Classification
+- By location (table above)
+
+## Management
+#### Nonoperative
+- Observation: many regress[^janis96]
+- Aspiration: **49–53%** recurrence; steroid or hyaluronidase injection: 67–77% recurrence[^janis96]
+- Flexor sheath ganglion: aspiration may avoid surgery[^janis96]
+
+#### Operative
+- Excise cyst wall and **stalk to the joint**; capsule need not be closed; immobilization does not change recurrence[^janis96]
+- Dorsal: transverse incision; trace the stalk to the SL ligament; protect the ligament
+- Volar: protect the **radial artery**; dissect it off the cyst
+- Mucous cyst: excise cyst **and remove DIP osteophytes**; look for occult cysts; local flap for thin skin[^janis96]
+- Arthroscopic dorsal ganglion excision is an alternative [verify]
+- Technique: [[Cyst Excision (Procedure)]]
+
+## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Recurrence (mean ~24%; <5% in children) | Mass returns | Re-excision with stalk[^janis96] |
+| Radial artery injury (volar) | Bleeding, ischemia | Repair |
+| Stiffness | Reduced flexion | Therapy |
+| SL ligament injury (dorsal) | Instability | Repair |
+
+## Pearls
+- Mucous cyst without osteophyte removal recurs[^janis96]
+- Firm mass that does not transilluminate: think giant cell tumor; excise completely
+
+## Related
+- Pathology: [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
+- Procedures: [[Cyst Excision (Procedure)]]
+
+## Sources
+- Grabb 9e, Ch 99: Hand Tumors
+- Green's 8e, Ch 58: Skin Tumors; Ch 59: Bone and Soft Tissue Tumors
+- Neligan 5e, Ch V6-16: Tumors of the hand
+- Janis 3e, Ch 96: Benign and Malignant Masses of the Hand
+- Operative Techniques 3e, Ch P6-71: Lumps and Bumps of the Hand and Wrist
+- Michigan Manual 2e, Ch 44: Hand Tumors
+
+[^janis96]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 96, Benign and Malignant Masses of the Hand. Ganglion epidemiology, types and locations, exam, imaging, nonoperative recurrence rates, surgical principles, recurrence, mucous cyst, giant cell tumor.

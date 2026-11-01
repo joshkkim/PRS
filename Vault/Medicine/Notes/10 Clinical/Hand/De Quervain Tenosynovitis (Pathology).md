@@ -155,7 +155,7 @@ tags:
 
 ## Related
 - Pathology: [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
-- Procedures: [[De Quervain Release (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
+- Procedures: [[De Quervain Release (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Thumb CMC Arthroplasty (Procedure)]]
 - Pre-reorganization version: [[De Quervain Tenosynovitis (Pathology) (Long Form)|Long Form]]
 
 ## Sources

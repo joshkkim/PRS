@@ -320,7 +320,7 @@ Complications from Green's Ch. 56 and Ch. 28 and Grabb Ch. 3 and 91.[^greens56][
 
 ## Related
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[Cubital Tunnel Syndrome (Pathology)]] · [[De Quervain Tenosynovitis (Pathology)]] · [[Dupuytren Disease (Pathology)]] · [[Keloid (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Scar (Pathology)]] · [[Septic Arthritis (Pathology)]] · [[TFCC Injury (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
-- Procedures: [[Carpal Tunnel Release (Procedure)]] · [[De Quervain Release (Procedure)]] · [[Distal Biceps Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Trigger Finger Release (Procedure)]]
+- Procedures: [[Carpal Tunnel Release (Procedure)]] · [[De Quervain Release (Procedure)]] · [[Distal Biceps Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Thumb CMC Arthroplasty (Procedure)]] · [[Trigger Finger Release (Procedure)]]
 - Pre-reorganization version: [[Hand Steroid Injection (Procedure) (Long Form)|Long Form]]
 
 ## Sources

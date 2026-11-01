@@ -106,6 +106,7 @@ Subtypes **coexist**; a syndromic child may be simultaneously insufficient and i
 - Operation is chosen by deficit and closure pattern: [[Velopharyngeal Insufficiency Surgery (Procedure)#Indications]]
 
 ## Related
+- Pathology: [[Cleft Palate (Pathology)]]
 - Procedures: [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 
 ## Sources

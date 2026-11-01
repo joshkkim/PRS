@@ -187,7 +187,7 @@ tags:
 
 ## Related
 - Pathology: [[Cubital Tunnel Syndrome (Pathology)]] · [[Distal Radius Fracture (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
-- Procedures: [[Carpal Tunnel Release (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
+- Procedures: [[Carpal Tunnel Release (Procedure)]] · [[Cubital Tunnel Release (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
 - Pre-reorganization version: [[Carpal Tunnel Syndrome (Pathology) (Long Form)|Long Form]]
 
 ## Sources

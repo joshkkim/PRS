@@ -210,7 +210,7 @@ tags:
 
 ## Related
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]]
-- Procedures: [[Carpal Tunnel Release (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
+- Procedures: [[Carpal Tunnel Release (Procedure)]] · [[Cubital Tunnel Release (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
 - Pre-reorganization version: [[Cubital Tunnel Syndrome (Pathology) (Long Form)|Long Form]]
 
 ## Sources

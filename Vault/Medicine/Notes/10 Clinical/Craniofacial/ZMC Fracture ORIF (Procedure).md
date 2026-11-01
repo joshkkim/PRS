@@ -290,8 +290,8 @@ tags:
 > All three rows from `OPNOTEZMC` (signed Laura S. Humphries, MD). `OPNOTEZMCFLOOR` / `OPNOTEZMCFLOORNASAL` are attending-authored but **unsigned**; their technique is in [[#Steps]] rather than attributed here. [verify: authorship of `OPNOTEZMCFLOOR`: the attestation wording matches Dr. Hoppe's signed `OPNOTE*` notes; confirm before moving its rows here]. The midface plating narrative previously listed here under Dr. Hoppe came from resident templates (`CF*`, `CK*`) and is service technique.
 
 ## Related
-- Pathology: [[Facial Trauma (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
-- Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]]
+- Pathology: [[Facial Trauma (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
+- Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Orbital Floor Repair (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]]
 - Pre-reorganization version: [[ZMC Fracture ORIF (Procedure) (Long Form)|Long Form]]
 

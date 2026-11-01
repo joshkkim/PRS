@@ -276,7 +276,7 @@ tags:
 > Steps 1–14 follow `OPNOTEPALATE`, a template in Dr. Hoppe's `OPNOTE` series that carries the attending attestation; so Steps already are his technique and nothing is recorded here. Deviations by other attendings belong in a table here as they are observed.
 
 ## Related
-- Pathology: [[Cleft Lip (Pathology)]] · [[Craniosynostosis (Pathology)]]
+- Pathology: [[Cleft Lip (Pathology)]] · [[Cleft Palate (Pathology)]] · [[Craniosynostosis (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Lip Repair (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 - Pre-reorganization version: [[Cleft Palate Repair (Procedure) (Long Form)|Long Form]]
 

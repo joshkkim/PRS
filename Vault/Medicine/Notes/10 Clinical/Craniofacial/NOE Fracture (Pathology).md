@@ -1,0 +1,93 @@
+---
+type: pathology
+region: craniofacial
+status: complete
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- NOE Fracture
+- Naso-Orbito-Ethmoid Fracture
+- Nasoorbital Ethmoid Fracture
+source:
+- Grabb 35
+- Neligan V3-1
+- Janis 35
+- OpTech P2-61
+- Ellis 6
+- Michigan 28
+attendings: []
+tags:
+- cmf/trauma
+---
+## Overview
+- Fracture of the nasal bones, frontal process of the maxilla, medial orbital walls, and ethmoids where the **medial canthal tendon** attaches[^janis35]
+- **The most problematic facial fractures to repair**[^janis35]
+- Goals: intercanthal width, nasal projection, medial orbital walls, lacrimal system[^janis35]
+- Missed NOE under a "nasal fracture" leaves telecanthus and a flat nose; always ask whether an NOE component exists[^janis35]
+
+## Anatomy
+> [!info] Central fragment
+> - Bone bearing the **medial canthal tendon** insertion; its integrity defines the Markowitz type[^janis35]
+> - Lacrimal sac in its fossa between anterior and posterior lacrimal crests
+> - Frontal sinus outflow tract and cribriform plate nearby
+
+## Presentation
+- **Telecanthus** (may be absent early with a type I monobloc fracture)[^janis35]
+- Periorbital edema and ecchymosis, flat nasal dorsum, short upturned nose, epiphora, CSF rhinorrhea[^janis35]
+
+## Physical Exam
+- **Bimanual (bowstring) test:** clamp intranasally under the medial canthus with a finger externally; movement = unstable central fragment [verify: test name and technique]
+- Intercanthal distance; compare with interpupillary distance (normal intercanthal ≈ half the IPD) [verify]
+- Nasal projection, septal hematoma, CSF, eye exam
+
+## Workup
+- **CT** axial and coronal + 3D: medial canthal region comminution, orbital involvement, posterior nasal displacement, frontal sinus[^janis35]
+
+## Classification
+**Markowitz** (central fragment)[^janis35]
+
+| Type | Central fragment | Canthal tendon |
+|---|---|---|
+| I | Single, noncomminuted | Attached |
+| II | Comminuted | Attached to a fragment |
+| III | Severely comminuted | Avulsed or attached to tiny fragments |
+
+## Management[^janis35]
+- **Wide exposure:** coronal flap (± lower lid, Lynch, or existing lacerations)
+- Reduce and fix the central fragment with low-profile miniplates
+- Type III: **transnasal wiring** (canthopexy) to reset the canthal tendons posterior and superior to the lacrimal fossa
+- **Cranial bone graft** to restore nasal projection
+- Minimal hardware in the nasoorbital valley
+- **Bolsters or thermoplastic nasal splints** over the nasoorbital valley; otherwise soft tissue thickens into an uncorrectable deformity
+- Type I monobloc can be fixed through limited approaches
+- Lacrimal injury: stent or later DCR
+- Children: reduce and stabilize; dorsal grafts only for severe injuries in older children; resorbable fixation; counsel about septal growth[^janis35]
+
+## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Residual telecanthus | Wide, rounded medial canthi | Secondary transnasal canthopexy |
+| Saddle nose, loss of projection | Flat dorsum | Bone or cartilage grafting |
+| Epiphora | Tearing | DCR |
+| CSF leak, meningitis | Rhinorrhea, fever | Neurosurgery |
+| Thickened nasoorbital valley | Blunted contour | Prevent with bolsters; hard to correct[^janis35] |
+
+## Pearls
+- Fix the canthus early; late telecanthus correction is poor
+- Reduce the NOE before building the ZMC on it[^grabb35]
+
+## Related
+- Pathology: [[Facial Trauma (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
+- Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
+- Consults: [[Facial Fracture (Consult)]]
+
+## Sources
+- Grabb 9e, Ch 35: Skeletal and Soft Tissue Injuries of the Face
+- Neligan 5e, Ch V3-1: Management of craniomaxillofacial fractures
+- Janis 3e, Ch 35: Facial Skeletal Trauma
+- Operative Techniques 3e, Ch P2-61: Naso-Orbital-Ethmoid (NOE) Fractures
+- Ellis Surgical Approaches 3e, Ch 6: Coronal Approach
+- Michigan Manual 2e, Ch 28: Facial Trauma
+
+[^janis35]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 35. NOE anatomy, Markowitz classification, presentation, imaging, treatment (coronal exposure, miniplates, transnasal wiring, bone graft, bolsters), pediatric considerations.
+[^grabb35]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 35. Reduce the NOE before the ZMC.

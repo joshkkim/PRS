@@ -1,0 +1,124 @@
+---
+type: procedure
+region: hand
+status: complete
+setting: or
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Thumb CMC Arthroplasty
+- Trapeziectomy
+- LRTI
+- Suspensionplasty
+- Basal Joint Arthroplasty
+source:
+- Grabb 106
+- Green's 11
+- Neligan V6-18
+- Janis 99
+- OpTech P6-13
+- OpTech P6-25
+- Michigan 43
+attendings: []
+tags:
+- hand/arthritis
+---
+## Indications
+- Thumb CMC (basal joint) arthritis with pain, deformity, and dysfunction despite splinting, NSAIDs, therapy, and injection[^janis99][^grabb106]
+- The **most commonly operated osteoarthritic joint** in the upper extremity[^grabb106]
+
+#### Decision Making
+| Eaton–Littler stage | XR | Options |
+|---|---|---|
+| I | Normal or widened joint (effusion); minimal subluxation | Volar (beak) ligament reconstruction with half FCR; metacarpal extension osteotomy; denervation; fat grafting |
+| II | Slight narrowing; osteophytes <2 mm; < one-third subluxation | As stage I; arthroscopic hemitrapeziectomy |
+| III | Marked narrowing; osteophytes >2 mm; > one-third subluxation; sclerosis, cysts | Trapeziectomy ± LRTI or suspension; arthroplasty; fusion |
+| IV | Pantrapezial (STT involved) | Trapeziectomy (treat STT); fusion not suitable |
+
+*Sources:* [^grabb106][^janis99]
+- **No single approach is definitively superior**[^grabb106]
+	- LRTI is the standard and most studied (satisfaction 89–95%), but **22% adverse events vs 10%** for simple trapeziectomy[^grabb106]
+	- Hematoma distraction and suspensionplasty (APL, tightrope) are alternatives[^grabb106][^janis99]
+	- Fusion (young laborer): nonunion up to **13%**; fuse at 30–40° palmar abduction with pronation for tip pinch[^janis99][^optech625]
+	- Implant arthroplasty (pyrocarbon, total joint): watch for subluxation and dislocation[^janis99]
+- Thumb **MCP hyperextension >30–45°** needs volar plate advancement or MCP fusion at the same time[^optech625]
+
+## Contraindications
+- Untreated STT arthritis with a trapeziometacarpal-only procedure (persistent pain)[^grabb106]
+- Fusion with pantrapezial disease
+
+## Anatomy
+> [!info] Basal joint
+> - Saddle joint; motion in flexion-extension, abduction-adduction, opposition[^grabb106]
+> - **Dorsoradial ligament:** primary stabilizer against dorsal subluxation[^grabb106]
+> - **Anterior oblique (volar beak) ligament:** resists palmar and radial subluxation; laxity drives arthritis[^grabb106]
+> - Intermetacarpal ligament controls rotation[^grabb106]
+
+> [!warning] Protect
+> - **Superficial radial nerve** branches (dorsal approach)
+> - Radial artery in the snuffbox
+> - Palmar cutaneous branch of the median nerve (volar Wagner approach)[^grabb106]
+
+## Setup
+#### Preop
+- Grind test (high specificity), lever or shift test, MP extension test[^grabb106]
+- Check MCP hyperextension and **STT** tenderness[^grabb106]
+- Rule out de Quervain, FCR tendinitis, UCL injury, intersection syndrome[^grabb106]
+- XR: 3 views both hands; Roberts (true AP), Eaton stress, Bett views[^grabb106]
+
+#### Equipment
+- Hand tray, oscillating saw or osteotomes, rongeur, tendon stripper, 2-0 braided suture or tightrope device, K-wires
+
+#### OR
+- Supine, hand table, upper-arm tourniquet
+
+## Steps
+#### Trapeziectomy with LRTI (Weilby-type)
+1. Dorsoradial (or Wagner volar) incision over the CMC joint
+	- ⚠ Superficial radial nerve branches
+2. Open the capsule longitudinally; expose the trapezium
+3. Excise the trapezium (piecemeal or after quartering)
+	- ⚠ FCR runs in the trapezial floor; preserve it
+4. Inspect and treat the STT joint (excise proximal trapezoid if arthritic)[^grabb106]
+5. Harvest half (or all) of the FCR through forearm incisions, leaving the distal insertion[^janis99]
+6. Reconstruction
+	- LRTI: pass FCR through a drill hole in the metacarpal base, suture back to itself, roll the remainder as an anchovy into the space[^grabb106]
+	- Weilby: weave one-third to one-half of FCR around APL, secure with 2-0 suture[^janis99]
+	- Suspension: APL or tightrope suspension of the first to the second metacarpal[^janis99]
+7. Optional K-wire to hold metacarpal height [verify: per technique]
+8. Address MCP hyperextension (volar plate capsulodesis or fusion)[^optech625]
+9. Close capsule and skin; thumb spica splint
+
+## Pitfalls
+- Missing STT arthritis → persistent pain[^grabb106]
+- Ignoring MCP hyperextension → collapse of the reconstruction[^optech625]
+- Superficial radial nerve injury → painful neuroma[^grabb106]
+
+## Postop
+- Thumb spica splint, then cast or orthosis for about 4–6 weeks [verify]
+- Hand therapy for motion then strengthening; pinch strength improves over months
+
+## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Superficial radial or palmar cutaneous nerve injury | Numbness, neuroma | Desensitization; neuroma excision[^grabb106] |
+| Metacarpal subsidence, impingement on scaphoid | Pain, weak pinch | Revision suspension |
+| Persistent pain from STT | Pain at STT | Excise proximal trapezoid |
+| Fusion nonunion (up to 13%) | Pain, motion at the site | Revision fusion with graft[^janis99] |
+| Implant subluxation or dislocation | Instability | Revision or conversion to trapeziectomy[^janis99] |
+
+## Related
+- Pathology: [[De Quervain Tenosynovitis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]]
+- Procedures: [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
+
+## Sources
+- Grabb 9e, Ch 106: Osteoarthritis of the Hand and Wrist
+- Green's 8e, Ch 11: Treatment of the Osteoarthritic Hand and Thumb
+- Neligan 5e, Ch V6-18: Osteoarthritis in the hand and wrist
+- Janis 3e, Ch 99: Osteoarthritis
+- Operative Techniques 3e, Ch P6-13: Thumb CMC Fusion With Locking Plates; P6-25: Degenerative Disease of the Hand and Wrist
+- Michigan Manual 2e, Ch 43: Rheumatoid Arthritis, Osteoarthritis, and Dupuytren's Contracture
+
+[^grabb106]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 106, Osteoarthritis of the Hand and Wrist. Ligament anatomy, exam maneuvers, imaging views, Eaton–Littler table, treatment options by stage, LRTI outcomes and adverse events, complications.
+[^janis99]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 99, Osteoarthritis. Eaton staging, surgical options, Weilby technique, fusion nonunion, arthroplasty cautions.
+[^optech625]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P6-25. Fusion position; MCP hyperextension >30–45° needs volar plate advancement or fusion.

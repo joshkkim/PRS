@@ -1,0 +1,102 @@
+---
+type: pathology
+region: hand
+status: complete
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Scaphoid Fracture
+- Scaphoid Nonunion
+- SNAC Wrist
+source:
+- Grabb 87
+- Green's 16
+- Neligan V6-8
+- Janis 73
+- OpTech P6-17
+- OpTech P6-18
+- OpTech P6-19
+- Michigan 39
+attendings: []
+tags:
+- hand/fracture
+---
+## Overview
+- **Most fractured carpal bone (~70%)**; usually young patients, FOOSH[^janis73]
+- **Retrograde blood supply** → proximal fractures heal poorly; proximal pole AVN **13–50%**[^janis73]
+- Up to **25%** are invisible on first films[^janis73]
+- Nondisplaced waist: cast (nonunion 5–12%); **displaced or proximal pole: fix**[^janis73]
+- Untreated nonunion → **SNAC** wrist[^janis73]
+
+## Anatomy
+> [!info] Scaphoid[^janis73]
+> - ~80% articular; nutrient vessels enter the dorsal ridge at the waist
+> - Dorsal carpal branch of the radial artery supplies the proximal **80%** retrograde; volar branches at the tubercle supply the distal 20%
+> - Links proximal and distal rows; an unstable fracture lets the proximal pole extend with the lunate and the distal pole flex → **DISI**, humpback
+
+## Presentation
+- Radial wrist pain after FOOSH; swelling
+- Often minimal findings; clinical signs are inaccurate[^janis73]
+
+## Physical Exam
+- **Snuffbox tenderness** (sensitive, not specific); **scaphoid tubercle** tenderness; pain with axial thumb loading[^janis73]
+- Check SL interval, DRUJ, median nerve
+
+## Workup
+- XR: PA, lateral, oblique, **clenched-fist PA**, **scaphoid view** (fist, semipronated, ulnar deviation)[^janis73]
+- Suspected but negative: **thumb spica** and repeat exam and films in 10–14 days, or **MRI** (best for occult fracture)[^janis73]
+- **CT:** displacement, angulation, humpback, union[^janis73]
+- Bone scan: alternative for occult fracture[^janis73]
+
+#### Differential
+- SL ligament injury, distal radius (radial styloid) fracture, de Quervain, thumb CMC injury
+
+## Classification
+- By location: distal pole/tubercle, **waist (most common)**, proximal pole[^janis73]
+- Displaced: >1 mm step or gap, angulation, humpback (by CT) [verify: displacement threshold]
+
+## Management
+#### Nondisplaced
+- **Thumb spica cast**; nearly all heal; waist nonunion **5–12%**[^janis73]
+- Delay >4 weeks to treatment raises nonunion[^janis73]
+- **Percutaneous cannulated screw** for high-demand patients who cannot tolerate up to **12 weeks** of immobilization[^janis73]
+- **Proximal pole:** fix (high nonunion and AVN)[^janis73]
+
+#### Displaced
+- **Operative** (nonunion up to 50% otherwise)[^janis73]
+- Headless compression screw, percutaneous or open[^janis73]
+	- Volar approach for waist and distal fractures (preserves dorsal blood supply)
+	- Dorsal approach for the proximal pole
+	- K-wire joysticks aid reduction
+
+#### Nonunion and Malunion[^janis73]
+- **Delayed union:** no union after 4 months of immobilization
+- **Humpback malunion** (most common): corrective osteotomy with structural graft
+- Nonunion: debride, graft (nonvascularized iliac or distal radius; **vascularized** 1,2-ICSRA or MFC for AVN), fix → [[Bone Graft (Procedure)]]
+- **SNAC:** radial styloidectomy, proximal row carpectomy, four-corner fusion, wrist fusion by stage [verify]
+
+## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Nonunion | Persistent pain, motion at the site on CT | Graft and fix |
+| AVN of proximal pole | Sclerosis, MRI signal loss | Vascularized graft |
+| Humpback malunion | DISI, loss of extension | Corrective osteotomy |
+| SNAC arthritis | Progressive radiocarpal then midcarpal arthritis | Salvage procedures |
+
+## Pearls
+- Treat the clinically suspected fracture as a fracture until proven otherwise
+- The more proximal the fracture, the worse the healing[^janis73]
+
+## Related
+- Pathology: [[Distal Radius Fracture (Pathology)]] · [[TFCC Injury (Pathology)]]
+- Procedures: [[Bone Graft (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hardware Removal (Procedure)]]
+
+## Sources
+- Grabb 9e, Ch 87: Management of Wrist Fractures and Dislocations
+- Green's 8e, Ch 16: Fractures of the Carpal Bones
+- Neligan 5e, Ch V6-8: Fractures and dislocations of the wrist and distal radius
+- Janis 3e, Ch 73: Carpal Bone Fractures
+- Operative Techniques 3e, Ch P6-17: Fixation of Acute Scaphoid Fractures; P6-18, P6-19: Scaphoid Nonunion (Nonvascularized and Vascularized)
+- Michigan Manual 2e, Ch 39: Fractures and Dislocations of the Hand and Wrist
+
+[^janis73]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 73, Carpal Bone Fractures. Incidence, blood supply, AVN rates, biomechanics, exam, radiographic views, CT, MRI, cast vs fixation, approaches, malunion, delayed union.

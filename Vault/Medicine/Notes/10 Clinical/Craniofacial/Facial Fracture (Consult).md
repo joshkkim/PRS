@@ -134,8 +134,8 @@ tags:
 - Dot phrases: `CKFACECONSULT`, `HOPPEFACIALFX`, `LSHFACIALFX`, `PBDCFACIALLAC`, `PBDCNASALBONE`, `PBDCORBITT`, `PBDCMANDIBLE`, `CFDCFACIALFX`
 
 ## Related
-- Pathology: [[Facial Trauma (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
-- Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
+- Pathology: [[Facial Trauma (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
+- Procedures: [[Eyelid Reconstruction (Procedure)]] · [[Facial Fracture ORIF (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Orbital Floor Repair (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]]
 
 ## Sources

@@ -351,7 +351,7 @@ tags:
 > All rows from `OPNOTEAICBGTIPRHINOLIPREVISION` (signed Ian C. Hoppe, MD): combined alveolar cleft bone graft + Fisher lip revision + tip rhinoplasty; oral RAE in that case. Post-op protocol from `HOPPEINSTRUCTIONSTIPRHINO` / `HOPPEPATHWAYTIPRHINOPLASTY` is under [[#Postop]]. These are pediatric/cleft tip-rhinoplasty habits; the full cleft context is on [[Cleft Rhinoplasty (Procedure)|Cleft Rhinoplasty]]. No attending-labeled aesthetic dorsal-hump or osteotomy phrase exists.
 
 ## Related
-- Procedures: [[Blepharoplasty (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]]
+- Procedures: [[Blepharoplasty (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Paramedian Forehead Flap (Procedure)]]
 - Pre-reorganization version: [[Rhinoplasty (Procedure) (Long Form)|Long Form]]
 
 ## Sources

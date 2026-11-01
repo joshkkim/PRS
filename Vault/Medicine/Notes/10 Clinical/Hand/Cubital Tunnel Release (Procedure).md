@@ -1,0 +1,111 @@
+---
+type: procedure
+region: hand
+status: complete
+setting: or
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Cubital Tunnel Release
+- In Situ Ulnar Nerve Decompression
+- Ulnar Nerve Transposition
+source:
+- Grabb 82
+- Green's 28
+- Neligan V6-21
+- Janis 92
+- OpTech P6-28
+- Michigan 42
+attendings: []
+tags:
+- hand/nerve
+---
+## Indications
+- Persistent cubital tunnel syndrome despite activity modification and night elbow-extension splinting (e.g., 3 months mild–moderate, 6 weeks severe) [verify: durations][^optech628]
+- Weakness or intrinsic atrophy
+- Recurrent cubital tunnel after prior surgery (transposition)[^optech628]
+
+#### Decision Making
+- **In situ decompression** for a stable nerve; simple decompression and transposition give equivalent outcomes[^ctsdx]
+- **Anterior transposition** (subcutaneous or submuscular) if the nerve **subluxates or perches** on the medial epicondyle after release[^optech628]
+- Recurrent disease: transposition; **submuscular** usually after a failed subcutaneous transposition[^optech628]
+
+## Contraindications
+- In situ release with an unstable (subluxating) nerve[^optech628]
+
+## Anatomy
+> [!info] Ulnar nerve at the elbow[^optech628]
+> - Pierces the medial intermuscular septum **8–10 cm** above the medial epicondyle; runs posterior to it
+> - **Arcade of Struthers:** fascia from the septum to the medial triceps head
+> - Cubital tunnel: medial epicondyle, olecranon, MCL floor, **Osborne ligament** roof
+> - Exits between the two FCU heads (deep flexor-pronator aponeurosis)
+> - Branches: elbow articular; FCU motor (1–4, from 4 cm above to 10 cm below the epicondyle); FDP to ring and small ~3 cm distal
+
+> [!warning] Protect
+> - **Medial antebrachial cutaneous (MABC)** branches in the fat from 6 cm above to 6 cm below the epicondyle (painful neuroma)[^optech628]
+> - FCU motor branches
+
+## Setup
+#### Preop
+- Tinel at the elbow; **elbow flexion test** (flexion, supination, wrist extension); subluxation on flexion-extension[^optech628]
+- Froment, Wartenberg, intrinsic strength, 2PD
+- EDX for severity; US: CSA **≥0.10 cm²** within 4 cm of the epicondyle is 93% sensitive, 98% specific[^optech628]
+
+#### Equipment
+- Hand or elbow tray, loupes, tenotomy scissors, bipolar; sterile tourniquet if used
+
+#### OR
+- Supine, arm on hand table, shoulder externally rotated, elbow flexed on a bump; WALANT possible[^optech628]
+
+## Steps
+#### In Situ Decompression
+1. Mark medial epicondyle, olecranon, septum; local with epinephrine[^optech628]
+2. **3–5 cm** incision midway between epicondyle and olecranon along the nerve[^optech628]
+3. Spread through fat; find and protect MABC branches[^optech628]
+4. Release fascia over the nerve starting **8 cm proximal** to the epicondyle (Struthers, deep brachial fascia)[^optech628]
+5. Divide Osborne ligament and the deep flexor-pronator fascia between FCU heads distally[^optech628]
+6. Flex and extend the elbow: if the nerve subluxates or perches → transpose[^optech628]
+7. Close; soft dressing
+
+#### Anterior Subcutaneous Transposition
+1. Longer incision; release as above; mobilize the nerve with its vascular supply, preserving FCU branches
+2. **Excise the distal medial intermuscular septum**; ligate profunda brachii branches crossing it[^optech628]
+3. Move the nerve anterior to the epicondyle; hold with a fasciodermal sling
+	- ⚠ No vessel loop around the nerve[^optech628]
+	- ⚠ Check through full motion: no kink at the septum, no compression by the sling[^optech628]
+
+#### Submuscular Transposition
+- Release and Z-lengthen the flexor-pronator origin; place the nerve deep; excise deep septa; repair the muscle; long-arm splint **2 weeks**[^optech628]
+
+## Pitfalls
+- MABC neuroma from careless dissection[^optech628]
+- Transposition without excising the septum → new compression point[^optech628]
+- Incomplete proximal or distal release → persistent symptoms
+
+## Postop
+- In situ: early motion within days; avoid heavy lifting and sports for 2 weeks[^optech628]
+- Submuscular: posterior long-arm splint 2 weeks[^optech628]
+- Sensory recovery precedes motor; atrophy may not recover
+
+## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| MABC neuroma | Painful scar, numb medial forearm | Desensitization; neuroma surgery |
+| Persistent or recurrent symptoms | No improvement | Transposition (subcutaneous or submuscular)[^optech628] |
+| Nerve subluxation after in situ | Snapping, pain | Transposition |
+| Hematoma, elbow stiffness | | Hemostasis; therapy |
+
+## Related
+- Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[Cubital Tunnel Syndrome (Pathology)]]
+- Procedures: [[Carpal Tunnel Release (Procedure)]]
+
+## Sources
+- Grabb 9e, Ch 82: Management of Compression Neuropathies of the Upper Extremity
+- Green's 8e, Ch 28: Compression Neuropathies
+- Neligan 5e, Ch V6-21: Nerve entrapment syndromes
+- Janis 3e, Ch 92: Upper Extremity Compression Syndromes
+- Operative Techniques 3e, Ch P6-28: Cubital Tunnel Syndrome
+- Michigan Manual 2e, Ch 42: Nerve Injuries, Compression Syndromes, and Tendon Transfers
+
+[^optech628]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P6-28, Cubital Tunnel Syndrome. Anatomy and compression sites, exam, ultrasound criteria, nonoperative care, in situ release, subcutaneous and submuscular transposition technique, postoperative care, recurrence.
+[^ctsdx]: See [[Cubital Tunnel Syndrome (Pathology)]]: simple decompression and transposition give equivalent outcomes.

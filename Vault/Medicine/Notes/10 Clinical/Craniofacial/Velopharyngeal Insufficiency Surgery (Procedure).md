@@ -439,7 +439,7 @@ tags:
 > `OPNOTEBUCCALFLAPS` (Hoppe) for the stage-1 rows; the stage-2 row and the Furlow row are recorded from observed cases, not a dot phrase.
 
 ## Related
-- Pathology: [[Cleft Lip (Pathology)]] · [[Velopharyngeal Insufficiency (Pathology)]]
+- Pathology: [[Cleft Lip (Pathology)]] · [[Cleft Palate (Pathology)]] · [[Velopharyngeal Insufficiency (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Lip Repair (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]]
 - Pre-reorganization version: [[Velopharyngeal Insufficiency Surgery (Procedure) (Long Form)|Long Form]]
 

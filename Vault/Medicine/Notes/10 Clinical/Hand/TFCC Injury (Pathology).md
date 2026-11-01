@@ -250,7 +250,7 @@ tags:
 - [verify with attending] duration and type of immobilization (the page's 4–6 months vs the textbooks' 4–6 weeks); timing of steroid injection given the peripheral-tear healing caveat; threshold for MRI vs MR arthrogram; wafer vs ulnar shortening.
 
 ## Related
-- Pathology: [[Distal Radius Fracture (Pathology)]]
+- Pathology: [[Distal Radius Fracture (Pathology)]] · [[Scaphoid Fracture (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]]
 - Pre-reorganization version: [[TFCC Injury (Pathology) (Long Form)|Long Form]]
 

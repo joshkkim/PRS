@@ -109,7 +109,7 @@ tags:
 - Combine static and dynamic procedures as needed[^janis47]
 
 ## Related
-- Procedures: [[Blepharoplasty (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Gracilis Flap (Procedure)]]
+- Procedures: [[Blepharoplasty (Procedure)]] · [[Eyelid Reconstruction (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Gracilis Flap (Procedure)]]
 
 ## Sources
 - Grabb 9e, Ch 41: Facial Paralysis

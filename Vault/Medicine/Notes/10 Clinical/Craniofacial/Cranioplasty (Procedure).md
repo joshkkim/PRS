@@ -241,7 +241,7 @@ tags:
 - Syndrome of the trephined persisting while cranioplasty is delayed; ongoing headache or cognitive and motor decline that reverses after repair.[^st]
 
 ## Related
-- Pathology: [[Craniosynostosis (Pathology)]]
+- Pathology: [[Craniosynostosis (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]]
 - Procedures: [[Hardware Removal (Procedure)]] · [[Posterior Vault Remodeling (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Consults: [[Scalp Laceration (Consult)]]
 - Pre-reorganization version: [[Cranioplasty (Procedure) (Long Form)|Long Form]]

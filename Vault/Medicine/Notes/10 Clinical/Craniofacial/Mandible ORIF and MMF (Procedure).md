@@ -509,7 +509,7 @@ https://www.youtube.com/watch?v=E_EhDO_eB_g ("")
 > `OPNOTEORIFMANDIBLE` is signed by Dr. Laura S. Humphries (parasymphysis + angle + subcondylar). `CFOPMANDIBLE` and `CFOPMANDIBLERISDON` are resident (`CF`) dictations and are distilled into [[#Steps]] as service technique.
 
 ## Related
-- Pathology: [[Mandible Fracture (Pathology)]]
+- Pathology: [[Le Fort Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]]
 - Pre-reorganization version: [[Mandible ORIF and MMF (Procedure) (Long Form)|Long Form]]

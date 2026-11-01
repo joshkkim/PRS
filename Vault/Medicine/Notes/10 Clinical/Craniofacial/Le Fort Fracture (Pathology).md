@@ -1,0 +1,101 @@
+---
+type: pathology
+region: craniofacial
+status: complete
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Le Fort Fracture
+- LeFort Fracture
+- Midface Fracture
+- Maxillary Fracture
+source:
+- Grabb 35
+- Neligan V3-1
+- Janis 35
+- OpTech P2-65
+- OpTech P2-66
+- OpTech P2-67
+- OpTech P2-73
+- Ellis 7
+- Michigan 28
+attendings: []
+tags:
+- cmf/trauma
+---
+## Overview
+- Midface fractures that separate the maxilla from the cranial base at three classic levels; **all pass through the pterygoid plates**[^janis35]
+- Rarely pure; usually mixed and asymmetric[^janis35]
+- Goal: **premorbid occlusion** and restoration of buttresses (height, projection)[^janis35]
+- Treatment is **ORIF**, not closed MMF alone[^janis35]
+
+## Anatomy
+| Level | Path | Mobile segment |
+|---|---|---|
+| **Le Fort I** | Piriform aperture → septum, lateral nasal walls, anterior maxilla → tuberosity or pterygoid plates | Tooth-bearing maxilla |
+| **Le Fort II** (pyramidal) | Frontonasal junction → medial orbital wall → inferior rim at the ZM suture → pterygoid plates | Maxilla + nasal bones |
+| **Le Fort III** (craniofacial disjunction) | Frontonasal junction → medial wall → inferior orbital fissure → lateral orbital wall → ZF suture; high pterygoids | Entire midface; mobility at maxilla, nasofrontal, ZF |
+
+*Sources:* [^janis35]
+- Vertical buttresses: nasomaxillary, zygomaticomaxillary, pterygomaxillary; horizontal: frontal bar, infraorbital rims, palate
+
+## Presentation
+- Facial edema, periorbital ecchymosis, epistaxis[^janis35]
+- **Anterior open bite** (maxilla displaced posteroinferiorly), elongated "dish" face[^janis35]
+- CSF rhinorrhea (Le Fort II–III), V2 numbness, airway compromise
+
+## Physical Exam
+- Grasp the anterior maxilla at the incisors and test mobility while stabilizing the forehead; note what moves with it (nose, zygomas)[^janis35]
+- Buttress tenderness, crepitus, step-offs; occlusion; palate split (sagittal fracture)[^janis35]
+- Eyes, NOE (telecanthus), CSF
+
+## Workup
+- **CT** (axial and coronal; 3D for complex patterns)[^janis35]
+- Assess comminution, **sagittal palatal component**, pterygomaxillary junction, levels involved[^janis35]
+- Airway and C-spine; neurosurgery for CSF leak or skull base fracture
+
+## Classification
+- Le Fort I, II, III (table); add laterality, palatal splits, associated ZMC and NOE
+
+## Management
+#### Dentoalveolar fractures
+- Arch bar stabilization **4–6 weeks**; dental referral for avulsed teeth[^janis35]
+
+#### Le Fort fractures[^janis35]
+- **ORIF**; closed reduction and MMF alone lengthen the face (mandibular forces pull it down)
+- Arch bars on both arches; maxillary circumvestibular incision first molar to first molar
+- Mobilize with **Rowe disimpaction forceps** until the maxilla reduces **passively**
+- Then MMF in premorbid occlusion
+	- ⚠ MMF without passive reduction unseats the condyles → malocclusion after release[^janis35]
+- Fix with **1.5–2.0 mm miniplates** at the nasomaxillary (piriform) and ZM buttresses[^janis35]
+- Nonreducible maxilla: Le Fort I osteotomy at repair[^janis35]
+- Higher levels: add orbital rim, ZF, nasofrontal fixation via lower lid, coronal, or laceration approaches
+- Panfacial: sequence (e.g., bottom-up/outside-in) to rebuild width and projection; see [[Facial Fracture ORIF (Procedure)]]
+
+## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Malocclusion | Open bite, crossbite | Elastics early; osteotomy late |
+| Facial elongation or retrusion | Long, flat midface | Revision osteotomy |
+| CSF leak | Clear rhinorrhea, beta-2 transferrin | Neurosurgery; most close with reduction |
+| Nasolacrimal obstruction | Epiphora | DCR |
+| Infraorbital nerve dysfunction | Cheek numbness | Observe |
+
+## Pearls
+- Every Le Fort goes through the pterygoid plates[^janis35]
+- Passive reduction before MMF[^janis35]
+
+## Related
+- Pathology: [[Facial Trauma (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]]
+- Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
+- Consults: [[Facial Fracture (Consult)]]
+
+## Sources
+- Grabb 9e, Ch 35: Skeletal and Soft Tissue Injuries of the Face
+- Neligan 5e, Ch V3-1: Management of craniomaxillofacial fractures
+- Janis 3e, Ch 35: Facial Skeletal Trauma
+- Operative Techniques 3e, Ch P2-65, P2-66, P2-67: Le Fort I, II, III; P2-73: Panfacial Fractures
+- Ellis Surgical Approaches 3e, Ch 7: Approaches to the Maxilla
+- Michigan Manual 2e, Ch 28: Facial Trauma
+
+[^janis35]: Farber SJ, Hamawy AH. Facial Skeletal Trauma. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 35. Le Fort definitions, presentation, imaging, dentoalveolar fractures, ORIF technique, disimpaction, MMF caution, miniplate fixation, nonreducible maxilla.

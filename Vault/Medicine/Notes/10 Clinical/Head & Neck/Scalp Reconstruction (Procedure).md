@@ -309,7 +309,7 @@ A common and specific clinical problem; the wound that opens after excision or a
 
 ## Related
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]]
-- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Cranioplasty (Procedure)]] · [[DermaClose Placement (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
+- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Cranioplasty (Procedure)]] · [[DermaClose Placement (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Local Facial Flaps (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
 - Consults: [[Scalp Laceration (Consult)]]
 - Pre-reorganization version: [[Scalp Reconstruction (Procedure) (Long Form)|Long Form]]
 
