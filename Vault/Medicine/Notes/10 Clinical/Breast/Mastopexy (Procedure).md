@@ -241,6 +241,7 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 > No attending-labeled mastopexy phrase exists. `GOOGEPROCMASTOPEXYAUGABDOMINOPLASTY` and `CFOPMOMMYMAKEOVER` are resident dictations and are folded into [[#Steps]]. `MOMMYMAKEOVERRISKS` and `MOMMYMAKEOVERMASTOPEXYABDOMINOPLASTY` are unsigned consult templates (under [[#Setup]]).
 
 ## Related
+- Pathology: [[Macromastia (Pathology)]]
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Tissue Expander Exchange (Procedure)]]
 - Pre-reorganization version: [[Mastopexy (Procedure) (Long Form)|Long Form]]
 

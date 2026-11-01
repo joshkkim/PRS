@@ -55,12 +55,14 @@ tags:
 - Unconfirmed margins; extensive denture dependence with an already small stoma (avoid microstomia-prone designs)[^janis44]
 
 ## Anatomy
-> [!info] Lip[^janis44]
+> [!info] Lip
 > - Layers: skin, **orbicularis oris**, mucosa; landmarks: philtral columns, Cupid's bow, white roll, red line (wet–dry)
 > - **Labial artery** lies deep to orbicularis near the red line (pedicle of the Abbe and myovermilion flaps)
 > - Sensation: upper lip V2 (infraorbital), lower lip V3 (mental)
 > - Lymphatics: lower lateral thirds → ipsilateral submandibular; medial third → submental and submandibular
 > - **Modiolus:** muscle convergence lateral to the commissure
+
+*Sources:* [^janis44]
 
 ## Setup
 #### Preop

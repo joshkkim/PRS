@@ -28,10 +28,12 @@ tags:
 
 ## Anatomy
 > [!info] Mechanisms
-> - **DIP origin (chronic mallet):** terminal tendon fails → extensor force concentrates on the central slip → PIP hyperextends on a lax volar plate[^janis81]
-> - **PIP origin (RA):** pannus erodes the volar plate → PIP hyperextension[^janis98]
-> - **MCP origin (RA):** volar MCP subluxation → intrinsic tightness → secondary PIP hyperextension[^janis98]
+> - **DIP origin (chronic mallet):** terminal tendon fails → extensor force concentrates on the central slip → PIP hyperextends on a lax volar plate
+> - **PIP origin (RA):** pannus erodes the volar plate → PIP hyperextension
+> - **MCP origin (RA):** volar MCP subluxation → intrinsic tightness → secondary PIP hyperextension
 > - Lateral bands migrate **dorsal** to the PIP axis
+
+*Sources:* [^janis81][^janis98]
 
 ## Presentation
 - Fingers "snap" or lock in hyperextension; difficulty initiating flexion

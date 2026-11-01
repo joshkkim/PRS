@@ -1,0 +1,87 @@
+---
+type: pathology
+region: breast
+status: complete
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Macromastia
+- Symptomatic Hypermastia
+- Gigantomastia
+- Juvenile Virginal Hypertrophy
+source:
+- Grabb 63
+- Neligan V5-8
+- Neligan V5-9
+- Janis 54
+- OpTech P4-07
+- OpTech P4-08
+- OpTech P4-09
+- Michigan 36
+attendings: []
+tags:
+- breast/aesthetic
+---
+## Overview
+- Breast enlargement causing physical symptoms; usually **normal estrogen levels** with an exaggerated tissue response[^janis54]
+- **Symptoms matter more than volume**; quality-of-life burden is comparable to major chronic illness (Kerrigan)[^janis54]
+- Weight loss, bras, and medical treatment do not work; **reduction mammaplasty** is the treatment[^janis54]
+
+## Anatomy
+> [!info] Ideal proportions
+> - NAC at **Pitanguy's point** (IMF transposed to the anterior breast)
+> - Sternal notch to nipple ~**21 cm**; nipple to IMF ~**6.9 cm** (many need 22–24 cm and 10–12 cm)
+
+*Sources:* [^janis54]
+
+## Presentation
+- **Back, neck, shoulder pain**; **shoulder grooving** from bra straps[^janis54]
+- **Intertrigo**, rashes, maceration under the fold[^janis54]
+- Cervical or thoracic degenerative disease in extreme cases[^janis54]
+- Activity limitation, poor bra fit, psychosocial distress
+
+## Physical Exam
+- Notch-to-nipple, nipple-to-IMF, base width; ptosis grade; asymmetry
+- Skin changes in the fold; shoulder grooves; breast masses; nipple sensation
+- BMI, smoking status
+
+## Workup
+- Age-appropriate **mammography** (screening by 35–40 or per guideline before reduction) [verify]
+- Insurance documentation: symptoms, duration, failed conservative care, planned resection weight (often Schnur sliding scale) [verify: payer criteria]
+
+## Classification
+- By resection weight and ptosis; **gigantomastia** (juvenile virginal hypertrophy): ≥**1800 g** per breast, girls 11–14, rarely regresses, may recur with pregnancy[^janis54]
+
+## Management
+- Goals: relieve symptoms, reduce volume with a stable shape, keep NAC blood supply and sensation, keep parenchymal support, tension-free closure[^janis54]
+- **Liposuction-only reduction:** NAC already well positioned, mostly fatty breasts; up to ~835 cc removed; flatter shape with residual ptosis[^janis54]
+- **Pedicle reduction** (inferior, superomedial, central, superior) with **Wise** (inverted-T) or **vertical** pattern → [[Breast Reduction (Procedure)]]
+- **Free nipple graft** for very long pedicles or high-risk patients
+- Gigantomastia: surgical reduction once growth stops; earlier for severe symptoms[^janis54]
+
+## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Nipple or NAC necrosis | Dark NAC | Release sutures; debride; NAC reconstruction later |
+| T-junction wound breakdown | Separation at the triple point | Local wound care |
+| Fat necrosis | Firm lump | Imaging; observe or excise |
+| Altered nipple sensation, difficulty breastfeeding | | Counsel |
+| Asymmetry, bottoming out | | Revision |
+
+## Pearls
+- Document symptoms; the payer cares more about symptoms and resection weight than cup size
+- Smoking and high BMI raise wound complications
+
+## Related
+- Pathology: [[Gynecomastia (Pathology)]]
+- Procedures: [[Breast Reduction (Procedure)]] · [[Liposuction (Procedure)]] · [[Mastopexy (Procedure)]]
+- Consults: [[Breast Hematoma (Consult)]]
+
+## Sources
+- Grabb 9e, Ch 63: Breast Reduction
+- Neligan 5e, Ch V5-8: Short scar breast reduction; V5-9: Inverted-T techniques
+- Janis 3e, Ch 54: Breast Reduction
+- Operative Techniques 3e, Ch P4-07: Reduction Mammaplasty; P4-08: Inferior Pedicle; P4-09: Free Nipple Graft
+- Michigan Manual 2e, Ch 36: Reduction, Augmentation, and Mastopexy
+
+[^janis54]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 54, Breast Reduction. Aesthetics and NAC measurements, pathophysiology, symptoms, gigantomastia, Kerrigan data, goals, liposuction reduction, pedicle designs.

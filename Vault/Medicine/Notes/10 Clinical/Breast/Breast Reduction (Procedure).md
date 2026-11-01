@@ -302,7 +302,9 @@ tags:
 > Humphries rows from `OPNOTEBBRMINORSUPERIOR` (signed **Laura S. Humphries, MD**: adolescent superomedial reduction, possible free nipple graft). Arnold rows from `ARNOLDBBR` ("Dr. Arnold was present and scrubbed"). `CFOPBBRDAVIS` is a resident (`CF*`) dictation for Dr. Davis's cases; `WISEPATTERNBREASTREDUCTION` and `BBROP` are unsigned; all three are folded into [[#Steps]], not attributed here. `AEOPBBRARNOLD`, `AEOPBBRCHENG`, and `GOOGEPROCBBR` are resident templates and were not used for attribution.
 
 ## Related
+- Pathology: [[Gynecomastia (Pathology)]] · [[Macromastia (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]] · [[Tissue Expander Exchange (Procedure)]]
+- Consults: [[Breast Hematoma (Consult)]]
 - Pre-reorganization version: [[Breast Reduction (Procedure) (Long Form)|Long Form]]
 
 ## Sources

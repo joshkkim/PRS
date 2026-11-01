@@ -34,16 +34,20 @@ tags:
 - In situ release with an unstable (subluxating) nerve[^optech628]
 
 ## Anatomy
-> [!info] Ulnar nerve at the elbow[^optech628]
+> [!info] Ulnar nerve at the elbow
 > - Pierces the medial intermuscular septum **8–10 cm** above the medial epicondyle; runs posterior to it
 > - **Arcade of Struthers:** fascia from the septum to the medial triceps head
 > - Cubital tunnel: medial epicondyle, olecranon, MCL floor, **Osborne ligament** roof
 > - Exits between the two FCU heads (deep flexor-pronator aponeurosis)
 > - Branches: elbow articular; FCU motor (1–4, from 4 cm above to 10 cm below the epicondyle); FDP to ring and small ~3 cm distal
 
+*Sources:* [^optech628]
+
 > [!warning] Protect
-> - **Medial antebrachial cutaneous (MABC)** branches in the fat from 6 cm above to 6 cm below the epicondyle (painful neuroma)[^optech628]
+> - **Medial antebrachial cutaneous (MABC)** branches in the fat from 6 cm above to 6 cm below the epicondyle (painful neuroma)
 > - FCU motor branches
+
+*Sources:* [^optech628]
 
 ## Setup
 #### Preop

@@ -32,9 +32,11 @@ tags:
 ## Anatomy
 > [!info] PIP extensor mechanism
 > - Central slip inserts on the dorsal base of the middle phalanx
-> - Lateral bands (with intrinsic contributions) unite into the terminal tendon on the distal phalanx[^janis81]
+> - Lateral bands (with intrinsic contributions) unite into the terminal tendon on the distal phalanx
 > - Triangular ligament holds the lateral bands dorsal; transverse retinacular ligaments tether them volarly
 > - Oblique retinacular ligament (Landsmeer) links PIP and DIP motion
+
+*Sources:* [^janis81]
 
 ## Presentation
 - Acute: dorsal PIP pain and swelling after a jam, volar PIP dislocation, or a dorsal laceration; deformity often **absent for 1–3 weeks** [verify]

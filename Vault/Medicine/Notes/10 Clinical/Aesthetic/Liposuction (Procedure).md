@@ -1,0 +1,127 @@
+---
+type: procedure
+region: aesthetic
+status: complete
+setting: or
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Liposuction
+- Lipoplasty
+- Suction-Assisted Lipectomy
+- SAL
+- UAL
+- PAL
+source:
+- Grabb 75
+- Neligan V2-25.2
+- Neligan V2-25.3
+- Janis 118
+- Michigan 33
+attendings: []
+tags:
+- aesthetic/body
+---
+## Indications
+- Localized fat deposits that do not respond to diet and exercise, in patients near their goal weight with **good skin tone**[^janis118]
+- Also gynecomastia, lipomas, lymphedema debulking, flap and fat-graft donor sites
+- Not a treatment for obesity or cellulite[^janis118]
+
+#### Decision Making
+| Wetting technique | Infiltrate | EBL (% of aspirate) |
+|---|---|---|
+| Dry | None | 20–40% |
+| Wet | 200–300 mL per area | 4–30% |
+| **Superwet** | **1 mL infiltrate : 1 mL aspirate** | ~1% |
+| Tumescent | To skin turgor (2–3 : 1) | ~1% |
+
+*Sources:* [^janis118]
+
+| Modality | Use |
+|---|---|
+| **SAL** (suction-assisted) | Standard |
+| **PAL** (power-assisted, reciprocating cannula) | Fibrous areas, large volumes; less surgeon fatigue |
+| **UAL** (ultrasound-assisted, VASER) | Fibrous areas (back, male chest), secondary cases, moderately lax skin; risk of thermal injury and seroma |
+| Laser-assisted | Claimed skin tightening; no strong evidence of benefit over SAL |
+
+*Sources:* [^janis118]
+- **Large-volume liposuction (>5 L total aspirate)** → monitor **overnight** in an appropriate facility[^janis118][^grabb75]
+- Poor skin tone or large volumes may need excisional contouring instead ([[Abdominoplasty and Panniculectomy (Procedure)]], [[Brachioplasty (Procedure)]])
+
+## Contraindications
+- Significant skin laxity (needs excision); unrealistic expectations
+- VTE history or high Caprini risk without prophylaxis plan; significant cardiopulmonary disease[^grabb75]
+- Prior abdominal surgery or hernia (abdominal wall perforation risk); examine for hernias first
+
+## Anatomy
+> [!warning] Zones of adherence
+> - **Do not violate:** gluteal crease, lateral gluteal depression, distal posterior thigh, middle medial thigh, inferolateral iliotibial tract
+> - Violating these → **contour deformities**
+> - Superficial (more compact, septated) vs deep (looser) fat layers; superficial liposuction risks irregularities
+
+*Sources:* [^janis118] [^grabb75]
+
+## Setup
+#### Preop
+- Stand the patient; mark areas topographically and the zones of adherence[^janis118][^grabb75]
+- Pinch test; check for **hernias** and diastasis; weight stability
+- VTE risk assessment (personal and family history)[^grabb75]
+- CBC if a large-volume case[^janis118]
+
+#### Equipment
+- Infiltration pump; cannulas (smaller diameter = more even removal; blunt tips)[^janis118]
+- Superwet solution (Janis): **1 L NS + 30 mL 1% lidocaine (15 mL if large volume) + 1 mL 1:1,000 epinephrine**, ± bicarbonate; warmed[^janis118]
+- **Lidocaine dosing:** recommended maximum ~7 mg/kg for local use; Klein safely used up to **35 mg/kg** in tumescent (peak serum levels at ~12 h)[^janis118] [verify: institutional max, commonly cited 35–55 mg/kg]
+
+#### OR
+- Warming (Bair Hugger); **SCDs** for DVT prophylaxis; pad for positioning neuropathies[^grabb75]
+- Limit operating time; track infiltrate, aspirate, and fluids[^grabb75]
+
+## Steps
+1. Small access incisions in hidden locations; skin protectors
+2. **Infiltrate** wetting solution slowly; wait for vasoconstriction (~7–10 min) [verify]
+3. **Stage II (UAL only):** treat until loss of tissue resistance; cannula keeps moving (no end-hit on skin)[^janis118]
+4. **Aspirate** in long radial, criss-crossing strokes from at least two access sites, mostly in the deep fat[^janis118]
+	- ⚠ Keep the non-dominant hand on the skin to guide depth
+	- ⚠ Watch for **blood-tinged aspirate** (endpoint)[^janis118]
+5. **Endpoints**: final contour, symmetric pinch test, volume removed, blood in aspirate[^janis118]
+6. **SAFE** variant: Separation (40% of time), Aspiration (40%), Fat equalization (20%) → smooth rolling pinch test[^janis118]
+7. Close or leave incisions open to drain; foam and **compression garment**[^grabb75]
+
+## Pitfalls
+- Over-resection or superficial treatment → irregularities and adhesions
+- Ignoring zones of adherence[^janis118]
+- Fluid overload or under-resuscitation in large volumes (see Postop)
+
+## Postop
+- **Fluids** (superwet): maintenance + **0.25 mL IVF per mL aspirate over 5 L**; most infiltrate is absorbed over 6–12 h[^janis118]
+- Compression garment for several weeks (reduces swelling and seroma)[^grabb75]
+- Early ambulation; VTE prophylaxis per risk[^grabb75]
+- Overnight observation for >5 L[^janis118][^grabb75]
+
+## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Contour irregularity, asymmetry | Dimpling, waviness | Revision; fat grafting; SAFE technique[^neliganv2-25.3] |
+| Seroma | Fluctuance | Aspiration; compression (more common with UAL)[^janis118] |
+| **Lidocaine toxicity** | Perioral numbness, tinnitus → seizures, arrhythmia | Stop; airway; **lipid emulsion** [verify][^grabb75] |
+| **VTE / PE** | Leg swelling, dyspnea | Anticoagulation[^grabb75] |
+| **Fat embolism** | Hypoxia, confusion, petechiae (24–72 h) | Supportive; ICU[^grabb75] |
+| **Visceral perforation** | Pain, peritonitis, sepsis | Emergency laparotomy |
+| Fluid overload, pulmonary edema | Dyspnea | Diuresis |
+| Burns (UAL), skin necrosis | Skin injury | Wound care[^janis118] |
+| Infection | Cellulitis; rare necrotizing infection | Antibiotics; debridement[^grabb75] |
+
+## Related
+- Pathology: [[Gynecomastia (Pathology)]] · [[Lymphedema (Pathology)]] · [[Macromastia (Pathology)]]
+- Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Fat Grafting (Procedure)]]
+
+## Sources
+- Grabb 9e, Ch 75: Liposuction, Abdominoplasty, and Belt Lipectomy
+- Neligan 5e, Ch V2-25.2: Liposuction, a comprehensive review of techniques and safety; V2-25.3: Correction of liposuction deformities with the SAFE technique
+- Janis 3e, Ch 118: Liposuction
+- Michigan Manual 2e, Ch 33: Body Contouring
+
+[^janis118]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 118, Liposuction. Patient selection, zones of adherence, cannulas, wetting solutions (dry, wet, superwet, tumescent) and blood loss, solution recipe, lidocaine limits, large-volume monitoring, UAL stages and complications, SAFE, laser-assisted, fluid resuscitation, endpoints.
+[^grabb75]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 75, Liposuction, Abdominoplasty, and Belt Lipectomy. Large-volume definition (>5 L), VTE history and prevention, hypothermia, lidocaine toxicity, overnight monitoring, zones of adherence, compression garments, complications (seroma, DVT/PE, fat embolus, contour irregularity).
+[^neliganv2-25.3]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 25.3, Correction of liposuction deformities with the SAFE liposuction technique.

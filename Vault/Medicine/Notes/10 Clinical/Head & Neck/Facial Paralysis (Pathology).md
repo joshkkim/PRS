@@ -43,9 +43,11 @@ tags:
 
 ## Anatomy
 > [!info] Facial nerve
-> - Exits the stylomastoid foramen; branches to stapedius and posterior digastric; enters the parotid; divides into temporal, zygomatic, buccal, marginal mandibular, cervical[^janis47]
-> - Temporal branch: consistent course from **0.5 cm below the tragus to 1.5 cm above the lateral brow**; no cross-connections to other branches[^janis47]
-> - Marginal mandibular: above the inferior mandibular border posterior to the facial artery; frontal and marginal branches have the fewest interconnections[^janis47]
+> - Exits the stylomastoid foramen; branches to stapedius and posterior digastric; enters the parotid; divides into temporal, zygomatic, buccal, marginal mandibular, cervical
+> - Temporal branch: consistent course from **0.5 cm below the tragus to 1.5 cm above the lateral brow**; no cross-connections to other branches
+> - Marginal mandibular: above the inferior mandibular border posterior to the facial artery; frontal and marginal branches have the fewest interconnections
+
+*Sources:* [^janis47]
 
 | Muscle | Branch | Action |
 |---|---|---|
@@ -109,7 +111,7 @@ tags:
 - Combine static and dynamic procedures as needed[^janis47]
 
 ## Related
-- Procedures: [[Blepharoplasty (Procedure)]] · [[Eyelid Reconstruction (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Gracilis Flap (Procedure)]]
+- Procedures: [[Blepharoplasty (Procedure)]] · [[Brow Lift (Procedure)]] · [[Eyelid Reconstruction (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Gracilis Flap (Procedure)]] · [[Neurotoxin Injection (Procedure)]]
 
 ## Sources
 - Grabb 9e, Ch 41: Facial Paralysis

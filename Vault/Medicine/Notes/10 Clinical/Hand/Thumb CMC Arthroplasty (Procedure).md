@@ -49,15 +49,19 @@ tags:
 
 ## Anatomy
 > [!info] Basal joint
-> - Saddle joint; motion in flexion-extension, abduction-adduction, opposition[^grabb106]
-> - **Dorsoradial ligament:** primary stabilizer against dorsal subluxation[^grabb106]
-> - **Anterior oblique (volar beak) ligament:** resists palmar and radial subluxation; laxity drives arthritis[^grabb106]
-> - Intermetacarpal ligament controls rotation[^grabb106]
+> - Saddle joint; motion in flexion-extension, abduction-adduction, opposition
+> - **Dorsoradial ligament:** primary stabilizer against dorsal subluxation
+> - **Anterior oblique (volar beak) ligament:** resists palmar and radial subluxation; laxity drives arthritis
+> - Intermetacarpal ligament controls rotation
+
+*Sources:* [^grabb106]
 
 > [!warning] Protect
 > - **Superficial radial nerve** branches (dorsal approach)
 > - Radial artery in the snuffbox
-> - Palmar cutaneous branch of the median nerve (volar Wagner approach)[^grabb106]
+> - Palmar cutaneous branch of the median nerve (volar Wagner approach)
+
+*Sources:* [^grabb106]
 
 ## Setup
 #### Preop

@@ -48,11 +48,13 @@ tags:
 
 ## Anatomy
 > [!info] Extensor mechanism
-> - Nine zones; odd numbers over joints; thumb has five[^janis81]
-> - Central slip inserts on the base of the middle phalanx; lateral bands → terminal tendon on the distal phalanx[^janis81]
-> - **Sagittal bands** center the tendon over the MCP and prevent MCP hyperextension[^janis81]
-> - **Juncturae tendinum** link EDC slips over the metacarpals: can mask a proximal laceration and limit retraction[^janis81]
-> - Zone VII: under the extensor retinaculum; tendons retract into the forearm[^janis81]
+> - Nine zones; odd numbers over joints; thumb has five
+> - Central slip inserts on the base of the middle phalanx; lateral bands → terminal tendon on the distal phalanx
+> - **Sagittal bands** center the tendon over the MCP and prevent MCP hyperextension
+> - **Juncturae tendinum** link EDC slips over the metacarpals: can mask a proximal laceration and limit retraction
+> - Zone VII: under the extensor retinaculum; tendons retract into the forearm
+
+*Sources:* [^janis81]
 
 ## Setup
 #### Preop

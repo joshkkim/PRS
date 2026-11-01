@@ -29,10 +29,12 @@ tags:
 - Untreated nonunion → **SNAC** wrist[^janis73]
 
 ## Anatomy
-> [!info] Scaphoid[^janis73]
+> [!info] Scaphoid
 > - ~80% articular; nutrient vessels enter the dorsal ridge at the waist
 > - Dorsal carpal branch of the radial artery supplies the proximal **80%** retrograde; volar branches at the tubercle supply the distal 20%
 > - Links proximal and distal rows; an unstable fracture lets the proximal pole extend with the lunate and the distal pole flex → **DISI**, humpback
+
+*Sources:* [^janis73]
 
 ## Presentation
 - Radial wrist pain after FOOSH; swelling

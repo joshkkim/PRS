@@ -54,11 +54,13 @@ tags:
 > - Thumb: T I distal to IP · T II A1 to IP · T III thenar · T IV carpal tunnel · T V forearm
 
 > [!info] Pulleys and nutrition
-> - A2 (proximal phalanx) and A4 (middle phalanx) are the most important[^janis80]
-> - Up to **25–50% of A2** and **100% of A4** can be vented if the rest of the system is intact[^janis80]
-> - Thumb: A1, oblique, A2; oblique pulley injury → FPL bowstringing[^janis80]
-> - Nutrition: synovial diffusion (main) and vincula[^janis80]
-> - FDS splits at Camper's chiasm and inserts on the middle phalanx; FDP has a common muscle belly (index partly independent)[^janis80]
+> - A2 (proximal phalanx) and A4 (middle phalanx) are the most important
+> - Up to **25–50% of A2** and **100% of A4** can be vented if the rest of the system is intact
+> - Thumb: A1, oblique, A2; oblique pulley injury → FPL bowstringing
+> - Nutrition: synovial diffusion (main) and vincula
+> - FDS splits at Camper's chiasm and inserts on the middle phalanx; FDP has a common muscle belly (index partly independent)
+
+*Sources:* [^janis80]
 
 ## Setup
 #### Preop

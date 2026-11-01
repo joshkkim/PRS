@@ -44,11 +44,13 @@ tags:
 - Thin, irradiated skin over an implant: local flaps risk necrosis; consider graft-based options[^janis60]
 
 ## Anatomy
-> [!info] Position and proportions[^janis60]
+> [!info] Position and proportions
 > - Same transverse plane as the opposite nipple; centered on the mound
 > - Typical measurements: sternal notch to nipple **19–21 cm**; nipple to IMF **7–8 cm** (larger breasts more); midline to nipple **9–11 cm**
 > - Areola:breast base width ~1:3.4; nipple:areola ~1:3
 > - Projection equal to the opposite nipple
+
+*Sources:* [^janis60]
 
 ## Setup
 #### Preop

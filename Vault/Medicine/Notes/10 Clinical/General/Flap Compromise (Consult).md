@@ -1,0 +1,106 @@
+---
+type: consult
+region: general
+status: complete
+setting: both
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Flap Compromise
+- Flap Check
+- Failing Free Flap
+- Congested Flap
+source:
+- Grabb 5
+- Neligan V1-25
+- Janis 8
+- Flaps 27
+- Flaps 28
+- Flaps 29
+- Flaps 30
+- Michigan 6
+attendings: []
+tags:
+- microsurgery
+---
+## Urgency
+- **Emergency.** Salvage depends on speed: detection-to-OR **4 h** in salvaged vs **9 h** in failed flaps[^takeback]
+- 82% of compromised flaps declare within 24 h, 96% within 72 h; 85% of early ones are salvaged[^takeback]
+- Venous thrombosis is more common (74%) and more salvageable (~71%) than arterial (26%; ~40%)[^takeback]
+- An abnormal flap: call the attending and book the OR; do not order imaging or "recheck in an hour"[^takeback]
+
+## History
+- Flap type, recipient vessels, POD, last normal check and by whom
+- Hemodynamics, pressors, fluid balance, temperature, Hb
+- Anticoagulation given; drains output; positioning (neck rotation, pressure on the pedicle)
+
+## Exam
+| Sign | Arterial insufficiency | Venous congestion |
+|---|---|---|
+| Color | Pale, mottled | Purple, blue |
+| Turgor | Flat, soft | Tense, swollen |
+| Temperature | Cool | Warm early, then cool |
+| Cap refill | Slow or absent | Brisk (<1–2 s) |
+| Pinprick | Little or no bleeding | Fast dark bleeding |
+| Doppler | Lost arterial signal | Lost venous signal; arterial may persist |
+
+*Sources:* [^takeback]
+- "Pale flap = arterial; swollen congested flap = venous"[^takeback]
+- Check for hematoma, tight dressings, sutures, kinked or compressed pedicle
+
+## Workup
+- None that delays the OR
+- Implantable Doppler or tissue oximetry trends if used; Hb, coags, type and screen
+
+## Decision
+- Bedside first (minutes)[^takeback]
+	- Remove tight dressings, release tight sutures, reposition (neck neutral, no pressure on the pedicle)
+	- Evacuate an obvious superficial hematoma at the bedside only if it unloads the pedicle immediately
+	- Warm the patient; correct hypotension and hypovolemia; avoid vasopressors if possible
+- Still abnormal → **OR now** for re-exploration → [[Free Flap Take-Back (Procedure)]]
+- Venous congestion with perfect anastomoses: leeches with *Aeromonas* prophylaxis, or accept loss[^takeback]
+- Late (>1 week): rarely salvageable; plan debridement and an alternative[^takeback]
+
+#### Staffing Checklist
+- Flap, recipient vessels, POD, time of last normal check
+- Exam findings (table above) and Doppler
+- Vitals, Hb, urine output, temperature, pressors
+- Bedside maneuvers done
+- OR and anesthesia contacted; consent for re-exploration, vein graft, thrombolysis, possible flap loss
+
+## Procedure
+#### Bedside
+1. Remove dressings; inspect the pedicle course and closure
+2. Cut tight sutures; evacuate superficial clot if present
+3. Reposition; elevate (venous) or keep level (arterial)
+4. Recheck in minutes, not hours
+
+#### Leech Therapy (Venous, After Exploration)
+- Prophylaxis for *Aeromonas hydrophila* (fluoroquinolone or third-generation cephalosporin per antibiogram); transfusion availability[^takeback]
+- Not for arterial insufficiency or infected sites[^takeback]
+
+## Supplies
+- Handheld Doppler, suture removal kit, pinprick needle
+- Leeches and containment if venous
+- OR: microscope, heparinized saline, papaverine, Fogarty, vein graft set, rt-PA available[^takeback]
+
+## Dispo & Follow-up
+- OR re-exploration; ICU or flap unit after
+- Monitoring per protocol (hourly early) [verify: service frequency]
+- Failed salvage: second free flap, pedicled flap, or temporizing NPWT or dermal template[^takeback]
+
+## Note Template
+- Dot phrases: `FLAPCHECKINSTRUCTIONS`, `PSUFLAPCHECKBREAST`, `PSUFLAPCHECKGEN`
+
+## Related
+- Procedures: [[ALT Free Flap (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]]
+- Consults: [[Breast Hematoma (Consult)]]
+
+## Sources
+- Grabb 9e, Ch 5: Principles of Microsurgery
+- Neligan 5e, Ch V1-25: Principles and techniques of microvascular surgery
+- Janis 3e, Ch 8: Basics of Microsurgery
+- Flaps & Reconstructive Surgery 2e, Ch 27: Avoiding Complications; 28: Flap Re-exploration and Salvage; 29: Postoperative Care; 30: Options After Flap Failure
+- Michigan Manual 2e, Ch 6: Microsurgery
+
+[^takeback]: As summarized and cited on [[Free Flap Take-Back (Procedure)]] (Grabb Ch. 5; Chen and Bui salvage series): timing, venous vs arterial frequency and salvage, clinical signs, bedside measures, leeches, thrombolysis.

@@ -212,7 +212,9 @@ tags:
 > No attending-labeled augmentation phrase exists. `GOOGEPROCBREASTAUGMENTATION` is signed Benjamin Googe, MD (resident) and is folded into [[#Steps]].
 
 ## Related
+- Pathology: [[BIA-ALCL (Pathology)]] · [[Capsular Contracture (Pathology)]]
 - Procedures: [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]]
+- Consults: [[Breast Hematoma (Consult)]]
 - Pre-reorganization version: [[Breast Augmentation (Procedure) (Long Form)|Long Form]]
 
 ## Sources

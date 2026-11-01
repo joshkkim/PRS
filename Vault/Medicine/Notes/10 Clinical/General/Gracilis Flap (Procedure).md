@@ -40,12 +40,14 @@ tags:
 
 ## Anatomy
 > [!info] Gracilis
-> - Mathes–Nahai type II; muscle belly ~**30 cm**[^flaps49]
-> - Dominant pedicle enters **~10 cm below the pubic tubercle**, running between **adductor longus and magnus**, from the medial circumflex femoral artery or the profunda[^flaps49]
-> - Artery ~**7 cm** long, ~**2 mm**; two venae to the profunda vein[^flaps49]
-> - Minor pedicles distally (2–6), superficial femoral; rarely flaps are based on them[^flaps49]
-> - Motor: **anterior division of the obturator nerve**, oblique course, 7–8 cm (up to 13 cm)[^flaps49]
-> - Landmark: gracilis is the first muscle posterior to the great saphenous vein[^flaps49]
+> - Mathes–Nahai type II; muscle belly ~**30 cm**
+> - Dominant pedicle enters **~10 cm below the pubic tubercle**, running between **adductor longus and magnus**, from the medial circumflex femoral artery or the profunda
+> - Artery ~**7 cm** long, ~**2 mm**; two venae to the profunda vein
+> - Minor pedicles distally (2–6), superficial femoral; rarely flaps are based on them
+> - Motor: **anterior division of the obturator nerve**, oblique course, 7–8 cm (up to 13 cm)
+> - Landmark: gracilis is the first muscle posterior to the great saphenous vein
+
+*Sources:* [^flaps49]
 
 ## Setup
 #### Preop

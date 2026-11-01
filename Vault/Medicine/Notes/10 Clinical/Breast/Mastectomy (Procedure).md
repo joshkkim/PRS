@@ -444,6 +444,7 @@ Clinically node-positive at presentation ──► core/FNA confirmation ──�
 ## Related
 - Pathology: [[Lymphedema (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Latissimus Dorsi Flap (Procedure)]] · [[Nipple-Areolar Reconstruction (Procedure)]] · [[Tissue Expander Exchange (Procedure)]]
+- Consults: [[Breast Hematoma (Consult)]]
 - Pre-reorganization version: [[Mastectomy (Procedure) (Long Form)|Long Form]]
 
 ## Sources

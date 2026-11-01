@@ -58,10 +58,12 @@ tags:
 
 ## Anatomy
 > [!info] Principles
-> - Random flaps ride the **subdermal plexus**; classic length-to-width limit **3:1**[^janis4]
-> - Transposition: effective length shortens as the flap rotates; design it **longer than the defect**[^janis4]
-> - Place scars in RSTLs and at subunit borders (nasolabial crease, alar-facial sulcus)[^optech333]
+> - Random flaps ride the **subdermal plexus**; classic length-to-width limit **3:1**
+> - Transposition: effective length shortens as the flap rotates; design it **longer than the defect**
+> - Place scars in RSTLs and at subunit borders (nasolabial crease, alar-facial sulcus)
 > - Respect free margins (lid, lip, ala): tension vectors parallel to them
+
+*Sources:* [^janis4][^optech333]
 
 ## Setup
 #### Preop

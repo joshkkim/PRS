@@ -37,10 +37,12 @@ tags:
 
 ## Anatomy
 > [!info] Compartments
-> - **Hand (10 + carpal tunnel):** thenar, hypothenar, adductor, 4 dorsal and 3 palmar interossei; plus carpal tunnel[^optech602]
-> - **Forearm (3):** volar (superficial: FDS, PT, PL, FCR, FCU; deep: FDP, FPL, PQ), dorsal, mobile wad (BR, ECRL, ECRB)[^optech602]
-> - **Leg (4):** anterior (TA, EHL, EDL; deep peroneal nerve), lateral (peronei; superficial peroneal nerve), superficial posterior (gastrocnemius, soleus), deep posterior (TP, FHL, FDL; tibial nerve, posterior tibial vessels)[^optech705]
-> - Forearm: deep volar compartment (FDP, FPL) is hit first[^janis91]
+> - **Hand (10 + carpal tunnel):** thenar, hypothenar, adductor, 4 dorsal and 3 palmar interossei; plus carpal tunnel
+> - **Forearm (3):** volar (superficial: FDS, PT, PL, FCR, FCU; deep: FDP, FPL, PQ), dorsal, mobile wad (BR, ECRL, ECRB)
+> - **Leg (4):** anterior (TA, EHL, EDL; deep peroneal nerve), lateral (peronei; superficial peroneal nerve), superficial posterior (gastrocnemius, soleus), deep posterior (TP, FHL, FDL; tibial nerve, posterior tibial vessels)
+> - Forearm: deep volar compartment (FDP, FPL) is hit first
+
+*Sources:* [^optech602][^optech705][^janis91]
 
 ## Setup
 #### Equipment

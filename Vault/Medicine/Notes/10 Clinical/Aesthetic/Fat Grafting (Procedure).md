@@ -336,7 +336,7 @@ The variable that governs everything is **recipient-bed compliance and thickness
 
 ## Related
 - Pathology: [[Keloid (Pathology)]] · [[Scar (Pathology)]]
-- Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Blepharoplasty (Procedure)]] · [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
+- Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Blepharoplasty (Procedure)]] · [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Facelift (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Filler Injection (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Liposuction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Pre-reorganization version: [[Fat Grafting (Procedure) (Long Form)|Long Form]]
 
 ## Sources

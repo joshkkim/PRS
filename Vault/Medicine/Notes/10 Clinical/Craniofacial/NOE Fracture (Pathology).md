@@ -27,9 +27,11 @@ tags:
 
 ## Anatomy
 > [!info] Central fragment
-> - Bone bearing the **medial canthal tendon** insertion; its integrity defines the Markowitz type[^janis35]
+> - Bone bearing the **medial canthal tendon** insertion; its integrity defines the Markowitz type
 > - Lacrimal sac in its fossa between anterior and posterior lacrimal crests
 > - Frontal sinus outflow tract and cribriform plate nearby
+
+*Sources:* [^janis35]
 
 ## Presentation
 - **Telecanthus** (may be absent early with a type I monobloc fracture)[^janis35]
@@ -52,7 +54,7 @@ tags:
 | II | Comminuted | Attached to a fragment |
 | III | Severely comminuted | Avulsed or attached to tiny fragments |
 
-## Management[^janis35]
+## Management
 - **Wide exposure:** coronal flap (± lower lid, Lynch, or existing lacerations)
 - Reduce and fix the central fragment with low-profile miniplates
 - Type III: **transnasal wiring** (canthopexy) to reset the canthal tendons posterior and superior to the lacrimal fossa

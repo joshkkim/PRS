@@ -40,11 +40,13 @@ tags:
 
 ## Anatomy
 > [!info] Latissimus dorsi
-> - Largest muscle, up to **20 × 40 cm**; origin T7–T12 spinous processes, thoracolumbar fascia, iliac crest; insertion intertubercular groove of the humerus[^janis57]
-> - Mathes–Nahai type V: dominant **thoracodorsal** pedicle + secondary segmental paraspinous and intercostal perforators[^flaps41]
-> - Thoracodorsal artery ~**8.5 cm** (6.5–12), ~**3 mm**; bifurcates (>90%) into lateral and medial branches; lateral branch runs ~2.5 cm from the lateral border[^flaps41]
+> - Largest muscle, up to **20 × 40 cm**; origin T7–T12 spinous processes, thoracolumbar fascia, iliac crest; insertion intertubercular groove of the humerus
+> - Mathes–Nahai type V: dominant **thoracodorsal** pedicle + secondary segmental paraspinous and intercostal perforators
+> - Thoracodorsal artery ~**8.5 cm** (6.5–12), ~**3 mm**; bifurcates (>90%) into lateral and medial branches; lateral branch runs ~2.5 cm from the lateral border
 > - Serratus branch: keeps the flap alive if the thoracodorsal is divided proximal to it (reverse flow)
-> - Thoracodorsal nerve: motor; divide segmentally to avoid animation of a breast flap[^janis57]
+> - Thoracodorsal nerve: motor; divide segmentally to avoid animation of a breast flap
+
+*Sources:* [^janis57][^flaps41]
 
 ## Setup
 #### Preop

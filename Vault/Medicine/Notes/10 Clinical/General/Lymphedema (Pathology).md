@@ -96,7 +96,7 @@ tags:
 
 ## Related
 - Pathology: [[Melanoma (Pathology)]]
-- Procedures: [[Mastectomy (Procedure)]]
+- Procedures: [[Liposuction (Procedure)]] · [[Mastectomy (Procedure)]]
 
 ## Sources
 - Grabb 9e, Ch 70: Management of Breast Cancer–Related Lymphedema

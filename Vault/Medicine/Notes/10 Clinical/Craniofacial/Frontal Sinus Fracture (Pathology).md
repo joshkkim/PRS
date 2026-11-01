@@ -32,8 +32,10 @@ tags:
 
 ## Anatomy
 > [!info] Frontal sinus
-> - Drains via the **nasofrontal outflow tract** into the middle meatus[^janis35]
+> - Drains via the **nasofrontal outflow tract** into the middle meatus
 > - Posterior table borders the anterior cranial fossa and dura
+
+*Sources:* [^janis35]
 
 ## Presentation
 - Forehead laceration, contour depression, **CSF rhinorrhea**, globe displacement (forward and down)[^janis35]
@@ -50,7 +52,7 @@ tags:
 ## Classification
 - Anterior table only · posterior table only · both · with or without NFOT injury · with or without CSF leak[^janis35]
 
-## Management[^janis35]
+## Management
 | Findings | Treatment |
 |---|---|
 | Nondisplaced anterior table, NFOT patent | Observe |

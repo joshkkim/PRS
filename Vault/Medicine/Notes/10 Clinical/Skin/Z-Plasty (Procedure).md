@@ -40,8 +40,8 @@ tags:
 
 ## Anatomy
 > [!info] Geometry
-> - Three limbs of equal length; both lateral limbs at the same angle to the central limb (the scar)[^janis4]
-> - Theoretical gain in central-limb length by angle[^janis4]
+> - Three limbs of equal length; both lateral limbs at the same angle to the central limb (the scar)
+> - Theoretical gain in central-limb length by angle
 >
 > | Angle | Gain |
 > |---|---|
@@ -51,8 +51,10 @@ tags:
 > | 75° | 100% |
 > | 90° | 120% |
 >
-> - Real gain is only **55–84%** of predicted and depends on local skin tension[^janis4]
-> - **60°** is the most effective: good length without excess lateral tension[^janis4]
+> - Real gain is only **55–84%** of predicted and depends on local skin tension
+> - **60°** is the most effective: good length without excess lateral tension
+
+*Sources:* [^janis4]
 
 ## Setup
 #### Preop

@@ -1,0 +1,94 @@
+---
+type: pathology
+region: breast
+status: complete
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Capsular Contracture
+- Baker Classification
+- Capsulectomy
+source:
+- Grabb 62
+- Grabb 66
+- Neligan V5-7
+- Neligan V5-12
+- Neligan V5-25
+- Janis 51
+- Janis 59
+- Michigan 36
+attendings: []
+tags:
+- breast/aesthetic
+---
+## Overview
+- Tightening of the fibrous capsule around a breast implant → firmness, distortion, pain[^janis51]
+- Leading theory: **subclinical infection and biofilm** (*S. epidermidis* most common); also foreign-body inflammation (talc, fibers)[^janis51]
+- Most early contractures within **2 years**; late ones from seeding or capsule maturation[^janis51]
+- Treatment of Baker III–IV: **capsulectomy** with implant exchange and pocket change[^janis51]
+
+#### Epidemiology
+- Historical: subglandular 32% vs subpectoral 12%; silicone 50% vs saline 16%; smooth 58% vs textured 11% (older devices)[^janis51]
+- 10-year core data, primary augmentation: Allergan **19.4%**, Mentor **10.9%**, Sientra 12.9%; higher in revision and reconstruction[^janis51]
+- Radiation markedly raises risk in reconstruction [verify]
+
+## Presentation
+- Firm, high-riding, spherical breast; visible implant edges; pain in severe cases
+
+## Physical Exam
+- Grade by Baker; compare sides; implant position, rippling
+- Signs of infection; late seroma (→ BIA-ALCL workup)
+
+## Workup
+- Usually clinical
+- **MRI** (or ultrasound) for suspected rupture; MRI is the most sensitive and specific test[^janis51]
+- Late or sudden unilateral swelling: ultrasound, aspirate for cytology, CD30 → [[BIA-ALCL (Pathology)]]
+
+## Classification
+**Baker**[^janis51]
+
+| Grade | Finding |
+|---|---|
+| I | Soft, nonpalpable implant |
+| II | Palpable, minimally firm, not visible |
+| III | Moderately firm, easily palpable, visible |
+| IV | Hard, painful, distorted |
+
+## Management
+#### Prevention[^janis51]
+- Submuscular or dual-plane pocket; textured surfaces lower contracture subglandularly (but BIA-ALCL)
+- **Triple antibiotic irrigation**, minimal touch (Keller funnel), nipple shields, IMF incision to avoid ductal contamination [verify: nipple shields, Keller funnel listed in Janis]
+
+#### Treatment
+- Baker I–II: observe
+- Leukotriene antagonists (montelukast, zafirlukast) for early contracture [verify]
+- Baker III–IV: **capsulectomy** (total or anterior), new implant, **pocket change**[^janis51]
+	- Prior subpectoral: **neosubpectoral pocket** (between capsule and muscle) controls pocket size, low recurrence[^janis51]
+	- Prior subglandular: convert to subpectoral or dual plane
+	- ADM in revision and reconstruction [verify]
+- Closed capsulotomy is abandoned (rupture, hematoma) [verify]
+- Implant removal without replacement for patient preference
+
+## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Recurrent contracture | Firmness returns | Repeat capsulectomy, ADM, autologous conversion |
+| Hematoma after capsulectomy | Swelling | Evacuate |
+| Implant malposition | Bottoming out, lateral displacement | Capsulorrhaphy |
+
+## Pearls
+- Bacterial contamination is a main cause; irrigation and no-touch techniques reduce it[^janis51]
+- Any late seroma: rule out BIA-ALCL[^janis51]
+
+## Related
+- Pathology: [[BIA-ALCL (Pathology)]]
+- Procedures: [[Breast Augmentation (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Tissue Expander Exchange (Procedure)]]
+- Consults: [[Breast Hematoma (Consult)]]
+
+## Sources
+- Grabb 9e, Ch 62: Augmentation Mammoplasty, Mastopexy; Ch 66: Prosthetic Reconstruction
+- Neligan 5e, Ch V5-7: Complications after augmentation; V5-12: Irrigation solutions; V5-25: Complications of prosthetic reconstruction
+- Janis 3e, Ch 51: Breast Augmentation; Ch 59: Secondary Breast Reconstruction
+- Michigan Manual 2e, Ch 36: Reduction, Augmentation, and Mastopexy
+
+[^janis51]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 51, Breast Augmentation. Baker classification, etiology, time course, historical rates, core-study complication table, treatment, neosubpectoral pocket, MRI for rupture, late seroma.

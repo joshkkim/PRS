@@ -47,16 +47,20 @@ tags:
 
 ## Anatomy
 > [!info] Fibula flap
-> - Pedicle: **peroneal artery** (1.5–2.5 mm) and venae comitantes (2–4 mm)[^flaps52]
-> - Nutrient artery enters ~**15 cm** below the fibular head; segmental periosteal and musculoperiosteal branches allow osteotomies[^flaps52]
-> - Skin: **4–8 septocutaneous perforators** in the **posterior crural septum** between soleus and peronei[^flaps52]
-> - Usable bone **20–26 cm**; width 1.3–1.8 cm[^flaps52][^janis45]
-> - Keep **4 cm below the fibular head** and **6 cm above the lateral malleolus** for knee and ankle stability[^flaps52]
+> - Pedicle: **peroneal artery** (1.5–2.5 mm) and venae comitantes (2–4 mm)
+> - Nutrient artery enters ~**15 cm** below the fibular head; segmental periosteal and musculoperiosteal branches allow osteotomies
+> - Skin: **4–8 septocutaneous perforators** in the **posterior crural septum** between soleus and peronei
+> - Usable bone **20–26 cm**; width 1.3–1.8 cm
+> - Keep **4 cm below the fibular head** and **6 cm above the lateral malleolus** for knee and ankle stability
+
+*Sources:* [^flaps52][^janis45]
 
 > [!warning] Structures to protect
 > - **Common peroneal nerve** at the fibular neck
-> - Posterior tibial artery (confirm it exists before dividing the peroneal)[^flaps52]
+> - Posterior tibial artery (confirm it exists before dividing the peroneal)
 > - FHL and the ankle mortise
+
+*Sources:* [^flaps52]
 
 ## Setup
 #### Preop
@@ -108,6 +112,7 @@ tags:
 ## Related
 - Pathology: [[Mandible Fracture (Pathology)]]
 - Procedures: [[ALT Free Flap (Procedure)]] · [[Bone Graft (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scapular Free Flap (Procedure)]]
+- Consults: [[Flap Compromise (Consult)]]
 
 ## Sources
 - Grabb 9e, Ch 42: Mandible Reconstruction

@@ -48,13 +48,15 @@ tags:
 - Only seeing eye with Hughes or Cutler-Beard (occludes the eye for weeks) [verify]
 
 ## Anatomy
-> [!info] Lid[^janis40]
+> [!info] Lid
 > - Anterior lamella: skin + orbicularis; posterior: tarsus + conjunctiva (middle: septum and fat)
 > - **Tarsus:** upper 25 × 10 mm; lower 25 × 4 mm
 > - Upper retractors: levator (CN III) and Müller; lower: capsulopalpebral fascia
 > - Marginal arcade **2–3 mm** from the margin; peripheral arcade above the upper tarsus
 > - Lateral canthal tendon to Whitnall's tubercle; medial canthal tendon around the lacrimal sac
 > - MRD1 ~4 mm, MRD2 ~5 mm; upper lid crease 8–12 mm
+
+*Sources:* [^janis40]
 
 ## Setup
 #### Preop

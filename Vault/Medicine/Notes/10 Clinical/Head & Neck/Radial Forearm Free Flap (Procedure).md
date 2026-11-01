@@ -39,11 +39,13 @@ tags:
 
 ## Anatomy
 > [!info] RFFF
-> - **Radial artery** in the septum between **brachioradialis and FCR** distally[^flaps47]
-> - Artery: ~**18 cm** long (15–22), ~**3 mm**[^flaps47]
-> - Venae comitantes ~1.5 mm; **cephalic vein** ~3 mm, up to ~20 cm[^flaps47]
-> - Septocutaneous perforators perfuse nearly the whole forearm except a ~3 cm ulnar-dorsal strip[^flaps47]
-> - Sensory: **lateral antebrachial cutaneous nerve** (sensate flap)[^flaps47]
+> - **Radial artery** in the septum between **brachioradialis and FCR** distally
+> - Artery: ~**18 cm** long (15–22), ~**3 mm**
+> - Venae comitantes ~1.5 mm; **cephalic vein** ~3 mm, up to ~20 cm
+> - Septocutaneous perforators perfuse nearly the whole forearm except a ~3 cm ulnar-dorsal strip
+> - Sensory: **lateral antebrachial cutaneous nerve** (sensate flap)
+
+*Sources:* [^flaps47]
 
 > [!warning] Protect
 > - **Superficial radial nerve** under brachioradialis
@@ -90,6 +92,7 @@ tags:
 
 ## Related
 - Procedures: [[ALT Free Flap (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Lip Reconstruction (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]]
+- Consults: [[Flap Compromise (Consult)]]
 
 ## Sources
 - Grabb 9e, Ch 43: Reconstruction of the Oral Cavity, Pharynx, and Esophagus

@@ -45,12 +45,14 @@ tags:
 - Active ear infection
 
 ## Anatomy
-> [!info] Normal ear[^janis33]
+> [!info] Normal ear
 > - Helix visible lateral to the antihelix on frontal view; smooth helical line
 > - Smooth antihelical fold; conchoscaphal angle ~90°
 > - Helix-to-mastoid distance ~2 cm (about 20°) [verify: exact values]
 > - Helix projects more than the lobule
-> - Width matures by 6–8 years; length by 12–13[^janis33]
+> - Width matures by 6–8 years; length by 12–13
+
+*Sources:* [^janis33]
 
 ## Setup
 #### Preop

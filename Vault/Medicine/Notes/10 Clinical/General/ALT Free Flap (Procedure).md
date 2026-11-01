@@ -39,13 +39,15 @@ tags:
 
 ## Anatomy
 > [!info] ALT
-> - Pedicle: **descending branch of the LCFA**, running in the septum between **rectus femoris and vastus lateralis**[^flaps59]
-> - Artery ~**2.1 mm**, pedicle ~**12 cm** (8–16); two venae comitantes ~2.3 mm[^flaps59]
-> - Perforators: **musculocutaneous 87%**, septocutaneous 13%[^flaps59]
-> - Landmark: perforators cluster within a **3 cm** circle at the midpoint of the line from **ASIS to the superolateral patella**[^flaps59]
-> - Sensory: lateral femoral cutaneous nerve (sensate flap)[^flaps59]
-> - Motor: branch of the femoral nerve to vastus lateralis travels with the pedicle[^flaps59]
-> - Width up to 25 cm; **primary donor closure up to ~8–9 cm** width[^flaps59]
+> - Pedicle: **descending branch of the LCFA**, running in the septum between **rectus femoris and vastus lateralis**
+> - Artery ~**2.1 mm**, pedicle ~**12 cm** (8–16); two venae comitantes ~2.3 mm
+> - Perforators: **musculocutaneous 87%**, septocutaneous 13%
+> - Landmark: perforators cluster within a **3 cm** circle at the midpoint of the line from **ASIS to the superolateral patella**
+> - Sensory: lateral femoral cutaneous nerve (sensate flap)
+> - Motor: branch of the femoral nerve to vastus lateralis travels with the pedicle
+> - Width up to 25 cm; **primary donor closure up to ~8–9 cm** width
+
+*Sources:* [^flaps59]
 
 ## Setup
 #### Preop
@@ -89,7 +91,7 @@ tags:
 
 ## Related
 - Procedures: [[Fibula Free Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]]
-- Consults: [[Lower Extremity Coverage (Consult)]]
+- Consults: [[Flap Compromise (Consult)]] · [[Lower Extremity Coverage (Consult)]]
 
 ## Sources
 - Grabb 9e, Ch 7: Principles of Flap Reconstruction

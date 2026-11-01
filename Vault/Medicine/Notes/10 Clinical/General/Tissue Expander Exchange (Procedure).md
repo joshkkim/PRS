@@ -254,6 +254,7 @@ tags:
 > `EXPANDERTOIMPLANT` is signed by **Jared M. Davis, MD, MBA, FACS** (UMMC). `CFOPTETOIMPLANT` is a resident (`CF`) dictation of service technique; its medial release, popcorn capsulorrhaphy, 2 cm helix excision, 0 Ethibond/#1 Stratafix, sit-up check, and 2-0 Vicryl/3-0 Stratafix closure are distilled into Steps 6–11 rather than attributed here.
 
 ## Related
+- Pathology: [[Capsular Contracture (Pathology)]]
 - Procedures: [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[DermaClose Placement (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Pre-reorganization version: [[Tissue Expander Exchange (Procedure) (Long Form)|Long Form]]
 

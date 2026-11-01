@@ -270,7 +270,7 @@ tags:
 > Davis rows from `ABDOMINOPLASTY` and `PANNICULECTOMYJP` (both list **Surgeon: Jared M Davis, MD**). McIntyre rows from `MCINTYREPANNICULECTOMYWITHSPY` (inverted-T panniculectomy with hernia repair). `PANNICULECTOMYFDL` is unsigned; `CFOPPANNICULECTOMYARNOLD`, `KCBPANNICULECTOMYOP`, `CFOPMOMMYMAKEOVER`, and `GOOGEPROCMASTOPEXYAUGABDOMINOPLASTY` are resident dictations; all folded into [[#Steps]].
 
 ## Related
-- Procedures: [[Abdominal Wall Reconstruction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Mastopexy (Procedure)]]
+- Procedures: [[Abdominal Wall Reconstruction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Liposuction (Procedure)]] · [[Mastopexy (Procedure)]]
 - References: [[Preoperative Optimization (Reference)]]
 - Pre-reorganization version: [[Abdominoplasty and Panniculectomy (Procedure) (Long Form)|Long Form]]
 

@@ -38,11 +38,13 @@ tags:
 
 ## Anatomy
 > [!info] PMFF
-> - Axial on the **supratrochlear artery**, exiting the orbit **1.7–2.2 cm** from midline, running vertically[^optech334]
-> - Submuscular 1 cm above the brow, becoming subcutaneous mid-forehead[^optech334]
-> - Pedicle can be as narrow as **1.5 cm**[^optech334]
-> - Layers: three nasal vaults; reconstruction needs **cover, support (cartilage or bone), and lining**[^optech334]
-> - Lining is the most critical layer[^janis41]
+> - Axial on the **supratrochlear artery**, exiting the orbit **1.7–2.2 cm** from midline, running vertically
+> - Submuscular 1 cm above the brow, becoming subcutaneous mid-forehead
+> - Pedicle can be as narrow as **1.5 cm**
+> - Layers: three nasal vaults; reconstruction needs **cover, support (cartilage or bone), and lining**
+> - Lining is the most critical layer
+
+*Sources:* [^optech334][^janis41]
 
 ## Setup
 #### Preop

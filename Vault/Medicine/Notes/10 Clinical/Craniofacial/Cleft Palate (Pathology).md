@@ -33,15 +33,17 @@ tags:
 - Recurrence: normal parents with one child with CP → 2%; parent with CP → 6%; parent and child with CP → 15%[^janis30]
 - Bifid uvula in 2% of the population[^janis30]
 
-## Embryology
-- Primary palate (lip, alveolus, premaxilla to incisive foramen) fuses weeks 4–7; secondary palate weeks 5–12[^janis30]
-
 ## Anatomy
-> [!info] Velum[^janis30]
+> [!info] Velum
 > - **Levator veli palatini:** forms the sling in the middle **40%** of the velum; in a cleft it inserts abnormally on the posterior hard palate
 > - **Tensor veli palatini:** around the hamulus; opens the Eustachian tube (why cleft children get effusions)
 > - Musculus uvulae, palatopharyngeus, palatoglossus, superior constrictor
 > - Blood supply: **greater palatine artery** (hard palate flaps), lesser palatine, nasopalatine
+
+*Sources:* [^janis30]
+
+## Embryology
+- Primary palate (lip, alveolus, premaxilla to incisive foramen) fuses weeks 4–7; secondary palate weeks 5–12[^janis30]
 
 ## Presentation
 - Feeding difficulty, nasal regurgitation, poor weight gain

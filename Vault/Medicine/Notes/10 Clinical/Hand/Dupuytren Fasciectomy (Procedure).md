@@ -45,16 +45,20 @@ tags:
 - Unrealistic expectations for a fixed PIP (counsel residual flexion)
 
 ## Anatomy
-> [!info] Cords[^janis97]
+> [!info] Cords
 > - **MCP:** pretendinous cord (or pretendinous part of the spiral cord)
 > - **PIP:** central, spiral, lateral cords
 > - **Web:** natatory cord
 > - **DIP (rare):** retrovascular cord
 > - **Spiral cord** = pretendinous band + spiral band + lateral digital sheet + Grayson's ligament
 
+*Sources:* [^janis97]
+
 > [!warning] Neurovascular bundle
-> - A spiral cord pushes the bundle **superficial and toward the midline**[^janis97]
-> - Diseased fascia can look like nerve and vice versa; start in the palm and go distal[^janis97]
+> - A spiral cord pushes the bundle **superficial and toward the midline**
+> - Diseased fascia can look like nerve and vice versa; start in the palm and go distal
+
+*Sources:* [^janis97]
 
 ## Setup
 #### Preop

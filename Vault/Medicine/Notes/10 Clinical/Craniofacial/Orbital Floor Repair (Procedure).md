@@ -41,10 +41,12 @@ tags:
 
 ## Anatomy
 > [!info] Orbital floor
-> - Floor is the thin orbital plate of the maxilla; infraorbital nerve runs in its groove and canal[^optech253]
-> - Inferior orbital fissure laterally carries V2 branches; inferior rectus and inferior oblique sit on the floor[^optech253]
-> - **Posterior ledge:** intact bone at the back of the defect; the implant must rest on it[^optech253]
+> - Floor is the thin orbital plate of the maxilla; infraorbital nerve runs in its groove and canal
+> - Inferior orbital fissure laterally carries V2 branches; inferior rectus and inferior oblique sit on the floor
+> - **Posterior ledge:** intact bone at the back of the defect; the implant must rest on it
 > - Optic canal lies ~40 mm behind the rim [verify]
+
+*Sources:* [^optech253]
 
 ## Setup
 #### Preop
