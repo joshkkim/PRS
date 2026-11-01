@@ -356,7 +356,7 @@ tags:
 > All rows from `KLBLEPHBUL` / `KLORBLEPHBUL` (surgeon: Kyle T. Lewis, MD; local, or local with IV sedation; EBL <6 mL). `CFOPBROWBLEPH` and `CFOPTARSALSTRIPCANTHOPLASTY` are resident (`CF*`) dictations and `LEBBLEPH` is signed by Michael Lebhar, MD, who is not on the attending list; all folded into [[#Steps]]. No Hoppe-labeled blepharoplasty phrase exists.
 
 ## Related
-- Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Orbital Fracture (Pathology)]]
+- Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Facial Paralysis (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Rhinoplasty (Procedure)]]
 - Pre-reorganization version: [[Blepharoplasty (Procedure) (Long Form)|Long Form]]
 

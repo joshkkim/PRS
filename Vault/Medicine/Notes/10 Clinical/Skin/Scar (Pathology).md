@@ -148,7 +148,7 @@ tags:
 
 ##### Postoperative scar care: Dr. Hoppe's Handout (`HOPPEPOSTOPSCARCARE`)
 > [!note] Sourcing
-> Dr. Hoppe's documented scar-care handout **`HOPPEPOSTOPSCARCARE`** in `SmartPhrases.pdf` (see [[dotphrases-and-attendings]]). Use this regimen when finalizing patient instructions.
+> Dr. Hoppe's documented scar-care handout **`HOPPEPOSTOPSCARCARE`** in `SmartPhrases.pdf` (see dotphrases-and-attendings). Use this regimen when finalizing patient instructions.
 
 - Start ~2 weeks post-op, once the incision has healed.
 - Sunscreen SPF ≥30.
@@ -218,8 +218,8 @@ tags:
 
 ## Related
 - Pathology: [[Keloid (Pathology)]]
-- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Skin Graft (Procedure)]]
-- Consults: [[Burns (Consult)]] · [[Facial Laceration (Consult)]] · [[Laceration Repair (Consult)]]
+- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Skin Graft (Procedure)]] · [[Z-Plasty (Procedure)]]
+- Consults: [[Burns (Consult)]] · [[Extravasation Injury (Consult)]] · [[Facial Laceration (Consult)]] · [[Laceration Repair (Consult)]]
 - Pre-reorganization version: [[Scar (Pathology) (Long Form)|Long Form]]
 
 ## Sources

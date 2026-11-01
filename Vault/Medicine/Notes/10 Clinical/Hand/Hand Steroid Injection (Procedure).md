@@ -334,4 +334,6 @@ Complications from Green's Ch. 56 and Ch. 28 and Grabb Ch. 3 and 91.[^greens56][
 [^greens28]: Carpal tunnel syndrome chapter. In: *Green's Operative Hand Surgery*, 8th ed. Ch. 28. Source for nonoperative management, the Atroshi RCT, Green's prognostic observation, median-nerve injection injury and the rodent dexamethasone finding, and the authors' practice of not injecting routinely.
 [^gs3]: Scar management chapter. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part I, Ch. 3. Source for the corticosteroid mechanism in scars, triamcinolone 10–40 mg/mL every 4–6 weeks for up to 6 months, 50–100% response and 33–50% recurrence, side effects, and adjuvant radiation.
 [^janis]: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed. Ch. 18 (Scars and Scar Management — keloid recurrence by treatment, radiation protocol, bleomycin in darker skin); Ch. 43 (ear keloids — recurrence ranges); carpal tunnel chapter (~20% symptom-free at 1 year, prognostic value); pediatric trigger thumb (splinting and steroid not typically useful).
-[^ketchum]: Ketchum LD, Cohen IK, Masters FW. Hypertrophic scars and keloids: a collective review. *Plast Reconstr Surg.* 1974;53(2):140–154. PMID 4590747 · [DOI](https://doi.org/10.1097/00006534-197402000-00004)
+
+#### Further Reading
+- Ketchum LD, Cohen IK, Masters FW. Hypertrophic scars and keloids: a collective review. *Plast Reconstr Surg.* 1974;53(2):140–154. PMID 4590747 · [DOI](https://doi.org/10.1097/00006534-197402000-00004)

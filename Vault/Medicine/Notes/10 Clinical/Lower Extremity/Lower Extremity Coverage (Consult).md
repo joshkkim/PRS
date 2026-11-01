@@ -62,7 +62,7 @@ These are the questions that make or break the consult. Get them **before** comm
 ## Exam
 #### Anatomy
 > [!info] Arterial tree
-> - Femoral → **profunda femoris** (origin of the **LCFA**; its **descending branch** perfuses the [[Anterolateral Thigh Free Flap|ALT]] between rectus femoris and vastus lateralis) and **superficial femoral**.
+> - Femoral → **profunda femoris** (origin of the **LCFA**; its **descending branch** perfuses the [[ALT Free Flap (Procedure)|ALT]] between rectus femoris and vastus lateralis) and **superficial femoral**.
 > - SFA → **descending genicular artery (DGA)** and **saphenous artery** before the adductor hiatus → **popliteal**.
 > - Popliteal → **superior/inferior medial and lateral genicular** (SMGA/SLGA, **1.5–2.0 mm or greater**: excellent recipients around the knee), **medial and lateral sural** (gastrocnemius heads; medial sural artery perforator flap).
 > - Popliteal → **anterior tibial (AT)** first, which passes anterior to the interosseous membrane and becomes **dorsalis pedis** distal to the extensor retinaculum.
@@ -428,8 +428,8 @@ These are the questions that make or break the consult. Get them **before** comm
 - Dot phrases: `CFDCVAC`, `CFOPALTFLAP`
 
 ## Related
-- Pathology: [[Compartment Syndrome (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]]
-- Procedures: [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Gastrocnemius Flap (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Morel-Lavallée Debridement (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Skin Graft (Procedure)]] · [[Soleus Flap (Procedure)]]
+- Pathology: [[Compartment Syndrome (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Osteomyelitis (Pathology)]]
+- Procedures: [[ALT Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Gastrocnemius Flap (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Morel-Lavallée Debridement (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Skin Graft (Procedure)]] · [[Soleus Flap (Procedure)]]
 - Pre-reorganization version: [[Lower Extremity Coverage (Consult) (Long Form)|Long Form]]
 
 ## Sources

@@ -98,7 +98,7 @@ tags:
 - Dot phrases: `CKHANDCONSULT`, `CKHANDEXAM`, `CKHANDMOTOR`, `AEOPNERVETENDON` (OR), `FOLLOWUPHAND`
 
 ## Related
-- Procedures: [[Digital Nerve Repair (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]]
+- Procedures: [[Digital Nerve Repair (Procedure)]] · [[Flexor Tendon Repair (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]]
 - Consults: [[Extensor Tendon Laceration (Consult)]] · [[Finger Laceration (Consult)]]
 
 ## Sources

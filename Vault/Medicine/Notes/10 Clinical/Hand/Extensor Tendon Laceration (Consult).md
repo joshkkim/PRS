@@ -92,8 +92,8 @@ tags:
 - Dot phrases: `CKHANDCONSULT`, `CKHANDEXAM`, `CKLACREPAIR`, `AEOPNERVETENDON`, `FOLLOWUPHAND`
 
 ## Related
-- Pathology: [[Mallet Finger (Pathology)]]
-- Procedures: [[Hand Splinting (Procedure)]]
+- Pathology: [[Boutonnière Deformity (Pathology)]] · [[Mallet Finger (Pathology)]]
+- Procedures: [[Extensor Tendon Repair (Procedure)]] · [[Hand Splinting (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Flexor Tendon Laceration (Consult)]] · [[Hand Infection (Consult)]]
 
 ## Sources

@@ -236,7 +236,7 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 
 ## Related
 - Pathology: [[Pressure Injury (Pathology)]]
-- Procedures: [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]] · [[VRAM Flap (Procedure)]]
+- Procedures: [[Gracilis Flap (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Pre-reorganization version: [[IGAP Flap Perineal Reconstruction (Procedure) (Long Form)|Long Form]]
 
 ## Sources

@@ -326,7 +326,7 @@ tags:
 > `LSHLESIONEXCISION` (Laura S. Humphries) for both rows. Hoppe's lesion op notes (`OPNOTELESION`, `OPNOTELESIONCOMPLEX`, `OPNOTEOFFICELESION`) match the service technique in Steps and add no deviation.
 
 ## Related
-- Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Dermoid Cyst (Pathology)]] · [[Scar (Pathology)]]
+- Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Dermoid Cyst (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[DermaClose Placement (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
 - Consults: [[Scalp Laceration (Consult)]]
 - Pre-reorganization version: [[Nevus Sebaceus Excision (Procedure) (Long Form)|Long Form]]

@@ -182,7 +182,7 @@ tags:
 - Salvage after conduit loss: end cervical esophagostomy and ligation of the distal remnant, feeding by gastrostomy or jejunostomy, and a later second attempt in select patients.[^grabb43]
 
 ## Related
-- Procedures: [[DIEP Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Skin Graft (Procedure)]]
+- Procedures: [[DIEP Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Skin Graft (Procedure)]]
 - Pre-reorganization version: [[Supercharged Jejunal Flap (Procedure) (Long Form)|Long Form]]
 
 ## Sources

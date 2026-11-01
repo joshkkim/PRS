@@ -86,7 +86,7 @@ tags:
 
 ## Related
 - Pathology: [[Compartment Syndrome (Pathology)]]
-- Procedures: [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]]
+- Procedures: [[Fasciotomy (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Burns (Consult)]] · [[Distal Radius Fracture (Consult)]] · [[Extravasation Injury (Consult)]] · [[Extremity Ischemia (Consult)]]
 
 ## Sources

@@ -271,5 +271,7 @@ tags:
 [^janis100]: Turer DM, Spiess A, Weber RA, Barnard AR, Jones AP, Janis JE. Vascular Disorders of the Upper Extremity. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 100 — vascular evaluation, iatrogenic injury (arterial cannulation, dialysis access), emboli (five Ps, Fogarty embolectomy, heparin maintenance, fasciotomy), subclavian occlusion.
 [^greens60]: Pederson WC. Vascular Disorders of the Hand. In: *Green's Operative Hand Surgery*, 8th ed. Ch. 60 — arch anatomy (Coleman & Anson; Zarzecki 2018), etiology of ischemia, Allen and Doppler examination, historical timeline.
 [^neligan28]: Ahn HC, Yoon JS, Jones NF. The ischemic hand. In: *Plastic Surgery* (Neligan), 5th ed. Vol. 6, Ch. 28 — acute arterial injury, Box 28.4 (Thal hard and soft signs), arterial emboli, cannulation and injection injuries, thrombolytic therapy.
-[^allen]: Allen EV. Thromboangiitis obliterans: methods of diagnosis of chronic occlusive arterial lesions distal to the wrist with illustrative cases. *Am J Med Sci.* 1929;178(2):237–244.
-[^litfl]: Wright IS. The Allen test. In: *Vascular Diseases in Clinical Practice*, 2nd ed. 1952:38–39 — as cited by LITFL, "Allen test" eponym entry (https://litfl.com/allen-test/).
+
+#### Further Reading
+- Allen EV. Thromboangiitis obliterans: methods of diagnosis of chronic occlusive arterial lesions distal to the wrist with illustrative cases. *Am J Med Sci.* 1929;178(2):237–244.
+- Wright IS. The Allen test. In: *Vascular Diseases in Clinical Practice*, 2nd ed. 1952:38–39 — as cited by LITFL, "Allen test" eponym entry (https://litfl.com/allen-test/).

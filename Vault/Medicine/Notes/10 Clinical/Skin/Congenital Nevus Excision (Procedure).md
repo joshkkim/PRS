@@ -239,7 +239,7 @@ tags:
 > `LSHLESIONEXCISION` (Laura S. Humphries). **Correction to the prior version of this page:** `OPNOTELESION` and `OPNOTEOFFICELESION` are **Dr. Hoppe–signed** templates, not generic service phrases; their technique matches Steps 4, 9, and 13 and adds no deviation.
 
 ## Related
-- Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Dermoid Cyst (Pathology)]] · [[Keloid (Pathology)]] · [[Scar (Pathology)]]
+- Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Dermoid Cyst (Pathology)]] · [[Keloid (Pathology)]] · [[Melanoma (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Cyst Excision (Procedure)]] · [[Dermoid Cyst Excision (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Postauricular Mass Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
 - Pre-reorganization version: [[Congenital Nevus Excision (Procedure) (Long Form)|Long Form]]
 

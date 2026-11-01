@@ -267,10 +267,12 @@ tags:
 - Operative Techniques 3e, Ch P4-16: Replacement of Expander with Permanent Implant
 - Michigan Manual 2e, Ch 8: Tissue Expansion
 
-[^radovan]: Radovan C. Tissue expansion in soft-tissue reconstruction. *Plast Reconstr Surg.* 1984;74(4):482–492. Foundational description of the controlled expander and the two-stage expand-then-exchange technique. (Verified via PubMed, PMID 6484035.) [DOI](https://doi.org/10.1097/00006534-198410000-00005)
 [^spearbaker]: Spear SL, Baker JL Jr. Classification of capsular contracture after prosthetic breast reconstruction. *Plast Reconstr Surg.* 1995;96(5):1119–1123; discussion 1124. PMID 7568488. (Verified via PubMed; pre-DOI record.)
 [^cordeiro]: Cordeiro PG, McCarthy CM. A single surgeon's 12-year experience with tissue expander/implant breast reconstruction: part II. *Plast Reconstr Surg.* 2006;118(4):832–839. PMID 16980843. [DOI](https://doi.org/10.1097/01.prs.0000232397.14818.0e)
 [^coleman2007]: Coleman SR, Saboeiro AP. Fat grafting to the breast revisited: safety and efficacy. *Plast Reconstr Surg.* 2007;119(3):775–785; discussion 786–787. PMID 17312477. [DOI](https://doi.org/10.1097/01.prs.0000252001.59162.c9)
 [^gs10]: Bajaj AK, Sommer NZ. Principles of Tissue Expansion. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 10. Source for history (Codvilla, Putti, Neumann 1957, Radovan and Austad 1975), tissue changes with expansion, capsule incision at removal, advance-then-excise sequence, infection/exposure management, scalp and face advancement, Spectrum implant, and complication rates by site.
 [^gs66]: Salibian AA, Choi M. Breast Reconstruction—Prosthetic Techniques. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 66 — "Operative Technique—Implant Exchange," Table 66.4. Source for exchange timing (≥3 months; 3–6 months, usually 6, after radiation), radiation-timing trade-off, standing markings, stair-step access, capsule inspection and ADM removal, capsulotomy ~1 cm from chest wall, IMF raising/lowering, sizing, fat grafting before implant placement, dilute Betadine/antibiotic irrigation, separate capsule closure, and animation deformity.
 [^gs74]: Chaffin A, Kresofsky K. Principles of Plastic Surgery After Massive Weight Loss. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 74 — antibiotic prophylaxis paragraph (citing ASHP guidelines): cefazolin 2 g (3 g if >120 kg) 15–60 min preoperatively, re-dose at 4 h; β-lactam allergy alternatives.
+
+#### Further Reading
+- Radovan C. Tissue expansion in soft-tissue reconstruction. *Plast Reconstr Surg.* 1984;74(4):482–492. Foundational description of the controlled expander and the two-stage expand-then-exchange technique. (Verified via PubMed, PMID 6484035.) [DOI](https://doi.org/10.1097/00006534-198410000-00005)

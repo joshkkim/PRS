@@ -47,7 +47,7 @@ Vault/Medicine/                                   832 notes
 - **83 unresolved link targets** across clinical pages (e.g. Hand Pathology ×10, Hand Infections ×6, Laceration Repair ×5, Craniomaxillofacial Fracture ORIF ×5, Fibula Free Flap ×4, Osteomyelitis ×4, Lymphedema ×4, Fasciotomy, Flexor Tenosynovitis, Burns).
 - **No paper-summary notes exist.** `Research/` holds your own project notes (manuscripts, abstracts, meeting notes; Notion import). Evidence currently lives only as footnotes on clinical pages.
 - **Dates:** 138 notes have `Date Created`, 416 have Notion `Created`, **280 have neither**. File dates in this copy are all 2026-11-01 (git clone), so they are unusable here; Obsidian Sync has likely reset them on secondary devices too. Only the original Mac's file birth dates are trustworthy.
-- `verify_page.py` (your page checker) is referenced in the instructions but missing from `Anki/_ClaudeProject/scripts/`.
+- ~~`verify_page.py` missing~~ Correction: it exists (my listing was truncated). The old version is kept as `scripts/verify_page.v1-old-standard.py`; `verify_page.py` is rewritten for the new standard.
 
 ## 2. Proposed structure
 

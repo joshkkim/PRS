@@ -280,7 +280,7 @@ tags:
 *Source for Dr. McIntyre's body-contouring habits:*[^mcintyre_spy]
 
 ## Related
-- Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[VRAM Flap (Procedure)]]
+- Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Nipple-Areolar Reconstruction (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[VRAM Flap (Procedure)]]
 - References: [[Preoperative Optimization (Reference)]]
 - Pre-reorganization version: [[DIEP Flap (Procedure) (Long Form)|Long Form]]
 

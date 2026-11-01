@@ -1,207 +1,165 @@
 #!/usr/bin/env python3
-"""Schema + integrity checker for Obsidian clinical pages.
+"""Check clinical pages against Notes/90 System/Instructions/02 Page Standard.md.
 
-Checks a page against `Clinical Page Standard.md`. Run it on every page you
-create or modify; a page is not done until it reports zero ERRORs.
+    python3 verify_page.py --all                 # every page under Notes/10 Clinical
+    python3 verify_page.py "path/to/page.md" ... # specific pages
+    python3 verify_page.py --all --vault /path/to/Vault/Medicine
 
-Usage:  python3 verify_page.py <file.md> [file2.md ...]
-        python3 verify_page.py --all          # every clinical page in the vault
-Exit 0 = all pass. Exit 1 = at least one page has an ERROR.
-
-`--all` skips templates, everything in `(4) Administrative/`, and any page tagged
-`Clinical/Administrative` — workflow pages are deliberately outside the Standard.
+ERROR = must fix. WARN = review.
 """
-import sys, os, re, glob, json
+import os, re, sys
 
-VAULT = os.path.expanduser("~/mnt/Vault/Medicine/Notes")
-
-OPERATIVE = ["Overview", "Indications", "Contraindications", "Anatomy",
-             "Classification & Decision Making", "Evaluation", "Equipment",
-             "Bedside Setup", "OR Setup", "Steps", "Critical Steps",
-             "Attending Deviations", "Complications", "Postoperative Care",
-             "Pearls", "Exam Points", "Outcomes & Evidence", "History",
-             "My Notes", "Links"]
-
-CONSULT = ["Overview", "Indications", "Contraindications", "Anatomy",
-           "Classification & Decision Making", "Evaluation", "Equipment",
-           "Bedside Setup", "Steps", "Critical Steps", "Attending Deviations",
-           "Complications", "Disposition & Follow-Up", "Pearls", "Exam Points",
-           "Outcomes & Evidence", "History", "My Notes", "Links"]
-
-PATHOLOGY = ["Overview", "Epidemiology & Risk Factors", "Pathophysiology", "Anatomy",
-             "Presentation & Examination", "Workup", "Classification & Decision Making",
-             "Differential Diagnosis", "Management", "Complications", "Pearls",
-             "Exam Points", "Outcomes & Evidence", "History", "My Notes", "Links"]
-
-# canonical order per type; "Bedside Setup" is required only when setting is bedside or both
-REQUIRED = {"operative": OPERATIVE, "consult": CONSULT, "pathology": PATHOLOGY}
-OPTIONAL = {"operative": {"Bedside Setup"}, "consult": {"OR Setup"}, "pathology": set()}
-BOTH_EXTRA = ["Bedside Setup", "OR Setup"]
-
-ORDER = {k: {n: i for i, n in enumerate(v)} for k, v in REQUIRED.items()}
+ORDER = {
+    'pathology': ['Overview', 'Anatomy', 'Embryology', 'Presentation', 'Physical Exam', 'Workup', 'Classification',
+                  'Management', 'Complications', 'Pearls', 'Attending Preferences', 'Related', 'Sources'],
+    'procedure': ['Indications', 'Contraindications', 'Anatomy', 'Setup', 'Steps', 'Pitfalls', 'Postop',
+                  'Complications', 'Attending Preferences', 'Related', 'Sources'],
+    'consult': ['Urgency', 'History', 'Exam', 'Workup', 'Decision', 'Procedure', 'Supplies', 'Dispo & Follow-up',
+                'Note Template', 'Attending Preferences', 'Related', 'Sources'],
+    'reference': ['Overview', 'Key Points', 'Indications', 'Contraindications', 'Anatomy', 'Setup', 'Steps', 'Pitfalls',
+                  'Postop', 'Complications', 'Pearls', 'Attending Preferences', 'Related', 'Sources'],
+    'paper': ['Citation', 'Question', 'Design', 'Findings', 'Limitations', 'Takeaway', 'Related'],
+}
+SUFFIX = {'pathology': 'Pathology', 'procedure': 'Procedure', 'consult': 'Consult', 'reference': 'Reference',
+          'paper': 'Paper'}
+REQ = ['type', 'region', 'status', 'created', 'updated']
+REGIONS = {'hand', 'craniofacial', 'head-neck', 'breast', 'trunk', 'lower-extremity', 'skin', 'aesthetic', 'general'}
+FILLER = [r'it is important to', r'plays a (crucial|key|critical) role', r'\bserves as\b', r'key takeaway',
+          r'in summary', r'the single most', r'\bnotably,']
+RESIDENTS = ['Kuhrau', 'Islam', 'Elver', 'Googe']
 
 
-def frontmatter(text):
-    if not text.startswith("---"):
-        return {}
-    end = text.find("\n---", 3)
-    if end < 0:
-        return {}
+def find_vault(start):
+    d = os.path.abspath(start)
+    while d != '/':
+        for c in (d, os.path.join(d, 'Vault/Medicine')):
+            if os.path.isdir(os.path.join(c, 'Notes/10 Clinical')):
+                return c
+        d = os.path.dirname(d)
+    sys.exit('vault not found; pass --vault')
+
+
+def all_names(vault):
+    names = set()
+    for dp, dn, fn in os.walk(os.path.join(vault, 'Notes')):
+        for f in fn:
+            names.add(f[:-3] if f.endswith('.md') else f)
+    return names
+
+
+def frontmatter(t):
+    m = re.match(r'^---\n(.*?)\n---\n', t, re.S)
+    if not m:
+        return None, t
     fm = {}
-    for line in text[3:end].splitlines():
-        m = re.match(r"^(\w+):\s*(.*)$", line)
-        if m:
-            fm[m.group(1)] = m.group(2).strip().strip('"')
-    return fm
+    for line in m.group(1).split('\n'):
+        mm = re.match(r'^([A-Za-z_]+):\s*(.*)$', line)
+        if mm:
+            fm[mm.group(1)] = mm.group(2).strip()
+    return fm, t[m.end():]
 
 
-def check(path):
-    errors, warns = [], []
-    text = open(path, encoding="utf-8").read()
-    fm = frontmatter(text)
-    body = text
-    ptype = fm.get("page_type", "")
-    setting = fm.get("setting", "")
-
-    if ptype not in REQUIRED:
-        errors.append(f"frontmatter page_type missing or invalid (got {ptype!r}); "
-                      f"expected one of {list(REQUIRED)}")
-        return errors, warns
-
-    headings = re.findall(r"^##\s+(.+?)\s*$", body, re.M)
-    hset = set(headings)
-
-    # --- required sections ---
-    need = [x for x in REQUIRED[ptype]
-            if x not in OPTIONAL[ptype] or setting in ("both", "bedside")]
-    for s in need:
-        if s not in hset:
-            errors.append(f"missing required section: ## {s}")
-
-    # --- unknown sections ---
-    known = set(need) | OPTIONAL[ptype]
-    for h in headings:
-        if h not in known:
-            warns.append(f"non-canonical section: ## {h}")
-
-    # --- TOC present and anchors resolve ---
-    if "[!summary]" not in body:
-        errors.append("no Contents callout ([!summary]) at top of page")
-    anchors = re.findall(r"\[\[#([^\]|]+?)\]\]", body)
-    if not anchors:
-        errors.append("Contents callout has no [[#Heading]] links")
-    all_heads = set(re.findall(r"^#{1,6}\s+(.+?)\s*$", body, re.M))
-    for a in anchors:
-        if a.strip() not in all_heads:
-            errors.append(f"TOC anchor does not resolve to a heading: [[#{a}]]")
-    # every required section should be reachable from the TOC
-    for s in need:
-        if s in hset and s not in [a.strip() for a in anchors]:
-            warns.append(f"section not linked from Contents: ## {s}")
-
-    # --- section order ---
-    idx = [(ORDER[ptype].get(h), h) for h in headings if h in ORDER[ptype]]
-    seq = [i for i, _ in idx]
-    if seq != sorted(seq):
-        warns.append("canonical sections are out of standard order")
-
-    # --- footnotes never inside callouts ---
-    for n, line in enumerate(body.splitlines(), 1):
-        if line.lstrip().startswith(">") and re.search(r"\[\^[^\]]+\]", line):
-            errors.append(f"footnote inside a callout at line {n}")
-
-    # --- footnote integrity ---
-    defs = set(re.findall(r"^\[\^([^\]]+)\]:", body, re.M))
-    refs = set(re.findall(r"\[\^([^\]]+)\](?!:)", body))
-    for r in refs - defs:
-        errors.append(f"footnote [^{r}] referenced but never defined")
-    for d in defs - refs:
-        warns.append(f"footnote [^{d}] defined but never referenced")
-
-    # --- PHI scan ---
-    if re.search(r"\b\d{1,2}[- ]year[- ]old\b", body, re.I):
-        errors.append("possible PHI: an age appears in the text")
-    if re.search(r"\bMRN\b", body):
-        warns.append("the string 'MRN' appears — confirm it is generic instruction, not an identifier")
-
-    # --- voice / filler ---
-    FILLER = [r"\bit is important to note\b", r"\bit should be noted\b", r"\bmay consist of\b",
-              r"\bcan be considered\b", r"\bplays a (?:crucial|vital|key) role\b",
-              r"\bin the realm of\b", r"\bdelve\b", r"\bIt'?s worth noting\b",
-              r"\bnot only\b.{0,40}\bbut also\b", r"\bserves as a\b"]
-    for pat in FILLER:
-        for m in re.finditer(pat, body, re.I):
-            ln = body[:m.start()].count("\n") + 1
-            warns.append(f"filler phrase at line {ln}: {m.group(0)!r}")
-
-    # --- Critical Steps must state a failure downside ---
-    cs = re.search(r"^## Critical Steps\s*$(.*?)(?=^## |\Z)", body, re.M | re.S)
-    if cs:
-        bullets = [b for b in cs.group(1).splitlines() if b.strip().startswith("- ")]
-        bad = [b for b in bullets if not re.search(r"\*Failure:|\bFailure:", b)]
-        for b in bad:
-            warns.append(f"Critical Step without a stated failure: {b.strip()[:70]}")
-        if not bullets:
-            warns.append("Critical Steps section has no bullets")
-
-    # --- Attending Deviations semantics ---
-    ad = re.search(r"^## Attending Deviations\s*$(.*?)(?=^## |\Z)", body, re.M | re.S)
-    if ad:
-        rows = [r for r in ad.group(1).splitlines()
-                if r.strip().startswith("|") and not re.match(r"^\|[\s\-:|]+\|$", r.strip())]
-        rows = [r for r in rows if "Deviates at" not in r]
-        for r in rows:
-            cells = [c.strip() for c in r.strip().strip("|").split("|")]
-            if len(cells) >= 3 and cells[0] and not cells[1]:
-                warns.append(f"Attending Deviation row names no step it deviates from: {cells[0]}")
-
-    # --- Steps depth ---
-    st = re.search(r"^## Steps\s*$(.*?)(?=^## |\Z)", body, re.M | re.S)
-    if st:
-        numbered = re.findall(r"^#####\s+\d+\.", st.group(1), re.M)
-        if len(numbered) < 5:
-            warns.append(f"Steps has only {len(numbered)} numbered steps — expected 5+ for a procedural page")
-        for blk in re.split(r"^(?=#####\s+\d+\.)", st.group(1), flags=re.M)[1:]:
-            title = blk.splitlines()[0].lstrip("# ").strip()
-            for marker in ("*Endpoint:*", "*Pitfall:*"):
-                if marker not in blk:
-                    warns.append(f"Step without {marker.strip('*:')}: {title[:60]}")
-
-    return errors, warns
+def check(path, names):
+    errs, warns = [], []
+    t = open(path, encoding='utf-8').read()
+    fm, body = frontmatter(t)
+    title = os.path.basename(path)[:-3]
+    if fm is None:
+        return ['no frontmatter'], []
+    for k in REQ:
+        if k not in fm or fm[k] in ('', 'null'):
+            (errs if k != 'created' else warns).append(f'missing property: {k}')
+    typ = fm.get('type', '')
+    if typ not in ORDER:
+        return errs + [f'unknown type: {typ}'], warns
+    if not title.endswith(f'({SUFFIX[typ]})'):
+        errs.append(f'title must end with ({SUFFIX[typ]})')
+    if '[' in title or ']' in title:
+        errs.append('square brackets in title')
+    if fm.get('region') and fm['region'] not in REGIONS:
+        errs.append(f'bad region: {fm["region"]}')
+    if fm.get('status') not in ('stub', 'draft', 'complete'):
+        errs.append(f'bad status: {fm.get("status")}')
+    heads = re.findall(r'^## (.+?)\s*$', body, re.M)
+    order = ORDER[typ]
+    unknown = [h for h in heads if h not in order]
+    if unknown:
+        errs.append(f'non-template sections: {unknown}')
+    idx = [order.index(h) for h in heads if h in order]
+    if idx != sorted(idx):
+        errs.append('sections out of order')
+    if len(set(heads)) != len(heads):
+        errs.append('duplicate sections')
+    if 'Related' not in heads:
+        warns.append('no Related section')
+    if typ != 'paper' and 'Sources' not in heads and fm.get('status') != 'stub':
+        warns.append('no Sources section')
+    for h in re.findall(r'^#{2,6} (.+)$', body, re.M):
+        if ' — ' in h:
+            warns.append(f'em dash in heading: {h}')
+    refs = set(re.findall(r'\[\^([^\]]+)\](?!:)', body))
+    defs = set(re.findall(r'^\[\^([^\]]+)\]:', body, re.M))
+    for r in sorted(refs - defs):
+        errs.append(f'footnote without definition: {r}')
+    for d in sorted(defs - refs):
+        warns.append(f'unused footnote: {d}')
+    for m in re.finditer(r'^>.*\[\^[^\]]+\]', body, re.M):
+        warns.append('footnote inside callout')
+        break
+    for m in re.finditer(r'\[\[([^\]\|#\n]+?)(?:#[^\]\|\n]*)?(?:\\?\|[^\]\n]*)?\]\]', body):
+        tgt = os.path.basename(m.group(1).strip())
+        if tgt and tgt not in names:
+            warns.append(f'unresolved link: {tgt}')
+    for ln in body.split('\n'):
+        if ln.lstrip().startswith('|') and re.search(r'\[\[[^\]]*[^\\]\|[^\]]*\]\]', ln):
+            errs.append('unescaped | inside a table wikilink')
+            break
+    low = body.lower()
+    for f in FILLER:
+        if re.search(f, low):
+            warns.append(f'filler phrase: {f}')
+    ap = re.search(r'^## Attending Preferences\n(.*?)(?=^## |\Z)', body, re.S | re.M)
+    if ap:
+        for r in RESIDENTS:
+            if re.search(r'### Dr\.? ' + r, ap.group(1)):
+                errs.append(f'resident under Attending Preferences: {r}')
+    paras = [l for l in body.split('\n') if len(l) > 220 and not re.match(r'^\s*([-*+|#>]|\d+\.|\[\^)', l)]
+    if paras:
+        warns.append(f'{len(paras)} paragraph line(s) >220 chars; use bullets')
+    return errs, warns
 
 
 def main():
     args = sys.argv[1:]
-    if not args:
-        print(__doc__)
-        return 0
-    if args[0] == "--all":
-        files = []
-        for p in glob.glob(os.path.join(VAULT, "**", "*.md"), recursive=True):
-            if "/Templates/" in p or "_claude_backup" in p or "/(4) Administrative/" in p:
-                continue
-            txt = open(p, encoding="utf-8", errors="ignore").read()
-            if not re.search(r"^\s*-\s*Clinical\s*$", txt, re.M):
-                continue
-            if re.search(r"^\s*-\s*Clinical/Administrative\s*$", txt, re.M):
-                continue
-            files.append(p)
+    vault = None
+    if '--vault' in args:
+        i = args.index('--vault')
+        vault = args[i + 1]
+        del args[i:i + 2]
+    vault = vault or find_vault(os.getcwd())
+    names = all_names(vault)
+    if '--all' in args:
+        paths = []
+        for dp, dn, fn in os.walk(os.path.join(vault, 'Notes/10 Clinical')):
+            paths += [os.path.join(dp, f) for f in fn if f.endswith('.md')]
+        for dp, dn, fn in os.walk(os.path.join(vault, 'Notes/20 Research/Papers')):
+            paths += [os.path.join(dp, f) for f in fn if f.endswith('.md')]
     else:
-        files = args
-    bad = 0
-    for f in sorted(files):
-        e, w = check(f)
-        if e or w:
-            print(f"\n=== {os.path.relpath(f, VAULT)}")
+        paths = args
+    ne = nw = 0
+    for p in sorted(paths):
+        e, w = check(p, names)
+        ne += len(e)
+        nw += len(w)
+        if e or (w and '--quiet' not in sys.argv):
+            print(os.path.relpath(p, vault))
             for x in e:
-                print(f"  ERROR  {x}")
+                print('  ERROR', x)
             for x in w:
-                print(f"  warn   {x}")
-        if e:
-            bad += 1
-    print(f"\n{len(files)} page(s) checked, {bad} with errors.")
-    return 1 if bad else 0
+                print('  WARN ', x)
+    print(f'{len(paths)} pages · {ne} errors · {nw} warnings')
+    sys.exit(1 if ne else 0)
 
 
-if __name__ == "__main__":
-    sys.exit(main())
+if __name__ == '__main__':
+    main()

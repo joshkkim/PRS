@@ -87,7 +87,7 @@ tags:
 
 #### Differential
 - Syndromic cleft: van der Woude (lip pits), CHARGE, trisomy 13, ectodermal dysplasia; 22q11.2 deletion and Stickler with isolated CP.[^grabb22]
-- Atypical (Tessier) facial clefts: see [[Craniofacial Clefts]].
+- Atypical (Tessier) facial clefts: see [[Craniofacial Clefts (Pathology)|Craniofacial Clefts]].
 - Microform cleft: a notch, white-roll disruption, or philtral groove with an intact lip; the nasal deformity may be present.
 
 ## Classification
@@ -149,6 +149,7 @@ Grabb Table 22.1.[^grabb22]
 - Highest CL/P incidence: Native Americans; lowest: African descent.[^grabb22]
 
 ## Related
+- Pathology: [[Craniofacial Clefts (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Lip Repair (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 - Pre-reorganization version: [[Cleft Lip (Pathology) (Long Form)|Long Form]]
 

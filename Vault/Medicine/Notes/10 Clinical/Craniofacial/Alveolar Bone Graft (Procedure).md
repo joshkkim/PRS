@@ -231,6 +231,8 @@ tags:
 
 [^gs22]: Ganske IM, Rogers-Vizena CR. Cleft Lip and Palate: Principles and Treatment. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 3, Ch. 22. Alveolar cleft repair: primary grafting abandoned, GPP, Boyne–Sands secondary grafting at half canine root formation, anterior or posterior iliac crest, cortical bone for the nasal floor, palatal expansion; maxillary hypoplasia rates.
 [^optech29]: Kirschner RE, Scott MA, Hiersche MA. Secondary Alveolar Bone Grafting of the Cleft Alveolar Defect in Cleft Palate. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Ch. 29. Anatomy, embryology, timing (mixed dentition 6–10 y), indications and contraindications, positioning, flap and nasal-floor technique, iliac harvest 2 cm from the ASIS, postoperative care, Bergland and SWAG scales, transverse resorption, complications.
-[^boyne72]: Boyne PJ, Sands NR. Secondary bone grafting of residual alveolar and palatal clefts. *J Oral Surg.* 1972;30(2):87–92. (Via PubMed.) [PubMed](https://pubmed.ncbi.nlm.nih.gov/4550446/)
 [^boyne76]: Boyne PJ, Sands NR. Combined orthodontic-surgical management of residual palato-alveolar cleft defects. *Am J Orthod.* 1976;70(1):20–37. (Via PubMed.) [DOI](https://doi.org/10.1016/0002-9416(76)90258-x)
 [^bergland]: Bergland O, Semb G, Åbyholm FE. Elimination of the residual alveolar cleft by secondary bone grafting and subsequent orthodontic treatment. *Cleft Palate J.* 1986;23(3):175–205. 450 grafted clefts; optimal age ~9–11 y (before canine eruption); four-category interdental-septum scale; cleft space closed in 90%. (Via PubMed.) [PubMed](https://pubmed.ncbi.nlm.nih.gov/3524905/)
+
+#### Further Reading
+- Boyne PJ, Sands NR. Secondary bone grafting of residual alveolar and palatal clefts. *J Oral Surg.* 1972;30(2):87–92. (Via PubMed.) [PubMed](https://pubmed.ncbi.nlm.nih.gov/4550446/)

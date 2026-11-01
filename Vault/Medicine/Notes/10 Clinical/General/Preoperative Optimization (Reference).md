@@ -120,9 +120,11 @@ tags:
 - Janis 3e, Ch 15: Decreasing Complications In Plastic Surgery
 - Michigan Manual 2e, Ch 59: Preoperative Cardiopulmonary Risk Stratification and Prophylaxis
 
-[^grabb1]: Sasor SE, Chung KC. Fundamental Principles of Plastic Surgery. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 1, Ch. 1 — understand goals, set expectations, comprehensive history, optimize modifiable factors, know when to say no; review questions 1 and 5 (smoking, cotinine timing; nutrition targets).
 [^grabb13]: Long EA, Xun H, Lee BT. Patient Safety in Plastic Surgery. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 1, Ch. 13 — preoperative assessment (cardiac risk, ASA Table 13.1), modifiable factors (smoking, obesity, nutrition, diabetes, frailty, psychiatric), VTE (Caprini Table 13.2, prophylaxis, hormones, travel), pain and antibiotic stewardship, intraoperative safety; review questions 1–3.
-[^grabb53]: Novak M, Rohrich RJ. Facelift and Necklift. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 53 — preoperative medication and supplement review; the four G's (ginger, ginkgo, garlic, ginseng).
 [^janis2]: Janis JE, Harrison B, Barker JC. General Management of Complex Wounds. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 2 — glucose thresholds, HbA1c ≤7.5 recommendation, albumin and prealbumin, VA Surgical Risk Study.
 [^janis12]: Ogunnaike B. Anesthesia. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 12 — malignant hyperthermia triggers, fasting precautions, local anesthetic toxicity (benzodiazepines for seizure).
-[^janis112]: Surek CC, Roostaeian J. Face Lift. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 112 — discontinue NSAIDs and fish oil, garlic, ginkgo, ginger ≥2 weeks before surgery.
+
+#### Further Reading
+- Sasor SE, Chung KC. Fundamental Principles of Plastic Surgery. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 1, Ch. 1 — understand goals, set expectations, comprehensive history, optimize modifiable factors, know when to say no; review questions 1 and 5 (smoking, cotinine timing; nutrition targets).
+- Novak M, Rohrich RJ. Facelift and Necklift. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 53 — preoperative medication and supplement review; the four G's (ginger, ginkgo, garlic, ginseng).
+- Surek CC, Roostaeian J. Face Lift. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 112 — discontinue NSAIDs and fish oil, garlic, ginkgo, ginger ≥2 weeks before surgery.

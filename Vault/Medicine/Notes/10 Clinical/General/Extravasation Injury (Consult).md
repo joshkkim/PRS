@@ -257,7 +257,7 @@ Most extravasations need **no imaging at all**. Image when **underlying structur
 | Nerve injury | Persistent focal numbness, paresthesia, or motor loss out of keeping with the swelling | Serial exam; EMG/NCS if persistent; may reflect direct chemical injury or a missed compartment syndrome |
 | Tendon exposure / joint contracture | Exposed tendon in the wound base; loss of ROM across the involved joint | Vascularized coverage if paratenon is gone; early therapy and splinting to prevent contracture |
 | Calcinosis cutis | Firm, gritty subcutaneous deposits weeks after a **calcium salt** extravasation | Usually resolves spontaneously; excision only if symptomatic |
-| Scarring, pigmentation, contour deformity | Late; depends on depth and on whether the wound was grafted | Scar management: see [[Management of Scars]] |
+| Scarring, pigmentation, contour deformity | Late; depends on depth and on whether the wound was grafted | Scar management: see [[Scar (Pathology)\|Management of Scars]] |
 
 - Infection vs. inflammation: both give erythema, warmth, and tenderness. Favor infection with **erythema spreading past the dated border**, lymphangitic streaking, fever, leukocytosis, purulence, or systemic decline.
 
@@ -268,7 +268,7 @@ Most extravasations need **no imaging at all**. Image when **underlying structur
 - Dot phrases: `PRSCONSULTIVINFILTRATE`
 
 ## Related
-- Pathology: [[Cellulitis (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Compartment Syndrome (Pathology)]]
+- Pathology: [[Cellulitis (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Compartment Syndrome (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Central Line Placement (Procedure)]] · [[Line Removal (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Compartment Syndrome (Consult)]] · [[Extremity Ischemia (Consult)]]
 - Pre-reorganization version: [[Extravasation Injury (Consult) (Long Form)|Long Form]]

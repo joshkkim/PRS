@@ -104,7 +104,7 @@ tags:
 
 ## Related
 - Pathology: [[Scar (Pathology)]]
-- Procedures: [[Central Line Placement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]]
+- Procedures: [[Central Line Placement (Procedure)]] · [[Fasciotomy (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]] · [[Z-Plasty (Procedure)]]
 - Consults: [[Compartment Syndrome (Consult)]]
 
 ## Sources

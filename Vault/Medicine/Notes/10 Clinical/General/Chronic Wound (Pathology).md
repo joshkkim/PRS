@@ -50,7 +50,7 @@ tags:
 - Arterial: atherosclerotic narrowing or occlusion → ischemia and necrosis; also embolism, vasculitis, pyoderma gangrenosum, sickle cell, thalassemia.[^grabb2]
 - Diabetic: proinflammatory cytokines (IL-1, IL-6, TNF-α), **advanced glycation end products**, capillary endothelial damage and hypoxia, free radicals; hyperglycemia upregulates MMPs. Subtypes: **neuropathic, ischemic, neuroischemic**.[^grabb2]
 - Neuropathic: insensate plantar pressure + callus (focal pressure) ± Charcot deformity.[^grabb2]
-- Radiation: endarteritis and fibrosis: see [[Radiation Therapy]].
+- Radiation: endarteritis and fibrosis: see Radiation Therapy.
 
 ## Anatomy
 > [!info] Where the ulcer sits tells you why
@@ -229,7 +229,7 @@ tags:
 - Swabs lie: culture tissue or bone.
 
 ## Related
-- Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Pressure Injury (Pathology)]]
+- Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[Free Flap Take-Back (Procedure)]] · [[Morel-Lavallée Debridement (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pressure Injury Debridement (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Extravasation Injury (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]] · [[Pressure Injury (Consult)]] · [[Wound Dehiscence (Consult)]]
 - References: [[Preoperative Optimization (Reference)]]
@@ -247,4 +247,6 @@ tags:
 [^grabb2]: Giatsidis G. Basic Science of Wound Healing and Management of Chronic Wounds. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 1, Ch. 2 — impaired healing, chronic wound etiologies (venous, arterial, diabetic), infection and biofilm, prevention, diagnosis and staging, nonsurgical care (dressings, adjuncts), debridement, surgical coverage; review questions 1–5.
 [^janis2]: Janis JE, Harrison B, Barker JC. General Management of Complex Wounds. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 2 — wound evaluation, labs (glucose, albumin, prealbumin), imaging, diagnostic tests (ABI, TBI, TcPO2), cultures, biopsy (Marjolin), wound bed preparation, reconstructive ladder.
 [^janis68]: Stranix JT, Reddy G. Foot Ulcers. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 68 — probe-to-bone test (Lavery et al., *Diabetes Care* 2007;30(2):270–274, as printed in the chapter's reference list).
-[^schultz]: Schultz GS, Sibbald RG, Falanga V, et al. Wound bed preparation: a systematic approach to wound management. *Wound Repair Regen.* 2003;11(Suppl 1):S1–S28. PMID 12654015. [DOI](https://doi.org/10.1046/j.1524-475X.11.s2.1.x)
+
+#### Further Reading
+- Schultz GS, Sibbald RG, Falanga V, et al. Wound bed preparation: a systematic approach to wound management. *Wound Repair Regen.* 2003;11(Suppl 1):S1–S28. PMID 12654015. [DOI](https://doi.org/10.1046/j.1524-475X.11.s2.1.x)

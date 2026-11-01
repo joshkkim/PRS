@@ -253,10 +253,12 @@ tags:
 - Operative Techniques 3e, Ch P6-45: Flap Coverage of Fingertip Injuries
 - Flaps & Reconstructive Surgery 2e, Ch 45: Pedicled Flaps of the Hand
 
-[^gatewood]: Gatewood M. A plastic repair of finger defects without hospitalization. *JAMA.* 1926;87(18):1479. Original description of the palmar (thenar) flap.
-[^flatt]: Flatt AE. The thenar flap. *J Bone Joint Surg Br.* 1957;39-B(1):80–85. Technique description and role among fingertip reconstructions. [DOI](https://doi.org/10.1302/0301-620X.39B1.80)
 [^melone]: Melone CP Jr, Beasley RW, Carstens JH. The thenar flap—an analysis of its use in 150 cases. *J Hand Surg Am.* 1982;7(3):291–297. Large series arguing reliability with proper design/selection. [DOI](https://doi.org/10.1016/S0363-5023(82)80181-9)
 [^rinker]: Rinker B. Fingertip reconstruction with the laterally based thenar flap: indications and long-term functional results. *Hand (N Y).* 2006;1(1):2–8. 19 patients (ages 3–48); MCP/PIP motion not significantly reduced, good sensory recovery, no hypertrophic/tender donor scars or contractures — challenges the "children only" dogma. (Via PubMed.) [DOI](https://doi.org/10.1007/s11552-006-0001-4)
 [^optech45]: Elzinga K, Chung KC. Flap Coverage of Fingertip Injuries. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 45 — defect assessment, nonoperative care, FTSG, composite graft, V-Y, cross-finger and thenar flap indications and technique (MCP/DIP-based positioning, ulnar thenar design, 1.5× sizing, subcutaneous elevation, donor closure, inset, splinting, 2-week division), pearls, postoperative care, outcomes, complications.
 [^grabb81]: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 81 — Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries: thenar flap for distal palmar and whole-pad defects, index and long fingers, division at 2–3 weeks, PIP contracture risk in older patients.
 [^green49]: *Green's Operative Hand Surgery*, 8th ed., Ch. 49 — Digital Amputations: thenar flap history (Gatewood, Flatt, Smith & Albin "H"-flap), indications, Melone's three principles, authors' preferences.
+
+#### Further Reading
+- Gatewood M. A plastic repair of finger defects without hospitalization. *JAMA.* 1926;87(18):1479. Original description of the palmar (thenar) flap.
+- Flatt AE. The thenar flap. *J Bone Joint Surg Br.* 1957;39-B(1):80–85. Technique description and role among fingertip reconstructions. [DOI](https://doi.org/10.1302/0301-620X.39B1.80)

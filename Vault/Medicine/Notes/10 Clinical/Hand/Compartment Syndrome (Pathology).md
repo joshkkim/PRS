@@ -274,7 +274,7 @@ tags:
 
 ## Related
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[Metacarpal Fracture (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]]
-- Procedures: [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Revision Amputation (Procedure)]]
+- Procedures: [[Fasciotomy (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Compartment Syndrome (Consult)]] · [[Extravasation Injury (Consult)]] · [[Extremity Ischemia (Consult)]] · [[Lower Extremity Coverage (Consult)]]
 - Pre-reorganization version: [[Compartment Syndrome (Pathology) (Long Form)|Long Form]]
 

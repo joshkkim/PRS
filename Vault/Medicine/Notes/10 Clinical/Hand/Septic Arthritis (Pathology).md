@@ -235,7 +235,7 @@ tags:
 [verify with attending] empiric regimen and duration; open vs arthroscopic wrist washout; drain vs wick; timing of the second look.
 
 ## Related
-- Pathology: [[Cellulitis (Pathology)]]
+- Pathology: [[Cellulitis (Pathology)]] · [[Osteomyelitis (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Hand Infection (Consult)]]
 - Pre-reorganization version: [[Septic Arthritis (Pathology) (Long Form)|Long Form]]

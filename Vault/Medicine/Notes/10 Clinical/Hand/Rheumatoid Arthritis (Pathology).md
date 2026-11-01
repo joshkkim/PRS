@@ -57,7 +57,7 @@ tags:
 > [!info] The distal radioulnar joint (DRUJ) and Caput ulnae
 > - DRUJ synovitis stretches the **triangular fibrocartilage complex** and dorsal capsule → the **distal ulna rides dorsal** and the carpus **supinates and translates volar/ulnar**.
 > - The **extensor carpi ulnaris (ECU)** subluxates **volar**, converting from a wrist extensor into a flexor/ulnar deviator, worsening the deformity.
-> - The dorsally prominent ulnar head is a **sawtooth over which the extensor tendons rupture** (see [[Vaughan-Jackson Syndrome]]).
+> - The dorsally prominent ulnar head is a **sawtooth over which the extensor tendons rupture** (see [[Rheumatoid Arthritis (Pathology)|Vaughan-Jackson Syndrome]]).
 
 > [!info] Extensor mechanism at the MCP
 > - The **sagittal bands** center the extensor tendon over the MCP; the **radial sagittal band** attenuates first, letting the tendon fall into the **ulnar valley** between metacarpal heads → loss of MCP extension and ulnar drift.
@@ -105,8 +105,8 @@ tags:
 ## Classification
 ##### Fingers
 - MCP joint: **volar subluxation** + **ulnar drift**; the hallmark.
-- Swan-neck: **PIP hyperextension with DIP flexion** (see [[Swan-Neck Deformity]]).
-- Boutonnière: **PIP flexion with DIP hyperextension** from central slip attenuation (see [[Boutonnière Deformity]]).
+- Swan-neck: **PIP hyperextension with DIP flexion** (see [[Swan-Neck Deformity (Pathology)|Swan-Neck Deformity]]).
+- Boutonnière: **PIP flexion with DIP hyperextension** from central slip attenuation (see [[Boutonnière Deformity (Pathology)|Boutonnière Deformity]]).
 
 ##### Swan neck: Nalebuff Types (fingers)
 | Type | Finding | Treatment direction |
@@ -257,7 +257,7 @@ tags:
 - Methotrexate continues; anti-TNF held.[^grabb105][^janis98]
 
 ## Related
-- Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
+- Pathology: [[Boutonnière Deformity (Pathology)]] · [[Carpal Tunnel Syndrome (Pathology)]] · [[Swan-Neck Deformity (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]]
 - Pre-reorganization version: [[Rheumatoid Arthritis (Pathology) (Long Form)|Long Form]]
 
@@ -272,5 +272,7 @@ tags:
 [^grabb105]: Hooper RC, Chung KC. Rheumatoid Arthritis and Inflammatory Arthropathies. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 105 — diagnosis, perioperative medication management (Table 105.1, after Goodman 2015), indications and timing (Souter), DRUJ, radiocarpal and pancarpal arthritis, extensor and flexor tendon rupture (Table 105.2), trigger finger, MCP and PIP arthritis, ulnar drift, swan neck (Nalebuff types I–IV) and boutonnière, rheumatoid thumb, carpal tunnel; review questions 1–5.
 [^janis98]: Sammer DM. Rheumatoid Arthritis. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 98 — demographics, genetics, pathophysiology, diagnostic criteria, labs (RF, anti-CCP), radiographs, joint involvement, thumb types, tendon problems, systemic disease, medical and perioperative management, preoperative preparation, surgical principles and procedures.
 [^nalebuff]: Nalebuff EA. Diagnosis, classification and management of rheumatoid thumb deformities. *Bull Hosp Joint Dis.* 1968;29(2):119–137. Original description of the rheumatoid thumb types (I–VI) still used to plan reconstruction; Type I (boutonnière) is most common.
-[^vj]: Vaughan-Jackson OJ. Rupture of extensor tendons by attrition at the inferior radio-ulnar joint. *J Bone Joint Surg Br.* 1948;30B(3):528–530. [DOI](https://doi.org/10.1302/0301-620X.30B3.528). Original account of sequential attritional extensor rupture over the distal ulna.
 [^mannerfelt]: Mannerfelt L, Norman O. Attrition ruptures of flexor tendons in rheumatoid arthritis caused by bony spurs in the carpal tunnel. *J Bone Joint Surg Br.* 1969;51(2):270–277. FPL rupture from a volar carpal osteophyte ("Mannerfelt lesion"). [Unverified: volume and pages not confirmed online this run]
+
+#### Further Reading
+- Vaughan-Jackson OJ. Rupture of extensor tendons by attrition at the inferior radio-ulnar joint. *J Bone Joint Surg Br.* 1948;30B(3):528–530. [DOI](https://doi.org/10.1302/0301-620X.30B3.528). Original account of sequential attritional extensor rupture over the distal ulna.

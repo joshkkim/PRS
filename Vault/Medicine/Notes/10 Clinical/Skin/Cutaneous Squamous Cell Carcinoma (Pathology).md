@@ -393,7 +393,7 @@ Surgery is the standard. Destructive therapies are reserved for **low-risk** les
 - Surveillance: q3–12 mo × 2 y → q6–12 mo × 3 y → annually for life.
 
 ## Related
-- Pathology: [[Chronic Wound (Pathology)]]
+- Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Melanoma (Pathology)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Congenital Nevus Excision (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Pre-reorganization version: [[Cutaneous Squamous Cell Carcinoma (Pathology) (Long Form)|Long Form]]
 

@@ -223,7 +223,6 @@ There are **no absolute contraindications** in a true emergency (site can be cha
 - Grabb 9e, Ch 13: Patient Safety in Plastic Surgery
 - Neligan 5e, Ch V1-9: Patient safety in plastic surgery
 
-[^seldinger]: Seldinger SI. *Acta Radiol.* 1953;39(5):368–376. [DOI](https://doi.org/10.3109/00016925309136722)
 [^merrer]: Merrer J, et al. *JAMA.* 2001;286(6):700–707. [DOI](https://doi.org/10.1001/jama.286.6.700)
 [^mcgee]: McGee DC, Gould MK. *N Engl J Med.* 2003;348(12):1123–1133. [DOI](https://doi.org/10.1056/NEJMra011883)
 [^karakitsos]: Karakitsos D, et al. *Crit Care.* 2006;10(6):R162. [DOI](https://doi.org/10.1186/cc5101)
@@ -231,3 +230,6 @@ There are **no absolute contraindications** in a true emergency (site can be cha
 [^parienti]: Parienti JJ, et al. *N Engl J Med.* 2015;373(13):1220–1229. [DOI](https://doi.org/10.1056/NEJMoa1500964)
 [^gs18]: Ruebhausen M, Neumeister MW. Thermal, Chemical, and Electrical Injuries. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 18. Central and arterial lines through nonburned skin; weekly line change and site change every 2–3 weeks by consensus; femoral second choice unless the only nonburned site.
 [^gs19]: Shanmugakrishnan RR, Sabapathy SR. Principles of Burn Reconstruction. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 19. CLABSI reduced by aseptic insertion through unburnt skin; central lines changed if sepsis is in doubt.
+
+#### Further Reading
+- Seldinger SI. *Acta Radiol.* 1953;39(5):368–376. [DOI](https://doi.org/10.3109/00016925309136722)

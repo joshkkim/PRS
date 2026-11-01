@@ -31,6 +31,9 @@ tags: []
 ## Decision
 %% Bedside vs OR vs clinic, with the thresholds %%
 
+#### Staffing Checklist
+%% What to have ready before calling the attending %%
+
 ## Procedure
 
 ## Supplies

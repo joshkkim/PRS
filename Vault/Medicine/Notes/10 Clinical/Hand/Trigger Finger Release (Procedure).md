@@ -208,9 +208,11 @@ tags:
 - Green's 8e, Ch 56: Tendinopathy
 - Operative Techniques 3e, Ch P6-43: Trigger Finger Release
 
-[^1]: Orthobullets — Trigger Finger. https://www.orthobullets.com/hand/6027/trigger-finger
 [^2]: Orthobullets — Flexor Pulley System. https://www.orthobullets.com/hand/6004/flexor-pulley-system
 [^grabb91]: Tan RES, Chong AKS. Tendinopathies of the Upper Extremity. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 91 — trigger digits: Table 91.1 grading, A1 landmarks (Fiorini), incisions, open release technique and on-table testing, A2 partial release, thumb radial digital nerve depth, success rate, complications, recovery predictors, rheumatoid caution; review question 1.
 [^optech43]: Perretta D, Machol JA IV, Chen N. Trigger Finger Release. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 43 — anatomy, percutaneous and open release, incisions, positioning, A0 band, FDS slip excision, pearls and pitfalls, postoperative care, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^optechanes]: Lien JR, Chung KC. Anesthesia and Emergency Procedures. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 1 — WALANT trigger finger release example (buffered 1% lidocaine with 1:100,000 epinephrine, 10 mL, 27-gauge technique, wait ≥25 minutes).
 [^optechra]: Ambani SW, Chung KC. Rheumatoid Arthritis of the Hand and Wrist. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 24 — trigger finger in rheumatoid arthritis: flexor synovectomy through sheath windows; do not completely release A1.
+
+#### Further Reading
+- Orthobullets — Trigger Finger. https://www.orthobullets.com/hand/6027/trigger-finger

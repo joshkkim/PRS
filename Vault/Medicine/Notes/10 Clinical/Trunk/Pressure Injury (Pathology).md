@@ -276,7 +276,7 @@ tags:
 - [verify with attending] the service's no-sitting interval and sitting protocol; bed type; drain criteria; antibiotic duration for osteomyelitis; who qualifies for a flap at this institution.
 
 ## Related
-- Pathology: [[Chronic Wound (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]]
+- Pathology: [[Chronic Wound (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Osteomyelitis (Pathology)]]
 - Procedures: [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pressure Injury Debridement (Procedure)]]
 - Consults: [[Pressure Injury (Consult)]]
 - Pre-reorganization version: [[Pressure Injury (Pathology) (Long Form)|Long Form]]

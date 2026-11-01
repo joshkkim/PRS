@@ -175,6 +175,7 @@ tags:
 - Epibulbar dermoid is a different entity; an ocular finding of **Goldenhar syndrome / craniofacial microsomia**, not a craniofacial inclusion dermoid. Do not confuse the two on the exam.[^ise]
 
 ## Related
+- Pathology: [[Craniofacial Clefts (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Cyst Excision (Procedure)]] · [[Dermoid Cyst Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
 - Pre-reorganization version: [[Dermoid Cyst (Pathology) (Long Form)|Long Form]]
 

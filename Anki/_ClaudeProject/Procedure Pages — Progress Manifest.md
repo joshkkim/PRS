@@ -567,3 +567,10 @@ Paraspinous Flap · Pectoralis Flap · Hernia Repair · Vertical Rectus Abdomini
 - Every created or modified page lands in `Notes/(0) Sort/` for review before filing.
 - Update this manifest **before** starting the next page.
 - Reference exemplars: Cleft Rhinoplasty · Gastrocnemius Muscle Flap · Soleus Muscle Flap · Alveolar Bone Graft · Breast Reduction.
+
+
+---
+
+## Session 2026-11-01: Vault reorganization
+
+Vault restructured (region folders, `Title (Type)` names, new templates and page standard, 14 new consult guides, 18 stubs). Rules moved to `Vault/Medicine/Notes/90 System/Instructions/`. See `CHANGELOG.md` at the repo root.

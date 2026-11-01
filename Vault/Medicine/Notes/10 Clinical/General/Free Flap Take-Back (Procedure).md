@@ -360,7 +360,7 @@ tags:
 
 ## Related
 - Pathology: [[Chronic Wound (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]]
-- Procedures: [[DIEP Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]]
+- Procedures: [[ALT Free Flap (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
 - Pre-reorganization version: [[Free Flap Take-Back (Procedure) (Long Form)|Long Form]]
 
@@ -375,6 +375,8 @@ tags:
 - Michigan Manual 2e, Ch 6: Microsurgery, Endoscopic Surgery, and Robotic Surgery
 
 [^grabb5]: Azoury SC, Levin LS. Principles of Microsurgery. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 1, Ch. 5. Source for the pale-versus-congested discrimination, take-back sequence, single-vessel clamp to prevent distal thrombus migration, heparinized flush (5000 IU in 200 mL NS), 3-F Fogarty technique and ≤0.2 mL inflation, rt-PA 2.5 mg with 15-minute repeat and proximal outflow clamping, Acland test method, adventitial trimming of 1–2 mm (less in radiated vessels), clamp release order, vein graft principles (autogenous only, calibre matching, harvest long, mark valves), implantable Cook–Swartz Doppler placement, monitoring adjuncts, anticoagulation and dextran, restrictive transfusion threshold, leech indications and *Aeromonas* prophylaxis, flap failure management, ischemia tolerance by tissue type, and the PACU DIEP congestion question.
-[^godina]: Godina M. Early microsurgical reconstruction of complex trauma of the extremities. *Plast Reconstr Surg.* 1986;78(3):285-292. Established early radical debridement and coverage as determinants of outcome — the foundational demonstration that timing is a treatment variable in microsurgery. [DOI](https://doi.org/10.1097/00006534-198609000-00001)
 [^bui]: Bui DT, Cordeiro PG, Hu QY, Disa JJ, Pusic A, Mehrara BJ. Free flap reexploration: indications, treatment, and outcomes in 1193 free flaps. *Plast Reconstr Surg.* 2007;119(7):2092-2100. PMID 17519706. Source of the 6% reexploration rate, 98.8% survival, thrombosis 53% / hematoma 30% causes, venous 74% vs arterial 26% with salvage 71% vs 40%, the 4 h vs 9 h detection-to-OR difference, and the finding that vein grafting and thrombolysis did not alter salvage rates. [DOI](https://doi.org/10.1097/01.prs.0000260598.24376.e1)
 [^chen]: Chen KT, Mardini S, Chuang DC, Lin CH, Cheng MH, Lin YT, Huang WC, Tsao CK, Wei FC. Timing of presentation of the first signs of vascular compromise dictates the salvage outcome of free flap transfers. *Plast Reconstr Surg.* 2007;120(1):187-195. PMID 17572562. Source of the 82.3% within 24 h / 95.6% within 72 h distribution, the 63.7% complete / 20.4% partial / 15.9% failed salvage breakdown, and the 40.9% vs 69.2% salvage difference for flaps abnormal on ICU arrival. [DOI](https://doi.org/10.1097/01.prs.0000264077.07779.50)
+
+#### Further Reading
+- Godina M. Early microsurgical reconstruction of complex trauma of the extremities. *Plast Reconstr Surg.* 1986;78(3):285-292. Established early radical debridement and coverage as determinants of outcome — the foundational demonstration that timing is a treatment variable in microsurgery. [DOI](https://doi.org/10.1097/00006534-198609000-00001)
