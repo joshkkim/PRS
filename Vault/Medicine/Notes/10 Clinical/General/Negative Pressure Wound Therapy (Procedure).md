@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - wound
+long: "[[Negative Pressure Wound Therapy (Procedure, Long Form)]]"
 ---
 ## Indications
 - Wound-bed preparation of chronic, traumatic, dehisced, or infected wounds before delayed closure or grafting.
@@ -221,6 +222,7 @@ tags:
 > Service technique from resident phrases; `CKWVCHANGE` (bedside exchange: suction paused, black sponge cut to size, adhesive sheets, nickel-sized hole for the lily pad, −125 mmHg), `GOOGEPROCRECTUSFEMORISFLAP` (Mastisol at the wound edges, Adaptic under the sponge, combined wound and incisional VAC at −125 mmHg), and `CFOPGASTROCFLAP` (−100 mmHg continuous over a graft for 4–5 days); is distilled into Steps 6, 10, and 11 rather than attributed here.
 
 ## Related
+- Long form: [[Negative Pressure Wound Therapy (Procedure, Long Form)]]
 - Pathology: [[Chronic Wound (Pathology)]] · [[Hidradenitis Suppurativa (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[DermaClose Placement (Procedure)]] · [[Fasciotomy (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[Line Removal (Procedure)]] · [[Morel-Lavallée Debridement (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Paraspinous Flap (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Pressure Injury Debridement (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Burns (Consult)]] · [[Compartment Syndrome (Consult)]] · [[Lower Extremity Coverage (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]] · [[Pressure Injury (Consult)]] · [[Wound Dehiscence (Consult)]]

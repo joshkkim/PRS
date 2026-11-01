@@ -30,6 +30,7 @@ source:
 attendings: []
 tags:
 - microsurgery
+long: "[[Free Flap Take-Back (Procedure, Long Form)]]"
 ---
 ## Indications
 **Absolute: go now**
@@ -364,6 +365,7 @@ tags:
 | Prolonged ICU stay, pneumonia, delirium, VTE | The downstream cost of a long second anesthetic in a comorbid population | Early mobilization once flap-safe, chemoprophylaxis plus SCDs, delirium protocol |
 
 ## Related
+- Long form: [[Free Flap Take-Back (Procedure, Long Form)]]
 - Pathology: [[Chronic Wound (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]]
 - Procedures: [[ALT Free Flap (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Gracilis Flap (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]]
 - Consults: [[Flap Compromise (Consult)]] · [[Lower Extremity Coverage (Consult)]]
