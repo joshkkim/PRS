@@ -40,6 +40,7 @@ attendings:
 - McIntyre
 tags:
 - aesthetic/fat
+long: "[[Fat Grafting (Procedure, Long Form)]]"
 ---
 ## Indications
 - Soft-tissue volume restoration/contouring: facial rejuvenation, congenital/acquired deficits (e.g., Parry-Romberg), scar / radiated / chronic-wound tissue, buttock augmentation, and: the focus below: the breast.
@@ -327,6 +328,7 @@ tags:
 > `FATGRAFT` (breast fat grafting with C-V nipple reconstruction) is attending-authored but **unsigned** [verify: authorship: the "present and scrubbed for the operation" attestation and C-V nipple technique match Dr. McIntyre's labeled phrases]; its technique is in [[#Steps]]. `PBDCFATGRAFTING` is a service discharge template, in [[#Postop]].
 
 ## Related
+- Long form: [[Fat Grafting (Procedure, Long Form)]]
 - Pathology: [[Keloid (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Blepharoplasty (Procedure)]] · [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Facelift (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Filler Injection (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Liposuction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Pre-reorganization version: [[Fat Grafting (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
