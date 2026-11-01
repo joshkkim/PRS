@@ -7,7 +7,7 @@
       "key": "A"
     }
   ],
-  "templater-obsidian:create-Notes/(3) Repository/Templates/Research.md": [
+  "templater-obsidian:create-Notes/90 System/Templates/Research.md": [
     {
       "modifiers": [
         "Mod"
@@ -50,7 +50,7 @@
     }
   ],
   "editor:delete-paragraph": [],
-  "templater-obsidian:create-Notes/(3) Repository/Templates/rScratch.md": [
+  "templater-obsidian:create-Notes/90 System/Templates/rScratch.md": [
     {
       "modifiers": [
         "Shift"

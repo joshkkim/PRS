@@ -1,0 +1,49 @@
+filters:
+  and:
+    - type == "paper"
+views:
+  - type: table
+    name: By Year
+    order:
+      - file.name
+      - authors
+      - year
+      - journal
+      - topic
+      - status
+      - created
+    sort:
+      - property: year
+        direction: DESC
+  - type: table
+    name: By Topic
+    groupBy:
+      property: topic
+      direction: ASC
+    order:
+      - file.name
+      - authors
+      - year
+      - journal
+      - topic
+      - status
+      - created
+    sort:
+      - property: year
+        direction: DESC
+  - type: table
+    name: By Region
+    groupBy:
+      property: region
+      direction: ASC
+    order:
+      - file.name
+      - authors
+      - year
+      - journal
+      - topic
+      - status
+      - created
+    sort:
+      - property: year
+        direction: DESC

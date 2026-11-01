@@ -1,0 +1,16 @@
+filters:
+  and:
+    - file.inFolder("Notes/10 Clinical")
+    - "!attendings.isEmpty()"
+views:
+  - type: table
+    name: Pages With Attending Preferences
+    order:
+      - file.name
+      - attendings
+      - type
+      - region
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC

@@ -1,0 +1,55 @@
+filters:
+  or:
+    - file.inFolder("Notes/00 Inbox")
+    - and:
+        - file.inFolder("Notes/10 Clinical")
+        - status != "complete"
+views:
+  - type: table
+    name: Inbox
+    filters:
+      and:
+        - file.inFolder("Notes/00 Inbox")
+    order:
+      - file.name
+      - type
+      - region
+      - status
+      - updated
+    sort:
+      - property: updated
+        direction: DESC
+  - type: table
+    name: Stubs
+    filters:
+      and:
+        - status == "stub"
+    groupBy:
+      property: region
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - region
+      - status
+      - updated
+    sort:
+      - property: updated
+        direction: DESC
+  - type: table
+    name: Drafts
+    filters:
+      and:
+        - status == "draft"
+    groupBy:
+      property: region
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - region
+      - status
+      - updated
+    sort:
+      - property: updated
+        direction: DESC

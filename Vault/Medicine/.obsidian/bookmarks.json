@@ -2,15 +2,38 @@
   "items": [
     {
       "type": "file",
-      "ctime": 1743634072565,
-      "path": "Notes/(1) Research/!Analytics.md",
-      "title": "Analytics"
+      "path": "Notes/80 Dashboards/Pathology.base",
+      "title": "Pathology"
     },
     {
       "type": "file",
-      "ctime": 1743634079590,
-      "path": "Notes/(1) Research/!Database.md",
-      "title": "Database"
+      "path": "Notes/80 Dashboards/Procedures.base",
+      "title": "Procedures"
+    },
+    {
+      "type": "file",
+      "path": "Notes/80 Dashboards/Consults.base",
+      "title": "Consults"
+    },
+    {
+      "type": "file",
+      "path": "Notes/80 Dashboards/Papers.base",
+      "title": "Papers"
+    },
+    {
+      "type": "file",
+      "path": "Notes/80 Dashboards/Worklist.base",
+      "title": "Worklist"
+    },
+    {
+      "type": "file",
+      "path": "Notes/80 Dashboards/Attendings.base",
+      "title": "Attendings"
+    },
+    {
+      "type": "folder",
+      "path": "Notes/00 Inbox",
+      "title": "Inbox"
     }
   ]
 }

@@ -1,0 +1,78 @@
+filters:
+  and:
+    - file.inFolder("Notes/10 Clinical")
+    - type == "procedure"
+properties:
+  file.name:
+    displayName: Page
+  region:
+    displayName: Region
+  status:
+    displayName: Status
+  attendings:
+    displayName: Attendings
+  created:
+    displayName: Created
+  updated:
+    displayName: Updated
+views:
+  - type: table
+    name: By Region
+    groupBy:
+      property: region
+      direction: ASC
+    order:
+      - file.name
+      - region
+      - status
+      - attendings
+      - created
+      - updated
+    sort:
+      - property: updated
+        direction: DESC
+  - type: table
+    name: Recently Updated
+    order:
+      - file.name
+      - region
+      - status
+      - attendings
+      - created
+      - updated
+    sort:
+      - property: updated
+        direction: DESC
+  - type: table
+    name: By Status
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - file.name
+      - region
+      - status
+      - attendings
+      - created
+      - updated
+    sort:
+      - property: updated
+        direction: DESC
+  - type: table
+    name: Bedside Procedures
+    filters:
+      and:
+        - setting == "bedside"
+    groupBy:
+      property: region
+      direction: ASC
+    order:
+      - file.name
+      - region
+      - status
+      - attendings
+      - created
+      - updated
+    sort:
+      - property: updated
+        direction: DESC

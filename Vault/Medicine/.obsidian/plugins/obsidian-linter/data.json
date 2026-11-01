@@ -1,0 +1,19 @@
+{
+  "ruleConfigs": {
+    "yaml-timestamp": {
+      "enabled": true,
+      "date-created": true,
+      "date-created-key": "created",
+      "force-retention-of-create-value": true,
+      "date-modified": true,
+      "date-modified-key": "updated",
+      "format": "YYYY-MM-DD",
+      "convert-to-utc": false,
+      "update-on-file-contents-updated": "after 5 seconds"
+    }
+  },
+  "lintOnSave": true,
+  "lintOnFileChange": true,
+  "displayChanged": false,
+  "foldersToIgnore": ["Notes/_Archive", "Notes/90 System/Templates", "Notes/20 Research/Projects"]
+}

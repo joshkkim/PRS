@@ -1,0 +1,3808 @@
+{
+ "moves": [
+  [
+   "Notes/Notes.md",
+   "Notes/_Archive/Folder Notes/Notes.md"
+  ],
+  [
+   "Notes/(1) Research/(1) Research.md",
+   "Notes/_Archive/Folder Notes/(1) Research » (1) Research.md"
+  ],
+  [
+   "Notes/(1) Research/!Database.base",
+   "Notes/80 Dashboards/Research Products.base"
+  ],
+  [
+   "Notes/(1) Research/space/context.mdb",
+   "Notes/_Archive/Make.md Spaces/(1) Research/space/context.mdb"
+  ],
+  [
+   "Notes/(4) Administrative/Clinical Administrative Workflow.md",
+   "Notes/30 Admin/Clinical Administrative Workflow.md"
+  ],
+  [
+   "Notes/(4) Administrative/Intraoperative Consult.md",
+   "Notes/30 Admin/Intraoperative Consult.md"
+  ],
+  [
+   "Notes/(2) Repository/(2) Repository.md",
+   "Notes/_Archive/Folder Notes/(2) Repository » (2) Repository.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Notes.md",
+   "Notes/_Archive/Folder Notes/(2) Repository » Notes » Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Templates/cCases.md",
+   "Notes/90 System/Templates/cCases.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Templates/Templates.md",
+   "Notes/90 System/Templates/Templates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Templates/eNotes.md",
+   "Notes/90 System/Templates/eNotes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Templates/cPatient.md",
+   "Notes/90 System/Templates/cPatient.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Templates/cProcedure.md",
+   "Notes/90 System/Templates/cProcedure.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Templates/cPathology.md",
+   "Notes/90 System/Templates/cPathology.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Templates/rProduct.md",
+   "Notes/90 System/Templates/rProduct.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Templates/rParent.md",
+   "Notes/90 System/Templates/rParent.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Templates/cAdministrative.md",
+   "Notes/90 System/Templates/cAdministrative.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Templates/rScratch.md",
+   "Notes/90 System/Templates/rScratch.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Templates/cConsult.md",
+   "Notes/90 System/Templates/cConsult.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Templates/space/def.json",
+   "Notes/_Archive/Make.md Spaces/(2) Repository/Notes/Templates/space/def.json"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Adams/Foot Trends.md",
+   "Notes/20 Research/Projects/Adams/Foot Trends.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Adams/Ankle Trends.md",
+   "Notes/20 Research/Projects/Adams/Ankle Trends.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Adams/Foot Trends A1.md",
+   "Notes/20 Research/Projects/Adams/Foot Trends A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Adams/Ankle Google Trends.md",
+   "Notes/20 Research/Projects/Adams/Ankle Google Trends.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Adams/Foot Trends M1.md",
+   "Notes/20 Research/Projects/Adams/Foot Trends M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Adams/Ankle Trends A1.md",
+   "Notes/20 Research/Projects/Adams/Ankle Trends A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Adams/Ankle Trends M1.md",
+   "Notes/20 Research/Projects/Adams/Ankle Trends M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Descriptive.Code.2.1.md",
+   "Notes/20 Research/Projects/Djalilian/Descriptive.Code.2.1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Oral Presentation Meeting.md",
+   "Notes/20 Research/Projects/Djalilian/Oral Presentation Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/updates 15.md",
+   "Notes/20 Research/Projects/Djalilian/updates 15.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/PRS Researchers and Mentors.md",
+   "Notes/20 Research/Projects/Djalilian/PRS Researchers and Mentors.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/IT Meeting 3.md",
+   "Notes/20 Research/Projects/Djalilian/IT Meeting 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/(R2) Analysis Notes — 2023 July 8.md",
+   "Notes/20 Research/Projects/Djalilian/(R2) Analysis Notes — 2023 July 8.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Manuscript Notes.md",
+   "Notes/20 Research/Projects/Djalilian/Manuscript Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/update meeting - post triol.md",
+   "Notes/20 Research/Projects/Djalilian/update meeting - post triol.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Pandemic Trends Analysis.md",
+   "Notes/20 Research/Projects/Djalilian/Pandemic Trends Analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Sudden Hearing Loss.md",
+   "Notes/20 Research/Projects/Djalilian/Sudden Hearing Loss.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Tympanoplasty.md",
+   "Notes/20 Research/Projects/Djalilian/Tympanoplasty.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Endnote To Excel.md",
+   "Notes/20 Research/Projects/Djalilian/Endnote To Excel.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Project Updates.md",
+   "Notes/20 Research/Projects/Djalilian/Project Updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Update, Plans.md",
+   "Notes/20 Research/Projects/Djalilian/Update, Plans.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/improvements, final manuscript edits.md",
+   "Notes/20 Research/Projects/Djalilian/improvements, final manuscript edits.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Seasonal Trends Analysis — More Robust.md",
+   "Notes/20 Research/Projects/Djalilian/Seasonal Trends Analysis — More Robust.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Planning 8.md",
+   "Notes/20 Research/Projects/Djalilian/Planning 8.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/update oct 12.md",
+   "Notes/20 Research/Projects/Djalilian/update oct 12.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Petitt, Zoey (1).md",
+   "Notes/20 Research/Projects/Djalilian/Petitt, Zoey (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/revision notes.md",
+   "Notes/20 Research/Projects/Djalilian/revision notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Refined Analysis.md",
+   "Notes/20 Research/Projects/Djalilian/Refined Analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Hearing Loss Laterality M1.md",
+   "Notes/20 Research/Projects/Djalilian/Hearing Loss Laterality M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/new updates.md",
+   "Notes/20 Research/Projects/Djalilian/new updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Otologic Trends A2.md",
+   "Notes/20 Research/Projects/Djalilian/Otologic Trends A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Tua-Caraccia, Rafael (2).md",
+   "Notes/20 Research/Projects/Djalilian/Tua-Caraccia, Rafael (2).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Ideas.md",
+   "Notes/20 Research/Projects/Djalilian/Ideas.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Cherches, Alex (1).md",
+   "Notes/20 Research/Projects/Djalilian/Cherches, Alex (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/SSHNL Laterality Final Analysis.md",
+   "Notes/20 Research/Projects/Djalilian/SSHNL Laterality Final Analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Analysis.1.md",
+   "Notes/20 Research/Projects/Djalilian/Analysis.1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Career Fair, 2022 DukeMed Notes.md",
+   "Notes/20 Research/Projects/Djalilian/Career Fair, 2022 DukeMed Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/updates 9.md",
+   "Notes/20 Research/Projects/Djalilian/updates 9.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Planning.md",
+   "Notes/20 Research/Projects/Djalilian/Planning.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Emptying Trash Command.md",
+   "Notes/20 Research/Projects/Djalilian/Emptying Trash Command.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/(R1.3 Notes).md",
+   "Notes/20 Research/Projects/Djalilian/(R1.3 Notes).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/CBT Tinnitus B1.md",
+   "Notes/20 Research/Projects/Djalilian/CBT Tinnitus B1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/seasonality discussion.md",
+   "Notes/20 Research/Projects/Djalilian/seasonality discussion.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Starting Off First Year- Anthony Nguyen, UCLA Meeting.md",
+   "Notes/20 Research/Projects/Djalilian/Starting Off First Year- Anthony Nguyen, UCLA Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Canick, Julia (1).md",
+   "Notes/20 Research/Projects/Djalilian/Canick, Julia (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Update Meeting 6.md",
+   "Notes/20 Research/Projects/Djalilian/Update Meeting 6.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Initial Email 4.md",
+   "Notes/20 Research/Projects/Djalilian/Initial Email 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/CRDM, DEDUCE Comparison.md",
+   "Notes/20 Research/Projects/Djalilian/CRDM, DEDUCE Comparison.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Hearing Loss Laterality.md",
+   "Notes/20 Research/Projects/Djalilian/Hearing Loss Laterality.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Introduction.md",
+   "Notes/20 Research/Projects/Djalilian/Introduction.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Planning 3.md",
+   "Notes/20 Research/Projects/Djalilian/Planning 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Sept 7 Hady Meeting.md",
+   "Notes/20 Research/Projects/Djalilian/Sept 7 Hady Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Quick Updates 4.md",
+   "Notes/20 Research/Projects/Djalilian/Quick Updates 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Project Overview 4.md",
+   "Notes/20 Research/Projects/Djalilian/Project Overview 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Motion Heritability M1.md",
+   "Notes/20 Research/Projects/Djalilian/Motion Heritability M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/thyroidectomy next steps.md",
+   "Notes/20 Research/Projects/Djalilian/thyroidectomy next steps.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/ENT Motivators.md",
+   "Notes/20 Research/Projects/Djalilian/ENT Motivators.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/OtoSub.Chisq.2b 4.md",
+   "Notes/20 Research/Projects/Djalilian/OtoSub.Chisq.2b 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Patel, Ash (1).md",
+   "Notes/20 Research/Projects/Djalilian/Patel, Ash (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Profile, Details, Biography.md",
+   "Notes/20 Research/Projects/Djalilian/Profile, Details, Biography.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Méniére Treatment.md",
+   "Notes/20 Research/Projects/Djalilian/Méniére Treatment.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Planning analysis.md",
+   "Notes/20 Research/Projects/Djalilian/Planning analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Quick Updates.md",
+   "Notes/20 Research/Projects/Djalilian/Quick Updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Weather Download.md",
+   "Notes/20 Research/Projects/Djalilian/Weather Download.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Phone Notes for Meeting.md",
+   "Notes/20 Research/Projects/Djalilian/Phone Notes for Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Weather Scraping.md",
+   "Notes/20 Research/Projects/Djalilian/Weather Scraping.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Reed, William (1).md",
+   "Notes/20 Research/Projects/Djalilian/Reed, William (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Updaes.md",
+   "Notes/20 Research/Projects/Djalilian/Updaes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Goldstein, Benjamin (1).md",
+   "Notes/20 Research/Projects/Djalilian/Goldstein, Benjamin (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Laterality Méniére.md",
+   "Notes/20 Research/Projects/Djalilian/Laterality Méniére.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Cofounders for LM.md",
+   "Notes/20 Research/Projects/Djalilian/Cofounders for LM.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/karen discussion.md",
+   "Notes/20 Research/Projects/Djalilian/karen discussion.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/notes for figures and stuff.md",
+   "Notes/20 Research/Projects/Djalilian/notes for figures and stuff.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Filtering Instructions and Notes.md",
+   "Notes/20 Research/Projects/Djalilian/Filtering Instructions and Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Reddit Research Advice.md",
+   "Notes/20 Research/Projects/Djalilian/Reddit Research Advice.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/ENT Authorship.md",
+   "Notes/20 Research/Projects/Djalilian/ENT Authorship.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Migraine Lifestyle O1.md",
+   "Notes/20 Research/Projects/Djalilian/Migraine Lifestyle O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Tinnitus Clinical Trial M1.md",
+   "Notes/20 Research/Projects/Djalilian/Tinnitus Clinical Trial M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Tympanoplasty O1.md",
+   "Notes/20 Research/Projects/Djalilian/Tympanoplasty O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Initial Analysis.md",
+   "Notes/20 Research/Projects/Djalilian/Initial Analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Brainstorming Projects I Original.md",
+   "Notes/20 Research/Projects/Djalilian/Brainstorming Projects I Original.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Mike Meeting May.md",
+   "Notes/20 Research/Projects/Djalilian/Mike Meeting May.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Other Project.md",
+   "Notes/20 Research/Projects/Djalilian/Other Project.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Final Population Parameters.md",
+   "Notes/20 Research/Projects/Djalilian/Final Population Parameters.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Laterality Méniére O1.md",
+   "Notes/20 Research/Projects/Djalilian/Laterality Méniére O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Pulling CRDM Data Notes.md",
+   "Notes/20 Research/Projects/Djalilian/Pulling CRDM Data Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/SHL Poster.md",
+   "Notes/20 Research/Projects/Djalilian/SHL Poster.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Sort.Export.1.md",
+   "Notes/20 Research/Projects/Djalilian/Sort.Export.1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Online Perception.md",
+   "Notes/20 Research/Projects/Djalilian/Online Perception.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Migraine Blood.md",
+   "Notes/20 Research/Projects/Djalilian/Migraine Blood.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Analysis.1 3.md",
+   "Notes/20 Research/Projects/Djalilian/Analysis.1 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Sandra Stinnett Advice.md",
+   "Notes/20 Research/Projects/Djalilian/Sandra Stinnett Advice.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Update, Instructions.md",
+   "Notes/20 Research/Projects/Djalilian/Update, Instructions.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Review Comments.md",
+   "Notes/20 Research/Projects/Djalilian/Review Comments.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/karen meeting.md",
+   "Notes/20 Research/Projects/Djalilian/karen meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Oto.Sub.Chisq.2.md",
+   "Notes/20 Research/Projects/Djalilian/Oto.Sub.Chisq.2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Second Round Analysis Notes.md",
+   "Notes/20 Research/Projects/Djalilian/Second Round Analysis Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Vertigo Medicare.md",
+   "Notes/20 Research/Projects/Djalilian/Vertigo Medicare.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Analysis Notes — Aug 17.md",
+   "Notes/20 Research/Projects/Djalilian/Analysis Notes — Aug 17.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Easy Project Ideas.md",
+   "Notes/20 Research/Projects/Djalilian/Easy Project Ideas.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Coastal, Navid Second Meeting.md",
+   "Notes/20 Research/Projects/Djalilian/Coastal, Navid Second Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Oto.Sub.Chisq.1.md",
+   "Notes/20 Research/Projects/Djalilian/Oto.Sub.Chisq.1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Discord Server.md",
+   "Notes/20 Research/Projects/Djalilian/Discord Server.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Cohort Groups.md",
+   "Notes/20 Research/Projects/Djalilian/Cohort Groups.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Questions.md",
+   "Notes/20 Research/Projects/Djalilian/Questions.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Hurst, Jillian (2).md",
+   "Notes/20 Research/Projects/Djalilian/Hurst, Jillian (2).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Possible Mentors.md",
+   "Notes/20 Research/Projects/Djalilian/Possible Mentors.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/First Meeting.md",
+   "Notes/20 Research/Projects/Djalilian/First Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/SLURM Meeting.md",
+   "Notes/20 Research/Projects/Djalilian/SLURM Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Update Meeting 3.md",
+   "Notes/20 Research/Projects/Djalilian/Update Meeting 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Lusk, Jay (1).md",
+   "Notes/20 Research/Projects/Djalilian/Lusk, Jay (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Emmovon, Emmanuel (1).md",
+   "Notes/20 Research/Projects/Djalilian/Emmovon, Emmanuel (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Hearing Loss Laterality A1.md",
+   "Notes/20 Research/Projects/Djalilian/Hearing Loss Laterality A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Meniere’s.md",
+   "Notes/20 Research/Projects/Djalilian/Meniere’s.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Gen Surg Shadowing — July 26 2022.md",
+   "Notes/20 Research/Projects/Djalilian/Gen Surg Shadowing — July 26 2022.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/initial.md",
+   "Notes/20 Research/Projects/Djalilian/initial.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/(R2) Analysis Notes — 2023 July 7.md",
+   "Notes/20 Research/Projects/Djalilian/(R2) Analysis Notes — 2023 July 7.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Paper Patch.md",
+   "Notes/20 Research/Projects/Djalilian/Paper Patch.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Analysis.1 File Key.md",
+   "Notes/20 Research/Projects/Djalilian/Analysis.1 File Key.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Dec 5 Meeting.md",
+   "Notes/20 Research/Projects/Djalilian/Dec 5 Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Descriptive.1.md",
+   "Notes/20 Research/Projects/Djalilian/Descriptive.1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Figure Keys.md",
+   "Notes/20 Research/Projects/Djalilian/Figure Keys.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Meeting Notes.md",
+   "Notes/20 Research/Projects/Djalilian/Meeting Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Machine AI updates.md",
+   "Notes/20 Research/Projects/Djalilian/Machine AI updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Méniére Treatment A1.md",
+   "Notes/20 Research/Projects/Djalilian/Méniére Treatment A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Headache Features.md",
+   "Notes/20 Research/Projects/Djalilian/Headache Features.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/adjunctive drops project.md",
+   "Notes/20 Research/Projects/Djalilian/adjunctive drops project.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Gen Surg Shadowing — July 26 2023.md",
+   "Notes/20 Research/Projects/Djalilian/Gen Surg Shadowing — July 26 2023.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Logistic Regression.md",
+   "Notes/20 Research/Projects/Djalilian/Logistic Regression.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/PRSIG Leadership.md",
+   "Notes/20 Research/Projects/Djalilian/PRSIG Leadership.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/OtoSub.Chisq.2b 3.md",
+   "Notes/20 Research/Projects/Djalilian/OtoSub.Chisq.2b 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Tua-Caraccia, Rafael (1).md",
+   "Notes/20 Research/Projects/Djalilian/Tua-Caraccia, Rafael (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/ML Model Questions.md",
+   "Notes/20 Research/Projects/Djalilian/ML Model Questions.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/delta notes.md",
+   "Notes/20 Research/Projects/Djalilian/delta notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/karen talk, online percp improvements.md",
+   "Notes/20 Research/Projects/Djalilian/karen talk, online percp improvements.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Additional Data and Writing.md",
+   "Notes/20 Research/Projects/Djalilian/Additional Data and Writing.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Archetypal Statistical Tests.md",
+   "Notes/20 Research/Projects/Djalilian/Archetypal Statistical Tests.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/OtoSub.Chisq.2b.md",
+   "Notes/20 Research/Projects/Djalilian/OtoSub.Chisq.2b.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Random Meeting That Went Nowhere.md",
+   "Notes/20 Research/Projects/Djalilian/Random Meeting That Went Nowhere.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/IT Meeting 5.md",
+   "Notes/20 Research/Projects/Djalilian/IT Meeting 5.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Future Work.md",
+   "Notes/20 Research/Projects/Djalilian/Future Work.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Statistical Analysis Notes.md",
+   "Notes/20 Research/Projects/Djalilian/Statistical Analysis Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Post-Meeting Analysis.md",
+   "Notes/20 Research/Projects/Djalilian/Post-Meeting Analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Grant Figures.md",
+   "Notes/20 Research/Projects/Djalilian/Grant Figures.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/headache abstract writing.md",
+   "Notes/20 Research/Projects/Djalilian/headache abstract writing.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/File Key.md",
+   "Notes/20 Research/Projects/Djalilian/File Key.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/PRS Societies.md",
+   "Notes/20 Research/Projects/Djalilian/PRS Societies.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/file keys.md",
+   "Notes/20 Research/Projects/Djalilian/file keys.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Clinical Data Mart Notes.md",
+   "Notes/20 Research/Projects/Djalilian/Clinical Data Mart Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Dash, Rhea (1).md",
+   "Notes/20 Research/Projects/Djalilian/Dash, Rhea (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Author Gender.md",
+   "Notes/20 Research/Projects/Djalilian/Author Gender.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Abouzari, Mehdi (1).md",
+   "Notes/20 Research/Projects/Djalilian/Abouzari, Mehdi (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/updates 8.md",
+   "Notes/20 Research/Projects/Djalilian/updates 8.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Defining Outcomes and Covariates.md",
+   "Notes/20 Research/Projects/Djalilian/Defining Outcomes and Covariates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Drug Otology O1.md",
+   "Notes/20 Research/Projects/Djalilian/Drug Otology O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Lee, Walter (1).md",
+   "Notes/20 Research/Projects/Djalilian/Lee, Walter (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/CRDM Database Config Files.md",
+   "Notes/20 Research/Projects/Djalilian/CRDM Database Config Files.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Initial Meeting 3.md",
+   "Notes/20 Research/Projects/Djalilian/Initial Meeting 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Migraine Lifestyle M1.md",
+   "Notes/20 Research/Projects/Djalilian/Migraine Lifestyle M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Random Research Project Ideas, Disorganized.md",
+   "Notes/20 Research/Projects/Djalilian/Random Research Project Ideas, Disorganized.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/random karen project.md",
+   "Notes/20 Research/Projects/Djalilian/random karen project.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Migraine Lifestyle.md",
+   "Notes/20 Research/Projects/Djalilian/Migraine Lifestyle.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Trial Review A1.md",
+   "Notes/20 Research/Projects/Djalilian/Trial Review A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Drug Otology M1.md",
+   "Notes/20 Research/Projects/Djalilian/Drug Otology M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/!!Creating Intervals (ChatGPT, R).md",
+   "Notes/20 Research/Projects/Djalilian/!!Creating Intervals (ChatGPT, R).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Hurst, Jillian (1).md",
+   "Notes/20 Research/Projects/Djalilian/Hurst, Jillian (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Comment Pearson Key.md",
+   "Notes/20 Research/Projects/Djalilian/Comment Pearson Key.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/R—Project Ideas (Links).md",
+   "Notes/20 Research/Projects/Djalilian/R—Project Ideas (Links).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Laterality Méniére M1.md",
+   "Notes/20 Research/Projects/Djalilian/Laterality Méniére M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Online Perceptions.md",
+   "Notes/20 Research/Projects/Djalilian/Online Perceptions.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/GSPS — Thomas Crowe-Allbritton.md",
+   "Notes/20 Research/Projects/Djalilian/GSPS — Thomas Crowe-Allbritton.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Seasonal.TTest.3.md",
+   "Notes/20 Research/Projects/Djalilian/Seasonal.TTest.3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Sisk, Geoffroy (1).md",
+   "Notes/20 Research/Projects/Djalilian/Sisk, Geoffroy (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Meeting Notes 4.md",
+   "Notes/20 Research/Projects/Djalilian/Meeting Notes 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/New Analysis 5.md",
+   "Notes/20 Research/Projects/Djalilian/New Analysis 5.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Mastoid T2 A1.md",
+   "Notes/20 Research/Projects/Djalilian/Mastoid T2 A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Different Project Idea.md",
+   "Notes/20 Research/Projects/Djalilian/Different Project Idea.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/OtoSub.Chisq.3.md",
+   "Notes/20 Research/Projects/Djalilian/OtoSub.Chisq.3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Analysis Instructions.md",
+   "Notes/20 Research/Projects/Djalilian/Analysis Instructions.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Elixhauser Discussion.md",
+   "Notes/20 Research/Projects/Djalilian/Elixhauser Discussion.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Otologic Trends.md",
+   "Notes/20 Research/Projects/Djalilian/Otologic Trends.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/AnalysisR2.md",
+   "Notes/20 Research/Projects/Djalilian/AnalysisR2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Vertigo Medicare A1.md",
+   "Notes/20 Research/Projects/Djalilian/Vertigo Medicare A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Paper Patch O1.md",
+   "Notes/20 Research/Projects/Djalilian/Paper Patch O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Readmission and Outcomes.md",
+   "Notes/20 Research/Projects/Djalilian/Readmission and Outcomes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Being Productive.md",
+   "Notes/20 Research/Projects/Djalilian/Being Productive.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Oto Sub Updates.md",
+   "Notes/20 Research/Projects/Djalilian/Oto Sub Updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Motion Heritability.md",
+   "Notes/20 Research/Projects/Djalilian/Motion Heritability.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Code Notes.md",
+   "Notes/20 Research/Projects/Djalilian/Code Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/IT Meeting 4.md",
+   "Notes/20 Research/Projects/Djalilian/IT Meeting 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Sharing Word.md",
+   "Notes/20 Research/Projects/Djalilian/Sharing Word.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/New Analysis 3.md",
+   "Notes/20 Research/Projects/Djalilian/New Analysis 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Meeting Notes 6.md",
+   "Notes/20 Research/Projects/Djalilian/Meeting Notes 6.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/abouzari meeting jan 20.md",
+   "Notes/20 Research/Projects/Djalilian/abouzari meeting jan 20.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Optimizing for Pubs—K Jubbal.md",
+   "Notes/20 Research/Projects/Djalilian/Optimizing for Pubs—K Jubbal.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Meeting Agenda.md",
+   "Notes/20 Research/Projects/Djalilian/Meeting Agenda.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Otologic Trends O1.md",
+   "Notes/20 Research/Projects/Djalilian/Otologic Trends O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Tympanoplasty O2.md",
+   "Notes/20 Research/Projects/Djalilian/Tympanoplasty O2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Routh, Jonathan (1).md",
+   "Notes/20 Research/Projects/Djalilian/Routh, Jonathan (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Random Notes.md",
+   "Notes/20 Research/Projects/Djalilian/Random Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/COVID.md",
+   "Notes/20 Research/Projects/Djalilian/COVID.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Random GPSG Notes.md",
+   "Notes/20 Research/Projects/Djalilian/Random GPSG Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Mastoid T2.md",
+   "Notes/20 Research/Projects/Djalilian/Mastoid T2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/R Article Skimmer.md",
+   "Notes/20 Research/Projects/Djalilian/R Article Skimmer.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Seasonal Project.md",
+   "Notes/20 Research/Projects/Djalilian/Seasonal Project.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Prelim.Clean.1.md",
+   "Notes/20 Research/Projects/Djalilian/Prelim.Clean.1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/COVID—improvements and suggestions.md",
+   "Notes/20 Research/Projects/Djalilian/COVID—improvements and suggestions.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/karen updates.md",
+   "Notes/20 Research/Projects/Djalilian/karen updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Meeting Notes 3.md",
+   "Notes/20 Research/Projects/Djalilian/Meeting Notes 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/stickies test key.md",
+   "Notes/20 Research/Projects/Djalilian/stickies test key.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Phillips, Brett (1).md",
+   "Notes/20 Research/Projects/Djalilian/Phillips, Brett (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Initial Meeting 4.md",
+   "Notes/20 Research/Projects/Djalilian/Initial Meeting 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Databases.md",
+   "Notes/20 Research/Projects/Djalilian/Databases.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Bar Charts.md",
+   "Notes/20 Research/Projects/Djalilian/Bar Charts.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Wigfall, Delbert (1).md",
+   "Notes/20 Research/Projects/Djalilian/Wigfall, Delbert (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/(Data Prospector).md",
+   "Notes/20 Research/Projects/Djalilian/(Data Prospector).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Meeting.md",
+   "Notes/20 Research/Projects/Djalilian/Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/COSM Abstract.md",
+   "Notes/20 Research/Projects/Djalilian/COSM Abstract.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/PRS Motivators.md",
+   "Notes/20 Research/Projects/Djalilian/PRS Motivators.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/New Analysis, Adding 3 pts.md",
+   "Notes/20 Research/Projects/Djalilian/New Analysis, Adding 3 pts.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/updates 14.md",
+   "Notes/20 Research/Projects/Djalilian/updates 14.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Seasonal.TTest.1.md",
+   "Notes/20 Research/Projects/Djalilian/Seasonal.TTest.1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/update oct 11.md",
+   "Notes/20 Research/Projects/Djalilian/update oct 11.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Migraine Blood O1.md",
+   "Notes/20 Research/Projects/Djalilian/Migraine Blood O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/abouzari meeting jan 19.md",
+   "Notes/20 Research/Projects/Djalilian/abouzari meeting jan 19.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Vernon, Rebecca (1).md",
+   "Notes/20 Research/Projects/Djalilian/Vernon, Rebecca (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/miscellenous.md",
+   "Notes/20 Research/Projects/Djalilian/miscellenous.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Otologic Trends A1.md",
+   "Notes/20 Research/Projects/Djalilian/Otologic Trends A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Online Perceptions M1.md",
+   "Notes/20 Research/Projects/Djalilian/Online Perceptions M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Seasonal.Cosinor1,2.md",
+   "Notes/20 Research/Projects/Djalilian/Seasonal.Cosinor1,2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Drug Otology.md",
+   "Notes/20 Research/Projects/Djalilian/Drug Otology.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Weather Data R.md",
+   "Notes/20 Research/Projects/Djalilian/Weather Data R.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Project Tasks.md",
+   "Notes/20 Research/Projects/Djalilian/Project Tasks.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/random questions.md",
+   "Notes/20 Research/Projects/Djalilian/random questions.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/(R1) Analysis Notes.md",
+   "Notes/20 Research/Projects/Djalilian/(R1) Analysis Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Newest Analysis.md",
+   "Notes/20 Research/Projects/Djalilian/Newest Analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Online Perceptions A1.md",
+   "Notes/20 Research/Projects/Djalilian/Online Perceptions A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Lifestyle Modifications Project.md",
+   "Notes/20 Research/Projects/Djalilian/Lifestyle Modifications Project.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Rimler, Jonathan (1).md",
+   "Notes/20 Research/Projects/Djalilian/Rimler, Jonathan (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Project Overview.md",
+   "Notes/20 Research/Projects/Djalilian/Project Overview.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/NSQIP.File.Guide.md",
+   "Notes/20 Research/Projects/Djalilian/NSQIP.File.Guide.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/coloring II.md",
+   "Notes/20 Research/Projects/Djalilian/coloring II.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/COVID Trends.md",
+   "Notes/20 Research/Projects/Djalilian/COVID Trends.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/ENT Authorship M1.md",
+   "Notes/20 Research/Projects/Djalilian/ENT Authorship M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Updated Analysis.md",
+   "Notes/20 Research/Projects/Djalilian/Updated Analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/MLThyroid.1.md",
+   "Notes/20 Research/Projects/Djalilian/MLThyroid.1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Planning 4.md",
+   "Notes/20 Research/Projects/Djalilian/Planning 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Otologic Trends M1.md",
+   "Notes/20 Research/Projects/Djalilian/Otologic Trends M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Tympanoplasty A1.md",
+   "Notes/20 Research/Projects/Djalilian/Tympanoplasty A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Additional.Analysis.md",
+   "Notes/20 Research/Projects/Djalilian/Additional.Analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/New Analysis 4.md",
+   "Notes/20 Research/Projects/Djalilian/New Analysis 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Djalilian/Trial Review.md",
+   "Notes/20 Research/Projects/Djalilian/Trial Review.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Update May 18.md",
+   "Notes/20 Research/Projects/Routh/Update May 18.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/text sort instructions.md",
+   "Notes/20 Research/Projects/Routh/text sort instructions.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Analysis Update.md",
+   "Notes/20 Research/Projects/Routh/Analysis Update.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/mayrellen meeting.md",
+   "Notes/20 Research/Projects/Routh/mayrellen meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Hypospadias Repair.md",
+   "Notes/20 Research/Projects/Routh/Hypospadias Repair.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Wiener — Email Discussion.md",
+   "Notes/20 Research/Projects/Routh/Wiener — Email Discussion.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Is CRDM Superior.md",
+   "Notes/20 Research/Projects/Routh/Is CRDM Superior.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/writing updates.md",
+   "Notes/20 Research/Projects/Routh/writing updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Improvements Meeting and Ideas.md",
+   "Notes/20 Research/Projects/Routh/Improvements Meeting and Ideas.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/New Notes Search.md",
+   "Notes/20 Research/Projects/Routh/New Notes Search.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/analysis notes.md",
+   "Notes/20 Research/Projects/Routh/analysis notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Pediatric Bladder.md",
+   "Notes/20 Research/Projects/Routh/Pediatric Bladder.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Diana Meeting.md",
+   "Notes/20 Research/Projects/Routh/Diana Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Pediatric Bladder M1.md",
+   "Notes/20 Research/Projects/Routh/Pediatric Bladder M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Long Awaited Updates.md",
+   "Notes/20 Research/Projects/Routh/Long Awaited Updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/CPT Codes for Pulling Data.md",
+   "Notes/20 Research/Projects/Routh/CPT Codes for Pulling Data.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Data.Pull.1 — Criteria and Notes.md",
+   "Notes/20 Research/Projects/Routh/Data.Pull.1 — Criteria and Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Meeting Preparation.md",
+   "Notes/20 Research/Projects/Routh/Meeting Preparation.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Unused Notes.md",
+   "Notes/20 Research/Projects/Routh/Unused Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Hypospadias Update.md",
+   "Notes/20 Research/Projects/Routh/Hypospadias Update.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Full_Join.md",
+   "Notes/20 Research/Projects/Routh/Full_Join.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Planning 6.md",
+   "Notes/20 Research/Projects/Routh/Planning 6.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/iRIS updates.md",
+   "Notes/20 Research/Projects/Routh/iRIS updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Final Data Pul.md",
+   "Notes/20 Research/Projects/Routh/Final Data Pul.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Initial Instructions.md",
+   "Notes/20 Research/Projects/Routh/Initial Instructions.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Screening Criteria.md",
+   "Notes/20 Research/Projects/Routh/Screening Criteria.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/June Data Pull Analyis.6.md",
+   "Notes/20 Research/Projects/Routh/June Data Pull Analyis.6.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Post-Meeting Improvements.md",
+   "Notes/20 Research/Projects/Routh/Post-Meeting Improvements.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Hypos Update.md",
+   "Notes/20 Research/Projects/Routh/Hypos Update.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Initial Ideas.md",
+   "Notes/20 Research/Projects/Routh/Initial Ideas.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Data Entry I.md",
+   "Notes/20 Research/Projects/Routh/Data Entry I.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Final Data Pull.md",
+   "Notes/20 Research/Projects/Routh/Final Data Pull.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Pediatric Bladder O1.md",
+   "Notes/20 Research/Projects/Routh/Pediatric Bladder O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Data Extraction Notes.md",
+   "Notes/20 Research/Projects/Routh/Data Extraction Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/R5 Analysis.md",
+   "Notes/20 Research/Projects/Routh/R5 Analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/random note.md",
+   "Notes/20 Research/Projects/Routh/random note.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Hypospadias Improvements.md",
+   "Notes/20 Research/Projects/Routh/Hypospadias Improvements.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Screening.Criteria.2.md",
+   "Notes/20 Research/Projects/Routh/Screening.Criteria.2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Hypospadias Repair O1.md",
+   "Notes/20 Research/Projects/Routh/Hypospadias Repair O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Update May 19.md",
+   "Notes/20 Research/Projects/Routh/Update May 19.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Routh/Planning 7.md",
+   "Notes/20 Research/Projects/Routh/Planning 7.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Klapper/brief call.md",
+   "Notes/20 Research/Projects/Klapper/brief call.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Klapper/Writing Notes.md",
+   "Notes/20 Research/Projects/Klapper/Writing Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Klapper/Lung Transplant.md",
+   "Notes/20 Research/Projects/Klapper/Lung Transplant.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Klapper/current progress.md",
+   "Notes/20 Research/Projects/Klapper/current progress.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Klapper/Project Overview 3.md",
+   "Notes/20 Research/Projects/Klapper/Project Overview 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Klapper/Lung Transplant O1.md",
+   "Notes/20 Research/Projects/Klapper/Lung Transplant O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Klapper/conception.md",
+   "Notes/20 Research/Projects/Klapper/conception.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Klapper/Lung Transplant M1.md",
+   "Notes/20 Research/Projects/Klapper/Lung Transplant M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Smith/Meeting Updates.md",
+   "Notes/20 Research/Projects/Smith/Meeting Updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Smith/Meeting Updates II.md",
+   "Notes/20 Research/Projects/Smith/Meeting Updates II.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/Large Prostate A4.md",
+   "Notes/20 Research/Projects/Morgan/Large Prostate A4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/Morgan Hasan Large Prostate.md",
+   "Notes/20 Research/Projects/Morgan/Morgan Hasan Large Prostate.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/barquin data — curbside updates.md",
+   "Notes/20 Research/Projects/Morgan/barquin data — curbside updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/Large Prostate A1.md",
+   "Notes/20 Research/Projects/Morgan/Large Prostate A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/Large Prostate M1.md",
+   "Notes/20 Research/Projects/Morgan/Large Prostate M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/notes 5.md",
+   "Notes/20 Research/Projects/Morgan/notes 5.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/hasan LP.md",
+   "Notes/20 Research/Projects/Morgan/hasan LP.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/Large Prostate A3.md",
+   "Notes/20 Research/Projects/Morgan/Large Prostate A3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/morgan lp.md",
+   "Notes/20 Research/Projects/Morgan/morgan lp.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/another round of improvements.md",
+   "Notes/20 Research/Projects/Morgan/another round of improvements.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/Large Prostate.md",
+   "Notes/20 Research/Projects/Morgan/Large Prostate.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/AUA submission.md",
+   "Notes/20 Research/Projects/Morgan/AUA submission.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/brian calio exactVu.md",
+   "Notes/20 Research/Projects/Morgan/brian calio exactVu.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/hasan lp meeting.md",
+   "Notes/20 Research/Projects/Morgan/hasan lp meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/notes 4.md",
+   "Notes/20 Research/Projects/Morgan/notes 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/another exactvu project.md",
+   "Notes/20 Research/Projects/Morgan/another exactvu project.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/Large Prostate M2.md",
+   "Notes/20 Research/Projects/Morgan/Large Prostate M2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/Morgan, Barquin, RALP.md",
+   "Notes/20 Research/Projects/Morgan/Morgan, Barquin, RALP.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/Large Prostate A2.md",
+   "Notes/20 Research/Projects/Morgan/Large Prostate A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/planning notes.md",
+   "Notes/20 Research/Projects/Morgan/planning notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/large prostate morgan hasan.md",
+   "Notes/20 Research/Projects/Morgan/large prostate morgan hasan.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/exactvu brian.md",
+   "Notes/20 Research/Projects/Morgan/exactvu brian.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/large prostate morgan 01 29 25.md",
+   "Notes/20 Research/Projects/Morgan/large prostate morgan 01 29 25.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/another data meeting.md",
+   "Notes/20 Research/Projects/Morgan/another data meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/Morgan lp oct 18 24.md",
+   "Notes/20 Research/Projects/Morgan/Morgan lp oct 18 24.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/Barquin Data Update.md",
+   "Notes/20 Research/Projects/Morgan/Barquin Data Update.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Morgan/improvements.md",
+   "Notes/20 Research/Projects/Morgan/improvements.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/initiation notes.md",
+   "Notes/20 Research/Projects/Sisk/initiation notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/Additional Notes.md",
+   "Notes/20 Research/Projects/Sisk/Additional Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/breast revision prediction initial thoughts emmanuel.md",
+   "Notes/20 Research/Projects/Sisk/breast revision prediction initial thoughts emmanuel.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/ethan initial meeting.md",
+   "Notes/20 Research/Projects/Sisk/ethan initial meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/Flap Thrombosis O2.md",
+   "Notes/20 Research/Projects/Sisk/Flap Thrombosis O2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/emman chat.md",
+   "Notes/20 Research/Projects/Sisk/emman chat.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/email updates 12-21-23.md",
+   "Notes/20 Research/Projects/Sisk/email updates 12-21-23.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/emmanuel discussion.md",
+   "Notes/20 Research/Projects/Sisk/emmanuel discussion.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/ethan call t-2d.md",
+   "Notes/20 Research/Projects/Sisk/ethan call t-2d.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/post-data phone call emmanuel.md",
+   "Notes/20 Research/Projects/Sisk/post-data phone call emmanuel.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/Flap Thrombosis O1.md",
+   "Notes/20 Research/Projects/Sisk/Flap Thrombosis O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/updates 11.md",
+   "Notes/20 Research/Projects/Sisk/updates 11.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/phone call update.md",
+   "Notes/20 Research/Projects/Sisk/phone call update.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/veraflo conception, Ethan.md",
+   "Notes/20 Research/Projects/Sisk/veraflo conception, Ethan.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/Flap Thrombosis.md",
+   "Notes/20 Research/Projects/Sisk/Flap Thrombosis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/updates 6.md",
+   "Notes/20 Research/Projects/Sisk/updates 6.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/combining notes.md",
+   "Notes/20 Research/Projects/Sisk/combining notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/Outcomes parameters text.md",
+   "Notes/20 Research/Projects/Sisk/Outcomes parameters text.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/VeraFlo.md",
+   "Notes/20 Research/Projects/Sisk/VeraFlo.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Sisk/update notets.md",
+   "Notes/20 Research/Projects/Sisk/update notets.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Hasan.md",
+   "Notes/20 Research/Projects/Medairos/Hasan.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Tendon Transfer.md",
+   "Notes/20 Research/Projects/Medairos/Tendon Transfer.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/scales meeting.md",
+   "Notes/20 Research/Projects/Medairos/scales meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/medairos ai meeting.md",
+   "Notes/20 Research/Projects/Medairos/medairos ai meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/june 20.md",
+   "Notes/20 Research/Projects/Medairos/june 20.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/stent pulls in clinic.md",
+   "Notes/20 Research/Projects/Medairos/stent pulls in clinic.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Tobacco Cessation.md",
+   "Notes/20 Research/Projects/Medairos/Tobacco Cessation.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/summer scholarship and notes.md",
+   "Notes/20 Research/Projects/Medairos/summer scholarship and notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Infectious Timing.md",
+   "Notes/20 Research/Projects/Medairos/Infectious Timing.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/scales analysis.md",
+   "Notes/20 Research/Projects/Medairos/scales analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Initial Data Pull.md",
+   "Notes/20 Research/Projects/Medairos/Initial Data Pull.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Planning 5.md",
+   "Notes/20 Research/Projects/Medairos/Planning 5.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/aaron.md",
+   "Notes/20 Research/Projects/Medairos/aaron.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Infectious Timing A1.md",
+   "Notes/20 Research/Projects/Medairos/Infectious Timing A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/improvement notes.md",
+   "Notes/20 Research/Projects/Medairos/improvement notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Data Extraction.md",
+   "Notes/20 Research/Projects/Medairos/Data Extraction.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/inectious timing note.md",
+   "Notes/20 Research/Projects/Medairos/inectious timing note.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Mixed Flora A3.md",
+   "Notes/20 Research/Projects/Medairos/Mixed Flora A3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Mixed Flora M1.md",
+   "Notes/20 Research/Projects/Medairos/Mixed Flora M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Barquin Project.md",
+   "Notes/20 Research/Projects/Medairos/Barquin Project.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/planning with Koumani.md",
+   "Notes/20 Research/Projects/Medairos/planning with Koumani.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Meeting Updates`.md",
+   "Notes/20 Research/Projects/Medairos/Meeting Updates`.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Derek Baughman - Hasan.md",
+   "Notes/20 Research/Projects/Medairos/Derek Baughman - Hasan.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/other project updates.md",
+   "Notes/20 Research/Projects/Medairos/other project updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Initial meeting.md",
+   "Notes/20 Research/Projects/Medairos/Initial meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Mixed Flora A2.md",
+   "Notes/20 Research/Projects/Medairos/Mixed Flora A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/video data.md",
+   "Notes/20 Research/Projects/Medairos/video data.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Tendon Transfer Research.md",
+   "Notes/20 Research/Projects/Medairos/Tendon Transfer Research.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/coding feature.md",
+   "Notes/20 Research/Projects/Medairos/coding feature.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Quick Updates 3.md",
+   "Notes/20 Research/Projects/Medairos/Quick Updates 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/some response to some email.md",
+   "Notes/20 Research/Projects/Medairos/some response to some email.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Variables of Interest.md",
+   "Notes/20 Research/Projects/Medairos/Variables of Interest.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Email.md",
+   "Notes/20 Research/Projects/Medairos/Email.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Stones Meeting.md",
+   "Notes/20 Research/Projects/Medairos/Stones Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Mixed Flora — Pregnancy Test.md",
+   "Notes/20 Research/Projects/Medairos/Mixed Flora — Pregnancy Test.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/smoking cessation planning medairos.md",
+   "Notes/20 Research/Projects/Medairos/smoking cessation planning medairos.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Project Planning Meeting.md",
+   "Notes/20 Research/Projects/Medairos/Project Planning Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/notes 7.md",
+   "Notes/20 Research/Projects/Medairos/notes 7.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Final Preabstract Updates.md",
+   "Notes/20 Research/Projects/Medairos/Final Preabstract Updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Ezra Meeting, Aug 15 Questions No Notes.md",
+   "Notes/20 Research/Projects/Medairos/Ezra Meeting, Aug 15 Questions No Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Mixed Flora.md",
+   "Notes/20 Research/Projects/Medairos/Mixed Flora.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Mixed Flora A1.md",
+   "Notes/20 Research/Projects/Medairos/Mixed Flora A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/meting with hasan.md",
+   "Notes/20 Research/Projects/Medairos/meting with hasan.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Jun 22.md",
+   "Notes/20 Research/Projects/Medairos/Jun 22.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/AUA Implemented.md",
+   "Notes/20 Research/Projects/Medairos/AUA Implemented.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Update Meeting 4.md",
+   "Notes/20 Research/Projects/Medairos/Update Meeting 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Medairos/Aug4  Data.md",
+   "Notes/20 Research/Projects/Medairos/Aug4  Data.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Patel/Applicant Diversity.md",
+   "Notes/20 Research/Projects/Patel/Applicant Diversity.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Patel/Applicant Diversity O1.md",
+   "Notes/20 Research/Projects/Patel/Applicant Diversity O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/bradley first meeting.md",
+   "Notes/20 Research/Projects/Li/bradley first meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/dividing, planning.md",
+   "Notes/20 Research/Projects/Li/dividing, planning.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/updates 5.md",
+   "Notes/20 Research/Projects/Li/updates 5.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/UE GSW Vascular notes.md",
+   "Notes/20 Research/Projects/Li/UE GSW Vascular notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Flexor tendon data pulls.md",
+   "Notes/20 Research/Projects/Li/Flexor tendon data pulls.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/data discussion — om.md",
+   "Notes/20 Research/Projects/Li/data discussion — om.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/UE GSW O1.md",
+   "Notes/20 Research/Projects/Li/UE GSW O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Tom Balmat FinalMeeting.md",
+   "Notes/20 Research/Projects/Li/Tom Balmat FinalMeeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Dan Updates 1.md",
+   "Notes/20 Research/Projects/Li/Dan Updates 1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Transfer Arthrodesis A1.md",
+   "Notes/20 Research/Projects/Li/Transfer Arthrodesis A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/UE GSW.md",
+   "Notes/20 Research/Projects/Li/UE GSW.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/meredith meeting.md",
+   "Notes/20 Research/Projects/Li/meredith meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Other Variables to Consider.md",
+   "Notes/20 Research/Projects/Li/Other Variables to Consider.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/repull 04.05.25.md",
+   "Notes/20 Research/Projects/Li/repull 04.05.25.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/pappas discussion.md",
+   "Notes/20 Research/Projects/Li/pappas discussion.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/ue gsw international oral.md",
+   "Notes/20 Research/Projects/Li/ue gsw international oral.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Margolis Update.md",
+   "Notes/20 Research/Projects/Li/Margolis Update.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Initial Notes 3.md",
+   "Notes/20 Research/Projects/Li/Initial Notes 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/LE GSW A1.md",
+   "Notes/20 Research/Projects/Li/LE GSW A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Timing O2.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Timing O2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Scholarships.md",
+   "Notes/20 Research/Projects/Li/Scholarships.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/LE GSW P1.md",
+   "Notes/20 Research/Projects/Li/LE GSW P1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/reanalysis.md",
+   "Notes/20 Research/Projects/Li/reanalysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Tendon Transfer A1.md",
+   "Notes/20 Research/Projects/Li/Tendon Transfer A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Risk A3.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Risk A3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Ethan Meeting.md",
+   "Notes/20 Research/Projects/Li/Ethan Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/gsw chart review setup.md",
+   "Notes/20 Research/Projects/Li/gsw chart review setup.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Epidem Nerve Joh Meeting.md",
+   "Notes/20 Research/Projects/Li/Epidem Nerve Joh Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/UE Crush A1.md",
+   "Notes/20 Research/Projects/Li/UE Crush A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/LRTI Tightrope O1.md",
+   "Notes/20 Research/Projects/Li/LRTI Tightrope O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Timing.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Timing.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Risk O3.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Risk O3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/gsw illustrator meeting.md",
+   "Notes/20 Research/Projects/Li/gsw illustrator meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/TMR A1.md",
+   "Notes/20 Research/Projects/Li/TMR A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Flexor Tendon Therapy A2.md",
+   "Notes/20 Research/Projects/Li/Flexor Tendon Therapy A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/DEDUCE Notes.md",
+   "Notes/20 Research/Projects/Li/DEDUCE Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/holly iii.md",
+   "Notes/20 Research/Projects/Li/holly iii.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/UE GSW Ethan Edits.md",
+   "Notes/20 Research/Projects/Li/UE GSW Ethan Edits.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Compression Neuropathy Project.md",
+   "Notes/20 Research/Projects/Li/Compression Neuropathy Project.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Lumbosacral Neuropathy.md",
+   "Notes/20 Research/Projects/Li/Lumbosacral Neuropathy.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Christina Email - (first) about age.md",
+   "Notes/20 Research/Projects/Li/Christina Email - (first) about age.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/email updates 12-31-23 (brief thoughts and keyword).md",
+   "Notes/20 Research/Projects/Li/email updates 12-31-23 (brief thoughts and keyword).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/initial planning.md",
+   "Notes/20 Research/Projects/Li/initial planning.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Outcomes GSW and UE projects.md",
+   "Notes/20 Research/Projects/Li/Outcomes GSW and UE projects.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/TMR.md",
+   "Notes/20 Research/Projects/Li/TMR.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/slurm connect command.md",
+   "Notes/20 Research/Projects/Li/slurm connect command.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Holly BPPI Project.md",
+   "Notes/20 Research/Projects/Li/Holly BPPI Project.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Ulnar Review.md",
+   "Notes/20 Research/Projects/Li/Ulnar Review.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/LRTI Tightrope A2.md",
+   "Notes/20 Research/Projects/Li/LRTI Tightrope A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Risk A2.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Risk A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/(gsw) ethan meeting.md",
+   "Notes/20 Research/Projects/Li/(gsw) ethan meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/UE Crush A2.md",
+   "Notes/20 Research/Projects/Li/UE Crush A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/TMR A2.md",
+   "Notes/20 Research/Projects/Li/TMR A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/UE Crush P1.md",
+   "Notes/20 Research/Projects/Li/UE Crush P1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/third year plans dr li.md",
+   "Notes/20 Research/Projects/Li/third year plans dr li.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/tara meeting.md",
+   "Notes/20 Research/Projects/Li/tara meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/updates 10.md",
+   "Notes/20 Research/Projects/Li/updates 10.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/misc notes.md",
+   "Notes/20 Research/Projects/Li/misc notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Risk A1.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Risk A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Tendon Transfer A3.md",
+   "Notes/20 Research/Projects/Li/Tendon Transfer A3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/updates 7.md",
+   "Notes/20 Research/Projects/Li/updates 7.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Risk O2.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Risk O2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Flexor Tendon Therapy.md",
+   "Notes/20 Research/Projects/Li/Flexor Tendon Therapy.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/LE GSW A2.md",
+   "Notes/20 Research/Projects/Li/LE GSW A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Nerve Codes.md",
+   "Notes/20 Research/Projects/Li/Nerve Codes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/NIH GRANT WRITING.md",
+   "Notes/20 Research/Projects/Li/NIH GRANT WRITING.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Ulnar Review A3.md",
+   "Notes/20 Research/Projects/Li/Ulnar Review A3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Ulnar Review A1.md",
+   "Notes/20 Research/Projects/Li/Ulnar Review A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Timing A2.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Timing A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Cathey — Arthroscopic Nerve + Other Ideas.md",
+   "Notes/20 Research/Projects/Li/Cathey — Arthroscopic Nerve + Other Ideas.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/UE Crush.md",
+   "Notes/20 Research/Projects/Li/UE Crush.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/initial planning 3.md",
+   "Notes/20 Research/Projects/Li/initial planning 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/concern goertz.md",
+   "Notes/20 Research/Projects/Li/concern goertz.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/UE GSW A3.md",
+   "Notes/20 Research/Projects/Li/UE GSW A3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/LE GSW.md",
+   "Notes/20 Research/Projects/Li/LE GSW.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Planning w Goertz.md",
+   "Notes/20 Research/Projects/Li/Planning w Goertz.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Radial Axillary Transfer O1.md",
+   "Notes/20 Research/Projects/Li/Radial Axillary Transfer O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Initial Notes 4.md",
+   "Notes/20 Research/Projects/Li/Initial Notes 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/GSW Figure Discussion.md",
+   "Notes/20 Research/Projects/Li/GSW Figure Discussion.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/gsw project updates 05.19.25.md",
+   "Notes/20 Research/Projects/Li/gsw project updates 05.19.25.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Librarian Search.md",
+   "Notes/20 Research/Projects/Li/Librarian Search.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Arthroscopic Nerve.md",
+   "Notes/20 Research/Projects/Li/Arthroscopic Nerve.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/updates 13.md",
+   "Notes/20 Research/Projects/Li/updates 13.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Risk.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Risk.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/li meeting 11824 .md",
+   "Notes/20 Research/Projects/Li/li meeting 11824 .md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Meredith Update.md",
+   "Notes/20 Research/Projects/Li/Meredith Update.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/li liab ue gsw.md",
+   "Notes/20 Research/Projects/Li/li liab ue gsw.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/tendon transfer note anotehr.md",
+   "Notes/20 Research/Projects/Li/tendon transfer note anotehr.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Ulnar Review A2.md",
+   "Notes/20 Research/Projects/Li/Ulnar Review A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Risk O4.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Risk O4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Radial Axillary Transfer.md",
+   "Notes/20 Research/Projects/Li/Radial Axillary Transfer.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Transfer Arthrodesis M1.md",
+   "Notes/20 Research/Projects/Li/Transfer Arthrodesis M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Timing A1.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Timing A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/ue crush discussion 04 01 25.md",
+   "Notes/20 Research/Projects/Li/ue crush discussion 04 01 25.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Miscellaneous notes.md",
+   "Notes/20 Research/Projects/Li/Miscellaneous notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/pstm — notes w Dr Li.md",
+   "Notes/20 Research/Projects/Li/pstm — notes w Dr Li.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/librarian planning.md",
+   "Notes/20 Research/Projects/Li/librarian planning.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Li — Nerve Study Meetings.md",
+   "Notes/20 Research/Projects/Li/Li — Nerve Study Meetings.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Timing O1.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Timing O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Om Review.md",
+   "Notes/20 Research/Projects/Li/Om Review.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/email update12-23-23.md",
+   "Notes/20 Research/Projects/Li/email update12-23-23.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Ulnar Review O1.md",
+   "Notes/20 Research/Projects/Li/Ulnar Review O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/gsw dan joh meeting.md",
+   "Notes/20 Research/Projects/Li/gsw dan joh meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Initial Cohort.md",
+   "Notes/20 Research/Projects/Li/Initial Cohort.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Lumbosacral Neuropathy A1.md",
+   "Notes/20 Research/Projects/Li/Lumbosacral Neuropathy A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/UE GSW A1.md",
+   "Notes/20 Research/Projects/Li/UE GSW A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/ethan.md",
+   "Notes/20 Research/Projects/Li/ethan.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/updates 12.md",
+   "Notes/20 Research/Projects/Li/updates 12.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/joh bolinger.md",
+   "Notes/20 Research/Projects/Li/joh bolinger.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Peds Plexus — Christina.md",
+   "Notes/20 Research/Projects/Li/Peds Plexus — Christina.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Lentz Improvements.md",
+   "Notes/20 Research/Projects/Li/Lentz Improvements.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/ue gsw improvements, notes finalizing paper.md",
+   "Notes/20 Research/Projects/Li/ue gsw improvements, notes finalizing paper.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Li — Third Year and Future Directions for Existing Projects.md",
+   "Notes/20 Research/Projects/Li/Li — Third Year and Future Directions for Existing Projects.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/UE GSW A2.md",
+   "Notes/20 Research/Projects/Li/UE GSW A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/holly i.md",
+   "Notes/20 Research/Projects/Li/holly i.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/updates and discussion.md",
+   "Notes/20 Research/Projects/Li/updates and discussion.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/li gsw 04.14.25.md",
+   "Notes/20 Research/Projects/Li/li gsw 04.14.25.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Tendon Transfer A2.md",
+   "Notes/20 Research/Projects/Li/Tendon Transfer A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Pediatric Plexus Risk O1.md",
+   "Notes/20 Research/Projects/Li/Pediatric Plexus Risk O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Li/Transfer Arthrodesis.md",
+   "Notes/20 Research/Projects/Li/Transfer Arthrodesis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Yoo/Umbilical Hernia.md",
+   "Notes/20 Research/Projects/Yoo/Umbilical Hernia.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Yoo/Retrorectus Hernia A1.md",
+   "Notes/20 Research/Projects/Yoo/Retrorectus Hernia A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Yoo/Retrorectus Hernia.md",
+   "Notes/20 Research/Projects/Yoo/Retrorectus Hernia.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Yoo/Consolidation Instr.md",
+   "Notes/20 Research/Projects/Yoo/Consolidation Instr.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Yoo/Hernia Project Updates.md",
+   "Notes/20 Research/Projects/Yoo/Hernia Project Updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Yoo/Initial Email 3.md",
+   "Notes/20 Research/Projects/Yoo/Initial Email 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Yoo/Updates 3.md",
+   "Notes/20 Research/Projects/Yoo/Updates 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Yoo/updates 4.md",
+   "Notes/20 Research/Projects/Yoo/updates 4.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Yoo/Umbilical Hernia M1.md",
+   "Notes/20 Research/Projects/Yoo/Umbilical Hernia M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Yoo/Updates.md",
+   "Notes/20 Research/Projects/Yoo/Updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Yoo/Planning, Initial Email.md",
+   "Notes/20 Research/Projects/Yoo/Planning, Initial Email.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Yoo/Retrorectus Hernia M1.md",
+   "Notes/20 Research/Projects/Yoo/Retrorectus Hernia M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/ent ed trauma.md",
+   "Notes/20 Research/Projects/Formeister/ent ed trauma.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/ENT ED Project conception Sattah.md",
+   "Notes/20 Research/Projects/Formeister/ENT ED Project conception Sattah.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/Vertigo Imaging.md",
+   "Notes/20 Research/Projects/Formeister/Vertigo Imaging.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/Otology ED.md",
+   "Notes/20 Research/Projects/Formeister/Otology ED.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/pta notes.md",
+   "Notes/20 Research/Projects/Formeister/pta notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/PTA.md",
+   "Notes/20 Research/Projects/Formeister/PTA.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/Initial Brainstorming (04.20.24).md",
+   "Notes/20 Research/Projects/Formeister/Initial Brainstorming (04.20.24).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/Vertigo Imaging O1.md",
+   "Notes/20 Research/Projects/Formeister/Vertigo Imaging O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/PTA A1.md",
+   "Notes/20 Research/Projects/Formeister/PTA A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/formiester projects.md",
+   "Notes/20 Research/Projects/Formeister/formiester projects.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/DATA Initial Data Pull.md",
+   "Notes/20 Research/Projects/Formeister/DATA Initial Data Pull.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/formi imaging studies.md",
+   "Notes/20 Research/Projects/Formeister/formi imaging studies.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/Meeting Notes 5.md",
+   "Notes/20 Research/Projects/Formeister/Meeting Notes 5.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/Procedure Addition.md",
+   "Notes/20 Research/Projects/Formeister/Procedure Addition.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/Initial Data Pull 3.md",
+   "Notes/20 Research/Projects/Formeister/Initial Data Pull 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/Vertigo Imaging M1.md",
+   "Notes/20 Research/Projects/Formeister/Vertigo Imaging M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/Otology ED A1.md",
+   "Notes/20 Research/Projects/Formeister/Otology ED A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/Otology ED M1.md",
+   "Notes/20 Research/Projects/Formeister/Otology ED M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Formeister/first Zoom.md",
+   "Notes/20 Research/Projects/Formeister/first Zoom.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/_Inbox/Washington University Administrative.md",
+   "Notes/30 Admin/Washington University Administrative.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/_Inbox/Corrections to make 04.09.25.md",
+   "Notes/20 Research/Projects/_Inbox/Corrections to make 04.09.25.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/_Inbox/(1) Textbooks.md",
+   "Notes/_Archive/Empty Notes/(1) Textbooks.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/_Inbox/Notes Based Data Pull.md",
+   "Notes/_Archive/Empty Notes/Notes Based Data Pull.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/_Inbox/Notion.md",
+   "Notes/_Archive/Empty Notes/Notion.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/_Inbox/MaestroCare  SlicerDicer.md",
+   "Notes/20 Research/Projects/_Inbox/MaestroCare  SlicerDicer.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Initial Notes.md",
+   "Notes/20 Research/Projects/Mithani/Initial Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Additional Variables — Hani Email.md",
+   "Notes/20 Research/Projects/Mithani/Additional Variables — Hani Email.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Touching Base.md",
+   "Notes/20 Research/Projects/Mithani/Touching Base.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Endoscopic Open Release O1.md",
+   "Notes/20 Research/Projects/Mithani/Endoscopic Open Release O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Chat w Kristina.md",
+   "Notes/20 Research/Projects/Mithani/Chat w Kristina.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Hand Discharge A1.md",
+   "Notes/20 Research/Projects/Mithani/Hand Discharge A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Endoscopic Open Release.md",
+   "Notes/20 Research/Projects/Mithani/Endoscopic Open Release.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Data Pull Improvements - Ethan.md",
+   "Notes/20 Research/Projects/Mithani/Data Pull Improvements - Ethan.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Scoping Review Work.md",
+   "Notes/20 Research/Projects/Mithani/Scoping Review Work.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Endoscopic Open Release A1.md",
+   "Notes/20 Research/Projects/Mithani/Endoscopic Open Release A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/notes 6.md",
+   "Notes/20 Research/Projects/Mithani/notes 6.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Free Fibula Review M1.md",
+   "Notes/20 Research/Projects/Mithani/Free Fibula Review M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/quick notes.md",
+   "Notes/20 Research/Projects/Mithani/quick notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/consults improvement.md",
+   "Notes/20 Research/Projects/Mithani/consults improvement.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Update Meeting 5.md",
+   "Notes/20 Research/Projects/Mithani/Update Meeting 5.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Versions.md",
+   "Notes/20 Research/Projects/Mithani/Versions.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Update Meeting.md",
+   "Notes/20 Research/Projects/Mithani/Update Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Finding variables.md",
+   "Notes/20 Research/Projects/Mithani/Finding variables.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Sample ED Proposal.md",
+   "Notes/20 Research/Projects/Mithani/Sample ED Proposal.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Raynaud Botox data pull.md",
+   "Notes/20 Research/Projects/Mithani/Raynaud Botox data pull.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/email 12-23-23 update.md",
+   "Notes/20 Research/Projects/Mithani/email 12-23-23 update.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Free Fibula Review A2.md",
+   "Notes/20 Research/Projects/Mithani/Free Fibula Review A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Free Fibula Review O1.md",
+   "Notes/20 Research/Projects/Mithani/Free Fibula Review O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Project Introductions.md",
+   "Notes/20 Research/Projects/Mithani/Project Introductions.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/CTR and CuTR Data Extraction Notes.md",
+   "Notes/20 Research/Projects/Mithani/CTR and CuTR Data Extraction Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/improvements in hand DC.md",
+   "Notes/20 Research/Projects/Mithani/improvements in hand DC.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Hand Discharge A2.md",
+   "Notes/20 Research/Projects/Mithani/Hand Discharge A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Extracting Data.md",
+   "Notes/20 Research/Projects/Mithani/Extracting Data.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/emann meeting updates.md",
+   "Notes/20 Research/Projects/Mithani/emann meeting updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Free Fibula Review A1.md",
+   "Notes/20 Research/Projects/Mithani/Free Fibula Review A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Initial Reading and Email.md",
+   "Notes/20 Research/Projects/Mithani/Initial Reading and Email.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Email Criteria.md",
+   "Notes/20 Research/Projects/Mithani/Email Criteria.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/de Quervain CSI M2.md",
+   "Notes/20 Research/Projects/Mithani/de Quervain CSI M2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Hand Discharge.md",
+   "Notes/20 Research/Projects/Mithani/Hand Discharge.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/de Quervain PT.md",
+   "Notes/20 Research/Projects/Mithani/de Quervain PT.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Hani — Percentage Notes.md",
+   "Notes/20 Research/Projects/Mithani/Hani — Percentage Notes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/updates — trigger injection events.md",
+   "Notes/20 Research/Projects/Mithani/updates — trigger injection events.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/notes 3.md",
+   "Notes/20 Research/Projects/Mithani/notes 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Full Text Criteria.md",
+   "Notes/20 Research/Projects/Mithani/Full Text Criteria.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Free Fibula Review.md",
+   "Notes/20 Research/Projects/Mithani/Free Fibula Review.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Mithani/Hand Discharge P1.md",
+   "Notes/20 Research/Projects/Mithani/Hand Discharge P1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Widgerow/Controlled Drugs Access.md",
+   "Notes/20 Research/Projects/Widgerow/Controlled Drugs Access.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Rezak/Applicant Diversity O2.md",
+   "Notes/20 Research/Projects/Rezak/Applicant Diversity O2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Weiss/Polymerase Dynamics.md",
+   "Notes/20 Research/Projects/Weiss/Polymerase Dynamics.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Weiss/Bioconjugation.md",
+   "Notes/20 Research/Projects/Weiss/Bioconjugation.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Weiss/Polymerase Dynamics M1.md",
+   "Notes/20 Research/Projects/Weiss/Polymerase Dynamics M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Weiss/Bioconjugation M1.md",
+   "Notes/20 Research/Projects/Weiss/Bioconjugation M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/sept 11.md",
+   "Notes/20 Research/Projects/Tang/sept 11.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/sept 10.md",
+   "Notes/20 Research/Projects/Tang/sept 10.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/European Conference.md",
+   "Notes/20 Research/Projects/Tang/European Conference.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Project Improvements.md",
+   "Notes/20 Research/Projects/Tang/Project Improvements.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/next step.md",
+   "Notes/20 Research/Projects/Tang/next step.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/manuscript updates 3.md",
+   "Notes/20 Research/Projects/Tang/manuscript updates 3.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Global Plastics Interest M1.md",
+   "Notes/20 Research/Projects/Tang/Global Plastics Interest M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Int’l Study Changes.md",
+   "Notes/20 Research/Projects/Tang/Int’l Study Changes.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/RealSelf O1.md",
+   "Notes/20 Research/Projects/Tang/RealSelf O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Updates and Next Steps.md",
+   "Notes/20 Research/Projects/Tang/Updates and Next Steps.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Comments.md",
+   "Notes/20 Research/Projects/Tang/Comments.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Aesthetic Trend M1.md",
+   "Notes/20 Research/Projects/Tang/Aesthetic Trend M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/manuscript updates.md",
+   "Notes/20 Research/Projects/Tang/manuscript updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Jason Analysis.md",
+   "Notes/20 Research/Projects/Tang/Jason Analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/RealSelf M1.md",
+   "Notes/20 Research/Projects/Tang/RealSelf M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Google Trends.md",
+   "Notes/20 Research/Projects/Tang/Google Trends.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Global Plastics Interest.md",
+   "Notes/20 Research/Projects/Tang/Global Plastics Interest.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Nonsurgical Interest M1.md",
+   "Notes/20 Research/Projects/Tang/Nonsurgical Interest M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Aesthetic Trend O1.md",
+   "Notes/20 Research/Projects/Tang/Aesthetic Trend O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/RealSelf.md",
+   "Notes/20 Research/Projects/Tang/RealSelf.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Nonsurgical Interest.md",
+   "Notes/20 Research/Projects/Tang/Nonsurgical Interest.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Google Trends Project.md",
+   "Notes/20 Research/Projects/Tang/Google Trends Project.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Tang/Aesthetic Trend.md",
+   "Notes/20 Research/Projects/Tang/Aesthetic Trend.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/ulnar shortening planning.md",
+   "Notes/20 Research/Projects/Hammert/ulnar shortening planning.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/DRF Therapy A1.md",
+   "Notes/20 Research/Projects/Hammert/DRF Therapy A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/Uulnar shortening analysis.md",
+   "Notes/20 Research/Projects/Hammert/Uulnar shortening analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/Ulnar Shortening A1.md",
+   "Notes/20 Research/Projects/Hammert/Ulnar Shortening A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/de Quervain PT A1.md",
+   "Notes/20 Research/Projects/Hammert/de Quervain PT A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/Ulnar Shortening.md",
+   "Notes/20 Research/Projects/Hammert/Ulnar Shortening.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/drf exporting.md",
+   "Notes/20 Research/Projects/Hammert/drf exporting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/dq CSI data update may 17.md",
+   "Notes/20 Research/Projects/Hammert/dq CSI data update may 17.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/LRTI Tightrope A1.md",
+   "Notes/20 Research/Projects/Hammert/LRTI Tightrope A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/CMC Therapy A2.md",
+   "Notes/20 Research/Projects/Hammert/CMC Therapy A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/de Quervain CSI M1.md",
+   "Notes/20 Research/Projects/Hammert/de Quervain CSI M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/de Quervain CSI.md",
+   "Notes/20 Research/Projects/Hammert/de Quervain CSI.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/Hani Study Ideas.md",
+   "Notes/20 Research/Projects/Hammert/Hani Study Ideas.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/DRF Therapy.md",
+   "Notes/20 Research/Projects/Hammert/DRF Therapy.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/DRF Therapy P2.md",
+   "Notes/20 Research/Projects/Hammert/DRF Therapy P2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/de Quervain CSI DEDUCE pull.md",
+   "Notes/20 Research/Projects/Hammert/de Quervain CSI DEDUCE pull.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/Flexor Tendon Therapy A1.md",
+   "Notes/20 Research/Projects/Hammert/Flexor Tendon Therapy A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/DRF Therapy P1.md",
+   "Notes/20 Research/Projects/Hammert/DRF Therapy P1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/CMC Therapy.md",
+   "Notes/20 Research/Projects/Hammert/CMC Therapy.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/LRTI TR timelines.md",
+   "Notes/20 Research/Projects/Hammert/LRTI TR timelines.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/DRF Therapy M1.md",
+   "Notes/20 Research/Projects/Hammert/DRF Therapy M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/CMC Therapy P1.md",
+   "Notes/20 Research/Projects/Hammert/CMC Therapy P1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/comments on poster 04.05.25.md",
+   "Notes/20 Research/Projects/Hammert/comments on poster 04.05.25.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/de Quervain CSI A1.md",
+   "Notes/20 Research/Projects/Hammert/de Quervain CSI A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/LRTI Tightrope.md",
+   "Notes/20 Research/Projects/Hammert/LRTI Tightrope.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/CMC Therapy A1.md",
+   "Notes/20 Research/Projects/Hammert/CMC Therapy A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/cmc lrti kiera meeting.md",
+   "Notes/20 Research/Projects/Hammert/cmc lrti kiera meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/CMC Therapy M1.md",
+   "Notes/20 Research/Projects/Hammert/CMC Therapy M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/de Quervain CSI A2.md",
+   "Notes/20 Research/Projects/Hammert/de Quervain CSI A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/04.09.25 expanded pull.md",
+   "Notes/20 Research/Projects/Hammert/04.09.25 expanded pull.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Hammert/dq CSI analysis.md",
+   "Notes/20 Research/Projects/Hammert/dq CSI analysis.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Lipkin/App integration planning.md",
+   "Notes/20 Research/Projects/Lipkin/App integration planning.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Lipkin/APP Integration.md",
+   "Notes/20 Research/Projects/Lipkin/APP Integration.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Wiener/Spina Bifida Leiomyoma.md",
+   "Notes/20 Research/Projects/Wiener/Spina Bifida Leiomyoma.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Wiener/Filters.md",
+   "Notes/20 Research/Projects/Wiener/Filters.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Wiener/CRDM Filter.md",
+   "Notes/20 Research/Projects/Wiener/CRDM Filter.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Wiener/Filter.1.2.md",
+   "Notes/20 Research/Projects/Wiener/Filter.1.2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Wiener/Uterine Leiomyomata.md",
+   "Notes/20 Research/Projects/Wiener/Uterine Leiomyomata.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Wiener/Uterine Leiomyomata M1.md",
+   "Notes/20 Research/Projects/Wiener/Uterine Leiomyomata M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Rocke/ENT Experience A1.md",
+   "Notes/20 Research/Projects/Rocke/ENT Experience A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Rocke/ENT Experience.md",
+   "Notes/20 Research/Projects/Rocke/ENT Experience.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Leis/Figures.md",
+   "Notes/20 Research/Projects/Leis/Figures.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Leis/Jagmeet Meeting.md",
+   "Notes/20 Research/Projects/Leis/Jagmeet Meeting.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Leis/Library Search.md",
+   "Notes/20 Research/Projects/Leis/Library Search.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Leis/Microsurgical Needle.md",
+   "Notes/20 Research/Projects/Leis/Microsurgical Needle.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Leis/Microsurgical Needle O1.md",
+   "Notes/20 Research/Projects/Leis/Microsurgical Needle O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Leis/Microsurgical Needle A2.md",
+   "Notes/20 Research/Projects/Leis/Microsurgical Needle A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Leis/Microsurgical Needle M1.md",
+   "Notes/20 Research/Projects/Leis/Microsurgical Needle M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Leis/Microsurgical Needle A1.md",
+   "Notes/20 Research/Projects/Leis/Microsurgical Needle A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Leis/cohen kappa manuscript updates.md",
+   "Notes/20 Research/Projects/Leis/cohen kappa manuscript updates.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Phillips/Breast Angiography.md",
+   "Notes/20 Research/Projects/Phillips/Breast Angiography.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Phillips/Breast Angiography O1.md",
+   "Notes/20 Research/Projects/Phillips/Breast Angiography O1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Phillips/Breast angio with Hani introduction.md",
+   "Notes/20 Research/Projects/Phillips/Breast angio with Hani introduction.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Phillips/meeting updat ephone call.md",
+   "Notes/20 Research/Projects/Phillips/meeting updat ephone call.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Phillips/Breast Angiography M1.md",
+   "Notes/20 Research/Projects/Phillips/Breast Angiography M1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Phillips/Breast Angiography A1.md",
+   "Notes/20 Research/Projects/Phillips/Breast Angiography A1.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Phillips/Breast Angiography A2.md",
+   "Notes/20 Research/Projects/Phillips/Breast Angiography A2.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Research/Phillips/re-analysis hani.md",
+   "Notes/20 Research/Projects/Phillips/re-analysis hani.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Miscellaneous/Duke Administrative.md",
+   "Notes/30 Admin/Duke Administrative.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Miscellaneous/Duke Administrative Clinical.md",
+   "Notes/30 Admin/Duke Administrative Clinical.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Head-circumference-growth-charts-compared-to-empirical-standard-deviation-SD-values.jpg",
+   "Notes/90 System/Attachments/Head-circumference-growth-charts-compared-to-empirical-standard-deviation-SD-values.jpg"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/HL_BPBI_ASPN_final_07.08.24 2.pdf",
+   "Notes/90 System/Attachments/HL_BPBI_ASPN_final_07.08.24 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Turvey_et_al._-_2022_-_Single-molecule_Taq_DNA_polymerase_dynamics.pdf",
+   "Notes/90 System/Attachments/Turvey_et_al._-_2022_-_Single-molecule_Taq_DNA_polymerase_dynamics.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/289.pdf",
+   "Notes/90 System/Attachments/289.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Outcomes20of20Lung20Transplantation20Recipients20Requiring20Massive20Transfusions20Report 2.pdf",
+   "Notes/90 System/Attachments/Outcomes20of20Lung20Transplantation20Recipients20Requiring20Massive20Transfusions20Report 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/jcm-14-07993.pdf",
+   "Notes/90 System/Attachments/jcm-14-07993.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/3807829 2.jpg",
+   "Notes/90 System/Attachments/3807829 2.jpg"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Screenshot 2025-04-05 at 1.52.27 PM.png",
+   "Notes/90 System/Attachments/Screenshot 2025-04-05 at 1.52.27 PM.png"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/KarenSymptomslateralityinMDpdf.pdf",
+   "Notes/90 System/Attachments/KarenSymptomslateralityinMDpdf.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Screen_Shot_2022-10-20_at_9.21.00_PM 2.png",
+   "Notes/90 System/Attachments/Screen_Shot_2022-10-20_at_9.21.00_PM 2.png"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/(Weiss)20110518 2.pdf",
+   "Notes/90 System/Attachments/(Weiss)20110518 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/facial-buttresses-1024x577.jpg",
+   "Notes/90 System/Attachments/facial-buttresses-1024x577.jpg"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/radfbzmdv23.pdf",
+   "Notes/90 System/Attachments/radfbzmdv23.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Meteorological_D6.pdf",
+   "Notes/90 System/Attachments/Meteorological_D6.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/(Weiss)20041519.pdf",
+   "Notes/90 System/Attachments/(Weiss)20041519.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Screenshot 2025-04-05 at 1.52.34 PM.png",
+   "Notes/90 System/Attachments/Screenshot 2025-04-05 at 1.52.34 PM.png"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/raducpkf02a.pdf",
+   "Notes/90 System/Attachments/raducpkf02a.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Turvey_et_al._-_2022_-_Single-molecule_Taq_DNA_polymerase_dynamics 2.pdf",
+   "Notes/90 System/Attachments/Turvey_et_al._-_2022_-_Single-molecule_Taq_DNA_polymerase_dynamics 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/jcm-14-07911.pdf",
+   "Notes/90 System/Attachments/jcm-14-07911.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/SURP_2019_Proposal 2.pdf",
+   "Notes/90 System/Attachments/SURP_2019_Proposal 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/01.ju.0001109820.51058.5a.29f1.jpg",
+   "Notes/90 System/Attachments/01.ju.0001109820.51058.5a.29f1.jpg"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/UROP_2019_Proposal.pdf",
+   "Notes/90 System/Attachments/UROP_2019_Proposal.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/374.pdf",
+   "Notes/90 System/Attachments/374.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/SURP_2019_Proposal.pdf",
+   "Notes/90 System/Attachments/SURP_2019_Proposal.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/UROP_Abouzari.pdf",
+   "Notes/90 System/Attachments/UROP_Abouzari.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/MDP_2019_Proposal.pdf",
+   "Notes/90 System/Attachments/MDP_2019_Proposal.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Allens-classification-of-fingertip-injury-Type-I-Only-finger-pulp-is-injured-Type-II_W640.jpg",
+   "Notes/90 System/Attachments/Allens-classification-of-fingertip-injury-Type-I-Only-finger-pulp-is-injured-Type-II_W640.jpg"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/MDP_2018_Proposal.pdf",
+   "Notes/90 System/Attachments/MDP_2018_Proposal.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Outcomes_of_Lung_Transplantation_Recipients_Requiring_Massive_Transfusions_Report.pdf",
+   "Notes/90 System/Attachments/Outcomes_of_Lung_Transplantation_Recipients_Requiring_Massive_Transfusions_Report.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/(Weiss)20060720 2.pdf",
+   "Notes/90 System/Attachments/(Weiss)20060720 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/10.1126_sciadv.abl3522.pdf",
+   "Notes/90 System/Attachments/10.1126_sciadv.abl3522.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/HL_BPBI_ASPN_final_07.08.24.pdf",
+   "Notes/90 System/Attachments/HL_BPBI_ASPN_final_07.08.24.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/UROP_2019_Proposal 2.pdf",
+   "Notes/90 System/Attachments/UROP_2019_Proposal 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/!Josh_COVID_Trends.pdf",
+   "Notes/90 System/Attachments/!Josh_COVID_Trends.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/OnlPerc_D9.pdf",
+   "Notes/90 System/Attachments/OnlPerc_D9.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Mechanism_11_05_18 2.pdf",
+   "Notes/90 System/Attachments/Mechanism_11_05_18 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/KarenSymptomslateralityinMDpdf 1.pdf",
+   "Notes/90 System/Attachments/KarenSymptomslateralityinMDpdf 1.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/1918 Bunnell Tendons.pdf",
+   "Notes/90 System/Attachments/1918 Bunnell Tendons.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/CSPS2022.pdf",
+   "Notes/90 System/Attachments/CSPS2022.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/1-s2.0-S0090429525013317-main.pdf",
+   "Notes/90 System/Attachments/1-s2.0-S0090429525013317-main.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/01.ju.0001109820.51058.5a.29f2.jpg",
+   "Notes/90 System/Attachments/01.ju.0001109820.51058.5a.29f2.jpg"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/finger_pulleys_2.jpg",
+   "Notes/90 System/Attachments/finger_pulleys_2.jpg"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Untitled 2.png",
+   "Notes/90 System/Attachments/Untitled 2.png"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/3807829.jpg",
+   "Notes/90 System/Attachments/3807829.jpg"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/10.1177_07488068221141168.pdf",
+   "Notes/90 System/Attachments/10.1177_07488068221141168.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/1-s2.0-S1043181023000064.pdf",
+   "Notes/90 System/Attachments/1-s2.0-S1043181023000064.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/CSPS2022 1 2.pdf",
+   "Notes/90 System/Attachments/CSPS2022 1 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Untitled.png",
+   "Notes/90 System/Attachments/Untitled.png"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/CSPS2022 1.pdf",
+   "Notes/90 System/Attachments/CSPS2022 1.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/oral-03-00009-g001.png",
+   "Notes/90 System/Attachments/oral-03-00009-g001.png"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/10.1177_15589447211057297-fig1.jpg",
+   "Notes/90 System/Attachments/10.1177_15589447211057297-fig1.jpg"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Finkelstein-Test-1.png",
+   "Notes/90 System/Attachments/Finkelstein-Test-1.png"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Mechanism_11_05_18.pdf",
+   "Notes/90 System/Attachments/Mechanism_11_05_18.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/One hundred most‐cited articles in head and ne.pdf",
+   "Notes/90 System/Attachments/One hundred most‐cited articles in head and ne.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Screenshot 2025-04-05 at 1.52.20 PM.png",
+   "Notes/90 System/Attachments/Screenshot 2025-04-05 at 1.52.20 PM.png"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/radwiukjhve.pdf",
+   "Notes/90 System/Attachments/radwiukjhve.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/640px-ECU_synergy_test_physical_exam.jpg",
+   "Notes/90 System/Attachments/640px-ECU_synergy_test_physical_exam.jpg"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/(Weiss)20110518.pdf",
+   "Notes/90 System/Attachments/(Weiss)20110518.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Meteorological_D6 2.pdf",
+   "Notes/90 System/Attachments/Meteorological_D6 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Screenshot 2025-07-16 at 10.56.10 AM.png",
+   "Notes/90 System/Attachments/Screenshot 2025-07-16 at 10.56.10 AM.png"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Outcomes20of20Lung20Transplantation20Recipients20Requiring20Massive20Transfusions20Report.pdf",
+   "Notes/90 System/Attachments/Outcomes20of20Lung20Transplantation20Recipients20Requiring20Massive20Transfusions20Report.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Leis_Proposal.pdf",
+   "Notes/90 System/Attachments/Leis_Proposal.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/(Weiss)20060720.pdf",
+   "Notes/90 System/Attachments/(Weiss)20060720.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/UROP_Abouzari 2.pdf",
+   "Notes/90 System/Attachments/UROP_Abouzari 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/28192 MedMedia Solutions - 2025 Research Day Program - FINAL_for posting.pdf",
+   "Notes/90 System/Attachments/28192 MedMedia Solutions - 2025 Research Day Program - FINAL_for posting.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/a-The-line-P-demonstrates-the-surface-marking-of-the-thoracoacromial-trunk-C_W640.jpg",
+   "Notes/90 System/Attachments/a-The-line-P-demonstrates-the-surface-marking-of-the-thoracoacromial-trunk-C_W640.jpg"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/rad3a3fbaha.pdf",
+   "Notes/90 System/Attachments/rad3a3fbaha.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/10.1177_07488068221141168 2.pdf",
+   "Notes/90 System/Attachments/10.1177_07488068221141168 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Outcomes_of_Lung_Transplantation_Recipients_Requiring_Massive_Transfusions_Report 2.pdf",
+   "Notes/90 System/Attachments/Outcomes_of_Lung_Transplantation_Recipients_Requiring_Massive_Transfusions_Report 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Mechanism_04_15_19.pdf",
+   "Notes/90 System/Attachments/Mechanism_04_15_19.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/OnlPerc_D9 2.pdf",
+   "Notes/90 System/Attachments/OnlPerc_D9 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Mechanism_04_15_19 2.pdf",
+   "Notes/90 System/Attachments/Mechanism_04_15_19 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/2003 Nonop Boxers RCT.pdf",
+   "Notes/90 System/Attachments/2003 Nonop Boxers RCT.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Screenshot 2025-07-16 at 10.57.30 AM.png",
+   "Notes/90 System/Attachments/Screenshot 2025-07-16 at 10.57.30 AM.png"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Screen_Shot_2022-10-20_at_9.21.00_PM.png",
+   "Notes/90 System/Attachments/Screen_Shot_2022-10-20_at_9.21.00_PM.png"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/Fovea-Sign.jpg",
+   "Notes/90 System/Attachments/Fovea-Sign.jpg"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/ANS_2024_Selected_POSTER_Abstracts-in_order_of_presentation.pdf",
+   "Notes/90 System/Attachments/ANS_2024_Selected_POSTER_Abstracts-in_order_of_presentation.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/(Weiss)20041519 2.pdf",
+   "Notes/90 System/Attachments/(Weiss)20041519 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/2025 Research Day Poster Directory_v6.pdf",
+   "Notes/90 System/Attachments/2025 Research Day Poster Directory_v6.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/TSP_CJU_63408.pdf",
+   "Notes/90 System/Attachments/TSP_CJU_63408.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/1-s2.0-S0196070925001620-main.pdf",
+   "Notes/90 System/Attachments/1-s2.0-S0196070925001620-main.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Attachments/MDP_2018_Proposal 2.pdf",
+   "Notes/90 System/Attachments/MDP_2018_Proposal 2.pdf"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/fourth year malinzak discussion.md",
+   "Notes/40 Career/fourth year malinzak discussion.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Tran, Melissa (2).md",
+   "Notes/40 Career/Tran, Melissa (2).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Hammert, Warren (1).md",
+   "Notes/40 Career/Hammert, Warren (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Joh, Dan (4).md",
+   "Notes/40 Career/Joh, Dan (4).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/MSPE Comments.md",
+   "Notes/40 Career/MSPE Comments.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Sisk, Geoffroy (2).md",
+   "Notes/40 Career/Sisk, Geoffroy (2).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Joh, Dan (3).md",
+   "Notes/40 Career/Joh, Dan (3).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Yi, Victoria (1).md",
+   "Notes/40 Career/Yi, Victoria (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Emovon, Emmanuel (2).md",
+   "Notes/40 Career/Emovon, Emmanuel (2).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Mentorship.md",
+   "Notes/40 Career/Mentorship.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Mithani, Suhail (1).md",
+   "Notes/40 Career/Mithani, Suhail (1).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Joh, Dan (2).md",
+   "Notes/40 Career/Joh, Dan (2).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Mithani, Suhail (2).md",
+   "Notes/40 Career/Mithani, Suhail (2).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Sisk, Geoffrey (3).md",
+   "Notes/40 Career/Sisk, Geoffrey (3).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Emovon, Emmanuel (3).md",
+   "Notes/40 Career/Emovon, Emmanuel (3).md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/GSPS — Keanu.md",
+   "Notes/40 Career/GSPS — Keanu.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Step 2 Plan.md",
+   "Notes/40 Career/Step 2 Plan.md"
+  ],
+  [
+   "Notes/(2) Repository/Notes/Career/Phillips, Brett (2).md",
+   "Notes/40 Career/Phillips, Brett (2).md"
+  ],
+  [
+   "Notes/(2) Repository/space/def.json",
+   "Notes/_Archive/Make.md Spaces/(2) Repository/space/def.json"
+  ],
+  [
+   "Notes/(0) Sort/Cleft Lip Repair.md",
+   "Notes/10 Clinical/Craniofacial/Cleft Lip Repair (Procedure).md"
+  ],
+  [
+   "Notes/(0) Sort/1-s2.0-S0894113026000682-main.pdf",
+   "Notes/90 System/Attachments/1-s2.0-S0894113026000682-main.pdf"
+  ],
+  [
+   "Notes/(0) Sort/Cleft Lip.md",
+   "Notes/10 Clinical/Craniofacial/Cleft Lip (Pathology).md"
+  ],
+  [
+   "Notes/(0) Sort/(0) Sort.md",
+   "Notes/_Archive/Folder Notes/(0) Sort.md"
+  ],
+  [
+   "Notes/(0) Sort/CuTS Therapy M1.md",
+   "Notes/20 Research/Projects/Hammert/CuTS Therapy M1.md"
+  ],
+  [
+   "Notes/(0) Sort/Dermoid Cyst Excision.md",
+   "Notes/10 Clinical/Craniofacial/Dermoid Cyst Excision (Procedure).md"
+  ],
+  [
+   "Notes/(0) Sort/Dermoid Cyst.md",
+   "Notes/10 Clinical/Craniofacial/Dermoid Cyst (Pathology).md"
+  ],
+  [
+   "Notes/(0) Sort/space/def.json",
+   "Notes/_Archive/Make.md Spaces/(0) Sort/space/def.json"
+  ],
+  [
+   "Notes/space/context.mdb",
+   "Notes/_Archive/Make.md Spaces/space/context.mdb"
+  ],
+  [
+   "Notes/space/def.json",
+   "Notes/_Archive/Make.md Spaces/space/def.json"
+  ],
+  [
+   "Notes/(3) Textbooks/(3) Textbooks.md",
+   "Notes/_Archive/Folder Notes/(3) Textbooks » (3) Textbooks.md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(005) Principles of Microsurgery/Free Flap Take-Back and Microvascular Salvage.md",
+   "Notes/10 Clinical/General/Free Flap Take-Back (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(013) Patient Safety in Plastic Surgery/Central Venous Catheter.md",
+   "Notes/10 Clinical/General/Central Line Placement (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(013) Patient Safety in Plastic Surgery/Line Removal.md",
+   "Notes/10 Clinical/General/Line Removal (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(010) Principles of Tissue Expansion/Tissue Expander Removal - Exchange.md",
+   "Notes/10 Clinical/General/Tissue Expander Exchange (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(010) Principles of Tissue Expansion/Tissue Expander.md",
+   "Notes/10 Clinical/General/Tissue Expander Placement (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(010) Principles of Tissue Expansion/DermaClose Exchange.md",
+   "Notes/10 Clinical/Skin/DermaClose Placement (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(002) Basic Science of Wound Healing and Management of Chronic Wounds/Chronic Wound.md",
+   "Notes/10 Clinical/General/Chronic Wound (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(002) Basic Science of Wound Healing and Management of Chronic Wounds/Necrotizing Soft Tissue Infection Debridement and Reconstruction.md",
+   "Notes/10 Clinical/General/NSTI Debridement (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(002) Basic Science of Wound Healing and Management of Chronic Wounds/Wound Vacuum.md",
+   "Notes/10 Clinical/General/Negative Pressure Wound Therapy (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(011) Principles of Local and Regional Anesthesia and Procedural Sedation/Nerve Blocks and Local Anesthesia.md",
+   "Notes/10 Clinical/General/Local Anesthesia and Nerve Blocks (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(003) Management of Scars/(003) Management of Scars.md",
+   "Notes/_Archive/Folder Notes/(3) Textbooks » Grabb and Smith » Part 1. Principles, Techniques, and Basic Science » (003) Management of Scars » (003) Management of Scars.md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(003) Management of Scars/Keloids.md",
+   "Notes/10 Clinical/Skin/Keloid (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(003) Management of Scars/Scar.md",
+   "Notes/10 Clinical/Skin/Scar (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(003) Management of Scars/space/def.json",
+   "Notes/_Archive/Make.md Spaces/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(003) Management of Scars/space/def.json"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(006) Concepts of Skin Grafts and Skin Substitutes/Skin Graft.md",
+   "Notes/10 Clinical/General/Skin Graft (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(008) Principles of Nerve Repair and Reconstruction and Neuroma Management/Regenerative Peripheral Nerve Interface.md",
+   "Notes/10 Clinical/General/Regenerative Peripheral Nerve Interface (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(008) Principles of Nerve Repair and Reconstruction and Neuroma Management/Digital Nerve Repair.md",
+   "Notes/10 Clinical/Hand/Digital Nerve Repair (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(001) Fundamental Principles of Plastic Surgery/Hardware Removal.md",
+   "Notes/10 Clinical/General/Hardware Removal (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(001) Fundamental Principles of Plastic Surgery/Preoperative Optimization.md",
+   "Notes/10 Clinical/General/Preoperative Optimization (Reference).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(105) Rheumatoid Arthritis and Inflammatory Arthropathies/Rheumatoid Arthritis.md",
+   "Notes/10 Clinical/Hand/Rheumatoid Arthritis (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(100) Vascular Disorders of the Upper Extremity/Extremity Ischemia.md",
+   "Notes/10 Clinical/Hand/Extremity Ischemia (Consult).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(102) Compartment Syndrome of the Upper Extremity/Compartment Syndrome.md",
+   "Notes/10 Clinical/Hand/Compartment Syndrome (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(088) Distal Radius and Forearm Fractures/Distal Radius Fracture.md",
+   "Notes/10 Clinical/Hand/Distal Radius Fracture (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(088) Distal Radius and Forearm Fractures/Distal Radius Fracture Open Reduction and Internal Fixation.md",
+   "Notes/10 Clinical/Hand/Distal Radius ORIF (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(080) Hand Infections/Cellulitis.md",
+   "Notes/10 Clinical/General/Cellulitis (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(080) Hand Infections/Septic Arthritis.md",
+   "Notes/10 Clinical/Hand/Septic Arthritis (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(082) Management of Compression Neuropathies of the Upper Extremity/Carpal Tunnel Syndrome.md",
+   "Notes/10 Clinical/Hand/Carpal Tunnel Syndrome (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(082) Management of Compression Neuropathies of the Upper Extremity/Carpal Tunnel Release.md",
+   "Notes/10 Clinical/Hand/Carpal Tunnel Release (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(082) Management of Compression Neuropathies of the Upper Extremity/Cubital Tunnel Syndrome.md",
+   "Notes/10 Clinical/Hand/Cubital Tunnel Syndrome (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(081) Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries/Finger Amputation and Debridement.md",
+   "Notes/10 Clinical/Hand/Revision Amputation (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(081) Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries/Finger Laceration.md",
+   "Notes/10 Clinical/Hand/Finger Laceration (Consult).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(081) Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries/Thenar Flap.md",
+   "Notes/10 Clinical/Hand/Thenar Flap (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(107) Bony Reconstruction of the Upper Extremity/Bone Grafting.md",
+   "Notes/10 Clinical/General/Bone Graft (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(090) Extensor Tendon Repair and Reconstruction/Mallet Finger.md",
+   "Notes/10 Clinical/Hand/Mallet Finger (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(079) Principles of Bone Fixation/Splinting.md",
+   "Notes/10 Clinical/Hand/Hand Splinting (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(106) Osteoarthritis of the Hand and Wrist/Carpometacarpal Osteoarthritis.md",
+   "Notes/10 Clinical/Hand/Thumb CMC Arthritis (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(086) Management of Hand Fractures and Fracture Dislocations/Metacarpal Fracture Management.md",
+   "Notes/10 Clinical/Hand/Metacarpal Fracture Fixation (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(086) Management of Hand Fractures and Fracture Dislocations/Metacarpal Fracture.md",
+   "Notes/10 Clinical/Hand/Metacarpal Fracture (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(086) Management of Hand Fractures and Fracture Dislocations/Distal Phalanx Fracture.md",
+   "Notes/10 Clinical/Hand/Distal Phalanx Fracture (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(086) Management of Hand Fractures and Fracture Dislocations/Closed Reduction and Percutaneous Pinning (CRPP).md",
+   "Notes/10 Clinical/Hand/Hand Fracture CRPP (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(091) Tendinopathies of the Upper Extremity/Trigger Finger.md",
+   "Notes/10 Clinical/Hand/Trigger Finger (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(091) Tendinopathies of the Upper Extremity/de Quervain's Tenosynovitis.md",
+   "Notes/10 Clinical/Hand/De Quervain Tenosynovitis (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(091) Tendinopathies of the Upper Extremity/Trigger Finger Release.md",
+   "Notes/10 Clinical/Hand/Trigger Finger Release (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(091) Tendinopathies of the Upper Extremity/de Quervain's Release.md",
+   "Notes/10 Clinical/Hand/De Quervain Release (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(091) Tendinopathies of the Upper Extremity/Distal Bicep Rupture Repair.md",
+   "Notes/10 Clinical/Hand/Distal Biceps Repair (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(091) Tendinopathies of the Upper Extremity/Corticosteroid Injection.md",
+   "Notes/10 Clinical/Hand/Hand Steroid Injection (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(094) Ligament Injuries of the Wrist/Triangular Fibrocartilage Complex Injury.md",
+   "Notes/10 Clinical/Hand/TFCC Injury (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(098) Dupuytren Disease/Dupuytren's Disease.md",
+   "Notes/10 Clinical/Hand/Dupuytren Disease (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 5. Aesthetic Surgery/(049) Fat Grafting in Plastic Surgery/Fat Grafting.md",
+   "Notes/10 Clinical/Aesthetic/Fat Grafting (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 5. Aesthetic Surgery/(055) Aesthetic Rhinoplasty/Rhinoplasty.md",
+   "Notes/10 Clinical/Aesthetic/Rhinoplasty (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 5. Aesthetic Surgery/(051) Blepharoplasty/Blepharoplasty.md",
+   "Notes/10 Clinical/Aesthetic/Blepharoplasty (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 7. Body Contouring/(075) Liposuction, Abdominoplasty, and Belt Lipectomy/Abdominoplasty and Panniculectomy.md",
+   "Notes/10 Clinical/Trunk/Abdominoplasty and Panniculectomy (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 3. Congenital Anomalies and Pediatric Plastic Surgery/(032) Management of Velopharyngeal Dysfunction/Velopharyngeal Insufficiency.md",
+   "Notes/10 Clinical/Craniofacial/Velopharyngeal Insufficiency Surgery (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 3. Congenital Anomalies and Pediatric Plastic Surgery/(025) Vascular Anomalies/Vascular Malformation Excision.md",
+   "Notes/10 Clinical/Skin/Vascular Malformation Excision (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 3. Congenital Anomalies and Pediatric Plastic Surgery/(031) Ear Reconstruction/Earlobe Complex Closure.md",
+   "Notes/10 Clinical/Head & Neck/Earlobe Repair (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 3. Congenital Anomalies and Pediatric Plastic Surgery/(031) Ear Reconstruction/Accessory Tragus Excision.md",
+   "Notes/10 Clinical/Craniofacial/Accessory Tragus Excision (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 3. Congenital Anomalies and Pediatric Plastic Surgery/(026) Nonsyndromic Craniosynostosis and Deformational Plagiocephaly/Cranioplasty.md",
+   "Notes/10 Clinical/Craniofacial/Cranioplasty (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 3. Congenital Anomalies and Pediatric Plastic Surgery/(026) Nonsyndromic Craniosynostosis and Deformational Plagiocephaly/Craniosynostosis.md",
+   "Notes/10 Clinical/Craniofacial/Craniosynostosis (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 3. Congenital Anomalies and Pediatric Plastic Surgery/(026) Nonsyndromic Craniosynostosis and Deformational Plagiocephaly/Posterior Cranial Vault Reconstruction.md",
+   "Notes/10 Clinical/Craniofacial/Posterior Vault Remodeling (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 3. Congenital Anomalies and Pediatric Plastic Surgery/(022) Cleft Lip and Palate Principles and Treatment/Cleft Rhinoplasty.md",
+   "Notes/10 Clinical/Craniofacial/Cleft Rhinoplasty (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 3. Congenital Anomalies and Pediatric Plastic Surgery/(022) Cleft Lip and Palate Principles and Treatment/Alveolar Bone Graft.md",
+   "Notes/10 Clinical/Craniofacial/Alveolar Bone Graft (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 3. Congenital Anomalies and Pediatric Plastic Surgery/(022) Cleft Lip and Palate Principles and Treatment/Cleft Palate Repair.md",
+   "Notes/10 Clinical/Craniofacial/Cleft Palate Repair (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 6. Breast/(068) Options in Autologous Breast Reconstruction/DIEP Flap Breast Reconstruction.md",
+   "Notes/10 Clinical/Breast/DIEP Flap (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 6. Breast/(066) Breast Reconstruction—Prosthetic Techniques/Breast Implant (Prosthetic Reconstruction).md",
+   "Notes/10 Clinical/Breast/Implant-Based Breast Reconstruction (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 6. Breast/(065) Breast Cancer/Mastectomy.md",
+   "Notes/10 Clinical/Breast/Mastectomy (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 6. Breast/(062) Augmentation Mammoplasty, Mastopexy, and Augmentation Mastopexy/Breast Augmentation.md",
+   "Notes/10 Clinical/Breast/Breast Augmentation (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 6. Breast/(062) Augmentation Mammoplasty, Mastopexy, and Augmentation Mastopexy/Mastopexy.md",
+   "Notes/10 Clinical/Breast/Mastopexy (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 6. Breast/(063) Breast Reduction/Breast Reduction.md",
+   "Notes/10 Clinical/Breast/Breast Reduction (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 2. Skin and Soft Tissue/(017) Benign and Malignant Dermatologic Conditions/Melanocytic Lesion Excision.md",
+   "Notes/10 Clinical/Skin/Melanocytic Lesion Excision (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 2. Skin and Soft Tissue/(017) Benign and Malignant Dermatologic Conditions/Cyst Resection.md",
+   "Notes/10 Clinical/Skin/Cyst Excision (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 2. Skin and Soft Tissue/(017) Benign and Malignant Dermatologic Conditions/Nevus Sebaceus of Jadassohn.md",
+   "Notes/10 Clinical/Skin/Nevus Sebaceus Excision (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 2. Skin and Soft Tissue/(017) Benign and Malignant Dermatologic Conditions/Cutaneous Squamous Cell Carcinoma.md",
+   "Notes/10 Clinical/Skin/Cutaneous Squamous Cell Carcinoma (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 2. Skin and Soft Tissue/(017) Benign and Malignant Dermatologic Conditions/Lesion Removal.md",
+   "Notes/10 Clinical/Skin/Congenital Nevus Excision (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 2. Skin and Soft Tissue/(017) Benign and Malignant Dermatologic Conditions/Post-Auricular Mass Excision.md",
+   "Notes/10 Clinical/Head & Neck/Postauricular Mass Excision (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 2. Skin and Soft Tissue/(018) Thermal, Chemical, and Electrical Injuries/IV Infiltrate.md",
+   "Notes/10 Clinical/General/Extravasation Injury (Consult).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(111) Perineal Reconstruction/Bilateral Inferior Gluteal Artery Perforator Flap for Perineal Reconstruction.md",
+   "Notes/10 Clinical/Trunk/IGAP Flap Perineal Reconstruction (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(110) Lower Extremity, Foot, and Ankle Reconstruction/Lower Extremity Coverage Consult.md",
+   "Notes/10 Clinical/Lower Extremity/Lower Extremity Coverage (Consult).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(110) Lower Extremity, Foot, and Ankle Reconstruction/Morel-Lavallee Lesion.md",
+   "Notes/10 Clinical/Lower Extremity/Morel-Lavallée Lesion (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(110) Lower Extremity, Foot, and Ankle Reconstruction/Gastrocnemius Muscle Flap.md",
+   "Notes/10 Clinical/Lower Extremity/Gastrocnemius Flap (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(110) Lower Extremity, Foot, and Ankle Reconstruction/Soleus Muscle Flap.md",
+   "Notes/10 Clinical/Lower Extremity/Soleus Flap (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(110) Lower Extremity, Foot, and Ankle Reconstruction/Morel-Lavallee Lesion Debridement.md",
+   "Notes/10 Clinical/Lower Extremity/Morel-Lavallée Debridement (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(113) Pressure Injury Management and Reconstruction/Pressure Injury.md",
+   "Notes/10 Clinical/Trunk/Pressure Injury (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(113) Pressure Injury Management and Reconstruction/Sacral Decubitus Ulcer Debridement.md",
+   "Notes/10 Clinical/Trunk/Pressure Injury Debridement (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(108) Reconstruction of the Chest, Sternum, and Posterior Trunk/Pectoralis Flap.md",
+   "Notes/10 Clinical/Trunk/Pectoralis Major Flap (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(108) Reconstruction of the Chest, Sternum, and Posterior Trunk/Paraspinous Flap.md",
+   "Notes/10 Clinical/Trunk/Paraspinous Flap (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(109) Abdominal Wall Reconstruction/Hernia Repair.md",
+   "Notes/10 Clinical/Trunk/Abdominal Wall Reconstruction (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(109) Abdominal Wall Reconstruction/Vertical Rectus Abdominis Myocutaneous flap.md",
+   "Notes/10 Clinical/Trunk/VRAM Flap (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(037) Neuroplastic and Reconstructive Surgery, Management of Complex Scalp and Skull Defects/Scalp SCC Excision and Reconstruction.md",
+   "Notes/_Archive/Duplicates/Scalp SCC Excision and Reconstruction.md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(037) Neuroplastic and Reconstructive Surgery, Management of Complex Scalp and Skull Defects/Scalp Reconstruction.md",
+   "Notes/10 Clinical/Head & Neck/Scalp Reconstruction (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(041) Facial Paralysis/Fascia Lata Graft for Oral Commissure Suspension.md",
+   "Notes/10 Clinical/Head & Neck/Fascia Lata Commissure Suspension (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(035) Skeletal and Soft Tissue Injuries of the Face/Orbital Wall Fractures.md",
+   "Notes/10 Clinical/Craniofacial/Orbital Fracture (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(035) Skeletal and Soft Tissue Injuries of the Face/Facial Laceration.md",
+   "Notes/10 Clinical/Head & Neck/Facial Laceration (Consult).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(035) Skeletal and Soft Tissue Injuries of the Face/Mandibular Fixation.md",
+   "Notes/10 Clinical/Craniofacial/Mandible ORIF and MMF (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(035) Skeletal and Soft Tissue Injuries of the Face/Auricular Hematoma.md",
+   "Notes/10 Clinical/Head & Neck/Auricular Hematoma (Consult).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(035) Skeletal and Soft Tissue Injuries of the Face/Zygomaticomaxillary Complex Fracture ORIF.md",
+   "Notes/10 Clinical/Craniofacial/ZMC Fracture ORIF (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(035) Skeletal and Soft Tissue Injuries of the Face/Nasal Fracture Fixation.md",
+   "Notes/10 Clinical/Craniofacial/Nasal Fracture Reduction (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(035) Skeletal and Soft Tissue Injuries of the Face/Scalp Laceration.md",
+   "Notes/10 Clinical/Head & Neck/Scalp Laceration (Consult).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(035) Skeletal and Soft Tissue Injuries of the Face/Facial Injuries.md",
+   "Notes/10 Clinical/Craniofacial/Facial Trauma (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(035) Skeletal and Soft Tissue Injuries of the Face/Mandibular Fracture.md",
+   "Notes/10 Clinical/Craniofacial/Mandible Fracture (Pathology).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(035) Skeletal and Soft Tissue Injuries of the Face/Tongue Laceration.md",
+   "Notes/10 Clinical/Head & Neck/Tongue Laceration (Consult).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(035) Skeletal and Soft Tissue Injuries of the Face/Craniomaxillofacial Fracture Open Reduction and Internal Fixation.md",
+   "Notes/10 Clinical/Craniofacial/Facial Fracture ORIF (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(042) Mandible Reconstruction/Chimeric Osseous Scapular Free Flap.md",
+   "Notes/10 Clinical/Head & Neck/Scapular Free Flap (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(042) Mandible Reconstruction/Free Flap Debulking and Revision.md",
+   "Notes/10 Clinical/General/Free Flap Debulking (Procedure).md"
+  ],
+  [
+   "Notes/(3) Textbooks/Grabb and Smith/Part 4. Head and Neck/(043) Reconstruction of the Oral Cavity, Pharynx, and Esophagus/Supercharged Jejunal Flap.md",
+   "Notes/10 Clinical/Head & Neck/Supercharged Jejunal Flap (Procedure).md"
+  ],
+  [
+   "Tags/Tags.md",
+   "Notes/_Archive/Folder Notes/Tags.md"
+  ]
+ ],
+ "renames": {
+  "(1) Research": "(1) Research » (1) Research",
+  "(2) Repository": "(2) Repository » (2) Repository",
+  "Notes": "(2) Repository » Notes » Notes",
+  "Cleft Lip Repair": "Cleft Lip Repair (Procedure)",
+  "Cleft Lip": "Cleft Lip (Pathology)",
+  "Dermoid Cyst Excision": "Dermoid Cyst Excision (Procedure)",
+  "Dermoid Cyst": "Dermoid Cyst (Pathology)",
+  "(3) Textbooks": "(3) Textbooks » (3) Textbooks",
+  "Free Flap Take-Back and Microvascular Salvage": "Free Flap Take-Back (Procedure)",
+  "Central Venous Catheter": "Central Line Placement (Procedure)",
+  "Line Removal": "Line Removal (Procedure)",
+  "Tissue Expander Removal - Exchange": "Tissue Expander Exchange (Procedure)",
+  "Tissue Expander": "Tissue Expander Placement (Procedure)",
+  "DermaClose Exchange": "DermaClose Placement (Procedure)",
+  "Chronic Wound": "Chronic Wound (Pathology)",
+  "Necrotizing Soft Tissue Infection Debridement and Reconstruction": "NSTI Debridement (Procedure)",
+  "Wound Vacuum": "Negative Pressure Wound Therapy (Procedure)",
+  "Nerve Blocks and Local Anesthesia": "Local Anesthesia and Nerve Blocks (Procedure)",
+  "(003) Management of Scars": "(3) Textbooks » Grabb and Smith » Part 1. Principles, Techniques, and Basic Science » (003) Management of Scars » (003) Management of Scars",
+  "Keloids": "Keloid (Pathology)",
+  "Scar": "Scar (Pathology)",
+  "Skin Graft": "Skin Graft (Procedure)",
+  "Regenerative Peripheral Nerve Interface": "Regenerative Peripheral Nerve Interface (Procedure)",
+  "Digital Nerve Repair": "Digital Nerve Repair (Procedure)",
+  "Hardware Removal": "Hardware Removal (Procedure)",
+  "Preoperative Optimization": "Preoperative Optimization (Reference)",
+  "Rheumatoid Arthritis": "Rheumatoid Arthritis (Pathology)",
+  "Extremity Ischemia": "Extremity Ischemia (Consult)",
+  "Compartment Syndrome": "Compartment Syndrome (Pathology)",
+  "Distal Radius Fracture": "Distal Radius Fracture (Pathology)",
+  "Distal Radius Fracture Open Reduction and Internal Fixation": "Distal Radius ORIF (Procedure)",
+  "Cellulitis": "Cellulitis (Pathology)",
+  "Septic Arthritis": "Septic Arthritis (Pathology)",
+  "Carpal Tunnel Syndrome": "Carpal Tunnel Syndrome (Pathology)",
+  "Carpal Tunnel Release": "Carpal Tunnel Release (Procedure)",
+  "Cubital Tunnel Syndrome": "Cubital Tunnel Syndrome (Pathology)",
+  "Finger Amputation and Debridement": "Revision Amputation (Procedure)",
+  "Finger Laceration": "Finger Laceration (Consult)",
+  "Thenar Flap": "Thenar Flap (Procedure)",
+  "Bone Grafting": "Bone Graft (Procedure)",
+  "Mallet Finger": "Mallet Finger (Pathology)",
+  "Splinting": "Hand Splinting (Procedure)",
+  "Carpometacarpal Osteoarthritis": "Thumb CMC Arthritis (Pathology)",
+  "Metacarpal Fracture Management": "Metacarpal Fracture Fixation (Procedure)",
+  "Metacarpal Fracture": "Metacarpal Fracture (Pathology)",
+  "Distal Phalanx Fracture": "Distal Phalanx Fracture (Pathology)",
+  "Closed Reduction and Percutaneous Pinning (CRPP)": "Hand Fracture CRPP (Procedure)",
+  "Trigger Finger": "Trigger Finger (Pathology)",
+  "de Quervain's Tenosynovitis": "De Quervain Tenosynovitis (Pathology)",
+  "Trigger Finger Release": "Trigger Finger Release (Procedure)",
+  "de Quervain's Release": "De Quervain Release (Procedure)",
+  "Distal Bicep Rupture Repair": "Distal Biceps Repair (Procedure)",
+  "Corticosteroid Injection": "Hand Steroid Injection (Procedure)",
+  "Triangular Fibrocartilage Complex Injury": "TFCC Injury (Pathology)",
+  "Dupuytren's Disease": "Dupuytren Disease (Pathology)",
+  "Fat Grafting": "Fat Grafting (Procedure)",
+  "Rhinoplasty": "Rhinoplasty (Procedure)",
+  "Blepharoplasty": "Blepharoplasty (Procedure)",
+  "Abdominoplasty and Panniculectomy": "Abdominoplasty and Panniculectomy (Procedure)",
+  "Velopharyngeal Insufficiency": "Velopharyngeal Insufficiency Surgery (Procedure)",
+  "Vascular Malformation Excision": "Vascular Malformation Excision (Procedure)",
+  "Earlobe Complex Closure": "Earlobe Repair (Procedure)",
+  "Accessory Tragus Excision": "Accessory Tragus Excision (Procedure)",
+  "Cranioplasty": "Cranioplasty (Procedure)",
+  "Craniosynostosis": "Craniosynostosis (Pathology)",
+  "Posterior Cranial Vault Reconstruction": "Posterior Vault Remodeling (Procedure)",
+  "Cleft Rhinoplasty": "Cleft Rhinoplasty (Procedure)",
+  "Alveolar Bone Graft": "Alveolar Bone Graft (Procedure)",
+  "Cleft Palate Repair": "Cleft Palate Repair (Procedure)",
+  "DIEP Flap Breast Reconstruction": "DIEP Flap (Procedure)",
+  "Breast Implant (Prosthetic Reconstruction)": "Implant-Based Breast Reconstruction (Procedure)",
+  "Mastectomy": "Mastectomy (Procedure)",
+  "Breast Augmentation": "Breast Augmentation (Procedure)",
+  "Mastopexy": "Mastopexy (Procedure)",
+  "Breast Reduction": "Breast Reduction (Procedure)",
+  "Melanocytic Lesion Excision": "Melanocytic Lesion Excision (Procedure)",
+  "Cyst Resection": "Cyst Excision (Procedure)",
+  "Nevus Sebaceus of Jadassohn": "Nevus Sebaceus Excision (Procedure)",
+  "Cutaneous Squamous Cell Carcinoma": "Cutaneous Squamous Cell Carcinoma (Pathology)",
+  "Lesion Removal": "Congenital Nevus Excision (Procedure)",
+  "Post-Auricular Mass Excision": "Postauricular Mass Excision (Procedure)",
+  "IV Infiltrate": "Extravasation Injury (Consult)",
+  "Bilateral Inferior Gluteal Artery Perforator Flap for Perineal Reconstruction": "IGAP Flap Perineal Reconstruction (Procedure)",
+  "Lower Extremity Coverage Consult": "Lower Extremity Coverage (Consult)",
+  "Morel-Lavallee Lesion": "Morel-Lavallée Lesion (Pathology)",
+  "Gastrocnemius Muscle Flap": "Gastrocnemius Flap (Procedure)",
+  "Soleus Muscle Flap": "Soleus Flap (Procedure)",
+  "Morel-Lavallee Lesion Debridement": "Morel-Lavallée Debridement (Procedure)",
+  "Pressure Injury": "Pressure Injury (Pathology)",
+  "Sacral Decubitus Ulcer Debridement": "Pressure Injury Debridement (Procedure)",
+  "Pectoralis Flap": "Pectoralis Major Flap (Procedure)",
+  "Paraspinous Flap": "Paraspinous Flap (Procedure)",
+  "Hernia Repair": "Abdominal Wall Reconstruction (Procedure)",
+  "Vertical Rectus Abdominis Myocutaneous flap": "VRAM Flap (Procedure)",
+  "Scalp Reconstruction": "Scalp Reconstruction (Procedure)",
+  "Fascia Lata Graft for Oral Commissure Suspension": "Fascia Lata Commissure Suspension (Procedure)",
+  "Orbital Wall Fractures": "Orbital Fracture (Pathology)",
+  "Facial Laceration": "Facial Laceration (Consult)",
+  "Mandibular Fixation": "Mandible ORIF and MMF (Procedure)",
+  "Auricular Hematoma": "Auricular Hematoma (Consult)",
+  "Zygomaticomaxillary Complex Fracture ORIF": "ZMC Fracture ORIF (Procedure)",
+  "Nasal Fracture Fixation": "Nasal Fracture Reduction (Procedure)",
+  "Scalp Laceration": "Scalp Laceration (Consult)",
+  "Facial Injuries": "Facial Trauma (Pathology)",
+  "Mandibular Fracture": "Mandible Fracture (Pathology)",
+  "Tongue Laceration": "Tongue Laceration (Consult)",
+  "Craniomaxillofacial Fracture Open Reduction and Internal Fixation": "Facial Fracture ORIF (Procedure)",
+  "Chimeric Osseous Scapular Free Flap": "Scapular Free Flap (Procedure)",
+  "Free Flap Debulking and Revision": "Free Flap Debulking (Procedure)",
+  "Supercharged Jejunal Flap": "Supercharged Jejunal Flap (Procedure)"
+ }
+}
