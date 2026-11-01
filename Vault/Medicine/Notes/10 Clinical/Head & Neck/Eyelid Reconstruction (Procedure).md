@@ -24,6 +24,7 @@ source:
 attendings: []
 tags:
 - head-neck/recon
+long: "[[Eyelid Reconstruction (Procedure, Long Form)]]"
 ---
 ## Indications
 - Eyelid defects after tumor excision (BCC most common) or trauma
@@ -84,9 +85,9 @@ tags:
 - Semicircular musculocutaneous flap from the lateral canthus, convex upward for lower lid defects (inverted for upper)[^janis40]
 
 #### Hughes (Lower Lid)
-1. Tarsoconjunctival flap from the upper lid (preserve ≥4 mm of upper tarsus at the margin) advanced into the lower lid defect [verify]
+1. Tarsoconjunctival flap from the upper lid (preserve ≥4 mm of upper tarsus at the margin) advanced into the lower lid defect[^optechp3-22]
 2. Cover with FTSG or myocutaneous advancement
-3. Divide the bridge at **~4–6 weeks** [verify]
+3. Divide the bridge at **~4–6 weeks**[^optechp3-22]
 
 #### Cutler-Beard (Upper Lid)
 - Full-thickness lower-lid bridge flap advanced under the lower lid margin into the upper defect; divide at ~6–8 weeks; no lashes; ectropion risk[^janis40]
@@ -114,6 +115,7 @@ tags:
 | Epiphora | Tearing (canalicular injury) | Stent; DCR |
 
 ## Related
+- Long form: [[Eyelid Reconstruction (Procedure, Long Form)]]
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Facial Paralysis (Pathology)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Local Facial Flaps (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]] · [[Facial Laceration (Consult)]]
