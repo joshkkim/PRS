@@ -103,8 +103,8 @@ tags:
 | Trapdoor or pincushion | Bulging flap | Massage, steroid, revision |
 
 ## Related
-- Pathology: [[Keloid (Pathology)]] · [[Scar (Pathology)]]
-- Procedures: [[Dupuytren Fasciectomy (Procedure)]] · [[Local Facial Flaps (Procedure)]]
+- Pathology: [[Hidradenitis Suppurativa (Pathology)]] · [[Keloid (Pathology)]] · [[Scar (Pathology)]]
+- Procedures: [[Brachioplasty (Procedure)]] · [[Dupuytren Fasciectomy (Procedure)]] · [[Local Facial Flaps (Procedure)]]
 - Consults: [[Burns (Consult)]]
 
 ## Sources

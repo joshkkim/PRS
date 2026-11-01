@@ -93,7 +93,7 @@ tags:
 
 ## Related
 - Pathology: [[Chronic Wound (Pathology)]] · [[Pressure Injury (Pathology)]] · [[Septic Arthritis (Pathology)]]
-- Procedures: [[Hardware Removal (Procedure)]] · [[Pressure Injury Debridement (Procedure)]]
+- Procedures: [[Hardware Removal (Procedure)]] · [[Pressure Injury Debridement (Procedure)]] · [[Reverse Sural Flap (Procedure)]]
 - Consults: [[Hand Infection (Consult)]] · [[Lower Extremity Coverage (Consult)]] · [[Pressure Injury (Consult)]]
 
 ## Sources

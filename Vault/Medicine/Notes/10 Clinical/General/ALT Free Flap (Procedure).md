@@ -90,7 +90,7 @@ tags:
 | Quadriceps weakness (if muscle or nerve taken) | Weak knee extension | Usually minor; therapy |
 
 ## Related
-- Procedures: [[Fibula Free Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]]
+- Procedures: [[Fibula Free Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Reverse Sural Flap (Procedure)]]
 - Consults: [[Flap Compromise (Consult)]] · [[Lower Extremity Coverage (Consult)]]
 
 ## Sources

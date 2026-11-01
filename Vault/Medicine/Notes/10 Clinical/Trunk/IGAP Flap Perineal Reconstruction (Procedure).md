@@ -235,7 +235,7 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 | **Venous congestion** (island or propeller variants) | Dusky flap, brisk refill, dark pinprick bleeding | Check for pedicle kink or compression; release sutures |
 
 ## Related
-- Pathology: [[Pressure Injury (Pathology)]]
+- Pathology: [[Hidradenitis Suppurativa (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[Gracilis Flap (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Pre-reorganization version: [[IGAP Flap Perineal Reconstruction (Procedure) (Long Form)|Long Form]]
 

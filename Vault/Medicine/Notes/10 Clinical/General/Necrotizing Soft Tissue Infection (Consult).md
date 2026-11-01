@@ -95,7 +95,7 @@ tags:
 - Dot phrases: `CKPRSCONSULT`, `PRSCONSULT`, `CFWOUND`
 
 ## Related
-- Pathology: [[Cellulitis (Pathology)]] · [[Chronic Wound (Pathology)]]
+- Pathology: [[Cellulitis (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Hidradenitis Suppurativa (Pathology)]]
 - Procedures: [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Hand Infection (Consult)]] · [[Wound Dehiscence (Consult)]]
 

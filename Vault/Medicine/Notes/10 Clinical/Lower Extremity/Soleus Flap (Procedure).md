@@ -226,7 +226,7 @@ Perforator preservation as the determinant of hemisoleus reliability: Pu.[^pumid
 | Amputation after failed salvage | — | Multidisciplinary decision |
 
 ## Related
-- Procedures: [[Gastrocnemius Flap (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[VRAM Flap (Procedure)]]
+- Procedures: [[Gastrocnemius Flap (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Reverse Sural Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
 - Pre-reorganization version: [[Soleus Flap (Procedure) (Long Form)|Long Form]]
 

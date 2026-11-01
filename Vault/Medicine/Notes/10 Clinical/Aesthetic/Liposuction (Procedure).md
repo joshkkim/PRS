@@ -114,7 +114,7 @@ tags:
 
 ## Related
 - Pathology: [[Gynecomastia (Pathology)]] · [[Lymphedema (Pathology)]] · [[Macromastia (Pathology)]]
-- Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Fat Grafting (Procedure)]]
+- Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Brachioplasty (Procedure)]] · [[Fat Grafting (Procedure)]]
 
 ## Sources
 - Grabb 9e, Ch 75: Liposuction, Abdominoplasty, and Belt Lipectomy
