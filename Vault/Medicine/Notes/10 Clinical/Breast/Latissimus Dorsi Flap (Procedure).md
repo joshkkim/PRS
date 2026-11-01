@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - breast/recon
+long: "[[Latissimus Dorsi Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Breast reconstruction when free flaps are unsuitable (comorbidity, no abdominal donor) or after free-flap loss[^janis57]
@@ -93,6 +94,7 @@ tags:
 | Wound dehiscence, infection | | Wound care |
 
 ## Related
+- Long form: [[Latissimus Dorsi Flap (Procedure, Long Form)]]
 - Procedures: [[DIEP Flap (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Nipple-Areolar Reconstruction (Procedure)]] · [[Pectoralis Major Flap (Procedure)]]
 
 ## Sources
