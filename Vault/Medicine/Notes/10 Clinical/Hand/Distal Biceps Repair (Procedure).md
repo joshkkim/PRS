@@ -17,6 +17,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[Distal Biceps Repair (Procedure, Long Form)]]"
 ---
 ## Indications
 - Acute complete rupture in an active patient; operative treatment is preferred in most cases.[^greens25]
@@ -269,6 +270,7 @@ Nerve and vessel relationships from Green's Ch. 25.[^greens25]
 - Complication spectrum, re-rupture rate, and the HO-prophylaxis uncertainty from Green's Ch. 25.[^greens25] PIN-palsy management follows standard nerve-injury practice `[verify: timeline not stated in Green's Ch. 25]`.
 
 ## Related
+- Long form: [[Distal Biceps Repair (Procedure, Long Form)]]
 - Procedures: [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]]
 - Pre-reorganization version: [[Distal Biceps Repair (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 

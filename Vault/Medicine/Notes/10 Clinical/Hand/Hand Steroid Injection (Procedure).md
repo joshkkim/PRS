@@ -23,6 +23,7 @@ attendings:
 - Hoppe
 tags:
 - hand/tendon
+long: "[[Hand Steroid Injection (Procedure, Long Form)]]"
 ---
 ## Indications
 - Trigger digit without fixed contracture; first-line.[^gs91]
@@ -322,6 +323,7 @@ Hand items from Green's Ch. 56; scar concentration from Grabb Ch. 3; syringe and
 Complications from Green's Ch. 56 and Ch. 28 and Grabb Ch. 3 and 91.[^greens56][^greens28][^gs3][^gs91]
 
 ## Related
+- Long form: [[Hand Steroid Injection (Procedure, Long Form)]]
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[Cubital Tunnel Syndrome (Pathology)]] · [[De Quervain Tenosynovitis (Pathology)]] · [[Dupuytren Disease (Pathology)]] · [[Keloid (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Scar (Pathology)]] · [[Septic Arthritis (Pathology)]] · [[TFCC Injury (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
 - Procedures: [[Carpal Tunnel Release (Procedure)]] · [[De Quervain Release (Procedure)]] · [[Distal Biceps Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Thumb CMC Arthroplasty (Procedure)]] · [[Trigger Finger Release (Procedure)]]
 - Pre-reorganization version: [[Hand Steroid Injection (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]

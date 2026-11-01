@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Hand Splinting (Procedure, Long Form)]]"
 ---
 ## Indications
 - Fractures/dislocations: provisional stabilization after reduction, or pre-op immobilization.
@@ -299,6 +300,7 @@ tags:
 > No attending-labeled splinting phrase exists. `CKDRF` and `KCBJAHSS` are resident procedure notes (folded into [[#Setup]] and [[#Steps]]); `SPLINTCAST`, `CAST`, and `KCBDCSPLINT` are service discharge templates (under [[#Postop]]).
 
 ## Related
+- Long form: [[Hand Splinting (Procedure, Long Form)]]
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Carpal Tunnel Syndrome (Pathology)]] · [[Cubital Tunnel Syndrome (Pathology)]] · [[Distal Radius Fracture (Pathology)]] · [[Facial Trauma (Pathology)]] · [[Mallet Finger (Pathology)]] · [[Metacarpal Fracture (Pathology)]] · [[Scaphoid Fracture (Pathology)]] · [[Swan-Neck Deformity (Pathology)]]
 - Procedures: [[Distal Biceps Repair (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Dupuytren Fasciectomy (Procedure)]] · [[Flexor Tendon Repair (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]] · [[Revision Amputation (Procedure)]] · [[Thumb CMC Arthroplasty (Procedure)]]
 - Consults: [[Distal Radius Fracture (Consult)]] · [[Extensor Tendon Laceration (Consult)]] · [[Flexor Tendon Laceration (Consult)]] · [[Hand Fracture (Consult)]] · [[Hand Infection (Consult)]] · [[Laceration Repair (Consult)]]
