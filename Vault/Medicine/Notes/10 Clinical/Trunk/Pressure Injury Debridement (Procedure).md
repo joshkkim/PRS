@@ -22,6 +22,7 @@ attendings:
 - Hoppe
 tags:
 - wound/pressure
+long: "[[Pressure Injury Debridement (Procedure, Long Form)]]"
 ---
 ## Indications
 - Necrotic/infected pressure ulcer (unstageable eschar, wet gangrene, abscess, advancing cellulitis, sepsis source).
@@ -208,6 +209,7 @@ Targets from Grabb Ch. 113 and Operative Techniques Part 5 Ch. 29; the protein f
 > Dr. Hoppe's generic excisional debridement op note, `OPNOTEMUSCLEDEBRIDE`. His positioning and prep notes are under [[#Setup]]. A tetanus-shot entry in the earlier version was specific to the index case and was removed.
 
 ## Related
+- Long form: [[Pressure Injury Debridement (Procedure, Long Form)]]
 - Pathology: [[Chronic Wound (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[DermaClose Placement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Paraspinous Flap (Procedure)]]
 - Consults: [[Pressure Injury (Consult)]]
