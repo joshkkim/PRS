@@ -27,6 +27,7 @@ source:
 attendings: []
 tags:
 - hand/bone
+long: "[[Bone Graft (Procedure, Long Form)]]"
 ---
 ## Indications
 - ~1 million bone-grafting procedures per year, growing ~13% annually.[^1]
@@ -348,6 +349,7 @@ Items from Operative Techniques Part 2 Ch. 29 and Part 7 Ch. 11, and Green's Ch.
 Donor-site risks from Grabb Ch. 107 and Operative Techniques; allograft and BMP entries carried from the earlier version of this page.[^gs107][^optech711][^optech229]
 
 ## Related
+- Long form: [[Bone Graft (Procedure, Long Form)]]
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[Scaphoid Fracture (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Facial Fracture ORIF (Procedure)]] · [[Fibula Free Flap (Procedure)]]
 - Pre-reorganization version: [[Bone Graft (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
