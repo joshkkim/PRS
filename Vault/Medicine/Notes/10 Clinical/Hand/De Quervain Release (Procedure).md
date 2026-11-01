@@ -18,6 +18,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[De Quervain Release (Procedure, Long Form)]]"
 ---
 ## Indications
 - de Quervain's tenosynovitis **failing nonoperative care**; thumb spica splint, activity modification, **corticosteroid injection**.[^grabb91][^optech44]
@@ -176,6 +177,7 @@ tags:
 > No de Quervain's release phrase in `SmartPhrases.pdf`. [verify with attending] incision (chevron, transverse, or longitudinal), tourniquet vs wide-awake, closure.
 
 ## Related
+- Long form: [[De Quervain Release (Procedure, Long Form)]]
 - Pathology: [[De Quervain Tenosynovitis (Pathology)]]
 - Procedures: [[Carpal Tunnel Release (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Trigger Finger Release (Procedure)]]
 - Pre-reorganization version: [[De Quervain Release (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]

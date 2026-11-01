@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - hand/dupuytren
+long: "[[Dupuytren Fasciectomy (Procedure, Long Form)]]"
 ---
 ## Indications
 - Contracture causing loss of function or a positive **Hueston tabletop test**[^janis97]
@@ -122,6 +123,7 @@ tags:
 | Recurrence | New cord in the operated field | Dermofasciectomy + graft |
 
 ## Related
+- Long form: [[Dupuytren Fasciectomy (Procedure, Long Form)]]
 - Pathology: [[Dupuytren Disease (Pathology)]]
 - Procedures: [[Hand Splinting (Procedure)]] · [[Skin Graft (Procedure)]] · [[Z-Plasty (Procedure)]]
 

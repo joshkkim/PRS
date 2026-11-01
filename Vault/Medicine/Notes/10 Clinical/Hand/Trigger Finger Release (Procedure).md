@@ -17,6 +17,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[Trigger Finger Release (Procedure, Long Form)]]"
 ---
 ## Indications
 - Trigger finger or thumb **refractory to splinting and corticosteroid injection**; typically after **two failed injections**.[^grabb91][^optech43]
@@ -203,6 +204,7 @@ tags:
 > `CFOPTRIGGERFINGER` is a resident (`CF*`) procedure-note template: folded into [[#Equipment]] and [[#Steps]]. No trigger-release phrase is signed by a listed attending.
 
 ## Related
+- Long form: [[Trigger Finger Release (Procedure, Long Form)]]
 - Pathology: [[Trigger Finger (Pathology)]]
 - Procedures: [[Carpal Tunnel Release (Procedure)]] · [[De Quervain Release (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
 - Pre-reorganization version: [[Trigger Finger Release (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]

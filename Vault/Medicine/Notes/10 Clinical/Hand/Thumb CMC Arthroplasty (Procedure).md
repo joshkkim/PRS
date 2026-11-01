@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - hand/arthritis
+long: "[[Thumb CMC Arthroplasty (Procedure, Long Form)]]"
 ---
 ## Indications
 - Thumb CMC (basal joint) arthritis with pain, deformity, and dysfunction despite splinting, NSAIDs, therapy, and injection[^janis99][^grabb106]
@@ -117,6 +118,7 @@ tags:
 | Implant subluxation or dislocation | Instability | Revision or conversion to trapeziectomy[^janis99] |
 
 ## Related
+- Long form: [[Thumb CMC Arthroplasty (Procedure, Long Form)]]
 - Pathology: [[De Quervain Tenosynovitis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]]
 - Procedures: [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
 
