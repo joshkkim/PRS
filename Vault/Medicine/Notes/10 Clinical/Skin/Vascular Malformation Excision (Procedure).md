@@ -24,6 +24,7 @@ attendings:
 - Hoppe
 tags:
 - skin/vascular-anomaly
+long: "[[Vascular Malformation Excision (Procedure, Long Form)]]"
 ---
 ## Indications
 - AVM: symptomatic or enlarging lesion: stage II–III (pain, bleeding, ulceration, functional or aesthetic deformity); ideally resect the entire nidus when a complete resection with reasonable reconstruction is achievable. Greene: AVMs are generally removed if they remain symptomatic after embolization.[^optech21]
@@ -256,6 +257,7 @@ tags:
 > `OPNOTELESION` and `OPNOTELESIONCOMPLEX` are Dr. Hoppe's templates and are already built into [[#Steps]]. No vascular-anomaly-specific op-note phrase exists in `SmartPhrases.pdf`.
 
 ## Related
+- Long form: [[Vascular Malformation Excision (Procedure, Long Form)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]] · [[Scalp Laceration (Consult)]]
 - Pre-reorganization version: [[Vascular Malformation Excision (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
