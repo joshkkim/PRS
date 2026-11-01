@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - scar
+long: "[[Z-Plasty (Procedure, Long Form)]]"
 ---
 ## Indications
 - Lengthen a linear scar contracture (web space, flexion crease, neck, axilla, epicanthal fold)
@@ -108,6 +109,7 @@ tags:
 | Trapdoor or pincushion | Bulging flap | Massage, steroid, revision |
 
 ## Related
+- Long form: [[Z-Plasty (Procedure, Long Form)]]
 - Pathology: [[Hidradenitis Suppurativa (Pathology)]] · [[Keloid (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Brachioplasty (Procedure)]] · [[Dupuytren Fasciectomy (Procedure)]] · [[Local Facial Flaps (Procedure)]]
 - Consults: [[Burns (Consult)]]
