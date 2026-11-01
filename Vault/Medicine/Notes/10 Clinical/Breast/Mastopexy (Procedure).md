@@ -26,6 +26,7 @@ source:
 attendings: []
 tags:
 - breast/aesthetic
+long: "[[Mastopexy (Procedure, Long Form)]]"
 ---
 ## Indications
 - Ptosis (Regnault II–III, or symptomatic pseudoptosis) with acceptable volume; cosmetic or post–weight-loss/post-partum deflation. Mastopexy alone is for the patient whose concern is **ptosis, not volume or upper-pole fullness**.[^grabb62]
@@ -248,6 +249,7 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 > No attending-labeled mastopexy phrase exists. `GOOGEPROCMASTOPEXYAUGABDOMINOPLASTY` and `CFOPMOMMYMAKEOVER` are resident dictations and are folded into [[#Steps]]. `MOMMYMAKEOVERRISKS` and `MOMMYMAKEOVERMASTOPEXYABDOMINOPLASTY` are unsigned consult templates (under [[#Setup]]).
 
 ## Related
+- Long form: [[Mastopexy (Procedure, Long Form)]]
 - Pathology: [[Macromastia (Pathology)]]
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Tissue Expander Exchange (Procedure)]]
 - Pre-reorganization version: [[Mastopexy (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
