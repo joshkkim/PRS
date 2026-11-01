@@ -123,7 +123,8 @@ for n, d in pages.items():
         items = sorted(t for t in related[n] if pages[t]['type'] == typ)
         if items:
             lines.append(f'- {lab}: ' + ' · '.join(f'[[{t}]]' for t in items))
-    lines.append(f'- Pre-reorganization version: [[{n} (Long Form)|Long Form]]')
+    if os.path.exists(os.path.join(ARCH, n + ' (Long Form).md')):
+        lines.append(f'- Pre-reorganization version: [[{n} (Long Form)|Long Form]]')
     rel = '\n'.join(lines)
     t = d['text']
     t = re.sub(r'(^## Related\n)(.*?)(?=^## |\Z)', lambda m: m.group(1) + rel + '\n\n', t, flags=re.S | re.M)

@@ -187,7 +187,7 @@ tags:
 ## Related
 - Pathology: [[Distal Phalanx Fracture (Pathology)]]
 - Procedures: [[Hand Splinting (Procedure)]]
-- Consults: [[Finger Laceration (Consult)]]
+- Consults: [[Extensor Tendon Laceration (Consult)]] · [[Finger Laceration (Consult)]] · [[Nail Bed Injury (Consult)]]
 - Pre-reorganization version: [[Mallet Finger (Pathology) (Long Form)|Long Form]]
 
 ## Sources

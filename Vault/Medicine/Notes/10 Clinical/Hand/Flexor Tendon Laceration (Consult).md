@@ -1,0 +1,113 @@
+---
+type: consult
+region: hand
+status: complete
+setting: bedside
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Flexor Tendon Laceration
+- Flexor Tendon Injury
+- Jersey Finger
+source:
+- Grabb 89
+- Green's 6
+- Neligan V6-9
+- Janis 80
+- OpTech P6-37
+- OpTech P6-38
+- Michigan 40
+attendings: []
+tags:
+- hand/tendon
+---
+## Urgency
+- Not an emergency unless the digit is **ischemic** or there is a major associated injury (spaghetti wrist)[^janis80]
+- Splint while awaiting surgery to limit retraction[^janis80]
+- Timing[^janis80]
+	- Primary repair **<24 h** preferred
+	- Delayed primary **24 h to 2 weeks**: comparable outcomes
+	- Ideally repaired within **3–4 weeks**; later → graft or staged reconstruction
+
+## History
+- Age, dominance, occupation, hobbies[^janis80]
+- Mechanism and **hand posture at injury** (fist vs open palm); the tendon cut may be distal to the skin cut[^janis80]
+- Time of injury, prior treatment, prior hand injury
+- Tetanus, smoking, comorbidities
+
+## Exam
+- Resting cascade: an extended finger is a cut flexor; useful in children and obtunded patients[^janis80]
+- Tenodesis or forearm compression test[^janis80]
+- **FDS:** hold adjacent fingers extended, flex PIP[^janis80]
+- **FDP:** hold PIP extended, flex DIP[^janis80]
+- Partial lacerations can still move; pain with resisted flexion is a clue[^janis80]
+- Normal variants: absent small-finger FDS (7–20%); Linburg-Comstock FPL–FDP index link (8–35%)[^janis80]
+- **Sensation (2PD) and perfusion before local**; Doppler or pulse ox for digital flow[^janis80]
+- Zone (Verdan)[^janis80]
+	- I: distal to FDS insertion
+	- II: A1 to FDS insertion ("no man's land")
+	- III: palm, distal to carpal tunnel
+	- IV: carpal tunnel
+	- V: forearm
+
+## Workup
+- XR PA, lateral, oblique: fracture, foreign body[^janis80]
+- Jersey finger: XR for a bony FDP avulsion
+
+## Decision
+- Bedside: washout, skin closure, dorsal blocking splint, book the OR
+- OR (scheduled): every complete laceration and partial >50% [verify: Janis notes the 50% threshold is traditional; check attending preference][^janis80]
+	- Primary repair contraindicated: gross contamination, human bite, active infection, no stable soft-tissue cover[^janis80]
+- OR (urgent): ischemic digit, spaghetti wrist, contamination needing washout
+- Small partial flap causing triggering: trim or repair at surgery[^janis80]
+
+#### Staffing Checklist
+- Zone, digit, which tendons (FDS, FDP, FPL) by exam
+- Nerve and vessel status before local
+- Time since injury; contamination
+- XR result
+- OR booking: WALANT vs GA, date
+
+## Procedure
+#### Bedside Care
+1. Document exam before any block
+2. Digital or wrist block
+3. Irrigate; close skin loosely
+4. Dorsal blocking splint: wrist ~neutral to slight flexion, MCPs flexed, IPs straight [verify: splint angles per service protocol]
+5. Antibiotics for contaminated wounds; tetanus
+
+#### OR Repair (for reference)
+- Loupes; WALANT, regional, or GA[^janis80]
+- Bruner or midlateral incisions incorporating the laceration[^janis80]
+- Core: **≥4-strand** for early active motion; passes 7–10 mm from the cut end[^janis80]
+- Epitendinous suture adds 10–50% strength[^janis80]
+- Preserve **A2 and A4**[^janis80]
+- ⚠ Do not advance FDP >1 cm → **quadriga**[^janis80]
+
+## Supplies
+- 1% lidocaine with epinephrine (WALANT) or plain for blocks
+- Irrigation, basin, 4-0/5-0 nylon for skin
+- Plaster or fiberglass for dorsal blocking splint, webril, ACE
+
+## Dispo & Follow-up
+- Discharge in splint with OR date; elevate; keep splint on
+- Hand therapy referral after repair for an early motion protocol
+- Return: fever, spreading redness, numbness, cold or pale finger
+
+## Note Template
+- Dot phrases: `CKHANDCONSULT`, `CKHANDEXAM`, `CKHANDMOTOR`, `AEOPNERVETENDON` (OR), `FOLLOWUPHAND`
+
+## Related
+- Procedures: [[Digital Nerve Repair (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]]
+- Consults: [[Extensor Tendon Laceration (Consult)]] · [[Finger Laceration (Consult)]]
+
+## Sources
+- Grabb 9e, Ch 89: Flexor Tendon Repair and Reconstruction
+- Green's 8e, Ch 6: Flexor Tendon Injury
+- Neligan 5e, Ch V6-9: Flexor tendon injuries and reconstruction
+- Janis 3e, Ch 80: Flexor Tendon Injuries
+- Operative Techniques 3e, Ch P6-37: Acute Repair of Flexor Tendon Injuries
+- Operative Techniques 3e, Ch P6-38: Repair of Multiple Flexor Tendon Injury at Wrist Zone V (Spaghetti Wrist)
+- Michigan Manual 2e, Ch 40: Tendon Injuries and Tendonitis
+
+[^janis80]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 80, Flexor Tendon Injuries. History, exam (FDS and FDP tests, variants), zones, timing of repair, contraindications to primary repair, core and epitendinous suture, partial lacerations, quadriga.

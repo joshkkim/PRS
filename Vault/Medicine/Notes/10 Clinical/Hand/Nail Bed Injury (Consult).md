@@ -1,0 +1,106 @@
+---
+type: consult
+region: hand
+status: complete
+setting: bedside
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Nail Bed Injury
+- Nail Bed Laceration
+- Subungual Hematoma
+source:
+- Grabb 81
+- Green's 9
+- Neligan V6-6
+- Janis 79
+- Michigan 41
+attendings: []
+tags:
+- hand/soft-tissue
+---
+## Urgency
+- Same day or next day at the bedside; not an emergency unless part of a larger injury
+- Most commonly injured part of the hand; peak in males 4–30 years[^janis79]
+
+## History
+- Mechanism: crush (door, hammer), laceration, avulsion
+- Dominance, occupation, tetanus
+- Time since injury
+
+## Exam
+- Nail plate: intact, cracked, avulsed
+- **Nail fold and margin** intact or disrupted
+- Subungual hematoma size
+- Avulsed nail bed fragments stuck to the plate
+- Pulp, tip, and tendon function (bony mallet, jersey finger)
+- Proximal nail avulsion can look benign but hides a germinal matrix or physis injury[^michigan41]
+
+## Workup
+- XR PA and lateral: **tuft fracture**, displaced distal phalanx fracture
+- Child: look for a **Seymour** fracture: extra-articular transverse distal phalanx (physeal) fracture with nail bed in the fracture site; open fracture, often missed[^janis79][^michigan41]
+
+## Decision
+- **Intact plate and margin, any hematoma size:** trephinate; equivalent results to removal and repair[^janis79]
+- **Disrupted plate or margin:** remove plate, explore, repair the bed[^janis79]
+- **Nail bed avulsion or loss:** replace avulsed bed fragments; split-thickness nail bed graft from the same or toe if lost[^janis79]
+- **Tuft fracture:** protective splint only[^janis79]
+- Distal phalanx fracture with nail bed laceration: antibiotics[^michigan41]
+- OR: complex crush with large tissue loss, unstable fracture needing fixation, uncooperative child
+
+#### Staffing Checklist
+- Plate and margin status, hematoma size, XR findings
+- Germinal matrix involvement
+- Plan: trephination vs repair vs graft
+
+## Procedure
+#### Trephination
+1. Digital block (optional for small hematoma)
+2. Heated cautery tip or needle through the plate over the hematoma; the hematoma cools the tip and protects the bed[^janis79]
+3. Protective finger splint[^janis79]
+
+#### Nail Bed Repair
+1. Digital block, finger tourniquet
+2. Remove plate with a Freer or iris scissors; preserve it
+3. Irrigate; inspect sterile and germinal matrix
+4. Repair bed
+	- **6-0 or 7-0 absorbable (chromic)** under loupes[^janis79][^greens9]
+	- Simple lacerations: 2-octyl cyanoacrylate (Dermabond) is an alternative[^janis79]
+	- Germinal matrix involvement: incise the eponychium to expose and repair[^janis79]
+5. Stent the eponychial fold
+	- Replace the cleaned plate, or sterile foil or silicone[^janis79]
+	- Secure with **5-0 chromic or nylon** half-buried horizontal mattress or figure-of-eight[^janis79]
+	- ⚠ Unstented fold → synechia between eponychium and matrix
+6. Nonadherent gauze, protective finger splint[^janis79]
+
+## Supplies
+- 1% lidocaine plain, 25–27 g needle, finger tourniquet
+- Freer elevator or iris scissors, fine forceps, loupes
+- 6-0 or 7-0 chromic; 5-0 chromic or nylon; Dermabond
+- Cautery or 18 g needle for trephination
+- Xeroform, gauze, aluminum finger splint
+
+## Dispo & Follow-up
+- Discharge; keep dressing clean and dry
+- Antibiotics if open distal phalanx fracture[^michigan41]
+- Hand clinic 1 week
+- Counsel: nail grows **3–4 mm per month**; final appearance takes months; deformity possible[^janis79]
+
+## Note Template
+- Dot phrases: `CKNAILBED`, `JBNAILBED`, `PBNAILBEDREPAIR`, `CFOPNAILBED` (OR)
+
+## Related
+- Pathology: [[Distal Phalanx Fracture (Pathology)]] · [[Mallet Finger (Pathology)]]
+- Procedures: [[Local Anesthesia and Nerve Blocks (Procedure)]]
+- Consults: [[Finger Laceration (Consult)]] · [[Fingertip Injury (Consult)]]
+
+## Sources
+- Grabb 9e, Ch 81: Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries
+- Green's 8e, Ch 9: The Perionychium
+- Neligan 5e, Ch V6-6: Nail and fingertip reconstruction
+- Janis 3e, Ch 79: Nail Bed Injuries
+- Michigan Manual 2e, Ch 41: Amputation, Replantation, and Fingertip and Nailbed Injuries
+
+[^janis79]: Lemmon JA, Harrison B, Evans TA, Jain SA. Nail Bed Injuries. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 79. Anatomy, growth rate, trephination vs removal, repair suture, stenting the eponychial fold, avulsion and grafting.
+[^greens9]: *Green's Operative Hand Surgery*, 8th ed. Ch. 9, The Perionychium. 7-0 chromic repair under loupe magnification.
+[^michigan41]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 41. Antibiotics for nail bed laceration with distal phalanx fracture; benign-looking proximal nail avulsion.

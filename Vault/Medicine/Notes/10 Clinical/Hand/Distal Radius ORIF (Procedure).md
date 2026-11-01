@@ -262,6 +262,7 @@ tags:
 ## Related
 - Pathology: [[Distal Radius Fracture (Pathology)]]
 - Procedures: [[Bone Graft (Procedure)]] · [[Carpal Tunnel Release (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]]
+- Consults: [[Distal Radius Fracture (Consult)]]
 - Pre-reorganization version: [[Distal Radius ORIF (Procedure) (Long Form)|Long Form]]
 
 ## Sources

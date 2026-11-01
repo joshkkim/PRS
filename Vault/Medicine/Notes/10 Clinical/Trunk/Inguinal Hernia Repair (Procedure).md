@@ -104,7 +104,6 @@ tags:
 
 ## Related
 - Procedures: [[Abdominal Wall Reconstruction (Procedure)]]
-- Pre-reorganization version: [[Inguinal Hernia Repair (Procedure) (Long Form)|Long Form]]
 
 ## Sources
 - Grabb 9e, Ch 109: Abdominal Wall Reconstruction

@@ -79,6 +79,11 @@ tags:
 - Michigan: evacuate **with needle or blade**.[^michigan28]
 - Prior page note: evacuate **early** (ideally within ~48 h, sooner is better): the longer perichondrium is lifted, the more cartilage is lost. [verify: specific hour window not given in Grabb, Janis, or Michigan, which say "timely" / "immediate"]
 
+#### Staffing Checklist
+- Time since injury, size, recurrence
+- Skin integrity, cartilage exposure, infection signs
+- Plan: aspiration vs incision and drainage, bolster type, antibiotics, recheck date
+
 ## Procedure
 1. Confirm the diagnosis and the clock
 	- Palpate for fluctuance and map the collection's borders on the anterior auricle.

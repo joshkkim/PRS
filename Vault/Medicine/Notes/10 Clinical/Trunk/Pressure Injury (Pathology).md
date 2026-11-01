@@ -278,6 +278,7 @@ tags:
 ## Related
 - Pathology: [[Chronic Wound (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]]
 - Procedures: [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pressure Injury Debridement (Procedure)]]
+- Consults: [[Pressure Injury (Consult)]]
 - Pre-reorganization version: [[Pressure Injury (Pathology) (Long Form)|Long Form]]
 
 ## Sources

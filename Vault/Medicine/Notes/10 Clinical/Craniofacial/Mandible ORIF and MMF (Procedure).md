@@ -511,6 +511,7 @@ https://www.youtube.com/watch?v=E_EhDO_eB_g ("")
 ## Related
 - Pathology: [[Mandible Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
+- Consults: [[Facial Fracture (Consult)]]
 - Pre-reorganization version: [[Mandible ORIF and MMF (Procedure) (Long Form)|Long Form]]
 
 ## Sources

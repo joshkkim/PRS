@@ -241,7 +241,7 @@ tags:
 
 ## Related
 - Procedures: [[Metacarpal Fracture Fixation (Procedure)]] · [[Revision Amputation (Procedure)]]
-- Consults: [[Finger Laceration (Consult)]]
+- Consults: [[Finger Laceration (Consult)]] · [[Fingertip Injury (Consult)]]
 - Pre-reorganization version: [[Thenar Flap (Procedure) (Long Form)|Long Form]]
 
 ## Sources

@@ -231,7 +231,7 @@ tags:
 ## Related
 - Pathology: [[Mandible Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
-- Consults: [[Auricular Hematoma (Consult)]] · [[Facial Laceration (Consult)]]
+- Consults: [[Auricular Hematoma (Consult)]] · [[Facial Fracture (Consult)]] · [[Facial Laceration (Consult)]]
 - Pre-reorganization version: [[Facial Trauma (Pathology) (Long Form)|Long Form]]
 
 ## Sources

@@ -231,7 +231,7 @@ tags:
 ## Related
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[Free Flap Take-Back (Procedure)]] · [[Morel-Lavallée Debridement (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pressure Injury Debridement (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]]
-- Consults: [[Extravasation Injury (Consult)]]
+- Consults: [[Extravasation Injury (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]] · [[Pressure Injury (Consult)]] · [[Wound Dehiscence (Consult)]]
 - References: [[Preoperative Optimization (Reference)]]
 - Pre-reorganization version: [[Chronic Wound (Pathology) (Long Form)|Long Form]]
 

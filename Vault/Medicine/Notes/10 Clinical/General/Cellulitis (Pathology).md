@@ -39,7 +39,7 @@ tags:
 - Necrotizing soft tissue infection: type I polymicrobial (aerobes and anaerobes); type II monomicrobial, typically **group A streptococcus**.[^grabb80]
 
 ## Anatomy
-- Hand: compartmentalized subfascial spaces, tendon sheaths, joints, and nails: cellulitis that fails to improve may hide a deep-space abscess, flexor tenosynovitis, or septic joint.[^grabb80] See [[Hand Infections]] and [[Septic Arthritis (Pathology)|Septic Arthritis]].
+- Hand: compartmentalized subfascial spaces, tendon sheaths, joints, and nails: cellulitis that fails to improve may hide a deep-space abscess, flexor tenosynovitis, or septic joint.[^grabb80] See [[Hand Infection (Consult)|Hand Infections]] and [[Septic Arthritis (Pathology)|Septic Arthritis]].
 - Flaps and hardware: a collection under a flap or around hardware can present as overlying cellulitis.
 
 ## Presentation
@@ -66,7 +66,7 @@ tags:
 #### Differential
 - Abscess: fluctuance; needs drainage, not just antibiotics.[^grabb80]
 - Necrotizing fasciitis: pain out of proportion, bullae, crepitus, gas, dishwater fluid.[^grabb80][^janis95]
-- Pyogenic flexor tenosynovitis: Kanavel signs; see [[Hand Infections]].
+- Pyogenic flexor tenosynovitis: Kanavel signs; see [[Hand Infection (Consult)|Hand Infections]].
 - Septic arthritis: see [[Septic Arthritis (Pathology)|Septic Arthritis]].
 - Herpetic whitlow: vesicles on an erythematous base; do not incise.[^grabb80]
 - Fluid collection under a flap / infected hardware.
@@ -122,7 +122,7 @@ tags:
 ## Related
 - Pathology: [[Septic Arthritis (Pathology)]]
 - Procedures: [[NSTI Debridement (Procedure)]]
-- Consults: [[Extravasation Injury (Consult)]]
+- Consults: [[Extravasation Injury (Consult)]] · [[Hand Infection (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]]
 - Pre-reorganization version: [[Cellulitis (Pathology) (Long Form)|Long Form]]
 
 ## Sources

@@ -240,7 +240,7 @@ tags:
 ## Related
 - Pathology: [[Mallet Finger (Pathology)]]
 - Procedures: [[Hand Fracture CRPP (Procedure)]] · [[Revision Amputation (Procedure)]]
-- Consults: [[Finger Laceration (Consult)]]
+- Consults: [[Finger Laceration (Consult)]] · [[Fingertip Injury (Consult)]] · [[Hand Fracture (Consult)]] · [[Nail Bed Injury (Consult)]]
 - Pre-reorganization version: [[Distal Phalanx Fracture (Pathology) (Long Form)|Long Form]]
 
 ## Sources

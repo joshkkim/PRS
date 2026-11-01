@@ -107,7 +107,6 @@ Subtypes **coexist**; a syndromic child may be simultaneously insufficient and i
 
 ## Related
 - Procedures: [[Velopharyngeal Insufficiency Surgery (Procedure)]]
-- Pre-reorganization version: [[Velopharyngeal Insufficiency (Pathology) (Long Form)|Long Form]]
 
 ## Sources
 - Grabb 9e, Ch 32: Management of Velopharyngeal Dysfunction

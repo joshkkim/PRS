@@ -109,6 +109,13 @@ tags:
 | Trauma | Hard signs | Exploration with vascular repair[^grabb100] | Repair or graft |
 | Upper extremity DVT | Swelling; **phlegmasia cerulea dolens** = severe pain, cyanosis, petechiae or purpura[^grabb100] | Anticoagulation, compression, therapy[^grabb100] | Lysis or surgery for subclavian or axillary vein thrombosis[^grabb100] |
 
+#### Staffing Checklist
+- Limb, onset, ischemia time, mechanism (embolic, traumatic, iatrogenic line)
+- Pulses and Doppler signals, color, temperature, motor and sensory
+- Who owns it here (vascular vs plastics) per local pathway
+- Anticoagulation status and contraindications
+- Imaging done or planned; compartments
+
 ## Procedure
 1. Triage on the phone
 	- Ask which limb, which level, and the patient's age: lower extremity and proximal to the brachial branch point usually go to vascular; pediatric upper extremity comes to plastics.
@@ -249,7 +256,7 @@ tags:
 
 ## Related
 - Pathology: [[Compartment Syndrome (Pathology)]]
-- Consults: [[Extravasation Injury (Consult)]]
+- Consults: [[Compartment Syndrome (Consult)]] · [[Extravasation Injury (Consult)]]
 - Pre-reorganization version: [[Extremity Ischemia (Consult) (Long Form)|Long Form]]
 
 ## Sources

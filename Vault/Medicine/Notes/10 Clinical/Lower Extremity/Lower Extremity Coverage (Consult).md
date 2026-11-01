@@ -186,6 +186,13 @@ These are the questions that make or break the consult. Get them **before** comm
 - Get a venous duplex: if the deep system is thrombosed, plan superficial outflow (greater or lesser saphenous), or a mix.
 - Transpose a saphenous vein routinely to build in redundancy against a postoperative DVT.
 
+#### Staffing Checklist
+- What is exposed (bone, hardware, tendon, joint), wound size and location
+- Orthopedic plan: definitive fixation type and date
+- Inflow: pulses, Doppler, CTA if done
+- Gustilo type, contamination, debridements to date
+- Patient factors: smoking, diabetes, ambulatory status
+
 ## Procedure
 #### Bedside: The Coverage Consult
 

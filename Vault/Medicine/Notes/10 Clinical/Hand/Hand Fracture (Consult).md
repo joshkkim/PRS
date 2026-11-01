@@ -1,0 +1,120 @@
+---
+type: consult
+region: hand
+status: complete
+setting: bedside
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Metacarpal Fracture Consult
+- Phalanx Fracture Consult
+- Boxer's Fracture Consult
+- Hand Fracture
+source:
+- Grabb 86
+- Green's 7
+- Green's 8
+- Neligan V6-7
+- Janis 76
+- Janis 77
+- OpTech P6-05
+- OpTech P6-06
+- OpTech P6-07
+- OpTech P6-10
+- Michigan 39
+attendings: []
+tags:
+- hand/fracture
+---
+## Urgency
+- Most are clinic problems after a bedside reduction and splint
+- **Open fracture:** IV antibiotics before washout; same-day or next-day OR[^janis76]
+- Clenched-fist wound over the MCP = presumed oral contamination[^janis76]
+- Hand fractures are ~10% of upper-extremity fractures; thumb and small finger most common[^janis76]
+
+## History
+- Dominance, occupation, mechanism, time of injury
+- Punch? (boxer's fracture, fight bite)
+- Prior hand injury, smoking, tetanus
+
+## Exam
+- Tenderness, swelling, deformity, open wounds[^janis76]
+- **Rotation:** have the patient make a fist; any **scissoring** is malrotation (clinical, not radiographic)[^janis76]
+	- 10° of rotation ≈ **1.5 cm** of overlap in flexion[^janis76]
+- Extensor lag, pseudoclawing (MC neck)[^janis76]
+- Tendon function and digital sensation before block
+
+## Workup
+- XR PA, lateral, oblique of the hand; dedicated finger films for phalanx fractures
+- Measure angulation on the true lateral; compare length with adjacent metacarpals
+
+## Decision
+#### Metacarpal Neck (Boxer's)
+- Treat if angulation exceeds[^janis76]
+	- Index, middle: **10–15°**
+	- Ring: **30–40°**
+	- Small: **50–60°**
+- Also treat any malrotation, shortening **>3 mm**, extensor lag[^janis76]
+- Ring and small tolerate more because their CMC joints move 20–30°[^janis76]
+- Reduction: Jahss maneuver (MCP 90°, push up through the proximal phalanx)[^janis76]
+
+#### Metacarpal Shaft
+- Treat dorsal angulation: index or middle **any**; ring **>20°**; small **>30°**[^janis76]
+- Any rotation; shortening **>3 mm**[^janis76]
+- Most shaft fractures are stable (82% minimally or nondisplaced)[^janis76]
+
+#### Phalanx and Intra-articular
+- Operate: articular step-off **>1 mm**, malrotation, open fracture, unstable after reduction[^janis76]
+- Thumb base (Bennett, Rolando): usually operative because of the dislocation component[^janis76]
+- Multiple CMC dislocations: open reduction[^janis76]
+
+#### Where
+- Bedside: reduce and splint; clinic in 1 week
+- OR (scheduled): failed reduction, malrotation, step-off, multiple or unstable fractures → [[Hand Fracture CRPP (Procedure)]] or [[Metacarpal Fracture Fixation (Procedure)]]
+- OR (urgent): open fracture with contamination, fight bite into joint
+
+#### Staffing Checklist
+- Digit, bone, location, pattern, angulation in degrees, shortening
+- Rotation exam result (with photo of the fist)
+- Open or closed; wound over the MCP
+- Reduction done and post-reduction alignment
+
+## Procedure
+#### Reduction and Splint
+1. Ulnar or radial nerve block, or hematoma block
+2. Reduce (Jahss for MC neck)[^janis76]
+3. Splint in the **safe position**: wrist **20–30° extension**, MCPs **70–90° flexion**, IPs straight[^janis76]
+	- Ulnar or radial gutter for border digits; intrinsic plus for 3–4 weeks[^janis76]
+	- ⚠ IPs splinted flexed → PIP contracture
+4. Post-reduction films; recheck rotation
+
+## Supplies
+- 1% lidocaine plain, 10 mL syringe, 25 g needle
+- Plaster 3–4 inch, webril, ACE
+- Finger traps optional
+
+## Dispo & Follow-up
+- Discharge; elevate, ice, keep splint dry
+- Open fractures: preop IV antibiotics; routine postop antibiotics not shown to help[^janis76]
+- Hand clinic **1 week** with films
+- Immobilization usually 3–4 weeks; motion before stiffness sets in (>4 weeks immobilization risks stiffness)[^janis76]
+
+## Note Template
+- Dot phrases: `CKHANDCONSULT`, `CKHANDEXAM`, `ORTHOHAND`, `PBDCHAND`, `FOLLOWUPHAND`
+
+## Related
+- Pathology: [[Distal Phalanx Fracture (Pathology)]] · [[Metacarpal Fracture (Pathology)]]
+- Procedures: [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]]
+- Consults: [[Hand Infection (Consult)]]
+
+## Sources
+- Grabb 9e, Ch 86: Management of Hand Fractures and Fracture Dislocations
+- Green's 8e, Ch 7: Fractures of the Metacarpals and Phalanges
+- Green's 8e, Ch 8: Dislocations and Ligament Injuries of the Digits
+- Neligan 5e, Ch V6-7: Hand fractures and joint injuries
+- Janis 3e, Ch 76: Metacarpal and Phalangeal Fractures
+- Janis 3e, Ch 77: Phalangeal Dislocations
+- Operative Techniques 3e, Ch P6-05, P6-06, P6-07, P6-10: Distal Phalanx, Proximal Phalanx, Metacarpal Shaft, Bennett and Rolando Fractures
+- Michigan Manual 2e, Ch 39: Fractures and Dislocations of the Hand and Wrist
+
+[^janis76]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 76, Metacarpal and Phalangeal Fractures. Epidemiology, rotation exam, MC neck and shaft thresholds, Jahss maneuver, safe position, open fracture antibiotics, operative indications.

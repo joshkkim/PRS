@@ -216,7 +216,7 @@ There are **no absolute contraindications** in a true emergency (site can be cha
 
 ## Related
 - Procedures: [[Line Removal (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Skin Graft (Procedure)]]
-- Consults: [[Extravasation Injury (Consult)]]
+- Consults: [[Burns (Consult)]] · [[Extravasation Injury (Consult)]]
 - Pre-reorganization version: [[Central Line Placement (Procedure) (Long Form)|Long Form]]
 
 ## Sources

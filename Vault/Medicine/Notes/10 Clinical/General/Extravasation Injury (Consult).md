@@ -136,6 +136,13 @@ Most extravasations need **no imaging at all**. Image when **underlying structur
 - Full-thickness injuries require operative debridement, then **skin graft or primary closure** by size and location; this **may be done as an outpatient procedure** once demarcated.
 - Reconstruction ladder: small defects close primarily; larger ones take a **split-thickness graft** over a debrided, granulating bed; exposed tendon, bone, or joint needs vascularized coverage; see [[Skin Graft (Procedure)|Skin Graft]] and [[Chronic Wound (Pathology)|Chronic Wound]].
 
+#### Staffing Checklist
+- Agent (vesicant? mechanism), volume, time, line type and site
+- First-hour measures done: infusion stopped, line out, limb elevated
+- Skin findings (blisters, color, demarcation), compartments, sensation
+- Antidote discussed with pharmacy and given or not, with time
+- Plan: observe and re-examine, or OR for compartment syndrome or demarcated necrosis
+
 ## Procedure
 1. Stop the infusion
 	- Cease all infusions through the line.
@@ -263,7 +270,7 @@ Most extravasations need **no imaging at all**. Image when **underlying structur
 ## Related
 - Pathology: [[Cellulitis (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Compartment Syndrome (Pathology)]]
 - Procedures: [[Central Line Placement (Procedure)]] · [[Line Removal (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Skin Graft (Procedure)]]
-- Consults: [[Extremity Ischemia (Consult)]]
+- Consults: [[Compartment Syndrome (Consult)]] · [[Extremity Ischemia (Consult)]]
 - Pre-reorganization version: [[Extravasation Injury (Consult) (Long Form)|Long Form]]
 
 ## Sources

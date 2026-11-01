@@ -1,0 +1,110 @@
+---
+type: consult
+region: trunk
+status: complete
+setting: both
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Pressure Injury Consult
+- Pressure Ulcer Consult
+- Decubitus Consult
+- Sacral Wound Consult
+source:
+- Grabb 113
+- Neligan V4-16
+- Janis 66
+- OpTech P5-29
+- OpTech P5-30
+- OpTech P5-31
+- OpTech P8-29
+- Michigan 50
+attendings: []
+tags:
+- wound/pressure
+---
+## Urgency
+- Usually not urgent; the job is to stage, find infection, and set up optimization
+- **Urgent debridement:** sepsis from the wound, advancing cellulitis, abscess, necrotic tissue with systemic signs
+- Most consults end with bedside debridement, wound care orders, and a plan for nutrition and offloading
+
+## History
+- Cause of immobility: SCI (level), dementia, critical illness; ambulatory status
+- Continence and **diversion** (colostomy, Foley); spasms (baclofen); contractures
+- Prior pressure injuries and flaps; recurrence history
+- Nutrition, diabetes, PVD, **smoking**[^janis66]
+- Goals of care: is the patient a surgical candidate at all
+
+## Exam
+- Location (sacrum, **ischium 17–20%**, trochanter, heel), size, depth, undermining, tunneling, bone[^janis66]
+- **NPUAP stage**[^janis66]
+	- I nonblanchable erythema, intact skin
+	- II partial thickness (blister, abrasion)
+	- III full thickness to but not through fascia
+	- IV muscle, bone, or tendon involved
+	- Unstageable: depth unknown (slough, eschar)
+	- Deep tissue injury: purple or maroon intact skin
+- After debridement, ulcers are uniformly stage III or IV[^janis66]
+- Probe to bone; drainage, odor, cellulitis, fluctuance
+- Other bony prominences; contractures; spasticity
+
+## Workup
+- CBC, ESR, CRP, glucose, A1c
+- **Albumin and prealbumin**; albumin **<3.5 g/dL** predicts recurrence within 1 year (marker, not cause)[^janis66]
+- Osteomyelitis: **bone biopsy is the benchmark**; MRI for extent[^janis66]
+- XR or CT pelvis if MRI unavailable
+
+## Decision
+- Stage I–II: nonsurgical[^janis66]
+- Stage III–IV: often surgical, **only after optimization**[^janis66]
+	- Nutrition, glucose, smoking cessation, spasm control, diversion, offloading surface, caregiver plan
+- Bedside: sharp debridement of slough and necrotic tissue; NPWT for stage III and some stage IV, or as a bridge to surgery[^janis66]
+- OR: large debridement, ostectomy, bone biopsy; flap closure when optimized (single-stage can match staged)[^janis66]
+- Not a candidate: comfort-directed wound care
+
+#### Staffing Checklist
+- Location, stage, dimensions, bone exposure, infection signs
+- Labs incl. albumin, prealbumin, ESR, CRP; MRI if done
+- Continence, diversion, spasm control, mobility
+- Goals of care and surgical candidacy
+- Plan: bedside debridement now, optimization targets, OR timing
+
+## Procedure
+#### Bedside Debridement
+1. Positioning with help; analgesia (insensate patients still need monitoring for autonomic dysreflexia if SCI above T6) [verify]
+2. Sharp debridement of nonviable tissue to bleeding base
+3. Send tissue or bone culture if osteomyelitis is suspected
+4. Hemostasis with pressure or silver nitrate
+5. Dressing or NPWT
+
+## Supplies
+- Curette, forceps, scissors, #10 blade, silver nitrate
+- Culture swabs and tissue containers
+- NPWT supplies or moist gauze; barrier cream
+
+## Dispo & Follow-up
+- Orders[^janis66]
+	- **Turn every 2 h**; pressure-redistributing surface (alternating air, low air loss, air fluidized)
+	- **HOB <45°** to limit sacral shear
+	- Nutrition consult; protein supplementation
+	- Moisture and continence management
+- Wound care consult for daily care
+- Follow-up in clinic or inpatient re-evaluation for flap timing
+- High recurrence if drivers persist
+
+## Note Template
+- Dot phrases: `CKPRSCONSULT`, `PRSCONSULT`, `CFWOUND`, `BLWOUNDCHECK`
+
+## Related
+- Pathology: [[Chronic Wound (Pathology)]] · [[Pressure Injury (Pathology)]]
+- Procedures: [[Negative Pressure Wound Therapy (Procedure)]] · [[Pressure Injury Debridement (Procedure)]]
+
+## Sources
+- Grabb 9e, Ch 113: Pressure Injury Management and Reconstruction
+- Neligan 5e, Ch V4-16: Pressure sores
+- Janis 3e, Ch 66: Pressure Sores
+- Operative Techniques 3e, Ch P5-29, P5-30, P5-31: Gluteal, Posterior Thigh, and TFL Flaps
+- Operative Techniques 3e, Ch P8-29: Pressure Injuries
+- Michigan Manual 2e, Ch 50: Pressure Sores
+
+[^janis66]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 66, Pressure Sores. Sites, staging, nutrition markers, osteomyelitis workup, offloading surfaces, turning, NPWT, operative timing.

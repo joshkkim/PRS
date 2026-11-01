@@ -398,7 +398,7 @@ tags:
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
-- Consults: [[Facial Laceration (Consult)]] · [[Tongue Laceration (Consult)]]
+- Consults: [[Facial Fracture (Consult)]] · [[Facial Laceration (Consult)]] · [[Tongue Laceration (Consult)]]
 - Pre-reorganization version: [[Mandible Fracture (Pathology) (Long Form)|Long Form]]
 
 ## Sources

@@ -296,6 +296,7 @@ tags:
 ## Related
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[Cubital Tunnel Syndrome (Pathology)]] · [[Distal Radius Fracture (Pathology)]] · [[Facial Trauma (Pathology)]] · [[Mallet Finger (Pathology)]] · [[Metacarpal Fracture (Pathology)]]
 - Procedures: [[Distal Biceps Repair (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]] · [[Revision Amputation (Procedure)]]
+- Consults: [[Distal Radius Fracture (Consult)]] · [[Extensor Tendon Laceration (Consult)]] · [[Flexor Tendon Laceration (Consult)]] · [[Hand Fracture (Consult)]] · [[Hand Infection (Consult)]] · [[Laceration Repair (Consult)]]
 - Pre-reorganization version: [[Hand Splinting (Procedure) (Long Form)|Long Form]]
 
 ## Sources

@@ -241,6 +241,7 @@ tags:
 
 ## Related
 - Procedures: [[Abdominal Wall Reconstruction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Gastrocnemius Flap (Procedure)]] · [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[Soleus Flap (Procedure)]]
+- Consults: [[Wound Dehiscence (Consult)]]
 - Pre-reorganization version: [[VRAM Flap (Procedure) (Long Form)|Long Form]]
 
 ## Sources

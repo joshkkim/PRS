@@ -1,0 +1,122 @@
+---
+type: consult
+region: skin
+status: complete
+setting: both
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Burns
+- Burn Consult
+- Thermal Injury
+- Electrical Burn
+- Chemical Burn
+- Escharotomy
+source:
+- Grabb 18
+- Grabb 19
+- Grabb 101
+- Green's 57
+- Neligan V4-18
+- Neligan V4-21
+- Janis 21
+- OpTech P7-49
+- Michigan 54
+- Michigan 55
+attendings: []
+tags:
+- burn
+---
+## Urgency
+- **Airway and inhalation injury first**[^janis21]
+- **Circumferential full-thickness burns** of a limb or chest → escharotomy when perfusion or ventilation suffers[^janis21]
+- Burn shock with systemic response usually at **>20% TBSA** (>15% in children and elderly) → resuscitation[^janis21]
+- Mortality predictors: **age, TBSA, inhalation injury**[^janis21]
+
+## History
+- Mechanism: flame, scald, contact, **electrical** (voltage), **chemical** (agent), time
+- Enclosed space, LOC, explosion → inhalation, trauma
+- Comorbidities, tetanus, weight
+- Non-accidental injury screen in children and dependent adults
+
+## Exam
+- Airway: hoarseness, stridor, singed nasal hair, soot, pharyngeal erythema; altered mental status (hypoxia, CO, cyanide)[^janis21]
+- TBSA: **rule of 9s** (adult); patient's **palm without digits = 1%**[^janis21]
+	- Count only partial and full thickness, not first degree
+- Depth: superficial (no blisters), superficial partial (blisters, moist, blanching), deep partial, full thickness (leathery, insensate)
+	- Indeterminate depth: reassess over several days[^janis21]
+- Circumferential burns: distal perfusion, compartments, chest excursion
+- Electrical: entry and exit, compartments, cardiac rhythm
+
+## Workup
+- ABG with **carboxyhemoglobin** (≥10% = CO poisoning); lactate; consider cyanide (give Cyanokit if suspected)[^janis21]
+- CBC, BMP, CK and urine myoglobin (electrical, crush)
+- ECG and **cardiac monitoring ≥24 h** for electrical injury[^janis21]
+- Bronchoscopy for suspected inhalation per burn team
+
+## Decision
+- **Burn center transfer** (ABA)[^janis21]
+	- Partial thickness **>10% TBSA**
+	- Any full-thickness burn
+	- **Face, hands, feet, genitalia, perineum, major joints**
+	- Chemical, electrical, inhalation injury
+	- Burn with trauma where the burn is the greater risk
+	- Comorbidities affecting mortality; children without pediatric burn capability; special social or rehab needs
+- Resuscitation (crystalloid, first 24 h)[^janis21]
+	- **Parkland: 4 mL × kg × %TBSA**; **modified Brooke: 2 mL × kg × %TBSA** (preferred by most burn centers to limit over-resuscitation)
+	- Half over the **first 8 h from injury**, half over the next 16 h
+	- Titrate to **UOP 0.5 mL/kg/h**; more fluid for trauma, electrical, inhalation
+	- Children: add maintenance D5 ½NS
+- Myoglobinuria (tea-colored urine): UOP **75–100 mL/h**[^janis21]
+- Escharotomy or fasciotomy: compartment pressure **>30 mmHg** or clinical findings; can occur below 30 with fracture or crush[^janis21]
+- Full-thickness burns: excise and graft within **7–10 days**[^janis21]
+
+#### Staffing Checklist
+- Mechanism, time, weight, TBSA by area and depth
+- Airway findings, COHb, intubation status
+- Fluids given and current UOP
+- Circumferential burns and perfusion
+- Transfer criteria met or not
+
+## Procedure
+#### Escharotomy
+1. Incise through eschar to bleeding tissue along midaxial lines (limbs) or chest borders
+2. Cautery for hemostasis; check distal perfusion or ventilation after release
+3. Extend to fasciotomy if compartments remain tight
+
+#### Bedside Wound Care
+1. Clean, debride loose epidermis and ruptured blisters
+2. Dressing per burn team: silver sulfadiazine, silver dressings, bacitracin to the face, xeroform [verify: agent per burn unit protocol]
+3. Elevate extremities; splint hands in safe position
+
+## Supplies
+- Cautery (needle tip), scalpel, gauze, burn dressings
+- Lund-Browder or rule of 9s chart
+- Large-bore IV access, LR, Foley
+
+## Dispo & Follow-up
+- Transfer to burn center if criteria met[^janis21]
+- Small partial-thickness burns not meeting criteria: discharge with wound care teaching and burn clinic follow-up
+- Blood loss with excision ~**0.5 mL/cm²**; 10–20% TBSA per operation[^janis21]
+
+## Note Template
+- Dot phrases: `BURNHP`, `MKBURNHP`, `BURNPROCEDURENOTE`, `BURNWOUNDCAR`, `ADULTBURNDISCHARGEINSTRUCTIONS`, `BURNPEDSDCINSTUCTIONS`
+
+## Related
+- Pathology: [[Scar (Pathology)]]
+- Procedures: [[Central Line Placement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]]
+- Consults: [[Compartment Syndrome (Consult)]]
+
+## Sources
+- Grabb 9e, Ch 18: Thermal, Chemical, and Electrical Injuries
+- Grabb 9e, Ch 19: Principles of Burn Reconstruction
+- Grabb 9e, Ch 101: Comprehensive Management of the Burned Hand
+- Green's 8e, Ch 57: The Burned Hand
+- Neligan 5e, Ch V4-18: Burn, chemical, and electrical injuries
+- Neligan 5e, Ch V4-21: Pediatric burns
+- Janis 3e, Ch 21: Burns
+- Operative Techniques 3e, Ch P7-49: Acute Management: Tangential Excision and Skin Grafting
+- Michigan Manual 2e, Ch 54: Thermal Injury: Acute Care and Grafting
+- Michigan Manual 2e, Ch 55: Electrical and Chemical Burns
+
+[^janis21]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 21, Burns. Mortality predictors, rule of 9s, depth, transfer criteria, inhalation injury, compartment syndrome, electrical injury, Parkland and modified Brooke, excision.

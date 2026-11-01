@@ -237,7 +237,7 @@ tags:
 ## Related
 - Pathology: [[Cellulitis (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]] · [[Revision Amputation (Procedure)]]
-- Consults: [[Finger Laceration (Consult)]]
+- Consults: [[Finger Laceration (Consult)]] · [[Hand Infection (Consult)]]
 - Pre-reorganization version: [[Septic Arthritis (Pathology) (Long Form)|Long Form]]
 
 ## Sources

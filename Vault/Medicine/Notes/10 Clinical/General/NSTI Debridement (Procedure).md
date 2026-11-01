@@ -276,7 +276,7 @@ tags:
 ## Related
 - Pathology: [[Cellulitis (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Compartment Syndrome (Pathology)]]
 - Procedures: [[Negative Pressure Wound Therapy (Procedure)]] · [[Paraspinous Flap (Procedure)]] · [[Skin Graft (Procedure)]]
-- Consults: [[Extravasation Injury (Consult)]] · [[Lower Extremity Coverage (Consult)]]
+- Consults: [[Extravasation Injury (Consult)]] · [[Hand Infection (Consult)]] · [[Lower Extremity Coverage (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]]
 - References: [[Preoperative Optimization (Reference)]]
 - Pre-reorganization version: [[NSTI Debridement (Procedure) (Long Form)|Long Form]]
 

@@ -232,7 +232,7 @@ tags:
 
 ## Related
 - Procedures: [[Fascia Lata Commissure Suspension (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Revision Amputation (Procedure)]]
-- Consults: [[Finger Laceration (Consult)]]
+- Consults: [[Finger Laceration (Consult)]] · [[Flexor Tendon Laceration (Consult)]]
 - Pre-reorganization version: [[Digital Nerve Repair (Procedure) (Long Form)|Long Form]]
 
 ## Sources

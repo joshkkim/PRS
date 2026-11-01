@@ -169,6 +169,7 @@ tags:
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Facial Fracture ORIF (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
+- Consults: [[Facial Fracture (Consult)]]
 - Pre-reorganization version: [[Orbital Fracture (Pathology) (Long Form)|Long Form]]
 
 ## Sources

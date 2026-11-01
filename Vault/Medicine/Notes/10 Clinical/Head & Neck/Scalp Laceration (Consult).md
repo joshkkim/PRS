@@ -72,6 +72,12 @@ tags:
 
 Tissue-loss rules per Grabb Ch. 35.[^grabb35] See [[Scalp Reconstruction (Procedure)|Scalp Reconstruction]] for flap design.
 
+#### Staffing Checklist
+- Length, depth, galea involvement, bleeding control so far
+- Skull fracture or penetrating injury excluded (exam or CT)
+- Tissue loss or avulsion
+- Plan: galeal closure, staples or sutures, OR if avulsion or large defect
+
 ## Procedure
 1. Control hemorrhage first in major trauma
 	- **Direct pressure**; if bleeding threatens stability, **rapidly approximate with staples** (or a running locking suture).
@@ -176,7 +182,7 @@ Tissue-loss rules per Grabb Ch. 35.[^grabb35] See [[Scalp Reconstruction (Proced
 
 ## Related
 - Procedures: [[Cranioplasty (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
-- Consults: [[Facial Laceration (Consult)]]
+- Consults: [[Facial Laceration (Consult)]] · [[Laceration Repair (Consult)]]
 - Pre-reorganization version: [[Scalp Laceration (Consult) (Long Form)|Long Form]]
 
 ## Sources

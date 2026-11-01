@@ -282,7 +282,7 @@ tags:
 ## Related
 - Pathology: [[Chronic Wound (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Central Line Placement (Procedure)]] · [[Congenital Nevus Excision (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Gastrocnemius Flap (Procedure)]] · [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Morel-Lavallée Debridement (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Paraspinous Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Soleus Flap (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]] · [[Tissue Expander Placement (Procedure)]] · [[VRAM Flap (Procedure)]]
-- Consults: [[Extravasation Injury (Consult)]] · [[Lower Extremity Coverage (Consult)]] · [[Scalp Laceration (Consult)]]
+- Consults: [[Burns (Consult)]] · [[Compartment Syndrome (Consult)]] · [[Extravasation Injury (Consult)]] · [[Fingertip Injury (Consult)]] · [[Laceration Repair (Consult)]] · [[Lower Extremity Coverage (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]] · [[Scalp Laceration (Consult)]]
 - Pre-reorganization version: [[Skin Graft (Procedure) (Long Form)|Long Form]]
 
 ## Sources

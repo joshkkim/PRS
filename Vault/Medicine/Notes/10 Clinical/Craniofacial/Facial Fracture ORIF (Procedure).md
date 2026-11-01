@@ -221,6 +221,7 @@ tags:
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Bone Graft (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
+- Consults: [[Facial Fracture (Consult)]]
 - Pre-reorganization version: [[Facial Fracture ORIF (Procedure) (Long Form)|Long Form]]
 
 ## Sources

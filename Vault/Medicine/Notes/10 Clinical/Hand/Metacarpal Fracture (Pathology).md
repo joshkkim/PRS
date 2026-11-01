@@ -188,6 +188,7 @@ tags:
 ## Related
 - Pathology: [[Compartment Syndrome (Pathology)]]
 - Procedures: [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]]
+- Consults: [[Hand Fracture (Consult)]]
 - Pre-reorganization version: [[Metacarpal Fracture (Pathology) (Long Form)|Long Form]]
 
 ## Sources

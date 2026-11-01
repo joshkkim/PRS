@@ -65,6 +65,12 @@ Zurich Tongue Scheme criteria as summarized in StatPearls; Seiler et al. conclud
 - Partial amputation with unapproximable edges: may be left to remucosalize.[^janis34]
 - Single layer vs. layered: superficial → single layer of simple interrupted sutures; deep → buried layer to muscle first, to relieve tension and close dead space.[^statpearls][^janis34]
 
+#### Staffing Checklist
+- Size, depth, raised flap or segment, active bleeding
+- Airway status
+- Cooperation (child vs adult)
+- Plan: heal secondarily vs layered repair at bedside vs OR
+
 ## Procedure
 1. Secure airway and bleeding
 	- Assess airway; control bleeding with pressure.
@@ -155,7 +161,7 @@ Zurich Tongue Scheme criteria as summarized in StatPearls; Seiler et al. conclud
 ## Related
 - Pathology: [[Mandible Fracture (Pathology)]]
 - Procedures: [[Local Anesthesia and Nerve Blocks (Procedure)]]
-- Consults: [[Facial Laceration (Consult)]]
+- Consults: [[Facial Laceration (Consult)]] · [[Laceration Repair (Consult)]]
 - Pre-reorganization version: [[Tongue Laceration (Consult) (Long Form)|Long Form]]
 
 ## Sources

@@ -1,0 +1,130 @@
+---
+type: consult
+region: hand
+status: complete
+setting: bedside
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Fingertip Injury
+- Fingertip Amputation
+- Revision Amputation Consult
+source:
+- Grabb 81
+- Grabb 96
+- Green's 49
+- Neligan V6-6
+- Neligan V6-11
+- Janis 78
+- Janis 84
+- Janis 85
+- OpTech P6-03
+- OpTech P6-45
+- Michigan 41
+attendings: []
+tags:
+- hand/soft-tissue
+---
+## Urgency
+- First question: **replantable?** If yes, call the attending now; the clock is running
+	- Digit ischemia tolerance: up to **12 h warm, 24 h cold**[^michigan41]
+	- Wrist or more proximal: **6 h warm, 12 h cold**[^michigan41]
+- Life before limb: clear other injuries first[^michigan41]
+- Everything else is same-day bedside care or next-available OR
+
+## History
+- Age, **dominance**, occupation, hobbies[^janis78]
+- Mechanism: sharp, crush, avulsion; time of injury
+- Prior hand injury and function; diabetes, vascular disease, smoking
+- **Tetanus** status[^janis78]
+- Patient goals: length vs speed of return to work; willingness for rehab (replant return to work ~**7 months**)[^michigan41]
+
+## Exam
+- Whole hand exam; do not miss another injury[^janis78]
+- Level and **orientation**: volar oblique, transverse, dorsal oblique[^janis78]
+- Defect size in cm² and exposed bone
+- Nail complex involvement, tendon insertions (FDP, terminal extensor)
+- Easier after digital block and irrigation[^janis78]
+- Part: inspect for crush, avulsion, multiple levels
+
+## Workup
+- XR PA and lateral of the hand **and the amputated part**[^janis78][^michigan41]
+- Replant candidate: hematocrit, type and screen, NPO
+
+## Decision
+- Main decision: **reconstruct the tip vs revision amputation**, with the patient[^janis78]
+- Replant (attending decision)[^michigan41]
+	- Indications: **thumb**, **multiple digits**, **any child**, palm, wrist, or forearm level, single digit **distal to FDS insertion**
+	- Absolute contraindications: life-threatening injury, prolonged ischemia, part in multiple pieces
+	- Relative: severe crush or avulsion, multiple levels, severe comorbidity, gross contamination, smoking
+- Bedside
+	- No exposed bone, defect **<1.5 cm²**: heal by secondary intention (~4 weeks)[^janis78]
+	- Exposed bone: shorten bone slightly to allow secondary healing or closure[^janis78]
+	- >1.5 cm² without bone: consider FTSG from hypothenar or thenar skin[^janis78]
+	- Revision amputation at bedside if simple closure is possible
+- OR
+	- Local flap: V-Y (Atasoy) for dorsal oblique or transverse, **Moberg** for thumb tip, cross-finger or [[Thenar Flap (Procedure)]] for large volar oblique[^janis78]
+	- Revision amputation needing more than bedside closure: [[Revision Amputation (Procedure)]]
+- Thumb: preserve length; consider replant or reconstruction before shortening
+
+#### Staffing Checklist
+- Level, orientation, defect size, exposed bone, nail involvement
+- Ischemia time and part condition (if replant is in question)
+- Dominance, occupation, patient preference
+- XR findings; tetanus and antibiotics given
+- Your plan and backup
+
+## Procedure
+#### Bedside Revision or Closure
+1. Digital block; finger tourniquet
+2. Irrigate copiously; debride devitalized tissue
+3. Trim bone with rongeur to allow tension-free closure
+	- ⚠ Leaving bone prominent; closure under tension
+4. Digital nerves: identify, place under gentle traction, cut sharp and let retract
+	- ⚠ Nerve left at the scar line → neuroma
+5. Never suture or advance FDP over the stump
+	- ⚠ Tethers the common FDP belly → **quadriga** (adjacent fingers lose flexion)
+6. Close skin loosely with nonabsorbable or chromic suture; nonadherent dressing
+
+#### Part Care for Possible Replant
+- Clean gently, wrap in **saline-moistened gauze**, sealed bag, bag on **saline-ice bath (4°C)**[^michigan41]
+- ⚠ Never put the part directly on ice; freezing is worse than warm ischemia[^michigan41]
+
+## Supplies
+- 1% lidocaine and 0.25% bupivacaine (plain), 10 mL syringes, 25–27 g needle
+- Finger tourniquet (Penrose or glove finger)
+- Irrigation, basin, iodine or chlorhexidine
+- Rongeur, scissors, needle driver, Adson, 15 blade
+- 4-0/5-0 nylon or chromic; Xeroform, gauze, finger splint
+- For a replant part: saline gauze, specimen bag, ice
+
+## Dispo & Follow-up
+- Discharge from the ED for bedside-treated injuries
+- Antibiotics for open distal phalanx fractures [verify: agent and duration per attending]
+- Daily soap-and-water wash, nonadherent dressing, protective splint for secondary healing[^janis78]
+- Hand clinic **1 week**
+- Replant or OR flap: admit or book per attending
+
+## Note Template
+- Dot phrases: `CKHANDCONSULT`, `CKHANDEXAM`, `CKLACREPAIR`, `FOLLOWUPHAND`
+
+## Related
+- Pathology: [[Distal Phalanx Fracture (Pathology)]]
+- Procedures: [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Revision Amputation (Procedure)]] · [[Skin Graft (Procedure)]] · [[Thenar Flap (Procedure)]]
+- Consults: [[Finger Laceration (Consult)]] · [[Nail Bed Injury (Consult)]]
+
+## Sources
+- Grabb 9e, Ch 81: Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries
+- Grabb 9e, Ch 96: Replantation Strategies of the Hand and Upper Extremity
+- Green's 8e, Ch 49: Digital Amputations
+- Neligan 5e, Ch V6-6: Nail and fingertip reconstruction
+- Neligan 5e, Ch V6-11: Replantation
+- Janis 3e, Ch 78: Fingertip Injuries
+- Janis 3e, Ch 84: Hand and Finger Amputations
+- Janis 3e, Ch 85: Replantation
+- Operative Techniques 3e, Ch P6-03: Revision Amputation and Shortening of the Digit
+- Operative Techniques 3e, Ch P6-45: Flap Coverage of Fingertip Injuries
+- Michigan Manual 2e, Ch 41: Amputation, Replantation, and Fingertip and Nailbed Injuries
+
+[^janis78]: Austin RE, Lemmon JA, Husain TM, Janis JE. Fingertip Injuries. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 78. History, exam, imaging, reconstructive ladder, secondary intention <1.5 cm², FTSG, homodigital and heterodigital flaps.
+[^michigan41]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 41, Amputation, Replantation, and Fingertip and Nailbed Injuries. Ischemia tolerance, replantation indications and contraindications, part care.

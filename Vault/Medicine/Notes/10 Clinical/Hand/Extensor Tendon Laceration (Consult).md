@@ -1,0 +1,109 @@
+---
+type: consult
+region: hand
+status: complete
+setting: bedside
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Extensor Tendon Laceration
+- Extensor Tendon Injury
+- Central Slip Injury
+- Sagittal Band Injury
+source:
+- Grabb 90
+- Green's 5
+- Neligan V6-10
+- Janis 81
+- OpTech P6-41
+- Michigan 40
+attendings: []
+tags:
+- hand/tendon
+---
+## Urgency
+- Usually repaired at the bedside or in the next available OR
+- **Zone V wound over the MCP = fight bite until proven otherwise**: washout, leave open, antibiotics[^janis81]
+- Open zone III: often enters the PIP joint; irrigate thoroughly[^janis81]
+
+## History
+- Mechanism: laceration, punch (fight bite), crush, jamming
+- Dominance, occupation, time of injury, tetanus
+
+## Exam
+- Extension of each MCP, PIP, DIP against resistance
+- Juncturae can mask a proximal EDC cut; test each finger in isolation
+- **Elson test** for central slip: PIP flexed 90° over a table edge; DIP extends actively = central slip injury[^janis81]
+- Extensor lag at DIP (zone I), PIP (zone III)
+- Tendon subluxation at MCP on flexion (sagittal band)[^janis81]
+- Zones (odd numbers over joints)[^janis81]
+	- I DIP · II middle phalanx · III PIP · IV proximal phalanx · V MCP · VI metacarpal · VII carpus · VIII distal forearm · IX proximal forearm
+- Thumb has its own 5 zones
+
+## Workup
+- XR: fracture, avulsion fragment, foreign body, **tooth fragment** in a fight bite
+
+## Decision
+- Zone I closed (mallet): **DIP extension splint 6–8 weeks** full time[^janis81]
+- Zone II: repair if >50% of the tendon; 5-0 running suture; splint DIP 6 weeks[^janis81]
+- Zone III
+	- Open: irrigate; repair a complete central slip tear; no repair if one lateral band or <50% central slip[^janis81]
+	- Closed: PIP full-extension splint **6 weeks**, DIP free[^janis81]
+- Zone IV: repair partial >50% or complete with core + cross-stitch[^janis81]
+- Zone V
+	- Fight bite: debride, irrigate, leave open, antibiotics; repair only if complete rupture[^janis81]
+	- Open sagittal band: repair with **4-0 or 5-0**; immobilize 6 weeks[^janis81]
+- Zones VI–IX: core suture repair; zone VII involves retinaculum; VIII–IX may need OR for muscle-tendon junction
+- Bedside vs OR: clean, cooperative patient with a visible tendon end in zones I–VI → bedside; joint involvement, fight bite, proximal zones, multiple tendons → OR
+
+#### Staffing Checklist
+- Zone, digit, extension lag, Elson result
+- Joint violation or fight bite
+- XR findings
+- Plan: bedside repair vs OR, splint position
+
+## Procedure
+#### Bedside Repair
+1. Exam before block; wrist or digital block
+2. Irrigate; extend the wound as needed to find both ends
+3. Repair
+	- Zone II: 5-0 running permanent[^janis81]
+	- Zones III–VI: core suture + epitendinous cross-stitch[^janis81]
+	- ⚠ No gap on passive motion; do not over-shorten[^janis81]
+4. Close skin; splint per zone
+
+#### Fight Bite
+1. Examine and explore with the fingers fully flexed to reproduce skin, tendon, and joint alignment at impact; the defects may not line up with the hand open[^janis95]
+2. Debride, irrigate copiously, leave the wound open[^janis81]
+3. Splint; antibiotics; admit or close follow-up per severity (see [[Hand Infection (Consult)]])
+
+## Supplies
+- 1% lidocaine, 25–27 g needle, irrigation
+- 4-0/5-0 permanent suture (nylon or Prolene), needle driver, Adson, skin hooks
+- Splint material: aluminum for DIP or PIP; plaster or fiberglass for forearm-based
+
+## Dispo & Follow-up
+- Discharge in splint
+- Hand therapy for protocol (relative motion or immobilization per zone)
+- Hand clinic 1 week
+- Return: fever, spreading redness, pain on finger motion
+
+## Note Template
+- Dot phrases: `CKHANDCONSULT`, `CKHANDEXAM`, `CKLACREPAIR`, `AEOPNERVETENDON`, `FOLLOWUPHAND`
+
+## Related
+- Pathology: [[Mallet Finger (Pathology)]]
+- Procedures: [[Hand Splinting (Procedure)]]
+- Consults: [[Finger Laceration (Consult)]] · [[Flexor Tendon Laceration (Consult)]] · [[Hand Infection (Consult)]]
+
+## Sources
+- Grabb 9e, Ch 90: Extensor Tendon Repair and Reconstruction
+- Green's 8e, Ch 5: Extensor Tendon Injury
+- Neligan 5e, Ch V6-10: Extensor tendon injuries
+- Janis 3e, Ch 81: Extensor Tendon Injuries
+- Janis 3e, Ch 95: Hand Infections
+- Operative Techniques 3e, Ch P6-41: Acute Repair of Extensor Tendon Injuries in Zones I to VI
+- Michigan Manual 2e, Ch 40: Tendon Injuries and Tendonitis
+
+[^janis95]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 95, Hand Infections. Fight bite exam and treatment.
+[^janis81]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 81, Extensor Tendon Injuries. Anatomy, Elson test, zones I–IX, zone-specific management and splinting, fight bite, sagittal band injuries.

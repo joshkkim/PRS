@@ -90,6 +90,12 @@ tags:
 
 **Healing by secondary intention** is useful only for **small defects in concave areas** (alar–cheek groove); elsewhere it gives an inferior result.[^janis34]
 
+#### Staffing Checklist
+- Location, length, depth, landmarks involved
+- Facial nerve, parotid duct, lacrimal system, globe, fracture ruled out (exam before local)
+- Contamination, tissue loss, bite
+- Plan: bedside repair (block, layers) vs OR, and why
+
 ## Procedure
 *Bedside layered repair of a facial laceration. Service procedure templates (`NHLACREPAIR`, `LEBLACREPAIR`, `GOOGEPROCEDURELAC`, `JMSLACREPAIR`) are folded into steps 3–4 and 9–10.*
 
@@ -243,7 +249,7 @@ tags:
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Accessory Tragus Excision (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
-- Consults: [[Auricular Hematoma (Consult)]] · [[Scalp Laceration (Consult)]] · [[Tongue Laceration (Consult)]]
+- Consults: [[Auricular Hematoma (Consult)]] · [[Facial Fracture (Consult)]] · [[Laceration Repair (Consult)]] · [[Scalp Laceration (Consult)]] · [[Tongue Laceration (Consult)]]
 - Pre-reorganization version: [[Facial Laceration (Consult) (Long Form)|Long Form]]
 
 ## Sources

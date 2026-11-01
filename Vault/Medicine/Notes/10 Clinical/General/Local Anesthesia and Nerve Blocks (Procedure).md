@@ -346,7 +346,7 @@ The five-nerve ear anatomy and the block sites for each are from Grabb & Smith C
 - When the block wears off: give the expected duration for the agent used and tell them to take oral analgesia **before** it does. Warn that a long-acting block leaves the part numb and unprotected; **no heat, no tight dressings, no driving** with an anesthetized hand.
 - Digital blocks: the patient checks the finger for color and warmth; **pale, cold, or painful → return the same day**.
 - Nerve deficit persisting beyond the expected duration → clinic review. Document the distribution and follow serially; most needle injuries are neurapraxic.
-- Follow-up interval is set by the procedure the block enabled, not by the block: laceration and nail-bed repairs per [[Laceration Repair]], fractures per their own protocol.
+- Follow-up interval is set by the procedure the block enabled, not by the block: laceration and nail-bed repairs per [[Laceration Repair (Consult)|Laceration Repair]], fractures per their own protocol.
 
 #### Outcomes
 - WALANT outcomes. Patient anxiety, comfort and satisfaction are equal or better with WALANT than with sedation; postoperative pain is equivalent or better controlled, with equivalent or lower narcotic use.[^grabb11] Its scope has grown from trigger finger and carpal tunnel release to finger, hand and wrist fractures, PIP and MCP arthroplasty, and spaghetti wrist.
@@ -394,7 +394,7 @@ Confirm the current ASRA checklist card and your institution's kit location at t
 ## Related
 - Pathology: [[Compartment Syndrome (Pathology)]] · [[Facial Trauma (Pathology)]]
 - Procedures: [[Dermoid Cyst Excision (Procedure)]] · [[Digital Nerve Repair (Procedure)]] · [[Distal Biceps Repair (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]] · [[Postauricular Mass Excision (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
-- Consults: [[Auricular Hematoma (Consult)]] · [[Extravasation Injury (Consult)]] · [[Facial Laceration (Consult)]] · [[Finger Laceration (Consult)]] · [[Scalp Laceration (Consult)]] · [[Tongue Laceration (Consult)]]
+- Consults: [[Auricular Hematoma (Consult)]] · [[Extravasation Injury (Consult)]] · [[Facial Laceration (Consult)]] · [[Finger Laceration (Consult)]] · [[Fingertip Injury (Consult)]] · [[Flexor Tendon Laceration (Consult)]] · [[Laceration Repair (Consult)]] · [[Nail Bed Injury (Consult)]] · [[Scalp Laceration (Consult)]] · [[Tongue Laceration (Consult)]]
 - Pre-reorganization version: [[Local Anesthesia and Nerve Blocks (Procedure) (Long Form)|Long Form]]
 
 ## Sources

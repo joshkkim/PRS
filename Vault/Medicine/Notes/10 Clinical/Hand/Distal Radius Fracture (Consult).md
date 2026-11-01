@@ -1,0 +1,123 @@
+---
+type: consult
+region: hand
+status: complete
+setting: bedside
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Distal Radius Fracture Consult
+- DRF Consult
+- Wrist Fracture Consult
+source:
+- Grabb 88
+- Green's 15
+- Neligan V6-8
+- Janis 75
+- OpTech P6-23
+- Michigan 39
+attendings: []
+tags:
+- hand/fracture
+---
+## Urgency
+- Same-day reduction for any displaced fracture[^janis75]
+- **Emergent:** open fracture, **acute carpal tunnel** that does not improve after reduction, compartment syndrome, vascular compromise
+- Acute CTS ~**8%**; compartment syndrome ~**1%**[^janis75]
+
+## History
+- Age, **hand dominance**, occupation, activity level[^janis75]
+- Mechanism (FOOSH vs high energy), time of injury
+- Prior wrist trauma or surgery; smoking; osteoporosis; anticoagulation
+- Numbness in median distribution before and after any ED manipulation
+
+## Exam
+- Skin: open wound, tenting, swelling, ecchymosis
+- **Median nerve** sensation and thenar motor; document before block[^janis75]
+- Radial, ulnar pulses; cap refill
+- Forearm compartments; elbow and shoulder for associated injury[^janis75]
+- Carpus tenderness (scaphoid, SL interval)
+- DRUJ: ulnar styloid tenderness; **fovea sign** (TFCC); radius–ulna translation[^janis75]
+
+## Workup
+- XR wrist: **PA, lateral**, ± oblique; films of elbow and forearm[^janis75]
+- True lateral: pisiform overlaps distal scaphoid pole by ~50%[^janis75]
+- Measure and compare with the normal side[^janis75]
+
+| Parameter | Normal | Operative threshold after reduction |
+|---|---|---|
+| Radial height | 11–12 mm | Shortening >3 mm |
+| Radial inclination | ~24° (19–29°) | Keep >10–15° |
+| Volar tilt | ~11° (2–20°) | Dorsal tilt >10° |
+| Articular step-off | Congruent | >2 mm |
+
+*Sources:* [^janis75][^grabb88]
+- CT for intra-articular patterns or if the articular surface cannot be judged
+- Elderly low-energy fracture: start osteoporosis workup or referral
+
+## Decision
+- Bedside: every displaced fracture gets **hematoma block, closed reduction, sugar-tong splint**, post-reduction films[^janis75]
+- Clinic (nonop trial): stable, acceptable reduction; weekly films for **3 weeks**[^janis75]
+- OR (scheduled, usually within 1–2 weeks) [verify: timing window per attending]
+	- Shortening >3 mm, dorsal tilt >10°, step-off >2 mm after reduction[^janis75][^grabb88]
+	- Lost reduction on follow-up films
+	- Volar shear (Smith, volar Barton), irreducible fracture
+- OR (urgent): open fracture, worsening median neuropathy, compartment syndrome
+- Instability predictors (Lafontaine): dorsal angulation >20°, dorsal comminution, intra-articular involvement, associated ulna fracture, age >60; ≥3 → expect loss of position[^janis75]
+- Low-demand elderly: tolerate more deformity; function does not track films[^janis75]
+- Fixation choice: [[Distal Radius ORIF (Procedure)]], [[Hand Fracture CRPP (Procedure)]] (Kapandji)
+
+#### Staffing Checklist
+- Mechanism, dominance, occupation
+- Median nerve exam pre- and post-reduction
+- Pre- and post-reduction measurements (height, inclination, tilt, step-off)
+- DRUJ and carpal exam
+- Your plan: nonop vs OR, with the instability factors that support it
+
+## Procedure
+#### Hematoma Block and Closed Reduction
+1. Document neurovascular exam
+2. Hematoma block
+	- **10 mL 1% lidocaine** into the fracture plane[^janis75]
+	- Confirm blood flashback; inject in small aliquots with gentle aspiration[^janis75]
+3. Traction
+	- Finger traps, **5–10 lb for 10–15 min**[^janis75]
+	- Countertraction above the elbow
+4. Reduce
+	- Recreate the deformity (hyperextend), distract distally to clear the shaft, then flex into position[^janis75]
+5. Sugar-tong splint
+	- Plaster, three-point mold; allows swelling[^janis75]
+	- ⚠ Excess wrist flexion raises carpal tunnel pressure
+6. Post-reduction films and repeat median nerve exam[^janis75]
+
+## Supplies
+- 10 mL syringe, 1% lidocaine (no epi), 18–20 g needle, chlorhexidine
+- Finger traps, IV pole, weights
+- Plaster 4–5 inch, webril, ACE, bucket of water
+- Mini C-arm if available
+
+## Dispo & Follow-up
+- Discharge after acceptable reduction and stable neuro exam
+- Strict elevation, finger motion, splint care
+- Return for numbness, uncontrolled pain, tight splint
+- Hand clinic in **1 week** with films; weekly for 3 weeks[^janis75]
+- Admit or urgent OR: open fracture, compartment syndrome, progressive median neuropathy
+
+## Note Template
+- Dot phrases: `CKHANDCONSULT` (consult H&P), `CFDRFCLOSEDREDUCTION` and `DRFREDUCTION` (reduction procedure note), `PBDSRADIUS` (discharge), `FOLLOWUPHAND`
+
+## Related
+- Pathology: [[Distal Radius Fracture (Pathology)]]
+- Procedures: [[Distal Radius ORIF (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]]
+- Consults: [[Compartment Syndrome (Consult)]]
+
+## Sources
+- Grabb 9e, Ch 88: Distal Radius and Forearm Fractures
+- Green's 8e, Ch 15: Distal Radius Fractures
+- Neligan 5e, Ch V6-8: Fractures and dislocations of the wrist and distal radius
+- Janis 3e, Ch 75: Distal Radius Fractures
+- Operative Techniques 3e, Ch P6-23: Distal Radius Fractures
+- Michigan Manual 2e, Ch 39: Fractures and Dislocations of the Hand and Wrist
+
+[^janis75]: Czerwinski WL, Wong S. Distal Radius Fractures. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 75. History and exam, associated injuries (CTS 8%, compartment syndrome 1%), radiographic parameters, hematoma block and reduction technique, Lafontaine criteria, operative indications.
+[^grabb88]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 88, Distal Radius and Forearm Fractures. Postreduction shortening >3 mm, dorsal tilt >10°, step-off >2 mm.
