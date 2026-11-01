@@ -24,6 +24,7 @@ attendings:
 - Humphries
 tags:
 - skin/lesion
+long: "[[Nevus Sebaceus Excision (Procedure, Long Form)]]"
 ---
 ## Indications
 - Any new nodule, papule, ulceration, bleeding, pain, or rapid growth: urgent, for diagnosis.
@@ -330,6 +331,7 @@ tags:
 > `LSHLESIONEXCISION` (Laura S. Humphries) for both rows. Hoppe's lesion op notes (`OPNOTELESION`, `OPNOTELESIONCOMPLEX`, `OPNOTEOFFICELESION`) match the service technique in Steps and add no deviation.
 
 ## Related
+- Long form: [[Nevus Sebaceus Excision (Procedure, Long Form)]]
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Dermoid Cyst (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[DermaClose Placement (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
 - Consults: [[Scalp Laceration (Consult)]]
