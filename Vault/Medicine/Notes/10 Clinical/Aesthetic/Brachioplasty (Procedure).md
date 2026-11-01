@@ -18,6 +18,7 @@ source:
 attendings: []
 tags:
 - aesthetic/body
+long: "[[Brachioplasty (Procedure, Long Form)]]"
 ---
 ## Indications
 - Upper arm skin and fat excess, especially after **massive weight loss (MWL)**; aging[^janis119]
@@ -99,6 +100,7 @@ tags:
 - Overall complication rates up to **40%**, highest in MWL patients[^janis119]
 
 ## Related
+- Long form: [[Brachioplasty (Procedure, Long Form)]]
 - Pathology: [[Lymphedema (Pathology)]]
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Liposuction (Procedure)]] · [[Z-Plasty (Procedure)]]
 
