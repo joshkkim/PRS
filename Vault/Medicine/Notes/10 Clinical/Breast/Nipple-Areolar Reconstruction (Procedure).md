@@ -86,6 +86,7 @@ tags:
 - Overcorrect projection by 25–50%; no dressing or device reliably preserves it[^grabb72]
 - C-V flap wings ~20–22 mm from the nipple center; areola tattoo ~42–45 mm to hide scars[^grabb72]
 - Expect ≥50% loss of nipple projection by 1 year with any technique[^michigan37]
+- Areola sized to the other side with 38, 42, or 48 mm templates; time reconstruction around past or planned radiation[^optechp4-29]
 
 ## Postop
 - Shield for 1–2 weeks; no pressure on the nipple
@@ -114,3 +115,4 @@ tags:
 [^neliganv5-51]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 51, Current options for nipple reconstruction. Normal projection, projection loss over time, overcorrection, flap depth, cartilage and fat augmentation.
 [^grabb72]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 72, Reconstruction of the Nipple-Areolar Complex.
 [^michigan37]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 37, Breast Reconstruction.
+[^optechp4-29]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 4, Ch. 29, Skate Flap for Nipple Reconstruction.

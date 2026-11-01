@@ -364,6 +364,7 @@ tags:
 - Buccal flaps: ≥1.5 cm wide throughout, ~90% of buccinator; best for moderate–large gaps with transverse, functioning levators[^grabb32]
 - Posterior pharyngeal wall augmentation can be used alone or combined[^grabb32]
 - Michigan describes the dynamic sphincter pharyngoplasty (DSP) using the palatopharyngeus flaps[^michigan26]
+- DSP transposes posterior tonsillar pillar myomucosal flaps to the posterior pharynx, leaving a smaller central port[^optechp8-14]
 
 ## Postop
 ##### Pharyngeal Flap Protocol
@@ -474,6 +475,7 @@ tags:
 [^janis31]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 31, Velopharyngeal Dysfunction.
 [^grabb32]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 32, Management of Velopharyngeal Dysfunction.
 [^michigan26]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 26, Cleft Palate.
+[^optechp8-14]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 8, Ch. 14, Velopharyngeal Insufficiency.
 
 #### Further Reading
 - Hynes W. Pharyngoplasty by muscle transplantation. *Br J Plast Surg.* 1950;3(2):128–135. Origin of the sphincter pharyngoplasty. (Cited in Grabb & Smith 9th ed., Ch. 32, ref. 78; bibliographic detail from that reference list, not independently retrieved.)

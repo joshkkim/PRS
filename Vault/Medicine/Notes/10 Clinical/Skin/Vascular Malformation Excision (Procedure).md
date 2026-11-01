@@ -224,6 +224,7 @@ tags:
 - Doxycycline sclerotherapy for lymphatic malformations: ~83% size reduction, <5% skin ulceration; repeated treatments over a lifetime[^neliganv3-31]
 - Venous malformation with low fibrinogen: LMWH 14 days before and after the procedure, held 12 h either side[^neliganv3-31]
 - ~30% of patients with multiple capillary malformations (RASA1) also have an AVM (Parkes Weber 12%)[^neliganv3-31]
+- Hemangioma and AVM are both fast-flow: history and imaging separate them; intralesional steroid 3–5 mg/kg at low pressure for hemangioma[^michigan15]
 
 ## Postop
 - Admission: significant head and neck resections stay **24–48 hours** and receive **Decadron** for swelling.[^optech21]
@@ -274,3 +275,4 @@ tags:
 [^kohout]: Kohout MP, Hansen M, Pribaz JJ, Mulliken JB. Arteriovenous malformations of the head and neck: natural history and management. *Plast Reconstr Surg.* 1998;102(3):643–654. PMID 9727427. [DOI](https://doi.org/10.1097/00006534-199809010-00006) Summary as annotated in *Grabb & Smith*, 8th ed., Ch. 27 reference list.
 [^liu]: Liu AS, Mulliken JB, Zurakowski D, et al. Extracranial arteriovenous malformations: natural progression and recurrence after treatment. *Plast Reconstr Surg.* 2010;125:1185–1194. PMID 20335868. [DOI](https://doi.org/10.1097/PRS.0b013e3181d18070)
 [^neliganv3-31]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 31, Vascular anomalies.
+[^michigan15]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 15, Vascular Anomalies, Lymphedema, and Tattoos.

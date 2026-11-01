@@ -181,6 +181,7 @@ tags:
 - The caudal septum is often injured with nasal bone fractures; if it is displaced off the anterior nasal spine, reduce it and secure with suture or wire[^neliganv3-1]
 - Synechiae: lyse and place internal nasal splints for 10–14 days[^neliganv3-1]
 - Mobilize the nasal bones fully before reduction; residual deviation (malunion) is the commonest late problem[^michigan28]
+- Plain films are unnecessary for isolated nasal fractures; nasal bones break most often (projection, low fracture force)[^dallas45]
 
 ## Postop
 - Admit or discharge: **discharge** after a closed reduction under local or sedation; admit only for associated injuries.
@@ -234,3 +235,4 @@ tags:
 [^ot]: *Operative Techniques in Plastic Surgery* — "Closed Nasal Fracture Correction." Observation for minimal deformity; reduce within 3–4 h or defer until edema resolves (7–10 days); comminuted fractures may need open reduction; supine, arms tucked, shoulder roll; pledgets of 4% lidocaine with oxymetazoline or phenylephrine on septum, middle turbinate, nasal floor for 7–10 min; 1% lidocaine with epinephrine along septum and nasal-bone undersurface plus dorsal and infraorbital blocks, limited volume; measure alar rim to nasion; Boies elevator upward and outward with external pressure; Asch/Walsham for septum; elevator along the floor to the nasopharynx; speculum exam; thermoplastic splint 1–2 weeks; ice 24 h, head elevation 48–72 h.
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
 [^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.
+[^dallas45]: *Dallas Rhinoplasty: Nasal Surgery by the Masters*, 4th ed. Ch. 45, Acute Nasal Fracture Management: Minimizing Secondary Nasal Deformities.

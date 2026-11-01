@@ -286,6 +286,8 @@ The most common construct uses **three strips or three arms of a single strip**:
 - Gillies, 1934; the eponymous fascia lata graft series for facial paralysis.
 - External splinting anchored at the oral commissure can support the mouth corner early[^neliganv3-15]
 - Hemifacial microsomia is the most common unilateral syndromic cause of facial paralysis[^neliganv3-15]
+- Static sling materials: temporalis fascia, fascia lata, palmaris or plantaris tendon, alloplastics; bilateral palsy suggests Lyme, Möbius, toxins, or systemic disease[^michigan24]
+- "Babysitter" procedure uses only ~40% of the hypoglossal nerve, preserving tongue function; platysma helps swallowing and commissure depression[^flaps15]
 
 ## Postop
 ##### Activity restrictions
@@ -364,6 +366,8 @@ The most common construct uses **three strips or three arms of a single strip**:
 [^temporalis]: "Temporalis Flap and Lengthening Temporalis Myoplasty for Facial Paralysis." In: *Operative Techniques in Plastic Surgery*, Part 3 — Interposition Graft and Flap Inset sections. Two-incision lateral thigh harvest with distal counter-incision ~10 cm proximal to the lateral femoral condyle; strip up to 3–4 cm wide for the face; gentian-violet tattooing of key points; 0 or 2-0 PDS figure-of-8 anchoring sutures at the commissure and upper lip, placed at the level of orbicularis oris to avoid eversion or inversion.
 [^janis47]: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed. Ch. 47 Facial Reanimation — Oral Commissure: fascial sling measured from the preauricular zygomatic arch to the corner of the mouth and extended to the midline of the upper and lower lips; inferior portion split for the lips; subcutaneous tunnels; sutures to orbicularis oris at the nasolabial fold, commissure, and lip midline. Nasal valve stenosis: multivectored suture suspension, fascial slings, functional rhinoplasty.
 [^neliganv3-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 15, Facial paralysis.
+[^michigan24]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 24, Facial Paralysis.
+[^flaps15]: *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 15, Facial Reanimation.
 
 #### Further Reading
 - Gillies H. Experiences with fascia lata grafts in the operative treatment of facial paralysis (Section of Otology and Section of Laryngology). *Proc R Soc Med.* 1934;27(10):1372-1382. The founding series establishing autologous fascia lata as the standard material for static suspension in facial paralysis. (Cited in Grabb & Smith 9th ed., Ch. 41, ref. 62.)

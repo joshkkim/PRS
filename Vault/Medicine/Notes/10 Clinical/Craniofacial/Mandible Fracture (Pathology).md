@@ -403,6 +403,7 @@ tags:
 - Condylar neck or subcondylar fracture: deviation toward the fractured side on opening (unopposed contralateral pterygoid)[^neliganv3-1]
 - Pediatric mandible: avoid prolonged immobilization; early motion; growth improves occlusion[^michigan28]
 - Subcondylar (extracapsular): MMF 4–6 weeks with weekly occlusion checks after release[^michigan28]
+- Assault and MVC are the commonest causes; screw-based MMF uses 0.4 mm wires through the screw heads, tightened clockwise[^optechp2-68]
 
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[Le Fort Fracture (Pathology)]]
@@ -431,3 +432,4 @@ tags:
 [^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 10, Retromandibular Approach. Incision, facial nerve trunk depth and bifurcation, marginal mandibular mobilization.
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
 [^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.
+[^optechp2-68]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 68, Maxillomandibular Fixation of Mandible Fractures.

@@ -97,6 +97,7 @@ tags:
 - If the lift will push the lateral orbital rim to temporal hairline distance over 5 cm, use a pre-hairline temporal incision[^neliganv2-9.3]
 - Hematoma accounts for ~70% of rhytidectomy complications; marginal mandibular runs above the border in ~81%[^michigan31]
 - Facelift results last ~10 years, depending on age and tissue quality[^michigan31]
+- Thin the skin flap over the SMAS dissection zone to leave fat on the SMAS; the SMAS thins over the accessory parotid, lateral zygoma, and transverse facial perforator[^optechp1-43]
 
 ## Postop
 - Head elevated; cold compresses; light dressing; check flaps at 24 h
@@ -127,3 +128,4 @@ tags:
 [^grabb53]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 53, Facelift and Necklift. Medications and supplements, clonidine patch, nausea control, complications: hematoma incidence, timing, men, nerve injuries, great auricular, skin necrosis in smokers, nitropaste, sialocele.
 [^neliganv2-9.3]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 9.3, Facelift: principles and approaches. Temporal branch landmarks and safe zones over the arch, marginal mandibular course, great auricular at McKinney's point, smoking and medication cessation, temporal hairline distance.
 [^michigan31]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 31, Evaluation and Surgical Management of Facial Aging.
+[^optechp1-43]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 1, Ch. 43, Indications and Technique for Extended SMAS Facelift and Necklift.

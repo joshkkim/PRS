@@ -217,6 +217,7 @@ tags:
 - Integrated ports risk puncture or slow leak if the port is missed: localize carefully[^janis6]
 - Round expanders give only ~25% of theoretical tissue gain; expanded skin thickness returns to baseline ~2 years later[^michigan8]
 - Irradiated fields have more infection, exposure, and extrusion[^michigan8]
+- Thin skin around the mastectomy scar → exchange through an IMF approach; exchange is safe in obese patients and those on most adjuvant therapies (check the agent)[^optechp4-16]
 
 ## Postop
 ##### Activity Restrictions
@@ -283,6 +284,7 @@ tags:
 [^neliganv1-26]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 26, Tissue expansion and implants.
 [^janis6]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 6, Tissue Expansion.
 [^michigan8]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 8, Tissue Expansion.
+[^optechp4-16]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 4, Ch. 16, Replacement of Expander with Permanent Implant.
 
 #### Further Reading
 - Radovan C. Tissue expansion in soft-tissue reconstruction. *Plast Reconstr Surg.* 1984;74(4):482–492. Foundational description of the controlled expander and the two-stage expand-then-exchange technique. (Verified via PubMed, PMID 6484035.) [DOI](https://doi.org/10.1097/00006534-198410000-00005)

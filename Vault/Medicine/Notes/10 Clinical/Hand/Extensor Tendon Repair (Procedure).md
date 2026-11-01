@@ -101,6 +101,7 @@ tags:
 - Missing central slip segment: centralize the lateral bands over the PIP or use a small tendon graft[^grabb90]
 - After nonoperative mallet care a stable ~10° lag is an expected outcome[^grabb90]
 - Extensor repair splint: wrist ~45° extension, MP in slight hyperextension (involved joints in extension)[^michigan40]
+- First compartment septated in 20–60%, APL often has multiple slips; EIP absent in ~1%[^optechp6-41]
 
 ## Postop
 - Splinting by zone (table above); dynamic or relative-motion splints for zones IV–VII reduce adhesions[^janis81]
@@ -133,3 +134,4 @@ tags:
 [^neliganv6-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 10, Extensor tendon injuries.
 [^grabb90]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 90, Extensor Tendon Repair and Reconstruction.
 [^michigan40]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 40, Tendon Injuries and Tendonitis.
+[^optechp6-41]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 41, Acute Repair of Extensor Tendon Injuries in Zones I to VI.

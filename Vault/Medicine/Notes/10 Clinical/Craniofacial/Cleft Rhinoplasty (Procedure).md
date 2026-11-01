@@ -210,6 +210,9 @@ tags:
 - The secondary nasal deformity is not always tissue loss: often scar and malposition from primary repair[^neliganv3-21.10]
 - ABG before canine eruption (9–11 years) also supports the alar base[^neliganv3-21.10]
 - Recurrence counseling: one parent and one child with CL/P → ~17% for the next child[^michigan25]
+- ~60% of cleft nasal deformity patients have nasal obstruction; nasolabial angle 103–105° women, 95–100° men[^optechp8-15]
+- Maxillary surgery precedes definitive rhinoplasty; asymmetry is the most common complication[^optechp8-15]
+- Preserve ≥6 mm of lateral crus width (external valve); high posterior ethmoid deviations do not affect the airway[^dallas57]
 
 ## Postop
 ##### Tip Rhinoplasty Protocol
@@ -271,3 +274,5 @@ tags:
 [^okawachi]: Okawachi T, Ishihata K, Nomoto N, et al. Using three-dimensional nasal forms to compare definitive unilateral cleft lip nose correction with/without a cross-lap joint cartilage graft technique. *J Craniomaxillofac Surg.* 2020;48(11):1035–1044. Extended spreader/septal-extension cartilage grafting recovers and maintains tip position in definitive UCL-nose correction without over-projection. (Via PubMed.) [DOI](https://doi.org/10.1016/j.jcms.2020.08.008)
 [^neliganv3-21.10]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 21.10, Secondary deformities of the cleft lip, nose, and palate.
 [^michigan25]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 25, Cleft Lip.
+[^optechp8-15]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 8, Ch. 15, Secondary Cleft Rhinoplasty.
+[^dallas57]: *Dallas Rhinoplasty: Nasal Surgery by the Masters*, 4th ed. Ch. 57, Cleft Rhinoplasty.

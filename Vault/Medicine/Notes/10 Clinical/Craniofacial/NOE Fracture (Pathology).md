@@ -82,6 +82,8 @@ tags:
 - Counsel that altered sensibility may take up to 18 months to recover and may never fully resolve[^neliganv3-1]
 - Normal intercanthal distance 30–34 mm; telecanthus may not be obvious acutely[^michigan28]
 - Isolate the canthal-bearing segment, reduce it anatomically, and fix rigidly; avulsed canthus → transnasal wire, vector posterior and superior[^michigan28]
+- Loss of dorsal support → saddle nose, upturned tip, wider nasolabial angle; speculum exam for septal hematoma[^optechp2-61]
+- Fine-cut (0.3–0.5 mm) CT with axial and coronal views is required[^optechp2-61]
 
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
@@ -101,3 +103,4 @@ tags:
 [^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 6, Coronal Approach. Frontal branch course, galea, medial orbital wall foramina distances.
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
 [^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.
+[^optechp2-61]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 61, Naso-Orbital-Ethmoid (NOE) Fractures.

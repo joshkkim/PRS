@@ -212,6 +212,7 @@ tags:
 - Mortality ~0.1% for intracranial or subcranial procedures (Fearon); blood loss remains the main risk[^neliganv3-25.2]
 - Infants have only 70–80 mL/kg blood volume: blood loss is the main risk; ICU 24–48 h after open vault surgery[^janis26]
 - When staged, expand the posterior vault first, then the fronto-orbital region[^janis26]
+- Prone on a padded horseshoe headrest; incorporate prior incisions (vault surgery, shunts) to protect scalp perfusion[^optechp2-03]
 
 ## Postop
 ##### PVDO: `HOPPEINSTRUCTIONSCRANIALDISTRACTION` (Dr. Hoppe)
@@ -271,3 +272,4 @@ tags:
 [^white]: White N, Evans M, Dover MS, Noons P, Solanki G, Nishikawa H. Posterior calvarial vault expansion using distraction osteogenesis. *Childs Nerv Syst.* 2009;25(2):231–236. PMID 19057909. Birmingham Children's Hospital; 6 patients; mean distraction 28 days, consolidation 49 days, advancement 24 mm. (Verified via publisher record.) [DOI](https://doi.org/10.1007/s00381-008-0758-6)
 [^neliganv3-25.2]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 25.2, Nonsyndromic craniosynostosis.
 [^janis26]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 26, Craniosynostosis.
+[^optechp2-03]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 3, Posterior Cranial Vault Expansion.

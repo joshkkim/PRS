@@ -215,6 +215,7 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 - Neligan postop: no heavy arm activity 2 weeks; massage from 2 weeks; silicone gel at 3–4 weeks; underwire and full workouts at 6 weeks[^neliganv5-5]
 - Tuberous breast patients are often unaware of the anomaly: standard mastopexy alone is inadequate[^janis52]
 - Capsular contracture runs higher in reconstruction (25–30%) than augmentation (~10%)[^michigan36]
+- Combined augmentation-mastopexy: augment first, then mastopexy (less skin to remove); concentric mastopexy only for minimal ptosis with near-normal nipple position[^optechp4-06]
 
 ## Postop
 - NAC/flap checks: colour, capillary refill, temperature for the first 24–48 h (necrosis declares over days); no nicotine; avoid pressure on the NAC.
@@ -264,6 +265,7 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 [^neliganv5-5]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 5, Augmentation mastopexy. Elevation thresholds, single-stage vs staged reoperation, hematoma and infection rates, constriction prevalence, postoperative protocol.
 [^janis52]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 52, Mastopexy.
 [^michigan36]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 36, Reduction Mammoplasty, Augmentation Mammoplasty, and Mastopexy.
+[^optechp4-06]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 4, Ch. 6, Mastopexy: Periareolar, Vertical, and Wise Pattern.
 
 #### Further Reading
 - Regnault P. Breast ptosis: definition and treatment. *Clin Plast Surg.* 1976;3(2):193–203. PMID 1261176. Defines pseudoptosis, partial, and true ptosis (three grades by nipple-to-IMF relation) — the standard classification. (Verified via PubMed; pre-DOI record.)

@@ -74,6 +74,8 @@ tags:
 - Narrow pedicle or a pivot too distal[^optechp7-15]
 - Using the flap in vasculopathic legs without delay or imaging[^optechp7-15]
 - Godina: flap failure 26% with delayed coverage vs 4% when done within 3 days of injury[^neliganv4-2]
+- The tibia bears ~85% of body weight and has no anteromedial muscle cover[^michigan51]
+- Nonvascularized bone graft works (>90%) for gaps of a few centimeters in a well-vascularized bed, 6–12 weeks after trauma[^michigan51]
 
 ## Postop
 - **Strict elevation**; avoid pressure on the pedicle[^optechp7-15]
@@ -109,3 +111,4 @@ tags:
 [^janis67]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 67, Lower Extremity Reconstruction. Distally based sural artery flap as a neuro-skin flap with the sural nerve and median superficial sural artery.
 [^grabb110]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 110, Lower Extremity, Foot, and Ankle Reconstruction. Reverse sural flap on peroneal communicating branches; fasciocutaneous and adipofascial variants.
 [^neliganv4-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 2, Management of lower extremity trauma.
+[^michigan51]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 51, Lower Extremity Reconstruction.

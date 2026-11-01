@@ -140,6 +140,8 @@ tags:
 - Dermoid: ectoderm and mesoderm; embryologic fusion lines; **midline → CT or MRI for intracranial extension**.[^gs24]
 - Low-risk facial BCC: 4 mm margins; overall primary cure ~92%[^janis20]
 - Second SCC risk ~18% at 3 years and ~30% at 5 years: lifelong skin checks[^janis20]
+- Leave postauricular sutures ~2 weeks (tension, splitting); distinguish lesions from SCC before excision[^michigan14]
+- Branchial cleft lesions: treat infection with antibiotics; avoid I&D (persistent fistula, harder excision)[^optechp8-46]
 
 ## Postop
 ##### Activity restrictions
@@ -188,3 +190,5 @@ tags:
 [^gs17]: Fan KL. Benign and Malignant Dermatologic Conditions. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 2, Ch. 17. Pilomatrixoma: no capsule, β-catenin/WNT, Turner and Stickler associations, low preoperative diagnostic accuracy. (Cited in textbook.)
 [^gs11]: Treiser MD, Medina MA. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 1, Ch. 11. The ear's five sensory nerves and auricular block technique. (Cited in textbook.)
 [^janis20]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 20, Basal Cell Carcinoma, Squamous Cell Carcinoma, and Melanoma.
+[^michigan14]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 14, Benign Skin Lesions.
+[^optechp8-46]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 8, Ch. 46, Branchial Cleft Sinuses and Cysts.

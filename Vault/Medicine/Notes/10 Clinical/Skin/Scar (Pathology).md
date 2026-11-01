@@ -217,6 +217,7 @@ tags:
 
 - Evidence-backed topicals: silicone, sunscreen, pressure. Onion extract weak; vitamin E none.[^janis18]
 - PDL treats immature hypertrophic scars but does not prevent hypertrophy in fresh scars.[^janis18]
+- Hypertrophic scar risk rises with wounds open >21 days (e.g., burns)[^michigan1]
 
 ## Related
 - Pathology: [[Keloid (Pathology)]]
@@ -234,3 +235,4 @@ tags:
 [^grabb8_3]: Management of Scars. In: *Grabb and Smith's Plastic Surgery*, 8th ed. Ch. 3 — scar maturation and tensile strength, silicone and pressure protocols, mechanomodulation, steroid dosing, radiation, Z-plasty and W-plasty, excision and grafting, dermal replacement.
 [^janis18]: Khansa I, Janis JE. Scars and Scar Management. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 18 — fetal vs. adult healing (TGF-β), hypertrophic vs. keloid, Vancouver Scar Scale (Table 18.1), POSAS (Table 18.2), topical, injectable, light, massage, sun protection, keloid treatment.
 [^neligan16]: Griffin MF, Fahy E, Hu MS, Zielins ER, Longaker MT, Lorenz HP. Scar prevention, treatment, and revision. In: *Plastic Surgery* (Neligan), 5th ed. Vol. 1, Ch. 16 — wound-healing phases, types of scar (Table 16.3), hypertrophic scar and keloid, HTS and keloid treatment, timing and planning of revision, serial excision, tissue rearrangement, Z-plasty (Table 16.4), W-plasty, geometric broken line.
+[^michigan1]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 1, Tissue Injury and Repair.

@@ -220,6 +220,8 @@ tags:
 - D-dimer is sensitive (up to 97%) but not specific (as low as 35%): use it only to rule out DVT[^neliganv2-27]
 - Infection risk 0–0.8%; abdominoplasty (especially with liposuction) has a higher systemic complication rate than other routine aesthetic operations[^janis120]
 - The umbilicus is truly midline in only ~1.7%: tell the patient; the waist incision and umbilicus are the ischemia-prone zones[^janis120]
+- Hypovolemia can appear 12–36 h after large contouring cases from fluid shifts[^michigan33]
+- Abdominoplasty has the highest complication rate of aesthetic operations (4.7%); PE ~0.19%; select ASA I patients and assess the rectus for plication[^optechp5-12]
 
 ## Postop
 - Flexed at the hips to offload the closure (beach-chair after belt lipectomy); **abdominal binder / compression garment full time 4 weeks**, then part time **3–6 months**.[^grabb75]
@@ -295,3 +297,5 @@ tags:
 [^grabb75]: Colwell AS. Liposuction, Abdominoplasty, and Belt Lipectomy. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 7, Ch. 75. Wetting solutions (Table 75.1), liposuction techniques and complications, abdominal wall layers and blood supply, nerves at risk (Table 75.2), patient selection, marking and safety (hypothermia, VTE, 7-h limit), mini/float/traditional/lipo/fleur-de-lis abdominoplasty, plication with 0 Ethibond, closure, postoperative care and complications, belt lipectomy selection, positioning, technique, and aftercare. Cited studies named as printed in the chapter's reference list.
 [^neliganv2-27]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 27, Abdominoplasty.
 [^janis120]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 120, Abdominoplasty.
+[^michigan33]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 33, Body Contouring.
+[^optechp5-12]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 5, Ch. 12, Abdominoplasty.

@@ -81,6 +81,8 @@ tags:
 - Reduce displaced fractures before deciding on surgery; test DRUJ stability in every case[^neliganv6-8]
 - MRI negative predictive value for SL injury is only 72–94%: it cannot fully exclude it[^neliganv6-8]
 - Normal lateral: volar tilt ~11°, teardrop angle ~70°; note dorsal comminution[^michigan39]
+- Open distal radius fractures carry ~44% infection; pin-track infection is the most common after external fixation[^optechp6-23]
+- Median neuropathy can appear acutely, subacutely, or late regardless of treatment[^optechp6-23]
 
 ## Procedure
 #### Hematoma Block and Closed Reduction
@@ -132,3 +134,4 @@ tags:
 [^greens15]: *Green's Operative Hand Surgery*, 8th ed. Ch. 15, Distal Radius Fractures. Age and instability, hematoma block, immobilization sequence, early collapse surveillance, CT, associated intercarpal ligament injuries, tendon rupture after casting.
 [^neliganv6-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 8, Fractures and dislocations of the wrist and distal radius.
 [^michigan39]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 39, Fractures and Dislocations of the Hand and Wrist.
+[^optechp6-23]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 23, Distal Radius Fractures.

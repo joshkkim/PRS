@@ -394,6 +394,8 @@ Surgery is the standard. Destructive therapies are reserved for **low-risk** les
 
 - Keratoacanthoma syndromes: Ferguson-Smith, Muir-Torre, Witten-Zak, Grzybowski. (**Muir-Torre** = sebaceous neoplasms + visceral malignancy, a Lynch syndrome variant: high-yield.)
 - Surveillance: q3–12 mo × 2 y → q6–12 mo × 3 y → annually for life.
+- More new skin cancers occur each year in the US than breast, prostate, lung, and colon cancers combined; BCC ~80% of skin cancers[^michigan13]
+- SCC is the most common malignant skin tumor of the hand; up to 87% arise on the dorsum between the wrist crease and metacarpal heads[^optechp6-76]
 
 ## Related
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Hidradenitis Suppurativa (Pathology)]] · [[Melanoma (Pathology)]]
@@ -411,3 +413,5 @@ Surgery is the standard. Destructive therapies are reserved for **low-risk** les
 [^janis20]: Ramanadham SR, LeBlanc DM, Wells DD. Basal Cell Carcinoma, Squamous Cell Carcinoma, and Melanoma. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 20. Source for SCC demographics, carcinogen and transplant risk, premalignant lesions, metastasis rates, recurrence by grade, histologic types, treatment modalities, and follow-up intervals. (Cited in textbook.)
 [^rowe]: Rowe DE, Carroll RJ, Day CL. Prognostic factors for local recurrence, metastasis, and survival rates in squamous cell carcinoma of the skin, ear, and lip. Implications for treatment modality selection. *J Am Acad Dermatol.* 1992;26(6):976-990. PMID 1607418. Meta-analysis of all prognostic studies since 1940; source of every Mohs-versus-standard-excision recurrence comparison quoted here, including 0% vs 47% for perineural invasion. (Via PubMed.) [DOI](https://doi.org/10.1016/0190-9622(92)70144-5)
 [^karia]: Karia PS, Jambusaria-Pahlajani A, Harrington DP, Murphy GF, Qureshi AA, Schmults CD. Evaluation of American Joint Committee on Cancer, International Union Against Cancer, and Brigham and Women's Hospital tumor staging for cutaneous squamous cell carcinoma. *J Clin Oncol.* 2014;32(4):327-334. PMID 24366933. Validation of BWH staging in 1818 primary tumors; source of the 5%/60%/70%/83% figures and the stage-specific 10-year cumulative incidences of local recurrence, nodal metastasis, and disease-specific death. (Via PubMed.) [DOI](https://doi.org/10.1200/JCO.2012.48.5326)
+[^michigan13]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 13, Malignant Skin and Soft Tissue Lesions.
+[^optechp6-76]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 76, Excision of Malignant Skin Tumors.

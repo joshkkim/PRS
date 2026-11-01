@@ -202,6 +202,8 @@ Perforator preservation as the determinant of hemisoleus reliability: Pu.[^pumid
 - The dominant soleus pedicles enter the upper third of both bellies; find the plane by following plantaris between gastrocnemius and soleus[^neliganv4-5]
 - Muscle vs fasciocutaneous coverage: similar overall outcomes in the largest series (518 flaps); fasciocutaneous had fewer complications in the foot and ankle[^janis67]
 - Avoid lower extremity muscle flaps in runners who wish to continue, and trunk or arm muscle flaps in paraplegic patients[^grabb7]
+- Tissue expansion in the leg performs poorly (complications >75%)[^michigan51]
+- Fasciotomy thresholds are debated: >30 mm Hg, or >40 mm Hg for >6 h, or >50 mm Hg at any time[^michigan51]
 
 ## Postop
 ##### Activity Restrictions
@@ -251,6 +253,7 @@ Perforator preservation as the determinant of hemisoleus reliability: Pu.[^pumid
 [^neliganv4-5]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 5, Reconstructive surgery: lower extremity coverage.
 [^janis67]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 67, Lower Extremity Reconstruction.
 [^grabb7]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 7, Principles of Flap Reconstruction: Muscle Flaps, Myocutaneous Flaps, and Fasciocutaneous Flaps.
+[^michigan51]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 51, Lower Extremity Reconstruction.
 
 #### Further Reading
 - McCraw JB, Fishman JH, Sharzer LA. The versatile gastrocnemius myocutaneous flap. *Plast Reconstr Surg.* 1978;62(1):15–23. Foundational description of reliable direct local leg muscle flaps. (Via PubMed.) [DOI](https://doi.org/10.1097/00006534-197807000-00002)

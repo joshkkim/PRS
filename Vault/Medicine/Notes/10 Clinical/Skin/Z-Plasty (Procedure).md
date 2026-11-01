@@ -93,6 +93,8 @@ tags:
 - Avoid skew Z-plasties: their deforming forces are hard to predict[^neliganv1-16]
 - Pressure therapy: start after epithelialization, 12–24 h a day for at least 1 month[^neliganv1-16]
 - Hypertrophic scarring after surgery reaches up to 70%; consider prophylactic Z-plasty for incisions across joints and high-tension zones[^grabb3]
+- Z-plasty gain: 45° ≈ 50%, 60° ≈ 75%; base facial flaps inferiorly when possible for lymphatic and venous drainage[^michigan4]
+- Multiple Z-plasty flaps do not always interdigitate perfectly: plan and adjust limbs individually[^optechp7-50]
 
 ## Postop
 - Dressing, elevation; sutures out by site (face 4–7 days)
@@ -121,3 +123,5 @@ tags:
 [^scar]: See [[Scar (Pathology)]]: scars remodel for 12–18 months; revise early only for function.
 [^neliganv1-16]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 16, Scar prevention, treatment, and revision.
 [^grabb3]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 3, Management of Scars.
+[^michigan4]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 4, Flaps.
+[^optechp7-50]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 7, Ch. 50, Reconstruction of Contractures: Z-Plasty, SkinGrafting, and Flaps.

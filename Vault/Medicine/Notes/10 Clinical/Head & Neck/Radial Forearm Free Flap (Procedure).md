@@ -82,6 +82,7 @@ tags:
 - Hypopharyngeal and esophageal cancers: >90% SCC; >50% present with nodal disease[^janis46]
 - Warm ischemia <2.5 h for visceral flaps; a 3 cm tube needs a ~9.4 cm wide fasciocutaneous flap[^grabb43]
 - Fasciocutaneous pharyngeal reconstruction gives better TEP speech than jejunum (fluent speech 63–89%)[^grabb43]
+- Allen test first; harvest from the nondominant arm abducted on an arm board[^optechp3-19]
 
 ## Postop
 - Flap monitoring; donor splint 1 week; hand therapy as needed
@@ -110,3 +111,4 @@ tags:
 [^neliganv3-12]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 12, Oral cavity, tongue, and mandibular reconstructions.
 [^janis46]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 46, Pharyngeal And Esophageal Reconstruction.
 [^grabb43]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 43, Reconstruction of the Oral Cavity, Pharynx, and Esophagus.
+[^optechp3-19]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 3, Ch. 19, Lip Reconstruction With Radial Forearm Free Flap.

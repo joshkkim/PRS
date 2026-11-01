@@ -111,6 +111,7 @@ Subtypes **coexist**; a syndromic child may be simultaneously insufficient and i
 - Pharyngoplasty: elevated obstructive apnea index in 15% at 1 month, 6.3% at 12 months[^janis31]
 - Incompetence risk factors: stroke, TBI, myopathies, tumors, neuropathies, cerebral palsy; VPD often coexists with hyponasality, dysarthria, or apraxia[^grabb32]
 - Hypernasality after palatoplasty ~20%; palate repair timed before speech emerges but late enough for growth[^michigan26]
+- Look for non-cleft causes too (adenoidectomy, neuromuscular disease, 22q11.2); pharyngeal flap inset should sit at the level of velopharyngeal contact (usually high)[^optechp8-14]
 
 ## Related
 - Pathology: [[Cleft Palate (Pathology)]]
@@ -147,3 +148,4 @@ Subtypes **coexist**; a syndromic child may be simultaneously insufficient and i
 [^janis31]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 31, Velopharyngeal Dysfunction.
 [^grabb32]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 32, Management of Velopharyngeal Dysfunction.
 [^michigan26]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 26, Cleft Palate.
+[^optechp8-14]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 8, Ch. 14, Velopharyngeal Insufficiency.

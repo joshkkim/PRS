@@ -97,6 +97,9 @@ tags:
 - Plan: bedside repair (block, layers) vs OR, and why
 - The goal is not just a healed wound: plan for scar orientation and subunits at the first repair[^neliganv3-10]
 - No smoking with any local facial flap[^neliganv3-10]
+- Cheek lacerations: check Stensen's duct (middle third of the line from tragus to oral commissure); avoid cautery in the scalp (cicatricial alopecia)[^michigan28]
+- Avulsed fragments <1.5 cm wide can be replaced as composite grafts within ~12 h[^optechp8-71]
+- Bites: amoxicillin-clavulanate for 7 days [verify: dosing]; OpTech gives one IV antibiotic dose in the ED for facial lacerations[^optechp8-71]
 
 ## Procedure
 *Bedside layered repair of a facial laceration. Service procedure templates (`NHLACREPAIR`, `LEBLACREPAIR`, `GOOGEPROCEDURELAC`, `JMSLACREPAIR`) are folded into steps 3–4 and 9–10.*
@@ -268,3 +271,5 @@ tags:
 [^grabb35]: Grabb & Smith's Plastic Surgery, 9th ed., Ch. 35 — Soft Tissue Injuries of the Face. Do not delay repair of contaminated facial wounds; lavage and scrub; conservative debridement; lidocaine 0.5–1% with epinephrine 1:100,000–1:200,000, weight-based maximum; field block distorts the vermilion; OR for multi-structure, neurovascular, airway, or inadequately anesthetized injuries; Monocryl deep dermal, 5-0/6-0 Prolene or nylon skin removed within 7 days, 5-0 fast gut in young children; adhesives for small low-tension wounds. Periorbital: Bell phenomenon; ophthalmology; conjunctiva often unsutured, buried if sutured; outer lamella 6-0/7-0 out at 5–7 days; canalicular repair in the OR over a stent. Ears: prompt repair, bolster after hematoma, see at 1 week, chondritis → admit. Nose: GA/sedation, cartilage repaired independently. Lips: <1 mm discrepancies visible; tattoo before infiltration; orbicularis repair prevents whistle; ≤50% lower lip closes primarily. Midface: CN VII exam; medial to midpupillary line not repaired; 72-hour window; secondary reconstruction at 3–6 months; duct on masseter fascia, cannulate and inject hydrogen peroxide; SMAS approximation prevents sialocele.
 [^janis34]: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed. Ch. 34 Facial Soft Tissue Trauma — bites closed after irrigation; infants/children to the OR; amoxicillin–clavulanate or fluoroquinolone; antibiotic indications; tetanus risk factors; secondary intention only for small concave defects; nose three lamellae with conformers; septal hematoma incise and pack; parotid injury 0.21%; duct line tragus to mid upper lip, second maxillary molar; 24-gauge angiocatheter or lacrimal probe; Silastic stent 2 weeks; ligate proximal injuries; facial nerve stimulable to 72 h, medial to lateral canthus or oral commissure harder to repair; sutures out 3–7 days face/neck, 2–3 weeks scalp.
 [^neliganv3-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 10, Local flaps for facial coverage.
+[^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.
+[^optechp8-71]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 8, Ch. 71, Facial Laceration Emergency Room Closure Techniques.

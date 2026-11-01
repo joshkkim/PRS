@@ -245,6 +245,8 @@ tags:
 - Large pendulous breasts: the superior flap recoils after elevation; plan for it at marking[^janis54]
 - Compromised nipple at closure: loosen and reclose after 2–3 days of edema resolution, or convert to free nipple graft[^janis54]
 - ~30% cannot breastfeed after reduction (similar to untreated macromastia); move the meridian medially if >10–12 cm from midline[^michigan36]
+- Free nipple graft for gigantomastia (>2000 g per breast) or high necrosis risk; counsel that breastfeeding is lost[^optechp4-09]
+- Overall reduction complications 5.1–45%, mostly minor[^optechp4-09]
 
 ## Postop
 ##### Physical Examination
@@ -332,3 +334,4 @@ tags:
 [^neliganv5-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 8, Vertical scar reduction mammaplasty. Nipple marking from the upper breast border, SSN–N lengthening, staying above the IMF, areolar opening, vertical limb length, pucker revisions, pedicle sensation, base diameter.
 [^janis54]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 54, Breast Reduction.
 [^michigan36]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 36, Reduction Mammoplasty, Augmentation Mammoplasty, and Mastopexy.
+[^optechp4-09]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 4, Ch. 9, Breast Reduction with Free Nipple Graft.

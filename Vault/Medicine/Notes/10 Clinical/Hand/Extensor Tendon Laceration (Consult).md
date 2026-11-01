@@ -67,6 +67,7 @@ tags:
 - Chronic sagittal band injury may need tendon or juncturae reconstruction to withstand full MCP flexion[^grabb90]
 - Clean extensor lacerations can be repaired in the ED; all flexor tendon injuries go to the OR[^michigan40]
 - Partial lacerations <60% of width can be left unrepaired[^michigan40]
+- Test every extensor with and without resistance; EIP absent in ~1%, multiple slips in ~16%; small-finger EDC often absent, double EDM in 80–90%[^optechp6-41]
 
 ## Procedure
 #### Bedside Repair
@@ -117,3 +118,4 @@ tags:
 [^neliganv6-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 10, Extensor tendon injuries.
 [^grabb90]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 90, Extensor Tendon Repair and Reconstruction.
 [^michigan40]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 40, Tendon Injuries and Tendonitis.
+[^optechp6-41]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 41, Acute Repair of Extensor Tendon Injuries in Zones I to VI.

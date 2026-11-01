@@ -185,6 +185,7 @@ tags:
 - 1 mm of lengthening = 25° lag.[^green]
 - Stern and Kastrup: surgery for mallet injuries had a **53%** complication rate (infection, nail deformity, joint incongruity): splint when possible[^neliganv6-10]
 - Chronic mallet salvage: DIP arthrodesis, tendon graft, or tenodesis[^michigan40]
+- Zone I disruption is tendon avulsion or a base fracture; an untreated mallet can still leave a functional hand[^optechp6-41]
 
 ## Related
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Distal Phalanx Fracture (Pathology)]] · [[Swan-Neck Deformity (Pathology)]]
@@ -205,3 +206,4 @@ tags:
 [^janis81]: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 81 — Extensor Tendon Injuries: Zone I, mallet finger (Doyle classification, treatment by type), chronic mallet finger, mallet thumb.
 [^neliganv6-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 10, Extensor tendon injuries.
 [^michigan40]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 40, Tendon Injuries and Tendonitis.
+[^optechp6-41]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 41, Acute Repair of Extensor Tendon Injuries in Zones I to VI.

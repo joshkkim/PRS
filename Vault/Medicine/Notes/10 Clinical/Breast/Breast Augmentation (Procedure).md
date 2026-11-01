@@ -184,6 +184,7 @@ tags:
 - Preoperative asymmetries persist after augmentation: document and show them[^janis51]
 - Larger implants have more long-term detrimental effects on the breast; mild ptosis improves with augmentation[^janis51]
 - Preoperative mammogram if >35 or with family history[^michigan36] [verify: current screening guidelines]
+- Transaxillary augmentation: arms at 90°; patients choose it to avoid breast scars[^optechp4-01]
 
 ## Postop
 ##### Physical Examination
@@ -242,3 +243,4 @@ tags:
 [^neliganv5-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 2, Breast augmentation with implants. Anatomical implant rotation, gel fill, lightweight implants.
 [^janis51]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 51, Breast Augmentation.
 [^michigan36]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 36, Reduction Mammoplasty, Augmentation Mammoplasty, and Mastopexy.
+[^optechp4-01]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 4, Ch. 1, Transaxillary Breast Augmentation.

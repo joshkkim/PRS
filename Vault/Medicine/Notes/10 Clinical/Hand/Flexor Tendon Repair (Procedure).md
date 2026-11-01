@@ -112,6 +112,7 @@ tags:
 - Stiffness is the most common complication; reconstruction usually takes multiple stages: counsel early[^grabb89]
 - A2 and A4 prevent bowstringing and reduce work of flexion[^grabb89]
 - Michigan splint after flexor repair: wrist 20° flexion, MPs 60° flexion, IPs extended; maximum repair strength at ~6 months[^michigan40]
+- Pass sutures toward yourself; FDP bellies to the ulnar three fingers are common (quadriga if over-advanced)[^optechp6-37]
 
 ## Postop
 - Dorsal blocking splint: wrist **0–30° flexion**, MCPs **45–70°**, IPs near full extension[^janis80]
@@ -146,3 +147,4 @@ tags:
 [^neliganv6-9]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 9, Flexor tendon injuries and reconstruction.
 [^grabb89]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 89, Flexor Tendon Repair and Reconstruction.
 [^michigan40]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 40, Tendon Injuries and Tendonitis.
+[^optechp6-37]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 37, Acute Repair of Flexor Tendon Injuries.

@@ -115,6 +115,10 @@ tags:
 - "Bell palsy" is overused: make it a diagnosis of exclusion[^grabb41]
 - Temporal bone: longitudinal fractures are 70–90% of fractures but less often cause facial paralysis than transverse ones[^grabb41] [verify]
 - After ~4 years of flaccid paralysis the mimetic muscles are atrophied: nerve transfers no longer work[^grabb41]
+- House-Brackmann grades I (normal) to VI (complete); wait ≥72 h after onset for Wallerian degeneration before electrodiagnosis[^michigan24]
+- Bell palsy is a diagnosis of exclusion: oral steroids ± antivirals if seen early[^michigan24]
+- Document all cranial nerves; nerve conduction studies help in the intermediate term but little in the acute phase[^optechp3-50]
+- Bell palsy resolves in >85%, leaving minor deficit in ~10%; intraparotid schwannoma ~0.8% of causes[^flaps15]
 
 ## Related
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Brow Lift (Procedure)]] · [[Eyelid Reconstruction (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Gracilis Flap (Procedure)]] · [[Neurotoxin Injection (Procedure)]]
@@ -131,3 +135,6 @@ tags:
 [^janis47]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 47, Facial Reanimation. Anatomy, Bell's palsy, Ramsay Hunt, exam, eye management, reconstruction by duration, nerve grafts, cross-face, babysitter, hypoglossal transfer, FFMT, static slings, synkinesis.
 [^neliganv3-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 15, Facial paralysis.
 [^grabb41]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 41, Facial Paralysis.
+[^michigan24]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 24, Facial Paralysis.
+[^optechp3-50]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 3, Ch. 50, Temporalis Flap and Lengthening Temporalis Myoplasty for Facial Paralysis.
+[^flaps15]: *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 15, Facial Reanimation.

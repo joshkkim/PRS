@@ -98,6 +98,7 @@ tags:
 - Upper lid loss of ~50% can be rebuilt with a lid-switch using ~25% of the lower lid[^neliganv3-10]
 - Local flap pivot should stay ≤90°; a narrower pedicle base (~1.5 cm) loses less effective length[^neliganv3-10]
 - Normal MRD1 3.0–4.5 mm; lateral canthal tendon sits ~2 mm above the medial, at a 10–15° upward angle[^grabb38]
+- Cutler-Beard for upper lid defects >70%; upper tarsus ~30 mm long, 7–10 mm high; consider the other eye before a Hughes (occludes vision for weeks)[^optechp3-22]
 
 ## Postop
 - Lubrication, ointment, ice; protect the cornea
@@ -128,3 +129,4 @@ tags:
 [^michigan19]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 19, Eyelid Reconstruction. Defect percentages, canthotomy and inferior cantholysis.
 [^neliganv3-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 10, Local flaps for facial coverage.
 [^grabb38]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 38, Reconstruction of the Eyelids, Correction of Ptosis, and Canthoplasty.
+[^optechp3-22]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 3, Ch. 22, Eyelid Reconstruction With the Hughes Flap or Cutler-Beard Flap.

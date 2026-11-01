@@ -61,6 +61,8 @@ tags:
 - Clinical signs alone predict compartment syndrome poorly (PPV ~21%; pressures ~29%, 2023 meta-analysis): all the P's need not be present[^grabb102]
 - Absolute pressure >30 mm Hg would have led to 43% unnecessary fasciotomies: use ΔP; exclude primary arterial and nerve injury[^grabb102]
 - Volar forearm fasciotomy should also release the carpal tunnel, angled across the wrist crease to avoid contracture[^michigan48]
+- Prophylactic fasciotomy after major limb replantation or revascularization; do not delay fasciotomy for studies when suspicion is high[^optechp6-02]
+- The old rule of no fasciotomy after 24 h (infection risk) is no longer absolute: decide on tissue viability[^greens51]
 
 ## Procedure
 #### Pressure Measurement
@@ -103,3 +105,5 @@ tags:
 [^janis91]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 91, Compartment Syndrome. Etiology, exam, sign combinations, labs, pressure thresholds, timing of necrosis, cast removal, compartments and fasciotomy.
 [^grabb102]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 102, Compartment Syndrome of the Upper Extremity.
 [^michigan48]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 48, Hand Infections, Compartment Syndrome, and High-Pressure Injections.
+[^optechp6-02]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 2, Fasciotomy for Compartment Syndrome of the Hand and Forearm.
+[^greens51]: *Green's Operative Hand Surgery*, 8th ed. Ch. 51, Compartment Syndrome and Volkmann’s Ischemic Contracture.

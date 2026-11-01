@@ -241,6 +241,8 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 - Defect assessment: size, volume, and soft-tissue components; mandible defect length and location; recipient vessels[^neliganv3-12]
 - Nonvascularized bone grafts unite in only ~55% overall (80% if <5 cm) vs ~100% for vascularized bone[^janis45]
 - Reconstruction plates are typically 1.5–2.4 mm thick[^janis45]
+- Scapular osteocutaneous flaps can include latissimus; place screws unicortically and away from the pedicle[^michigan18]
+- Scapular tip and lateral border bone ~10–12 × 3 × 0.7–1.5 cm on the subscapular system; the most versatile chimeric donor site[^optechp3-12]
 
 ## Postop
 ##### Monitoring
@@ -344,6 +346,8 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 [^chen]: Chen KT, Mardini S, Chuang DC, et al. Timing of presentation of the first signs of vascular compromise dictates the salvage outcome of free flap transfers. *Plast Reconstr Surg.* 2007;120(1):187-195. PMID 17572562. Source of the 82% within 24 h / 96% within 72 h figures and the 41% vs 69% salvage difference for flaps abnormal on ICU arrival. (Via PubMed.) [DOI](https://doi.org/10.1097/01.prs.0000264077.07779.50)
 [^neliganv3-12]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 12, Oral cavity, tongue, and mandibular reconstructions.
 [^janis45]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 45, Mandibular Reconstruction.
+[^michigan18]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 18, Principles of Head and Neck Reconstruction.
+[^optechp3-12]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 3, Ch. 12, Mandible Reconstruction With Scapula Flap.
 
 #### Further Reading
 - Teot L, Bosse JP, Moufarrege R, Papillon J, Beauregard G. The scapular crest pedicled bone graft. *Int J Microsurg.* 1981;3:257-262. First report of vascularized bone from the scapula — the origin of the osseous scapular flap. (Cited in Grabb & Smith 9th ed., Ch. 42, ref. 24.)

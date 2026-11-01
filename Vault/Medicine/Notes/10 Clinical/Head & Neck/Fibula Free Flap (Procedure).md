@@ -98,6 +98,7 @@ tags:
 - Stop smoking ≥2 weeks before long free-flap cases (pulmonary and microvascular risk)[^neliganv3-12]
 - Protect the marginal mandibular nerve at the inferior border during neck exposure[^neliganv3-12]
 - Orocutaneous fistula after mandible reconstruction ~7%: recognize and manage early[^grabb42]
+- Leave ≥6–10 cm of distal fibula for ankle stability; closing-wedge osteotomies shape the neomandible[^michigan18]
 
 ## Postop
 - Flap checks per protocol; skin paddle as monitor; Doppler
@@ -130,3 +131,4 @@ tags:
 [^optech]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P3-08, P3-10, P3-11.
 [^neliganv3-12]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 12, Oral cavity, tongue, and mandibular reconstructions.
 [^grabb42]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 42, Mandible Reconstruction.
+[^michigan18]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 18, Principles of Head and Neck Reconstruction.

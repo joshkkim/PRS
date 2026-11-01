@@ -570,6 +570,7 @@ That expander-fill finding is from the prospective 515-nipple-sparing-mastectomy
 - Early complication ranges: hematoma 0–5%, seroma 0–5%, infection 0–15%, flap necrosis 0–21%, device failure or extrusion 0–20%[^michigan37]
 - Late seroma (>6 months) → work up for BIA-ALCL[^michigan37]
 - Expansion weekly, ~60–120 mL per visit as tolerated[^michigan37]
+- DTI best for medium breasts; very small (<100 g) or very large (>900 g) → expander; implant loss 1.9%, similar to two-stage[^optechp4-17]
 
 ## Postop
 - Flap checks: color/cap refill/temperature q shift for 24–48 h (necrosis declares over days); protect from pressure; no nicotine.
@@ -780,6 +781,7 @@ If aspirating a periprosthetic collection for culture, use a technique that **wi
 [^neliganv5-19]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 19, Introduction to prosthetic breast reconstruction.
 [^janis58]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 58, Implant-Based Breast Reconstruction.
 [^michigan37]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 37, Breast Reconstruction.
+[^optechp4-17]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 4, Ch. 17, Direct-to-Implant Breast Reconstruction.
 
 #### Further Reading
 - Radovan C. Breast reconstruction after mastectomy using the temporary expander. *Plast Reconstr Surg.* 1982;69(2):195–208. Founding description of the two-stage tissue-expander→implant paradigm. (Cited in Grabb & Smith 9th ed., Ch. 66.)

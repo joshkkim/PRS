@@ -95,6 +95,7 @@ tags:
 - Waiting for pulselessness or paralysis
 - Using absolute >30 mm Hg would cause ~43% unnecessary fasciotomies; decide on ΔP and the clinical picture[^grabb102]
 - Dorsal forearm fasciotomy should decompress the extensor compartment and the hand intrinsics[^michigan48]
+- Return to the OR for dressing changes at 24–48 h; drains and quilting reduce donor-site seroma[^greens51]
 
 ## Postop
 - Monitor electrolytes, CK, renal function (myoglobin)[^optech602]
@@ -129,3 +130,4 @@ tags:
 [^optech705]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P7-05, Fasciotomy of the Thigh, Lower Leg, and Foot. Leg compartments and two-incision technique.
 [^grabb102]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 102, Compartment Syndrome of the Upper Extremity.
 [^michigan48]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 48, Hand Infections, Compartment Syndrome, and High-Pressure Injections.
+[^greens51]: *Green's Operative Hand Surgery*, 8th ed. Ch. 51, Compartment Syndrome and Volkmann’s Ischemic Contracture.

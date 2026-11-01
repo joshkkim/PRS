@@ -63,6 +63,10 @@ tags:
 - Plan: layers, suture, dressing, removal date
 - Convert circular defects to ellipses (about 3:1) for direct closure[^neliganv3-10]
 - Pivot length loss: 45° ≈ 5%, 90° ≈ 15%, 180° ≈ 40%[^neliganv3-10]
+- Tissue adhesive: faster and good cosmesis but needs a tension-free closure and is not for mucosa[^michigan2]
+- Contaminated wounds: if closing, approximate loosely to let debris and fluid drain[^michigan2]
+- Repair lacerated facial nerve branches as soon as possible, within 72 h (distal stumps remain stimulable)[^optechp8-71]
+- IV option for bites: ampicillin-sulbactam 1.5 g every 6 h[^optechp8-71]
 
 ## Procedure
 1. Anesthetize first; irrigation and debridement are easier[^janis17]
@@ -125,3 +129,5 @@ tags:
 [^grabb11]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 11, Principles of Local and Regional Anesthesia. Maximum doses table.
 [^facelac]: See [[Facial Laceration (Consult)]], from Grabb Ch. 35 and Janis Ch. 34.
 [^neliganv3-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 10, Local flaps for facial coverage.
+[^michigan2]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 2, Surgical Techniques and Wound Management.
+[^optechp8-71]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 8, Ch. 71, Facial Laceration Emergency Room Closure Techniques.

@@ -92,6 +92,7 @@ Goals: secure airway, protect vital structures, restore skeleton, separate oral,
 - Normal adult interdacryon distance ~28 mm (men), 25 mm (women); >25 mm is abnormal in a growing child[^grabb30] [verify]
 - Brain is ~25% of adult size at birth, 50% at 6 months, 75% at 1 year: why early vault surgery works[^michigan27]
 - Helmets must be worn >23 h/day[^michigan27]
+- Examine the orbital floor defect and zygoma position; parietal bone harvest: 7 Fr drain for 24–48 h[^optechp2-30]
 
 ## Related
 - Pathology: [[Cleft Lip (Pathology)]] · [[Cleft Palate (Pathology)]] · [[Craniosynostosis (Pathology)]] · [[Dermoid Cyst (Pathology)]] · [[Microtia (Pathology)]]
@@ -108,3 +109,4 @@ Goals: secure airway, protect vital structures, restore skeleton, separate oral,
 [^neliganv3-24]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 24, Craniofacial clefts.
 [^grabb30]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 30, Craniofacial Clefts and Orbital Hypertelorism.
 [^michigan27]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 27, Craniosynostosis and Craniofacial Syndromes.
+[^optechp2-30]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 30, Surgical Management of Facial Clefts.

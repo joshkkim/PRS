@@ -234,6 +234,7 @@ tags:
 - Meshing expands a graft and lets fluid escape, at the cost of a meshed appearance[^neliganv1-17]
 - STSG typically 12–18/1000 in (thinner in infants, elderly, immunocompromised); primary contraction FTSG >40% vs STSG <20%[^michigan3]
 - Bolster to keep the graft in contact with its bed[^michigan3]
+- Immobilize until the first dressing change: 5–7 days (STSG), 7–10 days (FTSG); bolster, nonadherent gauze, splint[^optechp8-23]
 
 ## Postop
 ##### Activity Restrictions
@@ -302,3 +303,4 @@ tags:
 [^attaluri]: Attaluri PK, Shaffrey EC, Wirth PJ, Gaio N, Bentz ML. "A Little Skin in the Game": Full Thickness Skin Grafting in Pediatric Orthopaedic Surgery. *J Pediatr Soc North Am.* 2024;5(3):744. Supports the three phases of take, FTSG causing less secondary contracture, donor options, and that shear/fluid collections/infection are the commonest causes of failure. [DOI](https://doi.org/10.55275/JPOSNA-2023-744)
 [^neliganv1-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 17, Skin grafting.
 [^michigan3]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 3, Grafts.
+[^optechp8-23]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 8, Ch. 23, Harvesting a Skin Graft.

@@ -199,6 +199,8 @@ tags:
 - Drilling heat >40°C causes osteocyte necrosis and screw loosening: irrigate copiously[^neliganv3-1]
 - Full midface open reduction restores the palatal vault, dental arch, and the four anterior vertical buttresses[^michigan28]
 - Midface plates are thin: soft diet only after early release from MMF[^michigan28]
+- Comminuted midface with oronasal hemorrhage and instability → tracheostomy for airway control[^optechp2-65]
+- Treat displaced closed fractures with malocclusion within a week; isolated maxillary fractures are rare[^optechp2-65]
 
 ## Postop
 - Occlusion checks; soft / no-chew diet (Le Fort) or full liquids / puréed while wired; sinus precautions for midface fractures; oral hygiene with Peridex after every meal and at bedtime.
@@ -256,3 +258,4 @@ tags:
 [^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 6, Coronal Approach; Ch. 7, Approaches to the Maxilla; Ch. 12, Preauricular Approach. Frontal branch course, arch crossing, safe fascial incision, vestibular incision level, V-Y closure.
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
 [^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.
+[^optechp2-65]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 65, Correction of Le Fort I Fracture.

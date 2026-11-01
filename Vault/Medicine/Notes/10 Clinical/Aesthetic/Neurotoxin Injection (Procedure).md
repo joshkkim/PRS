@@ -100,6 +100,7 @@ tags:
 - Mark injection points with the patient animating; counsel on multimodal care (skin, fillers, devices)[^grabb48]
 - Antibody resistance in 5–15% of repeat patients: risk rises with >200 U per session or reinjection within 1 month; wait ≥12 weeks between treatments[^michigan32]
 - Botox/Dysport dilution typically 2.5 mL saline per vial (range 1–5 mL); refrigerate[^michigan32]
+- Document brow and lid position and asymmetries before periorbital toxin; patients who pluck medial brows may get brow head elevation[^optechp1-01]
 
 ## Postop
 - Stay upright for a few hours; avoid rubbing the area [verify]
@@ -133,3 +134,4 @@ tags:
 [^neliganv2-8.3]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 8.3, Injectables and resurfacing techniques: Botulinum toxin/neurotoxins.
 [^grabb48]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 48, Botulinum Toxin.
 [^michigan32]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 32, Non-Operative Facial Rejuvenation.
+[^optechp1-01]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 1, Ch. 1, Injection of Botulinum Toxin to the Glabellar Region.

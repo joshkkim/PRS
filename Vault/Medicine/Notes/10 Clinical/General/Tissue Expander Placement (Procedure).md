@@ -211,6 +211,7 @@ tags:
 - Seroma is among the most common early complications: 6–30% with expanders[^neliganv1-26]
 - Remove drains when output is <30–40 mL/day; screen breasts (US or mammogram) before expansion if >35 or with family history[^neliganv1-26]
 - Stretched tissue relaxes between fills (stress relaxation): pace expansions to avoid ischemia[^michigan8]
+- Prefill the expander with 60–180 mL to shape the pocket; antibiotics ≥24 h; success 95–98% with 2–5% loss[^optechp4-15]
 
 ## Postop
 ##### Activity Restrictions
@@ -272,6 +273,7 @@ tags:
 [^gs66]: Salibian AA, Choi M. Breast Reconstruction—Prosthetic Techniques. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 66. Breast expansion typically begins 2–3 weeks after placement, coordinated with final drain removal.
 [^neliganv1-26]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 26, Tissue expansion and implants.
 [^michigan8]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 8, Tissue Expansion.
+[^optechp4-15]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 4, Ch. 15, Immediate Tissue Expander.
 
 #### Further Reading
 - Radovan C. Tissue expansion in soft-tissue reconstruction. *Plast Reconstr Surg.* 1984;74(4):482–492. [DOI](https://doi.org/10.1097/00006534-198410000-00005)

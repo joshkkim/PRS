@@ -101,6 +101,7 @@ tags:
 - Watch for proximal migration of the metacarpal after trapeziectomy: the rationale for FCR or APL (Thompson) suspension[^greens11]
 - Counsel: post-arthroplasty motion is only ~40–60° and may decline; target ~10–15° of hyperextension with full flexion[^neliganv6-18]
 - Trapezial space collapses ~50% on radiographs, but clinical thumb shortening is minimal[^neliganv6-18]
+- Michigan: trapeziectomy alone is as effective as trapeziectomy with ligament reconstruction or tendon interposition in comparative studies[^michigan43]
 
 ## Postop
 - Thumb spica splint, then cast or orthosis for about 4–6 weeks [verify]
@@ -132,3 +133,4 @@ tags:
 [^optech625]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P6-25. Fusion position; MCP hyperextension >30–45° needs volar plate advancement or fusion.
 [^greens11]: *Green's Operative Hand Surgery*, 8th ed. Ch. 11, Treatment of the Osteoarthritic Hand and Thumb. Trapeziectomy with or without suspension, FCR and APL slings, interposition materials, implant arthroplasty results, proximal metacarpal migration.
 [^neliganv6-18]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 18, Osteoarthritis in the hand and wrist.
+[^michigan43]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 43, Rheumatoid Arthritis, Osteoarthritis, and Dupuytren’s Contracture.

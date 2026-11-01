@@ -206,6 +206,8 @@ tags:
 - Avoid expansion near the female breast bud; defer breast lesions until after breast development[^neliganv3-30]
 - Large CMN (>20 cm) incidence 1:20,000–50,000; a first-degree family history of CMN in ~43%[^janis23]
 - Congenital nevus tardive: manage by appearance and growth[^janis23]
+- Leave back sutures ~2 weeks to prevent dehiscence[^michigan14]
+- Melanoma risk rises with size, truncal location, and multiple satellite nevi; note critical structures and nearby normal skin for expansion planning[^optechp8-18]
 
 ## Postop
 ##### Examination
@@ -262,3 +264,5 @@ tags:
 [^molog]: Mologousis MA, Tsai SY, Tissera KA, Levin YS, Hawryluk EB. Updates in the Management of Congenital Melanocytic Nevi. *Children (Basel).* 2024;11(1):62. Reviews surgical vs superficial (laser/curettage/dermabrasion) options and residual melanoma risk. [DOI](https://doi.org/10.3390/children11010062)
 [^neliganv3-30]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 30, Congenital melanocytic nevi.
 [^janis23]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 23, Congenital Melanocytic Nevi.
+[^michigan14]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 14, Benign Skin Lesions.
+[^optechp8-18]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 8, Ch. 18, Tissue Expansion for Congenital Nevi.

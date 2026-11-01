@@ -99,6 +99,8 @@ tags:
 - Snuffbox tenderness is the most sensitive single sign; with all three classic findings positive, fracture probability is ~60%[^grabb87]
 - Proximal pole fractures cannot be treated reliably without surgery (nonunion approaching 90%): ORIF[^michigan39]
 - Watch for scaphocapitate syndrome (capitate head rotated up to 180°)[^michigan39]
+- Humpback: lateral intrascaphoid angle >35°; use 1.1 mm K-wire joysticks in each pole to correct it before grafting[^optechp6-19]
+- Untreated nonunion progresses to SNAC in a predictable pattern[^optechp6-19]
 
 ## Related
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[TFCC Injury (Pathology)]]
@@ -117,3 +119,4 @@ tags:
 [^neliganv6-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 8, Fractures and dislocations of the wrist and distal radius.
 [^grabb87]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 87, Management of Wrist Fractures and Dislocations.
 [^michigan39]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 39, Fractures and Dislocations of the Hand and Wrist.
+[^optechp6-19]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 19, Scaphoid Fracture Nonunion: Vascularized Bone Reconstruction.

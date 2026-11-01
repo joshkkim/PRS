@@ -169,6 +169,7 @@ tags:
 - Infraorbital nerve exits 5–7 mm below the rim[^ellis]
 - Combined floor and medial wall fractures disrupt the inferomedial strut: rebuild it or the globe loses projection[^neliganv3-1]
 - Floor and medial wall (lamina papyracea) are the most common sites; forced duction if the patient cannot cooperate[^michigan28]
+- Most floor fractures lie within 30–35 mm of the rim; untreated associated medial wall defects leave enophthalmos partly uncorrected[^optechp2-53]
 
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[NOE Fracture (Pathology)]]
@@ -194,3 +195,4 @@ tags:
 [^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 2–3 and 6: lower eyelid anatomy, infraorbital nerve position, medial orbital wall foramina distances, optic canal.
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
 [^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.
+[^optechp2-53]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 53, Correction of Orbital Floor Blow-Out Fractures: Variation 1.

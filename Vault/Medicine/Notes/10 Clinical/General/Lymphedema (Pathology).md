@@ -98,6 +98,8 @@ tags:
 - Immediate lymphatic reconstruction (LYMPHA) at ALND cuts lymphedema by ≥50% (to ~10% in some series)[^grabb70]
 - VLNT can be combined with DIEP or msTRAM reconstruction in the same operation[^grabb70]
 - Lymphoscintigraphy is the gold standard (sensitivity ~97%, specificity ~100%); lymphedema praecox (onset 1–35 years, often puberty) is ~75% of primary cases[^michigan15]
+- VLNT improved symptoms in 84% (mean 29 months) in one series; distal VLNT volume reduction ~39% at 18 months[^optechp4-34]
+- Groin lymph node flap: short pedicle (1–2 cm), vessels 1–1.5 mm, donor-limb lymphedema risk; most effective early in BCRL; harvest contralateral for arm lymphedema[^flaps8]
 
 ## Related
 - Pathology: [[Melanoma (Pathology)]]
@@ -118,3 +120,5 @@ tags:
 [^neliganv1-28]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 28, Lymphedema: pathophysiology and basic science.
 [^grabb70]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 70, Management of Breast Cancer–Related Lymphedema.
 [^michigan15]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 15, Vascular Anomalies, Lymphedema, and Tattoos.
+[^optechp4-34]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 4, Ch. 34, Lymphedema Microsurgery for Breast Cancer Related Upper Limb Lymphedema.
+[^flaps8]: *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 8, Lymphedema: Microsurgical Reconstruction.

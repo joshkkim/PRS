@@ -316,6 +316,7 @@ tags:
 - Chest wall: synthetic mesh had 33% surgical site complications vs 16% with ADM (Giordano)[^neliganv4-11]
 - Mediastinitis occurs in 0.2–3% after sternotomy; muscle flaps lower mortality in deep sternal wound infection[^janis61]
 - IMA veins: ~42% are unsuitable at the fifth interspace (Shaw); many bifurcate by the third rib (90% left, 40% right)[^janis61]
+- DSWI follows 1–3% of sternotomies; check IMA patency before rectus or pectoralis turnover flaps[^michigan49]
 
 ## Postop
 ##### Activity Restrictions
@@ -394,6 +395,7 @@ tags:
 [^optech347]: Howard MA, Mehrara BJ. Pectoralis Major Flap for Pharyngeal Reconstruction. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 3 Ch. 47 — anatomy, reach estimation, vertical vs horizontal paddle design, elevation, nerve division, clavicular-head preservation, pedicle narrowing, tunnel, template and de-epithelialization, two-layer watertight inset over a feeding tube, drain placement, closure, postoperative protocol, 2% total loss, 20–50% complications, and 5–35% fistula rate.
 [^neliganv4-11]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 11, Reconstruction of the chest.
 [^janis61]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 61, Chest Wall Reconstruction.
+[^michigan49]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 49, Thoracic and Abdominal Reconstruction.
 
 #### Further Reading
 - Ariyan S. The pectoralis major myocutaneous flap. A versatile flap for reconstruction in the head and neck. *Plast Reconstr Surg.* 1979;63(1):73–81. [DOI](https://doi.org/10.1097/00006534-197901000-00012)

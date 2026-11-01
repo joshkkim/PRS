@@ -250,6 +250,9 @@ A common and specific clinical problem; the wound that opens after excision or a
 - >50% of the scalp needing reconstruction → consider free flap; otherwise rotation, tissue expansion, or Integra[^janis39]
 - Vertex: limited mobility; undermine widely and respect the hair whorl[^janis39]
 - Avoid galeal scoring on the flap side (subdermal plexus); single-stage titanium mesh with tension-free closure has the lowest infection risk[^grabb37]
+- Local flaps cover 3 cm to ~30% of the scalp; Orticochea three- or four-flap designs reach ~30%[^michigan23]
+- Limit galeal scoring (vascularity); complications: bleeding, hematoma, seroma, infection, alopecia, flap loss, chronic wound[^optechp3-03]
+- Uncomplicated defects <150 cm² did better with local flaps plus skin graft (Newman)[^optechp3-03]
 
 ## Postop
 ##### Activity restrictions
@@ -336,6 +339,8 @@ A common and specific clinical problem; the wound that opens after excision or a
 [^neliganv3-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 2, Scalp and forehead reconstruction.
 [^janis39]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 39, Scalp and Calvarial Reconstruction.
 [^grabb37]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 37, Neuroplastic and Reconstructive Surgery: Management of Complex Scalp and Skull Defects.
+[^michigan23]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 23, Scalp and Calvarial Reconstruction.
+[^optechp3-03]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 3, Ch. 3, Scalp Reconstruction With Rotation Flaps.
 
 #### Further Reading
 - Janis JE, Ramanadham SR, Leedy JE. Scalp and Calvarial Reconstruction. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 39. Scalp layers (SCALP), four vascular territories, subgaleal glide plane; **galeal scoring ≈1.67 mm/cm**; vertex mobility and ~4 cm primary closure after subgaleal undermining; pinwheel and rhomboid flaps; **tissue expansion up to ~50% of the scalp**; graft requires a vascular bed (burr the outer table if no pericranium); free flap or dermal template for >50% loss or exposed bone.

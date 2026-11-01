@@ -263,6 +263,7 @@ tags:
 - Structural fat: blunt 17-gauge cannula with one aperture just proximal to the tip; Coleman III (flat tip) for scar and fibrous tissue[^janis107]
 - Long cannulas raise torque on the Luer-Lok and can snap the syringe tip[^janis107]
 - Lay fat in many small passes for vascular contact; inject through a smaller cannula than used for harvest[^michigan9]
+- Wait ≥3–4 months after final implant, flap, or BCT before grafting; oral antibiotics up to 7 days, especially secondary grafting over implants[^optechp4-32]
 
 ## Postop
 - Protect the graft from pressure/shear early (no direct pressure on grafted breast/buttock); **donor-site compression garment**; monitor for infection and contour.
@@ -361,3 +362,4 @@ tags:
 [^neliganv1-22]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 22, Repair and grafting fat and adipose tissue.
 [^janis107]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 107, Fat Grafting.
 [^michigan9]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 9, Fat Grafting and Adipose-Derived Stem Cells.
+[^optechp4-32]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 4, Ch. 32, Low-Volume Fat Grafting for Contour Correction.

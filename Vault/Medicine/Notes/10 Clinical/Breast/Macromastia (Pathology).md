@@ -75,6 +75,8 @@ tags:
 - Tumescent: ~300–500 cc per side (~40 cc lidocaine with epinephrine per side)[^neliganv5-8]
 - No consensus on required measurements or resection volume; longer pedicles and gigantomastia raise NAC ischemia risk[^grabb63]
 - Nipple sensation is altered in ~15% after reduction; vertical (mosque) periareolar markings ~14–16 cm long[^michigan36]
+- OpTech defines macromastia as symptomatic tissue <1500 g and gigantomastia >1500 g [verify: definitions vary, e.g. >2500 g]; consider an underlying mass[^optechp4-07]
+- Normal female areola ~38–40 mm[^optechp4-07]
 
 ## Related
 - Pathology: [[Gynecomastia (Pathology)]]
@@ -92,3 +94,4 @@ tags:
 [^neliganv5-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 8, Short scar breast reduction.
 [^grabb63]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 63, Breast Reduction.
 [^michigan36]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 36, Reduction Mammoplasty, Augmentation Mammoplasty, and Mastopexy.
+[^optechp4-07]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 4, Ch. 7, Reduction Mammaplasty.

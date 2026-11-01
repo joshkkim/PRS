@@ -71,6 +71,7 @@ tags:
 - Multistrand core repair (6-strand) for early motion; two-strand repairs rupture in up to 17%[^neliganv6-9]
 - ~75% of people lack independent small-finger FDS function: test it, don't assume a laceration[^grabb89]
 - Repair partial lacerations >60% of width (prevents entrapment, late rupture, triggering); leave smaller ones[^michigan40]
+- Tourniquet on the upper arm (over biceps), not the forearm bellies; long, ring, and small FDP share a belly (quadriga)[^optechp6-37]
 
 ## Procedure
 #### Bedside Care
@@ -119,3 +120,4 @@ tags:
 [^neliganv6-9]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 9, Flexor tendon injuries and reconstruction.
 [^grabb89]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 89, Flexor Tendon Repair and Reconstruction.
 [^michigan40]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 40, Tendon Injuries and Tendonitis.
+[^optechp6-37]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 37, Acute Repair of Flexor Tendon Injuries.

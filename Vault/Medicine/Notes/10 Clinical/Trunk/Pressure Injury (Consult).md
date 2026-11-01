@@ -72,6 +72,8 @@ tags:
 - Mattresses lose pressure dispersion with the head of bed at ≥45°: limit prolonged elevation[^neliganv4-16]
 - Pressure above capillary pressure (~32 mm Hg) occludes the capillary bed → ischemia and necrosis[^grabb113]
 - Up to 76% of patients with pressure injury are malnourished; dehiscence is the most common early complication after flap reconstruction[^grabb113]
+- >60% of patients with pressure injuries are >70; TFL flap: distal limit ~10 cm above the popliteal fossa, width ~10 cm[^michigan50]
+- Leave the dressing 48 h; culture tissue or bone, not swabs (colonization)[^optechp5-29]
 
 ## Procedure
 #### Bedside Debridement
@@ -114,3 +116,5 @@ tags:
 [^janis66]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 66, Pressure Sores. Sites, staging, nutrition markers, osteomyelitis workup, offloading surfaces, turning, NPWT, operative timing.
 [^neliganv4-16]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 16, Pressure sores.
 [^grabb113]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 113, Pressure Injury Management and Reconstruction.
+[^michigan50]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 50, Pressure Sores.
+[^optechp5-29]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 5, Ch. 29, Gluteal Flaps for Sacral Pressure Injuries.

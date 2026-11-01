@@ -450,6 +450,8 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 - Selected favorable fractures heal with 4–6 weeks of soft diet[^janis36]
 - Panfacial sequence (Michigan): fix the midface first starting with the zygoma, then MMF, then the mandible[^michigan28]
 - MMF alone as definitive treatment (4–6 weeks) is controversial[^michigan28]
+- Hybrid arch bar systems combine arch bars and MMF screws; MMF can be definitive (closed) or adjunctive to ORIF[^optechp2-68]
+- Vestibular approach: the mental nerve is the key structure; reapproximate the mentalis to prevent chin ptosis[^ellis8]
 
 ## Postop
 - reduced to no chew diet
@@ -549,3 +551,5 @@ https://www.youtube.com/watch?v=E_EhDO_eB_g ("")
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
 [^janis36]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 36, Mandibular Fractures.
 [^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.
+[^optechp2-68]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 68, Maxillomandibular Fixation of Mandible Fractures.
+[^ellis8]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 8, Mandibular Vestibular Approach.

@@ -91,6 +91,7 @@ tags:
 - Test stability by rocking the maxillary alveolus while stabilizing the head at the nasofrontal region[^grabb35]
 - Le Fort II: stabilize the nasofrontal junction and infraorbital rims; Le Fort III: the zygomaticofrontal suture[^michigan28]
 - Bone-graft maxillary buttress gaps >0.5 cm and antral wall gaps >1.5 cm; immobile Le Forts (<10%) → MMF with elastics[^michigan28]
+- Le Fort I runs above the root apices, across the sinus base, to the pterygoid plates; postop V2 numbness from traction usually returns over 8–12 weeks[^optechp2-65]
 
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]]
@@ -110,3 +111,4 @@ tags:
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
 [^grabb35]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 35, Skeletal and Soft Tissue Injuries of the Face.
 [^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.
+[^optechp2-65]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 65, Correction of Le Fort I Fracture.

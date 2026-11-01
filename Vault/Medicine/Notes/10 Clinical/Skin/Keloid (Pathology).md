@@ -163,6 +163,7 @@ tags:
 - High-tension anatomic sites (sternum, shoulder, earlobe) are the classic locations; a mechanobiologic disease.[^ogawa]
 - Inject steroid into the keloid, not the neighbors: spare normal skin.
 - Earlobe = the best place for pressure; clips after every excision.
+- Wound strength: ~3% at 1 week, ~30% at 3 weeks, ~80% (maximum) from 2 months onward; macrophages dominate at 2–3 days[^michigan1]
 
 ## Related
 - Pathology: [[Scar (Pathology)]]
@@ -181,3 +182,4 @@ tags:
 [^janis43]: Roubaud MS, Shale CM, Gosman AA. Ear Reconstruction. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 43 — benign tumors: keloid (site, cause, risk factors, demographics, treatment and recurrence rates); chondrodermatitis nodularis chronica helicis.
 [^neligan16]: Griffin MF, Fahy E, Hu MS, Zielins ER, Longaker MT, Lorenz HP. Scar prevention, treatment, and revision. In: *Plastic Surgery* (Neligan), 5th ed. Vol. 1, Ch. 16 — keloid definition and epidemiology, histology, treatment of keloid scars (steroid, cryotherapy, 5-FU, laser, bleomycin, verapamil, excision, radiotherapy), Fig. 16.8 algorithm.
 [^ogawa]: Tsuge T, Aoki M, Akaishi S, Dohi T, Yamamoto H, Ogawa R. Geometric modeling and a retrospective cohort study on the usefulness of fascial tensile reductions in severe keloid surgery. *Surgery.* 2019;167(2):504–509. PMID 31561991. [DOI](https://doi.org/10.1016/j.surg.2019.07.028). Reports the Ogawa group's earlier finding that anterior-chest keloid **resection + radiotherapy** recurred in **43.1%**, and that adding **tension-reducing (fascial) closure** cut recurrence to **~5.2%** — evidence that mechanical tension drives keloid recurrence. *(According to PubMed.)*
+[^michigan1]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 1, Tissue Injury and Repair.

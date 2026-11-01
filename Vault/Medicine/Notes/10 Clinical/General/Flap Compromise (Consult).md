@@ -73,6 +73,7 @@ tags:
 - If the pedicle would be under tension, use an interposition vein graft (tension causes thrombosis)[^janis8]
 - Monitoring: hourly nursing checks for 24–48 h plus periodic surgeon checks[^michigan6]
 - Couplers come in 1–4 mm rings (vessels ~0.8–4.3 mm); loupes (3.5×) suffice for vessels >1 mm[^michigan6]
+- Flaps book protocol: topical heparin (10,000 U in 100 mL saline) and one systemic 5000 U IV dose at clamping; check the pedicle for twists and kinks[^flaps27]
 
 ## Procedure
 #### Bedside
@@ -114,3 +115,4 @@ tags:
 [^neliganv1-25]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 25, Principles and techniques of microvascular surgery.
 [^janis8]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 8, Basics of Microsurgery.
 [^michigan6]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 6, Microsurgery, Endoscopic Surgery, and Robotic Surgery.
+[^flaps27]: *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 27, Avoiding Complications.

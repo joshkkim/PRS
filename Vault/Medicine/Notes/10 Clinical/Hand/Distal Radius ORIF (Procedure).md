@@ -226,6 +226,7 @@ tags:
 - If median nerve symptoms persist (or even improve) after reduction, release the carpal tunnel at fixation[^neliganv6-8]
 - Volar locking plates transformed treatment; the dorsal approach was historically favored to avoid the flexors[^neliganv6-8]
 - Unstable DRUJ with an ulnar styloid base fracture: fix the styloid and reassess the DRUJ[^janis75]
+- Overall complications after fixation up to 30%; classify open/closed, displaced, extra- or intra-articular[^optechp6-23]
 
 ## Postop
 ##### Volar plating
@@ -289,3 +290,4 @@ tags:
 [^greens15]: *Green's Operative Hand Surgery*, 8th ed. Ch. 15, Distal Radius Fractures. Distal screw length, tendon rupture rates after plating (systematic review of 56 studies), volar rim fragment size, wire removal timing.
 [^neliganv6-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 8, Fractures and dislocations of the wrist and distal radius.
 [^janis75]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 75, Distal Radius Fractures.
+[^optechp6-23]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 23, Distal Radius Fractures.

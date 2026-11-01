@@ -120,6 +120,7 @@ tags:
 - Thick pus is rare in necrotizing fasciitis; dishwater fluid is the tell.[^janis95]
 - *S. aureus* causes up to 80% of hand infections; follow closely and return to the OR if no improvement in 24–48 h[^neliganv6-15]
 - >60% of upper extremity infections in some series come from self-injection: ask about IV drug use[^michigan48]
+- Cellulitis with drainage in the first 12–24 h after an animal bite suggests *Pasteurella multocida*[^greens2]
 
 ## Related
 - Pathology: [[Septic Arthritis (Pathology)]]
@@ -138,3 +139,4 @@ tags:
 [^janis95]: Husain TM, Hijazi B, Davit AJ III. Hand Infections. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 95 — cellulitis definition, organisms, IV vancomycin first-line, admission (hand infection OR 2.9), diabetics and lymphangitis, marking the border, escalation and deep abscess, warm soaks/splinting/elevation, necrotizing fasciitis signs and "dishwater" pus.
 [^neliganv6-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 15, Infections of the hand.
 [^michigan48]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 48, Hand Infections, Compartment Syndrome, and High-Pressure Injections.
+[^greens2]: *Green's Operative Hand Surgery*, 8th ed. Ch. 2, Acute Infections of the Hand.

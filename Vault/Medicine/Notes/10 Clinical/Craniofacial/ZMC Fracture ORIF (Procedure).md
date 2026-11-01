@@ -244,6 +244,7 @@ tags:
 - Comminuted ZM buttresses: consider autologous bone graft for union and support[^neliganv3-1]
 - Low-energy injuries may break only one articulation (isolated arch)[^neliganv3-1]
 - The zygomaticosphenoid articulation best confirms 3D reduction; arch fractures can block the coronoid (trismus)[^michigan28]
+- Isolated arch fractures are 5–10.4% of zygoma fractures (59.3% displaced or comminuted); operate for trismus, malar flattening, or asymmetry[^optechp2-62]
 
 ## Postop
 ##### Activity / precautions
@@ -321,3 +322,4 @@ tags:
 [^ellis]: Ellis E III, Zide MF. *Surgical Approaches to the Facial Skeleton*, 3rd ed. Infraorbital foramen 7–10 mm inferior to the infraorbital rim, just medial to the zygomaticomaxillary suture; lateral canthal tendon inserts on the orbital (Whitnall) tubercle of the zygoma, 3–4 mm posterior to the lateral orbital rim.
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
 [^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.
+[^optechp2-62]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 62, Closed Reduction of Zygomatic Arch Fractures.

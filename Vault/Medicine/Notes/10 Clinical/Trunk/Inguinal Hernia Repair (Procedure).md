@@ -110,6 +110,8 @@ tags:
 - Recurrence rises ~10% per BMI unit; prohibitive at BMI ≥42[^janis62]
 - Anterior components separation advances 5 / 10 / 3 cm per side (epigastric / waist / suprapubic)[^grabb109]
 - Avoid mesh ripples and wide suture gaps (internal herniation, incarceration)[^grabb109]
+- Porcine submucosa mesh recurs 30–39% in contaminated fields vs 0–5% in clean ones; most pediatric surgeons repair inguinal hernias when found[^michigan49]
+- Evaluate metabolic and hematologic status first; minimally invasive release incises the external oblique ~1.5 cm lateral to the linea semilunaris[^flaps18]
 
 ## Related
 - Procedures: [[Abdominal Wall Reconstruction (Procedure)]]
@@ -133,3 +135,5 @@ tags:
 [^neliganv4-13]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 13, Abdominal wall reconstruction.
 [^janis62]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 62, Abdominal Wall Reconstruction.
 [^grabb109]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 109, Abdominal Wall Reconstruction.
+[^michigan49]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 49, Thoracic and Abdominal Reconstruction.
+[^flaps18]: *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 18, Abdominal Wall Reconstruction.

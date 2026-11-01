@@ -81,6 +81,7 @@ tags:
 - Paired supratrochlear vessels supply a midline-based flap; paramedian is based on one supratrochlear[^neliganv3-3]
 - Septal mucoperichondrial lining: keep a ~1.2 cm pedicle near the nasal spine for the septal branch of the superior labial artery[^neliganv3-3]
 - Brow-to-hairline ≥6.5–7 cm is usually needed for reach; confirm with a reverse Gillies maneuver[^grabb39]
+- Nasal defects >1.5–2 cm → forehead flap; dorsal nasal (Rieger) flap handles up to ~2.5 cm; bevel the flap edges outward ~45°[^michigan20]
 
 ## Postop
 - Petroleum gauze to the pedicle undersurface; no smoking
@@ -110,3 +111,4 @@ tags:
 [^janis41]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 41, Nasal Reconstruction. Subunits, defect vs subunit debate, lining as the most critical layer, lining options.
 [^neliganv3-3]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 3, Aesthetic nasal reconstruction.
 [^grabb39]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 39, Nasal Reconstruction.
+[^michigan20]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 20, Nasal Reconstruction.

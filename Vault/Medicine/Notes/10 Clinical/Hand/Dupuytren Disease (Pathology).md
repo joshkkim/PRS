@@ -231,6 +231,7 @@ tags:
 - Heritability ~80% (Danish twin study)[^neliganv6-17]
 - Collagenase or needle: ADLs next day; avoid manual work 2 weeks[^neliganv6-17]
 - Diathesis (early onset, aggressive, early recurrence) may need more extensive treatment; COPD is among the associations[^michigan43]
+- Collagenase: 0–5° residual in 44–64%; MCP 65–77% vs PIP 28–40%; 16% of recurrences had another procedure[^optechp6-57]
 
 ## Attending Preferences
 ### Open Questions
@@ -254,3 +255,4 @@ tags:
 [^janis97]: Sammer DM. Dupuytren's Disease. In: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 97 — history, demographics, diathesis, genetics, fascial anatomy and cords, examination, indications, collagenase, needle aponeurotomy, fasciotomy and fasciectomy, incisions (Fig. 97.2), PIP capsulotomy, finger ischemia, postoperative care, complications, outcomes, key points.
 [^neliganv6-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 17, Dupuytren’s disease.
 [^michigan43]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 43, Rheumatoid Arthritis, Osteoarthritis, and Dupuytren’s Contracture.
+[^optechp6-57]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 57, Dupuytren Contracture.

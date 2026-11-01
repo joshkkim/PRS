@@ -81,6 +81,10 @@ tags:
 - Toxic shock syndrome can follow even minor pediatric burns: watch for fever, rash, hypotension[^neliganv4-21]
 - US burns: 93% thermal, 4% electrical, 3% chemical[^grabb18]
 - Avoid mafenide (Sulfamylon) in sulfa allergy[^grabb18]
+- Irrigate chemical burns copiously with water (few exceptions); electrical arcs cause flash burns from extreme temperatures[^michigan55]
+- Burns can deepen over 72–96 h: wait for demarcation; aim for >80% graft take[^optechp7-49]
+- Tangential excision tumescent: 1 L crystalloid, 1 mL 1:1000 epinephrine, 30 mL 0.25% bupivacaine[^optechp7-49]
+- Chemical burns: water lavage 1–2 h for acids, longer for alkalis[^greens57]
 
 ## Procedure
 #### Escharotomy
@@ -126,3 +130,6 @@ tags:
 [^janis21]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 21, Burns. Mortality predictors, rule of 9s, depth, transfer criteria, inhalation injury, compartment syndrome, electrical injury, Parkland and modified Brooke, excision.
 [^neliganv4-21]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 21, Pediatric burns.
 [^grabb18]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 18, Thermal, Chemical, and Electrical Injuries.
+[^michigan55]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 55, Electrical and Chemical Burns.
+[^optechp7-49]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 7, Ch. 49, Acute Management: Tangential Excision and Skin Grafting.
+[^greens57]: *Green's Operative Hand Surgery*, 8th ed. Ch. 57, The Burned Hand.

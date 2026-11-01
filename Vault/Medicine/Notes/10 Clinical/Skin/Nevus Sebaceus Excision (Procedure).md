@@ -268,6 +268,8 @@ tags:
 - Thickens and becomes verrucous at puberty under hormonal stimulation; the Grabb Ch. 24 self-assessment answer.[^gs24]
 - Equal incidence in males and females; not commonest on the trunk.[^gs24]
 - Keep the normal-skin margin of an excisional biopsy minimal when malignancy is uncertain; re-excise once diagnosed[^neliganv1-29]
+- Michigan quotes a 10–15% risk of BCC in nevus sebaceus[^michigan14] [verify: modern series report much lower; see the page's sources]
+- Multiple trichilemmomas suggest Cowden syndrome[^michigan14]
 
 ## Postop
 | Element | Plan |
@@ -344,3 +346,4 @@ tags:
 [^idriss]: Idriss MH, Elston DM. Secondary neoplasms associated with nevus sebaceus of Jadassohn: a study of 707 cases. *J Am Acad Dermatol.* 2014;70(2):332-337. PMID 24268309. The largest series; source of the trichoblastoma 7.4%, syringocystadenoma papilliferum 5.2%, malignant 2.5%, BCC 1.1%, SCC 0.57% figures, the age and anatomic-site association, and the conclusion that it is reasonable to delay surgical management until adolescence. (Via PubMed.) [DOI](https://doi.org/10.1016/j.jaad.2013.10.004)
 [^hsu]: Hsu MC, Liau JY, Hong JL, Cheng Y, Liao YH, Chen JS, Sheen YS, Hong JB. Secondary neoplasms arising from nevus sebaceus: a retrospective study of 450 cases in Taiwan. *J Dermatol.* 2016;43(2):175-180. PMID 26361884. Source of the 8.5% secondary neoplasm rate, >80% benign proportion, BCC 0.9% as commonest malignancy with atypical clinical features, the adulthood-only occurrence of malignancy, and the recommendation that prophylactic excision be elective in childhood but strongly advocated at puberty. (Via PubMed.) [DOI](https://doi.org/10.1111/1346-8138.13070)
 [^neliganv1-29]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 29, Benign and malignant nonmelanocytic tumors of the skin and soft tissue.
+[^michigan14]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 14, Benign Skin Lesions.

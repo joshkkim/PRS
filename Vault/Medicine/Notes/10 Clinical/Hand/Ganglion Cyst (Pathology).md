@@ -91,6 +91,7 @@ tags:
 - Presumed cause: synovial herniation and trauma; dorsal carpal ganglia are 60–70%[^neliganv6-16]
 - Ganglia are 60–70% of hand and wrist soft-tissue masses; recurrence ~11% in the largest series when excision is incomplete[^grabb99]
 - >90% of hand tumors are benign; ganglia are 50–70% of all hand tumors[^michigan44]
+- Volar wrist ganglia: confirm the palmar arch with an Allen test; open excision recurrence ~21%[^optechp6-71]
 
 ## Related
 - Pathology: [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
@@ -109,3 +110,4 @@ tags:
 [^neliganv6-16]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 16, Tumors of the hand.
 [^grabb99]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 99, Hand Tumors.
 [^michigan44]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 44, Hand Tumors.
+[^optechp6-71]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 71, Lumps and Bumps of the Hand and Wrist.

@@ -93,6 +93,9 @@ tags:
 - Serial debridement until the bed is clean before definitive coverage[^neliganv4-2]
 - Vascularized iliac crest is limited by shape, length (<10–12 cm), and donor morbidity compared with fibula[^neliganv4-2]
 - MRI is preferred over CT for combined soft-tissue and bone involvement (higher sensitivity)[^grabb2]
+- CT sensitivity for osteomyelitis is limited (~67%); persistent infection after debridement up to 36%: debride all nonviable tissue[^optechp7-10]
+- High-risk exam findings: lost monofilament sensation, prior scars, palpable hardware, venous ulceration[^optechp7-10]
+- Tendon sheath interconnections vary in ~15%; repeat I&D if no improvement in 24–48 h; pin-tract infections 0.5–17%[^greens2]
 
 ## Related
 - Pathology: [[Chronic Wound (Pathology)]] · [[Pressure Injury (Pathology)]] · [[Septic Arthritis (Pathology)]]
@@ -117,3 +120,5 @@ tags:
 [^janis68]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 68, Foot Ulcers. Charcot mimics osteomyelitis.
 [^neliganv4-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 2, Management of lower extremity trauma.
 [^grabb2]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 2, Basic Science of Wound Healing and Management of Chronic Wounds.
+[^optechp7-10]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 7, Ch. 10, Debridement of Infected Bone of the Foot and Ankle.
+[^greens2]: *Green's Operative Hand Surgery*, 8th ed. Ch. 2, Acute Infections of the Hand.

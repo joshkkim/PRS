@@ -94,6 +94,8 @@ High risk for recurrence (BCC and SCC)[^janis20]
 - Gorlin patients: avoid radiation[^janis20]
 - Dermoscopy aids diagnosis of BCC, seborrheic keratosis, and vascular lesions; differentiate BCC from SCC, which can mimic it[^neliganv1-29]
 - BCC: ~80% of US nonmelanoma skin cancer, lifetime incidence 28–33%; head and neck 80%, trunk 15%[^grabb17]
+- >90% of BCC arise on the head and neck (pilosebaceous density); ~36% arise from areas of prior actinic keratosis[^michigan13]
+- Only 2–3% of BCCs arise on the upper extremity; BCC metastasis ~0.1%[^optechp6-76]
 
 ## Related
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Melanoma (Pathology)]]
@@ -109,3 +111,5 @@ High risk for recurrence (BCC and SCC)[^janis20]
 [^janis20]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 20. BCC epidemiology, Gorlin syndrome, recurrence risk table (NCCN), subtypes, treatment modalities, margins, Mohs indications.
 [^neliganv1-29]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 29, Benign and malignant nonmelanocytic tumors of the skin and soft tissue.
 [^grabb17]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 17, Benign and Malignant Dermatologic Conditions.
+[^michigan13]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 13, Malignant Skin and Soft Tissue Lesions.
+[^optechp6-76]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 76, Excision of Malignant Skin Tumors.

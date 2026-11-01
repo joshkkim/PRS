@@ -114,6 +114,7 @@ tags:
 - Composite (straight-line, edge-freshening) and **double-flap** techniques both give good results with preserved lobe thickness; choose by lobe shape, thickness, and re-piercing goals.[^mondal]
 - Re-pierce off the scar, not through it, and not too early.
 - Keloid ≠ cleft. A piercing keloid gets excision plus recurrence control; intralesional triamcinolone and a year of pressure.
+- Lobe sits roughly at the level of the nasal ala; avoid tension (dehiscence) and protect the ear early; release tight sutures if needed[^optechp3-31]
 
 ## Postop
 - Avoid tension or trauma to the lobe; **no earrings until well healed and cleared**; avoid sleeping on the ear.
@@ -152,3 +153,4 @@ tags:
 [^gs31]: Shakir S, Low DW, Lin KYK. Ear Reconstruction. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 3, Ch. 31. Auricular embryology — lobule, antihelix, antitragus from second-arch hillocks 4–6.
 [^reiter]: Reiter D, Alford EL. Torn earlobe: a new approach to management with a review of 68 cases. *Ann Otol Rhinol Laryngol.* 1994;103(11):879–884. Methods for full and partial clefts; 4–10 yr follow-up, 91% good appearance, 1.2% recurrence; guidelines for repair/re-piercing by lobe thickness/shape. (Retrieved via PubMed.) [DOI](https://doi.org/10.1177/000348949410301109)
 [^mondal]: Mondal S, Aurora JK, Tandon P, et al. A Comparative Study of Composite Versus Double Flap Technique for Repair of Traumatic Split Earlobes. *J Maxillofac Oral Surg.* 2024;24(2):387–394. Both techniques → good aesthetics, preserved thickness, avoided re-piercing need. (Retrieved via PubMed.) [DOI](https://doi.org/10.1007/s12663-024-02221-5)
+[^optechp3-31]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 3, Ch. 31, Reconstruction of the Ear Lobe.

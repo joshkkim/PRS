@@ -104,6 +104,9 @@ tags:
 - Plan: OR now vs scheduled vs clinic; antibiotics
 - Children: 55% have associated injuries, 81% of them serious (cardiovascular, C-spine, abdominal)[^neliganv3-22]
 - Midface fractures are uncommon in children (~10%): prominent forehead and mandible protect it[^neliganv3-22]
+- Closed nasal reduction: rule out NOE; decongest and use topical anesthetic for an internal exam; missed septal hematoma or poor closed reduction leads to open reduction[^optechp2-59]
+- Posttraumatic nasal deformity needs revision rhinoplasty in 14–50% after acute management[^dallas45]
+- Approach choice: minimize facial nerve risk, respect the muscles of expression, hide incisions[^ellis1]
 
 ## Procedure
 #### Septal Hematoma Drainage
@@ -158,3 +161,6 @@ tags:
 [^janis36]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 36, Mandibular Fractures. Open fractures, patterns, exam.
 [^michigan19]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 19, Eyelid Reconstruction. Lateral canthotomy followed by cantholysis of the inferior crus of the lateral canthal tendon.
 [^neliganv3-22]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 22, Pediatric facial fractures.
+[^optechp2-59]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 59, Closed Nasal Fracture Correction.
+[^dallas45]: *Dallas Rhinoplasty: Nasal Surgery by the Masters*, 4th ed. Ch. 45, Acute Nasal Fracture Management: Minimizing Secondary Nasal Deformities.
+[^ellis1]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 1, Basic Principles for Approaches to the Facial Skeleton.

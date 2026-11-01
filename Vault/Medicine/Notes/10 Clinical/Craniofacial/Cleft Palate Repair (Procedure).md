@@ -201,6 +201,7 @@ tags:
 - Recurrence counseling: next-child CL/P risk ~2.5% after unilateral CL, ~5.7% after bilateral CL with CP[^janis30]
 - Postop fistula ~8.6%, most at the hard–soft palate junction[^janis30]
 - Asymmetric clefts may combine techniques: bipedicled von Langenbeck on the lesser segment, one-flap Bardach on the other[^michigan26]
+- Furlow (CP or SMCP): fistula 2.6–11.6% by cleft type; hypernasality 8.9–18.5%; secondary speech surgery 0–11.4%[^optechp8-08]
 
 ## Postop
 ##### Discharge Protocol
@@ -308,3 +309,4 @@ tags:
 [^neliganv3-21.1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 21.1, Cleft palate: introduction.
 [^janis30]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 30, Cleft Palate.
 [^michigan26]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 26, Cleft Palate.
+[^optechp8-08]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 8, Ch. 8, Furlow Palatoplasty.

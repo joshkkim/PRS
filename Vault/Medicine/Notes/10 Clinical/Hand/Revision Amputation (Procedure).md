@@ -334,6 +334,7 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 - Plan by subunit: each finger (index to small) has distal and proximal subunits[^grabb81]
 - Forearm amputations: preserve 65–80% of radius and ulna length for rotation; consider later ray amputation for function[^michigan41]
 - Thumb is ~40% of hand function: consider heterotopic pollicization when it cannot be saved; STSG only on noncritical surfaces[^michigan41]
+- Static 2PD after revision amputation averages ~3.8 mm; the terminal tendon inserts ~1.2 mm proximal to the germinal matrix[^optechp6-03]
 
 ## Postop
 ##### Activity and immobilization
@@ -416,3 +417,4 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 [^janis78]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 78, Fingertip Injuries.
 [^grabb81]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 81, Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries.
 [^michigan41]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 41, Amputation, Replantation, and Fingertip and Nailbed Injuries.
+[^optechp6-03]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 3, Revision Amputation and Shortening of the Digit.

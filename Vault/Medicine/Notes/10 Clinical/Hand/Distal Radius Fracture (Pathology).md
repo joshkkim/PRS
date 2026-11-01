@@ -229,6 +229,7 @@ Loss of reduction is more likely with **≥3** of:[^grabb88]
 - Malalignment raises the risk of poor outcomes at all ages, but the effect is smaller in older patients[^neliganv6-8]
 - Scapholunate tear in 6.7% of extra-articular vs 21.5% of intra-articular fractures; TFCC tears in 40–85% of unstable fractures[^janis75]
 - Distal radius fractures are the most common fracture in the body; radial inclination ~22–23°[^michigan39]
+- CRPS follows 3–25% of distal radius fractures, operative or not[^optechp6-23]
 
 ## Attending Preferences
 ### Open Questions
@@ -255,3 +256,4 @@ Loss of reduction is more likely with **≥3** of:[^grabb88]
 [^neliganv6-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 8, Fractures and dislocations of the wrist and distal radius.
 [^janis75]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 75, Distal Radius Fractures.
 [^michigan39]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 39, Fractures and Dislocations of the Hand and Wrist.
+[^optechp6-23]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 23, Distal Radius Fractures.

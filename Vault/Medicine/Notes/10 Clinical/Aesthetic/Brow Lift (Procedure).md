@@ -95,6 +95,8 @@ tags:
 - Coronal incision if the hairline is <5.5 cm from the brow; curvilinear anterior hairline incision when forehead lengthening is unwanted[^grabb50]
 - Keep ≥~20 mm from lid margin to brow after combined lift and bleph to avoid lagophthalmos; supratarsal crease 8–10 mm[^michigan34]
 - Schirmer: ~15 mm at 5 min is normal[^michigan34]
+- Coronal lift dissection stays entirely deep to the temporal branches; up to 40% have stable brows and are not candidates[^optechp1-20]
+- Consider the effect on the upper lid before lifting the brow[^optechp1-20]
 
 ## Postop
 - Head elevation, cold compresses; drains rarely; staples or sutures out at 7–10 days
@@ -125,3 +127,4 @@ tags:
 [^neliganv2-12]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 12, Endoscopic brow lift. Temporal incision vector, blind dissection limit, temporal crest, recovery.
 [^grabb50]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 50, Forehead and Brow Rejuvenation.
 [^michigan34]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 34, Periocular Rejuvenation: Brow Lift and Blepharoplasty.
+[^optechp1-20]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 1, Ch. 20, Indications and Techniques for Coronal Brow Lifting.

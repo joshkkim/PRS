@@ -174,6 +174,7 @@ tags:
 - Wall has no epithelial or synovial lining; contents rich in hyaluronic acid.
 - EIC comes from the hair follicle, not the sebaceous gland.[^gs24]
 - Ganglion: excise the entire wall and stalk down to the joint to prevent recurrence[^janis96]
+- Giant cell tumor of tendon sheath is the second most common hand tumor; aspirate mucous cysts only once (joint infection risk)[^optechp6-71]
 
 ## Postop
 - Dorsal wrist ganglion: bulky dressing, elevation, early finger motion; dressing and sutures off at 7–10 days; start wrist motion, stress volar flexion; therapy until full motion.[^greens59]
@@ -217,3 +218,4 @@ tags:
 [^gs24]: Patel A, Kanack M. Congenital Melanocytic Nevi and Other Common Skin Lesions. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 3, Ch. 24. Epidermal inclusion cyst, pilomatrixoma, and dermoid cyst. (Cited in textbook.)
 [^gs17]: Fan KL. Benign and Malignant Dermatologic Conditions. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 2, Ch. 17. Pilomatrixoma: no true capsule. (Cited in textbook.)
 [^janis96]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 96, Benign And Malignant Masses Of The Hand.
+[^optechp6-71]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 71, Lumps and Bumps of the Hand and Wrist.

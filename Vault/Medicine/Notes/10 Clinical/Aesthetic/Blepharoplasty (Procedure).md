@@ -285,6 +285,7 @@ tags:
 - Preserve pretarsal orbicularis (blink); avoid over-resecting fat (hollow, aged look)[^janis110]
 - Lateral fullness from lacrimal gland ptosis → glandulopexy, not resection (dry eye)[^janis110]
 - Michigan norms: brow ~22–25 mm above midpupil; palpebral fissure 12–14 mm vertical, 28–30 mm horizontal; eyelid skin 0.5–0.7 mm[^michigan34]
+- Ask for younger photos (were the lids always full?); after lidocaine with epinephrine, wait ≥8 min for vasoconstriction[^optechp1-26]
 
 ## Postop
 ##### Immediate
@@ -384,3 +385,4 @@ tags:
 [^neliganv2-13]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 13, Blepharoplasty. Lid fold height, lid–limbus relationships, pretarsal show, Schirmer thresholds, anchor blepharoplasty, orbicularis excision, lateral retinaculum and tarsal strap anatomy.
 [^janis110]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 110, Blepharoplasty.
 [^michigan34]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 34, Periocular Rejuvenation: Brow Lift and Blepharoplasty.
+[^optechp1-26]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 1, Ch. 26, Techniques for Upper Blepharoplasty.

@@ -105,6 +105,7 @@ tags:
 - Collagenase: 0.58 mg per cord split across three sites; ≥50% contracture reduction in up to 84%, 64% to 0–5°[^grabb98]
 - Failed Dupuytren surgery is the leading reason for elective finger amputation (8% after re-fasciectomy following dermofasciectomy)[^grabb98]
 - Collagenase is FDA-approved for a palpable cord; diathesis patients recur early regardless of technique[^michigan43]
+- Limited fasciectomy: 0–5° in 94% of MCPs vs 47% of PIPs; 73% satisfied at 6 months[^optechp6-57]
 
 ## Postop
 - Change dressing at **2–4 days**; sutures out **2–3 weeks**; daily dressings for open wounds[^janis97]
@@ -137,3 +138,4 @@ tags:
 [^neliganv6-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 17, Dupuytren’s disease.
 [^grabb98]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 98, Dupuytren Disease.
 [^michigan43]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 43, Rheumatoid Arthritis, Osteoarthritis, and Dupuytren’s Contracture.
+[^optechp6-57]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 57, Dupuytren Contracture.

@@ -82,6 +82,7 @@ tags:
 - Anterior table + duct obstruction → ORIF with obliteration (strip all mucosa); posterior table + duct obstruction → cranialization regardless of displacement or CSF leak[^grabb35]
 - Frontal sinus fractures need 800–2200 lb, 2–3× any other facial bone (Michigan; Facial Trauma page quotes 800–1600 lb)[^michigan28]
 - Thick anterior table, thinner posterior table and floor; the nasofrontal duct is posteromedial through the anterior ethmoid[^michigan28]
+- Consider cranialization if >25% of the posterior table is disrupted; mucocele ~6% in one series of 72 patients[^optechp2-48]
 
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[NOE Fracture (Pathology)]]
@@ -101,3 +102,4 @@ tags:
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
 [^grabb35]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 35, Skeletal and Soft Tissue Injuries of the Face.
 [^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.
+[^optechp2-48]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 48, Frontal Sinus Cranialization.

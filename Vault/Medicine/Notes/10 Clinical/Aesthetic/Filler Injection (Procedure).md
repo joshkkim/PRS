@@ -86,6 +86,7 @@ tags:
 - Filler gives only 1–2 mm of brow elevation: not a substitute for a brow lift[^neliganv2-8.2]
 - Keep hyaluronidase in any clinic that injects HA; analysis decides area, depth, and volume before injecting[^grabb47]
 - Higher-concentration HA gels absorb more water and swell after injection: avoid overcorrection; duration 6–12 months[^michigan32]
+- Periorbital filler: ~0.5 mL per side in ~0.03 mL passes; preview with local anesthetic before injecting[^optechp1-09]
 
 ## Postop
 - Avoid strenuous exercise and heat for 24 h [verify]
@@ -117,3 +118,4 @@ tags:
 [^neliganv2-8.2]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 8.2, Soft-tissue fillers. Product composition (CaHA, PMMA, PLLA dilution), session spacing, filler brow lift limits, hyaluronidase availability.
 [^grabb47]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 47, Dermal and Soft-Tissue Fillers: Principles, Materials, and Techniques.
 [^michigan32]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 32, Non-Operative Facial Rejuvenation.
+[^optechp1-09]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 1, Ch. 9, Filler Injection Into the Upper Periorbital Area.

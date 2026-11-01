@@ -277,6 +277,8 @@ tags:
 - Albumin <3.5 g/dL predicts recurrence within 1 year.[^janis66]
 - ~2.5 million US patients develop pressure injuries each year; 14.8% prevalence in acute care (1999)[^neliganv4-16]
 - In acute spinal cord injury the sacrum is the most common early site[^neliganv4-16]
+- Incidence: 0.5–38% in acute care, 2–24% in long-term care, 0–17% at home; capillary closing pressure ~32 mm Hg[^michigan50]
+- Protein 1.5–3.0 g/kg/day; remove the underlying bony prominence (likely osteomyelitic) at reconstruction[^optechp5-29]
 
 ## Attending Preferences
 ### Open Questions
@@ -302,3 +304,5 @@ tags:
 [^grabb113]: Brown DA, Lane W. Pressure Injury Management and Reconstruction. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 9, Ch. 113 — key points, epidemiology, pathophysiology (Figures 113.1–113.2), staging (Table 113.1), nonoperative optimization (Table 113.2), pressure relief, nutrition, medical optimization, infection control, dressings (Table 113.3), NPWT, reconstruction principles and site-specific flaps (Figures 113.3–113.6), complications (Table 113.4), mortality; review questions 1–5. Cited studies named as printed in the chapter's reference list.
 [^janis66]: Janis JE, Rendon JL. Pressure Sores. In: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 66 — demographics, susceptible areas, etiologic factors, Braden scale, NPUAP stages, prevention and support surfaces, patient evaluation, medical management, surgical guidelines, goals of reconstruction, reconstruction by site, postoperative management, complications, key points. Cited studies named as printed in the chapter's reference list.
 [^neliganv4-16]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 16, Pressure sores.
+[^michigan50]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 50, Pressure Sores.
+[^optechp5-29]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 5, Ch. 29, Gluteal Flaps for Sacral Pressure Injuries.

@@ -282,6 +282,7 @@ tags:
 - Adults: fasciotomy is generally not recommended after **24 h** (dead muscle, infection); children have done well with fasciotomy up to **72 h**[^greens51]
 - Neonatal compartment syndrome presents at birth (sentinel skin lesion on the forearm); needs immediate fasciotomy[^greens51] [verify]
 - Distinguish infection from compartment syndrome: FTS with subcutaneous purulence and ischemia → 59% amputation[^michigan48]
+- Untreated forearm compartment syndrome leads to nerve deficit and Volkmann contracture[^optechp6-02]
 
 ## Related
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[Metacarpal Fracture (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]]
@@ -302,3 +303,4 @@ tags:
 [^janis91]: Shore A, O'Brien AL. Compartment Syndrome. In: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 91 — definition, incidence, causes (Box 91.1), pathophysiology, history and examination, laboratory and imaging studies, pressure measurement, treatment principles, Table 91.1 (compartments of the upper extremity), postoperative care, complications, outcomes, Volkmann's contracture. Cited studies named as printed in the chapter's reference list.
 [^greens51]: *Green's Operative Hand Surgery*, 8th ed. Ch. 51, Compartment Syndrome and Volkmann's Ischemic Contracture. Fasciotomy incidence, pressure thresholds, pain time course, casts, late fasciotomy in adults vs children, neonatal compartment syndrome.
 [^michigan48]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 48, Hand Infections, Compartment Syndrome, and High-Pressure Injections.
+[^optechp6-02]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 2, Fasciotomy for Compartment Syndrome of the Hand and Forearm.

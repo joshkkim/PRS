@@ -212,6 +212,7 @@ tags:
 - Typical patient: woman 50–70 with progressive thumb pain limiting ADLs[^neliganv6-18]
 - Trapeziectomy-based procedures report 91–93% long-term satisfaction[^neliganv6-18]
 - Fuse where stability matters, replace where motion matters (middle, ring, small for power grip); thumb CMC and IP joints are most often affected[^michigan43]
+- STT arthritis is one of the most common idiopathic wrist OA patterns; consider CMC fusion for manual laborers needing stability[^optechp6-25]
 
 ## Attending Preferences
 ### Open Questions
@@ -236,3 +237,4 @@ tags:
 [^greens11]: *Green's Operative Hand Surgery*, 8th ed. Ch. 11, Treatment of the Osteoarthritic Hand and Thumb. Thumb CMC prevalence, joint loading in pinch, volar-half degeneration, steroid vs saline injection, imaging.
 [^neliganv6-18]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 18, Osteoarthritis in the hand and wrist.
 [^michigan43]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 43, Rheumatoid Arthritis, Osteoarthritis, and Dupuytren’s Contracture.
+[^optechp6-25]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 25, Degenerative Disease of the Hand and Wrist.

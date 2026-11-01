@@ -158,6 +158,9 @@ tags:
 - Jejunal segment ~10–15 cm; supercharged pedicled jejunum: fistula 13%, abdominal complications 21%[^neliganv3-13]
 - Transverse cervical artery runs behind omohyoid and anterior scalene; its vein is variable (may run superficially)[^neliganv3-13]
 - The revascularized jejunum elongates: inset under moderate tension to avoid kinking[^janis46]
+- Bowel prep: clear liquids 24 h plus magnesium citrate the day before; recipient artery and vein must lie close together (short, paired jejunal vessels)[^optechp3-45]
+- Have a backup flap plan; 86.5% discharged on an oral diet[^optechp3-45]
+- Pedicled jejunum: with ≥35 cm of jejunum, a 10 cm segment can be harvested and placed antiperistaltic[^flaps38]
 
 ## Postop
 ##### Flap monitoring
@@ -200,3 +203,5 @@ tags:
 [^grabb43]: Grabb & Smith's Plastic Surgery, 9th ed., Ch. 43 — Reconstruction of the Oral Cavity, Pharynx, and Esophagus. Supercharged jejunum: divided between 1st and 2nd SMA branches beyond Treitz; 2nd and 3rd divided, 4th intact; distal conduit to posterior gastric wall with circular stapler; proximal mesenteric arcade to internal mammary or ECA branches and IJ (vein graft); exteriorized monitoring segment removed before discharge (Fig. 43.9). Self-assessment answer 3: for more length ligate 3rd and 4th, preserve arcades 2nd–3rd and 4th–5th, pedicle on 5th. Free jejunum 20–30 cm from Treitz, 10–12 cm, warm ischemia < 2.5 h; ALT 9.4 cm for a 3 cm tube; colon interposition on the marginal artery. Cites Ascioti 2005 as ref. 33.
 [^neliganv3-13]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 13, Hypopharyngeal, esophageal, and neck reconstruction.
 [^janis46]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 46, Pharyngeal And Esophageal Reconstruction.
+[^optechp3-45]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 3, Ch. 45, Jejunum Flap for Pharyngeal Reconstruction.
+[^flaps38]: *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 38, Jejunum Flap.

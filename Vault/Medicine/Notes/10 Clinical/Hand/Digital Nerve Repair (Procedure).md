@@ -198,6 +198,7 @@ tags:
 - If partial recovery appears in the first 3 months, keep re-evaluating for another 3 before revising[^neliganv6-22]
 - Within 24 h a growth cone forms at the proximal stump; fascicles occupy 25–75% of nerve cross-section[^michigan42]
 - Repair must be tension-free, otherwise graft[^michigan42]
+- Digital nerve fascicles: repair epineurium with microsutures; avoid tension at all costs[^optechp6-30]
 
 ## Postop
 ##### Activity Restrictions
@@ -254,3 +255,4 @@ tags:
 [^wong]: Wong JN, Olson JL, Morhart MJ, Chan KM. Electrical stimulation enhances sensory recovery: a randomized controlled trial. *Ann Neurol.* 2015;77(6):996–1006. Double-blind RCT (n=36) in **complete digital nerve transection** repaired by **epineurial coaptation**: 1 hour of brief postoperative 20 Hz electrical stimulation improved sensory reinnervation across modalities by 5–6 months. (According to PubMed.) [DOI](https://doi.org/10.1002/ana.24397)
 [^neliganv6-22]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 22, Peripheral nerve repair and reconstruction.
 [^michigan42]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 42, Nerve Injuries, Compression Syndromes, and Tendon Transfers.
+[^optechp6-30]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 30, Primary Nerve Repair and Nerve Graft for Traumatic Nerve Injuries.

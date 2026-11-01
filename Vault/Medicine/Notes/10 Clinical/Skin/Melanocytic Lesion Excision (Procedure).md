@@ -228,6 +228,8 @@ On the face, think in **aesthetic subunits** and reach for **tissue expansion ea
 - Superficial spreading is the commonest growth pattern (70%); nodular second; acral lentiginous is >30% of melanoma in dark-skinned patients.[^gs17]
 - BRAF pathway: young, intermittent sun, nevus-prone, superficial spreading, targetable. **NRAS pathway**: older, chronic sun, more aggressive, no targeted therapy.[^gs17]
 - Melanoma risk in a small congenital nevus is very low, ~2% in giant ones (>20 cm projected); excising a giant nevus does not remove the risk entirely[^neliganv1-30]
+- Giant nevi: 5–20% lifetime melanoma risk (Michigan; other sources quote ~2%), often serial excision[^michigan13] [verify: risk estimate]
+- Clinical exam is only 60–80% sensitive for melanoma: biopsy suspicious lesions[^michigan13]
 
 ## Postop
 ##### Wound care
@@ -296,3 +298,4 @@ On the face, think in **aesthetic subunits** and reach for **tissue expansion ea
 [^hanna]: Hanna S, Lo SN, Saw RP. Surgical excision margins in primary cutaneous melanoma: a systematic review and meta-analysis. *Eur J Surg Oncol.* 2021;47(7):1558–1574. Seven RCTs, 4579 patients: no significant survival/recurrence difference between narrow (1–2 cm) and wide (3–5 cm) margins; wide margins increased complex reconstruction; sensitivity analysis suggested increased melanoma-specific death with the narrowest margins. [DOI](https://doi.org/10.1016/j.ejso.2021.02.025)
 [^gurzuker]: Gur E, Zuker RM. Complex facial nevi: a surgical algorithm. *Plast Reconstr Surg.* 2000;106(1):25–35. 66 children with large congenital facial nevi stratified by size/aesthetic-unit involvement into three groups; proposes a reconstructive algorithm by subunit. (According to PubMed.) [DOI](https://doi.org/10.1097/00006534-200007000-00005)
 [^neliganv1-30]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 30, Melanoma.
+[^michigan13]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 13, Malignant Skin and Soft Tissue Lesions.

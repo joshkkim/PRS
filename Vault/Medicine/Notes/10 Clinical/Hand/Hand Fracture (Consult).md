@@ -85,6 +85,7 @@ tags:
 - Fractures >10–14 days old have early callus: closed reduction becomes difficult[^grabb86]
 - Goal: painless motion with the lowest risk of posttraumatic arthritis[^grabb86]
 - Acceptable small-finger metacarpal shaft angulation ~40–45° (Michigan); thumb UCL laxity >45° or >15° vs the other side = complete rupture[^michigan39]
+- Bony mallet: <43% of the joint surface does not sublux, >52% does; the terminal tendon footprint is ~12 mm; most without volar subluxation are nonoperative[^optechp6-05]
 
 ## Procedure
 #### Reduction and Splint
@@ -129,3 +130,4 @@ tags:
 [^neliganv6-7]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 7, Hand fractures and joint injuries.
 [^grabb86]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 86, Management of Hand Fractures and Fracture Dislocations.
 [^michigan39]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 39, Fractures and Dislocations of the Hand and Wrist.
+[^optechp6-05]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 5, Distal Phalanx Fractures.

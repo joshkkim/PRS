@@ -97,6 +97,7 @@ tags:
 - Outcomes: only ~62.5% satisfied or very satisfied in one series; transient NAC numbness 3–19.2%; revision 0–14.1%[^neliganv5-15]
 - Senescent gynecomastia in up to 70% of men >65; Klinefelter raises breast cancer risk → discuss resection[^grabb64]
 - MRI only for suspicious masses; compression garment 24/7 for 3 weeks after surgery (Grabb)[^grabb64]
+- Gynecomastia itself does not raise male breast cancer risk (Klinefelter is the exception); male NAC ~2–4 cm (mean 2.8) over the fourth interspace[^optechp4-10]
 
 ## Related
 - Pathology: [[Macromastia (Pathology)]]
@@ -112,3 +113,4 @@ tags:
 [^janis55]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 55, Gynecomastia. Incidence, Klinefelter risk, male breast cancer, etiology and drug boxes, evaluation, labs, testicular ultrasound, observation period, medical therapy, UTSW grades, liposuction and excision algorithm.
 [^neliganv5-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 15, Management strategies for gynecomastia. Neonatal and pubertal incidence, causes identified, residual subareolar thickness, staged skin excision, satisfaction, NAC numbness and revision rates.
 [^grabb64]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 64, Gynecomastia.
+[^optechp4-10]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 4, Ch. 10, Gynecomastia.

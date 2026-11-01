@@ -92,6 +92,8 @@ tags:
 - Pyogenic flexor tenosynovitis is 2.5–9.4% of surgical hand infections; *S. aureus* 43–64%, streptococci 15–20%[^grabb80]
 - Cultured paronychia: polymicrobial 49%, anaerobes 23%[^grabb80]
 - Avoid limited incisions for deep space infections: pus tracks between spaces; IV drug use, farm, bite, and immunocompromised infections are often polymicrobial[^michigan48]
+- Horseshoe abscess: thumb or small finger FTS spreads through Parona's space to the opposite sheath[^optechp6-04]
+- No improvement after 12–24 h of antibiotics → operate; avoid disturbing volar skin (sheath exposure)[^optechp6-04]
 
 ## Procedure
 #### FTS Irrigation (OR)
@@ -138,3 +140,4 @@ tags:
 [^neliganv6-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 15, Infections of the hand.
 [^grabb80]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 80, Hand Infections.
 [^michigan48]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 48, Hand Infections, Compartment Syndrome, and High-Pressure Injections.
+[^optechp6-04]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 4, Drainage of Septic Flexor Tenosynovitis.

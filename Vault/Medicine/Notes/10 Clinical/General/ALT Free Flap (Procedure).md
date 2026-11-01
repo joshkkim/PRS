@@ -81,6 +81,7 @@ tags:
 - Free flap planning: assess recipient vessel size, orientation, flow, and whether they are end vessels[^grabb7]
 - ALT: 1–3 perforators ~5 cm apart, 1.5 cm lateral to the ASIS–superolateral patella line; "B" perforator at the midpoint[^michigan5]
 - Descending branch of the LCFA is dominant in 57–100%; pedicle 7.5–20.5 cm, ~3.3 mm diameter; can be raised adipofascial[^michigan5]
+- Single-perforator ALT up to ~35 × 15 cm; 80% of perforators lie within 3 cm of the midpoint of the ASIS–patella line[^optechp6-52]
 
 ## Postop
 - Flap monitoring (clinical, Doppler) per protocol; see [[Free Flap Take-Back (Procedure)]] for compromise
@@ -111,3 +112,4 @@ tags:
 [^janis5]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 5, Perforator Flaps.
 [^grabb7]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 7, Principles of Flap Reconstruction: Muscle Flaps, Myocutaneous Flaps, and Fasciocutaneous Flaps.
 [^michigan5]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 5, Perforator Flaps.
+[^optechp6-52]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 6, Ch. 52, Free Anterolateral Thigh Flap.

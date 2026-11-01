@@ -78,6 +78,7 @@ tags:
 - Deep fat over the muscle averages ~5 mm: harvest it for extra volume (extended lat)[^neliganv5-29]
 - Keep the latissimus in the algorithm even in the free-flap era; using thoracodorsal vessels as recipients eliminates it as a later option[^grabb68]
 - Donor seroma up to 50%; skin paddle up to ~13 cm wide closes primarily; the flap usually needs an implant for volume[^michigan37]
+- Mark the lower trapezius where it overlaps the upper medial latissimus; drains out after <30 mL/24 h on 2 consecutive days[^optechp5-05]
 
 ## Postop
 - Drains until low output; limit shoulder abduction early per protocol [verify]
@@ -107,3 +108,4 @@ tags:
 [^neliganv5-29]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 29, Breast reconstruction with the latissimus dorsi flap. Serratus branch, skin paddle width, deep fat layer, preserving the anterior muscle, secondary procedures.
 [^grabb68]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 68, Options in Autologous Breast Reconstruction.
 [^michigan37]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 37, Breast Reconstruction.
+[^optechp5-05]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 5, Ch. 5, Latissimus Dorsi Flap for Chest Wall Defects.

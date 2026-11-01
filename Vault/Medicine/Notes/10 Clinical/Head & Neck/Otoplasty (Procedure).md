@@ -85,6 +85,8 @@ tags:
 - Correct the upper two-thirds first, then reassess the lobule: it can become prominent afterward[^neliganv2-23]
 - Furnas concha-mastoid sutures: avoid pushing tissue into the external auditory canal when tying[^grabb56]
 - Document and discuss preexisting asymmetry before correction[^grabb56]
+- ~85% of ear growth is complete by age 3; normal projection 10–12 / 16–18 / 20–22 mm (upper / middle / lower third)[^michigan22]
+- The commonest cause of a prominent ear is an effaced antihelical fold; plan projection with a mastoid-to-helix grid[^optechp8-37]
 
 ## Postop
 - Bulky dressing; check at 1–2 days for **hematoma**
@@ -115,3 +117,5 @@ tags:
 [^janis33]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 33, Prominent Ear. Ear growth, molding, aesthetic proportions, etiology, evaluation, goals, timing, techniques (Stenström, Mustardé, Furnas, conchal resection), posterior approach, suture technique.
 [^neliganv2-23]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 23, Otoplasty and ear reduction.
 [^grabb56]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 56, Concepts in Treating Common Congenital Ear Pathology.
+[^michigan22]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 22, Congenital Ear and Ear Reconstruction.
+[^optechp8-37]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 8, Ch. 37, Prominent Ear.

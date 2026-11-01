@@ -213,6 +213,7 @@ tags:
 - Thenar crease flap: design on the radial palmar thenar crease; the neurovascular bundles lie immediately beneath it[^neliganv6-6]
 - Thenar flap preserves length when homodigital flaps would require bone shortening[^janis78]
 - STSG tip results were rated good by 56% vs 90% after secondary intention[^janis78]
+- Cross-finger flaps always need second-stage division; FDMA (kite) pedicle 3–6 cm, 0.5–1.0 mm; splint off at 3 weeks[^flaps45]
 
 ## Postop
 ##### Stage 1
@@ -264,6 +265,7 @@ tags:
 [^green49]: *Green's Operative Hand Surgery*, 8th ed., Ch. 49 — Digital Amputations: thenar flap history (Gatewood, Flatt, Smith & Albin "H"-flap), indications, Melone's three principles, authors' preferences.
 [^neliganv6-6]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 6, Nail and fingertip reconstruction.
 [^janis78]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 78, Fingertip Injuries.
+[^flaps45]: *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 45, Pedicled Flaps of the Hand.
 
 #### Further Reading
 - Gatewood M. A plastic repair of finger defects without hospitalization. *JAMA.* 1926;87(18):1479. Original description of the palmar (thenar) flap.

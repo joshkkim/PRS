@@ -67,6 +67,7 @@ tags:
 - Impaired local immunity lets replicating bacteria spread locally and systemically: the rationale for early, complete debridement[^neliganv1-15]
 - Glucose >180 mg/dL raises infection risk; avoid hypoglycemia <70 mg/dL in critically ill patients[^janis2]
 - Each 40 mg/dL rise above 110 mg/dL raises SSI risk ~30%[^janis2]
+- Assess wound size and appearance, surrounding tissue, and skeletal stability at each debridement[^optechp7-23]
 
 ## Procedure
 #### Bedside Finger Test
@@ -116,3 +117,4 @@ tags:
 [^nsti]: As summarized on [[NSTI Debridement (Procedure)]] from Grabb Ch. 80 and Wong 2004 (LRINEC): LRINEC thresholds, finger test, re-look interval.
 [^neliganv1-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 15, Wound healing.
 [^janis2]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 2, General Management Of Complex Wounds.
+[^optechp7-23]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 7, Ch. 23, Debridement of Soft Tissue Infections of the Lower Leg.

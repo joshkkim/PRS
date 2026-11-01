@@ -96,6 +96,7 @@ tags:
 - Wide excision cures ~80% of primary melanomas; margins refer to clinical margins taken before excision, not pathologic ones[^neliganv1-30]
 - MELMART-II (1 vs 2 cm for higher-risk melanoma) is ongoing[^neliganv1-30]
 - Margins for high-risk BCC to clear 95% of tumors range 4–6 mm (Grabb, by contrast with melanoma margins)[^grabb17]
+- Lentigo maligna melanoma is 10–15% of cutaneous melanoma; acral lentiginous is 2–8% in white patients but 35–60% in Black, Hispanic, and Asian patients[^michigan13]
 
 ## Related
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Lymphedema (Pathology)]]
@@ -110,3 +111,4 @@ tags:
 [^janis20]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 20. Melanoma risk factors, subtypes, ABCDs, biopsy, microstaging, imaging, WLE margins, SLNB indications, lymphadenectomy, in-transit disease.
 [^neliganv1-30]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 30, Melanoma.
 [^grabb17]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 17, Benign and Malignant Dermatologic Conditions.
+[^michigan13]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 13, Malignant Skin and Soft Tissue Lesions.

@@ -173,6 +173,7 @@ Targets from Grabb Ch. 113 and Operative Techniques Part 5 Ch. 29; the protein f
 - Consider **fecal diversion** for large sacral/perineal wounds with ongoing soilage.
 - Postop sitting regimens begin at ~10–14 days in some protocols (Foster)[^neliganv4-16] [verify: service protocol]
 - NPWT is typically set at 125 mmHg, continuous or intermittent[^neliganv4-16]
+- Albumin <3.5 g/dL is a risk factor for pressure injury[^michigan50]
 
 ## Postop
 - Strict pressure offloading: low-air-loss mattress; reposition every **2 hours** (unless air-fluidized); no sitting on the wound; head of bed <45° while optimizing, <10° for 1 week after flap closure.[^optech529]
@@ -223,3 +224,4 @@ Targets from Grabb Ch. 113 and Operative Techniques Part 5 Ch. 29; the protein f
 [^grabb113]: Brown DA, Lane W. Pressure Injury Management and Reconstruction. In: *Grabb and Smith's Plastic Surgery*, 9th ed., Ch. 113 — Table 113.2 optimization targets (calories, protein, albumin, prealbumin, HbA1c), sepsis workup, sharp debridement as standard, avoid swabs, osteomyelitis 17–46% histologically, MRI and bone biopsy, frozen section at closure, ≤6 weeks antibiotics, NPWT/NPWTi-d, no primary closure or skin grafts, flap choice.
 [^optech529]: Zomerlei TA, Janis JE. Gluteal Flaps for Sacral Pressure Injuries. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 5 Ch. 29 — workup, quantitative cultures >10⁵, MRI, nonoperative care (turning, Dakin's, enzymatic debridement, protein 1.5–3.0 g/kg/d), prone "Superman" positioning, wetting solution, methylene blue, bursa, limited ostectomy, staged vs. immediate reconstruction, postoperative care and complications.
 [^neliganv4-16]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 16, Pressure sores.
+[^michigan50]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 50, Pressure Sores.

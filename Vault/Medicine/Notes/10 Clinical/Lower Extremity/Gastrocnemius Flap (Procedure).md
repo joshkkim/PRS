@@ -199,6 +199,8 @@ Dimensions from Flaps and Reconstructive Surgery Ch. 50.[^flaps50]
 - Pair with the **[[Soleus Flap (Procedure)|Soleus Muscle Flap]]** for combined proximal + middle-third wounds in one stage.
 - Type I muscle: medial head on the medial sural artery, lateral head on the lateral sural; covers the upper third of the leg and knee[^neliganv4-5]
 - Foot and ankle: fasciocutaneous flaps had fewer wound complications than muscle flaps (7.3% vs 19.1%, 165 cases)[^janis67]
+- Lateral gastrocnemius: identify and protect the common peroneal nerve[^michigan51]
+- BKA raises ambulation energy ~25% vs ~65% for AKA: length preservation matters[^michigan51]
 
 ## Postop
 ##### Activity Restrictions
@@ -249,6 +251,7 @@ Dimensions from Flaps and Reconstructive Surgery Ch. 50.[^flaps50]
 [^grabb110]: Hembd AS, Haddock NT. Lower Extremity, Foot, and Ankle Reconstruction. In: *Grabb and Smith's Plastic Surgery*, 9th ed., Ch. 110 — medial gastrocnemius as workhorse for knee and proximal third, fascial scoring and origin release, gastrocnemius + hemisoleus for larger defects, genicular flaps above the patella, tendinous distal gastrocnemius in the middle third; self-assessment question on the sural/popliteal supply.
 [^neliganv4-5]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 5, Reconstructive surgery: lower extremity coverage.
 [^janis67]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 67, Lower Extremity Reconstruction.
+[^michigan51]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 51, Lower Extremity Reconstruction.
 
 #### Further Reading
 - McCraw JB, Fishman JH, Sharzer LA. The versatile gastrocnemius myocutaneous flap. *Plast Reconstr Surg.* 1978;62(1):15–23. Medial/lateral gastrocnemius as reliable direct (non-delayed) flaps for the lower extremity; medial head has greater reach. (Via PubMed.) [DOI](https://doi.org/10.1097/00006534-197807000-00002)

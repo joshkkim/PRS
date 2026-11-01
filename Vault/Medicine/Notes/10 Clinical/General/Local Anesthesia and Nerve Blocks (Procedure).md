@@ -344,6 +344,8 @@ The five-nerve ear anatomy and the block sites for each are from Grabb & Smith C
 - Liposomal bupivacaine: do not co-administer with other local anesthetics (accelerates release)[^janis12]
 - Anaphylaxis to local: add corticosteroids (methylprednisolone 125 mg IV or prednisone 60 mg PO) to epinephrine and antihistamines[^michigan10]
 - Myelinated nerves need block at only a few nodes of Ranvier: lower concentrations work[^michigan10]
+- Tumescent lidocaine maximum 55 mg/kg (35 mg/kg with CYP3A4-inhibiting drugs); warm infiltrate to 37–40°C[^optechp3-01]
+- WALANT removes the need for systemic or regional anesthesia and can be done safely in an unmonitored procedure room[^greens1]
 
 ## Postop
 - Routine block, no event → discharge from the clinic or ED once the procedure is done and distal perfusion and sensation are re-documented.
@@ -427,3 +429,5 @@ Confirm the current ASRA checklist card and your institution's kit location at t
 [^neliganv2-6]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 6, Local anesthesia.
 [^janis12]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 12, Anesthesia.
 [^michigan10]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 10, Local Anesthetics.
+[^optechp3-01]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 3, Ch. 1, Local Anesthesia of the Face.
+[^greens1]: *Green's Operative Hand Surgery*, 8th ed. Ch. 1, Anesthesia.
