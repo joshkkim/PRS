@@ -30,6 +30,7 @@ source:
 attendings: []
 tags:
 - head-neck/recon
+long: "[[Local Facial Flaps (Procedure, Long Form)]]"
 ---
 ## Indications
 - Skin cancer (Mohs) and traumatic defects of the face too large for primary closure, where like skin gives the best color and texture match
@@ -128,6 +129,7 @@ tags:
 | Hematoma | Swelling, pain | Evacuate |
 
 ## Related
+- Long form: [[Local Facial Flaps (Procedure, Long Form)]]
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Melanoma (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Eyelid Reconstruction (Procedure)]] · [[Lip Reconstruction (Procedure)]] · [[Paramedian Forehead Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Z-Plasty (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]]
