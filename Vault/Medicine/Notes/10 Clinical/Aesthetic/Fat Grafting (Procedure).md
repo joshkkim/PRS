@@ -135,7 +135,7 @@ tags:
 
 ##### Not Facial Grafting
 
-The variable that governs everything is **recipient-bed compliance and thickness**, and in breast reconstruction it differs wildly across the four beds you will actually meet:
+- Governing variable: **recipient-bed compliance and thickness**
 
 | Recipient bed | Behaviour | Consequence for planning |
 |---|---|---|
@@ -146,9 +146,7 @@ The variable that governs everything is **recipient-bed compliance and thickness
 
 ##### Volume Ceiling
 
-- A spherical fat graft is conventionally described as having **three zones** determined by distance from the nearest microvasculature: an outer **surviving zone** with sufficient oxygen delivery, an inner zone of **central necrosis**, and between them a **zone of regeneration** where adipocytes are lost to hypoxia and replaced either by adipose-derived stem cell differentiation **or by fibrosis**.
-- Maximizing take therefore means minimizing the fraction of every graft parcel that lies in a necrotic zone; the mechanistic argument for small parcels rather than a stylistic preference.
-- That three-zone framing is Grabb & Smith's summary of Khouri's modelling work;[^gs71] Khouri's own paper builds three models and yields the two numbers below.[^khouri]
+- Three zones by distance from vessels: **surviving** (outer), **regeneration** (ADSC replacement or fibrosis), **central necrosis** → small parcels maximize take[^gs71][^khouri]
 
 | Parameter | Number | Why |
 |---|---|---|
@@ -159,11 +157,10 @@ The variable that governs everything is **recipient-bed compliance and thickness
 | Volume per pass | ~0.1 mL/pass | Large aliquots are avoidable **even with larger cannulas** if per-pass volume is kept low[^gs71] |
 | Positive pressure on the graft | Not shown to affect viability | One of the few variables that does *not* matter[^gs71] |
 
-- Khouri's third model: the **External Volume Expansion Effect Model**; predicts that **preoperative external expansion** of the recipient site increases its oxygen-diffusion capacity and therefore allows a **larger volume to be grafted successfully**.
-- These are mathematical models built on the literature, not clinical outcome data, and the paper presents them as a framework for testing fat grafting theories rather than as proof of them.[^khouri]
+- Khouri's external volume expansion model: preoperative expansion raises diffusion capacity → larger volumes; mathematical models, not outcome data[^khouri]
 
-> [!warning] Overgrafting a thinned mastectomy flap is counterproductive, not merely wasteful
-> Grafting **beyond the size of the defect** reduces the area available for engraftment rather than adding volume. An overly thinned postmastectomy flap will accept only a small amount of fat, full stop: and the way to get more in is to **come back after the bed has thickened**, not to push more in today.
+> [!warning] Overgrafting a thin mastectomy flap
+> Grafting beyond the defect reduces engraftment area; come back after the bed thickens
 
 ## Setup
 #### Preop
@@ -250,26 +247,18 @@ The variable that governs everything is **recipient-bed compliance and thickness
 	- Scar-release-then-layer rule and the scar-glide explanation of grafting-related pain relief per Grabb & Smith Ch. 71.[^gs71]
 
 ## Pitfalls
-- Atraumatic harvest + small-parcel placement (Coleman). → poor take, **resorption/undercorrection**, fat necrosis and oil cysts.[^coleman2006]
-- Inject into vascular tissue, never as a single bolus; crosshatch. → **central fat necrosis / oil cyst / calcification** (firm lumps that can mimic a mass on imaging).
-- Avoid intravascular/deep injection (especially gluteal). → **fat embolism → fatal pulmonary embolism**; the most feared complication of gluteal augmentation.
-- (Breast) don't overgraft a single session. → palpable **fat necrosis** and imaging changes that complicate cancer surveillance; stage instead.
-- Release, then layer around, a contracted scar. → grafting into the scar itself gives an underwhelming result at best and **fat necrosis layered on scar fibrosis** at worst.[^gs71]
-- Preserve the lower abdomen when a DIEP may be needed. → the **autologous bailout** is gone if the prosthetic reconstruction fails.[^gs71]
+- Traumatic harvest or large parcels → resorption, fat necrosis, oil cysts[^coleman2006]
+- Bolus injection → central necrosis, calcification (mimics a mass); inject on withdrawal, crosshatch
+- **Deep or intravascular gluteal injection** → fatal fat embolism; stay subcutaneous
+- Overgrafting one breast session → fat necrosis and imaging changes; stage instead
+- Grafting into a contracted scar → poor result; **release, then layer around it**[^gs71]
+- Burning the lower abdomen when a DIEP may be needed later (lost autologous bailout)[^gs71]
 
-- Weight stability may matter more than weight gain for donor options; **abdomen, flanks, medial thighs, back** are suitable donors.
-- Expect ~50–70% retention; overcorrect modestly and plan repeat sessions.
-- Gluteal augmentation: stay subcutaneous: the key to preventing fatal fat embolism.
-- Breast fat grafting is oncologically safe in the current evidence; locoregional recurrence is not increased versus matched controls (HR 1.11, 95% CI 0.47–2.64), though a higher-risk signal appeared in the small intraepithelial-neoplasia subgroup, so coordinate surveillance.[^petit]
-- Radiated beds improve with grafting (Rigotti): useful before/after implant work in irradiated fields.[^rigotti]
-- Warn every breast patient that **benign fat necrosis/calcification** may appear on surveillance imaging.
-
-- 1987 ASPS ban → reversed by Coleman & Saboeiro 2007.[^coleman2007]
-- Rigotti = fat/ADSCs **reverse radiation damage**.[^rigotti]
-
-##### Breast reconstruction axis
-- Oncologic safety: Sorotos matched 919 breasts: local recurrence 3.0% with fat transfer vs 9.6% controls, HR 0.337 (0.173–0.658, p = 0.00007). The correct reading is "does not increase recurrence," not "protects": this is a matched case-control and selection runs in that direction.[^sorotos]
-- Imaging burden: grafted patients have more palpable masses (38.0% vs 18.3%) and more imaging (47.3% vs 29.0%) but not more biopsies (11.8% vs 7.5%, NS); imaging is overwhelmingly BI-RADS 1–2, commonest finding fat necrosis; no effect on 5-year OS or LRRFS.[^cason]
+#### High-Yield
+- Retention ~50–70%; overcorrect modestly; plan repeat sessions
+- Donors: abdomen, flanks, medial thighs, back; weight stability matters
+- 1987 ASPS ban reversed by Coleman and Saboeiro 2007[^coleman2007]; Rigotti: fat and ADSCs reverse radiation damage[^rigotti]
+- Warn breast patients that benign fat necrosis and calcification may show on imaging
 
 ## Postop
 - Protect the graft from pressure/shear early (no direct pressure on grafted breast/buttock); **donor-site compression garment**; monitor for infection and contour.
@@ -292,16 +281,12 @@ The variable that governs everything is **recipient-bed compliance and thickness
 #### Outcomes
 - Radiation (Rigotti, n=20): systematic clinical improvement/remission of LENT-SOMA grade 3–4 radiation damage after lipoaspirate transplant.[^rigotti]
 
-##### Oncologic safety and imaging
-
-- Petit 2011: matched cohort, HR 1.11 (above).[^petit]
-
-- Sorotos 2022 case-matched 919 breasts from 1025 reconstructions; 425 receiving at least one autologous fat transfer session vs 494 controls. Overall local recurrence 6.8%; 3.0% in the fat-transfer group vs 9.6% in controls, hazard ratio 0.337 (95% CI 0.173–0.658, p = 0.00007). On multivariate analysis, invasive ductal subtype and nodal metastases raised recurrence risk and positive hormone-receptor status lowered it.[^sorotos]
-
-> [!warning] Read the direction of that hazard ratio carefully
-> A HR below 1 is **not** evidence that fat grafting protects against recurrence. This is a matched case-control study, not a trial, and patients who are offered and complete multiple revision grafting sessions are systematically the patients whose disease is behaving well and whose reconstruction is stable. The defensible claim from this literature; Petit, Sorotos, Cohen, and the ASPS task force together; is **"fat grafting does not increase locoregional recurrence."** Anything stronger is over-reading the design.
-
-- The surveillance burden is real even though the oncologic risk is not. In a propensity-matched cohort of 93 pairs, fat-grafted patients had significantly more palpable masses (38.0% vs 18.3%, p = 0.003) and more post-reconstruction imaging (47.3% vs 29.0%, p = 0.01): but no significant difference in biopsies (11.8% vs 7.5%, p = 0.32), because imaging successfully identified the changes as fat-related. Imaging was predominantly BI-RADS 1 (27.9%) or BI-RADS 2 (48.8%), with fat necrosis the commonest finding (45.5%), and there was no effect on 5-year overall or locoregional recurrence-free survival.[^cason] Grabb & Smith additionally relays that roughly 50% of fat-grafted patients develop mammographic changes whether or not a lump is palpable, and that in an earlier meta-analysis over 80% of patients with radiographic abnormalities required additional interim mammography and almost 20% required biopsy.[^gs71][^agha]
+##### Oncologic Safety and Imaging
+- **Does not increase locoregional recurrence** (not "protects"):
+	- Petit 2011, matched cohort: HR 1.11 (0.47–2.64); possible signal in the small intraepithelial-neoplasia subgroup[^petit]
+	- Sorotos 2022, 919 breasts: LR 3.0% vs 9.6%, HR 0.337 (p = 0.00007); case-matched, so selection favors grafted patients[^sorotos]
+- **Surveillance burden** (93 matched pairs): palpable masses 38.0% vs 18.3%, imaging 47.3% vs 29.0%, biopsies 11.8% vs 7.5% (NS); mostly BI-RADS 1–2; fat necrosis commonest; no effect on 5-year OS or LRRFS[^cason]
+- ~50% develop mammographic changes; in an earlier meta-analysis >80% with abnormalities needed interim mammography and ~20% biopsy[^gs71][^agha]
 
 ## Complications
 - Resorption / undercorrection (plan repeat grafting), **fat necrosis, oil cysts, calcification**, contour irregularity, infection, donor-site irregularity/asymmetry.

@@ -234,7 +234,6 @@ Clinically node-positive at presentation ──► core/FNA confirmation ──�
 - Adjunct: **nitroglycerin ointment 45 mg** applied to the mastectomy skin at the time of dressing (see Pearls).[^gdalevitch]
 
 #### OR
-*(How the room and patient are prepared before the operation.)*
 - Positioning / table orientation: supine, ipsilateral (or bilateral) arm abducted ≤90° on a padded arm board; hyperabduction stretches the brachial plexus. Some surgeons tuck the arm and prep it into the field free so it can be adducted for medial dissection and abducted for the axilla. Table turned to give the reconstructive team access to both sides; the patient must be positioned so the table can be flexed to sit her upright for symmetry assessment. Arms secured, all pressure points padded.
 - Airway / intubation: oral endotracheal intubation, tube secured and run **off the head of the bed**, away from the chest.
 - Rolls / bumps / padding: small roll under the ipsilateral scapula for unilateral cases to bring the chest wall forward; heels and elbows padded; SCDs on both legs.
@@ -330,38 +329,28 @@ Clinically node-positive at presentation ──► core/FNA confirmation ──�
 	- ⚠ Closing under tension over a marginal flap; edge necrosis and delayed adjuvant therapy.
 
 ## Pitfalls
-*(Each with the downside of failure.)*
+- **Flap plane:** too thick leaves gland (recurrence; false prophylaxis in carriers); too thin → **MSFN** (dusky on table or eschar at 5–14 days) → exposure, device loss, delayed adjuvant therapy
+	- Judge by the **ratio** of postop to preop subcutaneous thickness: **<70%** predicts ischemia[^grabb66]
+- **NSM:** keep the subcutaneous layer over the NAC (nipple necrosis); send a **separate retroareolar margin** (otherwise residual DCIS in the spared nipple)
+- **IM perforators:** control before dividing, or they retract → hematoma that is hard to find
+- **IMF:** preserve it, or the reconstruction bottoms out or lateralizes → [[Implant-Based Breast Reconstruction (Procedure)]]
+- **Axilla:** long thoracic (winging), thoracodorsal (lat atrophy and loss of the lat flap as a lifeboat), intercostobrachial (medial arm numbness, chronic pain); stay below the axillary vein
+- **Device under a marginal flap** → full-thickness necrosis and device loss; assess honestly first
+- **Epinephrine tumescence** confounds edge bleeding and ICG[^grabb66]
 
-- Finding and holding the correct flap plane. → too thick: residual breast tissue is left on the flap; an oncologically incomplete operation, with recurrence in retained gland and a false sense of prophylaxis in a mutation carrier. Too thin; **MSFN**, which presents as a dusky, mottled flap on table or a demarcating eschar at 5–14 days, and which over a prosthesis means exposure, infection, device loss, and **delay of adjuvant chemotherapy or radiation**.
-- Preserving the subcutaneous layer over the NAC in NSM. → nipple necrosis: partial (epidermolysis, depigmentation) or full-thickness (black eschar, eventual loss of the structure the entire operation was designed to keep).
-- Sending a separate retroareolar margin in NSM. → a positive margin discovered later with no labelled specimen, or worse, undetected residual ductal carcinoma **in the nipple that was spared**.
-- Controlling internal mammary perforators before dividing them. → the perforator retracts into the intercostal space; the patient develops a **postoperative hematoma**; acute painful swelling, ecchymosis, brisk bloody drain output: requiring return to the OR, and the source is difficult to find once retracted.
-- Preserving the IMF. → the reconstructed footprint drops and lateralizes; the implant bottoms out or migrates into the abdomen; correction requires capsulorrhaphy or IMF reconstruction. See [[Implant-Based Breast Reconstruction (Procedure)|Breast Implant (Prosthetic Reconstruction)]].
-- Identifying the long thoracic and thoracodorsal nerves during axillary clearance. → long thoracic injury → **winged scapula** with shoulder pain and weakness on forward elevation; thoracodorsal injury → latissimus atrophy **and forfeiture of the latissimus flap as a reconstructive lifeboat**.
-- Preserving the intercostobrachial nerve when oncologically possible. → permanent **numbness and dysesthesia of the medial upper arm**, and a substrate for chronic post-mastectomy pain syndrome.
-- Staying below the axillary vein. → venous injury with troublesome bleeding, or dissection into the axillary sheath with brachial plexus injury.
-- Honest intraoperative assessment of flap quality before placing a device. → a direct-to-implant reconstruction placed under a marginal flap; the pressure of the device on a compromised flap converts a survivable ischemia into full-thickness necrosis and device loss.
-- Not using epinephrine tumescence if you intend to judge perfusion. → both skin-edge bleeding and ICG angiography read falsely poor (or falsely reassuring after washout), and the reconstructive decision is made on bad data.[^grabb66]
-
-- A thick flap is not necessarily a good flap. The relevant metric is the **ratio** of postoperative to preoperative subcutaneous thickness; **<70% is associated with ischemic complications**.[^grabb66]
-- Topical nitroglycerin ointment (45 mg) reduces MSFN. In an RCT stopped early at interim analysis, necrosis fell from 33.8% (placebo) to 15.3% (nitroglycerin), an absolute difference of 18.5%, p = 0.006, with no increase in other complications.[^gdalevitch] The distractor answers on this stem; papaverine, ICG, lidocaine with epinephrine: do not reduce necrosis; ICG measures perfusion, it does not change it.
-- ICG numbers worth memorizing: ≤25% → 90% non-viable; ≥45% → 98% survive; 33% cutoff → 88% PPV.[^moyer]
-- The "medial" pectoral nerve is anatomically lateral (and supplies the **lower/middle** pectoralis major); the "lateral" pectoral nerve is anatomically medial (and supplies the **upper** muscle). They are named for their cord of origin.[^aspsanat]
-- The nerve at greatest risk when elevating serratus anterior for submuscular implant coverage is the long thoracic nerve; not the thoracodorsal. The long thoracic sits **at least ~3 cm medial** to the thoracodorsal.[^aspsanat]
-- The lateral cutaneous branch of T4 is the critical NAC nerve and it enters the NAC **from the deep surface**; which is why every mastectomy, NSM included, denervates the nipple.[^aspsanat]
-- Axillary tail of Spence lies deep to the deep fascia, entering via the **foramen of Langer**.[^aspsanat]
-- Margins: "**no ink on tumor**" for invasive disease with BCT;[^moran] **2 mm** for DCIS with whole-breast RT.[^morrow-dcis] Wider is not better in either case.
-- The one classic staging drill: 3 cm primary + a mobile 1.5 cm axillary node = **T2 N1 = stage IIB**.[^aspsbc]
-- Hold tamoxifen 2 weeks before elective surgery; thromboembolic risk.[^aspsbc]
-- Most breast tissue expanders have a ferromagnetic port and are labelled MRI-unsafe; reported complications include malposition, port dislodgement, polarity reversal, burning, and thermal injury. CT, PET, ultrasound, and fluoroscopy are all safe. If MRI is truly needed (e.g. suspected brain metastases), **1.5 T, saline fill, and prone positioning** are risk-minimizing strategies; explanting is usually not necessary.
-- Breast cancer reaches the brain via Batson's vertebral venous plexus through the intercostal veins.
-- WHCRA (1998) covers reconstruction after mastectomy and contralateral symmetry procedures; but not after lumpectomy.[^grabb65]
-- Reverse lymphatic mapping and immediate lymphatic reconstruction are the two prophylactic manoeuvres to name when asked how to prevent lymphedema at the time of axillary clearance.[^grabb65]
-- Ideal candidate profiles: two-stage prosthetic reconstruction: thin, low BMI, non-ptotic or mildly ptotic, prophylactic and/or bilateral, active lifestyle. Autologous: moderate body mass, large ptotic breast, prior irradiation.[^aspsbc] For prepectoral placement, the one consistent selection criterion across algorithms is **BMI <30**.
-
-- TNM: T1 ≤2 cm (T1a >0.1–0.5, T1b >0.5–1, T1c >1–2); T2 >2–5 cm; T3 >5 cm; T4 chest wall (T4a) / skin (T4b) / both (T4c) / inflammatory (T4d). N1 = 1–3 nodes; N2 = 4–9 or internal mammary; N3 = ≥10 or infraclavicular/supraclavicular.
-- Classic stems: 3 cm primary + mobile 1.5 cm node = **T2 N1 = IIB**. 2.5 cm IDC + 3 positive nodes + no mets = **T2 N1 M0**.
-- Lactiferous ducts derive from epithelial cells; the milk line runs axilla to groin; polythelia is the most common congenital breast anomaly (~2%).
+#### High-Yield
+- "Medial" pectoral nerve is anatomically **lateral** (lower and middle pec); "lateral" is anatomically medial (upper pec); named for their cords[^aspsanat]
+- Long thoracic sits **≥~3 cm medial** to the thoracodorsal; most at risk raising serratus[^aspsanat]
+- **T4 lateral cutaneous** enters the NAC from the deep surface → every mastectomy denervates the nipple[^aspsanat]
+- Axillary tail of Spence passes the deep fascia through the **foramen of Langer**[^aspsanat]
+- Margins: **no ink on tumor** (invasive, BCT)[^moran]; **2 mm** for DCIS with whole-breast RT[^morrow-dcis]
+- 3 cm primary + mobile 1.5 cm node = **T2 N1 = IIB**[^aspsbc]
+- TNM: T1 ≤2 cm, T2 >2–5, T3 >5, T4 chest wall or skin or inflammatory; N1 1–3 nodes, N2 4–9 or IM, N3 ≥10 or infra/supraclavicular
+- Hold **tamoxifen 2 weeks** before elective surgery (VTE)[^aspsbc]
+- Expanders with metal ports are MRI-unsafe; CT, PET, US, fluoroscopy are safe; if MRI is essential: 1.5 T, saline fill, prone; explant rarely needed
+- WHCRA (1998) covers reconstruction and symmetry after mastectomy, not lumpectomy[^grabb65]
+- Lymphedema prevention at ALND: reverse lymphatic mapping, immediate lymphatic reconstruction[^grabb65]
+- Candidates: two-stage implant = thin, non- or mildly ptotic, prophylactic or bilateral; autologous = moderate BMI, large ptotic breast, prior radiation[^aspsbc]; prepectoral = **BMI <30**
 
 ## Postop
 ##### Physical Examination
@@ -396,8 +385,7 @@ Clinically node-positive at presentation ──► core/FNA confirmation ──�
 - First visit **10–14 days** postoperatively, timed so the **final pathology report is available**; this is the visit where a positive retroareolar margin or occult invasion changes the plan.
 - Post-mastectomy chest-wall surveillance is **clinical**; **mammography has no role in the mastectomized breast**. A new mass or nodule is biopsied.
 
-> [!note] Sourcing
-> The service patient-education phrase `MASTECTOMYPOSTOP` ("Mastectomy: What to Expect") covers the preoperative holding-area sequence, the inpatient overnight stay, drain and dressing teaching, the **10-day-to-2-week follow-up timed to pathology**, the **10 lb / 4–6 week** restriction, and counselling on the expected months-long course of tingling, burning, numbness, itching, pressure, and tenderness in the chest, arm, and axilla.
+*Service phrases:* `MASTECTOMYPOSTOP` (patient handout: overnight stay, drain teaching, follow-up at 10–14 days, 10 lb for 4–6 weeks, months of chest and arm paresthesias)
 
 #### Outcomes
 | Trial / series | Question | Result |

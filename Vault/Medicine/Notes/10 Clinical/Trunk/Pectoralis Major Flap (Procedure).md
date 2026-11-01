@@ -291,7 +291,6 @@ tags:
 	- ⚠ A drain lying on the pedicle.
 
 ## Pitfalls
-*(Make-or-break maneuver → the downside of failure.)*
 - Protect the thoracoacromial pedicle on the deep surface; the single point of failure. → **total flap loss** in an already infected mediastinum, with no good second local option.
 - Debride completely before you close. → residual osteomyelitic bone or a retained wire → **recurrent mediastinitis**, drainage weeks later, and a return to the OR; recurrence occurred in **13.2%** even in the benchmark series.[^pairolero]
 - Confirm whether the IMA was harvested before planning a turnover flap or an ipsilateral rectus flap. → raising a flap on a divided pedicle → **immediate flap necrosis**.

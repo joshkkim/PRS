@@ -341,30 +341,22 @@ tags:
 	- ⚠ Augmentation for a moderate or large gap; low-quality evidence and likely failure.
 
 ## Pitfalls
-- Match the operation to the closure pattern. → a posterior pharyngeal flap for a coronal pattern leaves two lateral ports with no lateral wall motion to close them; unchanged hypernasality and a second speech operation. A sphincter pharyngoplasty for an isolated central gap with good lateral walls overtreats the walls and undertreats the middle.
-- Exclude medialized carotids in the syndromic patient. → **catastrophic intraoperative haemorrhage.** Pulsations are visible only on nasendoscopy; **endoral inspection is blind to them**.[^ross]
-- Take the buccal-flap release full thickness through the nasal mucosa. → a partial release **redrapes but does not lengthen**; the velum does not translate and **VPI persists** despite two healthy flaps.
-- Size the lateral ports on a pharyngeal flap deliberately. → **too narrow → OSA, snoring, hyponasality, mouth breathing**, sometimes flap takedown; **too wide → persistent nasal escape**; Hogan's "lateral port control."
-- Choose the buccal flap that lies passively as the nasal layer (twist test). → a kinked pedicle: **distal flap-tip necrosis** and a **fistula at the hard–soft palate junction**.
-- Protect Stensen's duct and the buccal fat pad. → duct injury → **sialocele, obstructive parotitis**; fat herniation → obscured pedicle and flap compromise.
-- Stretch the pharyngeal flap laterally at inset. → a **coiled flap**: obstruction without closure.
-- Close buccal donor sites loosely. → the flap base is strangled; **trismus** and cheek tightness.
+- **Match the operation to the closure pattern:** a pharyngeal flap for a coronal pattern leaves two lateral ports with no wall motion → persistent hypernasality; a sphincter for a central gap with good lateral walls overtreats
+- **Medialized carotids** (syndromic): catastrophic bleeding; visible only on nasendoscopy, not endoral inspection[^ross]
+- **Pharyngeal flap ports:** too narrow → OSA, snoring, hyponasality; too wide → nasal escape (Hogan "lateral port control"); stretch the flap laterally at inset or it coils
+- Buccal flaps: full-thickness release, twist test, Stensen's duct and fat pad, loose donor closure (see the ⚠ items in [[#Buccal Flaps: Stage 1]])
+- Probe for a **fistula** first: it can masquerade as VPI
 
-- VPD ≠ VPI. VPD is the umbrella; insufficiency = structural, incompetence = neurologic, mislearning = learned. Only the first is reliably a surgical problem.
-- The LVP is the muscle that closes the port; the **TVP is the trigeminal one** (V3) and the reason cleft children get middle-ear disease. If asked "which muscle matters most for closure," the answer is the **levator**.
-- Palatal lengthening (Furlow / IVV / buccal flaps) carries essentially no OSA risk; pharyngeal procedures always do. In a >1000-operation longitudinal analysis, overall OSA after VPI surgery was **7.3%**, developing at a mean of **10.2 months**.[^rochlin]
-- Pharyngeal flap and sphincter pharyngoplasty are equivalent at 1 year. The randomized data (Abyholm; Ysunza) show a possible early advantage for the flap at 3 months that disappears by 12 months.[^abyholm][^ysunza]
-- Gap size predicts Furlow success: resolution in **73% small / 51% moderate / 19% large** preoperative gaps; the reason a large gap pushes you toward buccal flaps or a pharyngeal procedure.[^perkins]
-- Buccal flaps are the answer to the "lowest OSA risk" exam stem because they lengthen the velum without creating a velum-to-pharynx bridge.
-- Passavant's ridge is not a reliable closure surface; it is present in only a minority (10/30 in Skolnick's normal-speech cohort) and its significance is still argued.[^skolnick]
-- In 22q11.2, look before you leap: submucous cleft is often missed, **platybasia** deepens the pharynx (bigger gap), tone is poor, and up to **20%** of those with visible pulsations should not have pharyngeal surgery at all.[^ross]
-- VPI after adenoidectomy usually resolves in 6–12 months in the otherwise-normal child; do not rush to operate.
-- A fistula can masquerade as VPI. Probe for it; close it before judging the port.
-- The buccal flap donor closure is loose, not tight: and the flap that twists most easily becomes the **nasal** layer.
-
-- Only modality that shows the intrinsic velar muscles moving in real time = dynamic (3D) MRI. Nasometry gives pressure/flow ratios; videofluoroscopy outlines the velum but not the muscle; perceptual evaluation is subjective.
-- Nasalance = nasal sound energy ÷ (oral + nasal sound energy); values approaching 100% = hypernasality.
-- 22q11.2 (velocardiofacial/Shprintzen): conotruncal cardiac defect, thymic hypoplasia/immunodeficiency, hypocalcemia from hypoparathyroidism, submucous cleft, learning/psychiatric disease, platybasia, medially displaced carotids: MRA before pharyngeal surgery. Kabuki syndrome also has carotid medialization.
+#### High-Yield
+- **VPD** is the umbrella: insufficiency (structural), incompetence (neurologic), mislearning (learned); only insufficiency is reliably surgical
+- **Levator** closes the port; tensor (V3) explains middle-ear disease
+- OSA: palatal lengthening (Furlow, IVV, buccal flaps) carries essentially none; pharyngeal procedures always do; overall **7.3%** at a mean of **10.2 months** (>1000 operations)[^rochlin] → buccal flaps answer "lowest OSA risk"
+- Pharyngeal flap = sphincter at 1 year (early flap advantage at 3 months disappears)[^abyholm][^ysunza]
+- Furlow success by gap: **73% small / 51% moderate / 19% large**[^perkins]
+- Passavant ridge: present in a minority (10/30); not a reliable closure surface[^skolnick]
+- **22q11.2:** missed submucous cleft, **platybasia** (deeper pharynx), hypotonia, conotruncal heart disease, thymic hypoplasia, hypocalcemia, psychiatric disease, medial carotids → **MRA** before pharyngeal surgery; up to **20%** with visible pulsations should not have it[^ross]; Kabuki also has medial carotids
+- Post-adenoidectomy VPI usually resolves in 6–12 months
+- Only **dynamic MRI** shows the intrinsic velar muscles moving; nasalance = nasal ÷ (oral + nasal) energy
 
 ## Postop
 ##### Pharyngeal Flap Protocol

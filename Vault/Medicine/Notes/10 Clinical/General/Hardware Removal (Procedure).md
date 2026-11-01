@@ -114,7 +114,7 @@ tags:
 - Closure: layered absorbable suture per site; drain if dead space or infection.
 
 #### OR
-*(How the room and patient are prepared before the operation. Varies by site; the cranial setup below is the most involved.)*
+*Varies by site; the cranial setup is the most involved.*
 - Positioning / table orientation: supine for most facial/extremity ROH. Cranial vault/frontal hardware: supine with head on a horseshoe and the bed turned 180° away from anesthesia; posterior vault: prone on a horseshoe, neck neutral, all pressure points padded, eyes confirmed free of direct pressure. Extremity: hand table ± tourniquet.
 - Airway / intubation: oral ETT for most; **nasal or submental** if intraoral mandibular access; secure the tube well away from a cranial or facial field. For midface/Le Fort–level work the tube may be secured with a **circum-mandibular suture ligature**.
 - Rolls / bumps / padding: shoulder roll for facial access; standard padding; tourniquet for hand/forearm.
