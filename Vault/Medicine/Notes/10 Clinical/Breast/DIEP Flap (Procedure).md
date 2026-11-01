@@ -26,6 +26,7 @@ attendings:
 - McIntyre
 tags:
 - breast/recon
+long: "[[DIEP Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Autologous breast reconstruction (immediate or delayed) in a patient with **adequate lower-abdominal tissue** who prefers own-tissue reconstruction or is a poor implant candidate (e.g., **prior/planned radiation**).
@@ -286,6 +287,7 @@ tags:
 *Source for Dr. McIntyre's body-contouring habits:*[^mcintyre_spy]
 
 ## Related
+- Long form: [[DIEP Flap (Procedure, Long Form)]]
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Latissimus Dorsi Flap (Procedure)]] · [[Mastectomy (Procedure)]] · [[Nipple-Areolar Reconstruction (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Breast Hematoma (Consult)]] · [[Flap Compromise (Consult)]]
 - References: [[Preoperative Optimization (Reference)]]
