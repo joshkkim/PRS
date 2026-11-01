@@ -112,6 +112,9 @@ tags:
 - Bell palsy is the most common acquired facial paralysis in adults; it affects women and men equally[^neliganv3-15]
 - Reinnervation results take **18–24 months** depending on age and regeneration distance[^neliganv3-15]
 - Gold weight plus lower-lid sling in one sitting improves eye symptoms in ~95%[^neliganv3-15]
+- "Bell palsy" is overused: make it a diagnosis of exclusion[^grabb41]
+- Temporal bone: longitudinal fractures are 70–90% of fractures but less often cause facial paralysis than transverse ones[^grabb41] [verify]
+- After ~4 years of flaccid paralysis the mimetic muscles are atrophied: nerve transfers no longer work[^grabb41]
 
 ## Related
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Brow Lift (Procedure)]] · [[Eyelid Reconstruction (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Gracilis Flap (Procedure)]] · [[Neurotoxin Injection (Procedure)]]
@@ -127,3 +130,4 @@ tags:
 
 [^janis47]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 47, Facial Reanimation. Anatomy, Bell's palsy, Ramsay Hunt, exam, eye management, reconstruction by duration, nerve grafts, cross-face, babysitter, hypoglossal transfer, FFMT, static slings, synkinesis.
 [^neliganv3-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 15, Facial paralysis.
+[^grabb41]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 41, Facial Paralysis.

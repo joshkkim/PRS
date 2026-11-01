@@ -69,6 +69,8 @@ tags:
 - OR booking: WALANT vs GA, date
 - Green's: two-strand repairs may be too weak for early active motion; plan a multistrand core if the patient will start active protocols[^greens6]
 - Multistrand core repair (6-strand) for early motion; two-strand repairs rupture in up to 17%[^neliganv6-9]
+- ~75% of people lack independent small-finger FDS function: test it, don't assume a laceration[^grabb89]
+- Repair partial lacerations >60% of width (prevents entrapment, late rupture, triggering); leave smaller ones[^michigan40]
 
 ## Procedure
 #### Bedside Care
@@ -115,3 +117,5 @@ tags:
 [^janis80]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 80, Flexor Tendon Injuries. History, exam (FDS and FDP tests, variants), zones, timing of repair, contraindications to primary repair, core and epitendinous suture, partial lacerations, quadriga.
 [^greens6]: *Green's Operative Hand Surgery*, 8th ed. Ch. 6, Flexor Tendon Injury. Repair-site gap and strength, multistrand repair for early active motion, Leddy type I timing.
 [^neliganv6-9]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 9, Flexor tendon injuries and reconstruction.
+[^grabb89]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 89, Flexor Tendon Repair and Reconstruction.
+[^michigan40]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 40, Tendon Injuries and Tendonitis.

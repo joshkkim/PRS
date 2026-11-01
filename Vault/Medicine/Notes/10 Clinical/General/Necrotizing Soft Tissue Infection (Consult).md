@@ -65,6 +65,8 @@ tags:
 - Antibiotics started (time), resuscitation status
 - Anesthesia and OR notified; consent includes amputation and repeat debridements
 - Impaired local immunity lets replicating bacteria spread locally and systemically: the rationale for early, complete debridement[^neliganv1-15]
+- Glucose >180 mg/dL raises infection risk; avoid hypoglycemia <70 mg/dL in critically ill patients[^janis2]
+- Each 40 mg/dL rise above 110 mg/dL raises SSI risk ~30%[^janis2]
 
 ## Procedure
 #### Bedside Finger Test
@@ -113,3 +115,4 @@ tags:
 [^michigan52]: Osborne NH. Necrotizing Soft Tissue Infections. In: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 52. Mortality and delay, risk factors, signs, classification, imaging, antibiotics, debridement, re-look, HBO.
 [^nsti]: As summarized on [[NSTI Debridement (Procedure)]] from Grabb Ch. 80 and Wong 2004 (LRINEC): LRINEC thresholds, finger test, re-look interval.
 [^neliganv1-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 15, Wound healing.
+[^janis2]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 2, General Management Of Complex Wounds.

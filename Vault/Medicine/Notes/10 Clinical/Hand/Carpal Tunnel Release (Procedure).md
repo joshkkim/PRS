@@ -239,6 +239,8 @@ tags:
 - Green's postop: night splint in neutral 2 weeks; ROM from day 2–3; avoid unnecessary elbow flexion (ulnar irritation); strengthen at 4 weeks; no restrictions after 2 months[^greens28]
 - Routine postop wrist immobilization is not recommended after CTR[^neliganv6-21]
 - ECTR was developed to reduce scar tenderness and pillar pain[^neliganv6-21]
+- Tender palmar scar is the most common complication (62%); ~93% improve after release[^janis92]
+- Acute CTS after distal radius fracture or wrist trauma needs emergent release[^janis92]
 
 ## Postop
 - Soft dressing, no splint; patient removes the dressing at **24–48 h**.[^optech26] Splinting is surgeon-dependent.[^grabb82]
@@ -303,3 +305,4 @@ tags:
 [^optech26]: Lipira AB, Ko JH. Carpal Tunnel Release. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Ch. 26 — anatomy (Lanz percentages, palmar cutaneous branch, superficial arch distance), preoperative planning, positioning, open and endoscopic (Agee) technique, hypothenar fat pad flap, pearls and pitfalls, postoperative care, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^greens28]: *Green's Operative Hand Surgery*, 8th ed. Ch. 28, Compression Neuropathies. Recurrent motor branch patterns and separate fascial tunnel, palmar cutaneous branch in the FCR sheath, incision ulnar to the ring-finger axis, watershed incision for pillar pain, Bier block preference, open vs endoscopic meta-analysis, postoperative protocol.
 [^neliganv6-21]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 21, Nerve entrapment syndromes.
+[^janis92]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 92, Upper Extremity Compression Syndromes.

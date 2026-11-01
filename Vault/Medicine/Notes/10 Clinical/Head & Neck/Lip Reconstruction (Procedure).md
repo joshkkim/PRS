@@ -103,6 +103,8 @@ tags:
 - Blunted commissure after Estlander[^janis44]
 - Abbe flap: if the central defect is wider than the philtrum, advance the lateral edges to the philtral columns so the flap matches the philtrum[^neliganv3-11]
 - Large defects: add cheek flaps (nasolabial, Webster, Bernard-Burow, facial artery perforator, submental)[^neliganv3-11]
+- Up to two-thirds of the lip: Abbe (central) or Estlander (commissure); Karapandzic restores sphincter function for defects up to ~75%[^grabb40]
+- Divide lip-switch pedicles at 10–14 days; support the lower lid when using cervicofacial flaps[^grabb40]
 
 ## Postop
 - Soft diet, mouth care; avoid straws with an Abbe pedicle in place
@@ -130,3 +132,4 @@ tags:
 
 [^janis44]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 44, Lip Reconstruction. Anatomy, labial artery, innervation, lymphatics, vermilion repair, rule of thirds algorithm for upper and lower lip, Abbe, Estlander, Karapandzic, Bernard-Burow, total lip free flap.
 [^neliganv3-11]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 11, Lip reconstruction.
+[^grabb40]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 40, Reconstruction of Acquired Lip and Cheek Deformities.

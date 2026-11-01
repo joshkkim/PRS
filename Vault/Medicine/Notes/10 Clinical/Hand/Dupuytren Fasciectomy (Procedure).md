@@ -102,6 +102,9 @@ tags:
 - Extensor compromise after PIP release: splint the PIP in extension 2–6 weeks, then nights for 3 months[^greens4]
 - Avoid grafting over the metacarpal-head prominences (durability, sensitivity)[^greens4]
 - Limited fasciectomy: convalescence 6–12 weeks, ADLs at ~2–3 weeks[^neliganv6-17]
+- Collagenase: 0.58 mg per cord split across three sites; ≥50% contracture reduction in up to 84%, 64% to 0–5°[^grabb98]
+- Failed Dupuytren surgery is the leading reason for elective finger amputation (8% after re-fasciectomy following dermofasciectomy)[^grabb98]
+- Collagenase is FDA-approved for a palpable cord; diathesis patients recur early regardless of technique[^michigan43]
 
 ## Postop
 - Change dressing at **2–4 days**; sutures out **2–3 weeks**; daily dressings for open wounds[^janis97]
@@ -132,3 +135,5 @@ tags:
 [^janis97]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 97, Dupuytren's Disease. Cords by joint, exam, indications, collagenase and needle outcomes, limited, open palm, radical, dermofasciectomy, PIP release sequence, finger ischemia, postoperative care, complications.
 [^greens4]: *Green's Operative Hand Surgery*, 8th ed. Ch. 4, Dupuytren Disease. Cord geometry and angular change, prognosis by contracture severity, collagenase injection limits, needle recurrence, dermofasciectomy, postoperative PIP splinting.
 [^neliganv6-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 17, Dupuytren’s disease.
+[^grabb98]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 98, Dupuytren Disease.
+[^michigan43]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 43, Rheumatoid Arthritis, Osteoarthritis, and Dupuytren’s Contracture.

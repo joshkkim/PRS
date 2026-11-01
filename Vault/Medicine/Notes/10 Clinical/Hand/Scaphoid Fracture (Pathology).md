@@ -96,6 +96,9 @@ tags:
 - Untreated nonunion: radiocarpal arthritis in 60% vs 2% of healed fractures; **SNAC** progresses radial styloid → scaphocapitate → midcarpal[^greens16]
 - Normal scapholunate angle 30–60° (average 47°)[^neliganv6-8]
 - Proximal row disruption from nonunion leads to SNAC arthritis[^neliganv6-8]
+- Snuffbox tenderness is the most sensitive single sign; with all three classic findings positive, fracture probability is ~60%[^grabb87]
+- Proximal pole fractures cannot be treated reliably without surgery (nonunion approaching 90%): ORIF[^michigan39]
+- Watch for scaphocapitate syndrome (capitate head rotated up to 180°)[^michigan39]
 
 ## Related
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[TFCC Injury (Pathology)]]
@@ -112,3 +115,5 @@ tags:
 [^janis73]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 73, Carpal Bone Fractures. Incidence, blood supply, AVN rates, biomechanics, exam, radiographic views, CT, MRI, cast vs fixation, approaches, malunion, delayed union.
 [^greens16]: *Green's Operative Hand Surgery*, 8th ed. Ch. 16, Fractures of the Carpal Bones. Scaphoid: blood supply, fracture distribution, nonunion rates, instability criteria, DISI and intrascaphoid angle, CT protocol, CT vs MRI accuracy, natural history of nonunion, SNAC stages.
 [^neliganv6-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 8, Fractures and dislocations of the wrist and distal radius.
+[^grabb87]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 87, Management of Wrist Fractures and Dislocations.
+[^michigan39]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 39, Fractures and Dislocations of the Hand and Wrist.

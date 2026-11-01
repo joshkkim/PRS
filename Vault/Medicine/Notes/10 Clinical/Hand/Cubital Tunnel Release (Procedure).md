@@ -91,6 +91,10 @@ tags:
 - Elbow flexion pressure test (60 s) sensitivity **98%** vs Tinel 70%[^neliganv6-21]
 - WALANT field: 30–40 mL 1% lidocaine-epinephrine buffered with 2–3 mL bicarbonate[^neliganv6-21]
 - Submuscular transposition: step-lengthen the flexor-pronator repair over the nerve to avoid a new compression point[^neliganv6-21]
+- Commonest compression sites: the fascia between the two FCU heads and Osborne's ligament[^janis92]
+- Recurrent cubital tunnel: submuscular transposition is usually indicated[^janis92]
+- Proximal compression sites to release: arcade of Struthers and the medial intermuscular septum; elbow flexion cuts tunnel volume up to 55%[^grabb82]
+- Closed nerve injury: repeat EMG at 12 weeks; explore if no clinical or electrical (MUAP) recovery[^michigan42]
 
 ## Postop
 - In situ: early motion within days; avoid heavy lifting and sports for 2 weeks[^optech628]
@@ -121,3 +125,6 @@ tags:
 [^ctsdx]: See [[Cubital Tunnel Syndrome (Pathology)]]: simple decompression and transposition give equivalent outcomes.
 [^greens28]: *Green's Operative Hand Surgery*, 8th ed. Ch. 28, Compression Neuropathies. In situ decompression technique, MABC branches, transmuscular transposition preference, revision outcomes, decompression vs transposition evidence.
 [^neliganv6-21]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 21, Nerve entrapment syndromes.
+[^janis92]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 92, Upper Extremity Compression Syndromes.
+[^grabb82]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 82, Management of Compression Neuropathies of the Upper Extremity.
+[^michigan42]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 42, Nerve Injuries, Compression Syndromes, and Tendon Transfers.

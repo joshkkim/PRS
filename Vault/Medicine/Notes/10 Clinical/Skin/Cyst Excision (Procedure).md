@@ -173,6 +173,7 @@ tags:
 - Ganglion = most common soft-tissue tumor of the hand; women; 70% in the 2nd–4th decades; **never undergoes malignant degeneration**, but sarcomas are misdiagnosed as ganglia.[^greens59]
 - Wall has no epithelial or synovial lining; contents rich in hyaluronic acid.
 - EIC comes from the hair follicle, not the sebaceous gland.[^gs24]
+- Ganglion: excise the entire wall and stalk down to the joint to prevent recurrence[^janis96]
 
 ## Postop
 - Dorsal wrist ganglion: bulky dressing, elevation, early finger motion; dressing and sutures off at 7–10 days; start wrist motion, stress volar flexion; therapy until full motion.[^greens59]
@@ -215,3 +216,4 @@ tags:
 [^greens59]: Athanasian EA, Puhaindran ME. Bone and Soft Tissue Tumors. In: *Green's Operative Hand Surgery*, 8th ed., Ch. 59 — "Ganglions and Mucous Cysts." Source for ganglion epidemiology, anatomy, pathogenesis history, non-operative treatment, dorsal/volar/retinacular/mucous-cyst technique, postoperative care, and complications. (Cited in textbook.)
 [^gs24]: Patel A, Kanack M. Congenital Melanocytic Nevi and Other Common Skin Lesions. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 3, Ch. 24. Epidermal inclusion cyst, pilomatrixoma, and dermoid cyst. (Cited in textbook.)
 [^gs17]: Fan KL. Benign and Malignant Dermatologic Conditions. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 2, Ch. 17. Pilomatrixoma: no true capsule. (Cited in textbook.)
+[^janis96]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 96, Benign And Malignant Masses Of The Hand.

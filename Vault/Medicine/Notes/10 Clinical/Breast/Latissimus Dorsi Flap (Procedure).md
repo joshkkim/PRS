@@ -76,6 +76,8 @@ tags:
 - Thoracodorsal gives the **serratus branch ~10 cm** below the tendon: a retrograde lifeboat if the thoracodorsal is divided above it[^neliganv5-29]
 - Skin paddle closes primarily up to ~7 cm (10–12 cm in elastic skin); orient it in the RSTL[^neliganv5-29]
 - Deep fat over the muscle averages ~5 mm: harvest it for extra volume (extended lat)[^neliganv5-29]
+- Keep the latissimus in the algorithm even in the free-flap era; using thoracodorsal vessels as recipients eliminates it as a later option[^grabb68]
+- Donor seroma up to 50%; skin paddle up to ~13 cm wide closes primarily; the flap usually needs an implant for volume[^michigan37]
 
 ## Postop
 - Drains until low output; limit shoulder abduction early per protocol [verify]
@@ -103,3 +105,5 @@ tags:
 [^janis57]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 57, Autologous Breast Reconstruction. Pedicled LD indications, contraindications, anatomy, extended LD, irradiated implant cover, shoulder morbidity, seroma prevention, nerve division.
 [^flaps41]: Wei and Mardini, *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 41, Latissimus Dorsi Flap. Flap size, pedicle dimensions, branching, segmental perforators, uses.
 [^neliganv5-29]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 29, Breast reconstruction with the latissimus dorsi flap. Serratus branch, skin paddle width, deep fat layer, preserving the anterior muscle, secondary procedures.
+[^grabb68]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 68, Options in Autologous Breast Reconstruction.
+[^michigan37]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 37, Breast Reconstruction.

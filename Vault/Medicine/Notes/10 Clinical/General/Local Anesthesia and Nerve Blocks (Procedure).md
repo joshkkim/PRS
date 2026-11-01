@@ -339,6 +339,11 @@ The five-nerve ear anatomy and the block sites for each are from Grabb & Smith C
 - Regional blockade is contraindicated where motor function is needed; nerve transfers requiring fascicle stimulation, tenolysis.
 - Neligan principle: smallest dose over the longest time for maximum anesthesia and vasoconstriction[^neliganv2-6]
 - At the first sign of toxicity, stop injecting and start treatment[^neliganv2-6]
+- Fasting before sedation or GA: no solids for 6 h, clear liquids up to 2 h[^janis12] [verify: institutional policy]
+- Small fibers block first (sensitivity is inversely related to fiber diameter)[^janis12]
+- Liposomal bupivacaine: do not co-administer with other local anesthetics (accelerates release)[^janis12]
+- Anaphylaxis to local: add corticosteroids (methylprednisolone 125 mg IV or prednisone 60 mg PO) to epinephrine and antihistamines[^michigan10]
+- Myelinated nerves need block at only a few nodes of Ranvier: lower concentrations work[^michigan10]
 
 ## Postop
 - Routine block, no event → discharge from the clinic or ED once the procedure is done and distal perfusion and sensation are re-documented.
@@ -420,3 +425,5 @@ Confirm the current ASRA checklist card and your institution's kit location at t
 [^klein]: Klein JA. Tumescent technique for local anesthesia. The original description of large-volume dilute lidocaine with epinephrine in the subcutaneous plane, and the basis for tumescent-specific dose ceilings far above conventional infiltration limits. Specialized use only; confirm institutional protocol.
 [^walant]: Lalonde D, Bell M, Benoit P, Sparkes G, Denkler K, Chang P. A multicenter prospective study of 3,110 consecutive cases of elective epinephrine use in the fingers and hand: the Dalhousie Project clinical phase. *J Hand Surg Am.* 2005;30(5):1061–1067. 3,110 elective low-dose (≤1:100,000) epinephrine injections in the hand and fingers with zero digital infarctions and no phentolamine rescues — the evidentiary basis for epinephrine in the digits and for WALANT. [DOI](https://doi.org/10.1016/j.jhsa.2005.05.006)
 [^neliganv2-6]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 6, Local anesthesia.
+[^janis12]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 12, Anesthesia.
+[^michigan10]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 10, Local Anesthetics.

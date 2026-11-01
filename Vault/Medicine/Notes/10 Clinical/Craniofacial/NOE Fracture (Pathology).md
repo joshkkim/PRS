@@ -80,6 +80,8 @@ tags:
 - Coronal exposure for NOE: frontal branch crosses the arch ~2 cm anterior to the EAC and enters frontalis ≤2 cm above the rim; dissect deep to the superficial layer of the deep temporal fascia there[^ellis]
 - Medial wall landmarks from the anterior lacrimal crest: 24 / 36 / 42 mm (anterior ethmoid / posterior ethmoid / optic canal)[^ellis]
 - Counsel that altered sensibility may take up to 18 months to recover and may never fully resolve[^neliganv3-1]
+- Normal intercanthal distance 30–34 mm; telecanthus may not be obvious acutely[^michigan28]
+- Isolate the canthal-bearing segment, reduce it anatomically, and fix rigidly; avulsed canthus → transnasal wire, vector posterior and superior[^michigan28]
 
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
@@ -98,3 +100,4 @@ tags:
 [^grabb35]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 35. Reduce the NOE before the ZMC.
 [^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 6, Coronal Approach. Frontal branch course, galea, medial orbital wall foramina distances.
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
+[^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.

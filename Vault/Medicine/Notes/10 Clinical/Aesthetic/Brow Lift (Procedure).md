@@ -92,6 +92,9 @@ tags:
 - Temporal incision on the vector from the nasal ala through the lateral canthus, ~2 cm behind the temporal hairline[^neliganv2-12]
 - Keep the blind subperiosteal dissection ~**1 cm above the supraorbital rim**, then go under vision[^neliganv2-12]
 - Paresthesias usually improve within 2–3 weeks[^neliganv2-12] [verify]
+- Coronal incision if the hairline is <5.5 cm from the brow; curvilinear anterior hairline incision when forehead lengthening is unwanted[^grabb50]
+- Keep ≥~20 mm from lid margin to brow after combined lift and bleph to avoid lagophthalmos; supratarsal crease 8–10 mm[^michigan34]
+- Schirmer: ~15 mm at 5 min is normal[^michigan34]
 
 ## Postop
 - Head elevation, cold compresses; drains rarely; staples or sutures out at 7–10 days
@@ -120,3 +123,5 @@ tags:
 
 [^janis109]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 109, Brow Lift. Muscles, nerves, temporal branch course, retaining ligaments, aesthetic measurements, hairline, approaches (coronal, anterior hairline, endoscopic, temporal, transpalpebral, direct), planes, fixation.
 [^neliganv2-12]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 12, Endoscopic brow lift. Temporal incision vector, blind dissection limit, temporal crest, recovery.
+[^grabb50]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 50, Forehead and Brow Rejuvenation.
+[^michigan34]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 34, Periocular Rejuvenation: Brow Lift and Blepharoplasty.

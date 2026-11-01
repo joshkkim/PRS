@@ -245,6 +245,7 @@ tags:
 - Seymour: keep the nail plate if usable, it helps hold the reduction; irreducible cases have the germinal matrix interposed[^greens7]
 - Distal phalanx fracture accompanies ~50% of nail bed injuries; peak age 4–30, 75% male[^neliganv6-6]
 - When ablating the nail or amputating, excise all germinal matrix to prevent nail spikes and cysts[^neliganv6-6]
+- Pediatric Seymour (Salter-Harris I of the distal phalanx) is often missed and can shorten the digit; it looks like an open mallet (apex dorsal)[^michigan39]
 
 ## Related
 - Pathology: [[Mallet Finger (Pathology)]]
@@ -271,3 +272,4 @@ tags:
 [^janis79]: Lemmon JA, Harrison B, Evans TA, Jain SA. Nail Bed Injuries. In: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 79 — demographics, nail growth, classification, subungual hematoma and trephination, nail-bed repair, postoperative care, complications, key points.
 [^greens7]: *Green's Operative Hand Surgery*, 8th ed. Ch. 7, Fractures of the Metacarpals and Phalanges. Distal phalanx fractures: frequency, tuft fractures, Seymour fracture and nail plate.
 [^neliganv6-6]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 6, Nail and fingertip reconstruction.
+[^michigan39]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 39, Fractures and Dislocations of the Hand and Wrist.

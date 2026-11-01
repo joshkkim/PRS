@@ -196,6 +196,8 @@ tags:
 - Normal static 2PD: 4–6 mm; after digital nerve repair, averages ~10 mm.[^greens30]
 - Outcomes: digital nerve repair gives ~84% sensory recovery; mixed and motor nerves ~69% motor recovery[^neliganv6-22]
 - If partial recovery appears in the first 3 months, keep re-evaluating for another 3 before revising[^neliganv6-22]
+- Within 24 h a growth cone forms at the proximal stump; fascicles occupy 25–75% of nerve cross-section[^michigan42]
+- Repair must be tension-free, otherwise graft[^michigan42]
 
 ## Postop
 ##### Activity Restrictions
@@ -251,3 +253,4 @@ tags:
 [^janis78]: Fingertip Injuries. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 78. Proper digital nerves arise at the MCP level, lie volar to the digital artery, and trifurcate at or just distal to the DIP.
 [^wong]: Wong JN, Olson JL, Morhart MJ, Chan KM. Electrical stimulation enhances sensory recovery: a randomized controlled trial. *Ann Neurol.* 2015;77(6):996–1006. Double-blind RCT (n=36) in **complete digital nerve transection** repaired by **epineurial coaptation**: 1 hour of brief postoperative 20 Hz electrical stimulation improved sensory reinnervation across modalities by 5–6 months. (According to PubMed.) [DOI](https://doi.org/10.1002/ana.24397)
 [^neliganv6-22]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 22, Peripheral nerve repair and reconstruction.
+[^michigan42]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 42, Nerve Injuries, Compression Syndromes, and Tendon Transfers.

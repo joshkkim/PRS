@@ -79,6 +79,9 @@ tags:
 - Radius fracture after osteocutaneous harvest, especially in the elderly → prophylactic plating [verify][^flaps47]
 - Free radial forearm flap was first used for oral cavity reconstruction in 1983; ~86% of oral cancers are SCC[^neliganv3-12]
 - Stop smoking ≥2 weeks before long free-flap cases[^neliganv3-12]
+- Hypopharyngeal and esophageal cancers: >90% SCC; >50% present with nodal disease[^janis46]
+- Warm ischemia <2.5 h for visceral flaps; a 3 cm tube needs a ~9.4 cm wide fasciocutaneous flap[^grabb43]
+- Fasciocutaneous pharyngeal reconstruction gives better TEP speech than jejunum (fluent speech 63–89%)[^grabb43]
 
 ## Postop
 - Flap monitoring; donor splint 1 week; hand therapy as needed
@@ -105,3 +108,5 @@ tags:
 
 [^flaps47]: Wei and Mardini, *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 47, Radial Forearm Flap. Vascular anatomy and dimensions, perforator territory, cephalic vein, LABC nerve, advantages and disadvantages, Allen test with pulse oximetry, radius fracture risk.
 [^neliganv3-12]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 12, Oral cavity, tongue, and mandibular reconstructions.
+[^janis46]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 46, Pharyngeal And Esophageal Reconstruction.
+[^grabb43]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 43, Reconstruction of the Oral Cavity, Pharynx, and Esophagus.

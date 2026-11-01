@@ -227,6 +227,8 @@ tags:
 - Reoperation rate rises **50%** when operative time exceeds 4 h[^neliganv5-27]
 - Immediate vs delayed: mastectomy flap necrosis 12% vs 0%; dehiscence 3.7% vs 9%[^neliganv5-27]
 - DIEP is now the most common abdominal flap (38.8% vs 31.8% pedicled TRAM; SIEA 1.5%)[^neliganv5-27]
+- Preserve the SIEV: it is the lifeboat for venous congestion of a free TRAM or DIEP[^michigan37]
+- Alternatives: SGAP (upper buttock, superior gluteal perforators) and IGAP (lower buttock)[^michigan37]
 
 ## Postop
 ##### Flap monitoring (service protocol)
@@ -311,3 +313,4 @@ tags:
 [^grabb68]: Chang EI. Options in Autologous Breast Reconstruction. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 6, Ch. 68. Pedicled latissimus and TRAM, perfusion zones (Hartrampf vs Hughes), free abdominal flaps, IM vs thoracodorsal recipients, small left IMV and cephalic/EJ outflow, IMP and retrograde IM recipients, DIEP/MS-TRAM/SIEA/bipedicled flaps, PAP, TUG, SGAP/IGAP, LAP, neurotization, chapter questions. Cited studies named as printed in the chapter's reference list.
 [^ot22]: Chevray PM. DIEP Flap Breast Reconstruction. In: Chung KC, Disa JJ, Gosain A, et al., eds. *Operative Techniques in Plastic Surgery*. Wolters Kluwer; 2020. Ch. 22. Anatomy (rows, zones, T7–T11 nerves), contraindications, standing markings, positioning, pinch test, SIEV preservation, perforator selection and dissection, pedicle dissection, IM exposure via 3rd costal cartilage, footprint control with 2-0 PDS, coupler sizes, 9-0 nylon arterial anastomosis, inset, donor closure, pearls, postoperative protocol, complication rates.
 [^neliganv5-27]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 27, Autologous breast reconstruction with the abdominal flap. National trends, MROC outcomes, bilateral flap failure, operative time and reoperation, immediate vs delayed complications.
+[^michigan37]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 37, Breast Reconstruction.

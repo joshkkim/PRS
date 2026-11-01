@@ -83,6 +83,8 @@ tags:
 - Not addressing the lobule
 - Most common indication: prominent but normally shaped ears; many present at ~18 years when independent[^neliganv2-23]
 - Correct the upper two-thirds first, then reassess the lobule: it can become prominent afterward[^neliganv2-23]
+- Furnas concha-mastoid sutures: avoid pushing tissue into the external auditory canal when tying[^grabb56]
+- Document and discuss preexisting asymmetry before correction[^grabb56]
 
 ## Postop
 - Bulky dressing; check at 1–2 days for **hematoma**
@@ -112,3 +114,4 @@ tags:
 
 [^janis33]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 33, Prominent Ear. Ear growth, molding, aesthetic proportions, etiology, evaluation, goals, timing, techniques (Stenström, Mustardé, Furnas, conchal resection), posterior approach, suture technique.
 [^neliganv2-23]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 23, Otoplasty and ear reduction.
+[^grabb56]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 56, Concepts in Treating Common Congenital Ear Pathology.

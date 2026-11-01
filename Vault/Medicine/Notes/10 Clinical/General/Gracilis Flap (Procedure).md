@@ -73,6 +73,7 @@ tags:
 - Distal skin paddle necrosis[^flaps49]
 - Short motor nerve: dissect toward the obturator foramen
 - Bulky facial inset: use a segment and thin the muscle
+- Free functional muscle transfer for facial paralysis (gracilis most often) aims mainly to restore the smile, and assist speech and eating[^grabb41]
 
 ## Postop
 - Flap monitoring; FFMT begins to move at **~3–6 months** after neurotization [verify]
@@ -98,3 +99,4 @@ tags:
 
 [^flaps49]: Wei and Mardini, *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 49, Gracilis Flap. Muscle length, dominant and minor pedicles, dimensions, venous drainage, obturator nerve, saphenous landmark, flap components, disadvantages.
 [^janis47]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 47. Gracilis is the most common free functional muscle for facial reanimation.
+[^grabb41]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 41, Facial Paralysis.

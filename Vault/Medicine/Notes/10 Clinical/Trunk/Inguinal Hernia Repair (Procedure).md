@@ -106,6 +106,10 @@ tags:
 
 ## Pitfalls
 - Permanent mesh rarely needs removal (~1%), but long-term incisional hernia after some techniques reached 15.2%[^neliganv4-13]
+- Reoperation at 5 years: 24% after a first hernia repair, 35% after a second, 39% after a third[^janis62]
+- Recurrence rises ~10% per BMI unit; prohibitive at BMI ≥42[^janis62]
+- Anterior components separation advances 5 / 10 / 3 cm per side (epigastric / waist / suprapubic)[^grabb109]
+- Avoid mesh ripples and wide suture gaps (internal herniation, incarceration)[^grabb109]
 
 ## Related
 - Procedures: [[Abdominal Wall Reconstruction (Procedure)]]
@@ -127,3 +131,5 @@ tags:
 - Khansa I, Janis JE. Abdominal Wall Reconstruction. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 62 — VHWG and Kanters grading with SSO rates, recurrence risk factors (reoperation 24/35/39%, BMI, 5–8 mm bites).
 
 [^neliganv4-13]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 13, Abdominal wall reconstruction.
+[^janis62]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 62, Abdominal Wall Reconstruction.
+[^grabb109]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 109, Abdominal Wall Reconstruction.

@@ -445,6 +445,11 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 - Load-bearing fixation: after occlusion is restored, ≥3 bicortical screws in healthy bone on each side[^neliganv3-1]
 - Where tension-band plates would hit tooth roots, use arch bars as the tension band[^neliganv3-1]
 - High (intracapsular) condylar fractures: closed treatment with ≤14 days of MMF, then early guiding elastics[^neliganv3-1]
+- 5.1% of isolated mandible fractures have a C-spine injury: clear the spine[^janis36]
+- CT is ~100% sensitive vs 86% for Panorex[^janis36]
+- Selected favorable fractures heal with 4–6 weeks of soft diet[^janis36]
+- Panfacial sequence (Michigan): fix the midface first starting with the zygoma, then MMF, then the mandible[^michigan28]
+- MMF alone as definitive treatment (4–6 weeks) is controversial[^michigan28]
 
 ## Postop
 - reduced to no chew diet
@@ -542,3 +547,5 @@ https://www.youtube.com/watch?v=E_EhDO_eB_g ("")
 [^madsen]: Madsen MJ, McDaniel CA, Haug RH. A biomechanical evaluation of plating techniques used for reconstructing mandibular symphysis/parasymphysis fractures. *J Oral Maxillofac Surg.* 2008;66(10):2012–2019. PMID 18848096. Sixty synthetic mandible replicas; five constructs (arch bar + acrylic lingual splint, two 2.4 mm lag screws, two 2.0 mm 4-hole locking miniplates, two 2.0 mm 6-hole nonlocking miniplates, two 2.4 mm 6-hole LC-DCPs) tested under incisal-edge and molar loading to 900 N. All systems met functional requirements for incisal loading; under molar loading the **lag screw technique differed significantly from every other group on both yield load and stiffness** and performed most favourably. (Verified via PubMed.) [DOI](https://doi.org/10.1016/j.joms.2008.06.013)
 [^elsayed]: Elsayed SA, Elsayed EH, Altaweel AA. Stabilization of anterior mandibular fracture using different osteosynthesis devices: perioperative clinical notes. *Oral Maxillofac Surg.* 2020;25(3):303–311. PMID 33111232. Cohort of 64 anterior mandibular fractures (33% symphysis, 67% parasymphysis) fixed with single 2.0 mm mini-locking plates, double 2.0 mm miniplates, double lag screws, or double microplates. **Double lag screw and single mini-locking plate** were associated with primary bone healing (no extra callus at one month); lag screw was the most time-saving technique; miniplate and microplate groups showed a small interfragmentary space at one month. (Verified via PubMed.) [DOI](https://doi.org/10.1007/s10006-020-00917-9)
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
+[^janis36]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 36, Mandibular Fractures.
+[^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.

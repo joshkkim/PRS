@@ -204,6 +204,8 @@ tags:
 - Pyogenic granuloma = lobular capillary hemangioma; pregnancy oral lesions; biopsy to exclude amelanotic melanoma.[^gs17]
 - Forehead lesions: use the largest expander that fits under uninvolved forehead skin[^neliganv3-30]
 - Avoid expansion near the female breast bud; defer breast lesions until after breast development[^neliganv3-30]
+- Large CMN (>20 cm) incidence 1:20,000–50,000; a first-degree family history of CMN in ~43%[^janis23]
+- Congenital nevus tardive: manage by appearance and growth[^janis23]
 
 ## Postop
 ##### Examination
@@ -259,3 +261,4 @@ tags:
 [^lyon]: Lyon VB. Congenital Melanocytic Nevi. *Pediatr Clin North Am.* 2010;57(5):1155–1176. Size-dependent melanoma relative risk and individualized decision-making. [DOI](https://doi.org/10.1016/j.pcl.2010.07.005)
 [^molog]: Mologousis MA, Tsai SY, Tissera KA, Levin YS, Hawryluk EB. Updates in the Management of Congenital Melanocytic Nevi. *Children (Basel).* 2024;11(1):62. Reviews surgical vs superficial (laser/curettage/dermabrasion) options and residual melanoma risk. [DOI](https://doi.org/10.3390/children11010062)
 [^neliganv3-30]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 30, Congenital melanocytic nevi.
+[^janis23]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 23, Congenital Melanocytic Nevi.

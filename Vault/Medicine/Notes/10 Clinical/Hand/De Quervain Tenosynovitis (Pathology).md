@@ -151,6 +151,7 @@ tags:
 - Green's: **59%** of patients with de Quervain have two compartments[^greens56]
 - **Intersection syndrome** = second dorsal compartment; pain and crepitus more proximal and dorsal; rowers and weightlifters; splint 2–4 weeks, injection[^greens56]
 - Look for the septum between APL and EPB at release; take an occupational, smoking, and connective-tissue history[^neliganv6-20]
+- Release all subcompartments; percutaneous release is contraindicated here (and in the thumb and index for trigger)[^michigan40]
 
 ## Attending Preferences
 ### Open Questions
@@ -174,3 +175,4 @@ tags:
 [^optech44]: Perretta D, Machol JA IV, Chen N. First Dorsal Compartment (de Quervain) Release. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 44 — anatomy, pathogenesis, pregnancy and lactation, differential, splinting and injection, surgical technique, pearls, postoperative care, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^greens56]: *Green's Operative Hand Surgery*, 8th ed. Ch. 56, Tendinopathy. de Quervain histology (no inflammatory cells), separate compartments (59%), intersection syndrome.
 [^neliganv6-20]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 20, Occupational disorders of the hand.
+[^michigan40]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 40, Tendon Injuries and Tendonitis.

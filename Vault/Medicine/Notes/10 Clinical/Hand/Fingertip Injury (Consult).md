@@ -78,6 +78,8 @@ tags:
 - Revision amputation: **traction neurectomy** of both digital nerves; ray amputation costs ~28% of grip, but ~90% are happy with appearance[^greens49]
 - Subungual hematoma >50%: nail bed laceration in ~60% → repair if >50% or with a distal phalanx fracture[^neliganv6-6]
 - Semiocclusive film alone healed 200 fingertip injuries in 20–30 days; nail growth is abnormal for ~100 days[^neliganv6-6]
+- Subungual hematoma >50% of the nail: distal phalanx fracture in ~42%[^grabb81]
+- Dorsal digital artery perforator (DAP) flap: ellipse 1–2 cm long, 1 cm wide; advancement ≥12 mm risks abnormal sensation[^grabb81]
 
 ## Procedure
 #### Bedside Revision or Closure
@@ -135,3 +137,4 @@ tags:
 [^michigan41]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 41, Amputation, Replantation, and Fingertip and Nailbed Injuries. Ischemia tolerance, replantation indications and contraindications, part care.
 [^greens49]: *Green's Operative Hand Surgery*, 8th ed. Ch. 49, Digital Amputations. Conservative vs grafted tip outcomes, hook nail, traction neurectomy, ray amputation grip loss and satisfaction.
 [^neliganv6-6]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 6, Nail and fingertip reconstruction.
+[^grabb81]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 81, Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries.

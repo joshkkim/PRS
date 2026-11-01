@@ -119,6 +119,7 @@ tags:
 - LRINEC rules out better than it rules in.[^grabb80]
 - Thick pus is rare in necrotizing fasciitis; dishwater fluid is the tell.[^janis95]
 - *S. aureus* causes up to 80% of hand infections; follow closely and return to the OR if no improvement in 24–48 h[^neliganv6-15]
+- >60% of upper extremity infections in some series come from self-injection: ask about IV drug use[^michigan48]
 
 ## Related
 - Pathology: [[Septic Arthritis (Pathology)]]
@@ -136,3 +137,4 @@ tags:
 [^grabb80]: Loewenstein S, Adkinson JM. Hand Infections. In: *Grabb and Smith's Plastic Surgery*, 9th ed., Ch. 80 — S. aureus and CA-MRSA (41% annual rise), antibiotics not delayed for drainage, immunosuppression and diabetes, herpetic whitlow, necrotizing fasciitis classification and presentation, Table 80.2 LRINEC and its thresholds and accuracy, empiric broad-spectrum regimen, serial debridement; ref. 40 Wong CH et al., Crit Care Med 2004.
 [^janis95]: Husain TM, Hijazi B, Davit AJ III. Hand Infections. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 95 — cellulitis definition, organisms, IV vancomycin first-line, admission (hand infection OR 2.9), diabetics and lymphangitis, marking the border, escalation and deep abscess, warm soaks/splinting/elevation, necrotizing fasciitis signs and "dishwater" pus.
 [^neliganv6-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 15, Infections of the hand.
+[^michigan48]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 48, Hand Infections, Compartment Syndrome, and High-Pressure Injections.

@@ -262,6 +262,7 @@ tags:
 - Remission ~30% with methotrexate alone vs ~50% with an added biologic[^greens55]
 - Partial wrist fusion (radiolunate or RSL) costs ~60% of flexion-extension, depending on the midcarpal joint[^neliganv6-19]
 - Psoriatic arthritis is the most common seronegative spondyloarthropathy in the hand[^neliganv6-19]
+- Operate on MCP contractures usually beyond ~30–45°; PIP fusion angle 25° index, +5° per digit ulnarly[^michigan43]
 
 ## Related
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Carpal Tunnel Syndrome (Pathology)]] · [[Swan-Neck Deformity (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
@@ -282,6 +283,7 @@ tags:
 [^mannerfelt]: Mannerfelt L, Norman O. Attrition ruptures of flexor tendons in rheumatoid arthritis caused by bony spurs in the carpal tunnel. *J Bone Joint Surg Br.* 1969;51(2):270–277. FPL rupture from a volar carpal osteophyte ("Mannerfelt lesion"). [Unverified: volume and pages not confirmed online this run]
 [^greens55]: *Green's Operative Hand Surgery*, 8th ed. Ch. 55, Rheumatoid Arthritis and Other Inflammatory Arthropathies. Wrist involvement over time, ulnar translation and instability, synovectomy durability, Vaughan-Jackson, timing of reconstruction after rupture, MTX and biologic remission rates.
 [^neliganv6-19]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 19, Rheumatologic conditions of the hand and wrist.
+[^michigan43]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 43, Rheumatoid Arthritis, Osteoarthritis, and Dupuytren’s Contracture.
 
 #### Further Reading
 - Vaughan-Jackson OJ. Rupture of extensor tendons by attrition at the inferior radio-ulnar joint. *J Bone Joint Surg Br.* 1948;30B(3):528–530. [DOI](https://doi.org/10.1302/0301-620X.30B3.528). Original account of sequential attritional extensor rupture over the distal ulna.

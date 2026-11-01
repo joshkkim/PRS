@@ -92,6 +92,7 @@ tags:
 - Over-resection or superficial treatment → irregularities and adhesions
 - Ignoring zones of adherence[^janis118]
 - Fluid overload or under-resuscitation in large volumes (see Postop)
+- Suction-assisted lipectomy uses ~1 atm (760 mm Hg) vacuum through small cannulas[^michigan33]
 
 ## Postop
 - **Fluids** (superwet): maintenance + **0.25 mL IVF per mL aspirate over 5 L**; most infiltrate is absorbed over 6–12 h[^janis118]
@@ -125,3 +126,4 @@ tags:
 [^janis118]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 118, Liposuction. Patient selection, zones of adherence, cannulas, wetting solutions (dry, wet, superwet, tumescent) and blood loss, solution recipe, lidocaine limits, large-volume monitoring, UAL stages and complications, SAFE, laser-assisted, fluid resuscitation, endpoints.
 [^grabb75]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 75, Liposuction, Abdominoplasty, and Belt Lipectomy. Large-volume definition (>5 L), VTE history and prevention, hypothermia, lidocaine toxicity, overnight monitoring, zones of adherence, compression garments, complications (seroma, DVT/PE, fat embolus, contour irregularity).
 [^neliganv2-25.3]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 25.3, Correction of liposuction deformities with the SAFE liposuction technique.
+[^michigan33]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 33, Body Contouring.

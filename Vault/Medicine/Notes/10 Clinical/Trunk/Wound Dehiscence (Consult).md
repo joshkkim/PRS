@@ -85,6 +85,8 @@ tags:
 - Proposed plan: bedside vs OR debridement, NPWT, flap options, IMA status
 - Deep sternal wound infection: negative cultures are not required before closure[^neliganv4-11]
 - Rigid sternal fixation (e.g., SternaLock: 1.6 mm plates, 2.4 mm locking screws) is an option for unstable sterna[^neliganv4-11]
+- ~20–25% of radiotherapy patients develop grade 3–4 skin injury: plan closures accordingly[^grabb2]
+- Venous wounds: multicomponent elastic compression (20–30 mm Hg, to knee or thigh) beats inelastic wraps[^grabb2]
 
 ## Procedure
 #### Bedside Opening and Debridement
@@ -130,3 +132,4 @@ tags:
 [^janis2]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 2, General Management of Complex Wounds. Perioperative hyperglycemia and dehiscence.
 [^michigan1]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 1, Tissue Injury and Repair. Dehiscence timing and surgeon, systemic, and local factors.
 [^neliganv4-11]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 11, Reconstruction of the chest.
+[^grabb2]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 2, Basic Science of Wound Healing and Management of Chronic Wounds.

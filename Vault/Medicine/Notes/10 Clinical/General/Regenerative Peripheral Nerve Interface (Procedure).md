@@ -150,6 +150,7 @@ tags:
 - Traditional burial in muscle: good–excellent ~82%, inconsistent.[^gs8]
 - RPNI muscle graft: ~3–4 cm long, 1.5–2 cm wide, ≤0.5 cm thick[^neliganv4-6.3]
 - Prophylactic RPNI at major amputation: dissect out each major nerve for its own graft; 88% of patients would strongly recommend it[^neliganv4-6.3]
+- 25–50% of amputees have chronic neuroma or phantom limb pain[^janis87]
 
 ## Postop
 ##### Activity Restrictions
@@ -201,3 +202,4 @@ tags:
 [^gs8]: Gfrerer L, Eberlin KR. Principles of Nerve Repair and Reconstruction and Neuroma Management. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 8. Neuroma biology, neuroma-prone nerves, symptomatic-neuroma criteria, diagnostic blocks, imaging, early intervention, neuroma in continuity vs end-stump, excision principles, historical burial outcomes, RPNI and TMR concept.
 [^gs9]: Irwin TJ, Valerio IL. Management of Neuroma Pain. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 9. Nerve caps, end-to-side neurorrhaphy, RPNI (origin in prosthetic control; disadvantages), VDMT, TMR (size mismatch), TMR with vascularized RPNI (Valerio 2020), prophylaxis at amputation, and no head-to-head comparison.
 [^neliganv4-6.3]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 6.3, Lower extremity pain: regenerative peripheral nerve interfaces.
+[^janis87]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 87, Targeted Muscle Reinnervation.

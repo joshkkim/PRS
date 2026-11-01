@@ -57,6 +57,7 @@ tags:
 - Vitals, Hb trend, anticoagulants
 - OR booked; consent for evacuation, possible implant removal or exchange
 - Neligan: a very small hematoma may resolve; any substantial hematoma should be explored, evacuated, and drained[^neliganv5-7]
+- After breast reduction, hematoma occurs in 1.0–9.3%; recognize it early, since compression can compromise NAC perfusion[^grabb63]
 
 ## Procedure
 #### OR (Reference)
@@ -101,3 +102,4 @@ tags:
 
 [^janis15]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 15, Decreasing Complications in Plastic Surgery. Hematoma prevention: meticulous hemostasis, avoid perioperative antiplatelet agents and supplements, blood pressure control.
 [^neliganv5-7]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 7, Prevention and management of complications following breast augmentation and mastopexy.
+[^grabb63]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 63, Breast Reduction.

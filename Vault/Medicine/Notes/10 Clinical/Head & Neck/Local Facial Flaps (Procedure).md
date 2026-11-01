@@ -112,6 +112,7 @@ tags:
 - Flap closed over an unconfirmed margin
 - Paramedian forehead and nasolabial are the most common interpolated facial flaps[^neliganv3-10]
 - Avoid horizontal closures near free margins; shift vertical tissue with rhomboid or rotation flaps[^neliganv3-10]
+- Design for both donor and recipient needs; replace exactly the tissue that is missing; reverse-flow flaps are an option when antegrade supply is lost[^grabb4]
 
 ## Postop
 - Head elevation, ice, ointment; sutures out at 5–7 days on the face
@@ -141,3 +142,4 @@ tags:
 [^janis4]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 4, Basics of Flaps. Random flap ratio, advancement, rotation, transposition definitions, design longer than the defect, V-Y.
 [^optech333]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P3-33. Banner and bilobed defect sizes and locations, nasalis inclusion, nasolabial anatomy and flap types, alar-facial sulcus, defects >1.5–2 cm.
 [^neliganv3-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 10, Local flaps for facial coverage.
+[^grabb4]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 4, Principles of Flap Design and Application.

@@ -232,6 +232,8 @@ tags:
 - Integra = bovine collagen + chondroitin-6-sulfate dermis with a silicone epidermis; **MatriDerm** accepts a graft in one stage; **RECELL** expands donor to recipient up to 1:80.[^gs6]
 - Use full-thickness grafts for aesthetic (face) and functional (hand) areas; thin STSGs carry few appendages[^neliganv1-17]
 - Meshing expands a graft and lets fluid escape, at the cost of a meshed appearance[^neliganv1-17]
+- STSG typically 12–18/1000 in (thinner in infants, elderly, immunocompromised); primary contraction FTSG >40% vs STSG <20%[^michigan3]
+- Bolster to keep the graft in contact with its bed[^michigan3]
 
 ## Postop
 ##### Activity Restrictions
@@ -299,3 +301,4 @@ tags:
 [^janis19]: Hehr JD. Skin Grafting. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 19. Supports history (Baronio, Reverdin, Ollier, Thiersch, Wolfe, Krause), indications/contraindications, <10⁵ CFU/g, phases of take, primary/secondary contraction, thickness classification (Table 19.1), meshing expansion, NPWT and muscle-flap tip, FTSG technique, allograft/xenograft behavior, and donor-site dressings (Table 19.2).
 [^attaluri]: Attaluri PK, Shaffrey EC, Wirth PJ, Gaio N, Bentz ML. "A Little Skin in the Game": Full Thickness Skin Grafting in Pediatric Orthopaedic Surgery. *J Pediatr Soc North Am.* 2024;5(3):744. Supports the three phases of take, FTSG causing less secondary contracture, donor options, and that shear/fluid collections/infection are the commonest causes of failure. [DOI](https://doi.org/10.55275/JPOSNA-2023-744)
 [^neliganv1-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 17, Skin grafting.
+[^michigan3]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 3, Grafts.

@@ -247,6 +247,9 @@ A common and specific clinical problem; the wound that opens after excision or a
 - Orticochea 1967: four-flap scalp reconstruction (later modified to three flaps).
 - Design rotation-advancement flaps to recruit from lax parietal and temporal scalp[^neliganv3-2]
 - Free flaps to the scalp usually need a vein graft to reach neck recipients[^neliganv3-2]
+- >50% of the scalp needing reconstruction → consider free flap; otherwise rotation, tissue expansion, or Integra[^janis39]
+- Vertex: limited mobility; undermine widely and respect the hair whorl[^janis39]
+- Avoid galeal scoring on the flap side (subdermal plexus); single-stage titanium mesh with tension-free closure has the lowest infection risk[^grabb37]
 
 ## Postop
 ##### Activity restrictions
@@ -331,6 +334,8 @@ A common and specific clinical problem; the wound that opens after excision or a
 [^eado]: Stratigos AJ, et al. European interdisciplinary guideline for invasive cutaneous squamous cell carcinoma: Part 2 — Treatment, Update 2023. *Eur J Cancer.* 2023;193:113252. First-line is surgical excision with margin assessment or micrographic surgery; **achieving clear margins is the most important consideration**; adjuvant radiotherapy not clearly beneficial with clear margins plus a single high-risk factor. (Via PubMed.) [DOI](https://doi.org/10.1016/j.ejca.2023.113252)
 [^rapoport]: Rapoport NA, et al. Large Bilobed Flap for Head and Neck Reconstruction: Technique and Outcomes. *Head Neck.* 2024;47(5):1329-1335. Local flaps span the reconstructive ladder and are an effective, low-morbidity alternative to free tissue transfer for large cutaneous head and neck and scalp defects in selected patients. (Via PubMed.) [DOI](https://doi.org/10.1002/hed.27952)
 [^neliganv3-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 2, Scalp and forehead reconstruction.
+[^janis39]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 39, Scalp and Calvarial Reconstruction.
+[^grabb37]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 37, Neuroplastic and Reconstructive Surgery: Management of Complex Scalp and Skull Defects.
 
 #### Further Reading
 - Janis JE, Ramanadham SR, Leedy JE. Scalp and Calvarial Reconstruction. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 39. Scalp layers (SCALP), four vascular territories, subgaleal glide plane; **galeal scoring ≈1.67 mm/cm**; vertex mobility and ~4 cm primary closure after subgaleal undermining; pinwheel and rhomboid flaps; **tissue expansion up to ~50% of the scalp**; graft requires a vascular bed (burr the outer table if no pericranium); free flap or dermal template for >50% loss or exposed bone.

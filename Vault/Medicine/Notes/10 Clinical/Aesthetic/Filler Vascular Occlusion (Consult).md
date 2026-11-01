@@ -55,6 +55,9 @@ tags:
 - Hyaluronidase given (dose, times); adjuncts started
 - Ophthalmology contacted (if any eye symptom)
 - Prevention: consent for high-risk areas must name arterial occlusion and blindness; antegrade injection and microcannulas are thought to lower intravascular risk[^neliganv2-8.2]
+- Glabella and nose are the classic sites of filler blindness (retrograde central retinal artery occlusion)[^grabb47]
+- Keep the needle moving: avoids a high-pressure bolus into a vessel[^grabb47]
+- Michigan: for an undesired result or suspected injection necrosis, inject hyaluronidase to dissolve the HA[^michigan32]
 
 ## Procedure
 #### Hyaluronidase Flooding
@@ -88,3 +91,5 @@ tags:
 
 [^janis105]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 105, Soft-Tissue Fillers. Intravascular injection: necrosis and blindness, highest-risk sites, symptoms, hyaluronidase high-dose pulsed protocol, nitropaste, warm compresses, aspirin, sildenafil, hyperbaric therapy, emergent ophthalmology.
 [^neliganv2-8.2]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 8.2, Injectables and resurfacing techniques: Soft-tissue fillers.
+[^grabb47]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 47, Dermal and Soft-Tissue Fillers: Principles, Materials, and Techniques.
+[^michigan32]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 32, Non-Operative Facial Rejuvenation.

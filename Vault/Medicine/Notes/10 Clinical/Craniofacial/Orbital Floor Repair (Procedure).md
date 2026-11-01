@@ -87,6 +87,7 @@ tags:
 - Extended approaches (1–1.5 cm lateral extension) reach 10–12 mm above the frontozygomatic suture[^ellis]
 - Indication: >50% of a wall with displacement that will cause enophthalmos unless volume is restored[^neliganv3-1]
 - An unrepaired critical-sized floor defect with a zygoma fracture leads to late enophthalmos ± diplopia[^neliganv3-1]
+- Entrapment needs release within 24 h (ischemic muscle); forced duction in sedated or intubated patients[^michigan28]
 
 ## Postop
 - **Vision checks** (acuity, pupils) every hour initially [verify: interval per protocol]
@@ -121,3 +122,4 @@ tags:
 [^orbit]: See [[Orbital Fracture (Pathology)]] (Grabb Ch. 35, Janis Ch. 35): enophthalmos, defect size, diplopia, timing, approach complication rates.
 [^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 2, Transcutaneous Approaches Through the Lower Eyelid; Ch. 3, Transconjunctival Approaches. Incision levels, lateral extension limits, periosteal incision, canthal tendon insertion, traction sutures, extended approaches.
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
+[^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.

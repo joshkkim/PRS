@@ -54,6 +54,7 @@ tags:
 - Plan: trephination vs repair vs graft
 - Decompress an acutely painful subungual hematoma (trephination or nail removal)[^neliganv6-6]
 - Nail bed repair: the bed handles like wet tissue paper; use fine absorbable suture and minimal handling[^neliganv6-6]
+- Trephination works only within ~48 h, before the hematoma clots[^grabb81]
 
 ## Procedure
 #### Trephination
@@ -107,3 +108,4 @@ tags:
 [^greens9]: *Green's Operative Hand Surgery*, 8th ed. Ch. 9, The Perionychium. 7-0 chromic repair under loupe magnification.
 [^michigan41]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 41. Antibiotics for nail bed laceration with distal phalanx fracture; benign-looking proximal nail avulsion.
 [^neliganv6-6]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 6, Nail and fingertip reconstruction.
+[^grabb81]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 81, Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries.

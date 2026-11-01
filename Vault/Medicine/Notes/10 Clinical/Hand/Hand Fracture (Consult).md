@@ -82,6 +82,9 @@ tags:
 - Immobilize ≤3 weeks and leave the PIP free when possible: longer immobilization costs function[^greens7]
 - Metacarpal neck fractures are the most common metacarpal fracture, mostly the fifth (boxer's)[^neliganv6-7]
 - Rigid fixation is not always needed: the goal is reduction held stably enough to allow early motion[^neliganv6-7]
+- Fractures >10–14 days old have early callus: closed reduction becomes difficult[^grabb86]
+- Goal: painless motion with the lowest risk of posttraumatic arthritis[^grabb86]
+- Acceptable small-finger metacarpal shaft angulation ~40–45° (Michigan); thumb UCL laxity >45° or >15° vs the other side = complete rupture[^michigan39]
 
 ## Procedure
 #### Reduction and Splint
@@ -124,3 +127,5 @@ tags:
 [^janis76]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 76, Metacarpal and Phalangeal Fractures. Epidemiology, rotation exam, MC neck and shaft thresholds, Jahss maneuver, safe position, open fracture antibiotics, operative indications.
 [^greens7]: *Green's Operative Hand Surgery*, 8th ed. Ch. 7, Fractures of the Metacarpals and Phalanges. Fracture distribution, immobilization duration and loss of function.
 [^neliganv6-7]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 7, Hand fractures and joint injuries.
+[^grabb86]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 86, Management of Hand Fractures and Fracture Dislocations.
+[^michigan39]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 39, Fractures and Dislocations of the Hand and Wrist.

@@ -83,6 +83,9 @@ tags:
 - Normal nipple projects 5–10 mm; reconstructed nipples lose **40–50%** (43% at 1 year, mostly in the first 3 months) → build at least **50% larger** than desired[^neliganv5-51]
 - Maintained long-term projection is ~4–5 mm; cartilage grafts help but are unpredictable[^neliganv5-51]
 - Thin or irradiated flaps over an implant may not support local flaps (exposure risk)[^neliganv5-51]
+- Overcorrect projection by 25–50%; no dressing or device reliably preserves it[^grabb72]
+- C-V flap wings ~20–22 mm from the nipple center; areola tattoo ~42–45 mm to hide scars[^grabb72]
+- Expect ≥50% loss of nipple projection by 1 year with any technique[^michigan37]
 
 ## Postop
 - Shield for 1–2 weeks; no pressure on the nipple
@@ -109,3 +112,5 @@ tags:
 
 [^janis60]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 60, Nipple-Areolar Reconstruction. Timing, positioning measurements, local flap types, nipple sharing, irradiated skin, areolar tattoo and grafts, projection loss.
 [^neliganv5-51]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 51, Current options for nipple reconstruction. Normal projection, projection loss over time, overcorrection, flap depth, cartilage and fat augmentation.
+[^grabb72]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 72, Reconstruction of the Nipple-Areolar Complex.
+[^michigan37]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 37, Breast Reconstruction.

@@ -345,6 +345,10 @@ Techniques from Grabb Ch. 22 and Operative Techniques Part 8.[^grabb22][^optech8
 - Repair the nose at the same time; primary rhinoplasty is standard, not optional.
 - Bilateral clefts need **columellar length and symmetry** planning; NAM helps, and the prolabium supplies the philtrum (it does **not** supply vermilion; that comes from the lateral elements).
 - Fisher anatomic subunit repair (2005) is a hybrid; it looks like it excises more marginal tissue, but rotation-advancement discards medial lip as the C-flap[^neliganv3-19.4]
+- The Noordhoff vermilion flap is used in both Millard and Fisher repairs; the techniques differ mainly in skin incisions[^janis29]
+- Release the nasal ala completely at the lip repair[^janis29]
+- Mark the noncleft philtral column peak: the cleft-side column must match its height[^michigan25]
+- Millard back-cut ~3.5 mm on the advancement side[^michigan25]
 
 ## Postop
 ##### Disposition
@@ -452,6 +456,8 @@ Protocol from `CLEFTPROTOCOL` / `HOPPEPATHWAYCLEFTLIP`.[^cleftprotocol]
 [^cleftprotocol]: `CLEFTPROTOCOL` / `HOPPEPATHWAYCLEFTLIP` / `HOPPEINSTRUCTIONSCLEFTLIP` dot phrases — *Cleft Lip Repair Post-Operative Protocol*, `Texts/SmartPhrases.pdf`. Source for the postoperative protocol table: diet by postoperative day and the 3-week soft/full-liquid restriction; feeding mechanics (no self-feeding, spoon-tip only, pacifier permitted); prohibition of straws, forks, and fingers in the mouth; inpatient-only antibiotics; elbow restraints at all times for 2 weeks when unsupervised followed by 1 week at night; back/side sleeping and infant seat; bacitracin to the vermilion sutures 1–2× daily with no wound care needed over the Dermabond/Steri-Strip cutaneous closure; saline/Q-tip cleaning of the external nose; acetaminophen and ibuprofen with oxycodone not expected to be required; discharge from PACU if SPIT criteria are met, otherwise overnight admission with POD 1 discharge; and 3-week follow-up.
 [^parenthandout]: *Home Care Instructions after Cleft Lip Repair* — parent handout, `Texts/SmartPhrases.pdf`. Source for: no-no removal every 2 hours while awake with elbow range of motion, avoidance of tight wrapping, skin inspection for redness, and removal under direct supervision; the expectation that cleft lip repair is not very painful and needs only over-the-counter analgesia; long-acting local anesthetic lasting 6–12 hours with associated numbness and tingling; blue sutures removed at ~5 days versus absorbable sutures dissolving in ~2 weeks with return at 3 weeks; nasal conformers remaining up to 6 weeks; sun avoidance to the lip for several months; discharge criteria of parent competence with lip care and adequate oral feeding; and the dehydration warning signs (return to normal feeding within 6–8 hours, fewer wet diapers with infants under 6 months not exceeding 4–6 hours without urinating, difficulty soothing or weakness, and absent tears).
 [^neliganv3-19.4]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 19.4, Anatomic subunit approximation approach to unilateral cleft lip repair.
+[^janis29]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 29, Cleft Lip.
+[^michigan25]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 25, Cleft Lip.
 
 #### Further Reading
 - Millard DR Jr. *Cleft Craft: The Evolution of Its Surgery.* Boston: Little, Brown — the reference description of the rotation-advancement repair. (Monograph; no PubMed record.)

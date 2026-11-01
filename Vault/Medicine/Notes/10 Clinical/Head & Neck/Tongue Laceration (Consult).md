@@ -70,6 +70,7 @@ Zurich Tongue Scheme criteria as summarized in StatPearls; Seiler et al. conclud
 - Airway status
 - Cooperation (child vs adult)
 - Plan: heal secondarily vs layered repair at bedside vs OR
+- Lower-face exam: intraoral lacerations and broken, loose, or missing teeth; sublingual ecchymosis suggests a mandible fracture[^grabb35]
 
 ## Procedure
 1. Secure airway and bleeding
@@ -173,3 +174,4 @@ Zurich Tongue Scheme criteria as summarized in StatPearls; Seiler et al. conclud
 [^michigan18]: *Michigan Manual of Plastic Surgery*, 2nd ed., Ch. 18 — Principles of Head and Neck Reconstruction: the tongue heals exceptionally well; infection, scarring, and tissue loss are rare.
 [^statpearls]: *Tongue Laceration.* StatPearls (StatPearls Publishing; NCBI Bookshelf NBK540967), updated 14 Sep 2025 — anatomy, Zurich-scheme indications, contraindications, lingual block landmark, equipment, 3-0/4-0 polyglactin or chromic, layered closure, knot tension, retraction, complications, counseling. Author list not verified. https://www.statpearls.com/point-of-care/30246
 [^seiler]: Seiler M, Massaro SL, Staubli G, Schiestl C. Tongue lacerations in children: to suture or not? *Swiss Med Wkly.* 2018;148:w14683. Retrospective, 73 children; suturing not required for gaping lacerations <2 cm not involving the tip. PMID 30378089. [DOI](https://doi.org/10.4414/smw.2018.14683)
+[^grabb35]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 35, Skeletal and Soft Tissue Injuries of the Face.

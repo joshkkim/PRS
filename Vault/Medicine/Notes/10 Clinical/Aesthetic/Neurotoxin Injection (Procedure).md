@@ -96,6 +96,10 @@ tags:
 - Spread near the levator or zygomaticus
 - Glabella is the most common neurotoxin site[^neliganv2-8.3]
 - Inject above the "C-line" (lateral brow) to reduce brow ptosis; avoid diffusion into the zygomatics (asymmetric smile)[^neliganv2-8.3]
+- Eyelid ptosis up to 5.4%: distinguish it from brow ptosis due to low frontalis injection[^grabb48]
+- Mark injection points with the patient animating; counsel on multimodal care (skin, fillers, devices)[^grabb48]
+- Antibody resistance in 5–15% of repeat patients: risk rises with >200 U per session or reinjection within 1 month; wait ≥12 weeks between treatments[^michigan32]
+- Botox/Dysport dilution typically 2.5 mL saline per vial (range 1–5 mL); refrigerate[^michigan32]
 
 ## Postop
 - Stay upright for a few hours; avoid rubbing the area [verify]
@@ -127,3 +131,5 @@ tags:
 
 [^janis104]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 104, Neurotoxins. Mechanism, products and dilutions, FDA dosing, contraindications, antibodies, onset and duration, injection sites and doses by area, danger zones, complications.
 [^neliganv2-8.3]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 8.3, Injectables and resurfacing techniques: Botulinum toxin/neurotoxins.
+[^grabb48]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 48, Botulinum Toxin.
+[^michigan32]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 32, Non-Operative Facial Rejuvenation.

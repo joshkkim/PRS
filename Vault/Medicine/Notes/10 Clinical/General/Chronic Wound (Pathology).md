@@ -229,6 +229,8 @@ tags:
 - Swabs lie: culture tissue or bone.
 - Topical oxygen raises tissue oxygen only ~2 mm into the wound bed[^neliganv1-15]
 - Flap closure of chronic pressure wounds recurs often if offloading fails: confirm compliance first[^neliganv1-15]
+- Exposed bone carries a >85% chance of osteomyelitis; calciphylaxis causes chronic wounds in ESRD[^michigan2]
+- Revascularize before debriding ischemic wounds; antibiotics only for active infection[^michigan2]
 
 ## Related
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Hidradenitis Suppurativa (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Pressure Injury (Pathology)]]
@@ -250,6 +252,7 @@ tags:
 [^janis2]: Janis JE, Harrison B, Barker JC. General Management of Complex Wounds. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 2 — wound evaluation, labs (glucose, albumin, prealbumin), imaging, diagnostic tests (ABI, TBI, TcPO2), cultures, biopsy (Marjolin), wound bed preparation, reconstructive ladder.
 [^janis68]: Stranix JT, Reddy G. Foot Ulcers. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 68 — probe-to-bone test (Lavery et al., *Diabetes Care* 2007;30(2):270–274, as printed in the chapter's reference list).
 [^neliganv1-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 15, Wound healing.
+[^michigan2]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 2, Surgical Techniques and Wound Management.
 
 #### Further Reading
 - Schultz GS, Sibbald RG, Falanga V, et al. Wound bed preparation: a systematic approach to wound management. *Wound Repair Regen.* 2003;11(Suppl 1):S1–S28. PMID 12654015. [DOI](https://doi.org/10.1046/j.1524-475X.11.s2.1.x)

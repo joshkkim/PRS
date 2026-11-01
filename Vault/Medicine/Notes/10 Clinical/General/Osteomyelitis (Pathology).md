@@ -92,6 +92,7 @@ tags:
 - Do not cover infected bone; debride, culture, then cover
 - Serial debridement until the bed is clean before definitive coverage[^neliganv4-2]
 - Vascularized iliac crest is limited by shape, length (<10–12 cm), and donor morbidity compared with fibula[^neliganv4-2]
+- MRI is preferred over CT for combined soft-tissue and bone involvement (higher sensitivity)[^grabb2]
 
 ## Related
 - Pathology: [[Chronic Wound (Pathology)]] · [[Pressure Injury (Pathology)]] · [[Septic Arthritis (Pathology)]]
@@ -115,3 +116,4 @@ tags:
 [^janis66]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 66. Bone biopsy benchmark; MRI for extent.
 [^janis68]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 68, Foot Ulcers. Charcot mimics osteomyelitis.
 [^neliganv4-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 2, Management of lower extremity trauma.
+[^grabb2]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 2, Basic Science of Wound Healing and Management of Chronic Wounds.

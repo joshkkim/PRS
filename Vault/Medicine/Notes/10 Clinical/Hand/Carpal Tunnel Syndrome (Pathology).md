@@ -183,6 +183,9 @@ tags:
 - Postop flare (pain, stiffness, swelling from reinnervation hypersensitivity) → hand therapy, occasionally a short oral steroid burst[^greens28]
 - Positive NCS predicts a good surgical response, especially with profound findings[^neliganv6-21]
 - The median nerve may divide in the forearm or within the tunnel (bifid nerve)[^neliganv6-21]
+- Persistent symptoms after release: consider proximal median compression in the forearm or cervical disk disease[^janis92]
+- Palmar cutaneous branch arises 4–5 cm proximal to the wrist (spared in CTS); Phalen positive within 60 s[^michigan42]
+- Double crush: a proximal lesion (e.g., thoracic outlet) lowers the threshold at the carpal tunnel[^michigan42]
 
 ## Attending Preferences
 ### Open Questions
@@ -209,3 +212,5 @@ tags:
 [^optech26]: Lipira AB, Ko JH. Carpal Tunnel Release. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Ch. 26. Anatomy (tunnel boundaries, recurrent motor branch patterns with percentages, palmar cutaneous branch), pathogenesis, history and examination, electrodiagnostic criteria, differential, nonoperative care (neutral splint, dexamethasone), open, endoscopic, and hypothenar fat flap technique, pearls and pitfalls, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^greens28]: *Green's Operative Hand Surgery*, 8th ed. Ch. 28, Compression Neuropathies. Motor-branch patterns, palmar cutaneous branch variants, steroid neurotoxicity, nerve gliding, open vs endoscopic meta-analysis, postoperative flare and pillar pain, electrodiagnostic amplitudes.
 [^neliganv6-21]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 21, Nerve entrapment syndromes.
+[^janis92]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 92, Upper Extremity Compression Syndromes.
+[^michigan42]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 42, Nerve Injuries, Compression Syndromes, and Tendon Transfers.

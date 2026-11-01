@@ -90,6 +90,10 @@ Chronic deformity after closed injury[^janis81]
 - PIP arthroplasty in a boutonnière often disappoints[^greens55]
 - Neligan: splint central slip injuries 6–8 weeks; repair central slip lacerations under WALANT to confirm full active extension[^neliganv6-10]
 - Boutonnière forms as the proximal phalanx head herniates through the central slip defect[^neliganv6-10]
+- Central slip disruption lets the lateral bands sublux volarly[^grabb90]
+- Distal to the MCP, extensor excursion is minimal (~0.6 mm per 10° of DIP flexion): small length errors matter[^grabb90]
+- Lateral bands are held dorsally over the middle phalanx by the triangular ligament; its attenuation lets them sublux volarly[^michigan40]
+- Transarticular K-wire across the PIP is an alternative to splinting[^michigan40]
 
 ## Related
 - Pathology: [[Mallet Finger (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Swan-Neck Deformity (Pathology)]]
@@ -111,3 +115,5 @@ Chronic deformity after closed injury[^janis81]
 [^janis98]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 98, Rheumatoid Arthritis. Mechanism, function vs swan-neck, staged treatment, thumb type I.
 [^greens55]: *Green's Operative Hand Surgery*, 8th ed. Ch. 55. Correction of boutonnière deformity is difficult; PIP arthroplasty with boutonnière gives poor results.
 [^neliganv6-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 10, Extensor tendon injuries.
+[^grabb90]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 90, Extensor Tendon Repair and Reconstruction.
+[^michigan40]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 40, Tendon Injuries and Tendonitis.

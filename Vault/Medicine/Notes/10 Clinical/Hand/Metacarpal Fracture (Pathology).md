@@ -186,6 +186,9 @@ tags:
 - Immobilization rarely >3 weeks; >60% of metacarpal fractures immobilized longer lost significant hand function (Wright)[^greens7]
 - Other operative indications: shortening 2–3 mm, articular step-off >1 mm, >25% articular involvement, multiple fractures[^neliganv6-7]
 - Boxer's fractures are stable impaction fractures; distal shaft and neck fractures angulate apex dorsal from intrinsic pull[^neliganv6-7]
+- 70% occur between ages 11 and 45; boxer's fractures can often be treated with a soft wrap with equal results[^janis76]
+- Metacarpal fractures are 30–40% of hand fractures, a quarter of them small-finger neck fractures[^michigan39]
+- Safe-position splinting: wrist ~30° extension, MPs >80° flexion (Michigan; other sources 60–70°), IPs extended[^michigan39]
 
 ## Attending Preferences
 ### Open Questions
@@ -211,6 +214,8 @@ tags:
 [^optech8]: Fowler JR, Kaufmann RA. Open Reduction for Carpometacarpal Joint Dislocation. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 8 — CMC flexion-extension arcs (index 11°, long 7°, ring 20°, small 44°).
 [^greens7]: *Green's Operative Hand Surgery*, 8th ed. Ch. 7, Fractures of the Metacarpals and Phalanges. Fracture distribution, acceptable neck angulation by digit, Jahss position, immobilization duration, K-wire complication rates.
 [^neliganv6-7]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 7, Hand fractures and joint injuries.
+[^janis76]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 76, Metacarpal And Phalangeal Fractures.
+[^michigan39]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 39, Fractures and Dislocations of the Hand and Wrist.
 
 #### Further Reading
 - Jahss SA. Fractures of the metacarpals: a new method of reduction and immobilization. *J Bone Joint Surg.* 1938;20(1):178–186. — the flexed-MCP ("Jahss") reduction. [DOI](https://doi.org/10.2106/00004623-193820010-00021)

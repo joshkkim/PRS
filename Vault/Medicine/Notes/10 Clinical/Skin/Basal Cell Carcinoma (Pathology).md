@@ -93,6 +93,7 @@ High risk for recurrence (BCC and SCC)[^janis20]
 - Never close with a flap before the margin is confirmed
 - Gorlin patients: avoid radiation[^janis20]
 - Dermoscopy aids diagnosis of BCC, seborrheic keratosis, and vascular lesions; differentiate BCC from SCC, which can mimic it[^neliganv1-29]
+- BCC: ~80% of US nonmelanoma skin cancer, lifetime incidence 28–33%; head and neck 80%, trunk 15%[^grabb17]
 
 ## Related
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Melanoma (Pathology)]]
@@ -107,3 +108,4 @@ High risk for recurrence (BCC and SCC)[^janis20]
 
 [^janis20]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 20. BCC epidemiology, Gorlin syndrome, recurrence risk table (NCCN), subtypes, treatment modalities, margins, Mohs indications.
 [^neliganv1-29]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 29, Benign and malignant nonmelanocytic tumors of the skin and soft tissue.
+[^grabb17]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 17, Benign and Malignant Dermatologic Conditions.

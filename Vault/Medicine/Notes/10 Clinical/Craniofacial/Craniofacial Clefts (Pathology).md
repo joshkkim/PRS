@@ -89,6 +89,9 @@ Goals: secure airway, protect vital structures, restore skeleton, separate oral,
 - Cranial number = 14 minus facial number for the paired extensions
 - Treacher Collins: **TCOF1** in ~90%, POLR1C/POLR1D in ~2%[^neliganv3-24]
 - Rare clefts vary too much for a standard algorithm: plan by the soft-tissue and bony components of each cleft[^neliganv3-24]
+- Normal adult interdacryon distance ~28 mm (men), 25 mm (women); >25 mm is abnormal in a growing child[^grabb30] [verify]
+- Brain is ~25% of adult size at birth, 50% at 6 months, 75% at 1 year: why early vault surgery works[^michigan27]
+- Helmets must be worn >23 h/day[^michigan27]
 
 ## Related
 - Pathology: [[Cleft Lip (Pathology)]] · [[Cleft Palate (Pathology)]] · [[Craniosynostosis (Pathology)]] · [[Dermoid Cyst (Pathology)]] · [[Microtia (Pathology)]]
@@ -103,3 +106,5 @@ Goals: secure airway, protect vital structures, restore skeleton, separate oral,
 
 [^janis27]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 27, Craniofacial Clefts. Embryology, Tessier classification 0–14 and 30, Tessier 7 epidemiology, Treacher Collins, Goldenhar, reconstruction goals and timing.
 [^neliganv3-24]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 24, Craniofacial clefts.
+[^grabb30]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 30, Craniofacial Clefts and Orbital Hypertelorism.
+[^michigan27]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 27, Craniosynostosis and Craniofacial Syndromes.

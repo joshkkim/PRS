@@ -352,6 +352,7 @@ Clinically node-positive at presentation ──► core/FNA confirmation ──�
 - Lymphedema prevention at ALND: reverse lymphatic mapping, immediate lymphatic reconstruction[^grabb65]
 - Candidates: two-stage implant = thin, non- or mildly ptotic, prophylactic or bilateral; autologous = moderate BMI, large ptotic breast, prior radiation[^aspsbc]; prepectoral = **BMI <30**
 - Contralateral prophylactic mastectomy shows a survival advantage only in high-risk women; NCCN discourages it otherwise[^neliganv5-17]
+- Risk markers: atypical hyperplasia, prior contralateral breast, uterine, ovarian, or salivary cancer; first-degree relative with breast cancer raises RR markedly[^michigan35]
 
 ## Postop
 ##### Physical Examination
@@ -470,6 +471,7 @@ Clinically node-positive at presentation ──► core/FNA confirmation ──�
 [^aspsanat]: ASPS EdNet Faculty Discussion & Study Guide, *IX.A Breast: General Principles (Anatomy)* (E. Luce). Source for the axillary tail of Spence / foramen of Langer, medial vs. lateral pectoral nerve naming and territories, the long thoracic nerve's ~3 cm separation from the thoracodorsal, the T4 lateral cutaneous branch as the critical NAC nerve, the superficial-fascia lamellae, the clavipectoral fascia relationship, and Würinger's septum at the 5th rib. In `Inservice/ASPS study guides/`.
 [^moo]: Moo TA, Nelson JA, Sevilimedu V, et al. Strategies to avoid mastectomy skin-flap necrosis during nipple-sparing mastectomy. *Br J Surg.* 2023;110(7):831–838. PMID 37178195. Prospective, 299 patients / 515 NSMs; modifiable predictors of necrosis on multivariable analysis: sacrificing the second intercostal perforator (P = 0.006), greater expander fill (P < 0.001), non-lateral IMF incision (P = 0.003). [DOI](https://doi.org/10.1093/bjs/znad107)
 [^neliganv5-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 17, Preoperative evaluation and planning for breast reconstruction following mastectomy.
+[^michigan35]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 35, Breast Disease.
 
 #### Further Reading
 - Halsted WS. I. The Results of Operations for the Cure of Cancer of the Breast Performed at the Johns Hopkins Hospital from June, 1889, to January, 1894. *Ann Surg.* 1894;20(5):497–555. The founding description of the radical mastectomy and the centrifugal-spread model it rested on. (Verified via PubMed, PMID 17860107.) [DOI](https://doi.org/10.1097/00000658-189407000-00075)

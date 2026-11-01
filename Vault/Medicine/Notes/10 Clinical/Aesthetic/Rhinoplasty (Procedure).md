@@ -297,6 +297,11 @@ tags:
 - Dallas aftercare: head on two pillows 7 days; bloody discharge 3–4 days; **no sniffing or blowing 2 weeks**; no strenuous activity 3 weeks; no pressure on the nose 6 weeks[^dallas]
 - Neligan postop: head >30° and cold compresses for 48 h; edema-related obstruction → corticosteroid nasal spray 7–14 days; topical decongestants ≤7 days (rebound congestion)[^neliganv2-19]
 - Follow-up at 1, 3, 6 months, 1 year, then every 1–2 years[^neliganv2-19]
+- Resecting equal lengths of medial and lateral crura reduces projection without changing rotation[^janis115]
+- Dorsal aesthetic lines: two gently curved, divergent lines from the medial brow to the tip-defining points[^janis115]
+- Close the transcolumellar incision by halving for precise alignment[^janis115]
+- Measure radix position at the supratarsal fold level (~6 mm above the medial canthus), not the existing nasion; set the nasion first[^michigan30]
+- After a transcolumellar incision the tip depends on the lateral nasal arteries: stay deep to them[^michigan30]
 
 ## Postop
 ##### Physical Examination
@@ -396,3 +401,5 @@ tags:
 [^ot-ref]: *Operative Techniques in Plastic Surgery*, Ch. 53 — Indications and Technique for Treating the Narrow Midvault in Closed Rhinoplasty: leave a minimum **15 mm** width of undissected septal cartilage and mucoperichondrium along the dorsum to avoid collapse when unhealed septal fractures are present.
 [^dallas]: *Dallas Rhinoplasty: Nasal Surgery by the Masters*, 4th ed. Ch. 6, Nasofacial Proportions and Systematic Nasal Analysis; Ch. 8, Postoperative Management; Ch. 38, Why Primary Rhinoplasty Fails. Tip projection and columellar-lobular angle, bony vault to alar base width, lip–chin relationship, tranexamic acid pledget, aftercare instructions.
 [^neliganv2-19]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 19, Open technique rhinoplasty.
+[^janis115]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 115, Rhinoplasty.
+[^michigan30]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 30, Rhinoplasty.

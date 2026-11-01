@@ -98,6 +98,9 @@ tags:
 - **Adhesions** are the most common complication; tenolysis after fracture improved TAM by only 31%; zones 5–7 regain ~80% of motion[^greens5]
 - Extensor tenolysis improves motion ~31% on average, only ~21% when a capsulotomy is also needed[^neliganv6-10]
 - Chronic mallet with swan neck and an unrepairable terminal tendon: central slip tenotomy (Fowler) can rebalance[^neliganv6-10]
+- Missing central slip segment: centralize the lateral bands over the PIP or use a small tendon graft[^grabb90]
+- After nonoperative mallet care a stable ~10° lag is an expected outcome[^grabb90]
+- Extensor repair splint: wrist ~45° extension, MP in slight hyperextension (involved joints in extension)[^michigan40]
 
 ## Postop
 - Splinting by zone (table above); dynamic or relative-motion splints for zones IV–VII reduce adhesions[^janis81]
@@ -128,3 +131,5 @@ tags:
 [^janis81]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 81, Extensor Tendon Injuries. Anatomy, zones I–IX, zone-specific repair and splinting, sagittal band classification and splinting, fight bite, complications and outcomes.
 [^greens5]: *Green's Operative Hand Surgery*, 8th ed. Ch. 5, Extensor Tendon Injury. Extensor mechanism thickness by zone, MP hyperextension reserve, EDC glide with MP flexion, relative motion protocol, dynamic vs static splinting trials, adhesions and tenolysis, outcomes by zone.
 [^neliganv6-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 10, Extensor tendon injuries.
+[^grabb90]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 90, Extensor Tendon Repair and Reconstruction.
+[^michigan40]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 40, Tendon Injuries and Tendonitis.

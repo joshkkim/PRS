@@ -58,6 +58,9 @@ tags:
 - Pressures with diastolic BP if measured
 - CK, K, Cr
 - What has been removed or loosened
+- Clinical signs alone predict compartment syndrome poorly (PPV ~21%; pressures ~29%, 2023 meta-analysis): all the P's need not be present[^grabb102]
+- Absolute pressure >30 mm Hg would have led to 43% unnecessary fasciotomies: use ΔP; exclude primary arterial and nerve injury[^grabb102]
+- Volar forearm fasciotomy should also release the carpal tunnel, angled across the wrist crease to avoid contracture[^michigan48]
 
 ## Procedure
 #### Pressure Measurement
@@ -98,3 +101,5 @@ tags:
 - Michigan Manual 2e, Ch 48: Hand Infections, Compartment Syndrome, and High-Pressure Injections
 
 [^janis91]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 91, Compartment Syndrome. Etiology, exam, sign combinations, labs, pressure thresholds, timing of necrosis, cast removal, compartments and fasciotomy.
+[^grabb102]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 102, Compartment Syndrome of the Upper Extremity.
+[^michigan48]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 48, Hand Infections, Compartment Syndrome, and High-Pressure Injections.

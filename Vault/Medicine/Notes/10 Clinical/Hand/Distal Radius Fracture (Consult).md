@@ -80,6 +80,7 @@ tags:
 - Nondisplaced fractures in a cast: thumb extensor rupture in up to **5%** [verify: Green's text reads EPB; classically EPL][^greens15]
 - Reduce displaced fractures before deciding on surgery; test DRUJ stability in every case[^neliganv6-8]
 - MRI negative predictive value for SL injury is only 72–94%: it cannot fully exclude it[^neliganv6-8]
+- Normal lateral: volar tilt ~11°, teardrop angle ~70°; note dorsal comminution[^michigan39]
 
 ## Procedure
 #### Hematoma Block and Closed Reduction
@@ -130,3 +131,4 @@ tags:
 [^grabb88]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 88, Distal Radius and Forearm Fractures. Postreduction shortening >3 mm, dorsal tilt >10°, step-off >2 mm.
 [^greens15]: *Green's Operative Hand Surgery*, 8th ed. Ch. 15, Distal Radius Fractures. Age and instability, hematoma block, immobilization sequence, early collapse surveillance, CT, associated intercarpal ligament injuries, tendon rupture after casting.
 [^neliganv6-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 8, Fractures and dislocations of the wrist and distal radius.
+[^michigan39]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 39, Fractures and Dislocations of the Hand and Wrist.

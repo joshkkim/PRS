@@ -211,6 +211,7 @@ tags:
 - MRI or CT is seldom needed for decisions[^greens11]
 - Typical patient: woman 50–70 with progressive thumb pain limiting ADLs[^neliganv6-18]
 - Trapeziectomy-based procedures report 91–93% long-term satisfaction[^neliganv6-18]
+- Fuse where stability matters, replace where motion matters (middle, ring, small for power grip); thumb CMC and IP joints are most often affected[^michigan43]
 
 ## Attending Preferences
 ### Open Questions
@@ -234,3 +235,4 @@ tags:
 [^janis99]: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 99 — Osteoarthritis: incidence, clinical history, imaging, nonoperative treatment, first CMC joint (ligaments, examination, Table 99.1 radiographic staging, Box 99.1 surgical options, trapezial resection, ligament reconstruction, osteotomy, LRTI and Weilby suspension, fusion, arthroplasty), key points.
 [^greens11]: *Green's Operative Hand Surgery*, 8th ed. Ch. 11, Treatment of the Osteoarthritic Hand and Thumb. Thumb CMC prevalence, joint loading in pinch, volar-half degeneration, steroid vs saline injection, imaging.
 [^neliganv6-18]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 18, Osteoarthritis in the hand and wrist.
+[^michigan43]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 43, Rheumatoid Arthritis, Osteoarthritis, and Dupuytren’s Contracture.

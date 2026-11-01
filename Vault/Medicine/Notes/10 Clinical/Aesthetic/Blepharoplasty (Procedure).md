@@ -282,6 +282,9 @@ tags:
 - Schirmer at 5 min: **>15 mm normal**, 5–10 mm borderline, **<5 mm** hyposecretion[^neliganv2-13]
 - Remove only a 1–2 mm sliver of orbicularis, in proportion to the skin; over-resection hollows the lid[^neliganv2-13]
 - Canthal fixation: lateral retinaculum inserts 4–5 mm inside the orbital rim; anchor there, more anteriorly in a prominent eye[^neliganv2-13]
+- Preserve pretarsal orbicularis (blink); avoid over-resecting fat (hollow, aged look)[^janis110]
+- Lateral fullness from lacrimal gland ptosis → glandulopexy, not resection (dry eye)[^janis110]
+- Michigan norms: brow ~22–25 mm above midpupil; palpebral fissure 12–14 mm vertical, 28–30 mm horizontal; eyelid skin 0.5–0.7 mm[^michigan34]
 
 ## Postop
 ##### Immediate
@@ -379,3 +382,5 @@ tags:
 [^mejia]: Mejia JD, Egro FM, Nahai F. Visual loss after blepharoplasty: incidence, management, and preventive measures. *Aesthet Surg J.* 2011;31(1):21-29. 752,816 cases; visual loss ~**0.0052% (≈1:20,000)**; **hypertension the main risk factor**, retrobulbar hemorrhage the main cause; treat as a surgical emergency. (Via PubMed.) [DOI](https://doi.org/10.1177/1090820X10391212)
 [^grabb51]: Grabb & Smith's Plastic Surgery, 9th ed., Part 5, Ch. 51 — Blepharoplasty. Normative measurements (fissure 8–10 mm, fold 6–7 mm, MRD1 4 mm, levator excursion 10–15 / 5–10 / <5 mm), brow position, marking limits, lateral-to-medial skin elevation, lateral orbicularis window, nasal fat only, revolumization technique, revision principles.
 [^neliganv2-13]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 13, Blepharoplasty. Lid fold height, lid–limbus relationships, pretarsal show, Schirmer thresholds, anchor blepharoplasty, orbicularis excision, lateral retinaculum and tarsal strap anatomy.
+[^janis110]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 110, Blepharoplasty.
+[^michigan34]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 34, Periocular Rejuvenation: Brow Lift and Blepharoplasty.

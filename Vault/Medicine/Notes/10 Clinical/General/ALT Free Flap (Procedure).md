@@ -77,6 +77,10 @@ tags:
 - Thick flap in obese patients → bulky inset; thin primarily or debulk later[^flaps59]
 - Pedicle twist on inset
 - Surgical delay: blood flow into the delayed territory peaks at ~1 week[^neliganv1-24]
+- Minimum perforator external diameter ~0.5 mm; perforator flaps can be large (up to 25 × 35 cm), sensate, flow-through, or chimeric[^janis5]
+- Free flap planning: assess recipient vessel size, orientation, flow, and whether they are end vessels[^grabb7]
+- ALT: 1–3 perforators ~5 cm apart, 1.5 cm lateral to the ASIS–superolateral patella line; "B" perforator at the midpoint[^michigan5]
+- Descending branch of the LCFA is dominant in 57–100%; pedicle 7.5–20.5 cm, ~3.3 mm diameter; can be raised adipofascial[^michigan5]
 
 ## Postop
 - Flap monitoring (clinical, Doppler) per protocol; see [[Free Flap Take-Back (Procedure)]] for compromise
@@ -104,3 +108,6 @@ tags:
 
 [^flaps59]: Wei and Mardini, *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 59, Anterolateral and Anteromedial Thigh Flaps. Pedicle anatomy and dimensions, perforator types, landmarks, sensory and motor nerves, thinning, width for primary closure, chimeric options.
 [^neliganv1-24]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 24, Flap physiology, classification, and applications.
+[^janis5]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 5, Perforator Flaps.
+[^grabb7]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 7, Principles of Flap Reconstruction: Muscle Flaps, Myocutaneous Flaps, and Fasciocutaneous Flaps.
+[^michigan5]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 5, Perforator Flaps.

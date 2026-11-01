@@ -229,6 +229,7 @@ tags:
 - Kerecis = decellularized Atlantic cod skin, Omega-3-rich, **no viral/cultural barriers** (non-mammalian).
 - Integra = bovine collagen + chondroitin-6-sulfate GAG dermis with a silicone "epidermis"; silicone off and graft at 2–4 weeks.[^gs6][^janis9]
 - Eschar is a nidus for colonization: debride to viable tissue; cultured keratinocyte coverage is fragile and costly, so plan definitive coverage[^neliganv1-15]
+- Debride back to viable, bleeding tissue; Fournier gangrene can progress to scrotal necrosis within 24–30 h[^michigan52]
 
 ## Postop
 ##### Between debridements (acute phase)
@@ -299,3 +300,4 @@ tags:
 [^janis9]: Biomaterials. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 9 — "Dermal Regenerative Scaffolds." Integra: neovascularization by 3 weeks; silicone removed at 2–4 weeks when the neodermis is "salmon pink"; silicone fraying and granulation buds at staple sites as readiness signs.
 [^janis21]: Burns. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 21, Table 21.3. Integra forms neodermis in 10 days to 3 weeks, then is covered with a thin STSG (<0.008 inch) at a second operation.
 [^neliganv1-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 15, Wound healing.
+[^michigan52]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 52, Necrotizing Soft Tissue Infections.

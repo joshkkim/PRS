@@ -241,6 +241,10 @@ tags:
 - Join the limbs ~2–4 cm above the IMF and stay well above it: the fold rises after closure[^neliganv5-8]
 - Ideal nipple-to-IMF: ~7 cm for a B cup, ~9 cm for a C; a 14 cm areolar opening ≈ 4.5 cm areola, 16 cm ≈ 5 cm[^neliganv5-8]
 - Vertical puckers come from subcutaneous excess left inferiorly; ~5% need revision, which is minor[^neliganv5-8]
+- Superomedial pedicle base 6–10 cm, carried slightly lateral to the meridian[^janis54]
+- Large pendulous breasts: the superior flap recoils after elevation; plan for it at marking[^janis54]
+- Compromised nipple at closure: loosen and reclose after 2–3 days of edema resolution, or convert to free nipple graft[^janis54]
+- ~30% cannot breastfeed after reduction (similar to untreated macromastia); move the meridian medially if >10–12 cm from midline[^michigan36]
 
 ## Postop
 ##### Physical Examination
@@ -326,3 +330,5 @@ tags:
 [^mandelbaum]: Mandelbaum M, Henderson PW. Modified superomedial pedicle breast reduction or mastopexy for patients with medially positioned nipple areola complex. *Eplasty.* 2022;22:e14. **Medial canting of both Wise vertical limbs + broadening the pedicle base** creates sufficient NAC arc of rotation; 16 breasts, no partial/complete NAC loss. (Via PubMed; PMC9118024.)
 [^grabb63]: Myers PL, Ramanadham SR. Breast Reduction. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 6, Ch. 63. Anatomy, evaluation, counseling and insurance, Wise/vertical/periareolar markings, pedicle options, operative technique (inferior Wise, superomedial Wise, superomedial vertical), free nipple grafting, liposuction, postoperative care, complication rates, secondary and adolescent reduction, health equity. Cited studies named as printed in the chapter's reference list.
 [^neliganv5-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 8, Vertical scar reduction mammaplasty. Nipple marking from the upper breast border, SSN–N lengthening, staying above the IMF, areolar opening, vertical limb length, pucker revisions, pedicle sensation, base diameter.
+[^janis54]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 54, Breast Reduction.
+[^michigan36]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 36, Reduction Mammoplasty, Augmentation Mammoplasty, and Mastopexy.

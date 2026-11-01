@@ -78,6 +78,10 @@ tags:
 - Patients need long-term follow-up (mucoceles can appear years later)
 - Isolated posterior table fractures are rare (<10%); the posterior table and anterior cranial base are one continuous structure: treat them together[^neliganv3-1]
 - Cranialization: remove the posterior table, strip the mucosa, and rebuild the anterior cranial base with bone graft and rigid fixation[^neliganv3-1]
+- Treat by anterior table, posterior table, and nasofrontal duct status[^grabb35]
+- Anterior table + duct obstruction → ORIF with obliteration (strip all mucosa); posterior table + duct obstruction → cranialization regardless of displacement or CSF leak[^grabb35]
+- Frontal sinus fractures need 800–2200 lb, 2–3× any other facial bone (Michigan; Facial Trauma page quotes 800–1600 lb)[^michigan28]
+- Thick anterior table, thinner posterior table and floor; the nasofrontal duct is posteromedial through the anterior ethmoid[^michigan28]
 
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[NOE Fracture (Pathology)]]
@@ -95,3 +99,5 @@ tags:
 [^janis35]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 35. Frontal sinus anatomy, presentation, CT evaluation, treatment algorithm (ORIF, obliteration, cranialization), no bone cement, pediatric.
 [^ellis6]: Ellis E, Zide MF. *Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 6, Coronal Approach.
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
+[^grabb35]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 35, Skeletal and Soft Tissue Injuries of the Face.
+[^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.

@@ -69,6 +69,10 @@ tags:
 - OR and anesthesia contacted; consent for re-exploration, vein graft, thrombolysis, possible flap loss
 - Vasospasm complicates 5–10% of microsurgical cases; prevent with warmth (core >36°C), volume, and analgesia[^neliganv1-25]
 - Topical heparin binds endothelium (half-life ~5 h): apply as soon as the vessels are divided[^neliganv1-25]
+- Smokers do not lose more free flaps but have ~50% more wound-healing problems; smoking after digital replant → 80–90% failure[^janis8]
+- If the pedicle would be under tension, use an interposition vein graft (tension causes thrombosis)[^janis8]
+- Monitoring: hourly nursing checks for 24–48 h plus periodic surgeon checks[^michigan6]
+- Couplers come in 1–4 mm rings (vessels ~0.8–4.3 mm); loupes (3.5×) suffice for vessels >1 mm[^michigan6]
 
 ## Procedure
 #### Bedside
@@ -108,3 +112,5 @@ tags:
 
 [^takeback]: As summarized and cited on [[Free Flap Take-Back (Procedure)]] (Grabb Ch. 5; Chen and Bui salvage series): timing, venous vs arterial frequency and salvage, clinical signs, bedside measures, leeches, thrombolysis.
 [^neliganv1-25]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 25, Principles and techniques of microvascular surgery.
+[^janis8]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 8, Basics of Microsurgery.
+[^michigan6]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 6, Microsurgery, Endoscopic Surgery, and Robotic Surgery.

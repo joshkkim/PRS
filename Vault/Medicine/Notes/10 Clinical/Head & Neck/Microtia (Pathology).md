@@ -87,6 +87,7 @@ tags:
 - Hearing first, then the ear
 - Auricular hillocks fuse at 6–8 weeks of gestation; a prosthesis remains a primary or secondary option[^neliganv3-4]
 - Rib framework complications: skin necrosis ~0.16%, frame exposure ~0.96%, infection ~0.9%[^neliganv3-4]
+- Ear anomalies occur in nearly 50% of newborns; separate deformations (moldable early) from malformations (microtia, anotia)[^grabb56]
 
 ## Related
 - Pathology: [[Craniofacial Clefts (Pathology)]]
@@ -102,3 +103,4 @@ tags:
 
 [^janis32]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 32, Microtia. Epidemiology, embryology, hearing, syndromes, classification, timing, Nagata and Brent technique, porous polyethylene outcomes, complications.
 [^neliganv3-4]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 4, Auricular construction.
+[^grabb56]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 56, Concepts in Treating Common Congenital Ear Pathology.

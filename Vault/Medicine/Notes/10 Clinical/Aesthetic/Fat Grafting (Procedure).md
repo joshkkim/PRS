@@ -260,6 +260,9 @@ tags:
 - 1987 ASPS ban reversed by Coleman and Saboeiro 2007[^coleman2007]; Rigotti: fat and ADSCs reverse radiation damage[^rigotti]
 - Warn breast patients that benign fat necrosis and calcification may show on imaging
 - Neligan harvest infiltrate: 0.2% lidocaine with 1:200,000 epinephrine[^neliganv1-22]
+- Structural fat: blunt 17-gauge cannula with one aperture just proximal to the tip; Coleman III (flat tip) for scar and fibrous tissue[^janis107]
+- Long cannulas raise torque on the Luer-Lok and can snap the syringe tip[^janis107]
+- Lay fat in many small passes for vascular contact; inject through a smaller cannula than used for harvest[^michigan9]
 
 ## Postop
 - Protect the graft from pressure/shear early (no direct pressure on grafted breast/buttock); **donor-site compression garment**; monitor for infection and contour.
@@ -356,3 +359,5 @@ tags:
 [^kaur]: Kaur S, Rubin JP, Gusenoff J, Sommers CA, Shamsunder MG, Hume KM, Mehrara BJ. The General Registry of Autologous Fat Transfer: concept, design, and analysis of fat grafting complications. *Plast Reconstr Surg.* 2022;149(6):1118e–1129e. PMID 35404336. GRAFT registry (ASPS / Plastic Surgery Foundation, launched October 2015); 7052 fat grafting procedures from 247 practices, October 2015–November 2019; overall complication rate 5.01%; breast 7.29%, buttocks 4.19%, face 1.94%, other 2.86%. Breast: oil cysts 2.68%, infections 1.64% the commonest. Risk, III. (Verified via PubMed.) [DOI](https://doi.org/10.1097/PRS.0000000000009162)
 [^agha]: Agha RA, Fowler AJ, Herlin C, Goodacre TEE, Orgill DP. Use of autologous fat grafting for breast reconstruction: a systematic review with meta-analysis of oncological outcomes. *J Plast Reconstr Aesthet Surg.* 2015;68(2):143–161. PMID 25591409. Cited here for the radiographic-surveillance burden as relayed in Grabb & Smith Ch. 71 — over 80% of patients with radiographic abnormalities required additional interim mammography and almost 20% required biopsy. The primary-source figures were taken from that chapter's summary rather than from the full text. (Record verified via PubMed.) [DOI](https://doi.org/10.1016/j.bjps.2014.10.038)
 [^neliganv1-22]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 22, Repair and grafting fat and adipose tissue.
+[^janis107]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 107, Fat Grafting.
+[^michigan9]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 9, Fat Grafting and Adipose-Derived Stem Cells.

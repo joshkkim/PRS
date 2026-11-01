@@ -200,6 +200,8 @@ Perforator preservation as the determinant of hemisoleus reliability: Pu.[^pumid
 - Plantaris tendon marks the gastrocnemius–soleus plane.
 - Leg thirds (Neligan): gastrocnemius proximal, soleus middle, free flap distal[^neliganv4-5]
 - The dominant soleus pedicles enter the upper third of both bellies; find the plane by following plantaris between gastrocnemius and soleus[^neliganv4-5]
+- Muscle vs fasciocutaneous coverage: similar overall outcomes in the largest series (518 flaps); fasciocutaneous had fewer complications in the foot and ankle[^janis67]
+- Avoid lower extremity muscle flaps in runners who wish to continue, and trunk or arm muscle flaps in paraplegic patients[^grabb7]
 
 ## Postop
 ##### Activity Restrictions
@@ -247,6 +249,8 @@ Perforator preservation as the determinant of hemisoleus reliability: Pu.[^pumid
 [^songpu]: Song P, Pu LLQ. The Soleus Muscle Flap: An Overview of Its Clinical Applications for Lower Extremity Reconstruction. *Ann Plast Surg.* 2018;81(6S Suppl 1):S109–S116. Algorithmic local-vs-free decision; medial hemisoleus reliable for middle-to-distal-third leg wounds. (Via PubMed.) [DOI](https://doi.org/10.1097/SAP.0000000000001499)
 [^optech726]: Nazerali R, Pu LLQ. Soft Tissue Coverage of Lower Leg—Soleus Flap. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 7 Ch. 26 — anatomy (bellies, origins, insertions, proximal axial and distal segmental supply, innervation), angiogram for distally based flaps, <50 cm² indication, frog-leg positioning, incision 2 cm off the medial tibial border, division levels, raphe split, limited perforator division, tendon repair to the lateral half, reversed-flap pivot perforator, half-buried mattress inset, fascial scoring, postoperative immobilizers, elevation and warming, 2-hour operating time, ~20% distal necrosis in distally based flaps.
 [^neliganv4-5]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 5, Reconstructive surgery: lower extremity coverage.
+[^janis67]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 67, Lower Extremity Reconstruction.
+[^grabb7]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 7, Principles of Flap Reconstruction: Muscle Flaps, Myocutaneous Flaps, and Fasciocutaneous Flaps.
 
 #### Further Reading
 - McCraw JB, Fishman JH, Sharzer LA. The versatile gastrocnemius myocutaneous flap. *Plast Reconstr Surg.* 1978;62(1):15–23. Foundational description of reliable direct local leg muscle flaps. (Via PubMed.) [DOI](https://doi.org/10.1097/00006534-197807000-00002)

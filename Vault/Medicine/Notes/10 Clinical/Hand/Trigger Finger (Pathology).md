@@ -167,6 +167,7 @@ tags:
 - Congenital trigger thumb: fixed IP flexion with a palpable **Notta nodule**; a separate entity from adult triggering[^greens56]
 - A1 injection (Neligan): 0.25 mL triamcinolone + 0.25 mL 1% plain lidocaine[^neliganv6-20]
 - No active triggering but work-attributed symptoms → conservative care[^neliganv6-20]
+- Percutaneous release is contraindicated in the thumb and index (digital nerve risk)[^michigan40]
 
 ## Attending Preferences
 ### Open Questions
@@ -190,3 +191,4 @@ tags:
 [^optechra]: Ambani SW, Chung KC. Rheumatoid Arthritis of the Hand and Wrist. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 24 — pearls and pitfalls: trigger finger in rheumatoid arthritis (synovitis or nodules, flexor synovectomy through sheath windows, do not completely release A1).
 [^greens56]: *Green's Operative Hand Surgery*, 8th ed. Ch. 56, Tendinopathy. Trigger digit: open and percutaneous release outcomes, persistent and recurrent triggering, thumb radial digital nerve depth, pediatric trigger digits; de Quervain: histology, separate compartments, release technique, tendon subluxation, postoperative protocol, outcomes; intersection syndrome.
 [^neliganv6-20]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 20, Occupational disorders of the hand.
+[^michigan40]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 40, Tendon Injuries and Tendonitis.

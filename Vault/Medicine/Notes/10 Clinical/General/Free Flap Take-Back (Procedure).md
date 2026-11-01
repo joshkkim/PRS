@@ -297,6 +297,9 @@ tags:
 - Ischemia tolerance: bone > fasciocutaneous > muscle.
 - Vasospasm prevention at re-exploration: normothermia (>36°C), euvolemia, analgesia; topical heparin as soon as vessels are divided[^neliganv1-25]
 - With two venae comitantes, let the non-dominant one drain into gauze while the other is repaired, to avoid congestion[^neliganv1-25]
+- Implantable Doppler signal loss has a high false-positive rate for take-back: confirm clinically before re-exploring[^janis8]
+- Think hypercoagulable state with prior miscarriages, DVT, or PE, or with repeated thrombosis at revision[^janis8]
+- Nerve coaptation must be tension-free, or graft; plan vein grafts when vessels will not reach without tension[^michigan6]
 
 ## Postop
 ##### Salvaged Flap Is Higher Risk
@@ -380,6 +383,8 @@ tags:
 [^bui]: Bui DT, Cordeiro PG, Hu QY, Disa JJ, Pusic A, Mehrara BJ. Free flap reexploration: indications, treatment, and outcomes in 1193 free flaps. *Plast Reconstr Surg.* 2007;119(7):2092-2100. PMID 17519706. Source of the 6% reexploration rate, 98.8% survival, thrombosis 53% / hematoma 30% causes, venous 74% vs arterial 26% with salvage 71% vs 40%, the 4 h vs 9 h detection-to-OR difference, and the finding that vein grafting and thrombolysis did not alter salvage rates. [DOI](https://doi.org/10.1097/01.prs.0000260598.24376.e1)
 [^chen]: Chen KT, Mardini S, Chuang DC, Lin CH, Cheng MH, Lin YT, Huang WC, Tsao CK, Wei FC. Timing of presentation of the first signs of vascular compromise dictates the salvage outcome of free flap transfers. *Plast Reconstr Surg.* 2007;120(1):187-195. PMID 17572562. Source of the 82.3% within 24 h / 95.6% within 72 h distribution, the 63.7% complete / 20.4% partial / 15.9% failed salvage breakdown, and the 40.9% vs 69.2% salvage difference for flaps abnormal on ICU arrival. [DOI](https://doi.org/10.1097/01.prs.0000264077.07779.50)
 [^neliganv1-25]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 25, Principles and techniques of microvascular surgery.
+[^janis8]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 8, Basics of Microsurgery.
+[^michigan6]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 6, Microsurgery, Endoscopic Surgery, and Robotic Surgery.
 
 #### Further Reading
 - Godina M. Early microsurgical reconstruction of complex trauma of the extremities. *Plast Reconstr Surg.* 1986;78(3):285-292. Established early radical debridement and coverage as determinants of outcome — the foundational demonstration that timing is a treatment variable in microsurgery. [DOI](https://doi.org/10.1097/00006534-198609000-00001)

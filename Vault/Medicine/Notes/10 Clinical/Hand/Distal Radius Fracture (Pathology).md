@@ -227,6 +227,8 @@ Loss of reduction is more likely with **≥3** of:[^grabb88]
 
 - Elderly (>65): AAOS favors nonoperative care; outcomes equal long term.[^grabb88]
 - Malalignment raises the risk of poor outcomes at all ages, but the effect is smaller in older patients[^neliganv6-8]
+- Scapholunate tear in 6.7% of extra-articular vs 21.5% of intra-articular fractures; TFCC tears in 40–85% of unstable fractures[^janis75]
+- Distal radius fractures are the most common fracture in the body; radial inclination ~22–23°[^michigan39]
 
 ## Attending Preferences
 ### Open Questions
@@ -251,3 +253,5 @@ Loss of reduction is more likely with **≥3** of:[^grabb88]
 [^grabb90]: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 90 — Extensor Tendon Repair and Reconstruction; review question 3 and explanation (attritional EPL rupture after a healing distal radius fracture → EIP-to-EPL transfer).
 [^green]: *Green's Operative Hand Surgery*, 8th ed., Ch. 15 — Distal Radius Fractures: radiographic pathoanatomy — radial inclination averages 23°; ulnar variance averages just under 1 mm negative with a wide range; facet lateral view; teardrop angle normally 70°. (Local text: `Texts/Greens 8e.pdf`.)
 [^neliganv6-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 8, Fractures and dislocations of the wrist and distal radius.
+[^janis75]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 75, Distal Radius Fractures.
+[^michigan39]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 39, Fractures and Dislocations of the Hand and Wrist.

@@ -218,6 +218,8 @@ tags:
 - DVT ~0.5% after abdominoplasty, 1.1% when combined with liposuction; infection 1–3.8% (second most common complication)[^neliganv2-27]
 - Hematocrit keeps falling to ~POD 7 and recovers over ~30 days: replace fluids thoughtfully[^neliganv2-27]
 - D-dimer is sensitive (up to 97%) but not specific (as low as 35%): use it only to rule out DVT[^neliganv2-27]
+- Infection risk 0–0.8%; abdominoplasty (especially with liposuction) has a higher systemic complication rate than other routine aesthetic operations[^janis120]
+- The umbilicus is truly midline in only ~1.7%: tell the patient; the waist incision and umbilicus are the ischemia-prone zones[^janis120]
 
 ## Postop
 - Flexed at the hips to offload the closure (beach-chair after belt lipectomy); **abdominal binder / compression garment full time 4 weeks**, then part time **3–6 months**.[^grabb75]
@@ -292,3 +294,4 @@ tags:
 [^huger]: Huger WE Jr. The anatomic rationale for abdominal lipectomy. *Am Surg.* 1979;45(9):612–617. Defines the three abdominal-wall vascular zones; after the deep epigastric (zone I) supply is divided, the flap survives on lateral **zone III** intercostal/subcostal/lumbar perforators — the basis for limiting undermining. (Via PubMed; PMID 159651 — no DOI.)
 [^grabb75]: Colwell AS. Liposuction, Abdominoplasty, and Belt Lipectomy. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 7, Ch. 75. Wetting solutions (Table 75.1), liposuction techniques and complications, abdominal wall layers and blood supply, nerves at risk (Table 75.2), patient selection, marking and safety (hypothermia, VTE, 7-h limit), mini/float/traditional/lipo/fleur-de-lis abdominoplasty, plication with 0 Ethibond, closure, postoperative care and complications, belt lipectomy selection, positioning, technique, and aftercare. Cited studies named as printed in the chapter's reference list.
 [^neliganv2-27]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 27, Abdominoplasty.
+[^janis120]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 120, Abdominoplasty.

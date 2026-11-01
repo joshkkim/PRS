@@ -79,6 +79,8 @@ tags:
 - Fusion positions (Green's): PIP 30–60° from index to small (more flexion ulnarly); MCP ~20°[^greens55][^greens11]
 - Thumb type III (swan-neck) is the second most common rheumatoid thumb deformity: MCP hyperextension, IP flexion, metacarpal adduction[^neliganv6-19]
 - Swan neck is more disabling than boutonnière: do not overcorrect a boutonnière into a swan neck[^neliganv6-19]
+- Choose the swan-neck correction by its underlying cause (mallet, volar plate laxity, intrinsic tightness)[^grabb90]
+- RF positive in ~70%; tenosynovitis in 50–70%; avoid operating for appearance alone when function is preserved[^michigan43]
 
 ## Related
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Mallet Finger (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]]
@@ -99,3 +101,5 @@ tags:
 [^greens55]: *Green's Operative Hand Surgery*, 8th ed. Ch. 55, Rheumatoid Arthritis and Other Inflammatory Arthropathies. Rheumatoid hand deformities and wrist disease; reconstruction timing; arthrodesis positions.
 [^greens11]: *Green's Operative Hand Surgery*, 8th ed. Ch. 11, Treatment of the Osteoarthritic Hand and Thumb. Finger arthrodesis angles.
 [^neliganv6-19]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 19, Rheumatologic conditions of the hand and wrist.
+[^grabb90]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 90, Extensor Tendon Repair and Reconstruction.
+[^michigan43]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 43, Rheumatoid Arthritis, Osteoarthritis, and Dupuytren’s Contracture.

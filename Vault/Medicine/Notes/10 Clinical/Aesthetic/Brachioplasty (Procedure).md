@@ -76,6 +76,8 @@ tags:
 - Excising too much → inability to close, dehiscence, nerve compression
 - Straight scar across the axillary dome → contracture band (use Z-plasty)[^janis119]
 - Deep dissection at the distal arm → MABC neuroma[^janis119]
+- Massive weight loss: stable weight ≥6 months (usually 12–18 months after bypass); nicotine → ~50% wound complications[^michigan33]
+- VTE risk rises with BMI >30, resections >1500 g, long combined procedures, and hormone therapy[^michigan33]
 
 ## Postop
 - Arm elevation, compression wrap or garment; drains until low output
@@ -106,3 +108,4 @@ tags:
 
 [^janis119]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 119, Brachioplasty. Arm fat and SFS anatomy, MABC course, classification types I–III and treatment algorithm, scar location, contraindications, markings, liposuction cautions, technique, Z-plasty, complications and incidences.
 [^grabb77]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 77, Brachioplasty. Scar location debate (bicipital vs posterior), MABC course and fascial piercing point, lymphatics superficial to the deep fascia.
+[^michigan33]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 33, Body Contouring.

@@ -138,6 +138,7 @@ Recurrence figures and the >50 mL threshold from Nickerson et al.[^nickerson]
 
 - The skin is a degloved, potentially ischemic flap: watch for necrosis.
 - Examine the whole body (ATLS exposure) for hidden degloving and associated injuries[^neliganv4-2]
+- Do not let NPWT delay definitive coverage once the bed is clean[^grabb110]
 
 ## Related
 - Pathology: [[Chronic Wound (Pathology)]] · [[Compartment Syndrome (Pathology)]] · [[Pressure Injury (Pathology)]]
@@ -153,3 +154,4 @@ Recurrence figures and the >50 mL threshold from Nickerson et al.[^nickerson]
 [^mellado]: Mellado JM, Bencardino JT. Morel-Lavallée lesion: review with emphasis on MR imaging. *Magn Reson Imaging Clin N Am.* 2005. PMID 16275583. Source of the six-type MRI classification. (Title, authors, journal, and PMID verified by web search; the type definitions are carried from the earlier version of this page.)
 [^bansal]: Bansal, Bhatia, et al. Doxycycline sclerodesis as a treatment option for persistent Morel-Lavallée lesions. *Injury.* PMID 22204771. (First two authors, title, journal, and PMID verified by web search; full author list and abstract not accessible from this environment — dosing and outcomes not transcribed.)
 [^neliganv4-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 2, Management of lower extremity trauma.
+[^grabb110]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 110, Lower Extremity, Foot, and Ankle Reconstruction.

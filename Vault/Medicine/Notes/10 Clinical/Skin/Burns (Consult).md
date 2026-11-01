@@ -79,6 +79,8 @@ tags:
 - Transfer criteria met or not
 - Indeterminate pediatric burns: closed silver dressing (e.g., Mepilex Ag) and reassess at 48–72 h[^neliganv4-21]
 - Toxic shock syndrome can follow even minor pediatric burns: watch for fever, rash, hypotension[^neliganv4-21]
+- US burns: 93% thermal, 4% electrical, 3% chemical[^grabb18]
+- Avoid mafenide (Sulfamylon) in sulfa allergy[^grabb18]
 
 ## Procedure
 #### Escharotomy
@@ -123,3 +125,4 @@ tags:
 
 [^janis21]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 21, Burns. Mortality predictors, rule of 9s, depth, transfer criteria, inhalation injury, compartment syndrome, electrical injury, Parkland and modified Brooke, excision.
 [^neliganv4-21]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 21, Pediatric burns.
+[^grabb18]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 18, Thermal, Chemical, and Electrical Injuries.

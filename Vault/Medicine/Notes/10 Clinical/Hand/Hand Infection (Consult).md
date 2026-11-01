@@ -89,6 +89,9 @@ tags:
 - After FTS drainage: IV antibiotics 5–7 days (longer with bone), oral to 10–14 days if cultures are positive; **repeat I&D at 48 h** if Kanavel signs persist[^greens2]
 - Osteomyelitis is ~6% of hand infections; 70% involve a single bone, most often the distal phalanx[^neliganv6-15]
 - Parona space infections usually spread from flexor tenosynovitis via the radial and ulnar bursae[^neliganv6-15]
+- Pyogenic flexor tenosynovitis is 2.5–9.4% of surgical hand infections; *S. aureus* 43–64%, streptococci 15–20%[^grabb80]
+- Cultured paronychia: polymicrobial 49%, anaerobes 23%[^grabb80]
+- Avoid limited incisions for deep space infections: pus tracks between spaces; IV drug use, farm, bite, and immunocompromised infections are often polymicrobial[^michigan48]
 
 ## Procedure
 #### FTS Irrigation (OR)
@@ -133,3 +136,5 @@ tags:
 [^janis95]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 95, Hand Infections. Risk factors, organisms, Kanavel signs, FTS management and irrigation, paronychia, felon, herpetic whitlow, deep spaces, human and animal bites, septic arthritis, antibiotic choices.
 [^greens2]: *Green's Operative Hand Surgery*, 8th ed. Ch. 2, Acute Infections of the Hand. CA-MRSA prevalence, felon frequency and recovery, flexor sheath pressures, outcomes of advanced pyogenic flexor tenosynovitis, postoperative antibiotics and repeat debridement.
 [^neliganv6-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 15, Infections of the hand.
+[^grabb80]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 80, Hand Infections.
+[^michigan48]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 48, Hand Infections, Compartment Syndrome, and High-Pressure Injections.

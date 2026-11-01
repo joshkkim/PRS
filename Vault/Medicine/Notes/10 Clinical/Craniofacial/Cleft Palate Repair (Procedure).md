@@ -198,6 +198,9 @@ tags:
 - Release the abnormal levator attachments and retroposition the muscle (IVVP) at the primary repair[^neliganv3-21.1]
 - Veau-Wardill-Kilner V-Y pushback: bilateral posteriorly based unipedicled mucoperiosteal flaps[^neliganv3-21.1]
 - Plan myringotomy tubes in the same anesthetic (OME in 96–100%)[^neliganv3-21.1]
+- Recurrence counseling: next-child CL/P risk ~2.5% after unilateral CL, ~5.7% after bilateral CL with CP[^janis30]
+- Postop fistula ~8.6%, most at the hard–soft palate junction[^janis30]
+- Asymmetric clefts may combine techniques: bipedicled von Langenbeck on the lesser segment, one-flap Bardach on the other[^michigan26]
 
 ## Postop
 ##### Discharge Protocol
@@ -303,3 +306,5 @@ tags:
 [^tops]: Shaw W, Persson C, Willadsen E, et al. (TOPS collaborators). Timing of Primary Surgery for Cleft Palate. *N Engl J Med.* 2023;389(9):795–807. RCT, 558 infants with non-syndromic isolated cleft palate; velopharyngeal insufficiency at age 5 in 21/235 (8.9%) with surgery at 6 months vs 34/226 (15.0%) at 12 months; risk ratio 0.59 (95% CI 0.36–0.99), P=0.04. (According to PubMed.) [DOI](https://doi.org/10.1056/NEJMoa2215162)
 [^gs22]: Ganske IM, Rogers-Vizena CR. Cleft Lip and Palate: Principles and Treatment. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 3, Ch. 22. Primary cleft palate repair: timing, staged repair, tympanostomy, safety delays, Robin sequence, von Langenbeck, Veau-Wardill-Kilner, Bardach two-flap (hamulus infracture), vomer flaps, IVV vs Furlow, buccal fat and buccal flaps, maxillary hypoplasia rates. (Cited in textbook.)
 [^neliganv3-21.1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 21.1, Cleft palate: introduction.
+[^janis30]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 30, Cleft Palate.
+[^michigan26]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 26, Cleft Palate.

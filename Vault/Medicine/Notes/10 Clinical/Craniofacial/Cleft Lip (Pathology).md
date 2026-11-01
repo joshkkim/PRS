@@ -148,6 +148,9 @@ Grabb Table 22.1.[^grabb22]
 - Van der Woude = CL/P + **lower lip pits**; the most common syndromic CL/P.[^grabb22]
 - Highest CL/P incidence: Native Americans; lowest: African descent.[^grabb22]
 - NAM and lip taping: caregivers replace the adhesive strips every 24–48 h[^neliganv3-19.1]
+- CL ± P is the most common craniofacial anomaly; left unilateral is the most common form[^janis29]
+- Prenatal detection 60–90%: screen for associated anomalies[^janis29]
+- Bilateral repair adds alar base narrowing and a nasal floor wedge to narrow the floor[^michigan25]
 
 ## Related
 - Pathology: [[Cleft Palate (Pathology)]] · [[Craniofacial Clefts (Pathology)]]
@@ -166,3 +169,5 @@ Grabb Table 22.1.[^grabb22]
 
 [^grabb22]: Ganske IM, Rogers-Vizena CR. Cleft Lip and Palate: Principles and Treatment. In: *Grabb and Smith's Plastic Surgery*, 9th ed., Ch. 22 — key points, epidemiology by population, sex and side ratios, teratogens, syndromes (~15% of CL; up to 50% of CP), recurrence risks, team care, feeding, hearing, Robin sequence, Table 22.1 timeline, PSIO (NAM, taping/DynaCleft, Latham), lip adhesion staging, repair timing 3–6 months, historical techniques, unilateral and bilateral anatomy, LAHSHAL classification.
 [^neliganv3-19.1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 19.1, Unilateral cleft lip: introduction.
+[^janis29]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 29, Cleft Lip.
+[^michigan25]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 25, Cleft Lip.

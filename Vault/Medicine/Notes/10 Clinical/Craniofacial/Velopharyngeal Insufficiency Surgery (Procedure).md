@@ -359,6 +359,11 @@ tags:
 - Only **dynamic MRI** shows the intrinsic velar muscles moving; nasalance = nasal ÷ (oral + nasal) energy
 - Unilateral buccal flap lengthening gained ~17 mm on average; speech improved in 70–86%[^neliganv3-21.9]
 - A low, easily visible pharyngeal flap may be tethering the velum and impairing closure[^neliganv3-21.9]
+- Consider **MRA** before pharyngoplasty or pharyngeal flap (medialized carotids)[^janis31]
+- Releasing the velum from the hard palate retropositions it by >1.5 cm[^janis31]
+- Buccal flaps: ≥1.5 cm wide throughout, ~90% of buccinator; best for moderate–large gaps with transverse, functioning levators[^grabb32]
+- Posterior pharyngeal wall augmentation can be used alone or combined[^grabb32]
+- Michigan describes the dynamic sphincter pharyngoplasty (DSP) using the palatopharyngeus flaps[^michigan26]
 
 ## Postop
 ##### Pharyngeal Flap Protocol
@@ -466,6 +471,9 @@ tags:
 [^deblacam]: de Blacam C, Smith S, Orr D. Surgery for velopharyngeal dysfunction: a systematic review of interventions and outcomes. *Cleft Palate Craniofac J.* 2018;55(3):405–422. PMID 29437504. 83 studies, 4011 patients; 70.7% normal resonance, 65.3% normal nasal emission; no difference across procedure categories. [DOI](https://doi.org/10.1177/1055665617735102)
 [^ross]: Ross DA, Witzel MA, Armstrong DC, Thomson HG. Is pharyngoplasty a risk in velocardiofacial syndrome? An assessment of medially displaced carotid arteries. *Plast Reconstr Surg.* 1996;98(7):1182–1190. PMID 8942903. Routine pharyngoplasty safe in 52%, custom flap in 28%, contraindicated in 20%; endoral exam never showed pulsations. [DOI](https://doi.org/10.1097/00006534-199612000-00009)
 [^neliganv3-21.9]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 21.9, Velopharyngeal dysfunction.
+[^janis31]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 31, Velopharyngeal Dysfunction.
+[^grabb32]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 32, Management of Velopharyngeal Dysfunction.
+[^michigan26]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 26, Cleft Palate.
 
 #### Further Reading
 - Hynes W. Pharyngoplasty by muscle transplantation. *Br J Plast Surg.* 1950;3(2):128–135. Origin of the sphincter pharyngoplasty. (Cited in Grabb & Smith 9th ed., Ch. 32, ref. 78; bibliographic detail from that reference list, not independently retrieved.)

@@ -108,6 +108,9 @@ Subtypes **coexist**; a syndromic child may be simultaneously insufficient and i
 ## Pearls
 - Mislearning → speech therapy, not surgery[^neliganv3-21.9]
 - Velar dehiscence → re-repair the palate first; repair aerodynamically significant fistulas, then reassess[^neliganv3-21.9]
+- Pharyngoplasty: elevated obstructive apnea index in 15% at 1 month, 6.3% at 12 months[^janis31]
+- Incompetence risk factors: stroke, TBI, myopathies, tumors, neuropathies, cerebral palsy; VPD often coexists with hyponasality, dysarthria, or apraxia[^grabb32]
+- Hypernasality after palatoplasty ~20%; palate repair timed before speech emerges but late enough for growth[^michigan26]
 
 ## Related
 - Pathology: [[Cleft Palate (Pathology)]]
@@ -141,3 +144,6 @@ Subtypes **coexist**; a syndromic child may be simultaneously insufficient and i
 - Ross DA, Witzel MA, Armstrong DC, Thomson HG. Is pharyngoplasty a risk in velocardiofacial syndrome? An assessment of medially displaced carotid arteries. *Plast Reconstr Surg.* 1996;98(7):1182–1190. PMID 8942903. Routine pharyngoplasty safe in 52%, custom flap in 28%, contraindicated in 20%; endoral exam never showed pulsations. [DOI](https://doi.org/10.1097/00006534-199612000-00009)
 
 [^neliganv3-21.9]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 21.9, Velopharyngeal dysfunction.
+[^janis31]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 31, Velopharyngeal Dysfunction.
+[^grabb32]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 32, Management of Velopharyngeal Dysfunction.
+[^michigan26]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 26, Cleft Palate.

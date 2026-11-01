@@ -211,6 +211,7 @@ tags:
 - Nonop 2–4 months (≥3 months if CMAP normal and no block): towel roll at night (better tolerated than rigid splints), soft elbow pad up to 24 h a day, nerve gliding[^greens28]
 - Decompression = submuscular transposition (meta-analysis of 10 studies; 4-year RCT in severe disease); advanced disease: 52% resolved, 24% revised, trend toward more revision after in situ or subcutaneous[^greens28]
 - Localize by exam: FDP to the small finger and ADM weak → elbow level; check the Allen test for ulnar artery thrombosis (hypothenar hammer)[^neliganv6-21]
+- Nerve compression pressures: 20 mm Hg reduces epineurial flow, 30 mm Hg impairs axonal transport, 40 mm Hg+ blocks conduction[^michigan42]
 
 ## Attending Preferences
 ### Open Questions
@@ -236,3 +237,4 @@ tags:
 [^janis92]: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 92 — Upper Extremity Compression Syndromes: ulnar nerve anatomy, cubital tunnel syndrome (causes, diagnosis, treatment, five sites of decompression, five surgical options), recurrent cubital tunnel syndrome.
 [^greens28]: *Green's Operative Hand Surgery*, 8th ed. Ch. 28, Compression Neuropathies. Cubital tunnel pressure with flexion, wrist extension and shoulder abduction; electrodiagnostic prognosis; MABC branches; nonoperative regimen; decompression vs transposition evidence; revision outcomes.
 [^neliganv6-21]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 21, Nerve entrapment syndromes.
+[^michigan42]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 42, Nerve Injuries, Compression Syndromes, and Tendon Transfers.

@@ -255,6 +255,9 @@ The timing split is not arbitrary; it is the best-supported decision in this who
 - Neuromuscular spine infections are polymicrobial in roughly half and gram-negative in ~40%; an **enteric** source; empiric therapy must cover gram-negatives. Elective adolescent idiopathic scoliosis infections, by contrast, are typically monomicrobial *S. aureus*.
 - Prophylactic paraspinous ± trapezius closure of long, high-risk fusions is reported to heal essentially all wounds in small series; background wound-complication rate after multilevel posterior fusion is **up to 20%**.
 - Bilateral paraspinous flaps are the best deep closure for spinal wounds at all levels; midline wounds carry extra risk from spinal involvement and CSF leak[^neliganv4-12]
+- Retain spinal hardware: removal risks neurologic injury and destabilizes an unfused spine[^janis63]
+- Consider prophylactic flap closure for high-risk midline back wounds (prior surgery, radiation, obesity, diabetes)[^janis63]
+- Paraspinous flaps cover instrumentation prophylactically after radiation, multiple surgeries, or prior infection, even without a soft-tissue defect[^grabb108]
 
 ## Postop
 ##### Activity / positioning
@@ -310,6 +313,8 @@ Presentations carried from the earlier version of this page; osteomyelitis and e
 [^adapa]: Adapa N, Jain N, Capek A, Chandawarkar R, Khan SN, Gussous YM, Yu E. Prophylactic muscle flap reconstruction after complex spine surgery for degenerative disease: case series and institutional protocol. *J Spine Surg.* 2018;4(3):560–567. PMID 30547119. 26 consecutive multilevel fusions; mean defect 325 cm² over 10.2 levels; all healed; 1 seroma (3.8%); background wound-complication rate up to 20%. (Via PubMed.) [DOI](https://doi.org/10.21037/jss.2018.07.04)
 [^optech533]: Mioton LM, Dumanian GA. Erector Spinae (Paraspinous) Muscle Flap. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 5 Ch. 33 — anatomy and lateral/medial vessel rows, survival on the lateral row, reach (high cervical to low lumbar; not the high occiput or sacral recess), history points, positioning, scar and bone-graft handling, hardware retention if stable, skin-flap elevation, lateral fascial incision, medial-row division with the lateral hand guard, the 30% figure for lateral release alone, muscle unfolding, drains and quilting sutures, postoperative protocol, and Chieng review data.
 [^neliganv4-12]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 12, Reconstruction of the posterior trunk.
+[^janis63]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 63, Posterior Trunk Reconstruction.
+[^grabb108]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 108, Reconstruction of the Chest, Sternum, and Posterior Trunk.
 
 #### Further Reading
 - Chieng LO, Hubbard Z, Salgado CJ, et al. Reconstruction of open wounds as a complication of spinal surgery with flaps: a systematic review. *Neurosurg Focus.* 2015;39(4):E17. Citation as printed in Operative Techniques Part 5 Ch. 33 reference list (ref. 1). The earlier version of this footnote cited only the concept of prophylactic closure as summarized in Grabb & Smith Ch. 108.

@@ -93,6 +93,8 @@ tags:
 - Closing fascia (never)[^optech602]
 - Incisions over the metacarpals: tendons desiccate[^optech602]
 - Waiting for pulselessness or paralysis
+- Using absolute >30 mm Hg would cause ~43% unnecessary fasciotomies; decide on ΔP and the clinical picture[^grabb102]
+- Dorsal forearm fasciotomy should decompress the extensor compartment and the hand intrinsics[^michigan48]
 
 ## Postop
 - Monitor electrolytes, CK, renal function (myoglobin)[^optech602]
@@ -125,3 +127,5 @@ tags:
 [^janis21]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 21, Burns. Compartment pressure >30 mmHg → escharotomy or fasciotomy.
 [^optech602]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P6-02, Fasciotomy for Compartment Syndrome of the Hand and Forearm. Compartments, incisions, wound management, return at 48 h, complications.
 [^optech705]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P7-05, Fasciotomy of the Thigh, Lower Leg, and Foot. Leg compartments and two-incision technique.
+[^grabb102]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 102, Compartment Syndrome of the Upper Extremity.
+[^michigan48]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 48, Hand Infections, Compartment Syndrome, and High-Pressure Injections.

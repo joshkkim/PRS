@@ -138,6 +138,8 @@ tags:
 
 - Pilomatrixoma: calcifying epithelioma of Malherbe; hair-matrix origin; hard, bluish; **β-catenin/WNT**; complete excision.[^gs17]
 - Dermoid: ectoderm and mesoderm; embryologic fusion lines; **midline → CT or MRI for intracranial extension**.[^gs24]
+- Low-risk facial BCC: 4 mm margins; overall primary cure ~92%[^janis20]
+- Second SCC risk ~18% at 3 years and ~30% at 5 years: lifelong skin checks[^janis20]
 
 ## Postop
 ##### Activity restrictions
@@ -185,3 +187,4 @@ tags:
 [^gs24]: Patel A, Kanack M. Congenital Melanocytic Nevi and Other Common Skin Lesions. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 3, Ch. 24. Cysts section: epidermal inclusion cyst (follicular origin, keratin, excision with the pore, treat inflammation first), pilomatrixoma, dermoid cyst. (Cited in textbook.)
 [^gs17]: Fan KL. Benign and Malignant Dermatologic Conditions. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 2, Ch. 17. Pilomatrixoma: no capsule, β-catenin/WNT, Turner and Stickler associations, low preoperative diagnostic accuracy. (Cited in textbook.)
 [^gs11]: Treiser MD, Medina MA. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 1, Ch. 11. The ear's five sensory nerves and auricular block technique. (Cited in textbook.)
+[^janis20]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 20, Basal Cell Carcinoma, Squamous Cell Carcinoma, and Melanoma.

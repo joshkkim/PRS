@@ -329,6 +329,11 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 - Ray amputation narrows the palm ~10%; grip falls roughly **27–28%**, pinch roughly **13–22%**.[^peimer][^melikyan]
 - Index transmetacarpal amputation: ~20% loss of power grip, key pinch, and supination; **pronation strength falls ~50%** because the pronosupination fulcrum narrows.[^greens49]
 - V-Y (Atasoy) flaps advance up to ~1 cm; lateral (Kutler) V-Y flaps reliably close only ~0.5 cm, no more than 1 cm[^neliganv6-6]
+- Offer revision amputation as a legitimate first choice before complex fingertip reconstruction[^janis78]
+- Homodigital flap complications: cold intolerance 12%, flap necrosis 7%, flexion contracture 4%, venous congestion 4%[^janis78]
+- Plan by subunit: each finger (index to small) has distal and proximal subunits[^grabb81]
+- Forearm amputations: preserve 65–80% of radius and ulna length for rotation; consider later ray amputation for function[^michigan41]
+- Thumb is ~40% of hand function: consider heterotopic pollicization when it cannot be saved; STSG only on noncritical surfaces[^michigan41]
 
 ## Postop
 ##### Activity and immobilization
@@ -408,3 +413,6 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 [^avoort]: van der Avoort DJJC, Hovius SER, Selles RW, van Neck JW, Coert JH. The incidence of symptomatic neuroma in amputation and neurorrhaphy patients. *J Plast Reconstr Aesthet Surg.* 2013;66(10):1330–1334. PMID 23845907
 [^godina]: Godina M. Early microsurgical reconstruction of complex trauma of the extremities. *Plast Reconstr Surg.* 1986;78(3):285–292. Basis of the debride-radically, cover-early, second-look-when-unsure strategy applied to the contaminated digit. [DOI](https://doi.org/10.1097/00006534-198609000-00001)
 [^neliganv6-6]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 6, Nail and fingertip reconstruction.
+[^janis78]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 78, Fingertip Injuries.
+[^grabb81]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 81, Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries.
+[^michigan41]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 41, Amputation, Replantation, and Fingertip and Nailbed Injuries.

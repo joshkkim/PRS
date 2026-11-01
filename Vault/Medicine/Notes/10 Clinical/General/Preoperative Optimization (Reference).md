@@ -108,6 +108,8 @@ tags:
 - Albumin is the strongest preoperative predictor of 30-day mortality (National VA Surgical Risk Study).[^janis2]
 - Acetaminophen up to 4000 mg/day (1000 mg every 6 h) with normal liver function[^neliganv1-9]
 - Gabapentinoids cut opioid use ~35% but cause somnolence and dizziness, especially in older patients[^neliganv1-9]
+- Personal or family history of malignant hyperthermia → anesthesia referral before surgery[^michigan59]
+- Chemoprophylaxis started 6–8 h postop adds ~0.7% reoperative hematoma[^michigan59]
 
 ## Postop
 #### Outcomes
@@ -151,6 +153,7 @@ tags:
 [^janis2]: Janis JE, Harrison B, Barker JC. General Management of Complex Wounds. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 2 — glucose thresholds, HbA1c ≤7.5 recommendation, albumin and prealbumin, VA Surgical Risk Study.
 [^janis12]: Ogunnaike B. Anesthesia. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 12 — malignant hyperthermia triggers, fasting precautions, local anesthetic toxicity (benzodiazepines for seizure).
 [^neliganv1-9]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 9, Patient safety in plastic surgery.
+[^michigan59]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 59, Preoperative Cardiopulmonary Risk Stratification and Prophylaxis.
 
 #### Further Reading
 - Sasor SE, Chung KC. Fundamental Principles of Plastic Surgery. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 1, Ch. 1 — understand goals, set expectations, comprehensive history, optimize modifiable factors, know when to say no; review questions 1 and 5 (smoking, cotinine timing; nutrition targets).

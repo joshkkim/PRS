@@ -157,6 +157,7 @@ tags:
 - Colon interposition runs on the **IMA via the marginal artery**, needs no microsurgery, and **dilates and becomes redundant** over time.
 - Jejunal segment ~10–15 cm; supercharged pedicled jejunum: fistula 13%, abdominal complications 21%[^neliganv3-13]
 - Transverse cervical artery runs behind omohyoid and anterior scalene; its vein is variable (may run superficially)[^neliganv3-13]
+- The revascularized jejunum elongates: inset under moderate tension to avoid kinking[^janis46]
 
 ## Postop
 ##### Flap monitoring
@@ -198,3 +199,4 @@ tags:
 [^mays]: Mays AC, Yu P, Hofstetter W, et al. The supercharged pedicled jejunal flap for total esophageal reconstruction: a retrospective review of 100 cases. *Plast Reconstr Surg.* 2019;144(5):1171–1180. Largest series; major surgical complication ~20%; 86% of >6-month survivors tolerating solid/soft diet — durable salvage with multidisciplinary planning. (Via PubMed.) [DOI](https://doi.org/10.1097/PRS.0000000000006171)
 [^grabb43]: Grabb & Smith's Plastic Surgery, 9th ed., Ch. 43 — Reconstruction of the Oral Cavity, Pharynx, and Esophagus. Supercharged jejunum: divided between 1st and 2nd SMA branches beyond Treitz; 2nd and 3rd divided, 4th intact; distal conduit to posterior gastric wall with circular stapler; proximal mesenteric arcade to internal mammary or ECA branches and IJ (vein graft); exteriorized monitoring segment removed before discharge (Fig. 43.9). Self-assessment answer 3: for more length ligate 3rd and 4th, preserve arcades 2nd–3rd and 4th–5th, pedicle on 5th. Free jejunum 20–30 cm from Treitz, 10–12 cm, warm ischemia < 2.5 h; ALT 9.4 cm for a 3 cm tube; colon interposition on the marginal artery. Cites Ascioti 2005 as ref. 33.
 [^neliganv3-13]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 13, Hypopharyngeal, esophageal, and neck reconstruction.
+[^janis46]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 46, Pharyngeal And Esophageal Reconstruction.

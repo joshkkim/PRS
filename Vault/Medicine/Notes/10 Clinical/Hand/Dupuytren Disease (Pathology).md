@@ -230,6 +230,7 @@ tags:
 - Cleland ligament is spared.[^grabb][^janis97]
 - Heritability ~80% (Danish twin study)[^neliganv6-17]
 - Collagenase or needle: ADLs next day; avoid manual work 2 weeks[^neliganv6-17]
+- Diathesis (early onset, aggressive, early recurrence) may need more extensive treatment; COPD is among the associations[^michigan43]
 
 ## Attending Preferences
 ### Open Questions
@@ -252,3 +253,4 @@ tags:
 [^green]: Eaton C. Dupuytren Disease. In: *Green's Operative Hand Surgery*, 8th ed. Ch. 4 — Luck staging, cord patterns (Fig. 4.11), biopsy, flare reaction and CRPS, nerve injury rates, windows for correction, Table 4.2 (historical points), Table 4.3 (comparison of procedures). (Local text: `Texts/`.)
 [^janis97]: Sammer DM. Dupuytren's Disease. In: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 97 — history, demographics, diathesis, genetics, fascial anatomy and cords, examination, indications, collagenase, needle aponeurotomy, fasciotomy and fasciectomy, incisions (Fig. 97.2), PIP capsulotomy, finger ischemia, postoperative care, complications, outcomes, key points.
 [^neliganv6-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 17, Dupuytren’s disease.
+[^michigan43]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 43, Rheumatoid Arthritis, Osteoarthritis, and Dupuytren’s Contracture.

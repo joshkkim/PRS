@@ -401,6 +401,8 @@ tags:
 - Free the marginal mandibular branch ~1 cm proximally and 1.5–2 cm distally so it can be retracted safely[^ellis]
 - Edentulous fractures occur most often in the body[^neliganv3-1]
 - Condylar neck or subcondylar fracture: deviation toward the fractured side on opening (unopposed contralateral pterygoid)[^neliganv3-1]
+- Pediatric mandible: avoid prolonged immobilization; early motion; growth improves occlusion[^michigan28]
+- Subcondylar (extracapsular): MMF 4–6 weeks with weekly occlusion checks after release[^michigan28]
 
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[Le Fort Fracture (Pathology)]]
@@ -428,3 +430,4 @@ tags:
 [^janis36]: Jefferson RC, Read LA. Mandibular Fractures. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 36 — anatomy, etiology and incidence by site (Fig. 36.1), examination, radiographic evaluation (Wilson CT vs Panorex), classification, timing, antibiotics, teeth in the line of fracture, MMF, load-bearing vs load-sharing, AO and Champy systems, condyle, angle (Ellis), body, symphysis, bilateral, comminuted, edentulous, pediatric, complications.
 [^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 10, Retromandibular Approach. Incision, facial nerve trunk depth and bifurcation, marginal mandibular mobilization.
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
+[^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.

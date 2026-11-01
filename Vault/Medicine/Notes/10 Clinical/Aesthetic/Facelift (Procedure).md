@@ -95,6 +95,8 @@ tags:
 - Great auricular crosses the SCM at **McKinney's point, 6.5 cm** below the EAC, ~1 cm behind the external jugular[^neliganv2-9.3]
 - Stop smoking 2–3 weeks before; stop anticoagulant supplements and consider stopping HRT 3 weeks before[^neliganv2-9.3]
 - If the lift will push the lateral orbital rim to temporal hairline distance over 5 cm, use a pre-hairline temporal incision[^neliganv2-9.3]
+- Hematoma accounts for ~70% of rhytidectomy complications; marginal mandibular runs above the border in ~81%[^michigan31]
+- Facelift results last ~10 years, depending on age and tissue quality[^michigan31]
 
 ## Postop
 - Head elevated; cold compresses; light dressing; check flaps at 24 h
@@ -124,3 +126,4 @@ tags:
 [^janis112]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 112, Face Lift. Aging, smoking risk, evaluation, incision placement, pixie ear, SMAS vectors, techniques (skin-only, plication, imbrication, MACS, SMASectomy, sub-SMAS, high SMAS, composite).
 [^grabb53]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 53, Facelift and Necklift. Medications and supplements, clonidine patch, nausea control, complications: hematoma incidence, timing, men, nerve injuries, great auricular, skin necrosis in smokers, nitropaste, sialocele.
 [^neliganv2-9.3]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 9.3, Facelift: principles and approaches. Temporal branch landmarks and safe zones over the arch, marginal mandibular course, great auricular at McKinney's point, smoking and medication cessation, temporal hairline distance.
+[^michigan31]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 31, Evaluation and Surgical Management of Facial Aging.

@@ -213,6 +213,8 @@ tags:
 
 - Irradiated APR: VRAM cuts perineal abscess 9% vs 37% and dehiscence 9% vs 30%.[^butler]
 - Set expectations preoperatively: the defect is often larger than predicted until resection is done[^neliganv4-17]
+- Pedicled ALT to the perineum or mons: tunnel it deep to rectus femoris for reach[^janis64]
+- Choose the VRAM side opposite planned or existing ostomies; balance reconstructive need against donor morbidity and patient wishes[^grabb7]
 
 ## Postop
 - Monitor flap perfusion (color, temperature, turgor, refill, Doppler): a tight inset causes arterial or venous compromise even though it is a pedicled flap.[^optech503]
@@ -261,3 +263,5 @@ tags:
 [^optech503]: Beederman M, Song DH. Rectus Abdominis Flap for Thoracic Reconstruction. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 5 Ch. 3 — origin (xiphoid, 5th–8th costal cartilages), IMA harvest and 8th-intercostal collaterals, positioning, musculocutaneous and muscle-only harvest, DIEA ligation and supercharging, drains removed <30 mL/24 h ×2, complications, superiority over pectoralis advancement for the inferior central chest.
 [^flaps37]: Ferreira MC, Ishida LH, Millan LS. Rectus Abdominis Flap. In: Wei F-C, Mardini S, eds. *Flaps and Reconstructive Surgery*, 2nd ed., Ch. 37 — pedicle lengths and diameters, DIEA course and arcuate line, supra-umbilical choke anastomosis, history (Holmström 1979, Hartrampf, Koshima 1989).
 [^neliganv4-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 17, Perineal reconstruction.
+[^janis64]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 64, Perineal Reconstruction.
+[^grabb7]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 7, Principles of Flap Reconstruction: Muscle Flaps, Myocutaneous Flaps, and Fasciocutaneous Flaps.

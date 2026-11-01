@@ -181,6 +181,9 @@ tags:
 - Periareolar and IMF incisions have similar nipple-sensation outcomes.[^grabb62]
 - Anatomical (shaped) implant rotation reported in **1–40%**: needs a precise, textured pocket[^neliganv5-2]
 - Lightweight implants (borosilicate microspheres) are ~30% lighter than standard silicone [verify: availability][^neliganv5-2]
+- Preoperative asymmetries persist after augmentation: document and show them[^janis51]
+- Larger implants have more long-term detrimental effects on the breast; mild ptosis improves with augmentation[^janis51]
+- Preoperative mammogram if >35 or with family history[^michigan36] [verify: current screening guidelines]
 
 ## Postop
 ##### Physical Examination
@@ -237,3 +240,5 @@ tags:
 [^biaalcl]: Mehta-Shah N, Clemens MW, Horwitz SM. How I treat breast implant-associated anaplastic large cell lymphoma. *Blood.* 2018;132(18):1889–1898. BIA-ALCL most often presents as a **delayed seroma** around a **textured** implant with pain/swelling/asymmetry; prognosis is favorable and **complete surgical excision** is central to management of localized disease. (Via PubMed.) [DOI](https://doi.org/10.1182/blood-2018-03-785972)
 [^grabb62]: Calobrace MB, Boehm LM. Augmentation Mammoplasty, Mastopexy, and Augmentation Mastopexy. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 6, Ch. 62. Measurements, IMF expansion test, implant selection (profile, fill, shell), N-IMF requirements, incision, pocket selection and dual-plane levels, infection prevention, complications (hematoma, infection, sensation, rupture and FDA surveillance, capsular contracture, malposition, animation, BIA-ALCL). Cited studies named as printed in the chapter's reference list.
 [^neliganv5-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 2, Breast augmentation with implants. Anatomical implant rotation, gel fill, lightweight implants.
+[^janis51]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 51, Breast Augmentation.
+[^michigan36]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 36, Reduction Mammoplasty, Augmentation Mammoplasty, and Mastopexy.

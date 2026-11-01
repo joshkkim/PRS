@@ -89,6 +89,8 @@ tags:
 - One-way valve from the joint is the postulated mechanism; aspiration gives long-term relief in only **20–30%**[^greens59]
 - Incomplete excision → >50% recurrence; carpal boss coexists in ~30% of dorsal cases; start wrist motion within 2 weeks after excision[^greens59]
 - Presumed cause: synovial herniation and trauma; dorsal carpal ganglia are 60–70%[^neliganv6-16]
+- Ganglia are 60–70% of hand and wrist soft-tissue masses; recurrence ~11% in the largest series when excision is incomplete[^grabb99]
+- >90% of hand tumors are benign; ganglia are 50–70% of all hand tumors[^michigan44]
 
 ## Related
 - Pathology: [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
@@ -105,3 +107,5 @@ tags:
 [^janis96]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 96, Benign and Malignant Masses of the Hand. Ganglion epidemiology, types and locations, exam, imaging, nonoperative recurrence rates, surgical principles, recurrence, mucous cyst, giant cell tumor.
 [^greens59]: *Green's Operative Hand Surgery*, 8th ed. Ch. 59, Bone and Soft Tissue Tumors. Ganglion distribution, mechanism, aspiration, recurrence, postoperative motion.
 [^neliganv6-16]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 16, Tumors of the hand.
+[^grabb99]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 99, Hand Tumors.
+[^michigan44]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 44, Hand Tumors.

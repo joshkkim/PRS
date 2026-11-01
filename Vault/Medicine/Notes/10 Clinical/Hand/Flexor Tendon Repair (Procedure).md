@@ -109,6 +109,9 @@ tags:
 - Leddy type I FDP avulsion (retracted to the palm, vincula torn): Green's says repair within **3 weeks**; other sources say 7–10 days [verify: source conflict][^greens6]
 - A2 is ~1.5–1.7 cm and A4 ~0.5–0.7 cm in an adult middle finger: venting up to 1.5–2 cm is tolerated[^neliganv6-9]
 - Core suture purchase ≥7–10 mm; the repair is most likely to fail near full flexion[^neliganv6-9]
+- Stiffness is the most common complication; reconstruction usually takes multiple stages: counsel early[^grabb89]
+- A2 and A4 prevent bowstringing and reduce work of flexion[^grabb89]
+- Michigan splint after flexor repair: wrist 20° flexion, MPs 60° flexion, IPs extended; maximum repair strength at ~6 months[^michigan40]
 
 ## Postop
 - Dorsal blocking splint: wrist **0–30° flexion**, MCPs **45–70°**, IPs near full extension[^janis80]
@@ -141,3 +144,5 @@ tags:
 [^janis80]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 80, Flexor Tendon Injuries. Zones, pulleys, timing, Leddy–Packer, repair technique (core, epitendinous), zone-specific management, retrieval, splint position, rehabilitation, complications, reconstruction.
 [^greens6]: *Green's Operative Hand Surgery*, 8th ed. Ch. 6, Flexor Tendon Injury. Repair-site gap and strength, passive excursion and adhesions, multistrand repairs for active motion, rupture management, Leddy type I timing.
 [^neliganv6-9]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 9, Flexor tendon injuries and reconstruction.
+[^grabb89]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 89, Flexor Tendon Repair and Reconstruction.
+[^michigan40]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 40, Tendon Injuries and Tendonitis.

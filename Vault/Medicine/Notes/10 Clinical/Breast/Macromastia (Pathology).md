@@ -73,6 +73,8 @@ tags:
 - Smoking and high BMI raise wound complications
 - Breastfeeding after reduction: ~60% able in both pedicle groups studied (25% needed supplementation)[^neliganv5-8]
 - Tumescent: ~300–500 cc per side (~40 cc lidocaine with epinephrine per side)[^neliganv5-8]
+- No consensus on required measurements or resection volume; longer pedicles and gigantomastia raise NAC ischemia risk[^grabb63]
+- Nipple sensation is altered in ~15% after reduction; vertical (mosque) periareolar markings ~14–16 cm long[^michigan36]
 
 ## Related
 - Pathology: [[Gynecomastia (Pathology)]]
@@ -88,3 +90,5 @@ tags:
 
 [^janis54]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 54, Breast Reduction. Aesthetics and NAC measurements, pathophysiology, symptoms, gigantomastia, Kerrigan data, goals, liposuction reduction, pedicle designs.
 [^neliganv5-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 8, Short scar breast reduction.
+[^grabb63]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 63, Breast Reduction.
+[^michigan36]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 36, Reduction Mammoplasty, Augmentation Mammoplasty, and Mastopexy.

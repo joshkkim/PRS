@@ -95,6 +95,9 @@ tags:
 - Filariasis worldwide, cancer treatment in the US[^janis69]
 - Obesity is a risk factor for lymphedema after breast cancer surgery[^neliganv1-28]
 - Acute swelling after lymphadenectomy usually resolves within weeks and does not recur; persistent swelling is the warning sign[^neliganv1-28]
+- Immediate lymphatic reconstruction (LYMPHA) at ALND cuts lymphedema by ≥50% (to ~10% in some series)[^grabb70]
+- VLNT can be combined with DIEP or msTRAM reconstruction in the same operation[^grabb70]
+- Lymphoscintigraphy is the gold standard (sensitivity ~97%, specificity ~100%); lymphedema praecox (onset 1–35 years, often puberty) is ~75% of primary cases[^michigan15]
 
 ## Related
 - Pathology: [[Melanoma (Pathology)]]
@@ -113,3 +116,5 @@ tags:
 
 [^janis69]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 69, Lymphedema. Epidemiology, incidence after treatment, staging, primary types, Stemmer sign, volume criteria, lymphoscintigraphy, ICG staging, CDT, liposuction, Charles, VLNT donors and benefits, Stewart-Treves.
 [^neliganv1-28]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 28, Lymphedema: pathophysiology and basic science.
+[^grabb70]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 70, Management of Breast Cancer–Related Lymphedema.
+[^michigan15]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 15, Vascular Anomalies, Lymphedema, and Tattoos.

@@ -80,6 +80,9 @@ tags:
 - Bacterial contamination is a main cause; irrigation and no-touch techniques reduce it[^janis51]
 - Any late seroma: rule out BIA-ALCL[^janis51]
 - Do not operate while a contracture is still evolving: active inflammation makes surgery harder and recurrence likelier[^neliganv5-7]
+- Inframammary access is associated with lower capsular contracture rates[^grabb62]
+- Pinch thickness 1.5–2 cm: subfascial augmentation is an option[^grabb62]
+- Ruptured silicone: "linguine sign" on MRI; "snowstorm" on ultrasound with free silicone[^michigan36]
 
 ## Related
 - Pathology: [[BIA-ALCL (Pathology)]]
@@ -94,3 +97,5 @@ tags:
 
 [^janis51]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 51, Breast Augmentation. Baker classification, etiology, time course, historical rates, core-study complication table, treatment, neosubpectoral pocket, MRI for rupture, late seroma.
 [^neliganv5-7]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 7, Prevention and management of complications following breast augmentation and mastopexy.
+[^grabb62]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 62, Augmentation Mammoplasty, Mastopexy, and Augmentation Mastopexy.
+[^michigan36]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 36, Reduction Mammoplasty, Augmentation Mammoplasty, and Mastopexy.

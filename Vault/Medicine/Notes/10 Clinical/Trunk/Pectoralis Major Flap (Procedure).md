@@ -314,6 +314,8 @@ tags:
 - Jurkiewicz 1980 = debridement + pectoralis flaps replaced closed catheter irrigation. **Pairolero & Arnold 1984** = 38 patients, all healed, **13.2% recurrence**.
 - Pectoralis turnover needs an intact ipsilateral IMA, often harvested for bypass[^neliganv4-11]
 - Chest wall: synthetic mesh had 33% surgical site complications vs 16% with ADM (Giordano)[^neliganv4-11]
+- Mediastinitis occurs in 0.2–3% after sternotomy; muscle flaps lower mortality in deep sternal wound infection[^janis61]
+- IMA veins: ~42% are unsuitable at the fifth interspace (Shaw); many bifurcate by the third rib (90% left, 40% right)[^janis61]
 
 ## Postop
 ##### Activity Restrictions
@@ -391,6 +393,7 @@ tags:
 [^optech52]: Fisher SM, Kim JJ, Song DH. Sternal Debridement and Application of Muscle Flaps. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 5 Ch. 2 — cardiothoracic standby, positioning, superficial-to-deep debridement, hardware removal before bone debridement, sternal fixation options, flap selection, NPWT, drain criteria, dehiscence care, 4–6 weeks of rest, and outcomes of early debridement.
 [^optech347]: Howard MA, Mehrara BJ. Pectoralis Major Flap for Pharyngeal Reconstruction. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 3 Ch. 47 — anatomy, reach estimation, vertical vs horizontal paddle design, elevation, nerve division, clavicular-head preservation, pedicle narrowing, tunnel, template and de-epithelialization, two-layer watertight inset over a feeding tube, drain placement, closure, postoperative protocol, 2% total loss, 20–50% complications, and 5–35% fistula rate.
 [^neliganv4-11]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 11, Reconstruction of the chest.
+[^janis61]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 61, Chest Wall Reconstruction.
 
 #### Further Reading
 - Ariyan S. The pectoralis major myocutaneous flap. A versatile flap for reconstruction in the head and neck. *Plast Reconstr Surg.* 1979;63(1):73–81. [DOI](https://doi.org/10.1097/00006534-197901000-00012)

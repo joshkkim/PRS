@@ -95,6 +95,7 @@ tags:
 - Do not close a large flap before margins and SLN mapping are done
 - Wide excision cures ~80% of primary melanomas; margins refer to clinical margins taken before excision, not pathologic ones[^neliganv1-30]
 - MELMART-II (1 vs 2 cm for higher-risk melanoma) is ongoing[^neliganv1-30]
+- Margins for high-risk BCC to clear 95% of tumors range 4–6 mm (Grabb, by contrast with melanoma margins)[^grabb17]
 
 ## Related
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Lymphedema (Pathology)]]
@@ -108,3 +109,4 @@ tags:
 
 [^janis20]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 20. Melanoma risk factors, subtypes, ABCDs, biopsy, microstaging, imaging, WLE margins, SLNB indications, lymphadenectomy, in-transit disease.
 [^neliganv1-30]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 30, Melanoma.
+[^grabb17]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 17, Benign and Malignant Dermatologic Conditions.

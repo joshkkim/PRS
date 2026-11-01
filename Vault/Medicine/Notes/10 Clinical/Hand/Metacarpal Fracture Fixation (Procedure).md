@@ -261,6 +261,8 @@ tags:
 - K-wire complication rates **15–18%** in large series (pin-tract infection, loosening)[^greens7]
 - Jahss is a reduction maneuver, not a splint position: holding MCP and PIP at 90° risks skin necrosis and PIP contracture[^greens7]
 - Fixation must allow at least some immediate supervised motion; use interfragmentary compression for intra-articular fractures when possible[^neliganv6-5]
+- Avoid plates when K-wires or IM fixation will do; correct angular malunion ≥25°[^janis76]
+- Bennett fracture: APL pulls the metacarpal shaft proximally; long oblique fractures (>½ bone length) suit K-wire or lag-screw fixation[^michigan39]
 
 ## Postop
 - Non-removable splint for 10–14 days; MCP flexed **60–70°**, PIP and DIP ideally free.[^optech7]
@@ -322,3 +324,5 @@ tags:
 [^optech8]: Fowler JR, Kaufmann RA. Open Reduction for Carpometacarpal Joint Dislocation. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 8 — CMC flexion-extension arcs.
 [^greens7]: *Green's Operative Hand Surgery*, 8th ed. Ch. 7, Fractures of the Metacarpals and Phalanges. Jahss position, K-wire complication rates, immobilization duration.
 [^neliganv6-5]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 5, Principles of internal fixation.
+[^janis76]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 76, Metacarpal And Phalangeal Fractures.
+[^michigan39]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 39, Fractures and Dislocations of the Hand and Wrist.

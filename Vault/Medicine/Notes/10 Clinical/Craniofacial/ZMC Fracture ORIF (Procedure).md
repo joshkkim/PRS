@@ -243,6 +243,7 @@ tags:
 - Always **document vision preop** and know the **canthotomy/cantholysis** steps cold.
 - Comminuted ZM buttresses: consider autologous bone graft for union and support[^neliganv3-1]
 - Low-energy injuries may break only one articulation (isolated arch)[^neliganv3-1]
+- The zygomaticosphenoid articulation best confirms 3D reduction; arch fractures can block the coronoid (trismus)[^michigan28]
 
 ## Postop
 ##### Activity / precautions
@@ -319,3 +320,4 @@ tags:
 [^janis35]: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed. Ch. 35 Facial Skeletal Trauma — ZMC: four articulations; low- vs high-energy; ZS the most important articulation to assess; malleable ZF miniplate sets vertical height; lower-lid exposure reserved for floor reconstruction in low-energy injuries; coronal and malar soft-tissue resuspension in high-energy; Fig. 35.10 algorithm adapted from Ellis E III, Kittidumkerng W. *J Oral Maxillofac Surg.* 1996;54:386–400; pediatric tooth-bud caution; arch: Gillies 2-cm incision 2 fingerbreadths above and anterior to the helix, elevator beneath the deep layer of deep temporal fascia; Keen 1–2 cm lateral buccal sulcus incision.
 [^ellis]: Ellis E III, Zide MF. *Surgical Approaches to the Facial Skeleton*, 3rd ed. Infraorbital foramen 7–10 mm inferior to the infraorbital rim, just medial to the zygomaticomaxillary suture; lateral canthal tendon inserts on the orbital (Whitnall) tubercle of the zygoma, 3–4 mm posterior to the lateral orbital rim.
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
+[^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.

@@ -443,6 +443,9 @@ Wire sizes and backup-set advice from Operative Techniques Ch. 6, 7, 10 and 23 a
 - Pediatric supracondylar humerus fracture is the prototypical CRPP in children (orthopedic operation); the board association is **ulnar nerve injury from a medial pin**. `[verify: not covered in the plastic surgery texts in this vault; confirm against an orthopedic source before relying on it.]`
 - Articular fragments >2 mm, >10% of the surface, or incongruous joints: open reduction[^neliganv6-7]
 - Any open reduction must be stable enough for early motion: tendons glide on all sides of the phalanges[^neliganv6-7]
+- Prefer K-wires or intramedullary fixation over plates when they suffice[^janis76]
+- Angular malunion ≥25° → correction osteotomy (loss of motion, pseudoclaw)[^janis76]
+- CRPP: hold reduction with a towel clip; if opening, enter between lateral band and central tendon and preserve the central tendon[^michigan39]
 
 ## Postop
 | Track | Immobilization | Pins out | Motion |
@@ -514,6 +517,8 @@ Protocols from Operative Techniques Ch. 6, 7, 10, 23 and Green's Ch. 7; distal r
 [^alqattan]: Al-Qattan MM. Phalangeal neck fractures in children: classification and outcome in 66 cases. *J Hand Surg Br.* 2001;26(2):112–121. [DOI](https://doi.org/10.1054/jhsb.2000.0546)
 [^belsky]: Belsky MR, Eaton RG, Lane LB. Closed reduction and internal fixation of proximal phalangeal fractures. *J Hand Surg Am.* 1984;9(5):725–729. Citation as printed in Green's Ch. 7 reference list (ref. 18).
 [^neliganv6-7]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 7, Hand fractures and joint injuries.
+[^janis76]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 76, Metacarpal And Phalangeal Fractures.
+[^michigan39]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 39, Fractures and Dislocations of the Hand and Wrist.
 
 #### Further Reading
 - Jahss SA. Fractures of the metacarpals: a new method of reduction and immobilization. *J Bone Joint Surg.* 1938;20(1):178–186. [DOI](https://doi.org/10.2106/00004623-193820010-00021)
