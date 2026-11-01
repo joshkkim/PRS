@@ -3,7 +3,7 @@
 Branch: `claude/vault-reorg` · Backup of the untouched vault: branch `backup/vault-pre-reorg-2026-11-01` · Date: 2026-11-01
 
 ## Summary
-- 139 clinical pages: 69 Procedure, 28 Pathology, 22 Consult, 1 Reference complete or draft; 18 new stubs
+- 170 clinical pages: 96 Procedure, 48 Pathology, 25 Consult, 1 Reference (168 complete, 2 draft, 0 stubs)
 - Every page follows its type's template (0 checker errors: `python3 Anki/_ClaudeProject/scripts/verify_page.py --all`)
 - 105 original pages preserved in full in `Notes/_Archive/Long Form/` and linked from each page's Related
 - Nothing deleted; obsolete notes moved to `Notes/_Archive/`
@@ -51,11 +51,38 @@ Free flap compromise (flap check) · Postoperative hematoma (breast, face) · Hi
 - `scripts/verify_page.py` rewritten for the new standard; old checker kept as `scripts/verify_page.v1-old-standard.py`
 - Skills to upload: `tools/skills/vault-intake/SKILL.md`, `tools/skills/vault-page/SKILL.md`
 
+## Phase 7: Follow-up (Top-10 Pages and Remaining Items)
+#### New Pages (31)
+- **Stubs written in full (18):** Lymphedema, Osteomyelitis, Boutonnière Deformity, Swan-Neck Deformity, Craniofacial Clefts, Facial Paralysis, Melanoma, Basal Cell Carcinoma; Fibula, ALT, Radial Forearm Free Flaps, Latissimus Dorsi Flap, Gracilis Flap, Nipple-Areolar Reconstruction, Fasciotomy, Z-Plasty, Flexor and Extensor Tendon Repair
+- **Hand:** Dupuytren Fasciectomy, Thumb CMC Arthroplasty, Cubital Tunnel Release (Procedure); Ganglion Cyst, Scaphoid Fracture (Pathology)
+- **Craniofacial:** Cleft Palate, Le Fort Fracture, NOE Fracture, Frontal Sinus Fracture (Pathology); Orbital Floor Repair (Procedure)
+- **Head & Neck:** Microtia (Pathology); Otoplasty, Paramedian Forehead Flap, Local Facial Flaps, Lip Reconstruction, Eyelid Reconstruction (Procedure)
+- **Breast:** Gynecomastia, Capsular Contracture, BIA-ALCL, Macromastia (Pathology); Breast Hematoma (Consult)
+- **Aesthetic and Body:** Facelift, Brow Lift, Neurotoxin Injection, Filler Injection, Liposuction, Brachioplasty (Procedure); Filler Vascular Occlusion (Consult)
+- **Lower Extremity:** Reverse Sural Flap (Procedure)
+- **Skin:** Hidradenitis Suppurativa (Pathology)
+- **General:** Flap Compromise (Consult)
+- Not created because an existing page already covers the topic in depth (avoids duplication): Ventral Hernia → Abdominal Wall Reconstruction; Sternal Wound → Wound Dehiscence; Open Tibial Fracture → Lower Extremity Coverage; Diabetic Foot → Chronic Wound; Infantile Hemangioma and Vascular Malformation → Vascular Malformation Excision
+
+#### Trims
+- **Implant-Based Breast Reconstruction:** Device Selection and Prior Augmentation condensed; thrombophilia section moved to [[Preoperative Optimization (Reference)]]; hematoma technique moved to [[Breast Hematoma (Consult)]]; complications now link to Capsular Contracture, BIA-ALCL, Breast Hematoma
+- **Mastectomy, VPI Surgery, Fat Grafting:** Pitfalls rewritten without repeats of the step ⚠ items; trivia gathered under `#### High-Yield`; duplicated outcomes merged
+- 293 long headings shortened (1–4 words, Title Case); service phrases, sources, and qualifiers moved to an italic line under the heading; anchor links updated
+- Footnotes moved out of callouts vault-wide (`*Sources:*` line under the callout)
+
+#### Gap-Book Content
+- **Green's 8e:** content added to every hand page (33 pages had none); one footnote per chapter
+- **Dallas 4e:** Rhinoplasty (analysis, TXA, aftercare)
+- **Ellis 3e:** Orbital Fracture, Orbital Floor Repair, Facial Fracture ORIF, NOE, Le Fort, Mandible Fracture (incision levels, nerve landmarks, safe zones)
+- **Neligan 5e:** Breast Reduction, Augmentation, DIEP, Mastopexy, Latissimus, Nipple-Areolar Reconstruction, Gynecomastia, Blepharoplasty, Facelift, Brow Lift, Filler Injection
+- Source conflicts flagged inline, not overwritten (e.g. MABC piercing point Janis vs Grabb; Leddy I timing; HS pathophysiology Michigan vs Grabb)
+
+#### Other
+- Facial Trauma placeholder replaced: deck found on Drive (*Principles of Facial Trauma*, Songcharoen); unique pearls added with a footnote
+- `[verify]` flags: 202 open (search `[verify]` or open `80 Dashboards/Worklist`)
+
 ## Not Done Yet
-- Pages are 15–25% shorter, not condensed further; the largest (Implant-Based Breast Reconstruction, Mastectomy, VPI Surgery, Fat Grafting) would benefit from a manual trim
-- Textbook **citations** are complete per page; **new content** from the gap books (Green's on hand pages, Dallas on Rhinoplasty, Ellis on facial approaches, Neligan on breast and aesthetic) was added to the consult guides only; existing pages still mostly carry their original sources
-- 18 stubs need writing; Facial Trauma still has the PPT placeholder
-- Some converted headings (track names) are longer than 2 words
+- Neligan content not yet added to: BIA-ALCL, Breast Hematoma, Capsular Contracture, Macromastia, Implant-Based Breast Reconstruction, Mastectomy, Fat Grafting, Neurotoxin, Filler Vascular Occlusion, Rhinoplasty (these cite Neligan in Sources and carry Janis, Grabb, and Op Tech content)
 - Correction to the Phase 1 report: `verify_page.py` did exist; my listing was truncated
 
 ## Manual Steps
