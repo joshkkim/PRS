@@ -318,7 +318,7 @@ Debulking is a category, not a diagnosis. Name the specific problem first:
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Fascia Lata Commissure Suspension (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
-- Pre-reorganization version: [[Free Flap Debulking (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Free Flap Debulking (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 5: Principles of Microsurgery

@@ -14,7 +14,7 @@ tags:
 - Not certain → `[verify]` or `[verify: what to check]`; attending-specific uncertainty → `[verify with attending]`
 - When sources disagree, state both and cite both, inline: `- ⚠ **Source conflict:** X (Janis) vs Y (Grabb)[^janis51][^grabb62]`; never silently pick one
 - **Coverage:** each book listed in `source` must contribute at least one footnoted statement (checked by `audit_sources.py`, below)
-- The user has Anki decks for these textbooks: take only what matters for doing the case, the consult, or the decision; skip granular trivia
+- The user has Anki decks for these textbooks: the **short form** takes only what matters for doing the case, the consult, or the decision; the **long form** is comprehensive (still no trivia that changes nothing you do)
 
 ## Textbooks (cite each relevant one)
 | Short name in Sources | Book | Cache slug |

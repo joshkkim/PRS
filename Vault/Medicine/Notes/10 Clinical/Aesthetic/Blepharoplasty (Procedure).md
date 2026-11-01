@@ -366,7 +366,7 @@ tags:
 ## Related
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Facial Paralysis (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Brow Lift (Procedure)]] · [[Congenital Nevus Excision (Procedure)]] · [[Eyelid Reconstruction (Procedure)]] · [[Facelift (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Neurotoxin Injection (Procedure)]] · [[Rhinoplasty (Procedure)]]
-- Pre-reorganization version: [[Blepharoplasty (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Blepharoplasty (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 51: Blepharoplasty

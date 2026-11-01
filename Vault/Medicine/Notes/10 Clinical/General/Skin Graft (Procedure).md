@@ -288,7 +288,7 @@ tags:
 - Pathology: [[Chronic Wound (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Hidradenitis Suppurativa (Pathology)]] · [[Melanoma (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Central Line Placement (Procedure)]] · [[Congenital Nevus Excision (Procedure)]] · [[Dupuytren Fasciectomy (Procedure)]] · [[Fasciotomy (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Gastrocnemius Flap (Procedure)]] · [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[Local Facial Flaps (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Morel-Lavallée Debridement (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Paraspinous Flap (Procedure)]] · [[Reverse Sural Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Soleus Flap (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]] · [[Tissue Expander Placement (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Burns (Consult)]] · [[Compartment Syndrome (Consult)]] · [[Extravasation Injury (Consult)]] · [[Fingertip Injury (Consult)]] · [[Laceration Repair (Consult)]] · [[Lower Extremity Coverage (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]] · [[Scalp Laceration (Consult)]]
-- Pre-reorganization version: [[Skin Graft (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Skin Graft (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 6: Concepts of Skin Grafts and Skin Substitutes

@@ -240,7 +240,7 @@ tags:
 ## Related
 - Pathology: [[Thumb CMC Arthritis (Pathology)]]
 - Procedures: [[Dupuytren Fasciectomy (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
-- Pre-reorganization version: [[Dupuytren Disease (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Dupuytren Disease (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 98: Dupuytren Disease

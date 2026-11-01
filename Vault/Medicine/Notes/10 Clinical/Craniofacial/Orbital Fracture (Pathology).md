@@ -175,7 +175,7 @@ tags:
 - Pathology: [[Facial Trauma (Pathology)]] · [[NOE Fracture (Pathology)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Facial Fracture ORIF (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Orbital Floor Repair (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]]
-- Pre-reorganization version: [[Orbital Fracture (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Orbital Fracture (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 35: Skeletal and Soft Tissue Injuries of the Face

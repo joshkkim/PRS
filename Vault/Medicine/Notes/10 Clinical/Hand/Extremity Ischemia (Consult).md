@@ -260,7 +260,7 @@ tags:
 - Pathology: [[Compartment Syndrome (Pathology)]]
 - Procedures: [[Fasciotomy (Procedure)]]
 - Consults: [[Compartment Syndrome (Consult)]] · [[Extravasation Injury (Consult)]]
-- Pre-reorganization version: [[Extremity Ischemia (Consult) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Extremity Ischemia (Consult) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 100: Vascular Disorders of the Upper Extremity

@@ -525,7 +525,7 @@ https://www.youtube.com/watch?v=E_EhDO_eB_g ("")
 - Pathology: [[Le Fort Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]]
-- Pre-reorganization version: [[Mandible ORIF and MMF (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Mandible ORIF and MMF (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 35: Skeletal and Soft Tissue Injuries of the Face

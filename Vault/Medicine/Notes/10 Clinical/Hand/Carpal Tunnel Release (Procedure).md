@@ -24,6 +24,7 @@ attendings:
 - Walker
 tags:
 - hand/nerve
+long: "[[Carpal Tunnel Release (Procedure, Long Form)]]"
 ---
 ## Indications
 - CTS with **moderate-to-severe or chronic** symptoms, or **failure of splinting ± corticosteroid injection**.[^grabb82]
@@ -289,9 +290,10 @@ tags:
 > Dr. Davis: `JDOCTR` (signed Jared M. Davis, MD). Dr. Walker: `MWUCTR` (signed Marc E. Walker, MD, Director of the Jabaley-Songcharoen hand center). [verify with attending] Dr. Walker is an attending by his signature but is **not on the Clinical Page Standard's attending list**; confirm he belongs there. `GOOGEPROCCARPALTUNNELRELEASE` is a resident template (Googe) and is folded into [[#Setup]] and [[#Steps]]; its incision reads "in line with the **ulnar** border of the ring finger," where the textbooks and Dr. Davis use the ring-finger axis / radial aspect of the 4th ray.
 
 ## Related
+- Long form: [[Carpal Tunnel Release (Procedure, Long Form)]]
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[Cubital Tunnel Syndrome (Pathology)]] · [[Distal Radius Fracture (Pathology)]]
 - Procedures: [[Cubital Tunnel Release (Procedure)]] · [[De Quervain Release (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Fasciotomy (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Trigger Finger Release (Procedure)]]
-- Pre-reorganization version: [[Carpal Tunnel Release (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Carpal Tunnel Release (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 82: Management of Compression Neuropathies of the Upper Extremity

@@ -734,7 +734,7 @@ If aspirating a periprosthetic collection for culture, use a technique that **wi
 - Pathology: [[BIA-ALCL (Pathology)]] · [[Capsular Contracture (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Latissimus Dorsi Flap (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]] · [[Nipple-Areolar Reconstruction (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Consults: [[Breast Hematoma (Consult)]]
-- Pre-reorganization version: [[Implant-Based Breast Reconstruction (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Implant-Based Breast Reconstruction (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 66: Breast Reconstruction—Prosthetic Techniques

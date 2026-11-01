@@ -191,7 +191,7 @@ tags:
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Distal Phalanx Fracture (Pathology)]] · [[Swan-Neck Deformity (Pathology)]]
 - Procedures: [[Extensor Tendon Repair (Procedure)]] · [[Hand Splinting (Procedure)]]
 - Consults: [[Extensor Tendon Laceration (Consult)]] · [[Finger Laceration (Consult)]] · [[Nail Bed Injury (Consult)]]
-- Pre-reorganization version: [[Mallet Finger (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Mallet Finger (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 90: Extensor Tendon Repair and Reconstruction

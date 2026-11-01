@@ -351,7 +351,7 @@ The most common construct uses **three strips or three arms of a single strip**:
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Facial Paralysis (Pathology)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Digital Nerve Repair (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Scapular Free Flap (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]]
-- Pre-reorganization version: [[Fascia Lata Commissure Suspension (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Fascia Lata Commissure Suspension (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 41: Facial Paralysis

@@ -255,7 +255,7 @@ tags:
 - Pathology: [[Facial Trauma (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Accessory Tragus Excision (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Eyelid Reconstruction (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Lip Reconstruction (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Local Facial Flaps (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
 - Consults: [[Auricular Hematoma (Consult)]] · [[Facial Fracture (Consult)]] · [[Laceration Repair (Consult)]] · [[Scalp Laceration (Consult)]] · [[Tongue Laceration (Consult)]]
-- Pre-reorganization version: [[Facial Laceration (Consult) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Facial Laceration (Consult) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 35: Skeletal and Soft Tissue Injuries of the Face

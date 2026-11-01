@@ -203,7 +203,7 @@ tags:
 ## Related
 - Pathology: [[Dermoid Cyst (Pathology)]] · [[Ganglion Cyst (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Dermoid Cyst Excision (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
-- Pre-reorganization version: [[Cyst Excision (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Cyst Excision (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 17: Benign and Malignant Dermatologic Conditions

@@ -268,7 +268,7 @@ tags:
 ## Related
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Carpal Tunnel Syndrome (Pathology)]] · [[Swan-Neck Deformity (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]]
-- Pre-reorganization version: [[Rheumatoid Arthritis (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Rheumatoid Arthritis (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 105: Rheumatoid Arthritis and Inflammatory Arthropathies

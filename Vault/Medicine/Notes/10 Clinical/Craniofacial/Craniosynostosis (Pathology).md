@@ -253,7 +253,7 @@ Interdisciplinary care: craniofacial surgery, neurosurgery, anesthesia, ophthalm
 ## Related
 - Pathology: [[Craniofacial Clefts (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cranioplasty (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Posterior Vault Remodeling (Procedure)]]
-- Pre-reorganization version: [[Craniosynostosis (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Craniosynostosis (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 26: Nonsyndromic Craniosynostosis and Deformational Plagiocephaly

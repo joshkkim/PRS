@@ -20,6 +20,19 @@ ORDER = {
                   'Postop', 'Complications', 'Pearls', 'Attending Preferences', 'Related', 'Sources'],
     'paper': ['Citation', 'Question', 'Design', 'Findings', 'Limitations', 'Takeaway', 'Related'],
 }
+ORDER_LONG = {
+    'procedure': ['Overview', 'Indications', 'Contraindications', 'Anatomy', 'Preoperative Planning', 'Equipment',
+                  'Anesthesia and Positioning', 'Operative Technique', 'Intraoperative Problems', 'Closure and Dressing',
+                  'Postoperative Care', 'Rehabilitation', 'Complications', 'Outcomes', 'Pearls', 'Attending Preferences',
+                  'Related', 'Sources'],
+    'pathology': ['Overview', 'Epidemiology', 'Pathophysiology', 'Anatomy', 'Embryology', 'Classification', 'Presentation',
+                  'Physical Exam', 'Workup', 'Differential', 'Nonoperative Management', 'Operative Management',
+                  'Complications', 'Prognosis', 'Special Populations', 'Pearls', 'Attending Preferences', 'Related', 'Sources'],
+    'consult': ['Overview', 'Triage', 'Phone Call', 'History', 'Exam', 'Workup', 'Decision', 'Bedside Procedure',
+                'Medications', 'Supplies', 'Dispo & Follow-up', 'Documentation', 'Complications', 'Pearls',
+                'Attending Preferences', 'Related', 'Sources'],
+    'reference': ['Overview', 'Key Points', 'Detail', 'Pearls', 'Related', 'Sources'],
+}
 SUFFIX = {'pathology': 'Pathology', 'procedure': 'Procedure', 'consult': 'Consult', 'reference': 'Reference',
           'paper': 'Paper'}
 REQ = ['type', 'region', 'status', 'created', 'updated']
@@ -72,8 +85,12 @@ def check(path, names):
     typ = fm.get('type', '')
     if typ not in ORDER:
         return errs + [f'unknown type: {typ}'], warns
-    if not title.endswith(f'({SUFFIX[typ]})'):
-        errs.append(f'title must end with ({SUFFIX[typ]})')
+    long = fm.get('form') == 'long'
+    if long and typ not in ORDER_LONG:
+        return errs + [f'no long form defined for type {typ}'], warns
+    want = f'({SUFFIX[typ]}, Long Form)' if long else f'({SUFFIX[typ]})'
+    if not title.endswith(want):
+        errs.append(f'title must end with {want}')
     if '[' in title or ']' in title:
         errs.append('square brackets in title')
     if fm.get('region') and fm['region'] not in REGIONS:
@@ -81,7 +98,7 @@ def check(path, names):
     if fm.get('status') not in ('stub', 'draft', 'complete'):
         errs.append(f'bad status: {fm.get("status")}')
     heads = re.findall(r'^## (.+?)\s*$', body, re.M)
-    order = ORDER[typ]
+    order = ORDER_LONG[typ] if long else ORDER[typ]
     unknown = [h for h in heads if h not in order]
     if unknown:
         errs.append(f'non-template sections: {unknown}')
@@ -123,7 +140,25 @@ def check(path, names):
         for r in RESIDENTS:
             if re.search(r'### Dr\.? ' + r, ap.group(1)):
                 errs.append(f'resident under Attending Preferences: {r}')
-    paras = [l for l in body.split('\n') if len(l) > 220 and not re.match(r'^\s*([-*+|#>]|\d+\.|\[\^)', l)]
+    short_title = title.replace(', Long Form)', ')') if long else title
+    long_title = title if long else title[:-1] + ', Long Form)'
+    if long:
+        sp = os.path.join(os.path.dirname(os.path.dirname(path)), short_title + '.md')
+        if short_title not in names:
+            errs.append(f'no short page: {short_title}')
+        elif os.path.exists(sp):
+            st = open(sp, encoding='utf-8').read()
+            if f'[[{long_title}' not in st:
+                warns.append('short page does not link to this long form')
+            skeys = {k for k in re.findall(r'^\[\^([^\]]+)\]:', st, re.M) if re.match(r'(grabb|janis|neligan|greens?|optech|ot|flaps|michigan|dallas|ellis|gs)\d*', k)}
+            missing = sorted(skeys - defs)
+            if missing:
+                warns.append(f'short-page textbook footnotes missing here: {missing[:6]}')
+            if '## Attending Preferences' in st and f'![[{short_title}#Attending Preferences]]' not in body:
+                warns.append('Attending Preferences not embedded from the short page')
+    elif typ in ORDER_LONG and fm.get('status') == 'complete' and long_title not in names:
+        warns.append('no long form yet')
+    paras = [l for l in body.split('\n') if len(l) > (300 if long else 220) and not re.match(r'^\s*([-*+|#>]|\d+\.|\[\^)', l)]
     if paras:
         warns.append(f'{len(paras)} paragraph line(s) >220 chars; use bullets')
     return errs, warns

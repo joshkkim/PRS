@@ -13,7 +13,7 @@ Entry point for any Claude session (Claude Code, Cowork, or a Claude Project) th
 | Module | Use when |
 |---|---|
 | [[01 Structure and Naming]] | Creating, moving, or renaming any note |
-| [[02 Page Standard]] | Writing or editing any clinical page |
+| [[02 Page Standard]] | Writing or editing any clinical page, short or long form |
 | [[03 Note Intake]] | The user hands over stream-of-consciousness notes to file |
 | [[04 Sourcing]] | Adding clinical facts or citations |
 | [[05 Sync and Delivery]] | Getting changes onto the user's devices |
@@ -31,9 +31,13 @@ Intake (paste after the notes):
 ```
 Read Notes/90 System/Instructions/00 Vault Instructions.md and 03 Note Intake.md, then integrate these notes into the vault.
 ```
-New page:
+New page (both forms):
 ```
-Read Notes/90 System/Instructions/00 Vault Instructions.md, 02 Page Standard.md, and 04 Sourcing.md, then create a page for: <topic>
+Read Notes/90 System/Instructions/00 Vault Instructions.md, 01 Structure and Naming.md, 02 Page Standard.md, and 04 Sourcing.md, then create the short and long form pages for: <topic>
+```
+Long form for an existing page:
+```
+Read Notes/90 System/Instructions/00 Vault Instructions.md, 02 Page Standard.md (Long Form), and 04 Sourcing.md, then write the long form for: <page title>
 ```
 
 ## Checker

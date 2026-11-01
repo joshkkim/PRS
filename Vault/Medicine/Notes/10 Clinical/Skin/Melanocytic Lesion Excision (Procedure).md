@@ -279,7 +279,7 @@ On the face, think in **aesthetic subunits** and reach for **tissue expansion ea
 ## Related
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Melanoma (Pathology)]] · [[Microtia (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Postauricular Mass Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
-- Pre-reorganization version: [[Melanocytic Lesion Excision (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Melanocytic Lesion Excision (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 17: Benign and Malignant Dermatologic Conditions

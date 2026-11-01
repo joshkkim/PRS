@@ -207,7 +207,7 @@ tags:
 ## Related
 - Procedures: [[Central Line Placement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]]
 - Consults: [[Extravasation Injury (Consult)]]
-- Pre-reorganization version: [[Line Removal (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Line Removal (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 13: Patient Safety in Plastic Surgery

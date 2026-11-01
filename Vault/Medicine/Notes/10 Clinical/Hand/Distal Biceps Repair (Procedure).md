@@ -270,7 +270,7 @@ Nerve and vessel relationships from Green's Ch. 25.[^greens25]
 
 ## Related
 - Procedures: [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]]
-- Pre-reorganization version: [[Distal Biceps Repair (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Distal Biceps Repair (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 91: Tendinopathies of the Upper Extremity

@@ -258,7 +258,7 @@ tags:
 ## Related
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]] · [[Scalp Laceration (Consult)]]
-- Pre-reorganization version: [[Vascular Malformation Excision (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Vascular Malformation Excision (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 25: Vascular Anomalies

@@ -223,7 +223,7 @@ tags:
 - Pathology: [[Keloid (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Local Facial Flaps (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Skin Graft (Procedure)]] · [[Z-Plasty (Procedure)]]
 - Consults: [[Burns (Consult)]] · [[Extravasation Injury (Consult)]] · [[Facial Laceration (Consult)]] · [[Laceration Repair (Consult)]]
-- Pre-reorganization version: [[Scar (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Scar (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 3: Management of Scars

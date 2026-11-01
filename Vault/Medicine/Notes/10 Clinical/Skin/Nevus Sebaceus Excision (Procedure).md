@@ -333,7 +333,7 @@ tags:
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Dermoid Cyst (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[DermaClose Placement (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
 - Consults: [[Scalp Laceration (Consult)]]
-- Pre-reorganization version: [[Nevus Sebaceus Excision (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Nevus Sebaceus Excision (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 17: Benign and Malignant Dermatologic Conditions

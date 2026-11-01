@@ -168,7 +168,7 @@ tags:
 ## Related
 - Pathology: [[Scar (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Z-Plasty (Procedure)]]
-- Pre-reorganization version: [[Keloid (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Keloid (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 3: Management of Scars

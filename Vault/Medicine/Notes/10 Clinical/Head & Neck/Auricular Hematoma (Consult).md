@@ -204,7 +204,7 @@ tags:
 - Pathology: [[Facial Trauma (Pathology)]] · [[Microtia (Pathology)]]
 - Procedures: [[Earlobe Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Otoplasty (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]]
-- Pre-reorganization version: [[Auricular Hematoma (Consult) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Auricular Hematoma (Consult) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 31: Ear Reconstruction

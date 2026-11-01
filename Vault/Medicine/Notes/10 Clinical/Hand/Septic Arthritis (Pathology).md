@@ -242,7 +242,7 @@ tags:
 - Pathology: [[Cellulitis (Pathology)]] · [[Osteomyelitis (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Hand Infection (Consult)]]
-- Pre-reorganization version: [[Septic Arthritis (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Septic Arthritis (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 80: Hand Infections

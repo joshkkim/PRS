@@ -409,7 +409,7 @@ tags:
 - Pathology: [[Facial Trauma (Pathology)]] · [[Le Fort Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]] · [[Facial Laceration (Consult)]] · [[Tongue Laceration (Consult)]]
-- Pre-reorganization version: [[Mandible Fracture (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Mandible Fracture (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 35: Skeletal and Soft Tissue Injuries of the Face

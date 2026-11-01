@@ -289,7 +289,7 @@ tags:
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Latissimus Dorsi Flap (Procedure)]] · [[Mastectomy (Procedure)]] · [[Nipple-Areolar Reconstruction (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Breast Hematoma (Consult)]] · [[Flap Compromise (Consult)]]
 - References: [[Preoperative Optimization (Reference)]]
-- Pre-reorganization version: [[DIEP Flap (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[DIEP Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 67: Concepts in Optimizing Breast Reconstruction Using Autologous Tissue

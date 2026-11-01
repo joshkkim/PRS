@@ -177,7 +177,7 @@ tags:
 ## Related
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[De Quervain Tenosynovitis (Pathology)]] · [[Ganglion Cyst (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]] · [[Trigger Finger Release (Procedure)]]
-- Pre-reorganization version: [[Trigger Finger (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Trigger Finger (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 91: Tendinopathies of the Upper Extremity

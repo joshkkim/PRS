@@ -392,7 +392,7 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 - Pathology: [[Compartment Syndrome (Pathology)]] · [[Distal Phalanx Fracture (Pathology)]] · [[Septic Arthritis (Pathology)]]
 - Procedures: [[Digital Nerve Repair (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Thenar Flap (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Fingertip Injury (Consult)]]
-- Pre-reorganization version: [[Revision Amputation (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Revision Amputation (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 81: Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries

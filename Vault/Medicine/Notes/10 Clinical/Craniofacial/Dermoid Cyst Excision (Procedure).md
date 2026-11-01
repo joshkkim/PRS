@@ -263,7 +263,7 @@ Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid
 ## Related
 - Pathology: [[Dermoid Cyst (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Cyst Excision (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
-- Pre-reorganization version: [[Dermoid Cyst Excision (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Dermoid Cyst Excision (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 24: Congenital Melanocytic Nevi and Other Common Skin Lesions

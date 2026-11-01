@@ -248,7 +248,7 @@ tags:
 ## Related
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Dermoid Cyst (Pathology)]] · [[Keloid (Pathology)]] · [[Melanoma (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Cyst Excision (Procedure)]] · [[Dermoid Cyst Excision (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Postauricular Mass Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
-- Pre-reorganization version: [[Congenital Nevus Excision (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Congenital Nevus Excision (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 24: Congenital Melanocytic Nevi and Other Common Skin Lesions

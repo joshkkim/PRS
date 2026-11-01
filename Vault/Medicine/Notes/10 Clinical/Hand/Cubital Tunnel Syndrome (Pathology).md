@@ -220,7 +220,7 @@ tags:
 ## Related
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]]
 - Procedures: [[Carpal Tunnel Release (Procedure)]] · [[Cubital Tunnel Release (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
-- Pre-reorganization version: [[Cubital Tunnel Syndrome (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Cubital Tunnel Syndrome (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 82: Management of Compression Neuropathies of the Upper Extremity

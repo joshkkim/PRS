@@ -249,7 +249,7 @@ tags:
 - Pathology: [[Craniosynostosis (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]]
 - Procedures: [[Hardware Removal (Procedure)]] · [[Posterior Vault Remodeling (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Consults: [[Scalp Laceration (Consult)]]
-- Pre-reorganization version: [[Cranioplasty (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Cranioplasty (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 37: Neuroplastic and Reconstructive Surgery: Management of Complex Scalp and Skull Defects

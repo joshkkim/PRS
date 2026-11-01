@@ -237,7 +237,7 @@ tags:
 - Procedures: [[Free Flap Take-Back (Procedure)]] · [[Morel-Lavallée Debridement (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pressure Injury Debridement (Procedure)]] · [[Reverse Sural Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Extravasation Injury (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]] · [[Pressure Injury (Consult)]] · [[Wound Dehiscence (Consult)]]
 - References: [[Preoperative Optimization (Reference)]]
-- Pre-reorganization version: [[Chronic Wound (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Chronic Wound (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 2: Basic Science of Wound Healing and Management of Chronic Wounds

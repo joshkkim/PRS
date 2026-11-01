@@ -272,7 +272,7 @@ Most extravasations need **no imaging at all**. Image when **underlying structur
 - Pathology: [[Cellulitis (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Compartment Syndrome (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Central Line Placement (Procedure)]] · [[Line Removal (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Compartment Syndrome (Consult)]] · [[Extremity Ischemia (Consult)]]
-- Pre-reorganization version: [[Extravasation Injury (Consult) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Extravasation Injury (Consult) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 18: Thermal, Chemical, and Electrical Injuries

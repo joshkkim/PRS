@@ -245,7 +245,7 @@ tags:
 ## Related
 - Procedures: [[Abdominal Wall Reconstruction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Gastrocnemius Flap (Procedure)]] · [[Gracilis Flap (Procedure)]] · [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[Soleus Flap (Procedure)]]
 - Consults: [[Wound Dehiscence (Consult)]]
-- Pre-reorganization version: [[VRAM Flap (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[VRAM Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 7: Principles of Flap Reconstruction: Muscle Flaps, Myocutaneous Flaps, and Fasciocutaneous Flaps

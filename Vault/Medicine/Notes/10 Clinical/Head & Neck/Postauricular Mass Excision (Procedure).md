@@ -176,7 +176,7 @@ tags:
 - Pathology: [[Dermoid Cyst (Pathology)]]
 - Procedures: [[Accessory Tragus Excision (Procedure)]] · [[Congenital Nevus Excision (Procedure)]] · [[Cyst Excision (Procedure)]] · [[Dermoid Cyst Excision (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]]
 - Consults: [[Auricular Hematoma (Consult)]]
-- Pre-reorganization version: [[Postauricular Mass Excision (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Postauricular Mass Excision (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 17: Benign and Malignant Dermatologic Conditions

@@ -266,7 +266,7 @@ tags:
 - Pathology: [[Distal Phalanx Fracture (Pathology)]] · [[Mallet Finger (Pathology)]] · [[Septic Arthritis (Pathology)]]
 - Procedures: [[Digital Nerve Repair (Procedure)]] · [[Flexor Tendon Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Revision Amputation (Procedure)]] · [[Thenar Flap (Procedure)]]
 - Consults: [[Extensor Tendon Laceration (Consult)]] · [[Fingertip Injury (Consult)]] · [[Flexor Tendon Laceration (Consult)]] · [[Laceration Repair (Consult)]] · [[Nail Bed Injury (Consult)]]
-- Pre-reorganization version: [[Finger Laceration (Consult) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Finger Laceration (Consult) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 81: Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries

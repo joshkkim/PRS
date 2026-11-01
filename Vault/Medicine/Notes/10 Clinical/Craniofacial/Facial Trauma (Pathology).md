@@ -241,7 +241,7 @@ tags:
 - Pathology: [[Frontal Sinus Fracture (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Orbital Floor Repair (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Auricular Hematoma (Consult)]] · [[Facial Fracture (Consult)]] · [[Facial Laceration (Consult)]]
-- Pre-reorganization version: [[Facial Trauma (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Facial Trauma (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 35: Skeletal and Soft Tissue Injuries of the Face

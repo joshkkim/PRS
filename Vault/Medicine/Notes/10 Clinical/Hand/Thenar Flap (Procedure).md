@@ -247,7 +247,7 @@ tags:
 ## Related
 - Procedures: [[Metacarpal Fracture Fixation (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Fingertip Injury (Consult)]]
-- Pre-reorganization version: [[Thenar Flap (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Thenar Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 81: Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries

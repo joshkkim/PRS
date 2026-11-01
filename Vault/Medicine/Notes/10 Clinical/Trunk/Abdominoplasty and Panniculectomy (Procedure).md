@@ -279,7 +279,7 @@ tags:
 ## Related
 - Procedures: [[Abdominal Wall Reconstruction (Procedure)]] · [[Brachioplasty (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Liposuction (Procedure)]] · [[Mastopexy (Procedure)]]
 - References: [[Preoperative Optimization (Reference)]]
-- Pre-reorganization version: [[Abdominoplasty and Panniculectomy (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Abdominoplasty and Panniculectomy (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 74: Principles of Plastic Surgery After Massive Weight Loss

@@ -196,7 +196,7 @@ tags:
 ## Related
 - Pathology: [[Cubital Tunnel Syndrome (Pathology)]] · [[Distal Radius Fracture (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
 - Procedures: [[Carpal Tunnel Release (Procedure)]] · [[Cubital Tunnel Release (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
-- Pre-reorganization version: [[Carpal Tunnel Syndrome (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Carpal Tunnel Syndrome (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 82: Management of Compression Neuropathies of the Upper Extremity

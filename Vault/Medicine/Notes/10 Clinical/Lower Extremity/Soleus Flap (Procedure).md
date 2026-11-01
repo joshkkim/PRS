@@ -234,7 +234,7 @@ Perforator preservation as the determinant of hemisoleus reliability: Pu.[^pumid
 ## Related
 - Procedures: [[Gastrocnemius Flap (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Reverse Sural Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
-- Pre-reorganization version: [[Soleus Flap (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Soleus Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 7: Principles of Flap Reconstruction: Muscle Flaps, Myocutaneous Flaps, and Fasciocutaneous Flaps

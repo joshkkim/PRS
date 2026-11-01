@@ -364,7 +364,7 @@ tags:
 
 ## Related
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Filler Injection (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Paramedian Forehead Flap (Procedure)]]
-- Pre-reorganization version: [[Rhinoplasty (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Rhinoplasty (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 54: Functional Considerations in Esthetic Rhinoplasty

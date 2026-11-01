@@ -238,7 +238,7 @@ tags:
 ## Related
 - Procedures: [[Fascia Lata Commissure Suspension (Procedure)]] · [[Flexor Tendon Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Flexor Tendon Laceration (Consult)]]
-- Pre-reorganization version: [[Digital Nerve Repair (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Digital Nerve Repair (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 8: Principles of Nerve Repair and Reconstruction and Neuroma Management

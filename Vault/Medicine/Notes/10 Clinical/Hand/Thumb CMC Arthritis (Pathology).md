@@ -221,7 +221,7 @@ tags:
 ## Related
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[De Quervain Tenosynovitis (Pathology)]] · [[Dupuytren Disease (Pathology)]] · [[Ganglion Cyst (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Swan-Neck Deformity (Pathology)]] · [[Trigger Finger (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]] · [[Thumb CMC Arthroplasty (Procedure)]]
-- Pre-reorganization version: [[Thumb CMC Arthritis (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Thumb CMC Arthritis (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 106: Osteoarthritis of the Hand and Wrist

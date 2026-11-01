@@ -281,7 +281,7 @@ tags:
 - Procedures: [[Negative Pressure Wound Therapy (Procedure)]] · [[Paraspinous Flap (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Extravasation Injury (Consult)]] · [[Hand Infection (Consult)]] · [[Lower Extremity Coverage (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]]
 - References: [[Preoperative Optimization (Reference)]]
-- Pre-reorganization version: [[NSTI Debridement (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[NSTI Debridement (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 2: Basic Science of Wound Healing and Management of Chronic Wounds

@@ -141,7 +141,7 @@ tags:
 - Pathology: [[Keloid (Pathology)]] · [[Microtia (Pathology)]]
 - Procedures: [[Accessory Tragus Excision (Procedure)]] · [[Cyst Excision (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Otoplasty (Procedure)]]
 - Consults: [[Auricular Hematoma (Consult)]] · [[Facial Laceration (Consult)]]
-- Pre-reorganization version: [[Earlobe Repair (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Earlobe Repair (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 31: Ear Reconstruction

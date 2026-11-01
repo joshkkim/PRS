@@ -178,7 +178,7 @@ tags:
 ## Related
 - Pathology: [[Craniofacial Clefts (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Cyst Excision (Procedure)]] · [[Dermoid Cyst Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
-- Pre-reorganization version: [[Dermoid Cyst (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Dermoid Cyst (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 24: Congenital Melanocytic Nevi and Other Common Skin Lesions

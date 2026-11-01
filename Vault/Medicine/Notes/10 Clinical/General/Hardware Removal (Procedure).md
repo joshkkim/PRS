@@ -279,7 +279,7 @@ tags:
 - Pathology: [[Craniosynostosis (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Scaphoid Fracture (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[Cranioplasty (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Facial Fracture ORIF (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Mastectomy (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Posterior Vault Remodeling (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
-- Pre-reorganization version: [[Hardware Removal (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Hardware Removal (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 79: Principles of Bone Fixation

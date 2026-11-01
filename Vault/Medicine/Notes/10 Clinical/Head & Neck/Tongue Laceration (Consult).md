@@ -163,7 +163,7 @@ Zurich Tongue Scheme criteria as summarized in StatPearls; Seiler et al. conclud
 - Pathology: [[Mandible Fracture (Pathology)]]
 - Procedures: [[Local Anesthesia and Nerve Blocks (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]] · [[Laceration Repair (Consult)]]
-- Pre-reorganization version: [[Tongue Laceration (Consult) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Tongue Laceration (Consult) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 35: Skeletal and Soft Tissue Injuries of the Face

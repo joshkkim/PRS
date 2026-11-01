@@ -250,7 +250,7 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 ## Related
 - Pathology: [[Macromastia (Pathology)]]
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Tissue Expander Exchange (Procedure)]]
-- Pre-reorganization version: [[Mastopexy (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Mastopexy (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 62: Augmentation Mammoplasty, Mastopexy, and Augmentation Mastopexy

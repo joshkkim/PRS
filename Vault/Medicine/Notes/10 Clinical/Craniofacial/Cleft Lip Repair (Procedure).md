@@ -428,7 +428,7 @@ Protocol from `CLEFTPROTOCOL` / `HOPPEPATHWAYCLEFTLIP`.[^cleftprotocol]
 ## Related
 - Pathology: [[Cleft Lip (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
-- Pre-reorganization version: [[Cleft Lip Repair (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Cleft Lip Repair (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 22: Cleft Lip and Palate: Principles and Treatment

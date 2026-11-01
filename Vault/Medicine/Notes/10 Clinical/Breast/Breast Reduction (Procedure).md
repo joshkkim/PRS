@@ -316,7 +316,7 @@ tags:
 - Pathology: [[Gynecomastia (Pathology)]] · [[Macromastia (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]] · [[Tissue Expander Exchange (Procedure)]]
 - Consults: [[Breast Hematoma (Consult)]]
-- Pre-reorganization version: [[Breast Reduction (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Breast Reduction (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 63: Breast Reduction

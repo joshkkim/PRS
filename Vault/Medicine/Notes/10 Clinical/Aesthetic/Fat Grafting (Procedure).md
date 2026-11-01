@@ -329,7 +329,7 @@ tags:
 ## Related
 - Pathology: [[Keloid (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Blepharoplasty (Procedure)]] · [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Facelift (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Filler Injection (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Liposuction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
-- Pre-reorganization version: [[Fat Grafting (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Fat Grafting (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 49: Fat Grafting in Plastic Surgery

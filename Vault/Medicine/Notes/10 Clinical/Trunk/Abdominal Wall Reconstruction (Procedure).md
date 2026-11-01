@@ -267,7 +267,7 @@ Targets from Operative Techniques Part 5 Ch. 7 and Grabb Ch. 109.[^optech507][^g
 ## Related
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[DermaClose Placement (Procedure)]] · [[Inguinal Hernia Repair (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Wound Dehiscence (Consult)]]
-- Pre-reorganization version: [[Abdominal Wall Reconstruction (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Abdominal Wall Reconstruction (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 109: Abdominal Wall Reconstruction

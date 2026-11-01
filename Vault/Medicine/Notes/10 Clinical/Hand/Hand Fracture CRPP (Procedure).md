@@ -491,7 +491,7 @@ Protocols from Operative Techniques Ch. 6, 7, 10, 23 and Green's Ch. 7; distal r
 - Pathology: [[Distal Phalanx Fracture (Pathology)]] · [[Distal Radius Fracture (Pathology)]] · [[Metacarpal Fracture (Pathology)]]
 - Procedures: [[Hand Splinting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]]
 - Consults: [[Distal Radius Fracture (Consult)]] · [[Hand Fracture (Consult)]]
-- Pre-reorganization version: [[Hand Fracture CRPP (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Hand Fracture CRPP (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 79: Principles of Bone Fixation

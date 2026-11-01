@@ -323,7 +323,7 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 ## Related
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]]
 - Procedures: [[Fascia Lata Commissure Suspension (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]]
-- Pre-reorganization version: [[Scapular Free Flap (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Scapular Free Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 42: Mandible Reconstruction

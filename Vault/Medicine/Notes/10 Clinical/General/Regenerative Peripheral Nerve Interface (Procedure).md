@@ -187,7 +187,7 @@ tags:
 ## Related
 - Procedures: [[Digital Nerve Repair (Procedure)]] · [[Line Removal (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
-- Pre-reorganization version: [[Regenerative Peripheral Nerve Interface (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Regenerative Peripheral Nerve Interface (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 8: Principles of Nerve Repair and Reconstruction and Neuroma Management

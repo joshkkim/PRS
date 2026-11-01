@@ -306,7 +306,7 @@ tags:
 - Pathology: [[Metacarpal Fracture (Pathology)]]
 - Procedures: [[Distal Radius ORIF (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Thenar Flap (Procedure)]]
 - Consults: [[Hand Fracture (Consult)]]
-- Pre-reorganization version: [[Metacarpal Fracture Fixation (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Metacarpal Fracture Fixation (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 79: Principles of Bone Fixation

@@ -263,7 +263,7 @@ tags:
 ## Related
 - Pathology: [[Capsular Contracture (Pathology)]]
 - Procedures: [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[DermaClose Placement (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
-- Pre-reorganization version: [[Tissue Expander Exchange (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Tissue Expander Exchange (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 10: Principles of Tissue Expansion

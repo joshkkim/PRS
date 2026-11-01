@@ -255,7 +255,7 @@ tags:
 ## Related
 - Pathology: [[Cleft Lip (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Lip Repair (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Rhinoplasty (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
-- Pre-reorganization version: [[Cleft Rhinoplasty (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Cleft Rhinoplasty (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 22: Cleft Lip and Palate: Principles and Treatment

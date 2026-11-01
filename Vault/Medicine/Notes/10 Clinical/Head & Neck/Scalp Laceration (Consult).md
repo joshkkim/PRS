@@ -185,7 +185,7 @@ Tissue-loss rules per Grabb Ch. 35.[^grabb35] See [[Scalp Reconstruction (Proced
 ## Related
 - Procedures: [[Cranioplasty (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]] · [[Laceration Repair (Consult)]]
-- Pre-reorganization version: [[Scalp Laceration (Consult) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Scalp Laceration (Consult) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 35: Skeletal and Soft Tissue Injuries of the Face

@@ -144,7 +144,7 @@ Recurrence figures and the >50 mL threshold from Nickerson et al.[^nickerson]
 - Pathology: [[Chronic Wound (Pathology)]] · [[Compartment Syndrome (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[Morel-Lavallée Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
-- Pre-reorganization version: [[Morel-Lavallée Lesion (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Morel-Lavallée Lesion (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 110: Lower Extremity, Foot, and Ankle Reconstruction

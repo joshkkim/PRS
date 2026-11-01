@@ -302,7 +302,7 @@ tags:
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Carpal Tunnel Syndrome (Pathology)]] · [[Cubital Tunnel Syndrome (Pathology)]] · [[Distal Radius Fracture (Pathology)]] · [[Facial Trauma (Pathology)]] · [[Mallet Finger (Pathology)]] · [[Metacarpal Fracture (Pathology)]] · [[Scaphoid Fracture (Pathology)]] · [[Swan-Neck Deformity (Pathology)]]
 - Procedures: [[Distal Biceps Repair (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Dupuytren Fasciectomy (Procedure)]] · [[Flexor Tendon Repair (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]] · [[Revision Amputation (Procedure)]] · [[Thumb CMC Arthroplasty (Procedure)]]
 - Consults: [[Distal Radius Fracture (Consult)]] · [[Extensor Tendon Laceration (Consult)]] · [[Flexor Tendon Laceration (Consult)]] · [[Hand Fracture (Consult)]] · [[Hand Infection (Consult)]] · [[Laceration Repair (Consult)]]
-- Pre-reorganization version: [[Hand Splinting (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Hand Splinting (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 79: Principles of Bone Fixation

@@ -437,7 +437,7 @@ These are the questions that make or break the consult. Get them **before** comm
 ## Related
 - Pathology: [[Compartment Syndrome (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Osteomyelitis (Pathology)]]
 - Procedures: [[ALT Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Gastrocnemius Flap (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Morel-Lavallée Debridement (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Reverse Sural Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[Soleus Flap (Procedure)]]
-- Pre-reorganization version: [[Lower Extremity Coverage (Consult) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Lower Extremity Coverage (Consult) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 110: Lower Extremity, Foot, and Ankle Reconstruction

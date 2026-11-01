@@ -234,7 +234,7 @@ Dimensions from Flaps and Reconstructive Surgery Ch. 50.[^flaps50]
 ## Related
 - Procedures: [[Pectoralis Major Flap (Procedure)]] · [[Reverse Sural Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[Soleus Flap (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
-- Pre-reorganization version: [[Gastrocnemius Flap (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Gastrocnemius Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 7: Principles of Flap Reconstruction: Muscle Flaps, Myocutaneous Flaps, and Fasciocutaneous Flaps

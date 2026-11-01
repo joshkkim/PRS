@@ -224,7 +224,7 @@ tags:
 - Pathology: [[Chronic Wound (Pathology)]] · [[Hidradenitis Suppurativa (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[DermaClose Placement (Procedure)]] · [[Fasciotomy (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[Line Removal (Procedure)]] · [[Morel-Lavallée Debridement (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Paraspinous Flap (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Pressure Injury Debridement (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Burns (Consult)]] · [[Compartment Syndrome (Consult)]] · [[Lower Extremity Coverage (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]] · [[Pressure Injury (Consult)]] · [[Wound Dehiscence (Consult)]]
-- Pre-reorganization version: [[Negative Pressure Wound Therapy (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Negative Pressure Wound Therapy (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 2: Basic Science of Wound Healing and Management of Chronic Wounds

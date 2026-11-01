@@ -404,7 +404,7 @@ Confirm the current ASRA checklist card and your institution's kit location at t
 - Pathology: [[Compartment Syndrome (Pathology)]] · [[Facial Trauma (Pathology)]]
 - Procedures: [[Dermoid Cyst Excision (Procedure)]] · [[Digital Nerve Repair (Procedure)]] · [[Distal Biceps Repair (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]] · [[Postauricular Mass Excision (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 - Consults: [[Auricular Hematoma (Consult)]] · [[Extravasation Injury (Consult)]] · [[Facial Laceration (Consult)]] · [[Finger Laceration (Consult)]] · [[Fingertip Injury (Consult)]] · [[Flexor Tendon Laceration (Consult)]] · [[Laceration Repair (Consult)]] · [[Nail Bed Injury (Consult)]] · [[Scalp Laceration (Consult)]] · [[Tongue Laceration (Consult)]]
-- Pre-reorganization version: [[Local Anesthesia and Nerve Blocks (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Local Anesthesia and Nerve Blocks (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 11: Principles of Local and Regional Anesthesia and Procedural Sedation

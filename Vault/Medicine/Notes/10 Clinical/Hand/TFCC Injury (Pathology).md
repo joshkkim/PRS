@@ -257,7 +257,7 @@ tags:
 ## Related
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[Scaphoid Fracture (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]]
-- Pre-reorganization version: [[TFCC Injury (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[TFCC Injury (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 94: Ligament Injuries of the Wrist

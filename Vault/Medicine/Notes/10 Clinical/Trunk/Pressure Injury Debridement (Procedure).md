@@ -211,7 +211,7 @@ Targets from Grabb Ch. 113 and Operative Techniques Part 5 Ch. 29; the protein f
 - Pathology: [[Chronic Wound (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[DermaClose Placement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Paraspinous Flap (Procedure)]]
 - Consults: [[Pressure Injury (Consult)]]
-- Pre-reorganization version: [[Pressure Injury Debridement (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Pressure Injury Debridement (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 113: Pressure Injury Management and Reconstruction

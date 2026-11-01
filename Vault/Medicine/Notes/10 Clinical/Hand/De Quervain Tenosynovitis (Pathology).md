@@ -161,7 +161,7 @@ tags:
 ## Related
 - Pathology: [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
 - Procedures: [[De Quervain Release (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Thumb CMC Arthroplasty (Procedure)]]
-- Pre-reorganization version: [[De Quervain Tenosynovitis (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[De Quervain Tenosynovitis (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 91: Tendinopathies of the Upper Extremity

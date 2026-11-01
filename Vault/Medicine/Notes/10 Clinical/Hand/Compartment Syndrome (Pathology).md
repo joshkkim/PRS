@@ -288,7 +288,7 @@ tags:
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[Metacarpal Fracture (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]]
 - Procedures: [[Fasciotomy (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Compartment Syndrome (Consult)]] · [[Extravasation Injury (Consult)]] · [[Extremity Ischemia (Consult)]] · [[Lower Extremity Coverage (Consult)]]
-- Pre-reorganization version: [[Compartment Syndrome (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Compartment Syndrome (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 102: Compartment Syndrome of the Upper Extremity

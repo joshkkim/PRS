@@ -240,7 +240,7 @@ Loss of reduction is more likely with **≥3** of:[^grabb88]
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[Compartment Syndrome (Pathology)]] · [[Scaphoid Fracture (Pathology)]] · [[TFCC Injury (Pathology)]]
 - Procedures: [[Bone Graft (Procedure)]] · [[Carpal Tunnel Release (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]]
 - Consults: [[Distal Radius Fracture (Consult)]]
-- Pre-reorganization version: [[Distal Radius Fracture (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Distal Radius Fracture (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 88: Distal Radius and Forearm Fractures

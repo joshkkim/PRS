@@ -371,7 +371,7 @@ tags:
 ## Related
 - Procedures: [[Central Line Placement (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Gastrocnemius Flap (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Latissimus Dorsi Flap (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Paraspinous Flap (Procedure)]] · [[Soleus Flap (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Wound Dehiscence (Consult)]]
-- Pre-reorganization version: [[Pectoralis Major Flap (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Pectoralis Major Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 108: Reconstruction of the Chest, Sternum, and Posterior Trunk

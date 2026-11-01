@@ -199,7 +199,7 @@ tags:
 - Pathology: [[Compartment Syndrome (Pathology)]]
 - Procedures: [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]]
 - Consults: [[Hand Fracture (Consult)]]
-- Pre-reorganization version: [[Metacarpal Fracture (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Metacarpal Fracture (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 86: Management of Hand Fractures and Fracture Dislocations

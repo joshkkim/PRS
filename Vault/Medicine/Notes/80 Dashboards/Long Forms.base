@@ -1,0 +1,50 @@
+filters:
+  and:
+    - file.inFolder("Notes/10 Clinical")
+properties:
+  file.name:
+    displayName: Page
+  type:
+    displayName: Type
+  region:
+    displayName: Region
+  status:
+    displayName: Status
+  updated:
+    displayName: Updated
+views:
+  - type: table
+    name: Long Forms
+    filters:
+      and:
+        - form == "long"
+    groupBy:
+      property: region
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - region
+      - status
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Needs Long Form
+    filters:
+      and:
+        - form != "long"
+        - long.isEmpty()
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - region
+      - status
+      - updated
+    sort:
+      - property: file.name
+        direction: ASC

@@ -44,6 +44,31 @@ Use `####` for subsections, `#####` for a further level only when needed.
 - Renaming a heading breaks `[[Page#Heading]]` links: search for and update them
 - `#### High-Yield` may close Pitfalls (Procedure) or Pearls (Pathology): short exam-style facts only; granular detail belongs in Anki
 
+## Long Form
+The long form is the textbook-depth version: a resident who studies it the night before should be able to do the operation, run the consult, or manage the condition without opening another book. Same writing rules (bullets, numbers, no filler), but completeness wins over brevity.
+
+**Procedure (Long Form):** Overview · Indications · Contraindications · Anatomy · Preoperative Planning · Equipment · Anesthesia and Positioning · Operative Technique · Intraoperative Problems · Closure and Dressing · Postoperative Care · Rehabilitation · Complications · Outcomes · Pearls · Attending Preferences · Related · Sources
+
+**Pathology (Long Form):** Overview · Epidemiology · Pathophysiology · Anatomy · Embryology · Classification · Presentation · Physical Exam · Workup · Differential · Nonoperative Management · Operative Management · Complications · Prognosis · Special Populations · Pearls · Attending Preferences · Related · Sources
+
+**Consult (Long Form):** Overview · Triage · Phone Call · History · Exam · Workup · Decision · Bedside Procedure · Medications · Supplies · Dispo & Follow-up · Documentation · Complications · Pearls · Attending Preferences · Related · Sources
+
+**Reference (Long Form):** Overview · Key Points · Detail · Pearls · Related · Sources
+
+What "complete" means for a long form:
+- **Anatomy:** surface landmarks with distances, every layer in order, neurovascular structures and their variants (with percentages), danger zones
+- **Preoperative Planning:** history and exam items that change the plan, imaging, markings, consent points (specific risks with rates), optimization targets
+- **Equipment:** tray, power, implants and sizes, sutures by layer, special devices, backup equipment
+- **Anesthesia and Positioning:** anesthetic and blocks with doses, position, padding, tourniquet (pressure, time), prep and drape, antibiotics, time-out items
+- **Operative Technique:** every step from incision to closure, numbered, per variant (`#### Variant`): landmark → instrument → action → amount; what you should see; the ⚠ pitfall on its step; the bailout if the step fails
+- **Intraoperative Problems:** each foreseeable problem (bleeding, nerve injury, failed reduction, poor perfusion, unexpected findings) with recognition and fix
+- **Postoperative Care** and **Rehabilitation:** orders, dressings, drains, splints (position, duration), therapy protocol week by week, follow-up schedule, return to activity and work
+- **Complications:** incidence, prevention, recognition, management
+- **Outcomes:** key series and trials with numbers
+- **Pathology long forms:** every classification in full, the treatment algorithm, nonoperative and operative options with indications for each
+- **Consult long forms:** the phone script, the exact exam, decision thresholds, the full bedside procedure, medications with doses (sourced), documentation
+- Every book in `source` contributes; every fact on the short form appears here with the same footnote; archived pre-2026-11 content is folded in where still correct
+
 ## Steps
 - Numbered list; one short line per step, imperative ("Incise the TCL on its ulnar side")
 - Sub-bullets for instrument, landmark, amount
@@ -87,7 +112,8 @@ Use `####` for subsections, `#####` for a further level only when needed.
 - Papers: [[E 2020 Title (Paper)]]
 ```
 - Every Pathology links its Procedures, Consults, and Papers, and each of those links back
-- Keep the archived `Long Form` link if present
+- Short form ↔ long form: `- Long form: [[… (Type, Long Form)]]` on the short page, `- Short form: [[… (Type)]]` on the long page
+- Keep the archived `Pre-2026-11 copy` link if present
 
 ## Sources
 - First, the textbook chapter list: `- Grabb 9e, Ch 82: Title` (see [[04 Sourcing]])

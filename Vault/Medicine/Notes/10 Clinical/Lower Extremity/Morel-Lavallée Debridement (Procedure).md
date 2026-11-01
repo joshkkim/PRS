@@ -209,7 +209,7 @@ Postoperative items carried from the earlier version of [[Morel-Lavallée Lesion
 - Pathology: [[Chronic Wound (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]]
 - Procedures: [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
-- Pre-reorganization version: [[Morel-Lavallée Debridement (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Morel-Lavallée Debridement (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 110: Lower Extremity, Foot, and Ankle Reconstruction

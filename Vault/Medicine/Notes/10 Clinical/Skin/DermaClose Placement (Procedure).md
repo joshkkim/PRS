@@ -183,7 +183,7 @@ tags:
 
 ## Related
 - Procedures: [[Abdominal Wall Reconstruction (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Pressure Injury Debridement (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
-- Pre-reorganization version: [[DermaClose Placement (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[DermaClose Placement (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 10: Principles of Tissue Expansion

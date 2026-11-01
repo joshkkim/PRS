@@ -189,7 +189,7 @@ tags:
 
 ## Related
 - Procedures: [[DIEP Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Skin Graft (Procedure)]]
-- Pre-reorganization version: [[Supercharged Jejunal Flap (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Supercharged Jejunal Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 43: Reconstruction of the Oral Cavity, Pharynx, and Esophagus

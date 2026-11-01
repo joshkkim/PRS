@@ -135,7 +135,7 @@ tags:
 ## Related
 - Pathology: [[Chronic Wound (Pathology)]]
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[DIEP Flap (Procedure)]] · [[NSTI Debridement (Procedure)]]
-- Pre-reorganization version: [[Preoperative Optimization (Reference) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Preoperative Optimization (Reference) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 1: Fundamental Principles of Plastic Surgery

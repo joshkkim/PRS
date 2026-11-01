@@ -205,7 +205,7 @@ tags:
 ## Related
 - Pathology: [[Trigger Finger (Pathology)]]
 - Procedures: [[Carpal Tunnel Release (Procedure)]] · [[De Quervain Release (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
-- Pre-reorganization version: [[Trigger Finger Release (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Trigger Finger Release (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 91: Tendinopathies of the Upper Extremity

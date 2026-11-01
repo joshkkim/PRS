@@ -288,7 +288,7 @@ tags:
 - Pathology: [[Chronic Wound (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Osteomyelitis (Pathology)]]
 - Procedures: [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pressure Injury Debridement (Procedure)]]
 - Consults: [[Pressure Injury (Consult)]]
-- Pre-reorganization version: [[Pressure Injury (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Pressure Injury (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 113: Pressure Injury Management and Reconstruction

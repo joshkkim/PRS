@@ -272,7 +272,7 @@ tags:
 - Pathology: [[Distal Radius Fracture (Pathology)]]
 - Procedures: [[Bone Graft (Procedure)]] · [[Carpal Tunnel Release (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]]
 - Consults: [[Distal Radius Fracture (Consult)]]
-- Pre-reorganization version: [[Distal Radius ORIF (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Distal Radius ORIF (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 88: Distal Radius and Forearm Fractures

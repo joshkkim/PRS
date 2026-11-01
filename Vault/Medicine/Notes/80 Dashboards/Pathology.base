@@ -1,6 +1,7 @@
 filters:
   and:
     - file.inFolder("Notes/10 Clinical")
+    - form != "long"
     - type == "pathology"
 properties:
   file.name:

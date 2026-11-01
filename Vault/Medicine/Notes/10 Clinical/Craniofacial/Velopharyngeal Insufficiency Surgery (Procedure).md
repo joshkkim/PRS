@@ -448,7 +448,7 @@ tags:
 ## Related
 - Pathology: [[Cleft Lip (Pathology)]] · [[Cleft Palate (Pathology)]] · [[Velopharyngeal Insufficiency (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Lip Repair (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]]
-- Pre-reorganization version: [[Velopharyngeal Insufficiency Surgery (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Velopharyngeal Insufficiency Surgery (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 32: Management of Velopharyngeal Dysfunction

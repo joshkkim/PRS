@@ -12,14 +12,15 @@ tags:
 | Folder | Holds |
 |---|---|
 | `Notes/00 Inbox/` | Raw notes waiting for intake; new notes with no template |
-| `Notes/10 Clinical/<Region>/` | Pathology, Procedure, Consult, Reference pages |
+| `Notes/10 Clinical/<Region>/` | Pathology, Procedure, Consult, Reference pages (short form) |
+| `Notes/10 Clinical/<Region>/Long Form/` | The long form of each page in that region |
 | `Notes/20 Research/Papers/` | Paper summaries |
 | `Notes/20 Research/Projects/<PI>/` | The user's research projects (own schema; leave as is) |
 | `Notes/30 Admin/` | Workflow and administrative pages |
 | `Notes/40 Career/` | Career and mentorship notes |
 | `Notes/80 Dashboards/` | Bases views |
 | `Notes/90 System/` | Templates, Attachments, Instructions, Intake Log, rename map |
-| `Notes/_Archive/` | Obsolete, duplicate, Long Form originals, processed intake notes (excluded from search) |
+| `Notes/_Archive/` | Obsolete, duplicate, pre-2026-11 originals (`Pre-2026-11 Versions`), processed intake notes (excluded from search) |
 
 Regions (folder → `region` value): Hand `hand` · Craniofacial `craniofacial` · Head & Neck `head-neck` · Breast `breast` · Trunk `trunk` · Lower Extremity `lower-extremity` · Skin `skin` · Aesthetic `aesthetic` · General `general`.
 - Craniofacial: facial fractures, cleft, craniosynostosis, pediatric craniofacial
@@ -33,11 +34,28 @@ Regions (folder → `region` value): Hand `hand` · Craniofacial `craniofacial` 
 - Same topic, different types collide on purpose and are told apart by suffix: `Carpal Tunnel Syndrome (Pathology)`, `Carpal Tunnel Release (Procedure)`
 - Papers: `FirstAuthor Year Short Title (Paper)`, e.g. `Graham 2008 CTS-6 Electrodiagnosis (Paper)`
 - Put the unsuffixed name and common synonyms in `aliases`
+- Long form: same title with `, Long Form` inside the parentheses: `Carpal Tunnel Release (Procedure, Long Form)`; aliases get ` Long Form` appended (`Carpal Tunnel Release Long Form`), never the bare name
+
+## Short and Long Forms
+Every Pathology, Procedure, Consult, and Reference page exists in two forms:
+
+| | Short form | Long form |
+|---|---|---|
+| File | `10 Clinical/<Region>/<Title> (<Type>).md` | `10 Clinical/<Region>/Long Form/<Title> (<Type>, Long Form).md` |
+| Purpose | Read on the phone minutes before the case or consult | Study the night before; detailed enough to perform the operation, run the consult, or manage the condition from the page alone |
+| Length | As short as the case allows | As long as the topic needs |
+| Attending Preferences | **Live here** (intake writes here) | Embedded from the short form: `![[<Title> (<Type>)#Attending Preferences]]` |
+| Properties | `long: "[[<Title> (<Type>, Long Form)]]"` | `form: long`, `short: "[[<Title> (<Type>)]]"` |
+
+- The short form is a strict subset of the long form: every fact on the short page is also on the long page, with the same footnote
+- Each links to the other in Related (`- Long form: [[…]]` / `- Short form: [[…]]`)
+- Section standard for each: [[02 Page Standard]]
 
 ## Properties
 Clinical pages:
 ```yaml
 type: pathology | procedure | consult | reference
+form: long                          # long form only; omit on short pages
 region: hand
 status: stub | draft | complete
 setting: or | bedside | both        # procedure and consult only

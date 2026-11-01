@@ -296,7 +296,7 @@ Presentations carried from the earlier version of this page; osteomyelitis and e
 
 ## Related
 - Procedures: [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Pressure Injury Debridement (Procedure)]] · [[Skin Graft (Procedure)]]
-- Pre-reorganization version: [[Paraspinous Flap (Procedure) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Paraspinous Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 108: Reconstruction of the Chest, Sternum, and Posterior Trunk

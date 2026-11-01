@@ -126,7 +126,7 @@ tags:
 - Pathology: [[Septic Arthritis (Pathology)]]
 - Procedures: [[NSTI Debridement (Procedure)]]
 - Consults: [[Extravasation Injury (Consult)]] · [[Hand Infection (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]]
-- Pre-reorganization version: [[Cellulitis (Pathology) (Long Form)|Long Form]]
+- Pre-reorganization version: [[Cellulitis (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
 
 ## Sources
 - Grabb 9e, Ch 80: Hand Infections
