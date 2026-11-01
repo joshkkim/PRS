@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - skin/lesion
+long: "[[Cyst Excision (Procedure, Long Form)]]"
 ---
 ## Indications
 - Symptomatic, enlarging, recurrent, or cosmetically bothersome cyst.
@@ -201,6 +202,7 @@ tags:
 > No attending-labeled ganglion or mucous-cyst phrase exists in `SmartPhrases.pdf`. `CKOPGANGLION` is a **resident** (Kuhrau) dictation and is distilled into Steps 3, 10, and 11. It **ligates the stalk base with a 4-0 Vicryl stick tie and excises the cyst with cautery**; Green's instead excises the capsular attachment (~1 cm) off the SL ligament. [verify with attending] which the hand attending expects.
 
 ## Related
+- Long form: [[Cyst Excision (Procedure, Long Form)]]
 - Pathology: [[Dermoid Cyst (Pathology)]] · [[Ganglion Cyst (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Dermoid Cyst Excision (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
 - Pre-reorganization version: [[Cyst Excision (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
