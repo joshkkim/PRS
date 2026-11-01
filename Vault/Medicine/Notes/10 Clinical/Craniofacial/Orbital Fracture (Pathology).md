@@ -165,6 +165,8 @@ tags:
 - After any ZMC reduction, look at the floor.
 
 - Defect >2 cm² or >50% of the floor; the classic size indication.[^gs35]
+- Medial wall from the anterior lacrimal crest: anterior ethmoid foramen ~**24 mm**, posterior ethmoid ~**36 mm** (multiple in 25%), optic canal ~**42 mm**; posterior ethmoid to optic nerve never <3 mm[^ellis]
+- Infraorbital nerve exits 5–7 mm below the rim[^ellis]
 
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[NOE Fracture (Pathology)]]
@@ -187,3 +189,4 @@ tags:
 
 [^gs35]: Beh HZ, Xue AS, Buchanan EP. Skeletal and Soft Tissue Injuries of the Face. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 4, Ch. 35 — orbital fractures: retrobulbar hematoma (60–100 minutes), superior orbital fissure and apex syndromes, entrapment and oculocardiac reflex, size indications, observation 1–4 weeks, approaches, implants, forced duction; review questions 1 and 5.
 [^janis35]: Farber SJ, Hamawy AH. Facial Skeletal Trauma. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 35 — orbital fractures: anatomy, hydraulic and bone-conduction theories, enophthalmos mechanism, presentation, imaging, 2-week observation, defect size, approach complication rates, implant materials, pediatric entrapment.
+[^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 2–3 and 6: lower eyelid anatomy, infraorbital nerve position, medial orbital wall foramina distances, optic canal.

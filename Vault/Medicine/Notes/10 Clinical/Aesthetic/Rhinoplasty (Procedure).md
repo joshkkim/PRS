@@ -290,6 +290,11 @@ tags:
 
 - BDD is common in rhinoplasty-seekers; Grabb cites up to **20%** in cosmetic surgery seekers and **>40%** in rhinoplasty seekers; screen, but a positive screen does not by itself preclude surgery.[^grabb55]
 - Septal deviation: up to 90% prevalence; ~30% symptomatic; caudal deviations 5–8%.[^grabb55]
+- Dallas analysis: **50–60%** of tip projection should lie anterior to a vertical line at the most projecting upper lip; columellar-lobular angle **30–45°**[^dallas]
+- Bony vault ≈ **80%** of alar base width; if wider, narrow the bony base at osteotomy[^dallas]
+- Upper lip projects ~2 mm beyond the lower lip; assess the chin (profileplasty) with every rhinoplasty[^dallas]
+- Hemostasis: neuropledget soaked in **3% tranexamic acid** over the dorsum and tip[^dallas]
+- Dallas aftercare: head on two pillows 7 days; bloody discharge 3–4 days; **no sniffing or blowing 2 weeks**; no strenuous activity 3 weeks; no pressure on the nose 6 weeks[^dallas]
 
 ## Postop
 ##### Physical Examination
@@ -387,3 +392,4 @@ tags:
 [^ot61]: *Operative Techniques in Plastic Surgery*, Ch. 61 — Technique for Ethnic Rhinoplasty Using the Open Approach (Toriumi & Steitz). GA/ETT; 1% lidocaine 1:100,000, wait ≥10 min; 6th/7th rib; midcolumellar inverted-V; submucoperichondrial spreader tunnels fixed 5-0 PDS; SEG; medial crura 4-0 plain then 5-0 PDS; shield/buttress/lateral crural/rim grafts; alar base excision; running 4-0 plain gut quilting; cast off day 7; Kenalog 10 mg/mL from 1 month q3 months.
 [^ot62]: *Operative Techniques in Plastic Surgery*, Ch. 62 — Technique for Treating the Crooked Nose. Double-injection local; osteotomies; septoplasty via open approach or Killian incision, concave side first, L-strut ≥20 mm dorsal × 10 mm caudal, swinging-door correction of septal tilt, 5-0 PDS figure-of-8 to ANS.
 [^ot-ref]: *Operative Techniques in Plastic Surgery*, Ch. 53 — Indications and Technique for Treating the Narrow Midvault in Closed Rhinoplasty: leave a minimum **15 mm** width of undissected septal cartilage and mucoperichondrium along the dorsum to avoid collapse when unhealed septal fractures are present.
+[^dallas]: *Dallas Rhinoplasty: Nasal Surgery by the Masters*, 4th ed. Ch. 6, Nasofacial Proportions and Systematic Nasal Analysis; Ch. 8, Postoperative Management; Ch. 38, Why Primary Rhinoplasty Fails. Tip projection and columellar-lobular angle, bony vault to alar base width, lip–chin relationship, tranexamic acid pledget, aftercare instructions.

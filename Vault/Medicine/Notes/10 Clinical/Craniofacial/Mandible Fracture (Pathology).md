@@ -397,6 +397,8 @@ tags:
 ##### Exam points: Anterior Mandible
 
 - Symphysis-specific consideration = resuspend the mentalis. Parasymphysis-specific consideration = preserve the mental nerve. That is the split Grabb & Smith draws.[^gs35]
+- Retromandibular approach: incision from 0.5 cm below the lobe for 3–3.5 cm; facial nerve bifurcation ~**2.3 cm** below the lowest bony EAC; trunk ≥2 cm deep behind the parotid[^ellis]
+- Free the marginal mandibular branch ~1 cm proximally and 1.5–2 cm distally so it can be retracted safely[^ellis]
 
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[Le Fort Fracture (Pathology)]]
@@ -422,3 +424,4 @@ tags:
 [^1]: AO Foundation — Mandible trauma, patient examination. https://surgeryreference.aofoundation.org/cmf/trauma/mandible
 [^2]: Pickrell BB, et al. Mandible Fractures (StatPearls). https://www.ncbi.nlm.nih.gov/books/NBK507705/
 [^janis36]: Jefferson RC, Read LA. Mandibular Fractures. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 36 — anatomy, etiology and incidence by site (Fig. 36.1), examination, radiographic evaluation (Wilson CT vs Panorex), classification, timing, antibiotics, teeth in the line of fracture, MMF, load-bearing vs load-sharing, AO and Champy systems, condyle, angle (Ellis), body, symphysis, bilateral, comminuted, edentulous, pediatric, complications.
+[^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 10, Retromandibular Approach. Incision, facial nerve trunk depth and bifurcation, marginal mandibular mobilization.

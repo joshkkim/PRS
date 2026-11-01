@@ -84,6 +84,7 @@ tags:
 ## Pearls
 - Every Le Fort goes through the pterygoid plates[^janis35]
 - Passive reduction before MMF[^janis35]
+- Maxillary vestibular approach: incise 3–5 mm above the mucogingival junction; V-Y close the midline to avoid lip shortening; posterior nasal floor sits ~45 mm behind the piriform aperture[^ellis]
 
 ## Related
 - Pathology: [[Facial Trauma (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]]
@@ -99,3 +100,4 @@ tags:
 - Michigan Manual 2e, Ch 28: Facial Trauma
 
 [^janis35]: Farber SJ, Hamawy AH. Facial Skeletal Trauma. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 35. Le Fort definitions, presentation, imaging, dentoalveolar fractures, ORIF technique, disimpaction, MMF caution, miniplate fixation, nonreducible maxilla.
+[^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 7, Approaches to the Maxilla. Vestibular incision level, V-Y closure, nasal floor depth.
