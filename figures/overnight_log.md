@@ -1,6 +1,0 @@
-## 2026-10-14T03:36Z — session_0167Z7qrb5bvqdac8ffllphw
-- Lock taken 03:31Z (previous lock IDLE 01:46Z). Installed anki + pymupdf in the device shell. Card Instructions v15 read in full.
-- Ch 87 marked STARTED 03:32Z. Collection copy (joshkikm/collection.anki2, 01:33Z) vs work/collection.anki2: all 155 ch 87 notes identical, no re-seed. No unfiled notes suggested for 87.
-- BLOCKER: the Texts folder (textbook PDFs and the Texts/_work text cache, expected at ~/mnt/Texts) is not connected to this session; only Documents/Anki is. Request for /Users/joshkikm/Documents/Texts was refused as not grantable; a request for /Users/joshkikm/Documents is waiting for Allow on the Mac (grant would carry to later runs). Without the PDFs no figure can be extracted, no caption read in full and no table typed, so no chapter can be built.
-- Done meanwhile: chapter_scopes.json entry 87 corrected (removed greens 17 and review_prs 19 as combined chapters, added Netter 442, 443, 444, 445, 447; backup in work/chapter_scopes.bak-20261014.json); reasons appended to NOTES in chapters/plans/ch087.py (backup work/ch087.py.bak-2026-10-14-prerun). Manifest rebuilt: ch 87 scope now 282 figures, 268 open; 20 of 22 tables open.
-- Ch 87 left STARTED so the next session resumes it. No package built. Queue otherwise untouched.

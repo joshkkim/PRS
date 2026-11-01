@@ -1,2 +1,0 @@
-{"edit": 23, "keep": 0, "normalized": 0, "suspend": 0, "fig": 0}
-TSV rows: 23  suspend: 0  warnings: 0
