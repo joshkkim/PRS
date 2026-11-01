@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - head-neck/recon
+long: "[[Paramedian Forehead Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Nasal defects too large for local flaps or grafts, especially **tip, ala**, or multiple subunits; subtotal and total nasal defects[^optech334]
@@ -69,10 +70,10 @@ tags:
 6. Close the donor in layers after undermining; leave the superior apex to heal by secondary intention (~**6–8 weeks**)[^optech334]
 
 #### Stage 2 (Three-Stage Technique)
-- At ~3–4 weeks: elevate the flap off the nose, thin it, add cartilage grafts, re-inset [verify: interval]
+- At ~3–4 weeks: elevate the flap off the nose, thin it, add cartilage grafts, re-inset[^optech334]
 
 #### Final Stage
-- Divide the pedicle (~3–4 weeks after the last stage); inset the medial brow; final thinning [verify: interval]
+- Divide the pedicle (~3–4 weeks after the last stage; 6–8 weeks after transfer); inset the medial brow; final thinning[^optech334]
 
 ## Pitfalls
 - Patching a convex subunit → trapdoor or pincushion[^optech334]
@@ -97,6 +98,7 @@ tags:
 | Contour deformity | Bulk, trapdoor | Thinning at later stages |
 
 ## Related
+- Long form: [[Paramedian Forehead Flap (Procedure, Long Form)]]
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Melanoma (Pathology)]]
 - Procedures: [[Local Facial Flaps (Procedure)]] · [[Rhinoplasty (Procedure)]]
 
