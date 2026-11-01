@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - expansion
+long: "[[DermaClose Placement (Procedure, Long Form)]]"
 ---
 ## Indications
 - Full-thickness skin/soft-tissue defect not closable primarily where gradual approximation can achieve delayed primary closure (avoids graft/flap).
@@ -182,6 +183,7 @@ tags:
 > The UMMC pediatric algorithm in [[#Indications]] comes from a paper whose authors include Drs. Arnold, Hoppe, and McIntyre (May et al. 2022). It is a published service algorithm, not an individual attending's deviation.
 
 ## Related
+- Long form: [[DermaClose Placement (Procedure, Long Form)]]
 - Procedures: [[Abdominal Wall Reconstruction (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Pressure Injury Debridement (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Pre-reorganization version: [[DermaClose Placement (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
