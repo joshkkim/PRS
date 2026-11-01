@@ -90,6 +90,11 @@ tags:
 - Hematoma from poor blood pressure control or emesis[^grabb53]
 - Pulling the skin (not the SMAS) for lift → windswept look, wide scars
 - Hairline displacement and step-offs (temporal and occipital)
+- Over the arch: safe zones **2 cm behind the lateral orbital rim** and **1 cm in front of the acoustic meatus**; the frontal branch crosses the middle third[^neliganv2-9.3]
+- Marginal mandibular: exits the parotid within 1–2 cm of the angle; above the border in 80%, just below it in 20%[^neliganv2-9.3]
+- Great auricular crosses the SCM at **McKinney's point, 6.5 cm** below the EAC, ~1 cm behind the external jugular[^neliganv2-9.3]
+- Stop smoking 2–3 weeks before; stop anticoagulant supplements and consider stopping HRT 3 weeks before[^neliganv2-9.3]
+- If the lift will push the lateral orbital rim to temporal hairline distance over 5 cm, use a pre-hairline temporal incision[^neliganv2-9.3]
 
 ## Postop
 - Head elevated; cold compresses; light dressing; check flaps at 24 h
@@ -118,3 +123,4 @@ tags:
 
 [^janis112]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 112, Face Lift. Aging, smoking risk, evaluation, incision placement, pixie ear, SMAS vectors, techniques (skin-only, plication, imbrication, MACS, SMASectomy, sub-SMAS, high SMAS, composite).
 [^grabb53]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 53, Facelift and Necklift. Medications and supplements, clonidine patch, nausea control, complications: hematoma incidence, timing, men, nerve injuries, great auricular, skin necrosis in smokers, nitropaste, sialocele.
+[^neliganv2-9.3]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 9.3, Facelift: principles and approaches. Temporal branch landmarks and safe zones over the arch, marginal mandibular course, great auricular at McKinney's point, smoking and medication cessation, temporal hairline distance.

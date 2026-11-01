@@ -92,6 +92,9 @@ tags:
 ## Pearls
 - Examine the testes in every male breast consult[^janis55]
 - Liposuction alone often leaves a fibrous subareolar disc; plan direct excision
+- Neligan: 60–90% of neonates have transient breast tissue; an underlying cause is found in ~50% of adult workups[^neliganv5-15]
+- Leave **2–10 mm** of subareolar tissue to prevent a saucer deformity; consider staged skin excision at **6–12 months** after liposuction[^neliganv5-15]
+- Outcomes: only ~62.5% satisfied or very satisfied in one series; transient NAC numbness 3–19.2%; revision 0–14.1%[^neliganv5-15]
 
 ## Related
 - Pathology: [[Macromastia (Pathology)]]
@@ -105,3 +108,4 @@ tags:
 - Michigan Manual 2e, Ch 36: Reduction, Augmentation, and Mastopexy
 
 [^janis55]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 55, Gynecomastia. Incidence, Klinefelter risk, male breast cancer, etiology and drug boxes, evaluation, labs, testicular ultrasound, observation period, medical therapy, UTSW grades, liposuction and excision algorithm.
+[^neliganv5-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 15, Management strategies for gynecomastia. Neonatal and pubertal incidence, causes identified, residual subareolar thickness, staged skin excision, satisfaction, NAC numbness and revision rates.

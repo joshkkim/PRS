@@ -278,6 +278,10 @@ tags:
 - Fat is always deep to the septum; the septum must be opened to reach it. *(Corollary: "fat is the landmark for the levator"; the levator aponeurosis lies immediately deep to the preaponeurotic fat.)*
 - Müller muscle is sympathetically innervated; hence ~2 mm of ptosis in **Horner syndrome**.
 - Blepharochalasis ≠ dermatochalasis. Blepharochalasis is a rare, recurrent inflammatory eyelid edema of the young that leaves atrophic, redundant skin; dermatochalasis is age-related skin excess.
+- Neligan norms: upper lid rests ~2 mm below the upper limbus (≤3 mm); lower lid covers ~0.5 mm of the lower limbus (≤1.5 mm); lid fold 6–8 mm in European eyelids (8–13 mm with levator dehiscence); pretarsal show 3–6 mm[^neliganv2-13]
+- Schirmer at 5 min: **>15 mm normal**, 5–10 mm borderline, **<5 mm** hyposecretion[^neliganv2-13]
+- Remove only a 1–2 mm sliver of orbicularis, in proportion to the skin; over-resection hollows the lid[^neliganv2-13]
+- Canthal fixation: lateral retinaculum inserts 4–5 mm inside the orbital rim; anchor there, more anteriorly in a prominent eye[^neliganv2-13]
 
 ## Postop
 ##### Immediate
@@ -374,3 +378,4 @@ tags:
 [^hass]: Hass AN, Penne RB, Stefanyszyn MA, Flanagan JC. Incidence of postblepharoplasty orbital hemorrhage and associated visual loss. *Ophthalmic Plast Reconstr Surg.* 2004;20(6):426-432. Survey of 269,433 cases: orbital hemorrhage **0.055% (1:2,000)**, hemorrhage with permanent visual loss **0.0045% (≈1:22,000)**; most bleeds within the first 24 h, especially 0–3 h. (Via PubMed.) [DOI](https://doi.org/10.1097/01.iop.0000143711.48389.c5)
 [^mejia]: Mejia JD, Egro FM, Nahai F. Visual loss after blepharoplasty: incidence, management, and preventive measures. *Aesthet Surg J.* 2011;31(1):21-29. 752,816 cases; visual loss ~**0.0052% (≈1:20,000)**; **hypertension the main risk factor**, retrobulbar hemorrhage the main cause; treat as a surgical emergency. (Via PubMed.) [DOI](https://doi.org/10.1177/1090820X10391212)
 [^grabb51]: Grabb & Smith's Plastic Surgery, 9th ed., Part 5, Ch. 51 — Blepharoplasty. Normative measurements (fissure 8–10 mm, fold 6–7 mm, MRD1 4 mm, levator excursion 10–15 / 5–10 / <5 mm), brow position, marking limits, lateral-to-medial skin elevation, lateral orbicularis window, nasal fat only, revolumization technique, revision principles.
+[^neliganv2-13]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 13, Blepharoplasty. Lid fold height, lid–limbus relationships, pretarsal show, Schirmer thresholds, anchor blepharoplasty, orbicularis excision, lateral retinaculum and tarsal strap anatomy.

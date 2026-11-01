@@ -81,6 +81,9 @@ tags:
 - Fast, high-pressure bolus near a named artery
 - Too superficial HA → Tyndall effect[^janis105]
 - Overfilling lips ("duck lip"); filling dynamic lines that need toxin instead
+- Radiesse = 30% CaHA in 70% polysaccharide gel; Bellafill = PMMA microspheres (20%) in bovine collagen with lidocaine (skin test [verify])[^neliganv2-8.2]
+- Sculptra: dilute with ~7 mL sterile water + 3 mL lidocaine; sessions 3–6 weeks apart; massage afterward[^neliganv2-8.2]
+- Filler gives only 1–2 mm of brow elevation: not a substitute for a brow lift[^neliganv2-8.2]
 
 ## Postop
 - Avoid strenuous exercise and heat for 24 h [verify]
@@ -109,3 +112,4 @@ tags:
 - Michigan Manual 2e, Ch 32: Non-Operative Facial Rejuvenation
 
 [^janis105]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 105, Soft-Tissue Fillers. Volume loss, indications, HA properties and durations, CaHA, PLLA, PMMA, product table, injection techniques, cannulas, aspiration, glabellar and nasal danger, Tyndall, antiviral prophylaxis, complications and intravascular injection management.
+[^neliganv2-8.2]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 8.2, Soft-tissue fillers. Product composition (CaHA, PMMA, PLLA dilution), session spacing, filler brow lift limits, hyaluronidase availability.

@@ -209,6 +209,10 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 - Superior/superomedial pedicle lets you off-load the lower pole and survives implant-pocket dissection; the inferior pedicle does not.
 - Circumareolar mastopexy flattens and widens; useful for a tuberous breast, bad for a deflated one.
 - Warn about **sensory change** and **inability to breastfeed** on consent.
+- NAC elevation guides the pattern: **<2 cm** circumareolar; 3–4 cm vertical; **>4 cm** Wise or vertical with more skin resection[^neliganv5-5]
+- One-stage augmentation-mastopexy: reoperation **6–16.9%**, vs 100% second operations when staged; pooled hematoma 1.37%, infection ~2%[^neliganv5-5]
+- >80% of augmentation candidates have some constriction: look for it[^neliganv5-5]
+- Neligan postop: no heavy arm activity 2 weeks; massage from 2 weeks; silicone gel at 3–4 weeks; underwire and full workouts at 6 weeks[^neliganv5-5]
 
 ## Postop
 - NAC/flap checks: colour, capillary refill, temperature for the first 24–48 h (necrosis declares over days); no nicotine; avoid pressure on the NAC.
@@ -255,6 +259,7 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 - Michigan Manual 2e, Ch 36: Reduction Mammoplasty, Augmentation Mammoplasty, and Mastopexy
 
 [^grabb62]: Calobrace MB, Boehm LM. Augmentation Mammoplasty, Mastopexy, and Augmentation Mastopexy. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 6, Ch. 62. Pedicle-then-pattern algorithm (superior/superomedial <5–6 cm elevation; inferior >6 cm; inferior not used in augmentation-mastopexy), circumareolar (≤2 cm), circumvertical (<4 cm; nipple-to-fold <10 cm), inverted-T for vertical excess, lower-pole mastopexy, Table 62.1 staging indications, implant and pocket choice, intraoperative NAC-ischemia rescue, late complications and revision timing. Cited studies named as printed in the chapter's reference list.
+[^neliganv5-5]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 5, Augmentation mastopexy. Elevation thresholds, single-stage vs staged reoperation, hematoma and infection rates, constriction prevalence, postoperative protocol.
 
 #### Further Reading
 - Regnault P. Breast ptosis: definition and treatment. *Clin Plast Surg.* 1976;3(2):193–203. PMID 1261176. Defines pseudoptosis, partial, and true ptosis (three grades by nipple-to-IMF relation) — the standard classification. (Verified via PubMed; pre-DOI record.)

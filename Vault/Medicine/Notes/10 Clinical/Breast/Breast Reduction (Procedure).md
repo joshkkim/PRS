@@ -237,6 +237,10 @@ tags:
 
 - Antibiotics: single dose <1 h before incision, none at discharge.[^grabb63]
 - Macromastia prevalence up to 5%; risk factors obesity, minority status, endocrine disease, early menarche.[^grabb63]
+- Neligan (vertical): mark the new nipple **8–10 cm below the upper breast border** and 8–10 cm from the midline, not from SSN–N; SSN–N lengthens ~2 cm postop on its own[^neliganv5-8]
+- Join the limbs ~2–4 cm above the IMF and stay well above it: the fold rises after closure[^neliganv5-8]
+- Ideal nipple-to-IMF: ~7 cm for a B cup, ~9 cm for a C; a 14 cm areolar opening ≈ 4.5 cm areola, 16 cm ≈ 5 cm[^neliganv5-8]
+- Vertical puckers come from subcutaneous excess left inferiorly; ~5% need revision, which is minor[^neliganv5-8]
 
 ## Postop
 ##### Physical Examination
@@ -321,3 +325,4 @@ tags:
 [^kemaloglu]: Kemaloğlu CA, Özocak H. Comparative outcomes of inferior pedicle and superomedial pedicle technique with Wise pattern reduction in gigantomastic patients. *Ann Plast Surg.* 2018;80(3):217–222. Prospective matched comparison: **no significant difference** in complications/aesthetics at 1 yr; both techniques bottom-out somewhat. (Via PubMed.) [DOI](https://doi.org/10.1097/SAP.0000000000001231)
 [^mandelbaum]: Mandelbaum M, Henderson PW. Modified superomedial pedicle breast reduction or mastopexy for patients with medially positioned nipple areola complex. *Eplasty.* 2022;22:e14. **Medial canting of both Wise vertical limbs + broadening the pedicle base** creates sufficient NAC arc of rotation; 16 breasts, no partial/complete NAC loss. (Via PubMed; PMC9118024.)
 [^grabb63]: Myers PL, Ramanadham SR. Breast Reduction. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 6, Ch. 63. Anatomy, evaluation, counseling and insurance, Wise/vertical/periareolar markings, pedicle options, operative technique (inferior Wise, superomedial Wise, superomedial vertical), free nipple grafting, liposuction, postoperative care, complication rates, secondary and adolescent reduction, health equity. Cited studies named as printed in the chapter's reference list.
+[^neliganv5-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 8, Vertical scar reduction mammaplasty. Nipple marking from the upper breast border, SSN–N lengthening, staying above the IMF, areolar opening, vertical limb length, pucker revisions, pedicle sensation, base diameter.

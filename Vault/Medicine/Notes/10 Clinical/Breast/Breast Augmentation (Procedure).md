@@ -179,6 +179,8 @@ tags:
 
 - High profile vs moderate at the same volume = narrower and more projecting.[^grabb62]
 - Periareolar and IMF incisions have similar nipple-sensation outcomes.[^grabb62]
+- Anatomical (shaped) implant rotation reported in **1–40%**: needs a precise, textured pocket[^neliganv5-2]
+- Lightweight implants (borosilicate microspheres) are ~30% lighter than standard silicone [verify: availability][^neliganv5-2]
 
 ## Postop
 ##### Physical Examination
@@ -234,3 +236,4 @@ tags:
 [^tebbetts]: Tebbetts JB. Dual plane breast augmentation: optimizing implant–soft-tissue relationships in a wide range of breast types. *Plast Reconstr Surg.* 2006;118(7 Suppl):81S–98S. Adjusting the pectoralis–parenchyma relationship (types I–III) expands the lower pole while preserving upper-pole muscle coverage. (Via PubMed.) [DOI](https://doi.org/10.1097/00006534-200612001-00012) Original: *Plast Reconstr Surg.* 2001;107(5):1255–1272 (as printed in Grabb Ch. 62 ref 12).
 [^biaalcl]: Mehta-Shah N, Clemens MW, Horwitz SM. How I treat breast implant-associated anaplastic large cell lymphoma. *Blood.* 2018;132(18):1889–1898. BIA-ALCL most often presents as a **delayed seroma** around a **textured** implant with pain/swelling/asymmetry; prognosis is favorable and **complete surgical excision** is central to management of localized disease. (Via PubMed.) [DOI](https://doi.org/10.1182/blood-2018-03-785972)
 [^grabb62]: Calobrace MB, Boehm LM. Augmentation Mammoplasty, Mastopexy, and Augmentation Mastopexy. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 6, Ch. 62. Measurements, IMF expansion test, implant selection (profile, fill, shell), N-IMF requirements, incision, pocket selection and dual-plane levels, infection prevention, complications (hematoma, infection, sensation, rupture and FDA surveillance, capsular contracture, malposition, animation, BIA-ALCL). Cited studies named as printed in the chapter's reference list.
+[^neliganv5-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 2, Breast augmentation with implants. Anatomical implant rotation, gel fill, lightweight implants.

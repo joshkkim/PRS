@@ -223,6 +223,10 @@ tags:
 - Congested flap from a small left IMV in the radiated chest → larger outflow (cephalic transposition), not a second small-vein supercharge; flow scales with **radius to the fourth power** (Poiseuille).[^grabb68]
 - Prior abdominoplasty is an absolute contraindication to DIEP; **after massive-weight-loss abdominoplasty**, think **PAP**.[^ot22][^grabb68]
 - ciNPT on the abdominal donor site reduced wound complications requiring reoperation (6.2% vs 26.5%).[^cinpt]
+- MROC 2-year: total flap failure **1.9% unilateral vs 6.1% bilateral**; any breast complication ~31% after DIEP[^neliganv5-27]
+- Reoperation rate rises **50%** when operative time exceeds 4 h[^neliganv5-27]
+- Immediate vs delayed: mastectomy flap necrosis 12% vs 0%; dehiscence 3.7% vs 9%[^neliganv5-27]
+- DIEP is now the most common abdominal flap (38.8% vs 31.8% pedicled TRAM; SIEA 1.5%)[^neliganv5-27]
 
 ## Postop
 ##### Flap monitoring (service protocol)
@@ -306,3 +310,4 @@ tags:
 [^mcintyre_spy]: `SmartPhrases.pdf` — `MCINTYREPANNICULECTOMYWITHSPY` / `MCINTYRENIPPLERECONSTRUCTION`: Dr. McIntyre uses **ICG/SPY near-infrared angiography** to assess perfusion; ChloraPrep; **#15 JP drains tunneled through lateral skin**; closure with 2-0 Vicryl/Scarpa's, running 2-0 V-Loc, 3-0 Biosyn; C-V flap nipple reconstruction with NAC marked ~21–22 cm from the sternal notch.
 [^grabb68]: Chang EI. Options in Autologous Breast Reconstruction. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 6, Ch. 68. Pedicled latissimus and TRAM, perfusion zones (Hartrampf vs Hughes), free abdominal flaps, IM vs thoracodorsal recipients, small left IMV and cephalic/EJ outflow, IMP and retrograde IM recipients, DIEP/MS-TRAM/SIEA/bipedicled flaps, PAP, TUG, SGAP/IGAP, LAP, neurotization, chapter questions. Cited studies named as printed in the chapter's reference list.
 [^ot22]: Chevray PM. DIEP Flap Breast Reconstruction. In: Chung KC, Disa JJ, Gosain A, et al., eds. *Operative Techniques in Plastic Surgery*. Wolters Kluwer; 2020. Ch. 22. Anatomy (rows, zones, T7–T11 nerves), contraindications, standing markings, positioning, pinch test, SIEV preservation, perforator selection and dissection, pedicle dissection, IM exposure via 3rd costal cartilage, footprint control with 2-0 PDS, coupler sizes, 9-0 nylon arterial anastomosis, inset, donor closure, pearls, postoperative protocol, complication rates.
+[^neliganv5-27]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 27, Autologous breast reconstruction with the abdominal flap. National trends, MROC outcomes, bilateral flap failure, operative time and reoperation, immediate vs delayed complications.

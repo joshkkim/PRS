@@ -89,6 +89,9 @@ tags:
 - Dissecting superficial to the deep temporal fascia → frontal branch injury
 - Inadequate release at the rim → early relapse[^janis109]
 - Over-elevating the medial brow → surprised look
+- Temporal incision on the vector from the nasal ala through the lateral canthus, ~2 cm behind the temporal hairline[^neliganv2-12]
+- Keep the blind subperiosteal dissection ~**1 cm above the supraorbital rim**, then go under vision[^neliganv2-12]
+- Paresthesias usually improve within 2–3 weeks[^neliganv2-12] [verify]
 
 ## Postop
 - Head elevation, cold compresses; drains rarely; staples or sutures out at 7–10 days
@@ -116,3 +119,4 @@ tags:
 - Michigan Manual 2e, Ch 34: Periocular Rejuvenation
 
 [^janis109]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 109, Brow Lift. Muscles, nerves, temporal branch course, retaining ligaments, aesthetic measurements, hairline, approaches (coronal, anterior hairline, endoscopic, temporal, transpalpebral, direct), planes, fixation.
+[^neliganv2-12]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 12, Endoscopic brow lift. Temporal incision vector, blind dissection limit, temporal crest, recovery.
