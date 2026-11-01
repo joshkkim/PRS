@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - breast/recon
+long: "[[Nipple-Areolar Reconstruction (Procedure, Long Form)]]"
 ---
 ## Indications
 - Final stage of breast reconstruction; patient satisfaction correlates with having a nipple and areola[^janis60]
@@ -102,6 +103,7 @@ tags:
 | Nipple sharing donor: pain, numbness, cysts | | Counsel[^janis60] |
 
 ## Related
+- Long form: [[Nipple-Areolar Reconstruction (Procedure, Long Form)]]
 - Procedures: [[DIEP Flap (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Latissimus Dorsi Flap (Procedure)]] · [[Mastectomy (Procedure)]]
 
 ## Sources
