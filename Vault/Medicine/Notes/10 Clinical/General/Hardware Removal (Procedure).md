@@ -36,6 +36,7 @@ attendings:
 - Hoppe
 tags:
 - periop
+long: "[[Hardware Removal (Procedure, Long Form)]]"
 ---
 ## Indications
 - Distractors: remove after the **consolidation phase** (bone matured across the distracted gap); commonly **~8–12 weeks** after the end of activation for craniofacial distraction; earlier removal risks relapse. Confirm consolidation on CT before removal.
@@ -276,6 +277,7 @@ tags:
 > `OPNOTEPVDOREMOVAL` (Hoppe-signed posterior cranial vault distractor removal) for the dissection, liberation, regenerate, and closure entries; `OPNOTEPVR` for the craniofacial injection solution recorded in [[#Setup]]. Entries not documented in a phrase are marked as such.
 
 ## Related
+- Long form: [[Hardware Removal (Procedure, Long Form)]]
 - Pathology: [[Craniosynostosis (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Scaphoid Fracture (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[Cranioplasty (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Facial Fracture ORIF (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Mastectomy (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Posterior Vault Remodeling (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]

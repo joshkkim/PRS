@@ -16,6 +16,7 @@ source:
 attendings: []
 tags:
 - bedside
+long: "[[Central Line Placement (Procedure, Long Form)]]"
 ---
 ## Indications
 - Drug delivery that is unsuitable for peripheral veins: vasopressors, chemotherapy, hyperosmolar/irritant solutions, **total parenteral nutrition (TPN)**, prolonged antibiotics.
@@ -215,6 +216,7 @@ There are **no absolute contraindications** in a true emergency (site can be cha
 - Central vein stenosis (esp. subclavian) → loss of future dialysis access; prevent by site choice.
 
 ## Related
+- Long form: [[Central Line Placement (Procedure, Long Form)]]
 - Procedures: [[Line Removal (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Burns (Consult)]] · [[Extravasation Injury (Consult)]]
 - Pre-reorganization version: [[Central Line Placement (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]

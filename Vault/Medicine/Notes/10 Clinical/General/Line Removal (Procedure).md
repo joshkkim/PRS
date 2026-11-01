@@ -18,6 +18,7 @@ source:
 attendings: []
 tags:
 - bedside
+long: "[[Line Removal (Procedure, Long Form)]]"
 ---
 ## Indications
 - Jackson-Pratt (JP): output below **~30 mL/day** (institution/surgeon dependent) and serous character; no ongoing need for dead-space control.
@@ -205,6 +206,7 @@ tags:
 > `CKCTREMOVAL` (resident chest-tube removal note: off suction, sutures removed, pulled at end-expiration, occlusive dressing immediately, CXR ordered; Xeroform, 4×4, Tegaderm) is distilled into the chest-tube Steps rather than attributed here.
 
 ## Related
+- Long form: [[Line Removal (Procedure, Long Form)]]
 - Procedures: [[Central Line Placement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]]
 - Consults: [[Extravasation Injury (Consult)]]
 - Pre-reorganization version: [[Line Removal (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
