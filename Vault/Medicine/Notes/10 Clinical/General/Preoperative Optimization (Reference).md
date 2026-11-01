@@ -65,6 +65,25 @@ tags:
 - Caprini ≥7 → mechanical **plus** pharmacologic prophylaxis.[^grabb13]
 - High-risk procedures (favor chemoprophylaxis): **free flaps, body contouring, abdominoplasty, breast reconstruction, lower extremity, head and neck cancer, combined procedures ("mommy makeover")**.[^grabb13]
 
+##### Thrombophilia
+- **Caprini predicts VTE without chemoprophylaxis** (VTEPS, 1126 plastic surgery patients): overall 1.69%; score **>8 → 11.3%** (OR 20.9 vs 3–4, 9.9 vs 5–6, 4.6 vs 7–8); with scores ≥7, **>50% of VTEs occur on POD 15–60**, after discharge[^pannucci]
+- Suspect an undiagnosed inherited thrombophilia (ASPS study guides)[^aspsmicro][^aspsaug]
+	- Genetic examples: factor V Leiden (most common), antiphospholipid syndrome, elevated homocysteine
+	- History: family history, **bleeding after dental procedures** (antiphospholipid: lupus anticoagulant prolongs aPTT in vitro while the patient clots), menometrorrhagia, multiple miscarriages
+	- Intraoperative: prompt re-occlusion after anastomotic revision, flaccid recipient vessels, no response to antispasmodics or thrombolytics
+	- Panel: factor V Leiden, protein C and S, antithrombin III, homocysteine
+- Implant reconstruction: not a contraindication; changes chemoprophylaxis and duration
+- Free flaps (15 patients, 25 flaps; 87% on extended LMWH): no VTE; flap loss 4% vs 0.92% (NS); **salvage after compromise 0% vs 52%** → feasible, but a thrombosed flap is rarely recovered[^zarb]
+- Aggressive heparin protocol (2000 U before anastomosis, infusion to therapeutic, 1 month at discharge; 23 patients, 32 flaps): thrombosis 0% vs 17.6% (NS); transfusion 72.6% vs 16.7%, hematoma 26.7% vs 0%[^nelson]
+- Both series are small and non-randomized
+
+###### Checklist
+- Caprini every patient; extend prophylaxis past discharge for high scores[^pannucci]
+- Hematology sets the agent, dose, start, and duration for a confirmed thrombophilia
+- Confirm current anticoagulation and prior events; with an unexplained neurologic history, confirm cerebral venous sinus thrombosis has been excluded
+- Tamoxifen and other endocrine therapy raise VTE risk; coordinate timing with oncology
+- SCDs on before induction, normothermia, short operative time, early ambulation; document the plan
+
 ##### Antibiotic prophylaxis
 | Wound class / procedure | Prophylaxis |
 |---|---|
@@ -121,6 +140,11 @@ tags:
 - Janis 3e, Ch 15: Decreasing Complications In Plastic Surgery
 - Michigan Manual 2e, Ch 59: Preoperative Cardiopulmonary Risk Stratification and Prophylaxis
 
+[^pannucci]: Pannucci CJ, Bailey SH, Dreszer G, et al. Validation of the Caprini risk assessment model in plastic and reconstructive surgery patients. *J Am Coll Surg.* 2011;212(1):105–112. PMID 21093314. VTEPS multicentre historic control cohort, 1126 patients receiving **no** chemoprophylaxis; overall VTE 1.69%; Caprini > 8 → 11.3% VTE, OR 20.9 vs Caprini 3–4, 9.9 vs 5–6, 4.6 vs 7–8; in Caprini 7–8 and > 8, more than 50% of VTE events were diagnosed on postoperative days 15–60. (Verified via PubMed.) [DOI](https://doi.org/10.1016/j.jamcollsurg.2010.08.018)
+[^aspsmicro]: ASPS Faculty Discussion & Study Guide — *Fundamentals of Surgery: Microsurgery.* Source for the three named genetic hypercoagulable states (factor V Leiden, antiphospholipid syndrome, elevated homocysteine), the history findings suggesting hypercoagulability (family history, bleeding after dental procedures, severe menometrorrhagia, multiple miscarriages), the intraoperative findings (prompt re-occlusion after anastomotic revision, flaccid recipient vessels, no response to local antispasmodics or thrombolytics), and the recommended laboratory panel (factor V Leiden mutation, protein C and S deficiency, antithrombin III deficiency, homocysteine). In-service preparation material, not peer-reviewed primary literature.
+[^aspsaug]: ASPS Faculty Discussion & Study Guide — *Breast Augmentation.* Source for the four device variables and their dependence, base-width and upper-pole pinch-thickness measurement technique, anterior skin stretch (< 2 cm to > 3.5–4.0 cm), the base-width : nipple–IMF ratio for fold lowering, the parasternal-line-to-meridian radius as the determinant of implant width, ~130–150 cc per cup size with no industry standard for cup volume, bra sizing overestimating the placed volume, the progressive-overfill sequence and its bottoming-out consequence, anatomic/shaped implant indications and malrotation, and the preoperative history for hypercoagulability. In-service preparation material, not peer-reviewed primary literature.
+[^zarb]: Zarb RM, Lamberton C, Ramamurthi A, et al. Microsurgical breast reconstruction and primary hypercoagulable disorders. *Microsurgery.* 2024;44(2):e31146. PMID 38342998. 15 patients / 25 flaps with primary hypercoagulability (12 heterozygous factor V Leiden, 1 protein S deficiency, 1 prothrombin mutation, 1 primary antiphospholipid syndrome) vs 785 patients / 1268 flaps without; 87% discharged on extended LMWH; no postoperative VTE or mortality; hematoma and transfusion not different (p = 0.31, p = 0.87); flap loss 4% vs 0.92% (p = 0.15); **salvage for arterial or venous compromise 0% vs 52% (p = 0.3)**. Small retrospective cohort. (Verified via PubMed.) [DOI](https://doi.org/10.1002/micr.31146)
+[^nelson]: Nelson JA, Chung CU, Bauder AR, Wu LC. Prevention of thrombosis in hypercoagulable patients undergoing microsurgery: a novel anticoagulation protocol. *J Plast Reconstr Aesthet Surg.* 2017;70(3):307–312. PMID 28089863. 23 hypercoagulable patients / 32 flaps; protocol = 2000 U unfractionated heparin IV before pedicle anastomosis, 500 U/h infusion escalated to therapeutic postoperatively, one month of full anticoagulation at discharge. No thromboses vs 3 events in controls (0% vs 17.6%, p = 0.23); no flap losses vs 17.6% (p = 0.23); but more transfusions (72.6% vs 16.7%, p = 0.007), more hematomas (26.7% vs 0%, p = 0.04), and lower haemoglobin nadir (6.9 vs 8.9 g/dL, p = 0.01). Retrospective, underpowered for the thrombotic endpoint. (Verified via PubMed.) [DOI](https://doi.org/10.1016/j.bjps.2016.12.001)
 [^grabb13]: Long EA, Xun H, Lee BT. Patient Safety in Plastic Surgery. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 1, Ch. 13 — preoperative assessment (cardiac risk, ASA Table 13.1), modifiable factors (smoking, obesity, nutrition, diabetes, frailty, psychiatric), VTE (Caprini Table 13.2, prophylaxis, hormones, travel), pain and antibiotic stewardship, intraoperative safety; review questions 1–3.
 [^janis2]: Janis JE, Harrison B, Barker JC. General Management of Complex Wounds. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 2 — glucose thresholds, HbA1c ≤7.5 recommendation, albumin and prealbumin, VA Surgical Risk Study.
 [^janis12]: Ogunnaike B. Anesthesia. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 12 — malignant hyperthermia triggers, fasting precautions, local anesthetic toxicity (benzodiazepines for seizure).

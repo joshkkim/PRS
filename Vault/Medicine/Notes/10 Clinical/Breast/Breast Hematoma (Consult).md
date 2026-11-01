@@ -64,6 +64,18 @@ tags:
 3. Implant: inspect, irrigate the pocket, replace or exchange; ADM check
 4. Drains; close; compression
 
+#### Service Technique (Expander or Implant)
+*Service phrases:* `SEIOPBREASTHEMATOMA` (resident dictation)
+1. Reopen the prior incision with a **15-blade**
+2. Manually evacuate clot (often extending into the axilla)
+3. Irrigate with a **3 L bag on cysto tubing**
+4. Reopen the expander pocket beneath the **pectoralis and ADM sling** and inspect
+5. Frequently **no discrete arterial bleeder**, just diffuse ooze along chest wall, axilla, and flaps, controlled with cautery
+6. **15 Fr round drain** through a separate stab, secured with **2-0 silk**
+7. Re-approximate **pectoralis to ADM with 2-0 Vicryl**
+8. Close in three layers (**2-0 Vicryl** deep, **3-0 Monocryl** dermis, **3-0 Stratafix** skin)
+9. Biopatch and Tegaderm at drain sites, silver Mepilex on incisions
+
 ## Supplies
 - Bedside: suture removal kit, drain stripping, compressive wrap
 - OR: lighted retractors, cautery, irrigation, replacement implant sizes available

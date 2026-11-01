@@ -76,7 +76,7 @@ tags:
 #### Preop
 - CT angiography (CTA) of the abdomen/pelvis maps perforators (dominant row, caliber, intramuscular course) and can shorten operative time; routine for many surgeons, though some (e.g., Chevray) use no imaging.[^svc_plan][^grabb68][^ot22] A CTA is obtained at the preoperative visit on this service.
 - Consent (service `AEDIEPPLAN`): bleeding, infection, scarring, damage to adjacent structures, hernia, flap failure, emergent return to the OR, PE/DVT, staged reconstruction and further procedures.[^svc_plan] Add bulge, weakness, partial or total flap loss.[^ot22]
-- Optimize/counsel: stop smoking; VTE risk (Caprini) and any thrombophilia (see [[Implant-Based Breast Reconstruction (Procedure)|Breast Implant (Prosthetic Reconstruction)]]); staged vs bilateral plan; abdomen kept flexed postoperatively; inpatient stay ~3–5 days; 6-week activity restriction.[^janis]
+- Optimize/counsel: stop smoking; VTE risk (Caprini) and any thrombophilia (see [[Preoperative Optimization (Reference)#Thrombophilia]]); staged vs bilateral plan; abdomen kept flexed postoperatively; inpatient stay ~3–5 days; 6-week activity restriction.[^janis]
 - Recipient-vessel status: prior radiation (smaller IMV, especially left), prior axillary dissection.
 - Prior abdominal surgery or liposuction; may disqualify or change the plan.
 

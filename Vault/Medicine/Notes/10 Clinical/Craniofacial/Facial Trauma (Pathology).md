@@ -32,7 +32,7 @@ tags:
 	- **Retrobulbar hematoma** → lateral canthotomy and cantholysis
 	- Entrapment, open globe, CSF leak, uncontrolled bleeding, airway compromise
 - On the phone, establish: ocular symptoms incl. entrapment; lacerations and other injuries; imaging in the chart; order **CT face with 3D recon**
-- Supporting slides: [PLACEHOLDER: PPT content to follow]
+- Supporting slides: *Principles of Facial Trauma* (Songcharoen, UMMC resident lecture; Google Drive); unique pearls folded into [[#Pearls]][^songcharoen]
 
 #### Epidemiology
 - Motor-vehicle accidents and interpersonal altercations are the most common causes; also sports, falls, recreational vehicles, self-inflicted injury.[^gs35]
@@ -230,6 +230,10 @@ tags:
 
 - Anterior open bite in a child after a fall → bilateral subcondylar fractures; Q3.[^gs35]
 - Every true Le Fort involves the pterygoid plates.[^gs35]
+- Consult ophthalmology for any ZMC, NOE, or orbital blowout fracture and any canalicular injury; dental urgently for an avulsed tooth (replant)[^songcharoen]
+- **Pitanguy line** (frontal branch): 5 mm below the tragus to 15 mm above the lateral brow[^songcharoen]
+- Frontal sinus takes the greatest force of any facial bone to fracture (800–1600 lb)[^songcharoen] [verify]
+- **Angle occlusion:** Class I = mesiobuccal cusp of the maxillary first molar in the buccal groove of the mandibular first molar; II = cusp anterior to the groove (retrognathic); III = posterior (prognathic)[^songcharoen]
 
 ## Related
 - Pathology: [[Frontal Sinus Fracture (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
@@ -247,6 +251,7 @@ tags:
 - Ellis Surgical Approaches 3e, Ch 1: Basic Principles for Approaches to the Facial Skeleton
 - Michigan Manual 2e, Ch 28: Facial Trauma
 
+[^songcharoen]: Songcharoen J. *Principles of Facial Trauma* (resident lecture slides). University of Mississippi Medical Center, Division of Plastic Surgery; 2021. Systematic exam, consult triggers, Pitanguy and Stensen lines, buttresses, frontal sinus, ZMC, NOE, orbital and mandible indications, occlusion, fixation biomechanics.
 [^gs35]: Beh HZ, Xue AS, Buchanan EP. Skeletal and Soft Tissue Injuries of the Face. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 4, Ch. 35 — evaluation (Table 35.1), skull, frontal sinus, nasal, orbital, ZMC, NOE (Markowitz), Le Fort, mandible, panfacial fractures, soft-tissue injuries; review questions 1–5.
 [^janis47]: Mahabir RC, Bowen JB. Facial Reanimation. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 47 — lacerations medial to the lateral canthus generally do not require facial nerve repair.
 [^janis102]: Kittinger JL, Mahabir RC. Facial Analysis. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 102 — normal intercanthal distance 31–33 mm.

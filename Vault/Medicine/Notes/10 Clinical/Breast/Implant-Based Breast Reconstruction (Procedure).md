@@ -116,96 +116,74 @@ tags:
 - A three-plane comparison found more complications in **dual-plane with ADM** (major infection, explant) and **prepectoral with ADM** (dehiscence, seroma, explant) than total submuscular.[^gs66]
 
 ### Device Selection
-
-*(The Steps below say "choose implant/expander dimensions by base width and skin envelope, not requested cup size." That is the right instruction and it is not a method. This section is the method; how the four device variables interact, which measurements generate them, why a cup size is not a number you can order, and where the ceiling is.)*
+*Size by base width and envelope, not cup size.*
 
 ##### Four Sizing Variables
+- Base diameter, height, projection, volume: once the first three are set, **volume is fixed**
+- Diameter and height are set by the chest wall → the surgeon chooses only **projection and volume** (more volume at a fixed base = more projection)[^aspsaug]
 
-- Every device is specified by **base (transverse) diameter**, **height**, **projection (profile)**, and **volume**: but these are **not four independent choices**.
-- Once diameter, height, and projection are set, **volume is fixed**.
-- And in any given patient, diameter and height are effectively **constants imposed by the chest wall**, which means the surgeon's real degrees of freedom collapse to **projection and volume**: to recruit additional volume at a fixed base diameter, you increase projection.[^aspsaug]
-
-| Variable | Who decides it | How it is determined |
+| Variable | Set by | How |
 |---|---|---|
-| Base diameter | The **patient's chest wall**: the hardest constraint on the page | Measured base width of the breast footprint |
-| **Height** (shaped devices) | The patient | Gently compress the lower pole and find the superior limit of the upper pole[^aspsaug] |
-| Projection / profile | The surgeon | Skin elasticity and envelope compliance; a tight, nulliparous envelope accepts a **low profile**[^aspsaug] |
-| Volume | Derived, not chosen | Falls out of the other three |
+| Base diameter | **Chest wall** (hardest constraint) | Measured base width |
+| Height (shaped) | Patient | Compress the lower pole; find the upper-pole limit[^aspsaug] |
+| Projection | Surgeon | Envelope compliance; tight nulliparous envelope → low profile[^aspsaug] |
+| Volume | Derived | From the other three |
 
 ##### High Five System
 *Tebbetts and Adams*
-
-- The canonical formalization of this reasoning is the **High Five decision support process**, which prioritizes **five critical decisions** made from **five measurements in five minutes**.
-- Its lineage matters more than its checklist: **first-generation** dimensional systems defined a *desired result* and then chose an implant to **force the tissues to it**; the **TEPID** second-generation system inverted that, matching the implant to the **patient's tissue characteristics** instead; High Five is the third-generation decision-support layer built on TEPID data from more than 2300 primary augmentations.
-- In 1664 cases with up to 7 years of follow-up, the **overall reoperation rate was 3%** and the **reoperation rate for implant size exchange was 0.2%**.[^tebbetts]
-
-> [!info] Why the lineage is the teachable part
-> "Force the tissue to the plan" versus "match the device to the tissue" is the same argument that governs reconstruction, where the tissue is a mastectomy flap and cannot be argued with. The reconstructive corollary of a **0.2% size-exchange reoperation rate** is not that a formula exists, but that **a device chosen from measured tissue characteristics almost never has to be swapped for the wrong size**; whereas one chosen from a requested cup size frequently does.
+- Five decisions from five measurements in five minutes; built on TEPID (match the device to the tissue, not the tissue to a planned result)
+- 1664 cases, up to 7 years: reoperation **3%**, size-exchange reoperation **0.2%**[^tebbetts]
 
 ##### Measurements
+- `BREASTMEASUREMENTS` (per side): nipple to mid-clavicle, nipple to sternal notch, nipple to IMF, areolar diameter, base diameter, nipple to nipple
 
-- The service's `BREASTMEASUREMENTS` template captures the reconstructive set per side: **nipple to mid-clavicle**, **nipple to sternal notch**, **nipple to IMF**, **areolar diameter**, **base diameter**, plus **nipple-to-nipple**.
-- To that add the two coverage measurements and one compliance measurement that the exam material treats as the critical ones:
-
-| Measurement | How | What it tells you |
+| Measurement | How | Meaning |
 |---|---|---|
-| Base width | From the **lateral end of the IMF at the anterior axillary line** to the point where the **IMF merges medially with the sternum**[^aspsaug] | The device diameter ceiling |
-| Upper-pole pinch thickness | Pinch skin **and fat** of the upper pole between thumb and index finger[^aspsaug] | Whether there is enough soft tissue to cover a device at all; with base width, one of the **two measurements that determine adequate coverage**[^aspsaug] |
-| Anterior skin stretch | Grasp the NAC and pull anteriorly; **< 2 cm = noncompliant**, **> 3.5–4.0 cm = exceedingly compliant**[^aspsaug] | Greater stretch demands **greater volume** to fill the lower pole |
-| Base width : nipple–IMF ratio | Compare directly | Whether the fold needs lowering; e.g. a base width **> 11 cm** with a nipple–IMF of **< 6 cm**[^aspsaug] |
-| Radius, parasternal line to breast meridian | Direct | The single measurement that dictates **implant width**[^aspsaug] |
+| Base width | Lateral IMF at the anterior axillary line → medial IMF at the sternum | Device diameter ceiling |
+| Upper-pole pinch | Skin and fat of the upper pole | With base width, determines **coverage** |
+| Anterior skin stretch | Pull the NAC forward: **<2 cm noncompliant**, **>3.5–4 cm very compliant** | More stretch → more volume to fill the lower pole |
+| Base width : nipple–IMF | e.g. base >11 cm with N–IMF <6 cm | Fold may need lowering |
+| Parasternal line to meridian | Direct | Dictates implant width |
 
-> [!warning] These are augmentation measurements applied to a reconstructive problem
-> In augmentation the envelope is native, compliant, and measurable preoperatively. In reconstruction the envelope is **whatever the mastectomy leaves**, its compliance is unknown until the specimen is off, and the skin's blood supply is the binding constraint rather than its elasticity. Take the measurements; they set the **base width ceiling**, which is real and does not change; but treat every volume derived from them as a **starting hypothesis to be tested with sizers on the table**, not a plan.
+*Sources:* [^aspsaug]
+- These are augmentation measurements: in reconstruction the envelope is whatever the mastectomy leaves, so base width is a true ceiling but any derived volume is a **hypothesis to test with sizers**
 
 ##### "Same Size" Is Not a Number
-
-- There is **no industry standard for the volume of a bra cup size**, and increasing the band size increases the volume required to fill the same nominal cup letter; a 34B and a 40B are different breasts.
-- The working approximation is **~130–150 cc per cup size increase**.[^aspsaug] Useful counselling tools are the patient's own photographs, computer modelling, and **bra sizing with sample implants**; with the caveat that bra sizing typically leads to a **slightly higher volume than the one actually placed at surgery**.[^aspsaug]
-
-- The practical translation: a patient who says she wants to stay the same is describing her **envelope**, and the number that satisfies her is **derived** from the mastectomy weight, the base width, and the sizer that looks right with her sitting up; not quoted from her bra.
+- No standard cup volume; band size changes it (34B ≠ 40B); ~**130–150 cc per cup**[^aspsaug]
+- Bra sizing with sample implants overestimates slightly versus what is placed[^aspsaug]
+- "Stay the same" describes her **envelope**: derive the number from specimen weight, base width, and sizers sitting up
 
 ##### Volume Anchors
-
 | Setting | Anchor | Detail |
 |---|---|---|
-| Immediate DTI | Mastectomy specimen weight | In prepectoral direct-to-implant practice, implants are **typically upsized at least 50–100 mL above the extirpated breast volume** to improve implant-to-envelope fit and reduce visible rippling[^gs71] |
-| Two-stage exchange | Final expander volume | A **reliable** guide: the maximum implant is roughly **expander volume + 10%**. Beyond that, added volume increases the implant's **base diameter only**; it buys no further projection[^aspsib] |
-| Delayed reconstruction | Estimated tissue deficiency | If the skin deficit exceeds **6–8 cm**, an autologous method will generally give a better result; expansion recruits only about **6–7 cm** of skin[^aspsib] |
-| Every setting | Serial sizers with the patient sat up | The final arbiter, and the only one that accounts for chest-wall asymmetry |
+| Immediate DTI | Specimen weight | Prepectoral DTI: upsize **50–100 mL** over the extirpated volume (fit, less rippling)[^gs71] |
+| Two-stage exchange | Final expander volume | Max implant ≈ **expander + 10%**; beyond that only base diameter grows[^aspsib] |
+| Delayed | Tissue deficit | Deficit **>6–8 cm** → autologous; expansion recruits ~6–7 cm[^aspsib] |
+| All | Sizers sitting up | Final arbiter; accounts for chest-wall asymmetry |
 
 ##### Implant Profile
-
-Profile is the lever that reconciles the volume you want with the base width you are allowed.
-
-| At a fixed… | Higher profile gives you | Cost |
+| At a fixed… | Higher profile gives | Cost |
 |---|---|---|
-| Volume | A **narrower base** and **more projection** | Less width to fill a wide footprint; can look "conical" on a broad chest |
-| Base width | More volume | More projection loaded onto a fixed envelope; more upper-pole convexity |
+| Volume | Narrower base, more projection | Underfills a wide footprint; conical look |
+| Base width | More volume | More projection on a fixed envelope |
 
-- The specific base-width-to-projection numbers for any profile designation (low / moderate / moderate-plus / high / ultra-high) are **manufacturer- and line-specific**; read them off the dimension chart for the device in the room rather than from memory, because the same word means different millimetres across manufacturers.
-- For **anatomic/shaped** devices the additional rule is to use a **short vertical-dimension** device in a small patient with a narrow base width and a **larger vertical-dimension** device in a larger patient with a wide base width; all anatomic devices are **textured**, which reintroduces malrotation as a distinct failure mode requiring reoperation.[^aspsaug]
+- Profile dimensions are manufacturer- and line-specific: read the chart in the room
+- Shaped devices: short height for small narrow chests, tall for wide; all are textured (malrotation risk)[^aspsaug]
 
 ##### Overfill Sequence
+1. Lower pole underfull, upper flat
+2. Lower pole full, upper still concave
+3. Upper pole full: **target**
+4. Device "shows" (convex upper pole) → lower-pole stretch, **bottoming-out**; in reconstruction also flap thinning → rippling, malposition, necrosis
 
-For **any given skin envelope**, progressively increasing implant volume produces a fixed sequence:[^aspsaug]
-
-1. Lower pole underfull, upper pole flat.
-2. Lower pole full, upper pole still somewhat **concave and underfilled**.
-3. Upper pole full and aesthetically pleasing; the target.
-4. The implant begins to "show"; the upper pole becomes convex and the device's outline and dimensions are visible.
-
-- Step 4 is not merely a cosmetic threshold.
-- Its long-term consequence is **stretching of the lower-pole tissue and bottoming-out**.[^aspsaug] In a reconstruction the same overfill also **thins the mastectomy flap**, which is the mechanism by which an oversized device converts into rippling, malposition, and: at the extreme: skin necrosis over the device.
+*Sources:* [^aspsaug]
 
 ##### Reducing Later Fat Grafting
-
-- Device and pocket choices made at the index operation change how much secondary lipofilling the patient needs.
-- **High-fill implants** with greater fill volume (less inherent surface rippling), **higher-cohesivity** devices, **upsizing 50–100 mL over the extirpated volume**, and a **tight "tented" ADM pocket** all reduce visible implant characteristics and limit the need for later grafting.[^gs71] They do not eliminate it; see [[#DTI vs Staged]].
+- High-fill and higher-cohesivity devices, upsizing 50–100 mL, and a tight tented ADM pocket reduce rippling and later lipofilling[^gs71]
 
 ### DTI vs Staged
 
-*(The **Staging decision** table under Classification lists the factors. This section is what happens when the decision is actually made in the room, what the patient must have been told beforehand, and how the bail-out is executed.)*
+*Making the call on the table, consent, and the bail-out.*
 
 ##### Intraoperative Decision
 
@@ -238,17 +216,15 @@ That expander-fill finding is from the prospective 515-nipple-sparing-mastectomy
 6. Tell the patient before she leaves that expansion begins at ~2–3 weeks once the flaps are healed, and that exchange waits **≥ 3 months** (and clear of radiation).
 
 ### Prior Augmentation
-
-- A woman who already has cosmetic implants and now needs a mastectomy is **not** a standard reconstruction.
-- She arrives with a **pocket that already exists**, a **capsule that is already mature**, a **skin envelope that has already been stretched**, and a parenchymal layer that has been **thinned by years of implant pressure**.
-- Every one of those is either an asset or a liability depending on the original plane, and the most important preoperative question is therefore: **where was the old implant?**
+- Not a standard reconstruction: existing pocket, mature capsule, pre-stretched skin, thinned parenchyma
+- **First question: where was the old implant?**
 
 ##### Original Plane
-
-> [!info] The old plane determines whether the capsule is *in* the mastectomy field
-> - Total submuscular prior augmentation: the **pectoralis major lies between the gland and the implant throughout**. The oncologic dissection (skin flap off gland, gland off pectoralis fascia) is entirely **anterior** to the capsule, so the old device and capsule are **never entered during the mastectomy**. The breast surgeon takes the gland; the plastic surgeon then opens the existing submuscular pocket from the front, removes the old implant, and places the new one. This is why a previously submuscularly augmented patient is often a **good direct-to-implant candidate**; the pocket is mature, the inferior pectoralis release was done years ago, and the skin envelope is already expanded to roughly the target volume.
-> - Dual-plane prior augmentation: muscle covers only the **upper** pole; below the released pectoralis edge the implant sits **directly against the gland**. So the plane is protected superiorly but the **inferior capsule is in the mastectomy field**, and the breast surgeon will meet it as the specimen is taken off the lower pole. Expect a hybrid: an untouched upper pocket and a lower capsule that has been entered. Establish before incision which is which; an operative note describing "subpectoral implants" does not by itself distinguish total submuscular from dual plane, and the two behave differently on the table.
-> - Subglandular / subfascial prior augmentation; the capsule sits **directly beneath the gland** throughout, so the anterior capsule effectively *is* the deep plane of the mastectomy. The breast surgeon dissects onto it, and capsule and implant come out with (or immediately after) the specimen. There is no ready-made pocket to reuse, and the plane for the new device must be created fresh.
+| Prior plane | Capsule in the mastectomy field? | Consequence |
+|---|---|---|
+| **Total submuscular** | No: mastectomy stays anterior to the pectoralis | Reuse the mature pocket; often a good **DTI** candidate |
+| **Dual plane** | Lower capsule only (below the released pectoralis edge) | Hybrid: intact upper pocket, entered lower capsule; "subpectoral" in an old op note does not distinguish the two |
+| **Subglandular / subfascial** | Yes: the anterior capsule is the deep mastectomy plane | Capsule and implant come out with the specimen; create a new plane |
 
 ##### What Prior Augmentation Changes
 
@@ -264,8 +240,8 @@ That expander-fill finding is from the prospective 515-nipple-sparing-mastectomy
 
 ##### Capsule: preserve or excise?
 
-- Capsule preservation is a real, published strategy rather than a shortcut.
-- In a single-surgeon cohort of previously augmented patients undergoing NSM, the **capsule-preserved group had markedly fewer seromas (6.1% vs 47.8%, P < 0.0001)**, was more likely to be reconstructed in **one stage (65.5% vs 13.3%, P = 0.001)**, showed **no increase in cancer recurrence (0% vs 13.3%, P = 0.111)**, and had comparable cosmesis; revision rates trended lower (24.5% vs 52.2%, P = 0.061).[^salingaros] The mechanistic argument is that an intact, already-vascularized capsule is a smooth, non-raw surface that does not weep; whereas stripping it creates a large denuded chest-wall wound.
+- Single-surgeon NSM cohort, capsule preserved vs excised: seroma **6.1% vs 47.8%** (P < 0.0001); one-stage **65.5% vs 13.3%** (P = 0.001); recurrence 0% vs 13.3% (P = 0.111); revision 24.5% vs 52.2% (P = 0.061)[^salingaros]
+- Rationale: an intact capsule does not weep; stripping it leaves a raw chest wall
 
 > [!warning] Limits on capsule preservation
 > - Preserve only a **healthy** capsule. **Excise** it if it is contracted (Baker III–IV), thickened, calcified, discolored, grossly abnormal, or associated with a **late seroma**; and send anything suspicious for **pathology plus CD30/ALK** (see [[#Complications]]).
@@ -321,53 +297,10 @@ That expander-fill finding is from the prospective 515-nipple-sparing-mastectomy
 - Counsel on the FDA boxed warning and patient decision checklist required for all breast implants, and on **macrotextured devices and BIA-ALCL**.[^gs66]
 - Young, active patients or athletes may prioritize avoiding pectoralis disruption and animation; this steers plane choice.[^gs66]
 
-### Thrombophilia and VTE
-
-*(A woman presenting for mastectomy and reconstruction with a known inherited thrombophilia; factor V Leiden being much the commonest; is a recurring scenario and a recurring in-service topic. The prosthetic reconstruction itself has **no anastomosis to lose**, which is precisely why the thrombophilia changes the **perioperative** plan rather than the operation, and why it argues against the autologous alternative rather than against the implant.)*
-
-###### Risk-stratify with Caprini, and understand what the score predicts
-
-- In the VTEPS multicentre control cohort; **1126 plastic surgery patients who received no chemoprophylaxis**; the overall VTE incidence was **1.69%**, and the Caprini model stratified them cleanly:[^pannucci]
-
-| Caprini score | Finding |
-|---|---|
-| > 8 | **11.3%**: approximately **1 in 9**: had a symptomatic VTE |
-| > 8 vs 3–4 | OR **20.9** (p < 0.001) |
-| > 8 vs 5–6 | OR **9.9** (p < 0.001) |
-| > 8 vs 7–8 | OR **4.6** (p = 0.015) |
-| 7–8 and > 8 | **More than 50% of VTE events were diagnosed on postoperative days 15–60**; i.e. **after discharge** |
-
-That last row is the one that changes practice. In high-risk patients the risk window is **not** the inpatient stay, which is where inpatient-only prophylaxis quietly fails.
-
-###### Recognizing a thrombophilia you have not been told about
-
-> [!info] The in-service answer set (ASPS Microsurgery study guide)
-> - Three examples of genetic hypercoagulability: **factor V Leiden**, **antiphospholipid syndrome**, **elevated homocysteine**.
-> - History findings that suggest it: **family history**, **bleeding after dental procedures**, **severe menometrorrhagia**, **multiple miscarriages**.
-> - Intraoperative findings that suggest it: **prompt re-occlusion after an anastomotic revision**, **recipient vessels that remain flaccid**, and **local antispasmodics and thrombolytics being of no value**.
-> - The panel to send: **factor V Leiden mutation**, **protein C and protein S deficiency**, **antithrombin III deficiency**, **homocysteine**.
-
-- All four lists above are the ASPS microsurgery study guide's own answers.[^aspsmicro] The "bleeding after dental procedures" item reads paradoxically next to a set of clotting disorders, and it is worth knowing why it is there rather than memorizing it as an oddity: it points at **antiphospholipid syndrome**, in which a **lupus anticoagulant prolongs the aPTT in vitro** while the patient thromboses in vivo.
-- The same guide series' augmentation counterpart lists the parallel preoperative history; family history of breast or ovarian cancer, **bleeding or easy bruisability**, **menometrorrhagia**, **repeated miscarriages**.[^aspsaug]
-
-###### What it changes: And What It Does Not
-
-- It is not a contraindication to a prosthetic reconstruction. There is no anastomosis to thrombose. What changes is the **chemoprophylaxis decision and its duration**, and the fact that the counterweight; **hematoma**: is more consequential in an implant pocket than in most operations, because it threatens flap perfusion and drives capsular contracture (see [[#Complications]]).
-- It materially changes the autologous conversation. In a series of 15 patients / 25 flaps with primary hypercoagulability undergoing microsurgical breast reconstruction (12 heterozygous factor V Leiden, plus protein S deficiency, prothrombin mutation, and primary antiphospholipid syndrome), 87% were discharged on an extended LMWH course. There was no postoperative VTE and no mortality, and no significant difference in hematoma or transfusion versus 785 non-hypercoagulable patients. Flap loss was 4% vs 0.92% (p = 0.15). The finding that matters is the last one: salvage for arterial or venous compromise was 0% in the hypercoagulable group vs 52% in controls (p = 0.3).[^zarb]
-
-> [!warning] The honest way to put this to the patient
-> Microsurgical reconstruction in a thrombophilic patient is **feasible with an acceptable flap-loss rate**, but **once it thromboses you are unlikely to get it back**. That is a different risk profile from the standard "<5% flap loss" figure in the consent script; the probability of the event is only modestly higher; the **recoverability** is what collapses.
-
-- Aggressive intraoperative anticoagulation trades thrombosis for bleeding. A protocol of 2000 U unfractionated heparin IV before the pedicle anastomosis, a 500 U/h infusion escalated to therapeutic levels postoperatively, and one month of full anticoagulation at discharge produced no thromboses vs three thrombotic events (0% vs 17.6%, p = 0.23) and no flap losses, in 23 hypercoagulable patients / 32 flaps. It also produced significantly more transfusions (72.6% vs 16.7%, p = 0.007), more hematomas (26.7% vs 0%, p = 0.04), and a lower mean haemoglobin nadir (6.9 vs 8.9 g/dL, p = 0.01).[^nelson] Neither series is randomized and neither is powered for the thrombotic endpoint; both are hypothesis-generating.
-
-###### Practical preoperative checklist
-
-- Score every patient with Caprini and act on the score, including the **post-discharge** window in high scorers.[^pannucci]
-- Hematology involvement for any confirmed inherited thrombophilia; agent, dose, start time, and duration are theirs to set, not the surgeon's. **No dose is given on this page deliberately.**
-- Establish whether the patient is already anticoagulated and for what indication, and whether a prior thrombotic event (including at an unusual site) has been fully worked up; a thrombophilia plus an unexplained neurologic diagnosis is a reason to confirm that **cerebral venous sinus thrombosis** has been excluded, because that answer determines whether she is on lifelong anticoagulation and therefore what the perioperative plan looks like.
-- Reconcile with oncologic therapy: **tamoxifen and other endocrine therapy independently raise VTE risk**, and the timing of reconstruction relative to it should be discussed with medical oncology.
-- Mechanical measures are free: **SCDs fitted and activated before induction**, normothermia, minimizing operative time, early ambulation.
-- Document the plan in the operative note, because the highest-risk period is after the patient leaves.
+#### Thrombophilia
+- Not a contraindication to implants (no anastomosis); it changes the **chemoprophylaxis plan and duration**, and a pocket hematoma is costly (see [[#Complications]])
+- Argues against free flaps: salvage after compromise collapses in thrombophilic patients
+- Full workup, risk data, and checklist: [[Preoperative Optimization (Reference)#Thrombophilia]]
 
 #### Equipment
 - Devices: smooth round cohesive-gel implants (workhorse); shaped/anatomic and textured devices (used selectively, BIA-ALCL counseling); saline (rare); **tissue expander** with integrated or remote port and magnet-detectable fill dome.
@@ -545,10 +478,10 @@ That last row is the one that changes practice. In high-risk patients the risk w
 
 #### Prior Augmentation
 
-> [!danger] The trap in this operation
-> The pocket already exists, so it is tempting to treat the case as an implant exchange with a mastectomy attached. It is not. **The gland that used to sit anterior to a subpectorally placed augmentation implant is gone**, so the device is now covered by muscle plus a mastectomy skin flap and nothing else. Coverage that was generous for an augmentation is marginal for a reconstruction; which is why lower-pole ADM, deliberate IMF re-setting, and a hard look at flap perfusion matter more here, not less.
+> [!danger] Not an exchange with a mastectomy attached
+> The gland that covered a subpectoral implant is gone: coverage is now muscle plus a mastectomy flap. Lower-pole ADM, IMF re-setting, and perfusion assessment matter more, not less.
 
-*(Differences from track A only; everything not listed is unchanged. Decision background under The Previously Augmented Breast; Mastectomy and Immediate Reconstruction.)*
+*Differences from track A only; background under [[#Prior Augmentation]].*
 
 1. Mark the existing fold and the intended fold separately
 	- Upright: midline, meridian, the **current** IMF (set by the augmentation), and the **desired** IMF: frequently not the same.
@@ -558,7 +491,7 @@ That last row is the one that changes practice. In high-risk patients the risk w
 	- Reusing an old **periareolar** scar for an NSM compounds NAC ischemia; do not feel obligated to reuse the augmentation scar.
 	- ⚠ Periareolar re-entry on a nipple-sparing case.
 3. Establish the old plane and agree who opens the capsule
-	- **Total submuscular**: the breast surgeon works entirely anterior to it. **Dual-plane**; the lower capsule will be entered during the mastectomy.
+	- See [[#Original Plane]]
 	- Confirm before incision who opens the pocket and who removes the old device.
 	- ⚠ The pocket entered twice or the device unaccounted for.
 4. Assess the flaps before touching the pocket
@@ -568,7 +501,7 @@ That last row is the one that changes practice. In high-risk patients the risk w
 	- Document the explanted device; send suspicious capsule for pathology; irrigate; look for occult rupture, seroma, silicone granuloma.
 	- ⚠ Missing a late seroma around an old textured device.
 6. Decide capsule preservation vs capsulectomy
-	- Preserve only a healthy capsule; excise if contracted (Baker III–IV), thick, calcified, abnormal, or with late seroma (criteria under The Previously Augmented Breast; Mastectomy and Immediate Reconstruction).[^salingaros]
+	- Preserve only a healthy capsule; excise if contracted (Baker III–IV), thick, calcified, abnormal, or with late seroma (criteria under [[#Prior Augmentation]]).[^salingaros]
 	- Record the decision.
 	- ⚠ Preserving a capsule inside the oncologic field of a subglandular case without the breast surgeon's agreement.
 7. Re-establish the pocket boundaries
@@ -650,27 +583,21 @@ That last row is the one that changes practice. In high-risk patients the risk w
 - NSM oncologic safety: **3.3%** recurrence at median 10-year follow-up (Boyd et al., *PRS* 2022, as printed in Grabb Ch. 66 ref 21).[^gs66]
 
 ## Complications
-*Necrosis and periprosthetic infection are summarized here in one line each; the grading systems, decision rules, salvage evidence, and operative sequence live in [[#Flap Necrosis and Threatened Implant]] below.*
-
-- Mastectomy-flap necrosis → dusky/black skin, demarcation over days; *manage* with debridement, local wound care/NPWT, and device salvage vs downsizing/expander swap; may threaten the implant.
-- Hematoma → sudden painful swelling, ecchymosis, firm tense breast ± drain output of blood; *manage* with **prompt return to OR**, evacuation, irrigation, hemostasis, drain (service technique below). Expanding hematoma also imperils flap perfusion.
+- Mastectomy-flap necrosis and periprosthetic infection → see [[#Flap Necrosis and Threatened Implant]]
+- Hematoma → sudden painful, tense swelling ± bloody drain output; **prompt return to OR** (also threatens flap perfusion) → [[Breast Hematoma (Consult)]], which holds the service technique
 - Seroma → soft fluctuance, drainable; late/persistent seroma around a **textured** device → **BIA-ALCL workup**.
-- Infection → erythema, warmth, tenderness, fever, drainage; *manage* IV antibiotics, and if not rapidly controlled, **explant** (attempted salvage with washout/antibiotics/device+ADM exchange in select early cases).
-- Capsular contracture (Baker III–IV) → firmness, distortion, high-riding, pain; *manage* **capsulectomy** ± device/plane change ± fat grafting; markedly worse after radiation.
+- Capsular contracture (Baker III–IV) → capsulectomy ± device or plane change ± fat grafting; markedly worse after radiation → [[Capsular Contracture (Pathology)]]
 - Malposition: lateralization (implant in axilla when supine), bottoming-out (IMF descent, nipple rides high), symmastia (medial confluence), high-riding (tight lower pole); each *managed* by the matched capsulorrhaphy/capsulotomy and, when needed, site change.
 - Rippling / palpability → visible/palpable folds, esp. thin flaps/prepectoral/overlarge saline; *manage* **fat grafting**, ADM, higher-fill/ cohesive device, or site change.
 - Animation deformity (subpectoral) → dynamic distortion with pectoralis contraction; *manage* **conversion to prepectoral / neo-subpectoral**.
 - Implant rupture: saline (deflation, obvious) vs silicone (silent; MRI/US, "linguine sign"); *manage* exchange.
 - Exposure / extrusion → device visible through dehiscence/necrosis; usually **explant**.
-- BIA-ALCL → late (>1 yr) periprosthetic seroma (or mass) around a textured implant; *manage* with aspirate cytology + CD30/ALK, and if confirmed, complete surgical excision (total capsulectomy + device removal), which yields the best survival.[^clemens]
+- BIA-ALCL → late (>1 yr) seroma or mass around a textured implant; cytology + CD30/ALK; total capsulectomy and device removal[^clemens] → [[BIA-ALCL (Pathology)]]
 
-**Hematoma evacuation: service technique (`SEIOPBREASTHEMATOMA`, resident dictation):** reopen the prior incision with a **15-blade**; manually evacuate clot (often extending into the axilla); irrigate with a **3 L bag on cysto tubing**; reopen the expander pocket beneath the **pectoralis and ADM sling** and inspect; frequently **no discrete arterial bleeder**, just diffuse ooze along chest wall, axilla, and flaps, controlled with cautery; **15 Fr round drain** through a separate stab, secured with **2-0 silk**; re-approximate **pectoralis to ADM with 2-0 Vicryl**; close in three layers (**2-0 Vicryl** deep, **3-0 Monocryl** dermis, **3-0 Stratafix** skin); biopatch and Tegaderm at drain sites, silver Mepilex on incisions.
 
 ### Flap Necrosis and Threatened Implant
 
-- The `Complications` list above names flap necrosis and infection in a line each.
-- This section is the operating algorithm behind those two lines; how to grade the necrosis, when the device is salvageable, and what the salvage operation actually consists of.
-- It is the commonest reason an implant reconstruction returns to the OR unplanned.
+- The commonest reason an implant reconstruction returns to the OR unplanned: grading, salvage decision, and evidence
 
 #### Skin Flap Necrosis
 
@@ -714,7 +641,7 @@ That last row is the one that changes practice. In high-risk patients the risk w
 > - Radiation-field erythema in a previously irradiated patient, which is chronically difficult to separate from cellulitis (same source).
 > Both are treated by *observation and time*; misreading either as infection buys an unnecessary explant.
 
-Both mimics, and the erythema-management rules that follow, are taken from the ASPS in-service study guide for implant-based reconstruction.[^aspsib]
+*Sources:* [^aspsib]
 
 ##### The decision point
 
@@ -750,9 +677,7 @@ If aspirating a periprosthetic collection for culture, use a technique that **wi
 - Necrosis that cannot be excised back to well-perfused tissue with a tension-free closure
 - Adjuvant chemotherapy that cannot tolerate a second failure
 
-#### Exchange Sequence
-
-*Moved to track **E** under [[#Steps]].*
+- Operative sequence: track **E** under [[#Steps]]
 
 #### Pocket Antibiotics
 
@@ -771,8 +696,12 @@ If aspirating a periprosthetic collection for culture, use a technique that **wi
 - Prophylaxis, prepectoral, high-risk patients (15 patients / 31 implants with beads vs 133 / 225 controls): SSI **3.2% vs 7.6%**, **not statistically significant**: but the bead group was far higher risk (66.7% with a prior infection history vs 0%), so the authors' claim is *normalization* of risk, not superiority. Explicitly a pilot.[^ahmed]
 - Larger prophylaxis cohort (287 patients; 27 received beads): no significant difference in infection requiring reoperation (11.1% vs 16.5%, P = 0.46) or explantation (7.4% vs 10.8%, P = 0.59). BMI was the only independent predictor of infection (OR 1.1, 95% CI 1.04–1.14, P = 0.001). However, among the 15 patients who received beads as part of a salvage procedure, salvage succeeded in 13/15 (86.7%).[^zhang]
 
-> [!info] The honest reading
-> As **prophylaxis**, absorbable antibiotic beads have **not** been shown to reduce infection or explantation in implant-based reconstruction; both breast studies are small, retrospective, confounded by indication, and negative on their primary comparison (Ahmed 2023; Zhang 2025). Where the signal is more interesting is **salvage**, where an **86.7%** success rate (Zhang 2025) compares favourably with the **64–77%** salvage rates of the classic series (Spear 2004; Spear & Seruya 2010; Prince 2012). That is a hypothesis, not a proven benefit: the confirmatory prospective work is ongoing. **Gentamicin-collagen sponge has no breast-implant evidence at all**; the largest relevant RCT, in cardiac surgery, found no significant difference in sternal wound infection (4.0% vs 5.9%, n = 542; Eklund 2005).
+> [!info] Bottom line
+> - **Prophylaxis:** beads have not been shown to reduce infection or explantation (small, retrospective, confounded)
+> - **Salvage:** 86.7% success with beads vs 64–77% in the classic series; hypothesis only
+> - **Gentamicin-collagen:** no breast-implant evidence; the cardiac RCT was negative (4.0% vs 5.9%, n = 542)
+
+*Sources:* [^ahmed] [^zhang] [^spear2004] [^spearseruya] [^prince] [^eklund]
 
 > [!note] Product confirmation outstanding
 > `[verify: which product]`: where an operative plan specifies "placement of an antibiotic disc," confirm which of the two families is meant before quoting elution kinetics, loading, or evidence. They are not interchangeable: the calcium-sulfate bead literature does not support the collagen sponge and vice versa. Confirm the antibiotic loading with the operating surgeon and pharmacy.
@@ -835,13 +764,9 @@ If aspirating a periprosthetic collection for culture, use a technique that **wi
 [^eklund]: Eklund AM, Valtonen M, Werkkala KA. Prophylaxis of sternal wound infections with gentamicin-collagen implant: randomized controlled study in cardiac surgery. *J Hosp Infect.* 2005;59(2):108–112. PMID 15620444. RCT, 542 CABG patients; sternal wound infection 4.0% (11/272) with the gentamicin-collagen implant vs 5.9% (16/270) control — not statistically significant; underpowered. Cited here because no breast-implant evidence for the gentamicin-collagen sponge was identified. [DOI](https://doi.org/10.1016/j.jhin.2004.10.005)
 [^diefenbeck]: Diefenbeck M, Mückley T, Hofmann GO. Prophylaxis and treatment of implant-related infections by local application of antibiotics. *Injury.* 2006;37(Suppl 2):S95–S104. PMID 16651078. Review of the orthopedic/trauma basis for local antibiotic delivery (gentamicin PMMA beads, gentamicin-collagen sponge, antibiotic-loaded cement) — the evidence base from which breast use is extrapolated. [DOI](https://doi.org/10.1016/j.injury.2006.04.015)
 [^gs66]: Salibian AA, Choi M. Breast Reconstruction—Prosthetic Techniques. In: Chung KC, ed. *Grabb and Smith's Plastic Surgery.* 9th ed. Part 6, Ch. 66. Source for implant-plane comparison, ADM/support-material considerations, implant-exchange technique (stair-stepped access, capsulotomy/capsulorrhaphy sequence, removal of non-incorporated ADM as an infection nidus), radiation effects, and postoperative expansion/exchange timing.
-[^aspsmicro]: ASPS Faculty Discussion & Study Guide — *Fundamentals of Surgery: Microsurgery.* Source for the three named genetic hypercoagulable states (factor V Leiden, antiphospholipid syndrome, elevated homocysteine), the history findings suggesting hypercoagulability (family history, bleeding after dental procedures, severe menometrorrhagia, multiple miscarriages), the intraoperative findings (prompt re-occlusion after anastomotic revision, flaccid recipient vessels, no response to local antispasmodics or thrombolytics), and the recommended laboratory panel (factor V Leiden mutation, protein C and S deficiency, antithrombin III deficiency, homocysteine). In-service preparation material, not peer-reviewed primary literature.
 [^aspsib]: ASPS Faculty Discussion & Study Guide — *Breast Reconstruction, Implant-Based.* Also the source for tissue-expander selection (transverse breast diameter, desired height, projection; the expander's final size and footprint as the governing consideration), the evolution to low-profile shaped expanders for preferential lower-pole recruitment and taller expanders for upper-pole fill, the reliability of final expander volume as a guide to implant volume (**expander volume + 10% ≈ maximum implant**; beyond that only base diameter increases), the **6–7 cm** limit of skin recruited by expansion, and the **6–8 cm** delayed-deficit threshold above which autologous reconstruction is favoured. Source additionally for the quoted in-service figures and management rules: infection ~10–15% (device loss ~10% with ADM), skin necrosis ~15%, the 72-hour IV-antibiotic trial, relapsing erythema as an indication for removal, turbid fluid/frank pus mandating removal, "red breast syndrome," the three factors governing management of established MSFN, and non-puncturing aspiration technique. In-service preparation material, not peer-reviewed primary literature.
 [^susarla]: Susarla SM, Ganske I, Helliwell L, Morris D, Eriksson E, Chun YS. Comparison of clinical outcomes and patient satisfaction in immediate single-stage versus two-stage implant-based breast reconstruction. *Plast Reconstr Surg.* 2015;135(1):1e–8e. PMID 25539329. 346 subjects / 582 breasts (166 single-stage, 416 two-stage); no significant difference in minor or major infection, hematoma, seroma, or minor or major necrosis (p ≥ 0.20); single-stage 87% more likely to require a revision necessitating an additional operation (p = 0.005); two-stage higher BREAST-Q satisfaction with medical and office staff (p ≤ 0.02), single-stage higher sexual well-being. Therapeutic, III. (Verified via PubMed.) [DOI](https://doi.org/10.1097/PRS.0000000000000803)
 [^antony2019]: Antony AK, Poirier J, Madrigrano A, Kopkash KA, Robinson EC. Evolution of the surgical technique for "breast in a day" direct-to-implant breast reconstruction: transitioning from dual-plane to prepectoral implant placement. *Plast Reconstr Surg.* 2019;143(6):1547–1556. PMID 31136464. 134 direct-to-implant reconstructions in 81 women (42.5% dual-plane, 57.5% prepectoral); total complications 8%, prepectoral 1/77 (2%) vs dual-plane 7/57 (12%), p = 0.07; blinded panel favoured prepectoral aesthetics; animation deformity eliminated in the prepectoral cohort. Therapeutic, III. (Verified via PubMed.) [DOI](https://doi.org/10.1097/PRS.0000000000005627)
-[^pannucci]: Pannucci CJ, Bailey SH, Dreszer G, et al. Validation of the Caprini risk assessment model in plastic and reconstructive surgery patients. *J Am Coll Surg.* 2011;212(1):105–112. PMID 21093314. VTEPS multicentre historic control cohort, 1126 patients receiving **no** chemoprophylaxis; overall VTE 1.69%; Caprini > 8 → 11.3% VTE, OR 20.9 vs Caprini 3–4, 9.9 vs 5–6, 4.6 vs 7–8; in Caprini 7–8 and > 8, more than 50% of VTE events were diagnosed on postoperative days 15–60. (Verified via PubMed.) [DOI](https://doi.org/10.1016/j.jamcollsurg.2010.08.018)
-[^zarb]: Zarb RM, Lamberton C, Ramamurthi A, et al. Microsurgical breast reconstruction and primary hypercoagulable disorders. *Microsurgery.* 2024;44(2):e31146. PMID 38342998. 15 patients / 25 flaps with primary hypercoagulability (12 heterozygous factor V Leiden, 1 protein S deficiency, 1 prothrombin mutation, 1 primary antiphospholipid syndrome) vs 785 patients / 1268 flaps without; 87% discharged on extended LMWH; no postoperative VTE or mortality; hematoma and transfusion not different (p = 0.31, p = 0.87); flap loss 4% vs 0.92% (p = 0.15); **salvage for arterial or venous compromise 0% vs 52% (p = 0.3)**. Small retrospective cohort. (Verified via PubMed.) [DOI](https://doi.org/10.1002/micr.31146)
-[^nelson]: Nelson JA, Chung CU, Bauder AR, Wu LC. Prevention of thrombosis in hypercoagulable patients undergoing microsurgery: a novel anticoagulation protocol. *J Plast Reconstr Aesthet Surg.* 2017;70(3):307–312. PMID 28089863. 23 hypercoagulable patients / 32 flaps; protocol = 2000 U unfractionated heparin IV before pedicle anastomosis, 500 U/h infusion escalated to therapeutic postoperatively, one month of full anticoagulation at discharge. No thromboses vs 3 events in controls (0% vs 17.6%, p = 0.23); no flap losses vs 17.6% (p = 0.23); but more transfusions (72.6% vs 16.7%, p = 0.007), more hematomas (26.7% vs 0%, p = 0.04), and lower haemoglobin nadir (6.9 vs 8.9 g/dL, p = 0.01). Retrospective, underpowered for the thrombotic endpoint. (Verified via PubMed.) [DOI](https://doi.org/10.1016/j.bjps.2016.12.001)
 [^gs71]: Antony AK, Hanson SE. Secondary Procedures for Breast Reconstruction: Fat Grafting. In: Chung KC, ed. *Grabb and Smith's Plastic Surgery.* 9th ed. Part 6, Ch. 71. Source for implant upsizing 50–100 mL above extirpated breast volume in prepectoral DTI, high-fill/high-cohesivity devices and the tented ADM pocket as strategies to reduce later lipofilling, the historical up-to-87% revision rate of early single-stage reconstruction, and the requirement to consent DTI patients separately for secondary fat grafting. See [[Fat Grafting (Procedure)|Fat Grafting]] for the full treatment.
 [^tebbetts]: Tebbetts JB, Adams WP. Five critical decisions in breast augmentation using five measurements in 5 minutes: the high five decision support process. *Plast Reconstr Surg.* 2005;116(7):2005–2016. PMID 16327616 (pre-DOI record). Third-generation decision-support process built on TEPID-system data from more than 2300 primary augmentations; describes the first-generation "define the desired result and force the tissues to it" approach, the second-generation TEPID inversion matching the implant to tissue characteristics, and the five-decision/five-measurement process. In 1664 cases with up to 7 years of follow-up, overall reoperation rate **3%** and reoperation for implant size exchange **0.2%**. (Verified via PubMed.)
 [^aspsaug]: ASPS Faculty Discussion & Study Guide — *Breast Augmentation.* Source for the four device variables and their dependence, base-width and upper-pole pinch-thickness measurement technique, anterior skin stretch (< 2 cm to > 3.5–4.0 cm), the base-width : nipple–IMF ratio for fold lowering, the parasternal-line-to-meridian radius as the determinant of implant width, ~130–150 cc per cup size with no industry standard for cup volume, bra sizing overestimating the placed volume, the progressive-overfill sequence and its bottoming-out consequence, anatomic/shaped implant indications and malrotation, and the preoperative history for hypercoagulability. In-service preparation material, not peer-reviewed primary literature.
