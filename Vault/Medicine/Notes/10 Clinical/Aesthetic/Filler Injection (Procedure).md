@@ -25,6 +25,7 @@ source:
 attendings: []
 tags:
 - aesthetic/face
+long: "[[Filler Injection (Procedure, Long Form)]]"
 ---
 ## Indications
 - **Static** rhytids and volume loss (neuromodulators treat dynamic rhytids)[^janis105]
@@ -104,6 +105,7 @@ tags:
 | Herpes reactivation | Vesicles | Antivirals; prophylaxis[^janis105] |
 
 ## Related
+- Long form: [[Filler Injection (Procedure, Long Form)]]
 - Procedures: [[Facelift (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Neurotoxin Injection (Procedure)]] · [[Rhinoplasty (Procedure)]]
 - Consults: [[Filler Vascular Occlusion (Consult)]]
 
