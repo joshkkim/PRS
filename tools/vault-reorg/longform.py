@@ -5,6 +5,7 @@
   longform.py link "<short page path>"              -> sets long: property and Related link on the short page
 Run from anywhere; texts.py is used to title chapters for auto footnotes.
 """
+import functools
 import re, sys, pathlib, subprocess, functools, datetime
 REPO = pathlib.Path(__file__).resolve().parents[2]
 TEXTS = REPO / 'Anki/_ClaudeProject/scripts/texts.py'
@@ -114,6 +115,7 @@ BOOK = {'grabb':('grabb',"*Grabb and Smith's Plastic Surgery*, 9th ed.",'Grabb',
  'michigan':('michigan','*Michigan Manual of Plastic Surgery*, 2nd ed.','Michigan','Michigan Manual 2e'),'dallas':('dallas','*Dallas Rhinoplasty: Nasal Surgery by the Masters*, 4th ed.','Dallas','Dallas Rhinoplasty 4e'),
  'ellis':('ellis',"*Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed.",'Ellis','Ellis Surgical Approaches 3e')}
 @functools.lru_cache(None)
+@functools.lru_cache(None)
 def toc(slug):
     out = subprocess.run(['python3', str(TEXTS), 'toc', slug], capture_output=True, text=True).stdout; d = {}
     for l in out.splitlines():
@@ -170,7 +172,11 @@ def merge(longp, addp):
         for dk, dt in defmap.items():
             if dk == k: return None
             if m1 and marks[m1.group(1)] in dt and re.search(r'Ch\.? ?' + m1.group(2) + r'\b', dt): return dk
-            if m2 and 'Operative Techniques' in dt and (re.search(r'Part ' + m2.group(1) + r',? Ch\.? ?' + str(int(m2.group(2))) + r'\b', dt) or re.search(r'Ch\.? ?' + str(int(m2.group(2))) + r'\b', dt)): return dk
+            if m2 and 'Operative Techniques' in dt:
+                ttl = toc('optech').get(f'P{m2.group(1)}-{int(m2.group(2)):02d}', '')
+                ttl = re.sub(r'^\[[IVX]+\]\s*', '', ttl.split('  ')[-1]).strip() if ttl else ''
+                if re.search(r'Part ' + m2.group(1) + r',? Ch\.? ?' + str(int(m2.group(2))) + r'\b', dt): return dk
+                if not re.search(r'Part \d', dt) and ttl and ttl[:25].lower() in dt.lower(): return dk
             if m3 and 'Neligan' in dt and re.search(r'Vol ' + m3.group(1) + r',? Ch\.? ?' + re.escape(m3.group(2)) + r'\b', dt): return dk
         return None
     for k in sorted(set(re.findall(r'\[\^([^\]]+)\](?!:)', body)) - set(defmap)):

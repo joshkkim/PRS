@@ -44,6 +44,7 @@ source:
 attendings: []
 tags:
 - anesthesia
+long: "[[Local Anesthesia and Nerve Blocks (Procedure, Long Form)]]"
 ---
 ## Indications
 **Bedside and clinic procedures**
@@ -401,6 +402,7 @@ The five-nerve ear anatomy and the block sites for each are from Grabb & Smith C
 Confirm the current ASRA checklist card and your institution's kit location at the point of care.[^asra]
 
 ## Related
+- Long form: [[Local Anesthesia and Nerve Blocks (Procedure, Long Form)]]
 - Pathology: [[Compartment Syndrome (Pathology)]] · [[Facial Trauma (Pathology)]]
 - Procedures: [[Dermoid Cyst Excision (Procedure)]] · [[Digital Nerve Repair (Procedure)]] · [[Distal Biceps Repair (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]] · [[Postauricular Mass Excision (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 - Consults: [[Auricular Hematoma (Consult)]] · [[Extravasation Injury (Consult)]] · [[Facial Laceration (Consult)]] · [[Finger Laceration (Consult)]] · [[Fingertip Injury (Consult)]] · [[Flexor Tendon Laceration (Consult)]] · [[Laceration Repair (Consult)]] · [[Nail Bed Injury (Consult)]] · [[Scalp Laceration (Consult)]] · [[Tongue Laceration (Consult)]]

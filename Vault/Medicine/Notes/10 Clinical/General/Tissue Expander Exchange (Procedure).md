@@ -27,6 +27,7 @@ attendings:
 - Davis
 tags:
 - expansion
+long: "[[Tissue Expander Exchange (Procedure, Long Form)]]"
 ---
 ## Indications
 - Planned exchange: expansion complete → remove expander and place a permanent implant, or advance/transpose the expanded flap into the defect. Often combined with capsulorrhaphy/capsulotomy for position and fat grafting for contour.
@@ -261,6 +262,7 @@ tags:
 > `EXPANDERTOIMPLANT` is signed by **Jared M. Davis, MD, MBA, FACS** (UMMC). `CFOPTETOIMPLANT` is a resident (`CF`) dictation of service technique; its medial release, popcorn capsulorrhaphy, 2 cm helix excision, 0 Ethibond/#1 Stratafix, sit-up check, and 2-0 Vicryl/3-0 Stratafix closure are distilled into Steps 6–11 rather than attributed here.
 
 ## Related
+- Long form: [[Tissue Expander Exchange (Procedure, Long Form)]]
 - Pathology: [[Capsular Contracture (Pathology)]]
 - Procedures: [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[DermaClose Placement (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Pre-reorganization version: [[Tissue Expander Exchange (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
