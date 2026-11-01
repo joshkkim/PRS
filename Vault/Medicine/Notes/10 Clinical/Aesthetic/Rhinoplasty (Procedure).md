@@ -42,6 +42,7 @@ attendings:
 - Hoppe
 tags:
 - aesthetic/nose
+long: "[[Rhinoplasty (Procedure, Long Form)]]"
 ---
 ## Indications
 - Aesthetic: dorsal hump, wide/deviated dorsum, bulbous or under-/over-projected tip, poor rotation, wide alar base.
@@ -363,6 +364,7 @@ tags:
 > All rows from `OPNOTEAICBGTIPRHINOLIPREVISION` (signed Ian C. Hoppe, MD): combined alveolar cleft bone graft + Fisher lip revision + tip rhinoplasty; oral RAE in that case. Post-op protocol from `HOPPEINSTRUCTIONSTIPRHINO` / `HOPPEPATHWAYTIPRHINOPLASTY` is under [[#Postop]]. These are pediatric/cleft tip-rhinoplasty habits; the full cleft context is on [[Cleft Rhinoplasty (Procedure)|Cleft Rhinoplasty]]. No attending-labeled aesthetic dorsal-hump or osteotomy phrase exists.
 
 ## Related
+- Long form: [[Rhinoplasty (Procedure, Long Form)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Filler Injection (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Paramedian Forehead Flap (Procedure)]]
 - Pre-reorganization version: [[Rhinoplasty (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 

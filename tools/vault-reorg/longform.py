@@ -176,7 +176,7 @@ def merge(longp, addp):
                 ttl = toc('optech').get(f'P{m2.group(1)}-{int(m2.group(2)):02d}', '')
                 ttl = re.sub(r'^\[[IVX]+\]\s*', '', ttl.split('  ')[-1]).strip() if ttl else ''
                 if re.search(r'Part ' + m2.group(1) + r',? Ch\.? ?' + str(int(m2.group(2))) + r'\b', dt): return dk
-                if not re.search(r'Part \d', dt) and ttl and ttl[:25].lower() in dt.lower(): return dk
+                if not re.search(r'Part \d', dt) and ttl and len(ttl) > 12 and ttl.lower() in dt.lower(): return dk
             if m3 and 'Neligan' in dt and re.search(r'Vol ' + m3.group(1) + r',? Ch\.? ?' + re.escape(m3.group(2)) + r'\b', dt): return dk
         return None
     for k in sorted(set(re.findall(r'\[\^([^\]]+)\](?!:)', body)) - set(defmap)):
