@@ -26,6 +26,7 @@ attendings:
 - Arnold
 tags:
 - trunk/abdomen
+long: "[[Abdominal Wall Reconstruction (Procedure, Long Form)]]"
 ---
 ## Indications
 - Symptomatic or enlarging hernia, risk of incarceration/strangulation; **incisional/ventral** hernia and loss-of-domain defects requiring myofascial release ± mesh; parastomal hernia.
@@ -265,6 +266,7 @@ Targets from Operative Techniques Part 5 Ch. 7 and Grabb Ch. 109.[^optech507][^g
 | Groin: chronic pain, testicular atrophy | Neuralgia; small testis | Prevent by nerve protection and a non-constricting ring |
 
 ## Related
+- Long form: [[Abdominal Wall Reconstruction (Procedure, Long Form)]]
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[DermaClose Placement (Procedure)]] · [[Inguinal Hernia Repair (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Wound Dehiscence (Consult)]]
 - Pre-reorganization version: [[Abdominal Wall Reconstruction (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]

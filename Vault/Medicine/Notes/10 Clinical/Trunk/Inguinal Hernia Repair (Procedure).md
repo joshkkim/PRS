@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - trunk/abdomen
+long: "[[Inguinal Hernia Repair (Procedure, Long Form)]]"
 ---
 ## Indications
 - Symptomatic or enlarging inguinal or femoral hernia; pediatric inguinal hernia (patent processus vaginalis) [verify: indications summarized from the parent page]
@@ -114,6 +115,7 @@ tags:
 - Evaluate metabolic and hematologic status first; minimally invasive release incises the external oblique ~1.5 cm lateral to the linea semilunaris[^flaps18]
 
 ## Related
+- Long form: [[Inguinal Hernia Repair (Procedure, Long Form)]]
 - Procedures: [[Abdominal Wall Reconstruction (Procedure)]]
 
 ## Sources
