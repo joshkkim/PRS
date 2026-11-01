@@ -55,7 +55,7 @@ tags:
 
 ## Classification
 - By location: distal pole/tubercle, **waist (most common)**, proximal pole[^janis73]
-- Displaced: >1 mm step or gap, angulation, humpback (by CT) [verify: displacement threshold]
+- Displaced: >1 mm step or gap, angulation, humpback (by CT); Green's also uses >1 mm as unstable[^greens16]
 
 ## Management
 #### Nondisplaced
@@ -88,6 +88,12 @@ tags:
 ## Pearls
 - Treat the clinically suspected fracture as a fracture until proven otherwise
 - The more proximal the fracture, the worse the healing[^janis73]
+- Distribution: waist **70%**, proximal pole **20%**, distal pole **10%**; tubercle vessels supply only the distal 20–30%[^greens16]
+- Nonunion: 10–15% overall; **5–12%** for casted nondisplaced waist fractures; up to **50%** for displaced fractures treated closed[^greens16]
+- Unstable: displacement >1 mm, SL angle >60° (DISI), intrascaphoid angle >45° (normal ~24°)[^greens16]
+- Negative films with snuffbox tenderness: cast and repeat films at **10–14 days**, or CT now (0.625 mm cuts along the scaphoid axis)[^greens16]
+- Occult fracture: CT and MRI similar (sensitivity 67% both; specificity 96% vs 89%)[^greens16]
+- Untreated nonunion: radiocarpal arthritis in 60% vs 2% of healed fractures; **SNAC** progresses radial styloid → scaphocapitate → midcarpal[^greens16]
 
 ## Related
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[TFCC Injury (Pathology)]]
@@ -102,3 +108,4 @@ tags:
 - Michigan Manual 2e, Ch 39: Fractures and Dislocations of the Hand and Wrist
 
 [^janis73]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 73, Carpal Bone Fractures. Incidence, blood supply, AVN rates, biomechanics, exam, radiographic views, CT, MRI, cast vs fixation, approaches, malunion, delayed union.
+[^greens16]: *Green's Operative Hand Surgery*, 8th ed. Ch. 16, Fractures of the Carpal Bones. Scaphoid: blood supply, fracture distribution, nonunion rates, instability criteria, DISI and intrascaphoid angle, CT protocol, CT vs MRI accuracy, natural history of nonunion, SNAC stages.

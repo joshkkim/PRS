@@ -256,6 +256,10 @@ tags:
 - APB is not a transfer option for ruptured EDC; Q4.[^grabb105]
 - Boutonnière = PIP derangement: Q5.[^grabb105]
 - Methotrexate continues; anti-TNF held.[^grabb105][^janis98]
+- Wrist involvement: >70% at 3 years and **95% at 11 years** from onset: wrist treatment is central to hand function[^greens55]
+- Ulnar translation increasing >1.5 mm per year suggests an unstable (type III) wrist[^greens55]
+- Extensor ruptures (Vaughan-Jackson): reconstruct within **12–20 weeks** of rupture, or the muscle loses excursion[^greens55]
+- Remission ~30% with methotrexate alone vs ~50% with an added biologic[^greens55]
 
 ## Related
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Carpal Tunnel Syndrome (Pathology)]] · [[Swan-Neck Deformity (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
@@ -274,6 +278,7 @@ tags:
 [^janis98]: Sammer DM. Rheumatoid Arthritis. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 98 — demographics, genetics, pathophysiology, diagnostic criteria, labs (RF, anti-CCP), radiographs, joint involvement, thumb types, tendon problems, systemic disease, medical and perioperative management, preoperative preparation, surgical principles and procedures.
 [^nalebuff]: Nalebuff EA. Diagnosis, classification and management of rheumatoid thumb deformities. *Bull Hosp Joint Dis.* 1968;29(2):119–137. Original description of the rheumatoid thumb types (I–VI) still used to plan reconstruction; Type I (boutonnière) is most common.
 [^mannerfelt]: Mannerfelt L, Norman O. Attrition ruptures of flexor tendons in rheumatoid arthritis caused by bony spurs in the carpal tunnel. *J Bone Joint Surg Br.* 1969;51(2):270–277. FPL rupture from a volar carpal osteophyte ("Mannerfelt lesion"). [Unverified: volume and pages not confirmed online this run]
+[^greens55]: *Green's Operative Hand Surgery*, 8th ed. Ch. 55, Rheumatoid Arthritis and Other Inflammatory Arthropathies. Wrist involvement over time, ulnar translation and instability, synovectomy durability, Vaughan-Jackson, timing of reconstruction after rupture, MTX and biologic remission rates.
 
 #### Further Reading
 - Vaughan-Jackson OJ. Rupture of extensor tendons by attrition at the inferior radio-ulnar joint. *J Bone Joint Surg Br.* 1948;30B(3):528–530. [DOI](https://doi.org/10.1302/0301-620X.30B3.528). Original account of sequential attritional extensor rupture over the distal ulna.

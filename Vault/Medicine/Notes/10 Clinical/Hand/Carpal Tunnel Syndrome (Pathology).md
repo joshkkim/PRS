@@ -178,6 +178,9 @@ tags:
 - Divide the TCL on its ulnar aspect, in the ring-finger axis; distal danger = superficial arch (**Kaplan's line**).
 - Steroid of choice = dexamethasone (least neurotoxic if intraneural).[^optech26]
 - Recurrence 7–20%; reoperation ~5%; long-term relief up to 91%.[^grabb82]
+- Green's: steroid injection is not routinely used (temporary relief, finite nerve-injury risk); nerve gliding and stretching avoided surgery in up to **80%** of mild–moderate cases at 18 months[^greens28]
+- SNAP amplitudes fall before CMAP amplitudes; low CMAP (axonal loss) means slower recovery after release[^greens28]
+- Postop flare (pain, stiffness, swelling from reinnervation hypersensitivity) → hand therapy, occasionally a short oral steroid burst[^greens28]
 
 ## Attending Preferences
 ### Open Questions
@@ -202,3 +205,4 @@ tags:
 [^graham]: Graham B. The value added by electrodiagnostic testing in the diagnosis of carpal tunnel syndrome. *J Bone Joint Surg Am.* 2008;90(12):2587–2593. Uses the validated **CTS‑6** clinical aid; when pretest (clinical) probability is high, electrodiagnostic testing does not clinically meaningfully change the diagnosis. [DOI](https://doi.org/10.2106/JBJS.G.01362)
 [^grabb82]: Bechtold LJ, Currie K. Management of Compression Neuropathies of the Upper Extremity. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 82. Pathophysiology of entrapment, history and examination (Phalen, Durkan, scratch-collapse), electrodiagnostics, carpal tunnel anatomy and etiology, diagnosis, nonoperative treatment (splinting, NSAIDs, injection durability), operative treatment, outcomes and recurrence; review question 1 (pronator vs AIN vs CTS).
 [^optech26]: Lipira AB, Ko JH. Carpal Tunnel Release. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Ch. 26. Anatomy (tunnel boundaries, recurrent motor branch patterns with percentages, palmar cutaneous branch), pathogenesis, history and examination, electrodiagnostic criteria, differential, nonoperative care (neutral splint, dexamethasone), open, endoscopic, and hypothenar fat flap technique, pearls and pitfalls, outcomes, complications. Cited studies named as printed in the chapter's reference list.
+[^greens28]: *Green's Operative Hand Surgery*, 8th ed. Ch. 28, Compression Neuropathies. Motor-branch patterns, palmar cutaneous branch variants, steroid neurotoxicity, nerve gliding, open vs endoscopic meta-analysis, postoperative flare and pillar pain, electrodiagnostic amplitudes.

@@ -144,6 +144,10 @@ tags:
 - Surgery >90% success; tendon instability ~9%.[^grabb91]
 - Most common nerve complication = superficial radial nerve; 4 transient lesions in 94 releases (Scheller).[^optech44]
 - Intersection syndrome is 4–8 cm proximal, first-over-second compartment crossing, with crepitus.[^grabb91]
+- Green's indication: failed splinting and steroid, **maximum three injections**; 1.5 cm longitudinal incision just proximal to the styloid; release the sheath **slightly dorsal** (prevents volar subluxation)[^greens56]
+- Tendon instability after release **9%** (130 patients), but frank dislocation rare[^greens56]
+- Endoscopic vs open (50 wrists): same DASH and pain; open had more scar tenderness and radial sensory injuries[^greens56]
+- Green's postop: thumb spica 10 days (IP free) → removable spica 2 weeks; 5 lb limit to 4 weeks; resolution ~91%[^greens56]
 
 ## Postop
 - Splint off at 7–10 days; immediate **home range-of-motion** exercises; formal therapy usually not needed.[^optech44]
@@ -183,3 +187,4 @@ tags:
 
 [^grabb91]: Tan RES, Chong AKS. Tendinopathies of the Upper Extremity. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 91 — de Quervain tenosynovitis: anatomy and EPB subcompartment, provocative tests, injection, surgical release (incisions, SBRN branches, EPB location, intraoperative testing, tendon instability ~9%, retinacular flap), outcomes; intersection syndrome.
 [^optech44]: Perretta D, Machol JA IV, Chen N. First Dorsal Compartment (de Quervain) Release. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 44 — anatomy, positioning, incisions, technique (retraction, dorsal-edge release, subsheaths), closure and splint, pearls, postoperative care, outcomes (Scheller series), complications. Cited studies named as printed in the chapter's reference list.
+[^greens56]: *Green's Operative Hand Surgery*, 8th ed. Ch. 56, Tendinopathy. Surgical indications (maximum three injections), 1.5 cm longitudinal incision, dorsal sheath release, separate compartment, endoscopic vs open, tendon instability 9%, postoperative splint protocol, outcomes.

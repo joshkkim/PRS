@@ -75,6 +75,8 @@ tags:
 ## Pearls
 - Find the level where it starts (MCP, PIP, DIP); treating the wrong joint fails
 - A chronic mallet left alone becomes a swan-neck[^janis81]
+- In RA, treat the wrist and MCP first: wrist involvement reaches 95% by 11 years and drives the finger deformities[^greens55]
+- Fusion positions (Green's): PIP 30–60° from index to small (more flexion ulnarly); MCP ~20°[^greens55][^greens11]
 
 ## Related
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Mallet Finger (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]]
@@ -83,7 +85,7 @@ tags:
 ## Sources
 - Grabb 9e, Ch 90: Extensor Tendon Repair and Reconstruction
 - Grabb 9e, Ch 105: Rheumatoid Arthritis and Inflammatory Arthropathies
-- Green's 8e, Ch 5: Extensor Tendon Injury
+- Green's 8e, Ch 5: Extensor Tendon Injury; Ch 11: Treatment of the Osteoarthritic Hand and Thumb
 - Green's 8e, Ch 55: Rheumatoid Arthritis and Other Inflammatory Arthropathies
 - Neligan 5e, Ch V6-19: Rheumatologic conditions of the hand and wrist
 - Janis 3e, Ch 81: Extensor Tendon Injuries
@@ -92,3 +94,5 @@ tags:
 
 [^janis81]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 81. Chronic mallet → swan-neck; Fowler tenotomy; ORL reconstruction.
 [^janis98]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 98, Rheumatoid Arthritis. Origins at MCP, PIP, DIP; disability vs boutonnière; staged treatment; thumb type III.
+[^greens55]: *Green's Operative Hand Surgery*, 8th ed. Ch. 55, Rheumatoid Arthritis and Other Inflammatory Arthropathies. Rheumatoid hand deformities and wrist disease; reconstruction timing; arthrodesis positions.
+[^greens11]: *Green's Operative Hand Surgery*, 8th ed. Ch. 11, Treatment of the Osteoarthritic Hand and Thumb. Finger arthrodesis angles.

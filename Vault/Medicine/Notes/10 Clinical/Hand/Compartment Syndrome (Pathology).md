@@ -276,6 +276,11 @@ tags:
 - Fasciotomy <6 h → near-complete recovery; 6–12 h → 68%; >12 h → 8%.[^grabb102]
 - Volkmann 1881; Tsuge mild / moderate / severe.[^grabb102]
 - Urine dipstick blood without RBCs = myoglobin.[^janis91]
+- Fasciotomy with forearm fractures **1.2%** (NTDB); with arterial injury 6.7–16%; up to 25% in military trauma[^greens51]
+- Ischemic pain peaks at ~**2–6 h** then subsides: decreasing pain can be a late, ominous sign[^greens51]
+- Casts restrict expansion; split and spread the cast and padding first[^greens51]
+- Adults: fasciotomy is generally not recommended after **24 h** (dead muscle, infection); children have done well with fasciotomy up to **72 h**[^greens51]
+- Neonatal compartment syndrome presents at birth (sentinel skin lesion on the forearm); needs immediate fasciotomy[^greens51] [verify]
 
 ## Related
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[Metacarpal Fracture (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]]
@@ -294,3 +299,4 @@ tags:
 [^mcqueen]: McQueen MM, Court-Brown CM. Compartment monitoring in tibial fractures: the pressure threshold for decompression. *J Bone Joint Surg Br.* 1996;78(1):99–104. PMID 8898137. Prospective series establishing a **differential (diastolic − compartment) pressure < 30 mmHg** as the decompression threshold, with no missed cases — the basis for delta-pressure decision-making.
 [^grabb102]: Rogers MJ, Friedrich JB. Compartment Syndrome of the Upper Extremity. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 102 — key points, rationale and basic science (Figure 102.1), diagnosis (Table 102.1), pressure thresholds, contraindications and timing, surgical technique (Figures 102.4–102.7), practical tips (negative-pressure dressing, Roman sandal, first-web fixator), complications (Table 102.2, Tsuge classification), clinical results; review questions 1–3. Cited studies named as printed in the chapter's reference list.
 [^janis91]: Shore A, O'Brien AL. Compartment Syndrome. In: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 91 — definition, incidence, causes (Box 91.1), pathophysiology, history and examination, laboratory and imaging studies, pressure measurement, treatment principles, Table 91.1 (compartments of the upper extremity), postoperative care, complications, outcomes, Volkmann's contracture. Cited studies named as printed in the chapter's reference list.
+[^greens51]: *Green's Operative Hand Surgery*, 8th ed. Ch. 51, Compartment Syndrome and Volkmann's Ischemic Contracture. Fasciotomy incidence, pressure thresholds, pain time course, casts, late fasciotomy in adults vs children, neonatal compartment syndrome.

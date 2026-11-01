@@ -96,6 +96,11 @@ tags:
 - Dissecting distal to proximal → bundle injury
 - Closing under tension → flap necrosis[^janis97]
 - Forcing full PIP extension → arterial spasm or ischemia[^janis97]
+- The same cord shortening produces more angulation at the PIP: 13° (central MCP cord), 17° (lateral MCP), 25° (central PIP), **45° (lateral PIP)**[^greens4]
+- **PIP >60°**: single-stage correction is riskier and less effective (extensor mechanism attenuation); collateral ligament contracture is common beyond 45°[^greens4]
+- Needle aponeurotomy: high initial response but **≥50% recurrence**; collagenase in the small finger: needle depth ≤3 mm, not >4 mm distal to the palmar crease[^greens4]
+- Extensor compromise after PIP release: splint the PIP in extension 2–6 weeks, then nights for 3 months[^greens4]
+- Avoid grafting over the metacarpal-head prominences (durability, sensitivity)[^greens4]
 
 ## Postop
 - Change dressing at **2–4 days**; sutures out **2–3 weeks**; daily dressings for open wounds[^janis97]
@@ -124,3 +129,4 @@ tags:
 - Michigan Manual 2e, Ch 43: Rheumatoid Arthritis, Osteoarthritis, and Dupuytren's Contracture
 
 [^janis97]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 97, Dupuytren's Disease. Cords by joint, exam, indications, collagenase and needle outcomes, limited, open palm, radical, dermofasciectomy, PIP release sequence, finger ischemia, postoperative care, complications.
+[^greens4]: *Green's Operative Hand Surgery*, 8th ed. Ch. 4, Dupuytren Disease. Cord geometry and angular change, prognosis by contracture severity, collagenase injection limits, needle recurrence, dermofasciectomy, postoperative PIP splinting.

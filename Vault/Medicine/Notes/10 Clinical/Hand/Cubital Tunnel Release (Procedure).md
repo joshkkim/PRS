@@ -85,6 +85,9 @@ tags:
 - MABC neuroma from careless dissection[^optech628]
 - Transposition without excising the septum → new compression point[^optech628]
 - Incomplete proximal or distal release → persistent symptoms
+- MABC (Green's): posterior branch crosses behind the ulnar nerve at or proximal to the epicondyle in **90%**; anterior branch crosses **3.5 cm distal** to it[^greens28]
+- In situ: 6–10 cm incision midway between the epicondyle and olecranon; no neurolysis; excise the intermuscular septum and brachial fascia; check for subluxation through full ROM[^greens28]
+- Green's authors prefer **transmuscular** transposition: a failed in situ release makes later transposition harder (scar), and revision results are worse than primary[^greens28]
 
 ## Postop
 - In situ: early motion within days; avoid heavy lifting and sports for 2 weeks[^optech628]
@@ -113,3 +116,4 @@ tags:
 
 [^optech628]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P6-28, Cubital Tunnel Syndrome. Anatomy and compression sites, exam, ultrasound criteria, nonoperative care, in situ release, subcutaneous and submuscular transposition technique, postoperative care, recurrence.
 [^ctsdx]: See [[Cubital Tunnel Syndrome (Pathology)]]: simple decompression and transposition give equivalent outcomes.
+[^greens28]: *Green's Operative Hand Surgery*, 8th ed. Ch. 28, Compression Neuropathies. In situ decompression technique, MABC branches, transmuscular transposition preference, revision outcomes, decompression vs transposition evidence.

@@ -103,6 +103,10 @@ tags:
 - Repairing through an intact FDS for an isolated old FDP injury → stiff, uninjured PIP[^janis80]
 - Bulky zone II repair that catches on A2 or A4 → trim, vent, or excise one FDS slip
 - Excess wrist flexion in the splint → acute carpal tunnel syndrome[^janis80]
+- Gaps **<3 mm** gain strength by 6 weeks; gaps **>3 mm** do not gain tensile strength[^greens6]
+- Passive excursion of **≥1.6 mm** prevents clinically relevant adhesions (canine data)[^greens6]
+- Rupture within ~3 weeks of repair → re-repair; later ruptures usually need reconstruction[^greens6]
+- Leddy type I FDP avulsion (retracted to the palm, vincula torn): Green's says repair within **3 weeks**; other sources say 7–10 days [verify: source conflict][^greens6]
 
 ## Postop
 - Dorsal blocking splint: wrist **0–30° flexion**, MCPs **45–70°**, IPs near full extension[^janis80]
@@ -133,3 +137,4 @@ tags:
 - Michigan Manual 2e, Ch 40: Tendon Injuries and Tendonitis
 
 [^janis80]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 80, Flexor Tendon Injuries. Zones, pulleys, timing, Leddy–Packer, repair technique (core, epitendinous), zone-specific management, retrieval, splint position, rehabilitation, complications, reconstruction.
+[^greens6]: *Green's Operative Hand Surgery*, 8th ed. Ch. 6, Flexor Tendon Injury. Repair-site gap and strength, passive excursion and adhesions, multistrand repairs for active motion, rupture management, Leddy type I timing.

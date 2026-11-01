@@ -205,6 +205,10 @@ tags:
 
 - Basilar joint subluxation: anterior oblique (beak) ligament: metacarpal subluxates radially (Grabb Ch. 106, Q1).[^grabb]
 - Nerves at risk: superficial radial, palmar cutaneous.[^grabb]
+- Thumb CMC arthritis is found in ~75% of postmortem studies in older patients; ~25% prevalence in women [verify: population][^greens11]
+- Pinch loads the CMC at more than **12×** the applied force[^greens11]
+- Steroid vs saline injection: **no difference** in pain at 24 weeks (RCT)[^greens11]
+- MRI or CT is seldom needed for decisions[^greens11]
 
 ## Attending Preferences
 ### Open Questions
@@ -226,3 +230,4 @@ tags:
 [^grabb]: Grunzweig KA, Mendenhall SD. Osteoarthritis of the Hand and Wrist. In: Grabb & Smith, *Plastic Surgery,* 9th ed., Part 8, Ch. 106 — overview, thumb CMC (basilar) joint arthritis: anatomy and examination, imaging, Eaton-Littler staging (Table 106.3, Figure 106.4), treatment (Table 106.4); review question 1. Cited studies named as printed in the chapter's reference list. (Local text: `Texts/`.)
 [^eaton]: Eaton RG, Littler JW. Ligament reconstruction for the painful thumb carpometacarpal joint. *J Bone Joint Surg Am.* 1973;55(8):1655–1666. Basis of the Eaton–Littler staging and ligament-reconstruction concept. (Via PubMed.)
 [^janis99]: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 99 — Osteoarthritis: incidence, clinical history, imaging, nonoperative treatment, first CMC joint (ligaments, examination, Table 99.1 radiographic staging, Box 99.1 surgical options, trapezial resection, ligament reconstruction, osteotomy, LRTI and Weilby suspension, fusion, arthroplasty), key points.
+[^greens11]: *Green's Operative Hand Surgery*, 8th ed. Ch. 11, Treatment of the Osteoarthritic Hand and Thumb. Thumb CMC prevalence, joint loading in pinch, volar-half degeneration, steroid vs saline injection, imaging.

@@ -73,6 +73,9 @@ tags:
 - Dominance, occupation, patient preference
 - XR findings; tetanus and antibiotics given
 - Your plan and backup
+- Green's: skin-grafted tips were tender in 70% and hypersensitive more often than tips healed secondarily; prefer secondary intention when possible[^greens49]
+- **Hook nail** comes from pulling the nail bed over a shortened distal phalanx: trim the bed to the bony support or ablate the matrix[^greens49]
+- Revision amputation: **traction neurectomy** of both digital nerves; ray amputation costs ~28% of grip, but ~90% are happy with appearance[^greens49]
 
 ## Procedure
 #### Bedside Revision or Closure
@@ -128,3 +131,4 @@ tags:
 
 [^janis78]: Austin RE, Lemmon JA, Husain TM, Janis JE. Fingertip Injuries. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 78. History, exam, imaging, reconstructive ladder, secondary intention <1.5 cm², FTSG, homodigital and heterodigital flaps.
 [^michigan41]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 41, Amputation, Replantation, and Fingertip and Nailbed Injuries. Ischemia tolerance, replantation indications and contraindications, part care.
+[^greens49]: *Green's Operative Hand Surgery*, 8th ed. Ch. 49, Digital Amputations. Conservative vs grafted tip outcomes, hook nail, traction neurectomy, ray amputation grip loss and satisfaction.

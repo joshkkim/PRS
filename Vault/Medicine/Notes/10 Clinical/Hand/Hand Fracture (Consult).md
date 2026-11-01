@@ -78,6 +78,8 @@ tags:
 - Rotation exam result (with photo of the fist)
 - Open or closed; wound over the MCP
 - Reduction done and post-reduction alignment
+- 82% of hand and carpal fractures involve the metacarpals or phalanges; the distal phalanx is the most common (long finger)[^greens7]
+- Immobilize ≤3 weeks and leave the PIP free when possible: longer immobilization costs function[^greens7]
 
 ## Procedure
 #### Reduction and Splint
@@ -118,3 +120,4 @@ tags:
 - Michigan Manual 2e, Ch 39: Fractures and Dislocations of the Hand and Wrist
 
 [^janis76]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 76, Metacarpal and Phalangeal Fractures. Epidemiology, rotation exam, MC neck and shaft thresholds, Jahss maneuver, safe position, open fracture antibiotics, operative indications.
+[^greens7]: *Green's Operative Hand Surgery*, 8th ed. Ch. 7, Fractures of the Metacarpals and Phalanges. Fracture distribution, immobilization duration and loss of function.

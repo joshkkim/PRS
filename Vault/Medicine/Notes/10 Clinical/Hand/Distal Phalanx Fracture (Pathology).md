@@ -240,6 +240,9 @@ tags:
 
 - Subluxation: none below 43% of the joint surface; present above 52%.[^optech5]
 - Hook nail = lost distal bony support.[^grabb86]
+- Distal phalanx = most common hand fracture; the long finger is most often involved[^greens7]
+- Comminuted tuft fractures rarely need fixation; treat the nail bed[^greens7]
+- Seymour: keep the nail plate if usable, it helps hold the reduction; irreducible cases have the germinal matrix interposed[^greens7]
 
 ## Related
 - Pathology: [[Mallet Finger (Pathology)]]
@@ -264,3 +267,4 @@ tags:
 [^optech5]: Fowler JR, Hughes TB. Distal Phalanx Fractures. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 5 — definition, Wehbe and Schneider classification, anatomy, pathogenesis, natural history, nonoperative management, indications, closed reduction and pinning, extension-block pinning, ORIF, open treatment of Seymour fractures, pearls, postoperative care, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^janis76]: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 76 — Metacarpal and Phalangeal Fractures: distal phalanx fractures (tuft, shaft, intra-articular, Seymour), Figure 76.12.
 [^janis79]: Lemmon JA, Harrison B, Evans TA, Jain SA. Nail Bed Injuries. In: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 79 — demographics, nail growth, classification, subungual hematoma and trephination, nail-bed repair, postoperative care, complications, key points.
+[^greens7]: *Green's Operative Hand Surgery*, 8th ed. Ch. 7, Fractures of the Metacarpals and Phalanges. Distal phalanx fractures: frequency, tuft fractures, Seymour fracture and nail plate.

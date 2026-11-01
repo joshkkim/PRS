@@ -219,6 +219,10 @@ tags:
 
 - Hematoma block = 1% lidocaine without epinephrine into the fracture dorsally; **Bier block** = IV 0.5% lidocaine under tourniquet.[^grabb88]
 - Elderly (>65): no long-term functional difference operative vs nonoperative (AAOS favors nonoperative); physiologic age matters.[^grabb88]
+- Distal screws: no bicortical purchase; **subtract ≥2 mm** from the measured length[^greens15]
+- Systematic review (56 studies, 6278 patients): extensor rupture **1.5%** after volar plating; EPL **0.7%**; FPL **0.6%**; tenosynovitis more common than rupture[^greens15]
+- Volar rim fragments: measure on CT; small volar-ulnar corner fragments need specific capture or the carpus subluxes[^greens15]
+- Percutaneous wires out at ~6 weeks[^greens15]
 
 ## Postop
 ##### Volar plating
@@ -279,3 +283,4 @@ tags:
 [^2]: Bridge plating technique video. https://www.youtube.com/watch?v=L6NNlUkY3JY
 [^3]: TriMed — Bridge plate (Hanel) technique and postoperative protocol. https://trimedortho.com/bridge-plate-hanel/
 [^grabb88]: Bougioukli S, Chung KC. Distal Radius and Forearm Fractures. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 88. Epidemiology and osteoporosis, anatomy (Lister's tubercle, watershed line, three columns), exam and imaging (Table 88.1), classifications, associated conditions (acute CTS, EPL, DRUJ, carpal injuries), closed reduction and nonoperative care, operative indications and instability criteria, CRPP, external fixation, bridge plating, volar plating technique and aftercare, dorsal and fragment-specific fixation, outcomes. Cited studies named as printed in the chapter's reference list.
+[^greens15]: *Green's Operative Hand Surgery*, 8th ed. Ch. 15, Distal Radius Fractures. Distal screw length, tendon rupture rates after plating (systematic review of 56 studies), volar rim fragment size, wire removal timing.

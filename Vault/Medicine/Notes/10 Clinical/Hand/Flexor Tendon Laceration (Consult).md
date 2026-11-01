@@ -67,6 +67,7 @@ tags:
 - Time since injury; contamination
 - XR result
 - OR booking: WALANT vs GA, date
+- Green's: two-strand repairs may be too weak for early active motion; plan a multistrand core if the patient will start active protocols[^greens6]
 
 ## Procedure
 #### Bedside Care
@@ -111,3 +112,4 @@ tags:
 - Michigan Manual 2e, Ch 40: Tendon Injuries and Tendonitis
 
 [^janis80]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 80, Flexor Tendon Injuries. History, exam (FDS and FDP tests, variants), zones, timing of repair, contraindications to primary repair, core and epitendinous suture, partial lacerations, quadriga.
+[^greens6]: *Green's Operative Hand Surgery*, 8th ed. Ch. 6, Flexor Tendon Injury. Repair-site gap and strength, multistrand repair for early active motion, Leddy type I timing.

@@ -90,6 +90,12 @@ tags:
 - Juncturae masking an EDC cut → check each finger alone[^janis81]
 - Over-tight repair → loss of flexion (more common than extension loss)[^janis81]
 - Untreated central slip → boutonnière; untreated terminal tendon → swan-neck
+- Extensor mechanism thins from **1.75 mm (zone 6) to 0.65 mm (zone 1)** (Doyle): distal zones will not hold a core suture[^greens5]
+- MP joints have ~35° of hyperextension reserve, so 5–6 mm of relative lengthening in zones 5–7 may not cause a clinical lag[^greens5]
+- 30° of MP flexion gives ~5 mm of EDC glide in zones 5–7 (Evans and Burkhalter): the basis for early motion[^greens5]
+- Relative motion (zones 4–7): repaired finger 20° more extended than neighbors for 6 weeks, wrist at 20°; faster recovery at 4 weeks, equal at 8[^greens5]
+- Dynamic vs static splinting: dynamic is better early, equal by 3–6 months across RCTs[^greens5]
+- **Adhesions** are the most common complication; tenolysis after fracture improved TAM by only 31%; zones 5–7 regain ~80% of motion[^greens5]
 
 ## Postop
 - Splinting by zone (table above); dynamic or relative-motion splints for zones IV–VII reduce adhesions[^janis81]
@@ -118,3 +124,4 @@ tags:
 - Michigan Manual 2e, Ch 40: Tendon Injuries and Tendonitis
 
 [^janis81]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 81, Extensor Tendon Injuries. Anatomy, zones I–IX, zone-specific repair and splinting, sagittal band classification and splinting, fight bite, complications and outcomes.
+[^greens5]: *Green's Operative Hand Surgery*, 8th ed. Ch. 5, Extensor Tendon Injury. Extensor mechanism thickness by zone, MP hyperextension reserve, EDC glide with MP flexion, relative motion protocol, dynamic vs static splinting trials, adhesions and tenolysis, outcomes by zone.

@@ -163,6 +163,8 @@ tags:
 - Open release success ≈ 100%; recurrence ~3%; reoperation 1–2.4%.[^grabb91][^optech43]
 - RA: preserve A1: release worsens ulnar drift.[^grabb91]
 - First described by Notta, 1850.[^grabb91]
+- **Pediatric trigger digits (not the thumb)** usually have an anatomic cause: aberrant lumbrical or FDS decussation proximal to A1; associated with JRA, mucopolysaccharidosis, Ehlers-Danlos[^greens56]
+- Congenital trigger thumb: fixed IP flexion with a palpable **Notta nodule**; a separate entity from adult triggering[^greens56]
 
 ## Attending Preferences
 ### Open Questions
@@ -184,3 +186,4 @@ tags:
 [^grabb91]: Tan RES, Chong AKS. Tendinopathies of the Upper Extremity. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 91 — trigger digits: epidemiology, pathology, diagnosis, Table 91.1 (Quinnell and Green grading), splinting, injection technique and complications, open release technique and landmarks (Fiorini), thumb radial digital nerve, outcomes, rheumatoid caution; review questions 1 and 3.
 [^optech43]: Perretta D, Machol JA IV, Chen N. Trigger Finger Release. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 43 — anatomy, pathogenesis, natural history, differential, injection, percutaneous and open release, rheumatoid management, pearls, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^optechra]: Ambani SW, Chung KC. Rheumatoid Arthritis of the Hand and Wrist. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 24 — pearls and pitfalls: trigger finger in rheumatoid arthritis (synovitis or nodules, flexor synovectomy through sheath windows, do not completely release A1).
+[^greens56]: *Green's Operative Hand Surgery*, 8th ed. Ch. 56, Tendinopathy. Trigger digit: open and percutaneous release outcomes, persistent and recurrent triggering, thumb radial digital nerve depth, pediatric trigger digits; de Quervain: histology, separate compartments, release technique, tendon subluxation, postoperative protocol, outcomes; intersection syndrome.

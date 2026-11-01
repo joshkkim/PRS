@@ -181,6 +181,9 @@ tags:
 - Stiffness, not nonunion, is the enemy.
 
 - Bennett deforming force = APL (Grabb Ch. 86, Q1); **adduction is NOT part of the reduction** (Q2).[^grabb86]
+- Acceptable neck angulation (Green's, author opinion): index and middle **15–20°**, ring **30–40°**, small **up to 70°**; reduce small >30°, ring >20°, any in the index or middle (a second author in the chapter) [verify: thresholds vary][^greens7]
+- **Never immobilize in the Jahss position** (MCP and PIP both at 90°): reduce with it, splint in safe position[^greens7]
+- Immobilization rarely >3 weeks; >60% of metacarpal fractures immobilized longer lost significant hand function (Wright)[^greens7]
 
 ## Attending Preferences
 ### Open Questions
@@ -204,6 +207,7 @@ tags:
 [^grabb86]: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 86 — Management of Hand Fractures and Fracture Dislocations: clinical evaluation (rotation, Figure 86.1), radiographic description (Table 86.1), principles of management and fixation (Table 86.2), metacarpal head, neck, shaft, thumb base, and CMC fracture-dislocations, Table 86.3 (acceptable angulation), outcomes of nonoperative care; review questions 1–2. Cited studies named as printed in the chapter's reference list.
 [^optech7]: Fowler JR, Hughes TB. Metacarpal Shaft Fractures. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 7 — definition, anatomy (tendon insertions, CMC articulations, intermetacarpal ligament), pathogenesis, natural history, examination, imaging, nonoperative care, indications, techniques, pearls, postoperative care, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^optech8]: Fowler JR, Kaufmann RA. Open Reduction for Carpometacarpal Joint Dislocation. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 8 — CMC flexion-extension arcs (index 11°, long 7°, ring 20°, small 44°).
+[^greens7]: *Green's Operative Hand Surgery*, 8th ed. Ch. 7, Fractures of the Metacarpals and Phalanges. Fracture distribution, acceptable neck angulation by digit, Jahss position, immobilization duration, K-wire complication rates.
 
 #### Further Reading
 - Jahss SA. Fractures of the metacarpals: a new method of reduction and immobilization. *J Bone Joint Surg.* 1938;20(1):178–186. — the flexed-MCP ("Jahss") reduction. [DOI](https://doi.org/10.2106/00004623-193820010-00021)

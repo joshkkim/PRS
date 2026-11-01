@@ -193,6 +193,10 @@ tags:
 | Infection | Erythema, drainage, sheath tenderness | Antibiotics ± washout[^grabb91] |
 | Scar tenderness | Tender palmar scar | Massage; corticosteroid injection for a symptomatic scar (service teaching) |
 | **Worsened ulnar drift** (RA) | Fingers drift ulnarly | Prevent: tenosynovectomy instead of release |
+- Outcomes (Green's): open release, no recurrence in 254 digits at 14 years, full ROM 98%; persistent triggering **0.6%**, recurrence **0.3%** (1598 releases); revision 0.4% at 1 year[^greens56]
+- Needle release: 32/35 (91%) complete relief[^greens56]
+- Thumb radial digital nerve lies as little as **1.29 mm** below the dermis and crosses obliquely at the MCP: the nerve most at risk[^greens56]
+- Procedure-room release under local is the most cost-effective setting; expect soreness for 4–6 weeks, avoid heavy grip for 2 weeks, start scar massage once healed[^greens56]
 
 ## Attending Preferences
 > [!note] Sourcing
@@ -213,6 +217,7 @@ tags:
 [^optech43]: Perretta D, Machol JA IV, Chen N. Trigger Finger Release. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 43 — anatomy, percutaneous and open release, incisions, positioning, A0 band, FDS slip excision, pearls and pitfalls, postoperative care, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^optechanes]: Lien JR, Chung KC. Anesthesia and Emergency Procedures. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 1 — WALANT trigger finger release example (buffered 1% lidocaine with 1:100,000 epinephrine, 10 mL, 27-gauge technique, wait ≥25 minutes).
 [^optechra]: Ambani SW, Chung KC. Rheumatoid Arthritis of the Hand and Wrist. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 24 — trigger finger in rheumatoid arthritis: flexor synovectomy through sheath windows; do not completely release A1.
+[^greens56]: *Green's Operative Hand Surgery*, 8th ed. Ch. 56, Tendinopathy. Open and percutaneous A1 release outcomes, persistent and recurrent triggering, revision rates, thumb radial digital nerve depth, cost of procedure-room local, postoperative course.
 
 #### Further Reading
 - Orthobullets — Trigger Finger. https://www.orthobullets.com/hand/6027/trigger-finger

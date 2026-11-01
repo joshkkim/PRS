@@ -61,6 +61,7 @@ tags:
 - Joint violation or fight bite
 - XR findings
 - Plan: bedside repair vs OR, splint position
+- Green's: relative motion orthosis (repaired finger 20° more extended than neighbors, 6 weeks) or dynamic splinting for zones 4–7; both beat static early, equal by 3–6 months[^greens5]
 
 ## Procedure
 #### Bedside Repair
@@ -107,3 +108,4 @@ tags:
 
 [^janis95]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 95, Hand Infections. Fight bite exam and treatment.
 [^janis81]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 81, Extensor Tendon Injuries. Anatomy, Elson test, zones I–IX, zone-specific management and splinting, fight bite, sagittal band injuries.
+[^greens5]: *Green's Operative Hand Surgery*, 8th ed. Ch. 5, Extensor Tendon Injury. Relative motion protocol and dynamic vs static splinting trials.

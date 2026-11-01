@@ -206,6 +206,10 @@ tags:
 - In situ decompression = transposition in outcome; subluxation is the reason to transpose.[^optech28]
 - Steroid injection: no benefit.[^optech28]
 - Severe cases present with a claw hand (Grabb Ch. 82, Q1 explanation).[^grabb82]
+- Second most common compressive neuropathy; pressure rises further with wrist extension and shoulder abduction[^greens28]
+- Prognosis by NCS: slow CV with **normal CMAP** (demyelination) → fast recovery; conduction block → motor recovery 2–3 months after surgery; **low CMAP** (axonal) → slow, possibly incomplete; low FDI CMAP predicts grip and key pinch weakness[^greens28]
+- Nonop 2–4 months (≥3 months if CMAP normal and no block): towel roll at night (better tolerated than rigid splints), soft elbow pad up to 24 h a day, nerve gliding[^greens28]
+- Decompression = submuscular transposition (meta-analysis of 10 studies; 4-year RCT in severe disease); advanced disease: 52% resolved, 24% revised, trend toward more revision after in situ or subcutaneous[^greens28]
 
 ## Attending Preferences
 ### Open Questions
@@ -229,3 +233,4 @@ tags:
 [^grabb82]: Lauren Jacobson Bechtold, Kelly Currie. Management of Compression Neuropathies of the Upper Extremity. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 82 — cubital tunnel syndrome (anatomy, diagnosis, Figure 82.8, electrodiagnostic criteria, nonoperative and operative treatment, Figure 82.9), Sunderland-Mackinnon classification (Table 82.2); review question 1. Cited studies named as printed in the chapter's reference list.
 [^optech28]: Manske MC, Ko JH. Cubital Tunnel Syndrome. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 28 — definition, anatomy, pathogenesis, history and physical findings, imaging and electrodiagnostic criteria, differential diagnosis, nonoperative management, indications, in situ decompression, subcutaneous and submuscular transposition, pearls and pitfalls, postoperative care, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^janis92]: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 92 — Upper Extremity Compression Syndromes: ulnar nerve anatomy, cubital tunnel syndrome (causes, diagnosis, treatment, five sites of decompression, five surgical options), recurrent cubital tunnel syndrome.
+[^greens28]: *Green's Operative Hand Surgery*, 8th ed. Ch. 28, Compression Neuropathies. Cubital tunnel pressure with flexion, wrist extension and shoulder abduction; electrodiagnostic prognosis; MABC branches; nonoperative regimen; decompression vs transposition evidence; revision outcomes.

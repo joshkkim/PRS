@@ -73,6 +73,11 @@ tags:
 - Pre- and post-reduction measurements (height, inclination, tilt, step-off)
 - DRUJ and carpal exam
 - Your plan: nonop vs OR, with the instability factors that support it
+- Green's: age is the strongest predictor of instability: patients **>58** failed closed treatment in 50% vs 17%[^greens15]
+- Hematoma block with 1% lidocaine; wait **5–10 minutes** for diffusion before reduction[^greens15]
+- Sugar tong for 1–2 weeks, then short-arm cast 3–4 weeks; weekly films for **7–14 days** to catch collapse (operate if it collapses)[^greens15]
+- CT changes the decision or approach in nearly **50%** of intra-articular fractures; intercarpal ligament injury in 30–78% on arthroscopy[^greens15]
+- Nondisplaced fractures in a cast: thumb extensor rupture in up to **5%** [verify: Green's text reads EPB; classically EPL][^greens15]
 
 ## Procedure
 #### Hematoma Block and Closed Reduction
@@ -121,3 +126,4 @@ tags:
 
 [^janis75]: Czerwinski WL, Wong S. Distal Radius Fractures. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 75. History and exam, associated injuries (CTS 8%, compartment syndrome 1%), radiographic parameters, hematoma block and reduction technique, Lafontaine criteria, operative indications.
 [^grabb88]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 88, Distal Radius and Forearm Fractures. Postreduction shortening >3 mm, dorsal tilt >10°, step-off >2 mm.
+[^greens15]: *Green's Operative Hand Surgery*, 8th ed. Ch. 15, Distal Radius Fractures. Age and instability, hematoma block, immobilization sequence, early collapse surveillance, CT, associated intercarpal ligament injuries, tendon rupture after casting.

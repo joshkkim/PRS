@@ -97,6 +97,8 @@ tags:
 - Missing STT arthritis → persistent pain[^grabb106]
 - Ignoring MCP hyperextension → collapse of the reconstruction[^optech625]
 - Superficial radial nerve injury → painful neuroma[^grabb106]
+- Green's: implant arthroplasty has varied, unpredictable results; interposition materials have not beaten trapeziectomy alone (Nilsson)[^greens11]
+- Watch for proximal migration of the metacarpal after trapeziectomy: the rationale for FCR or APL (Thompson) suspension[^greens11]
 
 ## Postop
 - Thumb spica splint, then cast or orthosis for about 4–6 weeks [verify]
@@ -126,3 +128,4 @@ tags:
 [^grabb106]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 106, Osteoarthritis of the Hand and Wrist. Ligament anatomy, exam maneuvers, imaging views, Eaton–Littler table, treatment options by stage, LRTI outcomes and adverse events, complications.
 [^janis99]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 99, Osteoarthritis. Eaton staging, surgical options, Weilby technique, fusion nonunion, arthroplasty cautions.
 [^optech625]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P6-25. Fusion position; MCP hyperextension >30–45° needs volar plate advancement or fusion.
+[^greens11]: *Green's Operative Hand Surgery*, 8th ed. Ch. 11, Treatment of the Osteoarthritic Hand and Thumb. Trapeziectomy with or without suspension, FCR and APL slings, interposition materials, implant arthroplasty results, proximal metacarpal migration.

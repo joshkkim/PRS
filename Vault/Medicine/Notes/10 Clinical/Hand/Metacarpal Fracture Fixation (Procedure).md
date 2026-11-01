@@ -258,6 +258,8 @@ tags:
 
 - Headless screw: 100% union at 6 weeks, full fist by 3 months (Ruchelsman).[^optech7]
 - Table 86.3 angulation and **2 mm → 7° lag**.[^grabb86][^optech7]
+- K-wire complication rates **15–18%** in large series (pin-tract infection, loosening)[^greens7]
+- Jahss is a reduction maneuver, not a splint position: holding MCP and PIP at 90° risks skin necrosis and PIP contracture[^greens7]
 
 ## Postop
 - Non-removable splint for 10–14 days; MCP flexed **60–70°**, PIP and DIP ideally free.[^optech7]
@@ -317,3 +319,4 @@ tags:
 [^grabb86]: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 86 — Management of Hand Fractures and Fracture Dislocations: principles of management, Table 86.2 (fixation techniques), metacarpal head, neck, shaft, thumb base, CMC fracture-dislocations, Table 86.3 (acceptable angulation). Cited studies named as printed in the chapter's reference list.
 [^optech7]: Fowler JR, Hughes TB. Metacarpal Shaft Fractures. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 7 — anatomy, indications, positioning, approach, closed pinning (Jahss), retrograde headless screw, bouquet pinning, lag screws, mini-fragment plates, pearls, postoperative care, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^optech8]: Fowler JR, Kaufmann RA. Open Reduction for Carpometacarpal Joint Dislocation. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 8 — CMC flexion-extension arcs.
+[^greens7]: *Green's Operative Hand Surgery*, 8th ed. Ch. 7, Fractures of the Metacarpals and Phalanges. Jahss position, K-wire complication rates, immobilization duration.
