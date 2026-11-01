@@ -1,0 +1,16 @@
+{
+  "promptDelete": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Notes/(0) Sort",
+  "attachmentFolderPath": "Notes/(2) Repository/Notes",
+  "showLineNumber": false,
+  "alwaysUpdateLinks": true,
+  "propertiesInDocument": "visible",
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  }
+}

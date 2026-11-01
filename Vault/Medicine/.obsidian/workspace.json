@@ -1,0 +1,273 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "4509724f8bf84da7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e7a7b303c61786dc",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7ca90273b34e0927",
+    "type": "split",
+    "children": [
+      {
+        "id": "b70b4f0767bdc088",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a88ec635018766b3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "bf1bbda09ba5bfdf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a88cc0009c2d2357",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "e75d2905ebd4f078",
+            "type": "leaf",
+            "state": {
+              "type": "recent-files",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "recent-files"
+            }
+          },
+          {
+            "id": "d80678bec717f5ec",
+            "type": "leaf",
+            "state": {
+              "type": "mk-path-view",
+              "state": {},
+              "icon": "layout-grid",
+              "title": "Navigator"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 418.5
+  },
+  "right": {
+    "id": "229f448dc5c02f4a",
+    "type": "split",
+    "children": [
+      {
+        "id": "ed3c32125faa88b7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d2d2e4254b20fb41",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Notes/(1) Research/!Database.base",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for !Database"
+            }
+          },
+          {
+            "id": "e3cad2da31dad413",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Notes/(1) Research/!Database.base",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from !Database"
+            }
+          },
+          {
+            "id": "9ab4975e8a15099a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9bd0e7bbe4dc39a7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": true,
+                "searchQuery": "buccal"
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "9a6aaeef771e7704",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          },
+          {
+            "id": "fbdec87d67d25751",
+            "type": "leaf",
+            "state": {
+              "type": "smart-connections-view",
+              "state": {},
+              "icon": "smart-connections",
+              "title": "Connections"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 238.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-advanced-slides:Show Slide Preview": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-git:Open Git source control": false,
+      "homepage:Open homepage": false,
+      "obsidian-importer:Open Importer": false,
+      "obsidian-kanban:Create new board": false,
+      "omnisearch:Omnisearch": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Smart Connections: Open random connection": false,
+      "smart-connections:Smart Lookup: Open lookup view": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "e7a7b303c61786dc",
+  "lastOpenFiles": [
+    "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(088) Distal Radius and Forearm Fractures/Distal Radius Fracture.md",
+    "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(010) Principles of Tissue Expansion/Tissue Expander.md",
+    "Notes/(3) Textbooks/Grabb and Smith/Part 8. Hand/(082) Management of Compression Neuropathies of the Upper Extremity/Carpal Tunnel Release.md",
+    "Notes/(3) Textbooks/Grabb and Smith/Part 1. Principles, Techniques, and Basic Science/(013) Patient Safety in Plastic Surgery/Central Venous Catheter.md",
+    "Notes/(0) Sort/Cleft Lip Repair.md",
+    "Notes/(0) Sort/1-s2.0-S0894113026000682-main.pdf",
+    "Notes/_claude_backup/2026-10-03/Clinical Administrative Workflow.md",
+    "Notes/_claude_backup/2026-10-03/Pressure Injury.md",
+    "Notes/_claude_backup/2026-10-03/Finger Laceration.md",
+    "Notes/_claude_backup/2026-10-03/Mallet Finger.md",
+    "Notes/_claude_backup/2026-10-03/Dupuytren's Disease.md",
+    "Notes/_claude_backup/2026-10-03/Carpometacarpal Osteoarthritis.md",
+    "Notes/_claude_backup/2026-10-03/Cubital Tunnel Syndrome.md",
+    "Notes/_claude_backup/2026-10-03/Distal Phalanx Fracture.md",
+    "Notes/_claude_backup/2026-10-03/Septic Arthritis.md",
+    "Notes/_claude_backup/2026-10-03/Compartment Syndrome.md",
+    "Notes/_claude_backup/2026-10-03/Triangular Fibrocartilage Complex Injury.md",
+    "Notes/_claude_backup/2026-10-03/Intraoperative Consult.md",
+    "Notes/_claude_backup/2026-10-03",
+    "Notes/(3) Textbooks/Grabb and Smith/Part 9. Trunk and Lower Extremity/(113) Pressure Injury Management and Reconstruction/Sacral Decubitus Ulcer Debridement.md",
+    "Notes/_claude_backup/2026-10-01/Scar.md",
+    "Notes/_claude_backup/2026-10-01/Rheumatoid Arthritis.md",
+    "Notes/_claude_backup/2026-10-01/Preoperative Optimization.md",
+    "Notes/_claude_backup/2026-10-01/Orbital Wall Fractures.md",
+    "Notes/_claude_backup/2026-10-01/Mandibular Fracture.md",
+    "Notes/_claude_backup/2026-10-01/Keloids.md",
+    "Notes/_claude_backup/2026-10-01/Facial Injuries.md",
+    "Notes/_claude_backup/2026-10-01/Extremity Ischemia.md",
+    "Notes/_claude_backup/2026-10-01",
+    "Notes/_claude_backup/2026-09-28",
+    "Notes/_claude_backup/_to_delete",
+    "Notes/_claude_backup/2026-09-26",
+    "Notes/_claude_backup/2026-09-12",
+    "Notes/_claude_backup/2026-09-19/Finger Amputation and Debridement.md.bak",
+    "Notes/_claude_backup/2026-09-19",
+    "Notes/_claude_backup",
+    "Untitled.canvas",
+    "Notes/(2) Repository/Notes/Attachments/Untitled.png",
+    "Notes/(2) Repository/Notes/Attachments/640px-ECU_synergy_test_physical_exam.jpg",
+    "Notes/(2) Repository/Notes/Attachments/oral-03-00009-g001.png",
+    "Notes/(2) Repository/Notes/Attachments/finger_pulleys_2.jpg",
+    "Notes/(2) Repository/Notes/Attachments/a-The-line-P-demonstrates-the-surface-marking-of-the-thoracoacromial-trunk-C_W640.jpg",
+    "Notes/(2) Repository/Notes/Attachments/facial-buttresses-1024x577.jpg",
+    "Notes/(2) Repository/Notes/Attachments/Untitled 2.png",
+    "Notes/(2) Repository/Notes/Attachments/Screenshot 2025-04-05 at 1.52.27 PM.png",
+    "Notes/(2) Repository/Notes/Attachments/Screenshot 2025-07-16 at 10.57.30 AM.png",
+    "Notes/(2) Repository/Notes/Attachments/Screenshot 2025-07-16 at 10.56.10 AM.png"
+  ]
+}

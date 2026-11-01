@@ -1,0 +1,21 @@
+views:
+  - type: table
+    name: Products
+    filters:
+      and:
+        - file.inFolder("Notes")
+        - file.tags.contains("#Research/projects/Products")
+    groupBy:
+      property: Type
+      direction: ASC
+    order:
+      - file.name
+      - Project
+      - Status
+      - Type
+      - Group
+    sort:
+      - property: Status
+        direction: DESC
+      - property: Status
+        direction: ASC
