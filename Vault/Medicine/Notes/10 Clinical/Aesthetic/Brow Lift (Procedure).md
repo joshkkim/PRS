@@ -25,6 +25,7 @@ source:
 attendings: []
 tags:
 - aesthetic/eyelid
+long: "[[Brow Lift (Procedure, Long Form)]]"
 ---
 ## Indications
 - Brow ptosis (especially **lateral**: frontalis ends at the temporal fusion line, leaving lateral depressors unopposed)[^janis109]
@@ -113,6 +114,7 @@ tags:
 | Hematoma | Swelling | Drain |
 
 ## Related
+- Long form: [[Brow Lift (Procedure, Long Form)]]
 - Pathology: [[Facial Paralysis (Pathology)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Facelift (Procedure)]] · [[Neurotoxin Injection (Procedure)]]
 
