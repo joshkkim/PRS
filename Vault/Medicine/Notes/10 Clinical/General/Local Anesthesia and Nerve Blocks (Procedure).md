@@ -1,10 +1,10 @@
 ---
 type: procedure
 region: general
-status: draft
+status: complete
 setting: bedside
 created: 2026-07-05
-updated: 2026-09-19
+updated: 2026-11-01
 aliases:
 - Local Anesthesia and Nerve Blocks
 - Nerve Blocks and Local Anesthesia
@@ -29,156 +29,95 @@ aliases:
 - Local Anesthetic Systemic Toxicity
 source:
 - Grabb 11
+- Green's 1
+- Neligan V1-10
+- Neligan V2-5
+- Neligan V2-6
+- Neligan V6-4
+- Janis 12
+- OpTech P3-01
+- OpTech P6-01
+- OpTech P7-01
+- OpTech P7-02
+- OpTech P7-03
+- Michigan 10
 attendings: []
 tags:
 - anesthesia
 ---
-
-> [!summary]+ Contents
-> **Know** — [[#Overview]] · [[#Anatomy]] · [[#Classification & Decision Making]]
-> **Decide** — [[#Indications]] · [[#Contraindications]] · [[#Evaluation]]
-> **Do** — [[#Equipment]] · [[#Bedside Setup]] · [[#Steps]] · [[#Critical Steps]] · [[#Attending Deviations]]
-> **After** — [[#Complications]] · [[#Disposition & Follow-Up]]
-> **Retain** — [[#Pearls]] · [[#Exam Points]] · [[#Outcomes & Evidence]] · [[#History]]
-> **Mine** — [[#My Notes]] · [[#Links]]
-
-## Overview
-
-> [!abstract] At a glance
-> Local anesthetics reversibly block **voltage-gated Na⁺ channels** and stop impulse propagation. A **minor nerve block** anesthetizes a whole territory — finger, hand, forehead, lip, ear — with a fraction of the drug that infiltrating the field would take, and **without distorting the wound edges** you are about to align.
-> Three things make a block safe: **compute the maximum dose in milligrams before you draw up**, **aspirate and inject slowly in increments**, and **know where the 20% lipid emulsion is**. LAST occurs at roughly **1 per 1,000–5,000** peripheral blocks and can happen with correct technique.
-> Two anatomy facts carry most of the bedside work: the **three facial foramina line up on the mid-pupillary line** (supraorbital–infraorbital–mental), and every finger has **four digital nerves** at the 2, 4, 8, and 10 o'clock positions.
-> **Epinephrine in the digit is safe** in healthy patients — the basis of WALANT — and phentolamine is the rescue. See [[Laceration Repair]], [[Facial Trauma (Pathology)|Facial Injuries]], [[Hand Splinting (Procedure)|Splinting]].
-
-> [!warning] Before you inject anything
-> 1. **Know the weight and compute the max dose in mg** for that specific agent — before drawing up.
-> 2. **Aspirate before injecting**, then inject **slowly with intermittent aspiration**.
-> 3. **Have a LAST plan.** Know where the **20% lipid emulsion** is and the dose for this patient's weight.
-> 4. **Do not inject into an infected field** or through cellulitic skin; block proximal instead.
-
 ## Indications
-
 **Bedside and clinic procedures**
-- **Laceration repair** — especially face and digit, where infiltration would distort the **vermilion border, eyebrow, or lid margin**.
-- **Nail-bed repair, nail removal, felon and paronychia I&D, foreign-body removal.**
-- **Fracture and dislocation reduction** — phalanx, metacarpal, distal radius.
-- **Percutaneous pinning** and small hand procedures. See [[Hand Fracture CRPP (Procedure)|Closed Reduction and Percutaneous Pinning (CRPP)]].
-- **Ear laceration repair, Mohs defect closure, lobule procedures.**
+- Laceration repair: especially face and digit, where infiltration would distort the **vermilion border, eyebrow, or lid margin**.
+- Nail-bed repair, nail removal, felon and paronychia I&D, foreign-body removal.
+- Fracture and dislocation reduction: phalanx, metacarpal, distal radius.
+- Percutaneous pinning and small hand procedures. See [[Hand Fracture CRPP (Procedure)|Closed Reduction and Percutaneous Pinning (CRPP)]].
+- Ear laceration repair, Mohs defect closure, lobule procedures.
 
 **Operative use**
-- **WALANT** — wide-awake local anesthesia, no tourniquet. Started in trigger finger and carpal tunnel release; now extends to **finger, hand and wrist fractures, PIP and MCP arthroplasty, and spaghetti wrist**.[^grabb11]
-- **Facial procedures under block alone** — cleft lip surgery, otoplasty, rhytidectomy, blepharoplasty, brow lift have all been performed safely this way.[^grabb11]
-- **Tumescent infiltration** for liposuction, abdominoplasty, mastectomy, and large excisions.
+- WALANT: wide-awake local anesthesia, no tourniquet. Started in trigger finger and carpal tunnel release; now extends to **finger, hand and wrist fractures, PIP and MCP arthroplasty, and spaghetti wrist**.[^grabb11]
+- Facial procedures under block alone; cleft lip surgery, otoplasty, rhytidectomy, blepharoplasty, brow lift have all been performed safely this way.[^grabb11]
+- Tumescent infiltration for liposuction, abdominoplasty, mastectomy, and large excisions.
 
 **Diagnostic and therapeutic**
-- **Migraine trigger-site identification** — a terminal trigeminal branch block has a **positive predictive value of 0.89** for the trigger site when pain falls to 0–1/10 within 12 h.[^grabb11]
-- **Chronic peripheral nerve pain** mapping.
+- Migraine trigger-site identification: a terminal trigeminal branch block has a **positive predictive value of 0.89** for the trigger site when pain falls to 0–1/10 within 12 h.[^grabb11]
+- Chronic peripheral nerve pain mapping.
 
-**Block proximal to the problem, not into it.** In an infected or grossly contaminated wound, acidic tissue leaves more drug ionized and infiltration fails — a proximal block works where local infiltration would not, and does not spread the infection.
+**Block proximal to the problem, not into it.** In an infected or grossly contaminated wound, acidic tissue leaves more drug ionized and infiltration fails; a proximal block works where local infiltration would not, and does not spread the infection.
 
-## Contraindications
+#### Decision Making
+##### Two classes: This Drives Allergy and Metabolism
 
-**Absolute**
-- **Injection through cellulitic or infected skin into deep tissue.**
-- **Documented true allergy to the agent's class.** Amide and ester allergies do not cross-react — switch classes.
-- **Exceeding the weight-based maximum dose.** This is a ceiling, not a target.
-
-**Relative**
-- **Compromised perfusion distal to the block site** — critical limb ischemia, severe peripheral vascular disease, vasospastic disease, thrombophilia. Judgement rather than prohibition, and keep phentolamine available.
-- **Severe uncontrolled hypertension, unstable arrhythmia, pheochromocytoma, MAOI or TCA use** — minimize or omit epinephrine.
-- **Anticoagulation** — for deeper or non-compressible blocks.
-- **Procedures needing intact motor function** — nerve transfers requiring fascicle stimulation, tenolysis where the patient must move the part.[^grabb11]
-- **Patient who cannot cooperate or tolerate being awake** — WALANT depends on a cooperative patient.
-- **Benzocaine or prilocaine in a patient at risk of methemoglobinemia.**
-
-## Anatomy
-
-> [!info] Hand and wrist
-> - **Digital nerves** — four per finger: **two volar (palmar) and two dorsal**, at roughly the **2, 4, 8, and 10 o'clock** positions alongside the digital arteries. The **volar pair supplies the pulp, volar skin, and the dorsal tip and nail bed** — they are the priority. The digital nerves branch from the common digital nerves at about the level of the **A1 pulley**.
-> - **Median nerve at the wrist** — rests **radial to, or just beneath, the palmaris longus tendon**, entering the carpal tunnel at the wrist crease. Supplies the **thenar eminence and the palmar thumb through radial 3½ digits**.
-> - **Ulnar nerve at the wrist** — **deep to flexor carpi ulnaris**, lying with the ulnar artery, with the **nerve ulnar to the artery**. The **dorsal cutaneous branch leaves the main trunk 6–8 cm proximal to the ulnar styloid** and supplies the dorsoulnar hand — a wrist block misses it unless you add a dorsal wheal.
-> - **Superficial radial nerve** — descends under brachioradialis, **pierces the deep fascia 6–9 cm proximal to the radial styloid**, then lies subcutaneously over the first dorsal compartment. It has already fanned into cutaneous twigs at the wrist, so it is blocked as a **field**, not a point.
-> - The **cephalic vein** lies close to the radial sensory nerve at the styloid — aspirate.
-
-> [!info] Face — the three foramina line up on the mid-pupillary line
-> | Nerve | Division | Landmark | Territory |
-> |---|---|---|---|
-> | **Supraorbital** | V1 | **Supraorbital notch**, superior orbital rim, mid-pupillary line (~2.5 cm from midline) | Forehead, anterior scalp |
-> | **Supratrochlear** | V1 | ~1 cm medial to the supraorbital notch | Medial forehead, glabella |
-> | **Infratrochlear** | V1 | Medial orbital rim below the trochlea | Nasal dorsum, medial canthus |
-> | **Infraorbital** | V2 | **~1 cm below the infraorbital rim**, mid-pupillary line | Lower lid, lateral nose, cheek, upper lip |
-> | **Mental** | V3 | Below the **second premolar**, mid-height of the mandibular body | Lower lip, chin |
-> | **Auriculotemporal** | V3 | Just anterior to the tragus | Anterosuperior ear, temple |
-
-> [!info] Ear — five nerves
-> - **Great auricular** and **lesser occipital** — posterior and inferior ear; blocked **along the posterior border of sternocleidomastoid in the neck**.
-> - **Auriculotemporal** and **superficial temporal** — anterosuperior ear; blocked **just anterior to the tragus**.
-> - **Arnold's nerve** (auricular branch of the **vagus**) — **external auditory canal and conchal bowl**; a ring block does not reach it. Central ear work needs **direct infiltration of the canal and concha**.
-
-The five-nerve ear anatomy and the block sites for each are from Grabb & Smith Ch. 11.[^grabb11]
-
-> [!warning] Structures to protect
-> - **Ulnar artery** — immediately radial to the ulnar nerve at the wrist. Aspirate before every ulnar injection.
-> - **Cephalic vein** — adjacent to the radial sensory nerve at the styloid.
-> - **The nerve itself** — inject **around**, never into. Paresthesia *before* injection means the needle is intraneural: withdraw and redirect.
-> - **The foramina** — supraorbital, infraorbital, and mental. Deposit **near** them, never **in** them.
-> - **Digital perfusion** — a tense circumferential ring of fluid compresses the digital vessels regardless of what is in the syringe.
-
-## Classification & Decision Making
-
-##### Two classes — this drives allergy and metabolism
-
-| | **Amino-amides** | **Amino-esters** |
+| | Amino-amides | Amino-esters |
 |---|---|---|
-| **Agents** | Lidocaine, bupivacaine, ropivacaine, mepivacaine, prilocaine | Procaine, chloroprocaine, tetracaine, benzocaine, cocaine |
-| **Spelling cue** | **Two "i"s** — lid**o**ca**i**ne | One "i" |
-| **Metabolism** | **Liver** (CYP) | **Plasma pseudocholinesterase** → **PABA** |
-| **True allergy** | Rare | **More frequent**[^grabb11] |
+| Agents | Lidocaine, bupivacaine, ropivacaine, mepivacaine, prilocaine | Procaine, chloroprocaine, tetracaine, benzocaine, cocaine |
+| Spelling cue | **Two "i"s**: lid**o**ca**i**ne | One "i" |
+| Metabolism | **Liver** (CYP) | **Plasma pseudocholinesterase** → **PABA** |
+| True allergy | Rare | **More frequent**[^grabb11] |
 
-**No cross-reactivity between the classes.** A reported "caine allergy" is most often a reaction to **epinephrine** (palpitations), to a **preservative** — **metabisulfite or methylparaben**, both PABA derivatives — or a **vasovagal** episode, rather than to the amide itself.[^grabb11]
+**No cross-reactivity between the classes.** A reported "caine allergy" is most often a reaction to **epinephrine** (palpitations), to a **preservative**: **metabisulfite or methylparaben**, both PABA derivatives: or a **vasovagal** episode, rather than to the amide itself.[^grabb11]
 
 ##### Properties that predict behavior
 
-- **Onset ← pKa.** Only the **non-ionized** fraction crosses the membrane. **Lower pKa = faster onset.** Buffering with bicarbonate raises pH, speeding onset and reducing sting.
-- **Potency ← lipid solubility.**
-- **Duration ← protein binding** and intrinsic vasoactivity. Adding **epinephrine** slows absorption, prolonging duration and lowering peak plasma level.
-- **Acidic tissue = more ionized drug.** Blocks fail in abscesses and infected wounds.
-- **Fiber order of loss:** small, myelinated, rapidly firing fibers go first — **pain and temperature → touch → pressure → motor**.
+- Onset ← pKa. Only the **non-ionized** fraction crosses the membrane. **Lower pKa = faster onset.** Buffering with bicarbonate raises pH, speeding onset and reducing sting.
+- Potency ← lipid solubility.
+- Duration ← protein binding and intrinsic vasoactivity. Adding **epinephrine** slows absorption, prolonging duration and lowering peak plasma level.
+- Acidic tissue = more ionized drug. Blocks fail in abscesses and infected wounds.
+- Fiber order of loss: small, myelinated, rapidly firing fibers go first; **pain and temperature → touch → pressure → motor**.
 
 ##### Weight-based maximum doses
 
 | Agent | Plain max | Duration plain (min) | With epinephrine | Duration +epi (min) |
 |---|---|---|---|---|
-| **Lidocaine** | **5 mg/kg** | 30–60 | **7 mg/kg** | 120–360 |
-| **Mepivacaine** | **5 mg/kg** | 45–90 | **7 mg/kg** | 120–360 |
-| **Bupivacaine** | **2 mg/kg** | 120–240 | **3 mg/kg** | 180–420 |
-| **Levobupivacaine** | 2 mg/kg | 120–240 | 3 mg/kg | 180–420 |
-| **Ropivacaine** | **3 mg/kg** | 120–240 | 3 mg/kg | 180–420 |
-| **Prilocaine** | 8 mg/kg | 30–90 | 8 mg/kg | 210–360 |
+| Lidocaine | 5 mg/kg | 30–60 | 7 mg/kg | 120–360 |
+| Mepivacaine | 5 mg/kg | 45–90 | 7 mg/kg | 120–360 |
+| Bupivacaine | 2 mg/kg | 120–240 | 3 mg/kg | 180–420 |
+| Levobupivacaine | 2 mg/kg | 120–240 | 3 mg/kg | 180–420 |
+| Ropivacaine | 3 mg/kg | 120–240 | 3 mg/kg | 180–420 |
+| Prilocaine | 8 mg/kg | 30–90 | 8 mg/kg | 210–360 |
 
-Figures from Grabb & Smith Ch. 11, Table 11.1.[^grabb11] **Sources differ on plain lidocaine** — many anesthesia references and the Iowa protocols teach the more conservative **4.5 mg/kg** (≈300 mg ceiling) rather than 5 mg/kg.[^doses] Use the conservative figure when the two disagree and the margin matters.
+- Figures from Grabb & Smith Ch. 11, Table 11.1.[^grabb11] **Sources differ on plain lidocaine**; many anesthesia references and the Iowa protocols teach the more conservative **4.5 mg/kg** (≈300 mg ceiling) rather than 5 mg/kg.[^doses] Use the conservative figure when the two disagree and the margin matters.
 
-> [!warning] Concentration math — do this before you draw up
+> [!warning] Concentration math
 > **1% = 10 mg/mL · 2% = 20 mg/mL · 0.5% = 5 mg/mL · 0.25% = 2.5 mg/mL.**
 > A **70 kg** adult on **lidocaine 1% plain** at 4.5 mg/kg → 315 mg, **capped at 300 mg = 30 mL**.
-> Dose on **lean body weight**, not measured weight — this is the ASRA recommendation for well-vascularized, low-adipose planes.
+> Dose on **lean body weight**, not measured weight: this is the ASRA recommendation for well-vascularized, low-adipose planes.
 
-##### Minor nerve block dosing — usual volumes
+##### Minor nerve block dosing: Usual Volumes
 
 | Drug | Usual concentration | Usual volume | Dose (mg) | Duration plain (min) | Duration +epi (min) |
 |---|---|---|---|---|---|
-| **Lidocaine / mepivacaine / prilocaine** | **1%** | 5–20 mL | 50–200 | 60–120 | 120–180 |
-| **Bupivacaine** | **0.25%** | 5–20 mL | 12.5–50 | 180–360 | 240–480 |
-| **Procaine** | 2% | 5–20 mL | 100–400 | 15–30 | 30–60 |
+| Lidocaine / mepivacaine / prilocaine | 1% | 5–20 mL | 50–200 | 60–120 | 120–180 |
+| Bupivacaine | 0.25% | 5–20 mL | 12.5–50 | 180–360 | 240–480 |
+| Procaine | 2% | 5–20 mL | 100–400 | 15–30 | 30–60 |
 
 Grabb & Smith Ch. 11, Table 11.3 (minor nerve blocks, e.g. median nerve at the wrist).[^grabb11]
 
 ##### Epinephrine
 
-- **Concentrations:** **1:100,000 = 10 µg/mL**; **1:200,000 = 5 µg/mL**.
-- **What it buys:** longer duration, better hemostasis and visualization, lower peak plasma level, and therefore a higher safe ceiling.
-- **"No epi in fingers, nose, ears, penis" is obsolete for the digit.** Current evidence shows epinephrine is safe near end arteries with extremely low complication rates.[^grabb11] The Dalhousie series of **3,110 consecutive elective epinephrine injections in the hand and fingers recorded zero digital infarctions and no phentolamine rescues**.[^walant] Keep **phentolamine** available anyway, and still exercise judgement in severe vascular or vasospastic disease.
-- **Buffering:** **~1 mL of 8.4% sodium bicarbonate per 10 mL** of lidocaine-with-epi. Do not over-buffer bupivacaine — it precipitates.
+- Concentrations: **1:100,000 = 10 µg/mL**; **1:200,000 = 5 µg/mL**.
+- What it buys: longer duration, better hemostasis and visualization, lower peak plasma level, and therefore a higher safe ceiling.
+- "No epi in fingers, nose, ears, penis" is obsolete for the digit. Current evidence shows epinephrine is safe near end arteries with extremely low complication rates.[^grabb11] The Dalhousie series of **3,110 consecutive elective epinephrine injections in the hand and fingers recorded zero digital infarctions and no phentolamine rescues**.[^walant] Keep **phentolamine** available anyway, and still exercise judgement in severe vascular or vasospastic disease.
+- Buffering: **~1 mL of 8.4% sodium bicarbonate per 10 mL** of lidocaine-with-epi. Do not over-buffer bupivacaine; it precipitates.
 
 ##### Which block for which job
 
@@ -188,306 +127,290 @@ Grabb & Smith Ch. 11, Table 11.3 (minor nerve blocks, e.g. median nerve at the w
 | Palmar hand laceration without edge distortion | **Median** ± **ulnar** at the wrist |
 | Dorsoradial hand, thumb web | **Superficial radial** field block at the styloid |
 | Dorsoulnar hand, small finger dorsum | **Ulnar** at the wrist **plus a dorsal wheal** for the dorsal cutaneous branch |
-| Hand surgery, WALANT, or a more comfortable block than at the wrist | **Forearm blocks under ultrasound** |
-| Forehead, eyebrow laceration | **Supraorbital + supratrochlear** |
+| Hand surgery, WALANT, or a more comfortable block than at the wrist | Forearm blocks under ultrasound |
+| Forehead, eyebrow laceration | Supraorbital + supratrochlear |
 | Cheek, lateral nose, upper lip | **Infraorbital**, intraoral approach |
 | Lower lip, chin | **Mental**, intraoral approach |
 | Auricle | **Auricular ring** + direct conchal/canal infiltration if the central ear is involved |
-| Liposuction, abdominoplasty, large excision | **Tumescent** |
+| Liposuction, abdominoplasty, large excision | Tumescent |
 
-## Evaluation
+## Contraindications
+**Absolute**
+- Injection through cellulitic or infected skin into deep tissue.
+- Documented true allergy to the agent's class. Amide and ester allergies do not cross-react; switch classes.
+- Exceeding the weight-based maximum dose. This is a ceiling, not a target.
 
-- **Weight, and the computed maximum dose in milligrams**, written down before the agent is drawn up. Use **lean body weight**.
-- **Allergy history, clarified** — separate a true reaction from an epinephrine response, a preservative reaction, and vasovagal syncope. Establish which class, if any, to avoid.
-- **Cardiac, hepatic, and vascular history** — hepatic impairment prolongs amide clearance; pseudocholinesterase deficiency prolongs esters; vascular disease changes the epinephrine decision.
-- **Pregnancy, methemoglobinemia risk** (G6PD, neonates) if benzocaine or prilocaine is being considered.
-- **Neurovascular exam distal to the site, documented before the block** — sensation, two-point discrimination where relevant, capillary refill, motor function. You cannot establish this afterwards.
-- **Inspect the injection site** for cellulitis or breached skin; pick a proximal site if the field is infected.
-- **Confirm the LAST kit location and the lipid emulsion dose for this patient's weight** before the first injection.
-- **Consent** — the block, its expected duration, temporary numbness and weakness, failure or patchy block, nerve injury, LAST, and the plan if the block does not take.
+**Relative**
+- Compromised perfusion distal to the block site; critical limb ischemia, severe peripheral vascular disease, vasospastic disease, thrombophilia. Judgement rather than prohibition, and keep phentolamine available.
+- Severe uncontrolled hypertension, unstable arrhythmia, pheochromocytoma, MAOI or TCA use: minimize or omit epinephrine.
+- Anticoagulation: for deeper or non-compressible blocks.
+- Procedures needing intact motor function; nerve transfers requiring fascicle stimulation, tenolysis where the patient must move the part.[^grabb11]
+- Patient who cannot cooperate or tolerate being awake; WALANT depends on a cooperative patient.
+- Benzocaine or prilocaine in a patient at risk of methemoglobinemia.
 
-## Equipment
+## Anatomy
+> [!info] Hand and wrist
+> - Digital nerves: four per finger: **two volar (palmar) and two dorsal**, at roughly the **2, 4, 8, and 10 o'clock** positions alongside the digital arteries. The **volar pair supplies the pulp, volar skin, and the dorsal tip and nail bed**; they are the priority. The digital nerves branch from the common digital nerves at about the level of the **A1 pulley**.
+> - Median nerve at the wrist; rests **radial to, or just beneath, the palmaris longus tendon**, entering the carpal tunnel at the wrist crease. Supplies the **thenar eminence and the palmar thumb through radial 3½ digits**.
+> - Ulnar nerve at the wrist; **deep to flexor carpi ulnaris**, lying with the ulnar artery, with the **nerve ulnar to the artery**. The **dorsal cutaneous branch leaves the main trunk 6–8 cm proximal to the ulnar styloid** and supplies the dorsoulnar hand; a wrist block misses it unless you add a dorsal wheal.
+> - Superficial radial nerve: descends under brachioradialis, **pierces the deep fascia 6–9 cm proximal to the radial styloid**, then lies subcutaneously over the first dorsal compartment. It has already fanned into cutaneous twigs at the wrist, so it is blocked as a **field**, not a point.
+> - The **cephalic vein** lies close to the radial sensory nerve at the styloid; aspirate.
 
-- **Needles:** **27–30 g** for facial and digital blocks and skin wheals; **25–27 g** (1.5″ helps) for wrist and auricular blocks.
-- **Syringes:** 3–5 mL for digits and face; 10–20 mL for wrist, auricular and field blocks.
-- **Agents:** **lidocaine 1–2%** ± epinephrine 1:100,000; **bupivacaine 0.25–0.5%** for long procedures; **mepivacaine** where less vasodilation is wanted.
-- **8.4% sodium bicarbonate** for buffering; a warmer or warm saline bath for the vial.
-- **Skin prep**, gloves, drape, gauze.
-- **Ultrasound** with a high-frequency linear probe for forearm blocks and any block where the nerve runs with a vessel.
-- **Phentolamine** for epinephrine-related vasospasm.
-- **LAST kit: 20% lipid emulsion, benzodiazepine, airway equipment, crash cart** — location confirmed, not assumed.
-- **Methylene blue** available where benzocaine or prilocaine is in use.
-- **Tumescent:** infiltration pump or large syringes with a blunt cannula, 1 L bags of NS or LR, lidocaine, epinephrine, bicarbonate, and a written protocol.
+> [!info] Face
+> | Nerve | Division | Landmark | Territory |
+> |---|---|---|---|
+> | **Supraorbital** | V1 | **Supraorbital notch**, superior orbital rim, mid-pupillary line (~2.5 cm from midline) | Forehead, anterior scalp |
+> | **Supratrochlear** | V1 | ~1 cm medial to the supraorbital notch | Medial forehead, glabella |
+> | **Infratrochlear** | V1 | Medial orbital rim below the trochlea | Nasal dorsum, medial canthus |
+> | **Infraorbital** | V2 | **~1 cm below the infraorbital rim**, mid-pupillary line | Lower lid, lateral nose, cheek, upper lip |
+> | **Mental** | V3 | Below the **second premolar**, mid-height of the mandibular body | Lower lip, chin |
+> | **Auriculotemporal** | V3 | Just anterior to the tragus | Anterosuperior ear, temple |
 
-## Bedside Setup
+> [!info] Ear
+> - Great auricular and **lesser occipital**; posterior and inferior ear; blocked **along the posterior border of sternocleidomastoid in the neck**.
+> - Auriculotemporal and **superficial temporal**: anterosuperior ear; blocked **just anterior to the tragus**.
+> - Arnold's nerve (auricular branch of the **vagus**); **external auditory canal and conchal bowl**; a ring block does not reach it. Central ear work needs **direct infiltration of the canal and concha**.
 
-- **Patient supine or reclined**, never seated upright — vasovagal syncope is common and a faint mid-injection is how needles end up where they should not be.
-- **Monitoring** proportionate to the dose: pulse oximetry and intermittent vitals for routine blocks; **continuous monitoring and IV access** for large-volume, tumescent, or multi-site blocks.
-- **Verbal contact maintained throughout** — the earliest sign of LAST is something the patient tells you.
-- **Position the part** — hand supinated on a table for volar wrist blocks, pronated for the radial field block; head turned for auricular work; upper lip retracted for intraoral infraorbital.
-- **Prep and drape** the injection site, not just the wound.
-- **Warm and buffer the solution** and let the prep dry before injecting; both reduce sting more than technique does.
-- **Lay out the LAST kit in the room** for large-volume blocks.
-- **Time-out:** patient, site, side, agent, concentration, computed maximum in mg, allergy status.
+The five-nerve ear anatomy and the block sites for each are from Grabb & Smith Ch. 11.[^grabb11]
+
+> [!warning] Structures to protect
+> - Ulnar artery: immediately radial to the ulnar nerve at the wrist. Aspirate before every ulnar injection.
+> - Cephalic vein: adjacent to the radial sensory nerve at the styloid.
+> - The nerve itself: inject **around**, never into. Paresthesia *before* injection means the needle is intraneural: withdraw and redirect.
+> - The foramina: supraorbital, infraorbital, and mental. Deposit **near** them, never **in** them.
+> - Digital perfusion: a tense circumferential ring of fluid compresses the digital vessels regardless of what is in the syringe.
+
+## Setup
+#### Preop
+- Weight, and the computed maximum dose in milligrams, written down before the agent is drawn up. Use **lean body weight**.
+- Allergy history, clarified: separate a true reaction from an epinephrine response, a preservative reaction, and vasovagal syncope. Establish which class, if any, to avoid.
+- Cardiac, hepatic, and vascular history: hepatic impairment prolongs amide clearance; pseudocholinesterase deficiency prolongs esters; vascular disease changes the epinephrine decision.
+- Pregnancy, methemoglobinemia risk (G6PD, neonates) if benzocaine or prilocaine is being considered.
+- Neurovascular exam distal to the site, documented before the block: sensation, two-point discrimination where relevant, capillary refill, motor function. You cannot establish this afterwards.
+- Inspect the injection site for cellulitis or breached skin; pick a proximal site if the field is infected.
+- Confirm the LAST kit location and the lipid emulsion dose for this patient's weight before the first injection.
+- Consent: the block, its expected duration, temporary numbness and weakness, failure or patchy block, nerve injury, LAST, and the plan if the block does not take.
+
+#### Equipment
+- Needles: **27–30 g** for facial and digital blocks and skin wheals; **25–27 g** (1.5″ helps) for wrist and auricular blocks.
+- Syringes: 3–5 mL for digits and face; 10–20 mL for wrist, auricular and field blocks.
+- Agents: lidocaine 1–2% ± epinephrine 1:100,000; bupivacaine 0.25–0.5% for long procedures; mepivacaine where less vasodilation is wanted.
+- 8.4% sodium bicarbonate for buffering; a warmer or warm saline bath for the vial.
+- Skin prep, gloves, drape, gauze.
+- Ultrasound with a high-frequency linear probe for forearm blocks and any block where the nerve runs with a vessel.
+- Phentolamine for epinephrine-related vasospasm.
+- LAST kit: 20% lipid emulsion, benzodiazepine, airway equipment, crash cart: location confirmed, not assumed.
+- Methylene blue available where benzocaine or prilocaine is in use.
+- Tumescent: infiltration pump or large syringes with a blunt cannula, 1 L bags of NS or LR, lidocaine, epinephrine, bicarbonate, and a written protocol.
+
+#### Bedside
+- Patient supine or reclined, never seated upright: vasovagal syncope is common and a faint mid-injection is how needles end up where they should not be.
+- Monitoring proportionate to the dose: pulse oximetry and intermittent vitals for routine blocks; **continuous monitoring and IV access** for large-volume, tumescent, or multi-site blocks.
+- Verbal contact maintained throughout: the earliest sign of LAST is something the patient tells you.
+- Position the part: hand supinated on a table for volar wrist blocks, pronated for the radial field block; head turned for auricular work; upper lip retracted for intraoral infraorbital.
+- Prep and drape the injection site, not just the wound.
+- Warm and buffer the solution and let the prep dry before injecting; both reduce sting more than technique does.
+- Lay out the LAST kit in the room for large-volume blocks.
+- Time-out: patient, site, side, agent, concentration, computed maximum in mg, allergy status.
 
 ## Steps
+1. Dose the patient before you draw up
+	- Record the weight and use **lean body weight** for the calculation.
+	- Pick the agent and concentration for the duration the procedure needs, not out of habit.
+	- Compute the ceiling in milligrams (mg/kg × kg), then convert to millilitres at that concentration.
+	- Write the number down and say it at the time-out.
+	- ⚠ Dosing in millilitres out of habit. 20 mL of 2% is twice the drug of 20 mL of 1%, and the syringes look identical.
+2. Prepare the solution
+	- Buffer with **~1 mL of 8.4% bicarbonate per 10 mL** of lidocaine-with-epi.
+	- Do not over-buffer bupivacaine; it precipitates.
+	- Warm the solution to body temperature.
+	- Draw up through a filter or blunt needle, then change to the injecting needle.
+	- ⚠ Buffering bupivacaine at the lidocaine ratio and injecting a cloudy precipitate.
+3. Position, prep, and pre-block exam
+	- Lay the patient down. Recline or supine, never sitting.
+	- Document the distal neurovascular exam; sensation, capillary refill, motor.
+	- Prep the injection site and let it dry.
+	- Confirm the LAST kit location and the lipid dose for this weight.
+	- ⚠ Blocking first and examining after. Any pre-existing deficit is now indistinguishable from your needle.
+4. Digital block
+	- Dorsal two-injection (web space): insert a 27–30 g needle dorsolaterally at the base of the proximal phalanx, just distal to the web, on the radial side.
+	- Advance toward the volar surface until the needle tents palmar skin; **do not pierce through**.
+	- Aspirate, then deposit ~1–1.5 mL while withdrawing slightly to raise a small dorsal wheal. This catches **both the volar and dorsal digital nerves on that side**.
+	- Repeat on the ulnar side. Total **2–4 mL**.
+	- Single-injection alternative: one wheal at the **level of the A1 pulley**, which reaches both digital nerves and sometimes the common digital nerves of adjacent fingers; **add a dorsal infiltration** if dorsal coverage is incomplete.[^grabb11]
+	- Volar subcutaneous (SIMPLE) alternative: a single **2–3 mL** volar midline wheal at the proximal digital crease.
+	- Wait 5–10 minutes: digital nerves are slow: and test pinprick before starting.
+	- ⚠ A large, tense circumferential ring. The volume, not the epinephrine, is what compresses the digital vessels.
+5. Median nerve block at the wrist
+	- Have the patient flex the wrist against resistance to bring up **palmaris longus** and **flexor carpi radialis**.
+	- Insert just ulnar to the palmaris longus tendon at the proximal wrist crease; the median nerve normally lies **radial to, or just beneath, PL**.[^grabb11] (Where PL is absent, enter just ulnar to FCR.)
+	- Advance perpendicular, ~0.5–1 cm, to just through the deep fascia; proximal to the carpal tunnel. Do not inject into the tunnel.
+	- If the patient reports paresthesia before you inject, the needle is intraneural: withdraw and **reinsert more ulnarly**.[^grabb11]
+	- Aspirate, inject 3–5 mL slowly.
+	- ⚠ Injecting through a paresthesia. An intraneural injection is the one avoidable cause of lasting nerve injury from this block.
+6. Ulnar nerve block at the wrist
+	- Palpate the flexor carpi ulnaris tendon and the ulnar artery just radial to it, 2–4 cm proximal to the wrist crease.
+	- Insert deep to FCU, staying ulnar to and away from the artery; advance ~0.5–1 cm.
+	- Aspirate carefully: the artery is immediately adjacent; then inject **3–5 mL**.
+	- Add a subcutaneous wheal of 2–3 mL across the ulnar and dorsal wrist to catch the **dorsal cutaneous branch**, which leaves the trunk **6–8 cm proximal to the ulnar styloid** and is missed by the main injection.
+	- ⚠ Skipping the dorsal wheal, then finding the dorsal small finger still sharp when you start.
+7. Superficial radial nerve field block
+	- Pronate the wrist. This is a **field block**; the nerve has already fanned into cutaneous twigs.
+	- Raise a subcutaneous band of 5–8 mL starting over the **radial styloid and anatomical snuffbox**.
+	- Extend the band dorsally toward the mid-dorsal wrist; a bracelet across the dorsoradial wrist.
+	- Aspirate as you go; the cephalic vein runs with it.[^grabb11]
+	- ⚠ Treating it as a point injection at the styloid. A single deposit misses most of the territory.
+8. Forearm blocks under ultrasound
+	- High-frequency linear probe, mid-forearm, where each nerve is a discrete structure.
+	- Median: between **FDS and FDP**.
+	- Ulnar: adjacent to the **ulnar artery**; block **proximal to where the nerve joins the artery** so the needle is never beside the vessel.
+	- Radial: lateral forearm, **before it divides**.
+	- Inject 3–5 mL per nerve under direct vision, watching the spread circumferentially without nerve swelling.
+	- ⚠ Nerve swelling on injection: that is intraneural spread. Stop, withdraw, reposition.
+9. Supraorbital and supratrochlear block
+	- Palpate the supraorbital notch on the superior orbital rim at the mid-pupillary line, ~2.5 cm from midline, with your non-dominant index finger.
+	- Insert a 27–30 g needle subcutaneously just below and lateral to the notch, directed medially. **Do not probe into the notch or foramen.**
+	- Aspirate, deposit 1–2 mL.
+	- Redirect medially and lay a subcutaneous wheal toward the glabella (~1 mL) to catch the **supratrochlear**.
+	- Add the infratrochlear at the medial orbital rim if the nasal dorsum is involved.
+	- ⚠ Shaving the eyebrow. It is never necessary, and it may not grow back to the same line.
+10. Infraorbital block: Intraoral Approach
+	- Place your non-dominant index finger externally over the foramen, ~1 cm below the infraorbital rim at the mid-pupillary line, as a target and backstop.
+	- Retract the upper lip and insert in the **superior buccal sulcus opposite the maxillary canine or first premolar**, bevel toward bone.
+	- Advance ~1–1.5 cm superiorly toward your palpating finger, staying just off the maxilla.
+	- Aspirate, deposit 2–3 mL near the foramen; never into it.
+	- Percutaneous alternative: raise a wheal over the foramen and inject ~2 mL toward, not into, it.
+	- ⚠ Entering the foramen. The intraoral route hurts less and keeps the needle off the nerve.
+11. Mental nerve block: Intraoral Approach
+	- Palpate the foramen externally below the **second premolar**, mid-height of the mandibular body, in line with the other two foramina.
+	- Retract the lower lip and insert in the **inferior buccal sulcus at the first or second premolar**.
+	- Advance toward the foramen, aspirate, deposit 2–3 mL near it.
+	- Massage the area to aid spread.
+	- ⚠ Infiltrating the lip directly for a lip laceration and losing the vermilion line you need to sew to.
+12. Auricular block
+	- Great auricular and lesser occipital: infiltrate **along the posterior border of sternocleidomastoid in the neck**; this covers the posterior and inferior ear.[^grabb11]
+	- Auriculotemporal and superficial temporal: infiltrate **just anterior to the tragus**.
+	- Ring alternative at the ear base: wheal at the superior attachment, advance subcutaneously down the preauricular sulcus injecting 2–3 mL on withdrawal; from the lobule, lay a line up the postauricular sulcus (2–3 mL). Total 6–10 mL boxing in the auricle.
+	- Central ear, concha, or canal: infiltrate the conchal bowl and otic canal directly; **Arnold's nerve** is not reached by a ring block.[^grabb11]
+	- ⚠ A textbook ring block followed by a patient who jumps when you touch the conchal bowl.
+13. Tumescent infiltration
+	- Mix to protocol: 300–1000 mg lidocaine per 1 L of NS or LR with epinephrine 1:500,000–1:100,000, plus ~10 mEq/L bicarbonate.[^grabb11][^klein]
+	- Infiltrate the subcutaneous and adipose plane through a blunt cannula until the tissue is firm and blanched.
+	- Respect the tumescent ceiling separately from ordinary infiltration; 55 mg/kg is the ASDS guideline figure for liposuction; other studies recommend 45 mg/kg, and 28 mg/kg if liposuction is not performed.[^grabb11]
+	- Record the total lidocaine dose across the whole case.
+	- Know when it peaks: above the clavicle **~6 h, as late as 10–14 h**; below the clavicle **~12 h, as late as 12–24 h**.[^grabb11]
+	- ⚠ Extrapolating the tumescent ceiling to ordinary infiltration. Those numbers only hold for dilute solution in a slow-absorbing plane.
+14. Confirm the block before you cut
+	- Wait the agent's onset time; 5–10 minutes for most facial blocks, **10–15 minutes** for wrist and forearm, longer for bupivacaine and for digits.
+	- Test pinprick across the whole intended field, including the margins.
+	- Supplement the gap rather than starting on a patchy block; a small local wheal at the deficient margin is usually enough.
+	- Re-document distal perfusion and sensation.
+	- ⚠ Starting at five minutes because the patient says it feels numb. Test it.
 
-##### 1. Dose the patient before you draw up
-- **a. Record the weight** and use **lean body weight** for the calculation.
-- **b. Pick the agent and concentration** for the duration the procedure needs, not out of habit.
-- **c. Compute the ceiling in milligrams** (mg/kg × kg), then convert to millilitres at that concentration.
-- **d. Write the number down and say it at the time-out.**
-- *Endpoint:* a stated millilitre ceiling for this patient, this agent, this concentration.
-- *Pitfall:* dosing in millilitres out of habit. 20 mL of 2% is twice the drug of 20 mL of 1%, and the syringes look identical.
+## Pitfalls
+- Compute the maximum dose in milligrams before drawing up. → you dose by volume, exceed the ceiling on a second top-up, and produce the LAST you were watching for.
+- Document the distal neurovascular exam before the block. → a pre-existing digital nerve injury becomes indistinguishable from yours, clinically and medicolegally.
+- Aspirate before every injection and inject slowly in increments. → intravascular injection: the commonest avoidable cause of LAST, and it presents within minutes.
+- Stop and redirect if the patient reports paresthesia before you inject. → intraneural injection with lasting sensory deficit or neuroma from a block meant to prevent pain.
+- Deposit near a facial foramen, never into it. → direct needle trauma to the nerve, with numbness that outlasts the procedure by months.
+- Keep digital block volume small and non-circumferential. → a tense ring compresses the digital vessels and produces the ischemia epinephrine is wrongly blamed for.
+- Know where the 20% lipid emulsion is and the dose for this weight, before the first injection. → you spend the first minutes of a cardiac arrest looking for a kit.
+- Block proximal to an infected or contaminated field. → the block fails in acidic tissue and you have seeded a deeper plane.
+- Test the field before you cut. → the patient learns your block was patchy at the same moment you do.
 
-##### 2. Prepare the solution
-- **a. Buffer** with **~1 mL of 8.4% bicarbonate per 10 mL** of lidocaine-with-epi.
-- **b. Do not over-buffer bupivacaine** — it precipitates.
-- **c. Warm the solution** to body temperature.
-- **d. Draw up through a filter or blunt needle, then change to the injecting needle.**
-- *Endpoint:* warm, buffered solution in a labelled syringe with a fine needle, total volume at or under the ceiling.
-- *Pitfall:* buffering bupivacaine at the lidocaine ratio and injecting a cloudy precipitate.
+- Compute the milligrams first. 1% = 10 mg/mL. A 70 kg adult tolerates roughly **30 mL of 1% plain lidocaine** at the conservative 4.5 mg/kg ceiling.
+- Dose on lean body weight, per ASRA, especially for well-vascularized low-adipose planes.
+- The three facial foramina line up on the mid-pupillary line; supraorbital, infraorbital, mental. One landmark, three blocks.
+- Intraoral beats percutaneous for infraorbital and mental blocks: less painful, and your external finger is the backstop.
+- Buffer, warm, use a 27–30 g needle, and inject slowly: those four together do more for comfort than any choice of agent.
+- Median nerve at the wrist: enter just ulnar to palmaris longus. The nerve sits radial to or beneath it, and paresthesia before injection means go more ulnar still.
+- The dorsal cutaneous branch of the ulnar nerve leaves 6–8 cm proximal to the ulnar styloid; a wrist block misses it without a dorsal wheal.
+- The superficial radial nerve is a field, not a point. Lay a bracelet.
+- Epinephrine is safe in the digit in healthy patients; **phentolamine** is the rescue that the 3,110-case Dalhousie series never needed.[^walant]
+- Volume, not epinephrine, is what strangles a finger. Keep digital blocks small and non-circumferential.
+- Blocks fail in infected, acidic tissue: block proximal.
+- Regional blocks on the face preserve wound geometry at the vermilion, eyebrow and lid margin. **Never shave the eyebrow.**
+- Arnold's nerve is why the conchal bowl still hurts after a textbook auricular ring block.
+- Bupivacaine is long-acting and the most cardiotoxic; lower ceiling, incremental injection.
+- Tumescent LAST is late LAST. The patient may be at home when the level peaks.
+- A "caine allergy" is usually epinephrine, a preservative, or a faint. Ask what actually happened.
 
-##### 3. Position, prep, and pre-block exam
-- **a. Lay the patient down.** Recline or supine, never sitting.
-- **b. Document the distal neurovascular exam** — sensation, capillary refill, motor.
-- **c. Prep the injection site** and let it dry.
-- **d. Confirm the LAST kit location and the lipid dose for this weight.**
-- *Endpoint:* documented pre-block exam, patient supine, kit located.
-- *Pitfall:* blocking first and examining after. Any pre-existing deficit is now indistinguishable from your needle.
+- Amides have two "i"s and are metabolized by the liver; esters are metabolized by plasma pseudocholinesterase to PABA and cause more allergy. No cross-reactivity.
+- Regional blockade is contraindicated where motor function is needed; nerve transfers requiring fascicle stimulation, tenolysis.
 
-##### 4. Digital block
-- **a. Dorsal two-injection (web space):** insert a **27–30 g** needle **dorsolaterally at the base of the proximal phalanx**, just distal to the web, on the **radial** side.
-- **b. Advance toward the volar surface** until the needle tents palmar skin — **do not pierce through**.
-- **c. Aspirate, then deposit ~1–1.5 mL** while withdrawing slightly to raise a small dorsal wheal. This catches **both the volar and dorsal digital nerves on that side**.
-- **d. Repeat on the ulnar side.** Total **2–4 mL**.
-- **e. Single-injection alternative:** one wheal at the **level of the A1 pulley**, which reaches both digital nerves and sometimes the common digital nerves of adjacent fingers; **add a dorsal infiltration** if dorsal coverage is incomplete.[^grabb11]
-- **f. Volar subcutaneous (SIMPLE) alternative:** a single **2–3 mL** volar midline wheal at the proximal digital crease.
-- **g. Wait 5–10 minutes** — digital nerves are slow — and test pinprick before starting.
-- *Endpoint:* pinprick anesthesia across the volar pulp and the dorsal tip, with a soft, well-perfused digit.
-- *Pitfall:* a large, tense circumferential ring. The volume, not the epinephrine, is what compresses the digital vessels.
+## Postop
+- Routine block, no event → discharge from the clinic or ED once the procedure is done and distal perfusion and sensation are re-documented.
+- After a LAST event → admit and monitor: **≥4–6 h** with cardiovascular involvement, **≥2 h** for CNS-only symptoms, on telemetry. Recurrence after apparent recovery is described.
+- After tumescent infiltration → the peak is late. Above the clavicle, peak plasma lidocaine is at ~6 h and can be as late as 10–14 h; below the clavicle, ~12 h, as late as 24 h. Office-based patients can be discharged before their peak; brief them and their companion on LAST symptoms explicitly, and set the threshold for return low.[^grabb11]
+- What the patient is told to watch for: ringing in the ears, metallic taste, numbness around the mouth, dizziness, confusion, twitching, palpitations → **call or return immediately**.
+- When the block wears off: give the expected duration for the agent used and tell them to take oral analgesia **before** it does. Warn that a long-acting block leaves the part numb and unprotected; **no heat, no tight dressings, no driving** with an anesthetized hand.
+- Digital blocks: the patient checks the finger for color and warmth; **pale, cold, or painful → return the same day**.
+- Nerve deficit persisting beyond the expected duration → clinic review. Document the distribution and follow serially; most needle injuries are neurapraxic.
+- Follow-up interval is set by the procedure the block enabled, not by the block: laceration and nail-bed repairs per [[Laceration Repair]], fractures per their own protocol.
 
-##### 5. Median nerve block at the wrist
-- **a. Have the patient flex the wrist against resistance** to bring up **palmaris longus** and **flexor carpi radialis**.
-- **b. Insert just ulnar to the palmaris longus tendon** at the proximal wrist crease — the median nerve normally lies **radial to, or just beneath, PL**.[^grabb11] (Where PL is absent, enter just ulnar to FCR.)
-- **c. Advance perpendicular, ~0.5–1 cm, to just through the deep fascia — proximal to the carpal tunnel.** Do not inject into the tunnel.
-- **d. If the patient reports paresthesia before you inject, the needle is intraneural** — withdraw and **reinsert more ulnarly**.[^grabb11]
-- **e. Aspirate, inject 3–5 mL** slowly.
-- *Endpoint:* numbness across the thenar eminence and the palmar thumb through radial 3½ digits at 10–15 minutes.
-- *Pitfall:* injecting through a paresthesia. An intraneural injection is the one avoidable cause of lasting nerve injury from this block.
-
-##### 6. Ulnar nerve block at the wrist
-- **a. Palpate the flexor carpi ulnaris tendon and the ulnar artery just radial to it**, 2–4 cm proximal to the wrist crease.
-- **b. Insert deep to FCU, staying ulnar to and away from the artery**; advance ~0.5–1 cm.
-- **c. Aspirate carefully — the artery is immediately adjacent** — then inject **3–5 mL**.
-- **d. Add a subcutaneous wheal of 2–3 mL across the ulnar and dorsal wrist** to catch the **dorsal cutaneous branch**, which leaves the trunk **6–8 cm proximal to the ulnar styloid** and is missed by the main injection.
-- *Endpoint:* numbness of the small finger, ulnar half of the ring finger, hypothenar, and the dorsoulnar hand.
-- *Pitfall:* skipping the dorsal wheal, then finding the dorsal small finger still sharp when you start.
-
-##### 7. Superficial radial nerve field block
-- **a. Pronate the wrist.** This is a **field block** — the nerve has already fanned into cutaneous twigs.
-- **b. Raise a subcutaneous band of 5–8 mL** starting over the **radial styloid and anatomical snuffbox**.
-- **c. Extend the band dorsally toward the mid-dorsal wrist** — a bracelet across the dorsoradial wrist.
-- **d. Aspirate as you go — the cephalic vein runs with it.**[^grabb11]
-- *Endpoint:* numbness across the dorsoradial hand and dorsal thumb web.
-- *Pitfall:* treating it as a point injection at the styloid. A single deposit misses most of the territory.
-
-##### 8. Forearm blocks under ultrasound
-- **a. High-frequency linear probe, mid-forearm**, where each nerve is a discrete structure.
-- **b. Median** — between **FDS and FDP**.
-- **c. Ulnar** — adjacent to the **ulnar artery**; block **proximal to where the nerve joins the artery** so the needle is never beside the vessel.
-- **d. Radial** — lateral forearm, **before it divides**.
-- **e. Inject 3–5 mL per nerve** under direct vision, watching the spread circumferentially without nerve swelling.
-- *Endpoint:* a doughnut of anesthetic around each target nerve on screen, and territory anesthesia at 10–15 minutes.
-- *Pitfall:* nerve swelling on injection — that is intraneural spread. Stop, withdraw, reposition.
-
-##### 9. Supraorbital and supratrochlear block
-- **a. Palpate the supraorbital notch** on the superior orbital rim at the mid-pupillary line, ~2.5 cm from midline, with your non-dominant index finger.
-- **b. Insert a 27–30 g needle subcutaneously just below and lateral to the notch**, directed medially. **Do not probe into the notch or foramen.**
-- **c. Aspirate, deposit 1–2 mL.**
-- **d. Redirect medially and lay a subcutaneous wheal toward the glabella (~1 mL)** to catch the **supratrochlear**.
-- **e. Add the infratrochlear** at the medial orbital rim if the nasal dorsum is involved.
-- *Endpoint:* numb forehead and anterior scalp to the hairline without an eyelid hematoma.
-- *Pitfall:* shaving the eyebrow. It is never necessary, and it may not grow back to the same line.
-
-##### 10. Infraorbital block — intraoral approach
-- **a. Place your non-dominant index finger externally over the foramen**, ~1 cm below the infraorbital rim at the mid-pupillary line, as a target and backstop.
-- **b. Retract the upper lip** and insert in the **superior buccal sulcus opposite the maxillary canine or first premolar**, bevel toward bone.
-- **c. Advance ~1–1.5 cm superiorly toward your palpating finger**, staying just off the maxilla.
-- **d. Aspirate, deposit 2–3 mL near the foramen — never into it.**
-- **e. Percutaneous alternative:** raise a wheal over the foramen and inject ~2 mL toward, not into, it.
-- *Endpoint:* numb lower lid, lateral nose, cheek and upper lip at 5–10 minutes, with the vermilion border undistorted.
-- *Pitfall:* entering the foramen. The intraoral route hurts less and keeps the needle off the nerve.
-
-##### 11. Mental nerve block — intraoral approach
-- **a. Palpate the foramen externally** below the **second premolar**, mid-height of the mandibular body, in line with the other two foramina.
-- **b. Retract the lower lip** and insert in the **inferior buccal sulcus at the first or second premolar**.
-- **c. Advance toward the foramen, aspirate, deposit 2–3 mL near it.**
-- **d. Massage the area** to aid spread.
-- *Endpoint:* numb lower lip and chin on that side, with the vermilion border intact for alignment.
-- *Pitfall:* infiltrating the lip directly for a lip laceration and losing the vermilion line you need to sew to.
-
-##### 12. Auricular block
-- **a. Great auricular and lesser occipital:** infiltrate **along the posterior border of sternocleidomastoid in the neck** — this covers the posterior and inferior ear.[^grabb11]
-- **b. Auriculotemporal and superficial temporal:** infiltrate **just anterior to the tragus**.
-- **c. Ring alternative at the ear base:** wheal at the **superior attachment**, advance subcutaneously down the **preauricular sulcus** injecting 2–3 mL on withdrawal; from the **lobule**, lay a line up the **postauricular sulcus** (2–3 mL). Total **6–10 mL** boxing in the auricle.
-- **d. Central ear, concha, or canal: infiltrate the conchal bowl and otic canal directly** — **Arnold's nerve** is not reached by a ring block.[^grabb11]
-- *Endpoint:* the whole auricle insensate, including the concha if you infiltrated it.
-- *Pitfall:* a textbook ring block followed by a patient who jumps when you touch the conchal bowl.
-
-##### 13. Tumescent infiltration
-- **a. Mix to protocol:** **300–1000 mg lidocaine per 1 L** of NS or LR with **epinephrine 1:500,000–1:100,000**, plus **~10 mEq/L bicarbonate**.[^grabb11][^klein]
-- **b. Infiltrate the subcutaneous and adipose plane** through a blunt cannula until the tissue is firm and blanched.
-- **c. Respect the tumescent ceiling separately from ordinary infiltration** — **55 mg/kg** is the ASDS guideline figure for liposuction; other studies recommend **45 mg/kg**, and **28 mg/kg if liposuction is not performed**.[^grabb11]
-- **d. Record the total lidocaine dose across the whole case.**
-- **e. Know when it peaks:** above the clavicle **~6 h, as late as 10–14 h**; below the clavicle **~12 h, as late as 12–24 h**.[^grabb11]
-- *Endpoint:* firm, blanched, anesthetized tissue with the cumulative milligram dose written down.
-- *Pitfall:* extrapolating the tumescent ceiling to ordinary infiltration. Those numbers only hold for dilute solution in a slow-absorbing plane.
-
-##### 14. Confirm the block before you cut
-- **a. Wait the agent's onset time** — 5–10 minutes for most facial blocks, **10–15 minutes** for wrist and forearm, longer for bupivacaine and for digits.
-- **b. Test pinprick across the whole intended field**, including the margins.
-- **c. Supplement the gap** rather than starting on a patchy block — a small local wheal at the deficient margin is usually enough.
-- **d. Re-document distal perfusion and sensation.**
-- *Endpoint:* the full field insensate to pinprick, perfusion confirmed, and the remaining dose ceiling known.
-- *Pitfall:* starting at five minutes because the patient says it feels numb. Test it.
-
-## Critical Steps
-
-- **Compute the maximum dose in milligrams before drawing up.** *Failure:* you dose by volume, exceed the ceiling on a second top-up, and produce the LAST you were watching for.
-- **Document the distal neurovascular exam before the block.** *Failure:* a pre-existing digital nerve injury becomes indistinguishable from yours, clinically and medicolegally.
-- **Aspirate before every injection and inject slowly in increments.** *Failure:* intravascular injection — the commonest avoidable cause of LAST, and it presents within minutes.
-- **Stop and redirect if the patient reports paresthesia before you inject.** *Failure:* intraneural injection with lasting sensory deficit or neuroma from a block meant to prevent pain.
-- **Deposit near a facial foramen, never into it.** *Failure:* direct needle trauma to the nerve, with numbness that outlasts the procedure by months.
-- **Keep digital block volume small and non-circumferential.** *Failure:* a tense ring compresses the digital vessels and produces the ischemia epinephrine is wrongly blamed for.
-- **Know where the 20% lipid emulsion is and the dose for this weight, before the first injection.** *Failure:* you spend the first minutes of a cardiac arrest looking for a kit.
-- **Block proximal to an infected or contaminated field.** *Failure:* the block fails in acidic tissue and you have seeded a deeper plane.
-- **Test the field before you cut.** *Failure:* the patient learns your block was patchy at the same moment you do.
-
-## Attending Deviations
-
-*Attendings only. Each entry names the attending, the step they deviate at, and what they do instead — a deviation from [[#Steps]], not a restatement of it. Nothing is documented for this procedure yet; service technique is distilled into [[#Steps]] rather than attributed here.*
+#### Outcomes
+- WALANT outcomes. Patient anxiety, comfort and satisfaction are equal or better with WALANT than with sedation; postoperative pain is equivalent or better controlled, with equivalent or lower narcotic use.[^grabb11] Its scope has grown from trigger finger and carpal tunnel release to finger, hand and wrist fractures, PIP and MCP arthroplasty, and spaghetti wrist.
+- Regional versus general anesthesia, upper extremity. Regional blockade gives **better immediate postoperative analgesia, shorter time to ambulation, earlier discharge, and fewer unplanned admissions**, and often allows PACU phase I to be bypassed. **Total narcotic consumption is unchanged at 24, 48 and 72 h**: the benefit is confined to the immediate postoperative period.[^grabb11]
+- LAST. Incidence ~1 per 1,000–5,000 peripheral nerve blocks. 20% lipid emulsion has been in safety protocols since 2008; it sequesters anesthetic from heart and brain, shuttles it to skeletal muscle and liver for clearance, and has direct inotropic and pressor effects with postconditioning myocardial protection.[^grabb11][^asra]
+- Tumescent safety. Reported mortality from tumescent anesthesia has been almost exclusively in patients who also had general anesthesia for the same procedure. Ceilings differ by source and by whether liposuction is performed: 55 mg/kg (ASDS guideline, with liposuction), 45 mg/kg, and 28 mg/kg without liposuction.[^grabb11][^klein]
 
 ## Complications
-
 | Complication | Presentation | Management |
 |---|---|---|
-| **LAST** | See the protocol below | Stop, airway, benzodiazepine, **20% lipid emulsion**, modified ACLS |
-| **Intravascular injection** | Immediate prodrome — perioral tingling, metallic taste, tinnitus | Stop injecting; treat as LAST until proven otherwise |
-| **Nerve injury** | Lancinating pain on injection, then persistent numbness or dysesthesia in that distribution | Stop at the moment of pain; most needle injuries are neurapraxic and recover over weeks to months; document and follow |
-| **Digital ischemia** | Pale, cold, poorly refilling digit after a block | Release compressive dressings; **phentolamine** for epinephrine-related vasospasm; reassess perfusion serially |
-| **Vasovagal syncope** | Pallor, diaphoresis, bradycardia during or just after injection | Lay the patient flat, elevate legs; the reason to block supine |
-| **Hematoma** | Swelling at the injection site, commonest near the ulnar artery and cephalic vein | Direct pressure; aspirate before every injection to prevent |
-| **Infection** | Cellulitis or abscess at the injection site days later | Never inject through cellulitis; culture-directed antibiotics, drain if loculated |
-| **Failed or patchy block** | Sharp sensation at part of the field on testing | Supplement the deficient margin locally; reassess anatomy and remaining dose ceiling |
-| **Allergic reaction** | Urticaria, bronchospasm, angioedema — genuinely rare | Standard anaphylaxis management; switch classes; suspect **preservative** (metabisulfite, methylparaben) before the amide[^grabb11] |
-| **Methemoglobinemia** | Cyanosis unresponsive to oxygen, chocolate-brown blood, saturation gap — **benzocaine, prilocaine** | **Methylene blue**; stop the agent |
+| LAST | See the protocol below | Stop, airway, benzodiazepine, **20% lipid emulsion**, modified ACLS |
+| Intravascular injection | Immediate prodrome: perioral tingling, metallic taste, tinnitus | Stop injecting; treat as LAST until proven otherwise |
+| Nerve injury | Lancinating pain on injection, then persistent numbness or dysesthesia in that distribution | Stop at the moment of pain; most needle injuries are neurapraxic and recover over weeks to months; document and follow |
+| Digital ischemia | Pale, cold, poorly refilling digit after a block | Release compressive dressings; **phentolamine** for epinephrine-related vasospasm; reassess perfusion serially |
+| Vasovagal syncope | Pallor, diaphoresis, bradycardia during or just after injection | Lay the patient flat, elevate legs; the reason to block supine |
+| Hematoma | Swelling at the injection site, commonest near the ulnar artery and cephalic vein | Direct pressure; aspirate before every injection to prevent |
+| Infection | Cellulitis or abscess at the injection site days later | Never inject through cellulitis; culture-directed antibiotics, drain if loculated |
+| Failed or patchy block | Sharp sensation at part of the field on testing | Supplement the deficient margin locally; reassess anatomy and remaining dose ceiling |
+| Allergic reaction | Urticaria, bronchospasm, angioedema: genuinely rare | Standard anaphylaxis management; switch classes; suspect **preservative** (metabisulfite, methylparaben) before the amide[^grabb11] |
+| Methemoglobinemia | Cyanosis unresponsive to oxygen, chocolate-brown blood, saturation gap: **benzocaine, prilocaine** | **Methylene blue**; stop the agent |
 
-##### LAST — recognition
+##### LAST: Recognition
 
-- **Incidence ~1 per 1,000–5,000** peripheral nerve blocks. **Bupivacaine is the most cardiotoxic** agent.
-- **Early CNS excitation:** **perioral numbness and tingling, metallic taste, tinnitus, visual change, lightheadedness, agitation, dysarthria.**
-- **Progressive CNS:** muscle twitching → **seizures** → depression, coma, respiratory arrest.
-- **Cardiovascular, later and ominous:** hypertension and tachycardia → **bradycardia, conduction block, hypotension, ventricular arrhythmia, asystole**. With bupivacaine, **cardiac collapse can be the presenting event**.
-- **Timing:** usually within minutes, but **delayed up to 30–60 minutes** by tissue redistribution — and **6–24 hours** after tumescent infiltration.[^grabb11]
+- Incidence ~1 per 1,000–5,000 peripheral nerve blocks. **Bupivacaine is the most cardiotoxic** agent.
+- Early CNS excitation: **perioral numbness and tingling, metallic taste, tinnitus, visual change, lightheadedness, agitation, dysarthria.**
+- Progressive CNS: muscle twitching → **seizures** → depression, coma, respiratory arrest.
+- Cardiovascular, later and ominous: hypertension and tachycardia → **bradycardia, conduction block, hypotension, ventricular arrhythmia, asystole**. With bupivacaine, **cardiac collapse can be the presenting event**.
+- Timing: usually within minutes, but **delayed up to 30–60 minutes** by tissue redistribution; and **6–24 hours** after tumescent infiltration.[^grabb11]
 
-> [!danger] LAST treatment — ASRA protocol
-> 1. **Stop injecting.** Call for help; get the **lipid emulsion kit and crash cart**.
-> 2. **Airway:** 100% O₂, ventilate, intubate if needed. **Hypercarbia lowers the seizure threshold and hypoxia and acidosis worsen toxicity** — but avoid extreme hyperventilation, which causes a harmful respiratory alkalosis.
-> 3. **Seizures: benzodiazepines first line** — cardiac-stable. **Diazepam 0.1 mg/kg** or midazolam. **Limit propofol to small doses** and avoid it entirely if hemodynamically unstable.
-> 4. **20% lipid emulsion at the first sign of serious LAST**, immediately after securing the airway:
->    - **≥70 kg:** bolus **100 mL** over 2–3 min, then **200–250 mL over 15–20 min**.
->    - **<70 kg:** bolus **1.5 mL/kg** lean body weight over 2–3 min, then **0.25 mL/kg/min**.
->    - **Persistent instability:** re-bolus once or twice and/or **double the infusion to 0.5 mL/kg/min**.
+> [!danger] LAST treatment
+> 1. Stop injecting. Call for help; get the **lipid emulsion kit and crash cart**.
+> 2. Airway: 100% O₂, ventilate, intubate if needed. **Hypercarbia lowers the seizure threshold and hypoxia and acidosis worsen toxicity**; but avoid extreme hyperventilation, which causes a harmful respiratory alkalosis.
+> 3. Seizures: benzodiazepines first line: cardiac-stable. **Diazepam 0.1 mg/kg** or midazolam. **Limit propofol to small doses** and avoid it entirely if hemodynamically unstable.
+> 4. 20% lipid emulsion at the first sign of serious LAST, immediately after securing the airway:
+>    - ≥70 kg: bolus **100 mL** over 2–3 min, then **200–250 mL over 15–20 min**.
+>    - <70 kg: bolus **1.5 mL/kg** lean body weight over 2–3 min, then **0.25 mL/kg/min**.
+>    - Persistent instability: re-bolus once or twice and/or **double the infusion to 0.5 mL/kg/min**.
 >    - Continue **≥10–15 min after stability**; approximate upper limit **~12 mL/kg**.
-> 5. **Cardiac arrest — modified ACLS:** **epinephrine in reduced boluses ≤1 µg/kg**; **avoid vasopressin, calcium-channel blockers, β-blockers, and any further local anesthetic** (no lidocaine as an antiarrhythmic). **Amiodarone** for ventricular arrhythmia.
-> 6. **Refractory collapse → cardiopulmonary bypass or ECMO.** Prolonged resuscitation is often successful.
-> 7. **Monitor ≥4–6 h** after cardiovascular involvement, **≥2 h** after CNS-only events. Recurrence happens.
+> 5. Cardiac arrest: modified ACLS: **epinephrine in reduced boluses ≤1 µg/kg**; **avoid vasopressin, calcium-channel blockers, β-blockers, and any further local anesthetic** (no lidocaine as an antiarrhythmic). **Amiodarone** for ventricular arrhythmia.
+> 6. Refractory collapse → cardiopulmonary bypass or ECMO. Prolonged resuscitation is often successful.
+> 7. Monitor ≥4–6 h after cardiovascular involvement, **≥2 h** after CNS-only events. Recurrence happens.
 
 Confirm the current ASRA checklist card and your institution's kit location at the point of care.[^asra]
 
-## Disposition & Follow-Up
+## Related
+- Pathology: [[Compartment Syndrome (Pathology)]] · [[Facial Trauma (Pathology)]]
+- Procedures: [[Dermoid Cyst Excision (Procedure)]] · [[Digital Nerve Repair (Procedure)]] · [[Distal Biceps Repair (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]] · [[Postauricular Mass Excision (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
+- Consults: [[Auricular Hematoma (Consult)]] · [[Extravasation Injury (Consult)]] · [[Facial Laceration (Consult)]] · [[Finger Laceration (Consult)]] · [[Scalp Laceration (Consult)]] · [[Tongue Laceration (Consult)]]
+- Pre-reorganization version: [[Local Anesthesia and Nerve Blocks (Procedure) (Long Form)|Long Form]]
 
-- **Routine block, no event → discharge from the clinic or ED** once the procedure is done and distal perfusion and sensation are re-documented.
-- **After a LAST event → admit and monitor**: **≥4–6 h** with cardiovascular involvement, **≥2 h** for CNS-only symptoms, on telemetry. Recurrence after apparent recovery is described.
-- **After tumescent infiltration → the peak is late.** Above the clavicle, peak plasma lidocaine is at **~6 h and can be as late as 10–14 h**; below the clavicle, **~12 h, as late as 24 h**. Office-based patients can be **discharged before their peak** — brief them and their companion on LAST symptoms explicitly, and set the threshold for return low.[^grabb11]
-- **What the patient is told to watch for:** ringing in the ears, metallic taste, numbness around the mouth, dizziness, confusion, twitching, palpitations → **call or return immediately**.
-- **When the block wears off:** give the expected duration for the agent used and tell them to take oral analgesia **before** it does. Warn that a long-acting block leaves the part numb and unprotected — **no heat, no tight dressings, no driving** with an anesthetized hand.
-- **Digital blocks:** the patient checks the finger for color and warmth; **pale, cold, or painful → return the same day**.
-- **Nerve deficit persisting beyond the expected duration → clinic review.** Document the distribution and follow serially; most needle injuries are neurapraxic.
-- **Follow-up interval** is set by the procedure the block enabled, not by the block — laceration and nail-bed repairs per [[Laceration Repair]], fractures per their own protocol.
-
-## Pearls
-
-- **Compute the milligrams first.** 1% = 10 mg/mL. A 70 kg adult tolerates roughly **30 mL of 1% plain lidocaine** at the conservative 4.5 mg/kg ceiling.
-- **Dose on lean body weight**, per ASRA, especially for well-vascularized low-adipose planes.
-- **The three facial foramina line up on the mid-pupillary line** — supraorbital, infraorbital, mental. One landmark, three blocks.
-- **Intraoral beats percutaneous** for infraorbital and mental blocks: less painful, and your external finger is the backstop.
-- **Buffer, warm, use a 27–30 g needle, and inject slowly** — those four together do more for comfort than any choice of agent.
-- **Median nerve at the wrist: enter just ulnar to palmaris longus.** The nerve sits radial to or beneath it, and paresthesia before injection means go more ulnar still.
-- **The dorsal cutaneous branch of the ulnar nerve leaves 6–8 cm proximal to the ulnar styloid** — a wrist block misses it without a dorsal wheal.
-- **The superficial radial nerve is a field, not a point.** Lay a bracelet.
-- **Epinephrine is safe in the digit** in healthy patients; **phentolamine** is the rescue that the 3,110-case Dalhousie series never needed.[^walant]
-- **Volume, not epinephrine, is what strangles a finger.** Keep digital blocks small and non-circumferential.
-- **Blocks fail in infected, acidic tissue** — block proximal.
-- **Regional blocks on the face preserve wound geometry** at the vermilion, eyebrow and lid margin. **Never shave the eyebrow.**
-- **Arnold's nerve is why the conchal bowl still hurts** after a textbook auricular ring block.
-- **Bupivacaine is long-acting and the most cardiotoxic** — lower ceiling, incremental injection.
-- **Tumescent LAST is late LAST.** The patient may be at home when the level peaks.
-- **A "caine allergy" is usually epinephrine, a preservative, or a faint.** Ask what actually happened.
-
-## Exam Points
-
-- **Mechanism:** local anesthetics bind the **intracellular side of voltage-gated Na⁺ channels**. Order of blockade: **pain and temperature → touch → pressure → motor**.
-- **Onset ← pKa · potency ← lipid solubility · duration ← protein binding.**
-- **Amides have two "i"s and are metabolized by the liver; esters are metabolized by plasma pseudocholinesterase to PABA and cause more allergy.** No cross-reactivity.
-- **Max doses (Grabb Table 11.1): lidocaine 5 plain / 7 with epi · mepivacaine 5 / 7 · bupivacaine 2 / 3 · ropivacaine 3 / 3 · prilocaine 8 / 8 mg/kg.** The conservative lidocaine figure taught elsewhere is **4.5 mg/kg plain**.[^doses]
-- **Epinephrine 1:100,000 = 10 µg/mL; 1:200,000 = 5 µg/mL.**
-- **Each finger has four digital nerves** at 2, 4, 8 and 10 o'clock; the **volar pair supplies the pulp and the dorsal tip and nail bed**.
-- **Median nerve lies radial to or beneath palmaris longus** at the wrist; enter **just ulnar** to PL.
-- **Dorsal cutaneous branch of the ulnar nerve arises 6–8 cm proximal to the ulnar styloid.**
-- **Superficial radial nerve pierces the deep fascia 6–9 cm proximal to the radial styloid.**
-- **Five nerves supply the ear:** great auricular, lesser occipital, auriculotemporal, superficial temporal, and **Arnold's (vagus)** to the canal and concha.
-- **LAST prodrome: perioral numbness, metallic taste, tinnitus.** Incidence ~1 per 1,000–5,000 blocks. **Bupivacaine is most cardiotoxic.**
-- **LAST treatment: stop, airway, benzodiazepine for seizures, 20% lipid emulsion.** In arrest, **epinephrine ≤1 µg/kg**, **no vasopressin**, **no further local anesthetic**.
-- **Tumescent lidocaine ceiling 55 mg/kg (ASDS, with liposuction); 45 mg/kg and 28 mg/kg without liposuction** in other studies. **Peak is 6–14 h above the clavicle, 12–24 h below.**
-- **Benzocaine and prilocaine cause methemoglobinemia → methylene blue.**
-- **Migraine trigger-site block has a PPV of 0.89** when pain falls to 0–1/10 within 12 h.
-- **Regional blockade is contraindicated where motor function is needed** — nerve transfers requiring fascicle stimulation, tenolysis.
-
-## Outcomes & Evidence
-
-- **Epinephrine in the digit.** The Dalhousie Project studied **3,110 consecutive elective injections of low-dose epinephrine (≤1:100,000) in the hand and fingers** and recorded **zero digital infarctions and no phentolamine rescues** — the evidentiary basis for abandoning the old prohibition and for WALANT.[^walant] Grabb concurs that epinephrine is safe near end arteries with extremely low complication rates.[^grabb11]
-- **WALANT outcomes.** Patient anxiety, comfort and satisfaction are **equal or better** with WALANT than with sedation; postoperative pain is **equivalent or better controlled**, with **equivalent or lower narcotic use**.[^grabb11] Its scope has grown from trigger finger and carpal tunnel release to finger, hand and wrist fractures, PIP and MCP arthroplasty, and spaghetti wrist.
-- **Regional versus general anesthesia, upper extremity.** Regional blockade gives **better immediate postoperative analgesia, shorter time to ambulation, earlier discharge, and fewer unplanned admissions**, and often allows PACU phase I to be bypassed. **Total narcotic consumption is unchanged at 24, 48 and 72 h** — the benefit is confined to the immediate postoperative period.[^grabb11]
-- **LAST.** Incidence ~**1 per 1,000–5,000** peripheral nerve blocks. **20% lipid emulsion** has been in safety protocols since **2008**; it sequesters anesthetic from heart and brain, shuttles it to skeletal muscle and liver for clearance, and has **direct inotropic and pressor effects** with postconditioning myocardial protection.[^grabb11][^asra]
-- **Tumescent safety.** Reported mortality from tumescent anesthesia has been **almost exclusively in patients who also had general anesthesia** for the same procedure. Ceilings differ by source and by whether liposuction is performed: **55 mg/kg** (ASDS guideline, with liposuction), **45 mg/kg**, and **28 mg/kg without liposuction**.[^grabb11][^klein]
-- **Nerve blocks as a diagnostic test.** Terminal trigeminal branch blocks identify migraine trigger sites with a **positive predictive value of 0.89**.[^grabb11]
-
-## History
-
-- **Amino-esters first.** Cocaine, the original local anesthetic, is an amino-ester; the ester class — procaine, chloroprocaine, tetracaine, benzocaine — carries the higher allergy rate through its **PABA** metabolite.[^grabb11]
-- **The end-artery prohibition.** "No epinephrine in fingers, toes, penis, nose or ears" was taught for decades on the theory that vasoconstriction of small-calibre end arteries would cause critical ischemia and necrosis. **Current evidence demonstrates the contrary.**[^grabb11]
-- **2005 — the Dalhousie Project** publishes 3,110 consecutive elective epinephrine injections in the hand and fingers with no digital infarctions, ending the prohibition in practice and opening the way to WALANT.[^walant]
-- **Klein and the tumescent technique** establish that very dilute lidocaine with epinephrine in the subcutaneous plane is absorbed slowly enough to permit doses far above conventional ceilings — a specialized limit, not a general one.[^klein]
-- **2008 — 20% lipid emulsion enters LAST safety protocols**, and the ASRA checklist becomes the standard of care for recognition and treatment.[^grabb11][^asra]
-- **WALANT expands** from soft-tissue procedures into bony work and complex soft-tissue reconstruction, shifting hand surgery away from tourniquet-and-sedation as the default.[^grabb11]
-
-## My Notes
-
-*(Anything you pick up at the table or on rounds. Date entries so they can be promoted into the sections above later.)*
-
-## Links
-
-- [[Laceration Repair]]
-- [[Facial Trauma (Pathology)|Facial Injuries]]
-- [[Hand Splinting (Procedure)|Splinting]]
-- [[Hand Fracture CRPP (Procedure)|Closed Reduction and Percutaneous Pinning (CRPP)]]
-- [[Metacarpal Fracture Fixation (Procedure)|Metacarpal Fracture Management]]
-- [[Finger Laceration (Consult)|Finger Laceration]]
-- [[Digital Nerve Repair (Procedure)|Digital Nerve Repair]]
-- Grabb & Smith, 9th ed., Part 1, Ch. **11 — Principles of Local and Regional Anesthesia and Procedural Sedation** (Treiser & Medina): pharmacology, Tables 11.1/11.3/11.4, LAST and lipid emulsion, minor nerve blocks of the face and hand, ear anatomy, tumescent anesthesia, WALANT, regional blocks, procedural sedation
-- Janis, *Essentials of Plastic Surgery* — local anesthetics and nerve blocks
+## Sources
+- Grabb 9e, Ch 11: Principles of Local and Regional Anesthesia and Procedural Sedation
+- Green's 8e, Ch 1: Anesthesia
+- Neligan 5e, Ch V1-10: Anesthesia and pain management in plastic surgery
+- Neligan 5e, Ch V2-5: Anatomic blocks of the face and neck
+- Neligan 5e, Ch V2-6: Local anesthesia
+- Neligan 5e, Ch V6-4: Anesthesia for upper extremity surgery
+- Janis 3e, Ch 12: Anesthesia
+- Operative Techniques 3e, Ch P3-01: Local Anesthesia of the Face
+- Operative Techniques 3e, Ch P6-01: Anesthesia and Emergency Procedures
+- Operative Techniques 3e, Ch P7-01: Femoral and Adductor Canal Blocks
+- Operative Techniques 3e, Ch P7-02: Popliteal Nerve Blocks
+- Operative Techniques 3e, Ch P7-03: Ankle Block
+- Michigan Manual 2e, Ch 10: Local Anesthetics
 
 [^grabb11]: Treiser MD, Medina M. Principles of Local and Regional Anesthesia and Procedural Sedation. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 1, Ch. 11. Source for the amide/ester classification and allergy data, Table 11.1 weight-based maxima and durations, Table 11.3 minor nerve block concentrations and volumes, epinephrine near end arteries, the median nerve entry point ulnar to palmaris longus and the intraneural paresthesia rule, ulnar dorsal cutaneous branch at 6–8 cm proximal to the ulnar styloid, superficial radial nerve piercing deep fascia 6–9 cm proximal to the radial styloid, single-injection digital block at the A1 pulley, the five nerves of the ear and Arnold's nerve requiring conchal and canal infiltration, tumescent composition and the 55/45/28 mg/kg ceilings with peak timing, LAST treatment including diazepam 0.1 mg/kg and the vasopressin caution, WALANT outcomes, regional-versus-general outcomes, migraine trigger-site PPV 0.89, and the contraindications to regional blockade where motor function is required.
 [^asra]: Neal JM, et al. ASRA 2020 Checklist for Managing Local Anesthetic Systemic Toxicity. *Reg Anesth Pain Med.* 2021;46(1):81–82. Source of the 20% lipid emulsion dosing and the modified ACLS recommendations. *[Confirm the current checklist card at the point of care.]* [DOI](https://doi.org/10.1136/rapm-2020-101986)

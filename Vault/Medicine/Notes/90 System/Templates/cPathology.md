@@ -1,104 +1,53 @@
+<%*
+const regions = ["hand","craniofacial","head-neck","breast","trunk","lower-extremity","skin","aesthetic","general"];
+const folders = ["Hand","Craniofacial","Head & Neck","Breast","Trunk","Lower Extremity","Skin","Aesthetic","General"];
+let name = tp.file.title.startsWith("Untitled") ? await tp.system.prompt("Name (Title Case, no suffix)") : tp.file.title.replace(/\s*\((Pathology|Procedure|Consult|Reference)\)$/, "");
+const region = await tp.system.suggester(folders, regions);
+await tp.file.move("Notes/10 Clinical/" + folders[regions.indexOf(region)] + "/" + name + " (Pathology)");
+-%>
 ---
-Title: ''
-aliases: null
-Authors: '
-
-  '
-Month: '
-
-  '
-Year: '
-
-  '
-Publisher: '
-
-  '
-Event: ''
-Location: ''
-Type: null
-Status: null
-Group: null
-DOI: null
-PMID: ''
-PMCID: ''
-Volume: ''
-Issue: ''
-Pages: ''
-Date Created: ''
-Date Modified: ''
-setting: operative
-page_type: pathology
-tags:
-- Clinical
-- Clinical/Pathology
-Project: null
+type: pathology
+region: <% region %>
+status: stub
+created: <% tp.file.creation_date("YYYY-MM-DD") %>
+updated: <% tp.date.now("YYYY-MM-DD") %>
+aliases:
+  - <% name %>
+source: []
+attendings: []
+tags: []
 ---
-
-> [!summary]+ Contents
-> **Know** — [[#Overview]] · [[#Epidemiology & Risk Factors]] · [[#Pathophysiology]] · [[#Anatomy]]
-> **Recognize** — [[#Presentation & Examination]] · [[#Workup]] · [[#Differential Diagnosis]]
-> **Decide** — [[#Classification & Decision Making]] · [[#Management]]
-> **After** — [[#Complications]]
-> **Retain** — [[#Pearls]] · [[#Exam Points]] · [[#Outcomes & Evidence]] · [[#History]]
-> **Mine** — [[#My Notes]] · [[#Links]]
-
 ## Overview
-
-> [!abstract] At a glance
-> What the condition is, what drives it, and the decision it forces.
-
-## Epidemiology & Risk Factors
-
-## Pathophysiology
+%% 3–6 bullets: what it is, who gets it, what decision it forces %%
 
 ## Anatomy
 
-> [!info] 
+## Embryology
+%% Only if relevant; delete otherwise %%
 
-## Presentation & Examination
+## Presentation
 
-*Symptoms, signs, and the named exam maneuvers with what a positive result means.*
+## Physical Exam
 
 ## Workup
+%% Imaging, labs; #### Differential at the end %%
 
-##### Imaging
-
-##### Laboratory
-
-##### Histology / tissue diagnosis
-
-## Classification & Decision Making
-
-## Differential Diagnosis
-
-| Entity | What distinguishes it | How to confirm |
-|---|---|---|
+## Classification
 
 ## Management
-
-##### Nonoperative
-
-##### Operative
-
-*Link to the procedure page rather than restating its Steps.*
+%% #### Nonoperative / #### Operative. Link the Procedure page rather than restating its steps %%
 
 ## Complications
 
-*Of the disease and of its treatment — each with presentation and management.*
-
-| Complication | How it presents | Management |
-|---|---|---|
-
 ## Pearls
 
-## Exam Points
+## Attending Preferences
+%% ### Dr. Name → #### YYYY-MM-DD → bullets %%
 
-## Outcomes & Evidence
+## Related
+- Procedures:
+- Consults:
+- Papers:
 
-## History
+## Sources
 
-## My Notes
-
-*(Anything you pick up in clinic or on rounds. Date entries so they can be promoted into the sections above later.)*
-
-## Links

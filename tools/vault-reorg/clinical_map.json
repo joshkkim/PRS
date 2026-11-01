@@ -1,0 +1,738 @@
+{
+ "Free Flap Take-Back and Microvascular Salvage": {
+  "title": "Free Flap Take-Back",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": ""
+ },
+ "Central Venous Catheter": {
+  "title": "Central Line Placement",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": "retype consult\u2192op (bedside)"
+ },
+ "Line Removal": {
+  "title": "Line Removal",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": "retype consult\u2192op (bedside)"
+ },
+ "Tissue Expander Removal - Exchange": {
+  "title": "Tissue Expander Exchange",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": ""
+ },
+ "Tissue Expander": {
+  "title": "Tissue Expander Placement",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": ""
+ },
+ "DermaClose Exchange": {
+  "title": "DermaClose Placement",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Skin",
+  "note": ""
+ },
+ "Chronic Wound": {
+  "title": "Chronic Wound",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "General",
+  "note": ""
+ },
+ "Necrotizing Soft Tissue Infection Debridement and Reconstruction": {
+  "title": "NSTI Debridement",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": "alias: Necrotizing Soft Tissue Infection"
+ },
+ "Wound Vacuum": {
+  "title": "Negative Pressure Wound Therapy",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": "retype consult\u2192op (bedside); alias Wound Vac"
+ },
+ "Nerve Blocks and Local Anesthesia": {
+  "title": "Local Anesthesia and Nerve Blocks",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": "retype consult\u2192op (bedside)"
+ },
+ "Keloids": {
+  "title": "Keloid",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Skin",
+  "note": ""
+ },
+ "Scar": {
+  "title": "Scar",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Skin",
+  "note": ""
+ },
+ "Skin Graft": {
+  "title": "Skin Graft",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": ""
+ },
+ "Regenerative Peripheral Nerve Interface": {
+  "title": "Regenerative Peripheral Nerve Interface",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": "alias RPNI"
+ },
+ "Digital Nerve Repair": {
+  "title": "Digital Nerve Repair",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Hand",
+  "note": ""
+ },
+ "Hardware Removal": {
+  "title": "Hardware Removal",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": ""
+ },
+ "Preoperative Optimization": {
+  "title": "Preoperative Optimization",
+  "type": "reference",
+  "suffix": "Reference",
+  "region": "General",
+  "note": "does not fit Dx"
+ },
+ "Rheumatoid Arthritis": {
+  "title": "Rheumatoid Arthritis",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": ""
+ },
+ "Extremity Ischemia": {
+  "title": "Extremity Ischemia",
+  "type": "consult",
+  "suffix": "Consult",
+  "region": "Hand",
+  "note": ""
+ },
+ "Compartment Syndrome": {
+  "title": "Compartment Syndrome",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": ""
+ },
+ "Distal Radius Fracture": {
+  "title": "Distal Radius Fracture",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": ""
+ },
+ "Distal Radius Fracture Open Reduction and Internal Fixation": {
+  "title": "Distal Radius ORIF",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Hand",
+  "note": ""
+ },
+ "Cellulitis": {
+  "title": "Cellulitis",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "General",
+  "note": ""
+ },
+ "Septic Arthritis": {
+  "title": "Septic Arthritis",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": ""
+ },
+ "Carpal Tunnel Syndrome": {
+  "title": "Carpal Tunnel Syndrome",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": ""
+ },
+ "Carpal Tunnel Release": {
+  "title": "Carpal Tunnel Release",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Hand",
+  "note": ""
+ },
+ "Cubital Tunnel Syndrome": {
+  "title": "Cubital Tunnel Syndrome",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": ""
+ },
+ "Finger Amputation and Debridement": {
+  "title": "Revision Amputation",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Hand",
+  "note": "alias Finger Amputation"
+ },
+ "Finger Laceration": {
+  "title": "Finger Laceration",
+  "type": "consult",
+  "suffix": "Consult",
+  "region": "Hand",
+  "note": ""
+ },
+ "Thenar Flap": {
+  "title": "Thenar Flap",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Hand",
+  "note": ""
+ },
+ "Bone Grafting": {
+  "title": "Bone Graft",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": ""
+ },
+ "Mallet Finger": {
+  "title": "Mallet Finger",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": ""
+ },
+ "Splinting": {
+  "title": "Hand Splinting",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Hand",
+  "note": "retype consult\u2192op (bedside)"
+ },
+ "Carpometacarpal Osteoarthritis": {
+  "title": "Thumb CMC Arthritis",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": "alias Carpometacarpal Osteoarthritis"
+ },
+ "Metacarpal Fracture Management": {
+  "title": "Metacarpal Fracture Fixation",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Hand",
+  "note": "overlaps CRPP tracks C\u2013D"
+ },
+ "Metacarpal Fracture": {
+  "title": "Metacarpal Fracture",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": ""
+ },
+ "Distal Phalanx Fracture": {
+  "title": "Distal Phalanx Fracture",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": ""
+ },
+ "Closed Reduction and Percutaneous Pinning (CRPP)": {
+  "title": "Hand Fracture CRPP",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Hand",
+  "note": "alias CRPP; Track F (Kapandji) belongs with Distal Radius"
+ },
+ "Trigger Finger": {
+  "title": "Trigger Finger",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": ""
+ },
+ "de Quervain's Tenosynovitis": {
+  "title": "De Quervain Tenosynovitis",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": ""
+ },
+ "Trigger Finger Release": {
+  "title": "Trigger Finger Release",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Hand",
+  "note": ""
+ },
+ "de Quervain's Release": {
+  "title": "De Quervain Release",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Hand",
+  "note": ""
+ },
+ "Distal Bicep Rupture Repair": {
+  "title": "Distal Biceps Repair",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Hand",
+  "note": ""
+ },
+ "Corticosteroid Injection": {
+  "title": "Hand Steroid Injection",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Hand",
+  "note": "retype consult\u2192op (bedside)"
+ },
+ "Triangular Fibrocartilage Complex Injury": {
+  "title": "TFCC Injury",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": "alias full name"
+ },
+ "Dupuytren's Disease": {
+  "title": "Dupuytren Disease",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Hand",
+  "note": ""
+ },
+ "Fat Grafting": {
+  "title": "Fat Grafting",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Aesthetic",
+  "note": ""
+ },
+ "Rhinoplasty": {
+  "title": "Rhinoplasty",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Aesthetic",
+  "note": ""
+ },
+ "Blepharoplasty": {
+  "title": "Blepharoplasty",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Aesthetic",
+  "note": ""
+ },
+ "Abdominoplasty and Panniculectomy": {
+  "title": "Abdominoplasty and Panniculectomy",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Trunk",
+  "note": ""
+ },
+ "Velopharyngeal Insufficiency": {
+  "title": "Velopharyngeal Insufficiency Surgery",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": "SPLIT: Dx + \"VPI Surgery (Op)\" (6 tracks)"
+ },
+ "Vascular Malformation Excision": {
+  "title": "Vascular Malformation Excision",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Skin",
+  "note": ""
+ },
+ "Earlobe Complex Closure": {
+  "title": "Earlobe Repair",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Head & Neck",
+  "note": ""
+ },
+ "Accessory Tragus Excision": {
+  "title": "Accessory Tragus Excision",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": ""
+ },
+ "Cranioplasty": {
+  "title": "Cranioplasty",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": ""
+ },
+ "Craniosynostosis": {
+  "title": "Craniosynostosis",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Craniofacial",
+  "note": ""
+ },
+ "Posterior Cranial Vault Reconstruction": {
+  "title": "Posterior Vault Remodeling",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": ""
+ },
+ "Cleft Rhinoplasty": {
+  "title": "Cleft Rhinoplasty",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": ""
+ },
+ "Alveolar Bone Graft": {
+  "title": "Alveolar Bone Graft",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": ""
+ },
+ "Cleft Palate Repair": {
+  "title": "Cleft Palate Repair",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": ""
+ },
+ "Cleft Lip": {
+  "title": "Cleft Lip",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Craniofacial",
+  "note": "from (0) Sort"
+ },
+ "Cleft Lip Repair": {
+  "title": "Cleft Lip Repair",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": "from (0) Sort"
+ },
+ "Dermoid Cyst": {
+  "title": "Dermoid Cyst",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Craniofacial",
+  "note": "from (0) Sort"
+ },
+ "Dermoid Cyst Excision": {
+  "title": "Dermoid Cyst Excision",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": "from (0) Sort"
+ },
+ "DIEP Flap Breast Reconstruction": {
+  "title": "DIEP Flap",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Breast",
+  "note": ""
+ },
+ "Breast Implant (Prosthetic Reconstruction)": {
+  "title": "Implant-Based Breast Reconstruction",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Breast",
+  "note": "16k words; tracks B and E overlap Tissue Expander Exchange"
+ },
+ "Mastectomy": {
+  "title": "Mastectomy",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Breast",
+  "note": ""
+ },
+ "Breast Augmentation": {
+  "title": "Breast Augmentation",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Breast",
+  "note": ""
+ },
+ "Mastopexy": {
+  "title": "Mastopexy",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Breast",
+  "note": ""
+ },
+ "Breast Reduction": {
+  "title": "Breast Reduction",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Breast",
+  "note": ""
+ },
+ "Melanocytic Lesion Excision": {
+  "title": "Melanocytic Lesion Excision",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Skin",
+  "note": ""
+ },
+ "Cyst Resection": {
+  "title": "Cyst Excision",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Skin",
+  "note": ""
+ },
+ "Nevus Sebaceus of Jadassohn": {
+  "title": "Nevus Sebaceus Excision",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Skin",
+  "note": "op page under a Dx title"
+ },
+ "Cutaneous Squamous Cell Carcinoma": {
+  "title": "Cutaneous Squamous Cell Carcinoma",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Skin",
+  "note": "alias cSCC"
+ },
+ "Lesion Removal": {
+  "title": "Congenital Nevus Excision",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Skin",
+  "note": "content is CMN, title is generic"
+ },
+ "Post-Auricular Mass Excision": {
+  "title": "Postauricular Mass Excision",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Head & Neck",
+  "note": ""
+ },
+ "IV Infiltrate": {
+  "title": "Extravasation Injury",
+  "type": "consult",
+  "suffix": "Consult",
+  "region": "General",
+  "note": "= Phase 4 extravasation consult; alias IV Infiltrate"
+ },
+ "Bilateral Inferior Gluteal Artery Perforator Flap for Perineal Reconstruction": {
+  "title": "IGAP Flap Perineal Reconstruction",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Trunk",
+  "note": ""
+ },
+ "Lower Extremity Coverage Consult": {
+  "title": "Lower Extremity Coverage",
+  "type": "consult",
+  "suffix": "Consult",
+  "region": "Lower Extremity",
+  "note": ""
+ },
+ "Morel-Lavallee Lesion": {
+  "title": "Morel-Lavall\u00e9e Lesion",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Lower Extremity",
+  "note": ""
+ },
+ "Gastrocnemius Muscle Flap": {
+  "title": "Gastrocnemius Flap",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Lower Extremity",
+  "note": ""
+ },
+ "Soleus Muscle Flap": {
+  "title": "Soleus Flap",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Lower Extremity",
+  "note": ""
+ },
+ "Morel-Lavallee Lesion Debridement": {
+  "title": "Morel-Lavall\u00e9e Debridement",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Lower Extremity",
+  "note": ""
+ },
+ "Pressure Injury": {
+  "title": "Pressure Injury",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Trunk",
+  "note": ""
+ },
+ "Sacral Decubitus Ulcer Debridement": {
+  "title": "Pressure Injury Debridement",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Trunk",
+  "note": ""
+ },
+ "Pectoralis Flap": {
+  "title": "Pectoralis Major Flap",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Trunk",
+  "note": ""
+ },
+ "Paraspinous Flap": {
+  "title": "Paraspinous Flap",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Trunk",
+  "note": ""
+ },
+ "Hernia Repair": {
+  "title": "Abdominal Wall Reconstruction",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Trunk",
+  "note": "tracks C\u2013D (inguinal) split to \"Inguinal Hernia Repair (Op)\""
+ },
+ "Vertical Rectus Abdominis Myocutaneous flap": {
+  "title": "VRAM Flap",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Trunk",
+  "note": ""
+ },
+ "Scalp SCC Excision and Reconstruction": null,
+ "Scalp Reconstruction": {
+  "title": "Scalp Reconstruction",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Head & Neck",
+  "note": ""
+ },
+ "Fascia Lata Graft for Oral Commissure Suspension": {
+  "title": "Fascia Lata Commissure Suspension",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Head & Neck",
+  "note": ""
+ },
+ "Orbital Wall Fractures": {
+  "title": "Orbital Fracture",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Craniofacial",
+  "note": ""
+ },
+ "Facial Laceration": {
+  "title": "Facial Laceration",
+  "type": "consult",
+  "suffix": "Consult",
+  "region": "Head & Neck",
+  "note": ""
+ },
+ "Mandibular Fixation": {
+  "title": "Mandible ORIF and MMF",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": ""
+ },
+ "Auricular Hematoma": {
+  "title": "Auricular Hematoma",
+  "type": "consult",
+  "suffix": "Consult",
+  "region": "Head & Neck",
+  "note": ""
+ },
+ "Zygomaticomaxillary Complex Fracture ORIF": {
+  "title": "ZMC Fracture ORIF",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": ""
+ },
+ "Nasal Fracture Fixation": {
+  "title": "Nasal Fracture Reduction",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": "retype consult\u2192op (bedside)"
+ },
+ "Scalp Laceration": {
+  "title": "Scalp Laceration",
+  "type": "consult",
+  "suffix": "Consult",
+  "region": "Head & Neck",
+  "note": ""
+ },
+ "Facial Injuries": {
+  "title": "Facial Trauma",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Craniofacial",
+  "note": "umbrella; has PPT placeholder"
+ },
+ "Mandibular Fracture": {
+  "title": "Mandible Fracture",
+  "type": "pathology",
+  "suffix": "Pathology",
+  "region": "Craniofacial",
+  "note": ""
+ },
+ "Tongue Laceration": {
+  "title": "Tongue Laceration",
+  "type": "consult",
+  "suffix": "Consult",
+  "region": "Head & Neck",
+  "note": ""
+ },
+ "Craniomaxillofacial Fracture Open Reduction and Internal Fixation": {
+  "title": "Facial Fracture ORIF",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Craniofacial",
+  "note": "5 links point to \"Craniomaxillofacial Fracture ORIF\""
+ },
+ "Chimeric Osseous Scapular Free Flap": {
+  "title": "Scapular Free Flap",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Head & Neck",
+  "note": ""
+ },
+ "Free Flap Debulking and Revision": {
+  "title": "Free Flap Debulking",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "General",
+  "note": ""
+ },
+ "Supercharged Jejunal Flap": {
+  "title": "Supercharged Jejunal Flap",
+  "type": "procedure",
+  "suffix": "Procedure",
+  "region": "Head & Neck",
+  "note": ""
+ }
+}
