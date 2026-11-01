@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - trunk/abdomen
+long: "[[VRAM Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Pelvic/perineal reconstruction after APR / pelvic exenteration, vaginal reconstruction, groin wounds.
@@ -243,6 +244,7 @@ tags:
 > On postoperative **CT of the abdomen/pelvis**, the transposed **VRAM muscle can be misread as a pelvic hematoma/collection**; correlate with the operative note before intervening.
 
 ## Related
+- Long form: [[VRAM Flap (Procedure, Long Form)]]
 - Procedures: [[Abdominal Wall Reconstruction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Gastrocnemius Flap (Procedure)]] · [[Gracilis Flap (Procedure)]] · [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[Soleus Flap (Procedure)]]
 - Consults: [[Wound Dehiscence (Consult)]]
 - Pre-reorganization version: [[VRAM Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
