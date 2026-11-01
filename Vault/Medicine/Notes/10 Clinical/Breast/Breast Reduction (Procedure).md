@@ -29,6 +29,7 @@ attendings:
 - Humphries
 tags:
 - breast/aesthetic
+long: "[[Breast Reduction (Procedure, Long Form)]]"
 ---
 ## Indications
 - Symptomatic macromastia: neck/back/shoulder pain, shoulder grooving, intertrigo/rashes, difficulty exercising, upper-extremity paresthesias, postural change, emotional or social distress; breast asymmetry; oncoplastic reduction.[^grabb63]
@@ -313,6 +314,7 @@ tags:
 > Humphries rows from `OPNOTEBBRMINORSUPERIOR` (signed **Laura S. Humphries, MD**: adolescent superomedial reduction, possible free nipple graft). Arnold rows from `ARNOLDBBR` ("Dr. Arnold was present and scrubbed"). `CFOPBBRDAVIS` is a resident (`CF*`) dictation for Dr. Davis's cases; `WISEPATTERNBREASTREDUCTION` and `BBROP` are unsigned; all three are folded into [[#Steps]], not attributed here. `AEOPBBRARNOLD`, `AEOPBBRCHENG`, and `GOOGEPROCBBR` are resident templates and were not used for attribution.
 
 ## Related
+- Long form: [[Breast Reduction (Procedure, Long Form)]]
 - Pathology: [[Gynecomastia (Pathology)]] · [[Macromastia (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]] · [[Tissue Expander Exchange (Procedure)]]
 - Consults: [[Breast Hematoma (Consult)]]
