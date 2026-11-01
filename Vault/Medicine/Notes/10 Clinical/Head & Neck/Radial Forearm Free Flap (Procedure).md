@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - microsurgery
+long: "[[Radial Forearm Free Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Thin, pliable, sensate coverage: oral cavity (tongue, floor of mouth), pharynx (tubed), lip, nasal lining, penile reconstruction[^flaps47]
@@ -97,6 +98,7 @@ tags:
 | Conspicuous donor scar | | Counsel[^flaps47] |
 
 ## Related
+- Long form: [[Radial Forearm Free Flap (Procedure, Long Form)]]
 - Procedures: [[ALT Free Flap (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Lip Reconstruction (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]]
 - Consults: [[Flap Compromise (Consult)]]
 
