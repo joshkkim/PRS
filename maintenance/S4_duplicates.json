@@ -1,0 +1,1080 @@
+[
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "extremity biopsy incisions are longitudinal (melanoma card and general card)",
+"keep": "pzOrGODOF9",
+"notes": [
+{
+"guid": "pzOrGODOF9",
+"ch": [
+17
+],
+"text": "Melanoma biopsy incisions on the extremity should be oriented longitudinally.",
+"imgs": 3,
+"res": 3,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "c3TYCsgYnv",
+"ch": [
+1
+],
+"text": "Excisional and incisional biopsies on an extremity are oriented longitudinally.",
+"imgs": 0,
+"res": 1,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 1
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "three copies of the widened-scar card (two hand-written in ch 2, one in ch 3)",
+"keep": "3GCizHjkSS",
+"notes": [
+{
+"guid": "H?jR%I-{}.",
+"ch": [
+2
+],
+"text": "Widened scars are due to tension perpendicular to the wound and mobility during the maturation phase.",
+"imgs": 1,
+"res": 0,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+},
+{
+"guid": "h3jd3?wqD;",
+"ch": [
+2
+],
+"text": "Widened scars result from tension perpendicular to the wound and mobility during the maturation phase.",
+"imgs": 1,
+"res": 1,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+},
+{
+"guid": "3GCizHjkSS",
+"ch": [
+3
+],
+"text": "Widened scars result from wound tension perpendicular to the wound and mobility during the maturation phase.",
+"imgs": 2,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 2
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "smoking cessation 4 weeks before elective surgery; EGek4fzGD7 adds 4 weeks after",
+"keep": "EGek4fzGD7",
+"notes": [
+{
+"guid": "x*V3>Z71Ef",
+"ch": [
+2
+],
+"text": "Smoking cessation should occur 4 weeks prior to any elective operation.",
+"imgs": 1,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "EGek4fzGD7",
+"ch": [
+109
+],
+"text": "Tobacco and nicotine cessation runs from 4 weeks before surgery to 4 weeks after to reduce surgical site occurrences.",
+"imgs": 1,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 2
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "'type II is the most common Mathes-Nahai muscle type' carded in ch 4 and ch 7",
+"keep": "pWmUshZf+o",
+"notes": [
+{
+"guid": "pWmUshZf+o",
+"ch": [
+4
+],
+"text": "Mathes and Nahai type II is the most common type of muscle in the body.",
+"imgs": 6,
+"res": 4,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "UmVVJX0ZH5",
+"ch": [
+7
+],
+"text": "The most common Mathes and Nahai vascular pattern is type II.",
+"imgs": 1,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 4
+},
+{
+"kind": "identical",
+"rec": "delete",
+"why": "identical flap-delay card; PsdWUucl*X has the typo 'nonspecifc'",
+"keep": "m4Da=3vVhY",
+"notes": [
+{
+"guid": "m4Da=3vVhY",
+"ch": [
+4
+],
+"text": "One mechanism of flap delay is a nonspecific inflammatory reaction to initial procedure.",
+"imgs": 1,
+"res": 0,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+},
+{
+"guid": "PsdWUucl*X",
+"ch": [
+4
+],
+"text": "One mechanism of flap delay is a nonspecifc inflammatory reaction to initial procedure.",
+"imgs": 1,
+"res": 0,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+}
+],
+"ch": 4
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "septocutaneous perforators run in the intermuscular septa (osR1lxZ?pY, origin from a segmental artery, stays)",
+"keep": "L%e1J$)*=!",
+"notes": [
+{
+"guid": "L%e1J$)*=!",
+"ch": [
+4
+],
+"text": "Septocutaneous perforators are found in the fascial septa between muscles and are most abundant in thin long muscles of the extremities.",
+"imgs": 3,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+},
+{
+"guid": "OjPff_K[Q~",
+"ch": [
+7
+],
+"text": "Septocutaneous perforators traverses the septa between muscles en route to the skin.",
+"imgs": 0,
+"res": 0,
+"reps": 3,
+"lapses": 0,
+"ivl": 47,
+"susp": false,
+"hand": true
+}
+],
+"ch": 4
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "pedicled TRAM delay by ligating the inferior epigastric vessels",
+"keep": "xP6a9i6eSs",
+"notes": [
+{
+"guid": "xP6a9i6eSs",
+"ch": [
+4
+],
+"text": "Delay of a pedicled TRAM flap ligates the superficial and deep inferior epigastric arteries at a first stage.",
+"imgs": 4,
+"res": 3,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "orwt+Ky3iM",
+"ch": [
+68
+],
+"text": "A pedicled TRAM flap is surgically delayed by ligating the deep inferior epigastric vessels.",
+"imgs": 0,
+"res": 1,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 4
+},
+{
+"kind": "conflict",
+"rec": "fix",
+"why": "your Oct 26 cards say cancellous bone grafts are 'lamellar' and 'trabecular'; cancellous graft is trabecular, so Bvg-byvVz9 most likely meant cortical. Not a duplicate: fix the stem or delete",
+"keep": "",
+"notes": [
+{
+"guid": "Bvg-byvVz9",
+"ch": [
+6
+],
+"text": "Cancellous bone grafts are lamellar.",
+"imgs": 2,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "r&:wHVByy?",
+"ch": [
+6
+],
+"text": "Cancellous bone grafts are trabecular.",
+"imgs": 2,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 6
+},
+{
+"kind": "identical",
+"rec": "delete",
+"why": "identical Holm's-zones card",
+"keep": "Mfd|tZR0y!",
+"notes": [
+{
+"guid": "Mfd|tZR0y!",
+"ch": [
+7,
+68
+],
+"text": "The Holm's modification system is most applicable to deep inferior epigastric perforator (DIEP) flap perfusion zones.",
+"imgs": 4,
+"res": 0,
+"reps": 4,
+"lapses": 0,
+"ivl": 172,
+"susp": false,
+"hand": true
+},
+{
+"guid": "hMeR}],+@n",
+"ch": [
+7,
+68
+],
+"text": "The Holm's modification system is most applicable to deep inferior epigastric perforator (DIEP) flap perfusion zones.",
+"imgs": 3,
+"res": 0,
+"reps": 3,
+"lapses": 0,
+"ivl": 52,
+"susp": false,
+"hand": true
+}
+],
+"ch": 7
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "SIEA vs DIEP arterial thrombosis; the ch 68 card adds total flap loss",
+"keep": "Ticxo14YDJ",
+"notes": [
+{
+"guid": "dX44J+U0/F",
+"ch": [
+7
+],
+"text": "The SIEA flap is less reliable than the DIEP flap because of a higher risk of arterial thrombosis.",
+"imgs": 0,
+"res": 1,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "Ticxo14YDJ",
+"ch": [
+68
+],
+"text": "Compared with the DIEP flap, the SIEA flap has a higher rate of arterial thrombosis and total flap loss.",
+"imgs": 0,
+"res": 1,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 7
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "SIEA has the least donor-site morbidity / lowest bulge and hernia because the fascia is not violated",
+"keep": "PlTosUOzTH",
+"notes": [
+{
+"guid": "PlTosUOzTH",
+"ch": [
+68
+],
+"text": "The abdominal flap with the least donor site morbidity is the SIEA flap, because the fascia is not violated.",
+"imgs": 0,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "pxMJydxu+K",
+"ch": [
+7
+],
+"text": "Among abdominal flaps, the SIEA flap has the lowest risk of bulge and hernia because the rectus muscle and fascia are not incised.",
+"imgs": 0,
+"res": 1,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 7
+},
+{
+"kind": "identical",
+"rec": "delete",
+"why": "identical tissue-expansion card (L];@/|%&q% was untagged, no source field)",
+"keep": "Gg@*TseGPP",
+"notes": [
+{
+"guid": "Gg@*TseGPP",
+"ch": [
+10
+],
+"text": "In response to tissue expansion, muscle thickness decreases.",
+"imgs": 2,
+"res": 2,
+"reps": 2,
+"lapses": 0,
+"ivl": 23,
+"susp": false,
+"hand": true
+},
+{
+"guid": "L];@/|%&q%",
+"ch": [
+10
+],
+"text": "In response to tissue expansion, muscle thickness decreases.",
+"imgs": 1,
+"res": 0,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+}
+],
+"ch": 10
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "papillary and reticular layers of the dermis; the second adds thin vs thick",
+"keep": "7ZjjWdswuR",
+"notes": [
+{
+"guid": "yd:OeBdk7h",
+"ch": [
+10
+],
+"text": "The dermis is comprised of the papillary and reticular layers.",
+"imgs": 3,
+"res": 3,
+"reps": 2,
+"lapses": 0,
+"ivl": 23,
+"susp": false,
+"hand": true
+},
+{
+"guid": "7ZjjWdswuR",
+"ch": [
+17
+],
+"text": "The dermis has two zones: the thinner upper papillary layer and the thicker lower reticular dermis.",
+"imgs": 3,
+"res": 4,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 10
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "verruca vulgaris is caused by HPV (ch 80 and ch 17); each adds one detail",
+"keep": "52FbbcALJG",
+"notes": [
+{
+"guid": "52FbbcALJG",
+"ch": [
+80
+],
+"text": "Verruca vulgaris, the common wart, is most frequently caused by human papillomavirus, a nonenveloped double-stranded DNA virus.",
+"imgs": 1,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "4jY5JkIHPy",
+"ch": [
+17
+],
+"text": "Verruca vulgaris, the common wart, is caused by human papillomavirus and arises from the stratum granulosum.",
+"imgs": 1,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 17
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "cumulative UV exposure is the key SCC risk factor",
+"keep": "TkEbveYBRn",
+"notes": [
+{
+"guid": "zzkPBVKEu4",
+"ch": [
+17
+],
+"text": "For squamous cell carcinoma cumulative sun exposure matters most, whereas basal cell carcinoma also depends on UV timing, pattern, and amount.",
+"imgs": 2,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "TkEbveYBRn",
+"ch": [
+17
+],
+"text": "For squamous cell carcinoma, cumulative UV radiation exposure is the key risk factor, along with fair skin (Fitzpatrick 1 and 2).",
+"imgs": 2,
+"res": 4,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 17
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "after ZMC reduction, check / expect an orbital floor defect",
+"keep": "s=t4gKe3Wc",
+"notes": [
+{
+"guid": "s=t4gKe3Wc",
+"ch": [
+35
+],
+"text": "After reduction of a zygomaticomaxillary complex fracture, evaluation of the orbital floor should be conducted.",
+"imgs": 10,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "B2cuZTs$Ai",
+"ch": [
+35
+],
+"text": "Oftentimes, reduction of a zygomaticomaxillary complex fracture will reveal a significant orbital floor defect.",
+"imgs": 10,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 35
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "Keen approach is transoral, so it avoids a skin incision (nw3K-@`fzw, the incision detail, stays)",
+"keep": "B/a`t*:15L",
+"notes": [
+{
+"guid": "B/a`t*:15L",
+"ch": [
+35
+],
+"text": "The transoral approach to the zygomatic arch is known as the Keen approach.",
+"imgs": 8,
+"res": 3,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "yK$GK$1J>^",
+"ch": [
+35
+],
+"text": "The Keen approach to a zygomatic arch fracture avoids a skin incision.",
+"imgs": 10,
+"res": 3,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 35
+},
+{
+"kind": "garbled copy",
+"rec": "delete",
+"why": "rMG&bd[Drp is an ungrammatical copy of the zygomatic-arch coronal-incision card and wrongly implies routine coronal access after ZMC reduction",
+"keep": "L{lNh+fQ4e",
+"notes": [
+{
+"guid": "L{lNh+fQ4e",
+"ch": [
+35
+],
+"text": "Plating of a zygomatic arch will usually require a coronal incision for appropriate exposure.",
+"imgs": 20,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "rMG&bd[Drp",
+"ch": [
+35
+],
+"text": "After reduction of a zygomaticomaxillary complex fracture will usually require a coronal incision for appropriate exposure.",
+"imgs": 20,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 35
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "list of liposuction zones of adherence (ch 75 and ch 49/75)",
+"keep": "m(Gw4utV}E",
+"notes": [
+{
+"guid": "m(Gw4utV}E",
+"ch": [
+75
+],
+"text": "Zones of adherence with liposuction are the lateral gluteal depression, gluteal crease, distal-posterior thigh, mid-medial thigh, and inferolateral iliotibial tract.",
+"imgs": 8,
+"res": 3,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "xXRkar5fCT",
+"ch": [
+49,
+75
+],
+"text": "Liposuction zones of adherence: distal iliotibial tract, gluteal crease, lateral gluteal depression, mid medial thigh, distal posterior thigh.",
+"imgs": 7,
+"res": 3,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 49
+},
+{
+"kind": "check",
+"rec": "keep",
+"why": "two randomized fat-processing trials with 'no difference'; keep both unless they are the same trial (check the citations on the cards)",
+"keep": "",
+"notes": [
+{
+"guid": "RjK8tSkYtS",
+"ch": [
+49
+],
+"text": "Hanson (2022) randomized passive washing, active washing, and centrifugation and found no difference in complications or fat necrosis.",
+"imgs": 3,
+"res": 2,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "kL7dD4+8mW",
+"ch": [
+71
+],
+"text": "A randomized trial of two closed wash and filtration devices against Coleman centrifugation found no difference in fat necrosis.",
+"imgs": 0,
+"res": 1,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 49
+},
+{
+"kind": "overlap",
+"rec": "keep",
+"why": "both say a subglandular or subfascial pocket avoids animation deformity, but lhfmmC8sL2 also tests lower-pole correction and less pain",
+"keep": "",
+"notes": [
+{
+"guid": "lhfmmC8sL2",
+"ch": [
+62
+],
+"text": "The subglandular or subfascial pocket avoids animation deformity, better corrects constricted or ptotic lower poles, and hurts less.",
+"imgs": 12,
+"res": 5,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "UA5wwUaqwJ",
+"ch": [
+62
+],
+"text": "Animation deformity is unique to submuscular implants, and a subglandular or subfascial pocket prevents it.",
+"imgs": 7,
+"res": 4,
+"reps": 4,
+"lapses": 0,
+"ivl": 67,
+"susp": false,
+"hand": false
+}
+],
+"ch": 62
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "scapholunate is the most commonly injured wrist / intercarpal ligament (ch 87 and ch 78)",
+"keep": "WhI0ltlfrC",
+"notes": [
+{
+"guid": "WhI0ltlfrC",
+"ch": [
+87
+],
+"text": "The most frequently injured intercarpal ligament is the scapholunate ligament.",
+"imgs": 8,
+"res": 4,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "K8gH7BZkHY",
+"ch": [
+78
+],
+"text": "The scapholunate ligament is the most commonly injured wrist ligament.",
+"imgs": 4,
+"res": 3,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 78
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "Froment sign: FPL substitutes for a weak adductor pollicis",
+"keep": "qH4w8BN7Vh",
+"notes": [
+{
+"guid": "9ZKxlSFsqJ",
+"ch": [
+92
+],
+"text": "A Froment sign is greater thumb IP flexion during key pinch, as the FPL compensates for adductor pollicis weakness.",
+"imgs": 4,
+"res": 3,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "qH4w8BN7Vh",
+"ch": [
+78
+],
+"text": "A positive Froment sign, thumb IP flexion by the FPL when pinching paper, indicates weakness of the ulnar-innervated adductor pollicis.",
+"imgs": 4,
+"res": 4,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 78
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "below the arcuate line the posterior sheath is transversalis fascia only (BXAFq/h0wR, 'no distinct posterior sheath', stays)",
+"keep": "IO%ofi0;Tk",
+"notes": [
+{
+"guid": "IO%ofi0;Tk",
+"ch": [
+109
+],
+"text": "Below the arcuate line, the posterior sheath of the rectus muscle is the transversalis fascia.",
+"imgs": 8,
+"res": 3,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+},
+{
+"guid": "kDEMes6A/x",
+"ch": [
+109
+],
+"text": "Below the arcuate line, the posterior rectus sheath gets contributions from the transversalis fascia only.",
+"imgs": 5,
+"res": 4,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 109
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "composition of the posterior rectus sheath above the arcuate line",
+"keep": "nI)SnIFQ{E",
+"notes": [
+{
+"guid": "nI)SnIFQ{E",
+"ch": [
+109
+],
+"text": "Above the arcuate line, the posterior sheath of the rectus muscle is the internal oblique, transverse abdominis, and transversalis fascia.",
+"imgs": 8,
+"res": 3,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+},
+{
+"guid": "hUGGV1nMHz",
+"ch": [
+109
+],
+"text": "Above the arcuate line, the posterior rectus sheath is the internal oblique aponeurosis and transversalis fascia, plus some transversus.",
+"imgs": 5,
+"res": 4,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": false
+}
+],
+"ch": 109
+},
+{
+"kind": "same fact",
+"rec": "merge",
+"why": "ischial pressure ulcers recur: use flaps that can be re-elevated",
+"keep": "eA^Ow::P)c",
+"notes": [
+{
+"guid": "eA^Ow::P)c",
+"ch": [
+113
+],
+"text": "Patients with spinal cord injuries or ischial pressure ulcers are most prone to recurrence; use flaps that enable elevation and readvanacement.",
+"imgs": 5,
+"res": 2,
+"reps": 11,
+"lapses": 1,
+"ivl": 60,
+"susp": false,
+"hand": true
+},
+{
+"guid": "P{?9|[a[S6",
+"ch": [
+113
+],
+"text": "Ischial pressure ulcers have a high rate of recurrence and should be reconstructed with flaps that allow for repeated elevation and advancement.",
+"imgs": 6,
+"res": 2,
+"reps": 7,
+"lapses": 0,
+"ivl": 63,
+"susp": false,
+"hand": true
+}
+],
+"ch": 113
+},
+{
+"kind": "same instrument",
+"rec": "merge",
+"why": "two Ruskin rongeur cards",
+"keep": "t9dY/NQaNp",
+"notes": [
+{
+"guid": "t9dY/NQaNp",
+"ch": [],
+"text": "Ruskin Rongeur, Cutting / Dissecting, Cutting or \"biting\" bone",
+"imgs": 1,
+"res": 0,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+},
+{
+"guid": "s/s)+@&+sI",
+"ch": [],
+"text": "Ruskin Rongeur, Cutting and Dissecting, Nibbling bone pieces",
+"imgs": 1,
+"res": 0,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+}
+],
+"ch": 0
+},
+{
+"kind": "same instrument",
+"rec": "merge",
+"why": "two Sims uterine sound cards",
+"keep": "KEh+MDlOdc",
+"notes": [
+{
+"guid": "KEh+MDlOdc",
+"ch": [],
+"text": "Sims Uterine Sound, Accessory, Depth measurement of intrauterine cavity",
+"imgs": 1,
+"res": 0,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+},
+{
+"guid": "y3iC/[V>L&",
+"ch": [],
+"text": "Sims Uterine Sound, Probing and Dilating, Measuring the Depth of the intrauterine cavity",
+"imgs": 1,
+"res": 0,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+}
+],
+"ch": 0
+},
+{
+"kind": "same instrument",
+"rec": "merge",
+"why": "two Senn retractor cards",
+"keep": "BZT]=R>B^|",
+"notes": [
+{
+"guid": "BZT]=R>B^|",
+"ch": [],
+"text": "Senn Retractor, Exposing / Retracing, Retracting skin, common in hand surgery",
+"imgs": 1,
+"res": 0,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+},
+{
+"guid": "cwfLL^E;-z",
+"ch": [],
+"text": "Senn Retractor",
+"imgs": 1,
+"res": 0,
+"reps": 0,
+"lapses": 0,
+"ivl": 0,
+"susp": false,
+"hand": true
+}
+],
+"ch": 0
+}
+]

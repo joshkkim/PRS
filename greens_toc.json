@@ -1,0 +1,422 @@
+{
+ "1": {
+  "part": "I",
+  "title": "Anesthesia",
+  "start": 11,
+  "book": "greens8",
+  "end": 26
+ },
+ "2": {
+  "part": "II",
+  "title": "Acute Infections of the Hand",
+  "start": 27,
+  "book": "greens8",
+  "end": 82
+ },
+ "3": {
+  "part": "II",
+  "title": "Chronic Infections",
+  "start": 83,
+  "book": "greens8",
+  "end": 177
+ },
+ "4": {
+  "part": "II",
+  "title": "Dupuytren Disease",
+  "start": 178,
+  "book": "greens8",
+  "end": 211
+ },
+ "5": {
+  "part": "II",
+  "title": "Extensor Tendon Injury",
+  "start": 212,
+  "book": "greens8",
+  "end": 248
+ },
+ "6": {
+  "part": "II",
+  "title": "Flexor Tendon Injury",
+  "start": 249,
+  "book": "greens8",
+  "end": 296
+ },
+ "7": {
+  "part": "II",
+  "title": "Fractures of the Metacarpals and Phalanges",
+  "start": 297,
+  "book": "greens8",
+  "end": 363
+ },
+ "8": {
+  "part": "II",
+  "title": "Dislocations and Ligament Injuries of the Digits",
+  "start": 364,
+  "book": "greens8",
+  "end": 404
+ },
+ "9": {
+  "part": "II",
+  "title": "The Perionychium",
+  "start": 405,
+  "book": "greens8",
+  "end": 426
+ },
+ "10": {
+  "part": "II",
+  "title": "The Stiff Finger",
+  "start": 427,
+  "book": "greens8",
+  "end": 450
+ },
+ "11": {
+  "part": "II",
+  "title": "Treatment of the Osteoarthritic Hand and Thumb",
+  "start": 451,
+  "book": "greens8",
+  "end": 484
+ },
+ "12": {
+  "part": "III",
+  "title": "Wrist Arthrodesis and Arthroplasty",
+  "start": 485,
+  "book": "greens8",
+  "end": 533
+ },
+ "13": {
+  "part": "III",
+  "title": "Carpal Instability",
+  "start": 534,
+  "book": "greens8",
+  "end": 608
+ },
+ "14": {
+  "part": "III",
+  "title": "The Distal Radioulnar Joint",
+  "start": 609,
+  "book": "greens8",
+  "end": 650
+ },
+ "15": {
+  "part": "III",
+  "title": "Distal Radius Fractures",
+  "start": 651,
+  "book": "greens8",
+  "end": 760
+ },
+ "16": {
+  "part": "III",
+  "title": "Fractures of the Carpal Bones",
+  "start": 761,
+  "book": "greens8",
+  "end": 843
+ },
+ "17": {
+  "part": "III",
+  "title": "Wrist and Hand Arthroscopy",
+  "start": 844,
+  "book": "greens8",
+  "end": 1018
+ },
+ "18": {
+  "part": "IV",
+  "title": "Fractures of the Distal Humerus",
+  "start": 1019,
+  "book": "greens8",
+  "end": 1079
+ },
+ "19": {
+  "part": "IV",
+  "title": "Fractures of the Radial Head",
+  "start": 1080,
+  "book": "greens8",
+  "end": 1117
+ },
+ "20": {
+  "part": "IV",
+  "title": "Fractures of the Proximal Ulna",
+  "start": 1118,
+  "book": "greens8",
+  "end": 1162
+ },
+ "21": {
+  "part": "IV",
+  "title": "Disorders of the Forearm",
+  "start": 1163,
+  "book": "greens8",
+  "end": 1189
+ },
+ "22": {
+  "part": "IV",
+  "title": "Complex Traumatic Elbow Dislocation",
+  "start": 1190,
+  "book": "greens8",
+  "end": 1206
+ },
+ "23": {
+  "part": "IV",
+  "title": "Chronic Elbow Instability",
+  "start": 1207,
+  "book": "greens8",
+  "end": 1219
+ },
+ "24": {
+  "part": "IV",
+  "title": "Treatment of the Stiff Elbow",
+  "start": 1220,
+  "book": "greens8",
+  "end": 1237
+ },
+ "25": {
+  "part": "IV",
+  "title": "Elbow Tendinopathies and Tendon Ruptures",
+  "start": 1238,
+  "book": "greens8",
+  "end": 1261
+ },
+ "26": {
+  "part": "IV",
+  "title": "Elbow Arthroscopy",
+  "start": 1262,
+  "book": "greens8",
+  "end": 1282
+ },
+ "27": {
+  "part": "IV",
+  "title": "Total Elbow Arthroplasty",
+  "start": 1283,
+  "book": "greens8",
+  "end": 1297
+ },
+ "28": {
+  "part": "V",
+  "title": "Compression Neuropathies",
+  "start": 1298,
+  "book": "greens8",
+  "end": 1339
+ },
+ "29": {
+  "part": "V",
+  "title": "Thoracic Outlet Compression Syndrome",
+  "start": 1340,
+  "book": "greens8",
+  "end": 1363
+ },
+ "30": {
+  "part": "V",
+  "title": "Nerve Repair",
+  "start": 1364,
+  "book": "greens8",
+  "end": 1402
+ },
+ "31": {
+  "part": "V",
+  "title": "Tendon Transfers for Median, Radial, and Ulnar Nerve Palsy",
+  "start": 1403,
+  "book": "greens8",
+  "end": 1456
+ },
+ "32": {
+  "part": "V",
+  "title": "Spasticity",
+  "start": 1457,
+  "book": "greens8",
+  "end": 1481
+ },
+ "33": {
+  "part": "V",
+  "title": "Tetraplegia",
+  "start": 1482,
+  "book": "greens8",
+  "end": 1521
+ },
+ "34": {
+  "part": "V",
+  "title": "Traumatic Brachial Plexus Injury",
+  "start": 1522,
+  "book": "greens8",
+  "end": 1580
+ },
+ "35": {
+  "part": "VI",
+  "title": "Embryology of the Upper Extremity",
+  "start": 1581,
+  "book": "greens8",
+  "end": 1591
+ },
+ "36": {
+  "part": "VI",
+  "title": "Deformities of the Hand and Fingers",
+  "start": 1592,
+  "book": "greens8",
+  "end": 1671
+ },
+ "37": {
+  "part": "VI",
+  "title": "Deformities of the Thumb",
+  "start": 1672,
+  "book": "greens8",
+  "end": 1719
+ },
+ "38": {
+  "part": "VI",
+  "title": "Malformations of the Wrist and Forearm",
+  "start": 1720,
+  "book": "greens8",
+  "end": 1762
+ },
+ "39": {
+  "part": "VI",
+  "title": "Arthrogryposis",
+  "start": 1763,
+  "book": "greens8",
+  "end": 1790
+ },
+ "40": {
+  "part": "VI",
+  "title": "Brachial Plexus Birth Injury",
+  "start": 1791,
+  "book": "greens8",
+  "end": 1828
+ },
+ "41": {
+  "part": "VI",
+  "title": "Hand, Wrist, and Forearm Fractures in Children",
+  "start": 1829,
+  "book": "greens8",
+  "end": 1890
+ },
+ "42": {
+  "part": "VII",
+  "title": "Replantation and Transplantation",
+  "start": 1891,
+  "book": "greens8",
+  "end": 1900
+ },
+ "43": {
+  "part": "VII",
+  "title": "The Mangled Upper Extremity",
+  "start": 1901,
+  "book": "greens8",
+  "end": 1951
+ },
+ "44": {
+  "part": "VII",
+  "title": "Nonmicrosurgical Coverage of the Upper Extremity",
+  "start": 1952,
+  "book": "greens8",
+  "end": 1995
+ },
+ "45": {
+  "part": "VII",
+  "title": "Free Flaps to the Hand and Upper Extremity",
+  "start": 1996,
+  "book": "greens8",
+  "end": 2037
+ },
+ "46": {
+  "part": "VII",
+  "title": "Vascularized Bone Grafting",
+  "start": 2038,
+  "book": "greens8",
+  "end": 2067
+ },
+ "47": {
+  "part": "VII",
+  "title": "Toe-to-Hand Transplantation",
+  "start": 2068,
+  "book": "greens8",
+  "end": 2098
+ },
+ "48": {
+  "part": "VII",
+  "title": "Thumb Reconstruction",
+  "start": 2099,
+  "book": "greens8",
+  "end": 2155
+ },
+ "49": {
+  "part": "VIII",
+  "title": "Digital Amputations",
+  "start": 2156,
+  "book": "greens8",
+  "end": 2210
+ },
+ "50": {
+  "part": "VIII",
+  "title": "Major Limb Amputations and Prosthetics",
+  "start": 2211,
+  "book": "greens8",
+  "end": 2225
+ },
+ "51": {
+  "part": "VIII",
+  "title": "Compartment Syndrome and Volkmann’s Ischemic Contracture",
+  "start": 2226,
+  "book": "greens8",
+  "end": 2270
+ },
+ "52": {
+  "part": "VIII",
+  "title": "Management of Venomous Injuries",
+  "start": 2271,
+  "book": "greens8",
+  "end": 2281
+ },
+ "53": {
+  "part": "VIII",
+  "title": "A Practical Guide for Complex Regional Pain Syndrome in the Acute Stage and Late Stage",
+  "start": 2282,
+  "book": "greens8",
+  "end": 2312
+ },
+ "54": {
+  "part": "VIII",
+  "title": "Factitious Disorders",
+  "start": 2313,
+  "book": "greens8",
+  "end": 2316
+ },
+ "55": {
+  "part": "VIII",
+  "title": "Rheumatoid Arthritis and Other Inflammatory Arthropathies",
+  "start": 2317,
+  "book": "greens8",
+  "end": 2381
+ },
+ "56": {
+  "part": "VIII",
+  "title": "Tendinopathy",
+  "start": 2382,
+  "book": "greens8",
+  "end": 2397
+ },
+ "57": {
+  "part": "VIII",
+  "title": "The Burned Hand",
+  "start": 2398,
+  "book": "greens8",
+  "end": 2429
+ },
+ "58": {
+  "part": "VIII",
+  "title": "Skin Tumors of the Hand and Upper Extremity",
+  "start": 2430,
+  "book": "greens8",
+  "end": 2461
+ },
+ "59": {
+  "part": "VIII",
+  "title": "Bone and Soft Tissue Tumors",
+  "start": 2462,
+  "book": "greens8",
+  "end": 2510
+ },
+ "60": {
+  "part": "VIII",
+  "title": "Vascular Disorders of the Hand",
+  "start": 2511,
+  "book": "greens8",
+  "end": 2534
+ }
+}
