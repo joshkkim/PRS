@@ -1,0 +1,74 @@
+Chapter 1 • MaliHnant Skin and SoGt 5issVe -esions 
+ 1 1 5
+TABLE 13-3 
+Melanoma Thickness Grading
+Clark level
+Skin layer/depth
+5-y survival (%)
+I
+In situ
+100
+II
+Papillary dermis
+88
+III
+Papillar-reticular dermis
+66
+IV
+Reticular dermis
+55
+V
+Subcutaneous
+22
+Breslow depth (mm)
+5-y survival (%)
+<0.76
+89
+0.76–1.49
+75
+1.5–2.49
+58
+2.5–3.99
+46
+>3.99
+25
+2. Clark level is based on invasion through the histologic layers of the skin; more 
+subjective.
+E. Other significant prognostic factors
+1. Anatomic location: Trunk lesions generally carry worse prognosis than those 
+on the extremities.
+2. Sex: For a given melanoma, women generally have a better prognosis; women 
+are also more likely to have extremity melanomas which carry a better prognosis.
+3. Ulceration is a poor prognostic sign
+4. Lymph node involvement or in-transit metastases are more significant than 
+any other prognostic factors.
+F. The American Joint Committee on Cancer has developed a staging system 
+based on TNM classification (Table 13-4)
+ IV. MELANOMA TREATMENT
+A. Definitive management of melanoma
+1. Wide local excision is the treatment of choice.
+2. Recommended surgical margins depend on tumor thickness (Table 13-5)
+3. Subungual melanoma requires amputation proximal to the DIPJ for fingers 
+and proximal to IP joint for the thumb.
+B. Management of regional lymph nodes
+1. Elective lymph node dissection (ELND) involves removal of clinically 
+ negative lymph nodes from the nodal basin. No prospective survival benefit 
+was seen except for a subgroup with 1- to 2-mm (intermediate thickness) 
+ melanomas.
+2. Sentinel lymph node biopsy (SLNB)
+ a. In the sentinel node theory, a sentinel node will be the first lymph node 
+seeded by tumor cells, and therefore, excision of sentinel node(s) alone is 
+adequate to determine nodal status. The morbidity of SLNB is consider-
+ably less than ELND. Sentinel node(s) can be detected in >90% to 95% of 
+patients. SLNB is now widely considered the standard of care.
+ b. SLNB is performed in conjunction with wide local excision of the primary 
+tumor. Lymphatic mapping is performed to determine the first lymph node 
+that drains the primary tumor site (sentinel node).
+ c. SLNB-positive patients undergo staged regional lymphadenectomy and may 
+be candidates for adjuvant therapy.
+ d. Preoperative nuclear imaging is performed with radiolabeled colloid solu-
+tion (technetium-99) injected intradermally at the primary tumor. This can 
+be done on the day of or day prior to surgery. Lymphoscintigraphic imag-
+ing localizes the sentinel node basin(s) (some tumor sites can drain to mul-
+tiple basins).
+(c) 2015 Wolters Kluwer. All Rights Reserved.

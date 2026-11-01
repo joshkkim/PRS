@@ -1,0 +1,56 @@
+l#^GI!m~Cz	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Most flaps can be classified according to {{c1::vascularity}}, {{c1::tissue}} composition, and method of {{c1::movement}}.
+nTF0=0#(R$	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	The {{c1::intrinsic vascularity}} of a flap is the most critical determinant of successful transfer and is therefore the most clinically valid method of classif
+f#9UN}dA+>	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Microvascular plexuses}} run parallel to the skin with numerous collaterals, vascularizing the skin.
+L%e1J$)*=!	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Septocutaneous}} perforators are found in the {{c2::fascial septa}} between muscles and are most abundant in {{c3::thin long muscles of the extremities}}.
+seg|{sh*QO	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Myocutaneous}} perforators pass perpendicularly through {{c2::muscles}} and are found most commonly in {{c3::broad flat muscles of the torso}}.
+z`hCm1vfRV	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	The epidermis, with its higher metabolic activity, receives nutrients via diﬀusion from the {{c1::dermal vascular plexus}}.
+vu3b$qPH-*	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps !!PSU::Resources::Janis::Part.I::(005)_Perforator_Flaps	An {{c1::angiosome}} is a block of composite tissue, including skin and its underlying tissues, supplied by all perforators or branches of a source artery.
+v]cN4X!C#t	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c2::Choke}} vessels can dilate to the caliber of a true anastomotic vessel after {{c1::surgical delay}} or with a decrease in {{c1::sympathetic::sympathetic/p
+rmbz^dvw22	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	The {{c1::fasciocutaneous}} plexus is a communicating network of vascular plexuses fed by different configurations of inflow vessels.
+ood&up@Lm+	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	All skin flaps are based on the {{c1::fasciocutaneous plexus}}, which is supplied from perforating vessels that penetrate the deep fascia either directly or ind
+vw9TJt,YoR	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Valvular}} superficial and deep {{c1::cutaneous}} veins parallel the course of adjacent arteries, enabling venous drainage in the skin.
+n0oC_Yp6?=	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Avalvular oscillating}} veins permit bidirectional flow between adjacent venous territories in the skin.
+pAu%Hp[t`(	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps !!PSU::Resources::Janis::Part.I::(005)_Perforator_Flaps	{{c1::Perforator}} flaps consist of skin or subcutaneous fat supplied by isolated perforator vessel(s).
+b:)?Q@R]~=	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Perforator flaps are usually named for their {{c1::nutrient vessel}}.
+yU[_I`)oU}	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	When multiple perforator flaps can be raised from a single vessel, then the flap is named for its {{c1::anatomic region}} or {{c1::muscle}}.
+x6d739Rw.3	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Intestinal flaps are primarily useful in {{c1::pharyngoesophageal}} reconstruction.
+*E0|(RGcf	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Compound}} flaps contain diverse tissue components such as bone, skin, fascia, and muscle that are incorporated into an interrelated unit to allow single-
+GKjUr,INn{	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Compound flap with {{c1::solitary}} vascularization is a composite flap that incorporates multiple tissue components dependent on a single vascular supply.
+P<z6TM.aG%	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Prelamination}} is where a flap is altered by partial elevation, structural manipulation, and incorporation of other tissue layers.
+H,>m?s=U^k	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	The first-stage in prelamination involves partial {{c1::elevation}}, structural manipulation, and incorporation of other {{c2::tissue layers}}.
+r_gf.=fNq2	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	The second-stage in prelamination involves {{c1::transfer to the recipient site}}.
+hwOiJqI+|x	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Ischemia-induced reperfusion injury}} describes direct cytotoxic injury results from accumulation of oxygen-derived free radicals during flap ischemia.
+KbVe~h}vXa	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Skin and bone can usually tolerate ischemia for up to {{c1::3}} hours.
+DxSf|=*T*/	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Alpha-adrenergic receptors mediate {{c1::vasoconstriction::vasoconstriction/vasodilation}}.
+MQLVRKy=M2	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Beta-adrenergic receptors mediate {{c1::vasodilation::vasoconstriction/vasodilation}}.
+GjD^HYzF<4	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Local hypothermia acts directly on {{c1::smooth muscle}} in vessel walls to {{c1::reduce::increase/reduce}} flow.
+PfbsNXX4pY	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Elevating a skin flap leads to loss of {{c1::sympathetic}} innervation.
+sm!F(|Wzu#	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Complex reconstruction may be questionable in a patient with a limited {{c1::life}} expectancy or with {{c2::central nervous}} system dysfunction.
+f/NS7gd]D$	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Flap complications can be categorized as {{c1::technical, judgment, or patient management::3}}.
+xw-%.Rcc;%	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	One physical factor that improves flap survival is maintenance of a {{c1::moist environment}} along flap edges.
+z^C&j_oU^t	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Avoidance of local {{c1::hypothermia}} has been shown to improve flap survival.
+wlA=`b/0TU	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Low-molecular weight heparin (LMWH)}} has been shown to improve anastomotic patency while minimizing hemorrhage.
+r_EI,F^Vr+	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Flap salvage after microvascular thrombosis can be achieved using {{c1::thrombolytic agents}} .
+v@qg,euhfT	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Medicinal leeches exert their effect by injecting {{c1::hirudin}} at the site of the bite.
+G=@S/}U[3g	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Hirudin}} is a naturally occurring anticoagulant that inhibits the conversion of {{c2::fibrinogen to fibrin}} .
+xZilyLhnuW	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Medicinal leeches secrete {{c1::hyaluronidase}} , which facilitates the {{c2::spread of anticoagulant within tissues}} .
+cQgp5@+Vl/	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Leeches secrete a {{c1::vasodilator}} , which contributes to {{c2::prolonged bleeding (up to 48 hours)}} .
+g&>(w^(+q2	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	The {{c1::mechanical effect}} of leeches involves creating {{c2::physical channels}} through which {{c3::venous}} drainage can occur.
+Q[?UtqREME	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	A major infectious risk of leech therapy is bacterial infection from {{c1::Aeromonas hydrophila}} , a {{c2::gram-negative rod::staining and morphology}} .
+OD-)L$!Y<b	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Non-infectious risks of leech therapy include {{c1::anaphylaxis}} , persistent {{c1::bleeding}} , and excessive {{c1::scarring}} .
+lkx]mmO|ej	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Fluoroquinolones}} are the preferred antibiotics for prophylaxis against Aeromonas hydrophila .
+A,pP=j1K@L	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Medicinal leeches, known as {{c1::Hirudo medicinalis}} , are associated with bacterial {{c2::Aeromonas hydrophila}} infection.
+s><p1Z?gm@	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Transdermal {{c1::nitroglycerin}} improves survival of axial flaps by enhancing {{c2::vascular perfusion}} .
+L3Z&$jue(~	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Tissue oximetry uses {{c1::near-infrared spectroscopy}} to monitor flap viability.
+gl^uSaj@-#	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Compared to laser Doppler, tissue oximetry has {{c1::higher tissue penetration}} .
+yYY_acYS+@	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Limitations of tissue oximetry include high cost and the need for an adequate {{c1::skin paddle}}
+g<v%9kpu`L	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Venous insufficiency}} is the most common cause of flap failure.
+Hc[}`!NlS-	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Free tissue transfer salvage is most successful within the first {{c1::24 hours}}.
+d]VfxDxGo|	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Following free tissue transfer, what is the timing of monitoring should be undertaken? {{c1::Hourly for 24 hours, every 4 hours for 48 hours}}
+DTTj8<w~,w	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Clinical observation}} remains the most eﬀective method of flap monitoring.
+D2)8k[95Fw	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	{{c1::Bleeding from a stab wound}} is the most accurate clinical test for flap monitoring.
+q8vDCKXCv:	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Surface temperature is useful for monitoring {{c1::extrinsic complications}}, but is inadequate for detecting {{c2::intrinsic flap failure}}.
+vro+/ws,^&	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Intravenous indocyanine green dye binds to {{c2::plasma proteins}} and emits fluorescence when exposed to a {{c1::805}}-nm laser.
+yjh%+C99=1	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	Tissue oximeter evaluates the oxygen content of hemoglobin in a particular tissue at a depth of approximately {{c1::10}} mm.
+C57#KfUnrC	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	For tissue oximetry, baseline tissue oxygen saturations vary from patient to patient and need to be determined {{c1::preoperatively}}.
+k@jd9,Wa9+	H	4	!!PSU::Resources::Janis::Part.I::(004)_Basics_of_Flaps	For tissue oximetry, tissue oxygen saturation below {{c1::30}}% or a rate of decrease greater than {{c1::20}}% in 30 minutes suggests vascular compromise.

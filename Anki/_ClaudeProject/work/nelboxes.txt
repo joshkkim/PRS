@@ -1,0 +1,506 @@
+## p442 612x782  figs: ['23.1', '23.2']
+  img 70,59,276,266
+  img 346,60,530,416
+  img 70,265,276,300
+  cap 37,304,287,352: Figure 23.1 Schematic representation of the arterial supply 
+  cap 309,420,567,459: Figure 23.2 Tompsett’s arterial skeleton of the body. This c
+## p444 612x782  figs: ['23.3']
+  img 60,165,540,586
+  cap 37,592,544,612: Figure 23.3 Carl Manchot’s vascular territories of the human
+## p445 612x782  figs: ['23.4']
+  img 76,59,267,498
+## p446 612x782  figs: ['23.7']
+  img 327,60,567,414
+  cap 318,418,577,504: Figure 23.7 Montage of the cutaneous arteries of the body. T
+## p447 612x782  figs: ['23.5']
+  img 45,58,298,540
+  cap 45,544,300,573: Figure 23.5 Cadaver with body landmarks and incision lines m
+## p448 612x782  figs: ['23.6']
+  img 36,58,385,406
+  img 223,58,389,406
+  cap 44,266,566,409: Figure 23.6 Lateral view of one female subject (A) and anter
+## p449 612x782  figs: ['23.8', '23.10', '23.9']
+  img 209,59,380,258
+  img 38,77,199,257
+  img 46,544,286,697
+  cap 391,58,567,259: Figure 23.8 Sectional strip radiographic studies of the brea
+  cap 37,701,296,740: Figure 23.9 Computed tomography angiography of a cadaver pel
+  cap 308,692,566,740: Figure 23.10 Map of the arterial perforators of 0.5 mm diame
+## p450 612x782  figs: ['23.11', '23.12']
+  img 321,59,573,589
+  img 47,63,186,162
+  img 185,63,289,195
+  img 47,161,186,195
+  cap 45,199,297,237: Figure 23.11 Schematic illustration of direct and indirect c
+  cap 318,593,560,632: Figure 23.12 The venous network of the integument of a femal
+## p452 612x782  figs: ['23.13', '23.14']
+  img 51,47,302,440
+  img 308,47,571,440
+  img 63,495,249,648
+  img 248,495,310,709
+  img 312,541,559,689
+  img 312,541,559,689
+  img 63,648,249,709
+  cap 46,444,578,483: Figure 23.13 (A) Arterial and (B) venous studies of the ante
+  cap 46,725,573,755: Figure 23.14 Illustrations and radiographs of venous injecti
+## p453 612x782  figs: ['23.15']
+  img 57,60,285,269
+  img 57,268,285,373
+  cap 38,377,297,472: Figure 23.15 The neurovascular patterns found in the integum
+## p454 612x782  figs: ['23.16']
+  img 46,62,395,465
+  cap 51,331,576,464: Figure 23.16 Arterial injection of the right upper limb and 
+## p455 612x782  figs: ['23.17']
+  img 58,293,236,460
+  img 235,293,378,493
+  img 58,459,236,493
+  cap 390,469,576,517: Figure 23.17 Classiﬁcation of muscle on the basis of nerve s
+## p456 612x782  figs: ['23.19']
+  img 317,418,557,542
+  img 68,428,308,533
+  img 62,542,302,680
+  img 317,583,557,667
+  cap 45,681,576,739: Figure 23.19 (A) Arteriogram of the skin of the pig. Note nu
+## p457 612x782  figs: ['23.20', '23.21']
+  img 417,53,556,258
+  img 47,61,167,258
+  img 293,71,418,258
+  img 167,115,288,258
+  img 37,321,369,657
+  cap 37,277,562,306: Figure 23.20 Injection studies of the anterior torso with th
+  cap 378,553,569,658: Figure 23.21 Comparative study of the rectus abdominis muscl
+## p458 612x782  figs: ['23.18']
+  img 285,128,537,305
+  img 69,129,279,304
+  img 346,313,526,628
+  img 67,314,340,627
+  cap 37,632,566,671: Figure 23.18 Schematic diagram (left) of (A) type I (latissi
+## p459 612x782  figs: ['23.22']
+  img 228,53,413,428
+  img 44,54,228,428
+  cap 423,276,571,419: Figure 23.22 The technique by which the angiosomes were deﬁn
+## p460 612x782  figs: ['23.23']
+  img 86,60,519,414
+  cap 37,418,565,476: Figure 23.23 The angiosomes of the source arteries of the bo
+## p461 612x782  figs: ['23.26']
+  img 49,499,341,725
+  cap 382,596,575,739: Figure 23.26 The cutaneous perforators of the forearm, color
+## p462 612x782  figs: ['23.27', '23.28']
+  img 49,67,347,158
+  img 40,200,343,275
+  img 37,317,327,391
+  img 38,444,328,538
+  img 37,570,329,648
+  cap 392,266,569,409: Figure 23.27 The vascular territories of the (A) superﬁcial,
+  cap 338,576,564,663: Figure 23.28 The vascular territories of the (A) superﬁcial 
+## p463 612x782  figs: ['23.29']
+  img 51,64,346,493
+  cap 389,326,577,498: Figure 23.29 Cross-sectional studies of the forearm at the l
+## p464 612x782  figs: ['23.30']
+  img 102,71,318,319
+  cap 384,235,567,321: Figure 23.30 Vascular territories of the lower leg. The colo
+## p465 612x782  figs: ['23.31']
+  img 156,236,539,698
+  cap 47,700,569,738: Figure 23.31 Vascular territories of the lower leg. (A) Illu
+## p466 612x782  figs: ['23.32']
+  img 106,336,369,737
+  cap 441,566,565,735: Figure 23.32 Vascular territories of the lower leg. (A) The 
+## p467 612x782  figs: ['23.33']
+  img 135,60,454,536
+  cap 46,540,573,598: Figure 23.33 (A–C) Vascular territories of the lower leg. An
+## p469 612x782  figs: ['23.34']
+  img 300,486,564,635
+  img 304,488,430,636
+  img 50,492,174,634
+  img 179,496,303,636
+  cap 46,652,575,738: Figure 23.34 Fresh cadaver lead oxide arterial study of the 
+## p470 612x782  figs: ['23.35', '23.36']
+  img -124,-5,165,351
+  img 38,61,293,375
+  img 169,61,291,223
+  img 283,99,431,220
+  img 358,411,518,627
+  cap 216,272,562,349: Figure 23.35 (A) Lead oxide arterial study of the blood supp
+  cap 312,631,568,660: Figure 23.36 Angiosomes of the muscles of facial expression 
+## p471 612x782  figs: ['23.37']
+  img 52,296,366,506
+  img 219,513,345,713
+  img 56,515,189,711
+  cap 381,612,569,717: Figure 23.37 (A–D) The angiosomes of the head and neck color
+## p472 612x782  figs: ['23.38']
+  img 317,243,557,541
+  cap 309,547,562,576: Figure 23.38 Radiograph of the tongue; note the almost avasc
+## p473 612x782  figs: ['23.24', '23.25']
+  img 93,60,526,414
+  cap 45,418,572,438: Figure 23.24 The venosomes of the body. Compare with Fig. 23
+  cap 378,719,572,739: Figure 23.25 Individual perforator angiosome and relationshi
+## p476 612x782  figs: ['23.39']
+  img 65,59,292,251
+  img 65,251,292,315
+  cap 46,322,304,465: Figure 23.39 Diagram showing how the size and course of the 
+## p477 612x782  figs: ['23.44']
+  img 68,484,156,568
+  img 300,484,502,606
+  img 173,485,247,576
+  img 58,598,261,735
+  cap 273,672,563,739: Figure 23.44 Schematic diagrams of (A) the basic venous modu
+## p478 612x782  figs: ['23.40', '23.41']
+  img 45,60,285,224
+  img 72,302,160,509
+  img 332,302,548,507
+  img 4,303,328,671
+  cap 45,512,571,532: Figure 23.41 Radiographs of the integument of the upper limb
+  cap 294,188,573,227: Figure 23.40 Dotted line through choke connecting vessels of
+## p479 612x782  figs: ['23.42', '23.43']
+  img 37,209,277,369
+  img 36,429,201,633
+  img 204,429,369,633
+  cap 288,341,558,371: Figure 23.42 The interconnecting arcades of the small intest
+  cap 44,587,564,635: Figure 23.43 (A) The wing of a moth and (B) the leaf of a tr
+## p480 612x782  figs: ['23.45']
+  img 35,38,319,307
+  cap 46,299,306,395: Figure 23.45 Top: Schematic diagram of the integument and un
+## p481 612x782  figs: ['23.46']
+  img 45,59,285,261
+  cap 36,265,292,333: Figure 23.46 (A) Arterial and (B) venous studies of the inte
+## p482 612x782  figs: ['23.47']
+  img 53,59,294,218
+  cap 46,221,304,259: Figure 23.47 Doppler probe for the design of skin ﬂaps. The 
+## p483 612x782  figs: ['23.48']
+  img 52,60,221,229
+  img 397,118,570,228
+  img 227,119,391,229
+  cap 46,233,577,281: Figure 23.48 Use of computed tomography angiography (CTA) in
+## p484 612x782  figs: ['23.49', '23.50']
+  img 40,60,293,294
+  cap 375,672,569,740: Figure 23.50 Propeller ﬂap. (A) The ﬂap is likened to the bl
+  cap 37,298,289,356: Figure 23.49 Some of the large axial cutaneous ﬂaps that hav
+## p487 612x782  figs: ['23.55']
+  img 54,60,294,533
+  cap 45,535,304,574: Figure 23.55 Arteriogram of control (left) and delayed (righ
+## p488 612x782  figs: ['23.51', '23.52']
+  cap 307,719,575,739: Figure 23.52 Perforator ﬂap nomenclature. (From Geddes CR, M
+  cap 46,458,578,572: Figure 23.51 Perforator vascular territories of the human bo
+## p489 612x782  figs: ['23.54', '23.53']
+  img 318,60,558,221
+  img 60,71,287,270
+  img 69,71,277,270
+  img 76,71,277,220
+  img 189,71,277,129
+  img 233,143,277,204
+  cap 37,293,294,380: Figure 23.53 Diagrammatic representation of the same ﬂap rai
+  cap 309,225,554,273: Figure 23.54 Arteriogram of control (left) and delayed (righ
+  cap 43,599,285,733: Fig. 23.3 Carl Manchot’s vascular territories of the human i
+  cap 316,599,562,733: Fig. 23.16 Arterial injection of the right upper limb and to
+## p490 612x782  figs: ['23.56']
+  cap 45,192,302,240: Figure 23.56 Time sequence of delay. Immediately after the s
+## p497 612x782  figs: ['24.1']
+  img 51,67,297,301
+  img 307,148,554,298
+  cap 37,306,202,316: Figure 24.1 (A) Advancement ﬂap. (B) Rotation ﬂap.
+## p498 612x782  figs: ['24.2', '24.3']
+  img 450,84,524,328
+  img 127,111,237,299
+  img 268,112,377,300
+  img 52,145,111,265
+  img 105,376,258,529
+  cap 45,338,570,348: Figure 24.2 Keystone ﬂap. (A,B) A keystone ﬂap is a curvilin
+  cap 45,534,306,573: Figure 24.3 Updated modiﬁed “atomic system” with “six Cs” of
+## p499 612x782  figs: ['24.4', '24.5']
+  img 318,59,558,219
+  img 353,280,523,535
+  cap 309,223,568,262: Figure 24.4 Example of a gracilis muscle ﬂap. It can be name
+  cap 309,540,554,560: Figure 24.5 Example of a musculo-fascio-cutaneous ﬂap includ
+## p500 612x782  figs: ['24.6', '24.7']
+  img 89,140,260,396
+  img 56,452,566,707
+  cap 46,728,296,738: Figure 24.7 Mathes–Nahai classiﬁcation of muscle and musculo
+## p502 612x782  figs: ['24.8', '24.9']
+  img 339,52,533,333
+  img 69,59,280,380
+  img 339,323,533,604
+  cap 45,385,218,395: Figure 24.8 Arc of muscle rotation (latissimus muscle).
+  cap 318,600,575,620: Figure 24.9 Gluteus maximus segmental muscle transposition. 
+## p503 612x782  figs: ['24.10']
+  img 65,59,260,248
+  img 265,59,538,248
+  img 304,252,540,431
+  img 65,253,300,431
+  img 65,436,248,620
+## p504 612x782  figs: ['24.11', '24.12']
+  img 69,59,289,275
+  img 320,75,552,265
+  img 53,306,196,576
+  img 402,312,567,576
+  img 222,313,387,576
+  cap 45,279,274,290: Figure 24.11 (A,B) Pectoralis major muscle ﬂap segmental tra
+  cap 45,587,506,597: Figure 24.12 Tibialis anterior muscle ﬂaps split for segment
+## p505 612x782  figs: ['24.13']
+  img 309,297,567,730
+  cap 309,734,538,745: Figure 24.13 Mathes–Nahai classiﬁcation of fascia/fasciocuta
+## p507 612x782  figs: ['24.14']
+  img 48,60,555,727
+  cap 37,712,201,722: Figure 24.14 Classiﬁcation of fasciocutaneous ﬂaps.
+## p508 612x782  figs: ['24.15', '24.16']
+  img 326,59,567,240
+  img 45,67,304,204
+  img 326,244,567,405
+  img 326,410,567,570
+  cap 46,208,301,285: Figure 24.15 The six distinctive deep fascia perforators acc
+  cap 318,574,577,604: Figure 24.16 Evolution of the abdominal skin ﬂap for breast 
+## p509 612x782  figs: ['24.17', '24.18']
+  img 43,60,502,195
+  cap 37,200,544,219: Figure 24.17 Each perforasome is linked with adjacent perfor
+## p510 612x782  figs: ['24.19', '24.20']
+  img 236,59,576,201
+  img 47,269,302,373
+  cap 46,390,305,486: Figure 24.20 The different types of direct and indirect perf
+## p512 612x782  figs: ['24.21']
+  img 179,59,576,344
+  cap 45,231,167,345: Figure 24.21 Layer of subcutaneous fat layer. Subcutaneous f
+## p513 612x782  figs: ['24.23', '24.22']
+  img 38,59,295,214
+  img 38,214,295,331
+  img 330,252,568,497
+  img 41,331,291,473
+  img 38,473,295,562
+  cap 37,566,297,586: Figure 24.22 One form of perforator-based local ﬂap, the pro
+  cap 308,502,461,512: Figure 24.23 Flap vascular connections to bone.
+## p514 612x782  figs: ['24.24']
+  img 81,58,235,278
+  img 404,62,554,278
+  img 242,83,394,278
+  img 253,299,459,567
+  img 66,368,231,566
+  cap 45,571,575,591: Figure 24.24 Deep circumﬂex iliac artery composite ﬂap. (A) 
+## p515 612x782  figs: ['24.25', '24.26']
+  img 40,59,292,263
+  img 336,59,556,547
+  cap 37,267,293,297: Figure 24.25 Independent vascularized segments of the scapul
+  cap 309,551,569,580: Figure 24.26 An osteocutaneous ﬂap with composition of radiu
+## p516 612x782  figs: ['24.27']
+  img 240,93,572,452
+  cap 51,424,219,453: Figure 24.27 The calvarial osseous ﬂap based on the superﬁci
+## p517 612x782  figs: ['24.28']
+  img 37,59,200,472
+  img 210,125,365,432
+## p518 612x782  figs: ['24.29', '24.30']
+  img 50,59,189,488
+  img 212,203,359,437
+  img 44,502,180,741
+  img 245,510,365,749
+  cap 365,413,553,490: Figure 24.29 One of the most widely used bones, the ﬁbula, h
+  cap 372,674,572,751: Figure 24.30 The extrinsic blood supply to the peripheral ne
+## p519 612x782  figs: ['24.32', '24.31', '24.33']
+  img 66,59,202,511
+  img 329,59,547,365
+  cap 37,515,295,545: Figure 24.31 The sural nerve ﬂap, where an arterial supply s
+  cap 309,370,555,390: Figure 24.32 Lymph node vascular supply, based on arterial i
+  cap 309,609,567,629: Figure 24.33 A bipedicle ﬂap is a ﬂap with dual pedicle ofte
+## p520 612x782  figs: ['24.34', '24.35']
+  img 48,59,363,147
+  img 48,192,363,278
+  img 45,319,179,737
+  img 193,329,318,743
+  cap 374,251,573,300: Figure 24.34 A ﬂap based on the antegrade ﬂow has a major pe
+  cap 324,710,577,749: Figure 24.35 The reverse sural ﬂap is elevated by ligating t
+## p521 612x782  figs: ['24.36', '24.37']
+  img 75,59,257,299
+  cap 37,304,295,343: Figure 24.36 Supercharging is using an external power source
+  cap 309,647,565,695: Figure 24.37 The venous ﬂap classiﬁcation. Type I is a “thro
+## p522 612x782  figs: ['24.38']
+  img 68,59,308,219
+  img 313,59,553,219
+  img 68,224,308,384
+  img 313,224,553,384
+  img 68,389,308,549
+  img 313,389,554,549
+  img 68,554,308,733
+  img 313,554,553,733
+  cap 46,738,180,748: Figure 24.38 (A–H) Venous ﬂap to thumb.
+## p523 612x782  figs: ['24.39']
+  img 41,59,292,228
+  cap 37,233,281,253: Figure 24.39 Standard delay ﬂap modiﬁcation. (A) Cutaneous t
+## p525 612x782  figs: ['24.41', '24.40']
+  img 309,59,568,394
+  img 42,324,290,684
+  cap 309,399,568,475: Figure 24.41 The “conjoined ﬂaps” are ﬂaps with at least two
+  cap 37,688,269,718: Figure 24.40 Compound ﬂaps can be subdivided into solitary (
+## p526 612x782  figs: ['24.42']
+  img 58,59,563,550
+  cap 46,554,575,584: Figure 24.42 The “chimeric ﬂaps” consist of multiple otherwi
+## p527 612x782  figs: ['24.43', '24.46', '24.44']
+  img 37,66,295,353
+  img 46,385,286,545
+  cap 37,361,238,371: Figure 24.43 Chimeric ﬂaps from the subscapular artery syste
+  cap 37,549,289,588: Figure 24.44 A sequential chimeric ﬂap is used for a patient
+  cap 309,360,423,370: Figure 24.45 Reconstructive ladder.
+  cap 309,529,427,539: Figure 24.46 Reconstructive triangle.
+## p528 612x782  figs: ['24.47', '24.48']
+  img 326,59,567,301
+  cap 317,305,570,344: Figure 24.48 The angiogram shows that the descending branche
+  cap 45,228,303,257: Figure 24.47 The “reconstructive elevator” concept suggests 
+## p531 612x782  figs: ['24.49']
+  img 71,60,312,220
+  img 316,60,533,386
+  img 72,225,312,386
+  img 71,391,312,551
+  cap 37,555,565,584: Figure 24.49 Using an available ﬂap without changing positio
+## p533 612x782  figs: ['24.50']
+  cap 37,372,290,440: Figure 24.50 Vasoconstriction in surgical trauma and vascula
+## p535 612x782  figs: ['24.51', '24.52']
+  img 4,135,303,503
+  img 49,516,214,736
+  img 219,516,385,736
+  img 390,516,556,736
+  cap 37,741,270,751: Figure 24.52 (A–C) Pectoralis major ﬂap for head and neck re
+  cap 37,475,258,485: Figure 24.51 Pectoralis major ﬂap. Standard arc to middle th
+## p536 612x782  figs: ['24.53', '24.54']
+  img 45,59,276,331
+  img 73,347,228,494
+  img 233,347,388,494
+  img 393,347,548,494
+  img 73,498,231,736
+  img 236,499,394,736
+  cap 317,319,497,329: Figure 24.53 Trapezius ﬂap. Arc to face and anterior neck.
+  cap 46,741,339,751: Figure 24.54 (A–E) Vertical trapezius musculocutaneous ﬂap f
+## p537 612x782  figs: ['24.55', '24.56']
+  img 37,59,383,452
+  img 318,477,558,638
+  cap 396,406,565,454: Figure 24.55 The facial artery perforator ﬂap is an evolved 
+  cap 309,642,565,672: Figure 24.56 The submental perforator ﬂap based on the perfo
+## p539 612x782  figs: ['24.57']
+  img 37,61,395,743
+  cap 404,725,541,745: Figure 24.57 Various designs of superiorly pedicled TRAM ﬂap
+## p540 612x782  figs: ['24.59', '24.58']
+  img 92,59,257,216
+  img 337,59,554,333
+  img 92,221,257,477
+  img 320,338,444,476
+  img 452,338,575,476
+  img 92,482,257,639
+  img 320,482,444,620
+  img 452,486,575,623
+  cap 46,643,212,653: Figure 24.58 (A–C) TRAM ﬂap breast reconstruction.
+  cap 318,628,573,666: Figure 24.59 The LICAP ﬂap is supplied by the lateral branch
+## p541 612x782  figs: ['24.60']
+  img 301,31,570,265
+  img 302,212,571,446
+  cap 309,420,560,450: Figure 24.60 Pectoralis major ﬂap. (A) Standard ﬂap to anter
+## p542 612x782  figs: ['24.61']
+  img 57,59,223,280
+  img 228,59,393,280
+  img 398,59,564,280
+  img 57,285,223,505
+  img 228,285,393,505
+  cap 45,510,304,520: Figure 24.61 (A–E) Bilateral pectoralis muscle ﬂaps for medi
+## p543 612x782  figs: ['24.62']
+  img 309,548,436,725
+  img 436,548,567,725
+  img 358,610,388,652
+  img 470,610,502,652
+  img 502,610,533,652
+  img 467,648,502,694
+  img 502,648,537,694
+  img 358,652,387,695
+  cap 309,729,471,740: Figure 24.62 Reconstructive zones of the abdomen.
+## p545 612x782  figs: ['24.63']
+  img 37,44,220,299
+  img 225,60,408,293
+  img 37,286,220,585
+  img 225,298,408,573
+  cap 417,535,568,574: Figure 24.63 (A–D) Rectus femoris musculocutaneous ﬂap with 
+## p546 612x782  figs: ['24.64']
+  cap 46,381,295,439: Figure 24.64 The ﬁve zones of the abdomen are the periumbili
+## p547 612x782  figs: ['24.65', '24.66']
+  img 79,59,301,199
+  img 305,59,526,199
+  img 79,204,300,344
+  img 305,204,463,344
+  img 23,387,419,749
+  cap 36,349,391,359: Figure 24.65 (A–D) Bilateral gracilis and gluteal thigh ﬂaps
+## p548 612x782  figs: ['24.67']
+  img 398,58,564,307
+  img 57,59,223,305
+  img 228,59,393,305
+  img 57,306,223,487
+  img 228,310,394,483
+  cap 46,488,298,498: Figure 24.67 (A–E) Rectus abdominis musculocutaneous ﬂap for
+## p549 612x782  figs: ['24.68', '24.69']
+  img 38,60,151,293
+  img 169,61,291,300
+  img 81,336,263,528
+  img 268,336,523,528
+  img 81,532,338,725
+  img 343,532,523,725
+  cap 305,291,536,301: Figure 24.68 Gastrocnemius ﬂap. (A,B) Arc to knee and upper 
+  cap 37,730,350,740: Figure 24.69 (A–D) Gastrocnemius musculocutaneous ﬂap for kn
+## p550 612x782  figs: ['24.70', '24.71']
+  img 45,59,159,293
+  img 171,65,304,302
+  cap 45,312,227,322: Figure 24.70 Soleus ﬂap. (A,B) Arc to middle third of leg.
+  cap 46,513,296,551: Figure 24.71 The propeller ﬂap based on a single perforator 
+## p551 612x782  figs: ['24.72', '24.73', '24.74']
+  img 48,60,225,178
+  img 230,60,391,301
+  img 395,60,556,301
+  img 48,183,225,301
+  img 353,358,521,633
+  cap 37,306,565,335: Figure 24.72 A patient is shown with a defect after sarcoma 
+  cap 37,495,296,553: Figure 24.73 The MSAP ﬂap. The illustration shows that the ﬁ
+  cap 309,660,477,670: Figure 24.74 Flexor digitorum brevis ﬂap. Arc to heel.
+## p552 612x782  figs: ['24.75']
+  img 58,337,231,698
+  img 223,337,396,698
+  img 390,337,563,698
+  cap 46,702,557,751: Figure 24.75 (Left) The common ﬂaps that can be used to reco
+## p554 612x782  figs: ['24.76']
+  img 68,59,308,220
+  img 313,59,553,220
+  img 68,225,308,385
+  img 313,225,553,385
+  cap 45,390,567,429: Figure 24.76 Freestyle propeller ﬂaps based on a single perf
+## p555 612x782  figs: ['24.77', '24.78']
+  img 318,59,558,240
+  img 318,245,558,425
+  img 318,430,558,610
+  cap 37,374,218,384: Figure 24.77 Gracilis ﬂap. Arc of rotation to the perineum.
+  cap 309,615,548,634: Figure 24.78 (A–C) Gracilis musculocutaneous ﬂap for ischial
+## p556 612x782  figs: ['24.79', '24.80']
+  img 48,55,223,307
+  img 230,55,404,307
+  img 82,314,232,513
+  img 236,314,385,513
+  img 390,314,539,513
+  img 83,517,232,736
+  img 236,517,385,736
+  cap 423,235,572,302: Figure 24.79 Gluteus maximus–gluteal thigh ﬂap. (A) V–Y segm
+  cap 46,741,355,751: Figure 24.80 (A–E) Gluteus maximus musculocutaneous ﬂap for 
+## p557 612x782  figs: ['24.81']
+  img 48,60,288,241
+  img 293,60,533,241
+  img 48,245,288,426
+  img 293,245,534,426
+  img 48,431,288,611
+  cap 298,594,557,614: Figure 24.81 (A–E) Inferior half of the gluteus maximus musc
+## p558 612x782  figs: ['24.82', '24.83']
+  img 110,60,331,363
+  img 422,415,564,628
+  img 57,416,199,629
+  img 204,487,417,628
+  cap 46,367,572,396: Figure 24.82 Angiosome of the buttock and the potential perf
+  cap 46,633,568,653: Figure 24.83 (A) A patient with a pressure sore. After ident
+## p559 612x782  figs: ['24.84', '24.85']
+  img 318,60,558,219
+  img 318,295,558,455
+  cap 309,224,567,272: Figure 24.84 A line is drawn between the anterior superior i
+  cap 309,459,568,479: Figure 24.85 Descending branch of the lateral femoral circum
+## p560 612x782  figs: ['24.87', '24.86']
+  img 326,324,567,504
+  img 54,523,295,720
+  img 326,561,567,720
+  cap 318,509,576,538: Figure 24.87 When a perforator is encountered, the caliber a
+  cap 45,725,567,745: Figure 24.88 The dissection continues through the anterior r
+## p561 612x782  figs: ['24.89']
+  img 37,59,295,431
+  cap 37,452,294,510: Figure 24.89 Marking the anterior border of the latissimus d

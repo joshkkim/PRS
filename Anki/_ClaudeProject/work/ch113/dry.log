@@ -1,0 +1,6 @@
+# note: no numbered figures indexed for prs_essentials 14
+figures: {'scope': ['grabb 113', 'janis 66', 'michigan 50', 'neligan V4-16', 'prs_essentials 14', 'optech P5-29', 'optech P5-30', 'optech P5-31', 'optech P8-28', 'optech P8-29', 'netter 334', 'netter 484', 'netter 493', 'netter 494'], 'figures': 62, 'on_card': 59, 'omitted': 3, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 113', 'janis 66', 'michigan 50', 'neligan V4-16', 'prs_essentials 14', 'optech P5-29', 'optech P5-30', 'optech P5-31', 'optech P8-28', 'optech P8-29'], 'tables': 11, 'on_card': 10, 'omitted': 1, 'open': 0}
+ch113: NEW 0 (stem median 0, max 0) | UPDATED 80 (text-changed 0) | FAILS 0 | WARN 0
+
+

@@ -1,0 +1,571 @@
+### Janis ch. 76: Metacarpal And Phalangeal Fractures (PDF pp.1100-1119, janis3)
+<<p.1100>>
+76. Metacarpal and Phalangeal
+Fractures
+Purushottam A. Nagarkar, Tarik M. Husain
+DEMOGRAPHICS1
+■ Most common fractures of the upper extremity (10%)
+■ Outer rays (thumb and ﬁfth ﬁnger) are most commonly injured
+■ 70% of all metacarpal and phalangeal fractures occur between ages 11 and
+45 years
+■ Degree of stability before or after closed reduction determines whether protective splints and/or early mobilization can be used
+■ Operative ﬁxation of hand fractures has increased for the following reasons:
+• Improved materials, implant designs, and instrumentation
+• Better understanding of biomechanical principles
+• More demanding public expectations
+• Better imaging: Radiographs, CT, MRI, ﬂuoroscopy
+• Increased number of specialists in hand surgery
+• Improved anesthesia:
+Regional blocks, monitored anesthesia care (MAC) Distal phalanx
+• Improvements in postoperative hand therapy Middle phalanx
+Proximal phalanx
+ANATOMY
+■ Diaphysis: Main shaft of bone
+■ Metaphysis: Flared end of bone, usually proximal Metacarpal
+■ Physis: Growth plate
+Capitate Hamate
+■ Epiphysis: Rounded end of long bone Triquetrum
+Trapezoid
+■ The metaphysis and physis Pisiform
+Trapezium lie between the diaphysis and Lunate
+Scaphoid epiphysis
+■ Bony anatomy2 (Fig. 76.1)
+■ Soft-tissue landmarks3 (Fig. 76.2)
+Fig. 76.1 Bones of the hand and wrist. (Adapted
+FRACTURE TERMINOLOGY from Zenn MR, Jones G, eds. Reconstructive
+Surgery: Anatomy, Technique, and Clinical
+■ Closed: Intact skin over fracture Applications. St Louis: Quality Medical and hematoma Publishing, 2012.)
+1068
+<<p.1101>>
+Middle
+Segments
+Ring Index
+Distal phalanx
+Small
+Middle phalanx
+Creases
+Proximal phalanx
+Distal interphalangeal
+Proximal interphalangeal Thumb
+Palmar digital Distal phalanx
+Distal palmar
+Proximal palmar
+Proximal phalanx
+Thenar
+Th en
+Hy ar pot hen ar
+Wrist crease
+Fig. 76.2 Soft-tissue landmarks of the hand. (Adapted from American Society for Surgery of the Hand. Available at: http://www.assh.org/Public/HandAnatomy/Pages/default.aspx.)
+■ Open: Wound allows interaction between fracture and environment (NOTE:
+“Compound fracture” is an outdated term and should not be used)
+■ Simple: Two bone fragments
+■ Comminuted: More than two bone fragments
+■ Longitudinal: Fracture plane parallel to long axis of bone
+■ Transverse: Fracture perpendicular to long axis of bone
+■ Oblique: Fracture between the longitudinal and transverse plane
+■ Spiral: Fracture plane oblique and rotates around long axis
+■ Impaction: End-on stress force causing compression without displacement
+■ Pathologic: Fracture in tumor- laden or osteoporotic bone
+■ Stress: Fracture in normal bone caused by cyclic loading I II
+■ Greenstick: Incomplete fracture involving only one cortex
+■ Avulsion: Bone chip caused by distraction forces on tendon or ligament
+■ Intra-articular: Through articular surface
+III IV V
+SALTER-HARRIS FRACTURE
+CLASSIFICATION: PEDIATRIC
+FRACTURES4 (Fig. 76.3)
+Fig. 76.3 Salter-Harris classiﬁcation
+■ Salter-Harris I: Through growth system of pediatric fractures. (Adapted from plate only PediatricEducation.org. Available at: http:// www.pediatriceducation.org/2005/10/03/.)
+<<p.1102>>
+■ Salter-Harris II: Through metaphysis and growth plate
+■ Salter-Harris III: Through epiphysis and growth plate
+■ Salter-Harris IV: Through epiphysis, growth plate, and metaphysis
+■ Salter-Harris V: Crushed growth plate, may cause deformity in future secondary to growth arrest
+THREE PHASES OF FRACTURE HEALING
+INFLAMMATION
+■ Starts immediately and lasts several days
+■ Formation of hematoma
+■ Inﬁltration of hematopoietic cells and osteogenic precursors
+REPAIR
+■ Begins at <24 hours and peaks at 2 to 3 weeks
+■ Collagen deposition and cartilaginous callus formation over fracture site
+■ Endochondral ossiﬁcation
+REMODELING
+■ Lasts months to years, depending on type of fracture
+■ Lamellar bone formation and repopulation of marrow
+■ Resorption of callus
+TIP: External callus is initially cartilaginous, so it is not visible on plain radiographs until 3 to 6 weeks after formation, when it ossiﬁes. Clinical bony union averages 4 to 8 weeks. Total bony healing time is approximately 5 to
+7 months.5
+TIP: Nonsteroidal anti-inﬂammatory drugs (NSAIDs) disrupt the inﬂammatory phase of fracture healing,6 and animal studies report adverse fracture healing and increased nonunion rates with NSAIDs. The data are unclear in humans, and many surgeons routinely prescribe NSAIDs in hand fractures.7
+DIAGNOSIS
+■ History: Hand dominance and occupation, mechanism of injury, smoking status
+■ Physical examination: Area(s) of tenderness, deformities, malrotation
+■ Neurovascular status: Needs to be checked and documented before anesthetization
+■ Soft-tissue injury: Open or closed
+■ When documenting open wounds, use a grid system referencing the ﬁnger involved and soft-tissue landmark (see Fig. 76.2).
+• Example: 2-cm transverse laceration over ring ﬁnger volar digital crease
+• It is also helpful to photograph the wound
+■ Radiographs: Anteroposterior/lateral/oblique at a minimum, and specialized views as needed. For phalangeal fractures, obtain dedicated ﬁnger radiographs (rather than whole hand)
+<<p.1103>>
+■ Plan is determined by considering the balance between early motion and adequate fracture stabilization
+• Early motion may lead to fracture displacement or nonunion/malunion
+• Long-term immobilization and/or surgical ﬁxation may lead to stiﬀness
+TREATMENT
+A treatment plan depends on many factors:
+■ Patient age, occupation, health, and compliance
+■ Fracture location and geometry
+■ Clinical deformity
+■ Open or closed classiﬁcation
+■ Associated soft-tissue injury
+■ Stability
+COMPLICATIONS
+INFECTION
+■ Incidence 2 to 11% in open fractures
+■ Usually results from contaminated wound or delay in treatment
+■ Open hand fractures should receive preoperative IV antibiotics—but routine use of postoperative antibiotics has not been shown to have beneﬁt8
+■ Unlike long bone fractures, there is no evidence that debridement within 8 hours of injury reduces infection rates in open hand fractures
+■ Management: Eradicate sepsis, obtain union of fracture, and regain function
+MALUNION
+Occurs when fracture heals in poor functional position
+■ Malrotation: Functional impairment caused by digital overlap on ﬂexion
+■ Angulation: Radial/ulnar deviation or volar deviation
+■ Shortening: Prevents balance of extensor or ﬂexor excursion
+■ All types of malunion: Usually corrected with osteotomy, with or without bone graft
+NONUNION
+Nonunion occurs when fracture site fails to heal
+■ Usually results from unstable fracture reduction, contamination
+■ Atrophic: Lack of callus. Requires bone grafting
+■ Hypertrophic: Callus has formed, but radiolucency persists and immobilization is insuﬃcient. Requires more rigid ﬁxation
+■ Treatment: Corrective osteotomy and possible bone graft
+LOSS OF MOTION
+■ Tendon adhesions
+■ Capsular contracture
+■ Immobilization for >4 weeks
+■ Associated joint injury
+■ Multiple fractures per ﬁnger
+■ Intrinsic tightness
+■ Crush injury
+<<p.1104>>
+METACARPAL FRACTURES
+METACARPAL-HEAD FRACTURES
+■ Rare occurrence
+■ Result from axial loading, direct trauma, dislocation
+■ Usually intra-articular
+■ Indications9
+• Nonoperative
+▶ Closed fractures with articular congruency
+▶ Metacarpophalangeal (MCP) joint stability by stress testing
+▶ <20% articular surface involvement
+• Operative1
+▶ >25% of the articular surface
+▶ >1 mm of articular step-oﬀ
+▶ Irreducible fracture
+▶ Malrotation: Diﬃcult to determine on radiographs, must be assessed clinically; look for “scissoring” of ﬁngers
+▶ Soft-tissue injury such as tendon, nerve, or vessel laceration
+▶ Two-part fractures amenable to headless screws
+▶ Open fractures, particularly clenched ﬁst injuries with presumed oral contamination (“ﬁght bites”)
+▶ Comminuted fractures may need K-wires, spacers, or external ﬁxation
+■ Treatment5
+• Nonoperative options:
+▶ Immobilize with wrist extended about 20 to 30 degrees, MCP joints ﬂexed at 70 to 90 degrees, and interphalangeal (IP) joints in full extension (safe position) for 2 to 3 weeks, followed by range of motion (ROM) exercise (Fig. 76.4)
+0˚- 20˚
+▶ This maintains maximum
+70˚- 90˚ stretch of collateral ligaments and decreases rate of stiﬀness
+• Surgical options:
+▶ Closed reduction/pinning 30˚- 40˚
+▶ Open reduction internal ﬁxation with pins/ screws
+▶ External ﬁxation
+▶ Prosthetic arthroplasty
+▶ Arthrodesis
+• Simple fractures:
+▶ Surgically treated, open Fig. 76.4 Safe position or intrinsic plus using dorsal approach with position of the hand. (Adapted from Day
+CS, Stern PJ. Fractures of the metacarpals minicondylar plate or screws and phalanges. In: Green DP, Hotchkiss
+▶ K-wires also used, but may delay
+RN, Pederson WC, eds. Green’s Operative joint mobilization Hand Surgery, 6th ed. Philadelphia:
+▶ May also use buried headless Elsevier, 2011.) compression screws
+• Comminuted fractures:
+▶ K-wire ﬁxation or cerclage wire is preferred, because risk of avascular necrosis is lower
+▶ External ﬁxator is required if proximal phalanx is also fractured or soft- tissue loss is severe
+<<p.1105>>
+▶ Fixation technique depends on fragment size and number
+• Severe comminuted fractures:
+▶ May beneﬁt from implant arthroplasty except in index ﬁnger (implant failure common because of shear stress), extensive metacarpal bone loss, or extensive soft-tissue loss
+▶ MCP arthrodesis only a salvage procedure
+METACARPAL NECK FRACTURES
+■ Common occurrence
+■ Occur when axial load applied to clenched ﬁst
+■ Apex dorsal angulation because intrinsic muscles lie volar to the axis of rotation of MCP joint and maintain
+ﬂexed head posture5
+■ Almost always heal and nonunion is rare; however, angular malunion is common
+■ Boxer’s fracture: Small ﬁnger metacarpal neck fracture (Fig. 76.5)
+• Misnomer because professional boxers rarely get this type of fracture
+• True boxers more likely to have sagittal band ruptures at the MCP joint, resulting in extensor tendon subluxation known as boxer’s knuckle1
+■ Indications for treatment
+• Angulation deformity
+▶ Index and middle ﬁngers:
+More than 10 to 15 degrees
+▶ Ring ﬁnger: More than 30 to 40
+Fig. 76.5 Boxer’s fracture. (From Nikkah D, degrees ed. Hand Trauma: Illustrated Surgical Guide
+▶ Small ﬁnger: More than 50 to of Core Procedures, Thieme, 2017.)
+60 degrees
+• Any rotational deformity or scissoring: Digital overlap in ﬂexion
+• Shortening: >3 mm
+• Extensor lag
+TIP: Ring and small fingers can better compensate for fracture angulation, because carpometacarpal (CMC) joints have 20 to 30 degrees of mobility in sagittal plane, whereas index and middle ﬁngers are less mobile at CMC joint.
+■ Treatment5,9
+• Most closed MC neck fractures are treated nonoperatively with dorsal block cast or ulnar gutter splint (intrinsic plus) for 3 to 4 weeks
+• Fifth metacarpal neck fractures (boxer’s fractures) can often be treated with just a soft wrap, with equivalent results10
+<<p.1106>>
+• When performing closed treatment, A counsel patient that the knuckle prominence may be permanently lost, but full function is usually expected
+• Closed reduction is performed to treat malrotation or pseudoclawing
+▶ Perform this under local anesthetic or hematoma block
+▶ Jahss maneuver1 (Fig. 76.6):
+Flex the MCP joint 90 degrees to relax intrinsic muscles, tighten collateral ligaments. Flex proximal interphalangeal (PIP) joint 90 degrees and apply dorsally directed force to the head of the proximal B phalanx, while simultaneously pushing the apex of the metacarpal fracture volarly, to correct the deformity
+▶ Stable reduction is held by molded splint with wrist extended 20 to 30 degrees, MCP joint ﬂexed 90 degrees, and PIP joint in extension for 12 to 14 days. (Do not keep PIP joints ﬂexed, because this may lead to long-term stiﬀness)
+▶ Unstable reduction can be treated Fig. 76.6 A and B, Jahss maneuver. (Adapted from Hamilton SW, Aboud by crossed K-wires or transverse
+H. Finite element analysis, mechanical
+K-wires applied to intact adjacent assessment and material comparison metacarpal shaft of two volar slab constructs. Injury
+2009; 40:397–399.)
+TIP: Closed reduction is diﬃcult if fracture is more than 5 to 7 days old.11
+• Open reduction
+Dorsal approach is through a longitudinal incision adjacent to extensor
+▶ tendon overlying fractured metacarpal; juncturae tendinum can be divided and repaired with permanent suture
+▶ Use K-wires or minicondylar plate
+▶ Immobilize patient for 10 days in molded splint; conﬁrm alignment using radiography, then protected active ROM
+■ There are many controversial articles on the treatment of metacarpal neck fractures, and no clear consensus
+• Hansen and Hansen12 reported better ROM and less pain with functional brace versus casting and elastic bandage treatments
+• Hunter and Cowen13 reported that patients had no signiﬁcant disability with up to 70 degrees of angulation
+▶ According to their protocol, reduction was not attempted for angulation
+<40 degrees
+<<p.1107>>
+• Statius Muller et al14 found no statistical diﬀerence between cast immobilization and immediate mobilization in fractures with angulations ≤70 degrees
+• Tavassoli et al15 compared three diﬀerent casting techniques and found no diﬀerence with regard to ROM, grip strength, or maintenance of reduction
+METACARPAL SHAFT FRACTURES
+■ Classiﬁcation based on radiographs: Transverse, oblique (or spiral), comminuted
+• Transverse
+Caused by axial load, apex dorsal angulation, interosseous muscles which
+▶ are deforming force
+▶ Reduce if angulation >30 degrees in small ﬁnger, >20 degrees in ring ﬁnger, and any angulation in index/middle ﬁnger
+• Oblique/spiral
+▶ Caused by torsional forces
+▶ Can cause rotational malalignment; diﬃcult to judge by radiographs and requires clinical assessment
+▶ Flex all ﬁngers simultaneously and look for scissoring
+• Comminuted
+▶ Caused by direct impact, often associated with soft-tissue injury, usually results in shortening
+■ Indications for treatment:
+• Dorsal angulation
+▶ Index or middle ﬁngers: Any angulation
+▶ Ring ﬁnger: More than 20 degrees
+▶ Small ﬁnger: More than 30 degrees
+• Any rotational deformity
+• Shortening in excess of 3 mm: Alters length–tension relationship of intrinsic muscles, causing weakness
+TIP: 10 degrees of rotation equals 1.5 cm of digital overlap in ﬂexion.16
+■ Treatment
+• Closed reduction and plaster/ﬁberglass immobilization
+• Most metacarpal shaft fractures are stable
+▶ Rettig et al17 reported that 82% of metacarpal fractures were minimally displaced or nondisplaced
+▶ Burkhalter cast: Advocated closed treatment if no rotational deformity, with short-arm cast and dorsal hood in safe position18 (see Fig. 76.4)
+• Operative reduction
+▶ Indicated for unstable reductions, multiple fractures, or open fractures
+▶ Fixation method dependent on fracture pattern
+▶ Exposure through longitudinal dorsal incision adjacent to extensor tendon that overlies fractured metacarpal; juncturae tendinum divided and repaired with permanent suture: reduction held with bone clamps
+• Closed reduction and percutaneous pinning
+▶ Antegrade or retrograde pinning
+▶ Pins may interfere with extensor tendon function if not buried
+▶ May also use transverse K-wires (usually two distal, one proximal)
+<<p.1108>>
+• Open reduction and internal ﬁxation
+▶ Melone19 found that about 10% of phalangeal and metacarpal fractures were irreducible by closed means
+▶ Indications:
+♦ Open fractures
+♦ Multiple fractures
+♦ Unstable fractures
+♦ Malalignment/malrotation
+▶ Open reduction options:
+♦ K-wires
+○ May be used for nearly any fracture pattern
+○ Technically easy with minimal dissection
+○ Universally available
+○ Conﬁguration may be A B crossed, transverse, longitudinal (intramedullary), or combination1 (Fig. 76.7, A)
+○ Not rigid
+○ May loosen or migrate
+○ Risk of pin tract infections
+♦ Composite (tension band) wiring1 (Fig. 76.7, B)
+○ Combination of K-wires (0.035 or 0.045 inch) with monoﬁlament steel wire, usually 24- or 26-gauge
+○ Principle: Tensile
+Fig. 76.7 A, Crossed K-wires. B, Tension force converted to a band wiring. (Adapted from Day CS, Stern PJ. compressive force Fractures of the metacarpals and phalanges.
+♦ Cerclage and interosseous In: Green DP, Hotchkiss RN, Pederson WC, wiring eds. Green’s Operative Hand Surgery, 6th
+○ Cerclage wire is ed. Philadelphia: Elsevier, 2011.) circumferential wiring for oblique and spiral metacarpal shaft fractures
+○ Excellent results have been reported, but it is not a popular method
+♦ Intramedullary ﬁxation20 (Fig. 76.8)
+○ Best indication: Transverse fracture
+○ Easy to perform, allows early active motion
+○ Commercially available systems (Small Bone Fixation System; Biomet,
+Warsaw, IN)
+○ Disadvantages: Rotational instability (although a derotational pin may be used), pin migration, and fracture distraction
+♦ Interfragmentary compression screws (lag screws)
+○ Indicated for long oblique fractures
+○ Stable enough for early active ROM
+○ Fracture length should be twice the bone diameter
+○ Use bone clamp to hold reduction
+<<p.1109>>
+○ Screws are usually 2.7,
+2.4, or 2 mm
+○ Screw should be placed a minimum of two-screw head diameters from fracture margin
+○ Trajectory of drill should be perpendicular to the fracture site
+○ Proximal cortex drill hole (gliding hole) should be same diameter as the screw’s outer diameter—so screw threads will not have any purchase on this bone
+○ Distal cortex drill hole should be same diameter as the screw’s inner Fig. 76.8 Intramedullary ﬁxation. diameter
+○ Diﬀerential diameters allow the screw head to compress the proximal cortex into the distal fragment
+♦ Plate ﬁxation
+○ More stable than K-wires or interosseous wiring
+○ Requires extensive dissection and periosteal stripping
+○ Disadvantages: Tendon adhesions, plate loosening or breakage, stiﬀness, malunion/nonunion
+○ Most implants are made of stainless steel or titanium
+○ Titanium is more expensive but has lower incidence of corrosion, easier to contour, and modulus of elasticity approaches than that of bone
+♦ External ﬁxation1 (Fig. 76.9)
+○ Respects bone biology
+○ Fracture fragments not stripped of periosteal blood supply
+○ Adjustable
+○ If adequate stability, can initiate early ROM
+○ Complications: Pin tract infections, osteomyelitis, fracture through pin holes, Fig. 76.9 External ﬁxation. (Adapted over-distraction/ nonunion, from Day CS, Stern PJ. Fractures of the metacarpals and phalanges. In: Green impairment of tendon DP, Hotchkiss RN, Pederson WC, eds. gliding Green’s Operative Hand Surgery, 6th ed.
+Philadelphia: Elsevier, 2011.)
+<<p.1110>>
+♦ Bioabsorbable ﬁxation
+○ Infrequently used in the United States, but more common in
+Europe
+○ Bioabsorbable plates reported to have torsional rigidity comparable with 2.3-mm titanium plating
+○ Advantage: Removal unnecessary
+○ First generation: Polyglycolic acid
+○ Newer generation: Poly-L-lactide
+○ High rates of inﬂammatory response (up to 25%)
+TIP: Use lag screw technique for oblique or spiral fractures, when the ratio of length of fracture plane/width of bone is 2:1 to 3:1 at the fracture site.
+SEGMENTAL LOSS OF METACARPAL SHAFT
+NOTE: Segmental loss almost always involves open injury with soft-tissue loss; initial management requires debridement.
+■ Treatment
+• Open injury requires A B C thorough debridement and maintenance of length
+• Freeland et al21 believed the best time to restore osseous stability was within 10 days of injury, with bone graft and internal ﬁxation
+• Provisional stabilization maintains length
+▶ Transﬁxation pins, external ﬁxation, Fig. 76.10 A–C, Corticocancellous bone graft. (Adapted methylmethacrylate from Day CS, Stern PJ. Fractures of the metacarpals spacers, or and phalanges. In: Green DP, Hotchkiss RN, Pederson combination can be WC, eds. Green’s Operative Hand Surgery, 6th ed.
+Philadelphia: Elsevier, 2011.) used
+▶ Most defects can be bridged with autogenous iliac crest corticocancellous graft1 (Fig. 76.10)
+METACARPAL BASE FRACTURES
+■ Rare occurrence
+■ Result from axial load on volar ﬂexed wrist or partially ﬂexed thumb
+■ Usually intra-articular
+■ Bennett fracture:
+• Unstable simple intra-articular fracture of metacarpal base of thumb
+• Small volar/ulnar fragment held in place by anterior oblique or volar beak ligament
+<<p.1111>>
+• Larger fragment has insertions of abductor pollicis longus (APL) A proximally and abductor pollicis brevis (APB)/ﬂexor pollicis brevis (FPB) distally, causing displacement and articular step-oﬀ
+• The reduction maneuver:
+Longitudinal traction, pressure at APB
+AP the thumb MC base, abduction, FPB and pronation1 (Fig. 76.11)
+■ Reverse Bennett fracture: APL
+• Unstable simple intra-articular Trapezium fracture of metacarpal base of the small ﬁnger
+• Larger ulnar fragment has insertions of ﬂexor carpi ulnaris, B extensor carpi ulnaris, and abductor digiti minimi, causing proximal and dorsal subluxation of metacarpal
+1
+■ Rolando fracture: Comminuted 3 intra-articular fracture of thumb metacarpal base
+■ Indications for treatment
+2
+• Usually operative because of unstable dislocation component
+• If initial fracture radiographs Fig. 76.11 A and B, Percutaneous ﬁxation (pre-reduction) show no articular of Bennett fracture. (AP, adductor pollicis; step-oﬀ or displacement, closed APB, abductor pollicis brevis; APL, abductor reduction and immobilization may pollicis longus; FPB, ﬂexor pollicis brevis.) (Adapted from Day CS, Stern PJ. Fractures be adequate of the metacarpals and phalanges. In:
+• Open versus closed technique Green DP, Hotchkiss RN, Pederson WC, eds. depends on fracture morphology Green’s Operative Hand Surgery, 6th ed.
+Philadelphia: Elsevier, 2011.)
+TIP: Open reduction is indicated in multiple CMC joint dislocations.
+■ Operative treatment
+• Simple fractures: Closed reduction and stabilization with K-wire ﬁxation
+• Closed Bennett reduction technique: Longitudinal traction with pressure on metacarpal base, thumb abduction, and pronation; K-wires placed through thumb metacarpal into trapezium and second metacarpal
+• Open Bennett fracture technique: Performed through radial border incision located between abductor pollicis and thenar muscles with screw or K-wire
+ﬁxation
+TIP: No pin is necessary in the Bennett fracture fragment (small volar-ulnar fragment).
+<<p.1112>>
+• Rolando fracture ﬁxation: Closed K-wire preferred because of comminuted fragments; if feasible, miniplate ﬁxation on larger fragments
+• Severely comminuted fractures: May require oblique traction pin or quadrilateral external ﬁxator
+• Reverse Bennett fracture dislocations:
+Inherently unstable
+▶
+Diﬃcult to follow radiographically to assess redislocation or re-subluxation
+▶ without proper views and/or C-arm ﬂuoroscopy
+▶ Reduce by longitudinal traction and volar pressure at base of small ﬁnger metacarpal
+▶ Pin ﬁfth metacarpal to fourth metacarpal and also to the hamate
+▶ May also plate if fracture fragment is large enough
+▶ If small ﬁnger/hamate joint arthritis develops, can perform arthrodesis
+• Open reverse Bennett reduction: Performed through dorsal ulnar incision with protection of dorsal sensory branch of ulnar nerve; ﬁxation held with multiple
+K-wires
+■ Metacarpal fracture complications
+• Malunion: Usually apex dorsal angulation in transverse fractures
+• Malrotation
+▶ Weckesser advocated osteotomy through base with 25 degrees of correction
+▶ Transverse metacarpal ligament limits maximal rotation
+• Intra-articular malunion: Rarely correctable
+• Osteomyelitis
+▶ Remove metallic implants, check radiographs, debride, external ﬁxation, antibiotic spacer, IV antibiotics
+▶ Second stage: Bone graft and plate/screw ﬁxation
+• Nonunion: Hypertrophic rare, atrophic common
+• Tendon adhesions
+PHALANGEAL FRACTURES
+DISTAL PHALANX FRACTURES
+■ Distal phalanx fractures are the most common fractures of the hand
+■ Thumb and middle ﬁnger are most commonly injured
+■ See Chapters 78 and 79 for discussion of ﬁngertip and nail bed injuries
+■ Classiﬁcation
+• Tuft fractures
+▶ History:
+♦ Doors are most common cause of trauma
+♦ Smashing between two objects
+♦ Lacerations from yard or workshop tools
+♦ Thin/sharp object versus wide/dull object
+▶ Examination:
+♦ Long ﬁnger is the most frequently injured
+♦ Nail bed is usually injured distally
+♦ Lacerations may be simple, stellate, crush, or avulsion
+▶ Radiographs: 50% chance of bone injury with nail bed injury
+▶ Treatment:
+♦ Tuft fractures rarely require ﬁxation
+<<p.1113>>
+Immobilize in a ﬁnger splint with PIP joint free for 14 to 21 days
+♦
+Fractures frequently present with subungual hematoma
+♦
+♦ If nail matrix injury is suspected, remove nail plate to allow visualization and repair of laceration
+♦ Fractures rarely unite, but they clinically heal with ﬁbrous union
+♦ If a closed fracture undergoes decompression or nail removal, it has been converted into an open fracture, and perioperative antibiotics are indicated
+• Shaft fractures
+▶ Transverse or longitudinal orientation
+▶ Treatment:
+♦ Nondisplaced fractures usually stabilized by soft tissues
+♦ Displaced fractures usually associated with nail matrix laceration and may require K-wire pinning
+• Intraarticular fractures
+▶ Avulsion fracture of insertion of extensor tendon called bony mallet ﬁnger
+▶ Dorsal base fracture with secondary mallet ﬁnger deformity caused by hyperextension of distal interphalangeal (DIP) joint
+▶ Epiphyseal separation from hyperﬂexion common in children; can result in foreshortened digit and decreased ROM at DIP joint
+▶ Volar base fracture from forceful ﬂexion and profundus tendon avulsion
+■ Treatment
+• Nondisplaced fractures stabilized by surrounding tissue
+• Comminuted fragments reduced by careful approximation of soft tissues
+• Displaced fractures stabilized with longitudinal K-wires
+• Immobilization with ﬁnger cast for <3 weeks, excluding PIP joint
+TIP: Comminuted tuft fractures often fail to unite but are stabilized by ﬁbrous union.22
+• Symptomatic nonunion may be treated by crossed K-wires and bone graft using open volar midline approach23
+• Mallet ﬁnger treatment discussed in Chapter 81
+▶ Extension splinting for 8 weeks
+▶ May require pinning in noncompliant patient
+▶ Surgical indication:
+♦ If more than a third
+Dorsal to half of the articular surface is displaced
+Distal Proximal
+♦ Volar subluxation of distal phalanx
+Volar
+♦ Extension block pinning (Fig. 76.12)
+• Epiphyseal fractures—Salter
+Harris II (Seymour fracture)
+▶ In skeletally immature patients, an epiphysial fracture and nail matrix laceration results in the Fig. 76.12 Extension block pinning.
+<<p.1114>> proximal nail matrix being interposed in the fracture site, preventing fracture reduction
+▶ The nail plate will usually be avulsed and lie superﬁcial to the nail fold in these fractures
+▶ Treatment:
+♦ Antibiotics, early irrigation and debridement
+♦ Fracture reduction
+♦ Repair of the lacerated nail matrix
+♦ Replacement of the nail plate beneath the nail fold to act as a stent to reduction
+▶ Failure to recognize fracture may result in osteomyelitis or septic arthritis (or both)24
+MIDDLE AND PROXIMAL PHALANX FRACTURES25
+■ Classiﬁcation5,26
+• Phalangeal head articular fractures (unicondylar vs. bicondylar)
+▶ Classiﬁed by Weiss and Hastings27
+♦ Type I: Stable fractures without displacement
+♦ Type II: Unicondylar, unstable fracture
+♦ Type III: Bicondylar, comminuted fractures
+• Neck fractures
+▶ Subcapital fractures uncommon in adults but common in children
+• Shaft fractures
+▶ Transverse, spiral, or oblique
+▶ Critical to evaluate rotational deformity
+♦ Flex/extend ﬁngers while observing nail plates
+♦ Compare results with those of contralateral hand
+♦ Any overlapping of ﬁngers is a surgical indication
+▶ Nondisplaced fracture treatment: Buddy taping and/or splinting
+▶ Displaced fracture that reduces: Stabilize with intrinsic plus immobilization
+▶ Surgical treatment
+♦ K-wires
+♦ Interfragmentary screws
+♦ Wiring
+♦ Plate ﬁxation
+○ Requires extensive dissection and can result in stiﬀness with the need for plate removal and subsequent tenolysis
+TIP: Proximal phalanx shaft fractures angulate apex volar because of ﬂexion of the proximal fragment by the interossei. Middle phalanx shaft fractures can angulate apex volar or apex dorsal, depending on the location of the fracture in relation to the insertion of the ﬂexor digitorum superﬁcialis tendon.28
+• Base fractures
+▶ Typically involve impaction with apex volar angulation
+▶ Up to 25 degrees of angulation tolerated but may result in loss of motion
+▶ Malunion: “Pseudoclawing” possible when hyperextension of MCP at fracture site and extensor lag at PIP joint
+<<p.1115>>
+Lateral volar base avulsions: Result of detached collateral ligament
+▶
+Gamekeeper’s thumb: Proximal phalanx avulsion of ulnar collateral
+▶ ligament at ulnar volar base
+▶ Dorsal base avulsion fractures: From detached central slip with PIP dislocation (see Chapter 77)
+• Pilon fractures
+▶ Comminuted intra-articular fractures at the base of the middle phalanx
+▶ Caused by axial load
+■ Treatment
+• Articular fractures (condylar head)
+▶ Require stabilization with K-wires, miniplates or lag screws, depending on fracture morphology
+▶ Displaced fractures require open reduction using dorsal approach through central slip and lateral band
+• Neck fractures
+▶ Nondisplaced fractures: Can be treated with closed reduction and splinting
+▶ Displaced fractures: Head fragment often rotated 90 degrees, with articular surface facing dorsal and fracture surface volar
+▶ Open reduction from dorsal approach with displacement of interposed volar plate and stabilization with K-wires
+• Shaft fractures
+▶ Stable, nondisplaced fractures: Require splinting in safe position to prevent collateral ligament and volar plate contracture (see Fig. 76.4)
+▶ Unstable, displaced fractures: May require closed ﬁxation with K-wires, lag screws, interosseous wires, or miniplates
+▶ Comminuted shaft fractures: May require external ﬁxator
+• Base or pilon fractures (including PIP joint fracture/dislocations)
+▶ Proximal phalanx base fracture
+♦ Can usually be treated with buddy taping of the injured ﬁnger to the adjacent ﬁnger
+♦ Operative treatment (with interfragmentary screws or K-wires) reserved for articular step-oﬀ > 2 mm or joint instability
+♦ Thumb proximal phalanx base intra-articular avulsion fracture requires ﬁxation of the fragment or debridement and ligament repair (see Fig. 76.13)
+▶ Middle phalanx base fracture
+♦ Dorsal or volar fractures involving less than 40% of the joint surface on lateral view are usually stable
+♦ Stable volar fractures or stable lateral fractures from collateral ligament avulsion are treated with buddy taping and active ROM
+♦ Stable dorsal fractures involving central slip avulsion are treated with extension splinting of the PIP joint for 6 weeks
+♦ Unstable fractures or those involving >2 mm articular step-oﬀ require operative treatment
+○ K-wires
+○ Screws
+○ Dynamic external ﬁxation29 (Fig. 76.14)
+<<p.1116>>
+Fig. 76.13 Thumb proximal phalanx base fracture. (From Nikkah D, ed. Hand Trauma:
+Illustrated Surgical Guide of Core Procedures. Thieme, 2017.)
+K-wire #1
+K-wire #2 K-wire #2
+K-wire #1
+The dynamic external fixator is created
+A by making bends in the K-wires
+Fig. 76.14 A–C, Dynamic external ﬁxation.
+<<p.1117>>
+Proper collateral
+○ Hook-plate30 Accessory collateral ligament ligament (Fig. 76.15)
+○ Hemi-hamate arthroplasty31
+▶ Reduction or correction osteotomy: Required if
+Volar plate angular malunion is at least Plate and
+25 degrees to prevent loss A3 Pulley screw construct of motion and pseudoclaw deformity (hyperextension Fig. 76.15 Hook-plate ﬁxation. (Adapted of MCP at fracture site with from Kang GC, Yam A, Phoon ES, et al. extensor lag) The hook plate technique for ﬁxation of phalangeal avulsion fractures. J Bone Joint
+Surg Am 2012; 94:e72.)
+Box 76.1 INDICATIONS FOR METACARPAL AND PHALANGEAL FRACTURE FIXATION
+• Irreducible fractures
+• Malrotation (spiral and short oblique)
+• Intraarticular fractures
+• Subcapital fractures (phalangeal)
+• Open fractures
+• Segmental bone loss
+• Polytrauma with hand fractures
+• Multiple hand or wrist fractures
+• Fractures with soft-tissue injury (e.g., vessel, tendon, nerve, skin)
+• Reconstruction (e.g., osteotomy) (Adapted from Stern PJ. Fractures of the metacarpals and phalanges. In: Green DP, Hotchkiss RN,
+Pederson WC, eds. Green’s Operative Hand Surgery, 4th ed. Philadelphia: Churchill Livingstone, 1999.)
+KEY POINTS
+☑ The Salter-Harris classiﬁcation is used only with pediatric fractures.
+☑ In general, metacarpal and phalangeal fractures are treated operatively if there is scissoring, rotation, or shortening.
+☑ The Jahss maneuver may help with closed reduction of a ﬁfth metacarpal neck fracture (boxer’s fracture).
+☑ Only a small amount of rotation is needed to produce a signiﬁcant amount of digital overlap.
+☑ Lag screws are ideal for long oblique fractures and should be placed perpendicular to the fracture and the long axis of the bone. Both should be at least two-screw head diameters away from the fracture.
+☑ Avoid opening comminuted fractures, if possible.
+☑ In general, avoid plating metacarpal and phalangeal fractures if they are amenable to K-wire or intramedullary ﬁxation.
+☑ In general, immobilize in the safe position (see Fig. 76.4).
+<<p.1118>>

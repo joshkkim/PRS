@@ -1,0 +1,184 @@
+### Op Tech ch. P6-06: Proximal Phalanx Fractures (PDF pp.4303-4316, optech3)
+<<p.4303>>
+6
+CHAPTER
+Proximal Phalanx Fractures
+John R. Fowler
+DEFINITION
+■ Proximal phalanx fractures represent 23% of all hand and forearm fractures.1
+■ These fractures can be classified by
+■ Location
+• Extra-articular
+• Intracondylar
+• Base/epiphyseal
+■ Fracture pattern
+• Oblique
+• Transverse
+• Comminuted
+ANATOMY
+■ The proximal phalanx is the longest phalanx in each finger and has a mild palmar concavity.2
+■ The head of the proximal phalanx has two convex condyles and a central shallow depression.2
+■ Proximal phalanx shaft fractures typically assume an apex volar angulation.2
+■ The intrinsic muscles insert on the proximal phalanx base.
+■ The central slip pulls the distal fragment into extension.
+■ The extensor mechanism (FIG 1) is in direct contact with the proximal phalanx. Therefore, fracture hematoma and resulting fibrosis may greatly inhibit gliding of the extensor mechanism.
+■ One must consider this close relationship if considering the use of dorsal
+<<p.4304>> hardware.
+PATHOGENESIS
+■ Phalanx fractures occur through several common mechanisms of injury:
+■ Axial load (jamming type injury)
+■ Rotational torque
+■ Medial/lateral angular force
+■ Crush or direct blow
+■ The injury mechanism is important for the type of fracture that is created.
+Rotational torque typically produces an oblique fracture, while crush/direct blow mechanisms produce a transverse fracture that may have comminution.
+■ Patient age also plays a role in fracture type and location. Pediatric patients most commonly sustain epiphyseal fractures at the phalanx base, whereas adult patients more commonly sustain transverse or oblique fractures of the phalanx shaft.
+NATURAL HISTORY
+■ Minimally displaced fractures and stable fracture patterns have a high rate of union with minimal long-term loss of function.
+■ Displaced fractures and unstable fractures may lead to nonunion or malunion, resulting in loss of motion.
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ The history should carefully document the mechanism of injury and time since injury. A higher-energy mechanism of injury may indicate greater surrounding soft tissue damage and the possibility of greater fracture instability. The time since injury is important, especially in pediatric patients, as delay in surgical intervention may preclude closed reduction if significant fracture healing occurs prior to intervention.
+■ A careful examination of the skin is important to rule out open fracture that would necessitate more urgent surgical treatment.
+■ The finger is often swollen and ecchymotic from the fracture.
+<<p.4305>>
+FIG 1 • Extra-articular proximal phalanx shaft fractures typically assume an apex volar angulation (red arrow).
+The lateral band (IT) insertion (green arrow) at the base of the proximal phalanx results in flexion of the proximal fragment (blue arrow) and the central slip (CS) insertion on the base of the middle phalanx pulls the distal fragment dorsally (yellow arrow). SB, sagittal band; ET, extensor tendon. (From Harman TW, Graham TJ, Uhl
+RL. Operative treatment of extra-articular phalangeal fractures. In Hunt TR, ed. Operative Techniques in
+Hand, Wrist, and Forearm Surgery. Philadelphia, PA:
+Lippincott Williams & Wilkins, 2011:287.)
+■ Rotational alignment of the finger should be evaluated by asking the patient to flex the digits. All four fingers should point in the same direction, toward the scaphoid tubercle.
+■ If patients are unable to adequately flex the digits secondary to pain, the alignment of the fingernails can be compared to the contralateral hand with the fingers in full extension. Rotational malalignment is not well tolerated and
+<<p.4306>> is an indication for surgical intervention.
+■ Finger extension is carefully evaluated. Apex dorsal angulation of the fracture can result in relative lengthening of the extensor mechanism, resulting in an extensor lag at the proximal interphalangeal joint.
+IMAGING
+■ Standard AP, lateral, and oblique radiographs are obtained.
+■ Advanced imaging with CT is rarely indicated. CT may be beneficial to evaluate articular congruity for condyle fractures and phalangeal base fractures.
+DIFFERENTIAL DIAGNOSIS
+■ Proximal phalanx fracture
+■ Contusion
+■ Collateral ligament sprain/tear
+■ Arthritis
+■ Trigger finger
+■ Infection
+NONOPERATIVE MANAGEMENT
+■ Nondisplaced and minimally displaced fractures without rotational malalignment may be treated nonoperatively with a cast or custom thermoplast splint.
+■ The risk of prolonged immobilization and resultant stiffness must be weighed against the risks of surgical intervention.
+SURGICAL MANAGEMENT
+■ It cannot be overemphasized that the best surgical option is the least invasive option that provides fracture stability and the opportunity for early range of motion.
+■ Extensive exposure may result in permanent postoperative stiffness.
+■ Percutaneous techniques with near-anatomic alignment may be preferred to open treatment with anatomic alignment.
+■ Indications
+■ Closed reduction and pinning
+• Acceptable alignment can be obtained by closed means.
+• Fracture is stable after pinning.
+<<p.4307>>
+• Of note, a limited incision to reduce the fracture, followed by percutaneous pinning, is also a treatment option
+■ Open reduction with lag screws
+• Long oblique fracture with 2:1 ratio of fracture length:phalanx width
+■ Open reduction with mini-fragment plate
+• Comminution
+• Transverse fracture or short oblique not amenable to lag screws or pinning
+Preoperative Planning
+■ The surgeon should be prepared for both closed and open techniques.
+■ K-wires and mini-fragment screws and plates should be available.
+Positioning
+■ The patient is placed in the supine position with the affected arm on a radiolucent hand table.
+■ Most surgical approaches are from the dorsum of the finger, and therefore the palm is placed down on the table.
+■ The surgeon sits in the axilla (if right handed) or at the head of the bed (if left handed) to allow the dominant hand to be used to place K-wires.
+Approach
+■ For the techniques described in this chapter, the dorsal approach is used.
+■ Sharp dissection down to the extensor mechanism is performed to develop thick flaps that are not damaged by blunt dissection.
+TECHNIQUES
+■ Open Reduction and Internal Fixation of Intra- articular Proximal Phalanx Condylar Fractures
+■ A midlateral incision is made on the side of the condylar fracture.
+■ Sharp dissection is carried out down to the extensor mechanism and thick flaps are raised.
+■ The interval between the central slip and lateral band is incised.
+<<p.4308>>
+■ The fracture site is identified and dorsal capsule incised to evaluate the articular surface.
+■ The collateral ligament is attached to the condyle and is the deforming force.
+■ The fracture is reduced under direct visualization.
+■ This is accomplished by placing a 0.035-in. K-wire in the fragment and using it as a joystick to reduce the fracture. The K-wire can then sometimes be drilled across the fracture site to temporarily stabilize the fracture. However, often the K-wire is at the wrong angle, and a second 0.035-in. K-wire is placed across the fracture site.
+■ Caution should be exercised when using tenaculum clamps or towel clips as the condyle fracture fragment is often very small and can be crushed by these larger clamps.
+■ I have found that gentle use of a hemostat to hold the fracture while the temporary K-wire is placed across the fracture site is useful and typically does not crush the condyle.
+■ Two or three (depending on the size of the condyle fragment) 1.2-mm mini- fragment screws are placed across the fracture (TECH FIG 1).
+■ I do not recommend the use of standard lag screw technique for these fractures. I only drill the pilot hole and place a neutralization screw. The fracture fragment is small, and there is little room for error. Multiple passes with the drill can cause fragmentation of the fracture and results in fracture displacement.
+■ Anatomic reduction is confirmed on orthogonal radiographs.
+■ The wound is well irrigated and interval between the central slip and lateral bands closed with 4-0 Vicryl suture.
+■ The skin is closed using 4-0 nylon suture.
+<<p.4309>>
+TECH FIG 1 • AP (A) and lateral (B) radiographs demonstrating an intra-articular condylar fracture of the proximal phalanx head. Postoperative AP (C) and lateral (D) radiographs demonstrate improved articular congruity after open reduction and internal fixation.
+■ Closed Reduction and Pinning of Extra-articular
+Proximal Phalanx Shaft Fractures
+■ A closed reduction is performed and confirmed on orthogonal radiographs (TECH FIG 2).
+■ The MCP joint is flexed to 90 degrees.
+■ A 0.045-in. K-wire is taken freehand and placed at the midpoint of the metacarpal head in the AP plane and immediately medial or lateral.
+■ In my experience, this starting point is more volar than expected.
+■ Using a combination of direct feel and fluoroscopy, the K-wire is passed medial or lateral to the metacarpal head and into contact with the base of the proximal phalanx.
+<<p.4310>>
+TECH FIG 2 • AP (A), oblique (B), and lateral (C) radiographs showing an extra-articular ring finger proximal phalanx shaft fracture with ulnar deviation and apex volar deformity. Postoperative AP (D) and lateral (E) radiographs showing improved alignment after
+<<p.4311>> closed reduction and percutaneous pinning.
+■ While holding the reduction, the K-wire is drilled into the phalanx base, across the fracture sire, and into the head of the proximal phalanx.
+■ Placement of the K-wire within the medullary canal (and not through the phalanx head into the PIP joint) and maintenance of reduction is confirmed using fluoroscopy.
+■ This procedure is repeated to place a second 0.045-in. K-wire on the other side of the phalanx.
+■ The pins are bent and cut outside the skin for later removal.
+■ Open Reduction and Internal Fixation of Extra- articular Proximal Phalanx Shaft Fractures With
+Lag Screws
+■ A longitudinal incision is made directly over the proximal phalanx. For more distal fractures, the incision is carried distally in a lazy S over the PIP joint, and for more proximal fractures, the incision is carried proximally in a lazy S over the MCP joint.
+■ Sharp dissection is carried out down to the extensor mechanism and thick flaps raised.
+■ Fracture exposure can be performed in two ways. I prefer to split the extensor mechanism longitudinally. I feel that this gives the best exposure of the fracture and allows the easiest screw placement. The problem with splitting the extensor tendon is postoperative extensor lag. Alternatively, the interval between the central extensor tendon and lateral bands can be developed.
+■ The fracture site is identified and fracture hematoma cleared.
+■ The fracture is provisionally reduced. For oblique fractures, this is often able to be accomplished with the use of a point-to-point tenaculum clamp or towel clamp.
+■ Be careful to not overcompress with the clamp as this can cause iatrogenic fracture of the bone.
+■ Check rotational alignment.
+■ A lag screw is then placed perpendicular to the fracture site. The pilot hole is drilled first, followed by the gliding hole. The countersink is then used as well
+<<p.4312>> (TECH FIG 3).
+■ An additional lag screw is placed perpendicular to the fracture site.
+■ Finally, a third screw is placed perpendicular to the other two screws.
+■ The extensor mechanism is closed with buried 4-0 Vicryl sutures.
+■ Close the skin with nylon sutures.
+■ Place the patient in splint with MCP flexed to 60 to 70 degrees, PIP and DIP fully extended.
+TECH FIG 3 • AP (A) and lateral (B) radiographs demonstrating an extra-articular fracture of the proximal phalanx shaft. Postoperative AP (C) radiograph demonstrates improved alignment after open reduction and internal fixation with a lag screws.
+■ Open Reduction and Internal Fixation of Extra- articular Proximal Phalanx Shaft Fractures With
+Mini-Fragment Plates
+■ The same approach is used as is described above for lag screw fixation.
+■ A 1.2 or 1.7-mm mini-fragment plate is chosen based on the size of the proximal phalanx.
+<<p.4313>>
+■ The smallest plate that will offer fracture stability is chosen and hardware prominence against the extensor mechanism may result in decreased range of motion.
+■ One screw is placed on each side of the fracture and rotational alignment evaluated (TECH FIG 4A–D).
+■ The remaining screws are then placed.
+■ The extensor mechanism is closed with buried 4-0 Vicryl sutures.
+■ The wound is closed using 4-0 nylon sutures.
+<<p.4314>>
+TECH FIG 4 • AP (A) and lateral (B) radiographs demonstrating an extra-articular fracture of the proximal phalanx base. Postoperative AP (C) and lateral (D) radiographs demonstrate improved alignment after open reduction and internal fixation with a mini- fragment plate and screws.
+PEARLS AND PITFALLS
+Treatment ■ Perform the least invasive procedure to achieve fracture stabilization.
+Rehabilitation ■ Start early ROM to decrease stiffness.
+Starting point ■ The starting point for K-wires is more volar than expected. for K-wires
+<<p.4315>>
+Condylar ■ These fractures tend to have relatively little bone. Be careful to not fractures overclamp these fractures as they can fall apart. Additionally, do not try to perform standard lag technique, just place neutralization screws.
+Rotation ■ Be sure to evaluate rotation before final hardware is placed and after all hardware is in place. Rotational alignment is critical.
+POSTOPERATIVE CARE
+■ The patient is placed in a plaster splint with the MCP joints flexed to 70 degrees and PIP joints placed in full extension.
+■ If stable fixation has been achieved, the postoperative splint is removed at 7 to
+10 days and the patient placed into a removable thermoplast splint with the
+MCP joints flexed to 70 degrees and the PIP joints left free to allow early
+ROM.
+■ If the fixation is of questionable stability, the patient is placed into a fiberglass cast that places the MCP joints to
+70 degrees and PIP joints in full extension.
+■ Pins are removed at 4 weeks and ROM initiated.
+■ At 6 weeks, all immobilization is discontinued and more aggressive ROM is started.
+OUTCOMES
+■ Hornbach and Cohen3 reported on 12 extra-articular proximal phalanx fractures treated with transarticular K-wire fixation.
+■ Mean total active motion was 265 degrees and excellent results were obtained in 10 of 12 fractures.
+■ Faruqui et al.4 reported on the outcomes of 50 isolated extra-articular proximal phalanx fractures that were treated with either transarticular or extra-articular cross-pinning.
+■ The mean total active motion was 201 degrees in the transarticular group and
+198 degrees in the extra-articular group.
+■ The mean flexion loss at the PIP joint was 27 degrees.
+■ Nearly 33% of patients in each group had an extensor lag greater than 15 degrees.
+■ Secondary procedures were required in 6/25 patients in the transarticular group and 2/25 patients in the extra-articular group.
+■ Hornbach and Cohen reported on 12 extra-articular proximal phalanx
+<<p.4316>> fractures treated with K-wire fixation at a mean follow-up of 20 months.
+COMPLICATIONS
+■ Stiffness is a nearly universal complication after treatment of proximal phalanx fractures.
+■ Pin tract infections may occur when percutaneous pins are used.
+■ Malunion and nonunion may occur but are uncommon.

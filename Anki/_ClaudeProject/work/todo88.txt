@@ -1,0 +1,307 @@
+# ch 88: 106 notes, 62 without an image
+OXmyZfr/QG	A	i1	t0	The {{c1::dorsal::dorsal/volar}} cortex of the distal radius is the thinner one and is more susceptible to fracture and comminution.
+htXdQJSVsS	A	i1	t0	The {{c1::watershed line}} is the most distal limit at which a volar plate keeps the flexor tendons safe.
+xg9uohK185	A	i1	t0	A volar plate placed distal to the watershed line risks impingement or rupture of the {{c1::flexor pollicis longus}} tendon.
+N3tyXFDzDP	A	i1	t0	The {{c1::intermediate}} column of the distal radius comprises the lunate fossa and the sigmoid notch.
+azZ2rcZtiV	A	i3	t0	The ulnar column of the wrist comprises the {{c1::distal ulna}} and the {{c1::TFCC}}, and its main role is DRUJ stability.
+42VxGvdJKH	A	i0	t0	With neutral ulnar variance, the radius bears {{c1::82%}} of the axial load across the wrist.
+UZSAUWubSq	A	i1	t0	On a true lateral wrist radiograph, the {{c1::pisiform}} projects midway between the distal pole of the scaphoid and the capitate.
++efx0M39Ot	A	i1	t1	Normal radial height is {{c1::10 to 13 mm}}.
+zSXdDrUSrq	A	i1	t1	Normal radial inclination is {{c1::21 to 23 degrees}}.
+STHDx20G+C	A	i1	t1	Normal volar tilt is {{c1::10 to 12 degrees}}, measured on the {{c2::lateral}} view.
+86A7JGURV/	A	i2	t1	{{c1::Ulnar variance}} is the distance between the ulnar border of the lunate fossa and the articular surface of the ulnar head.
+wJfQ0uNFJs	A	i0	t0	A teardrop angle under {{c1::70 degrees}} suggests an incompletely reduced {{c2::volar rim}} fragment.
+YHvF0lp9n7	A	i1	t1	The {{c1::Frykman}} classification is based on radiocarpal and radioulnar joint involvement and the presence of an ulnar styloid fracture.
+prijygxon1	A	i1	t1	Each even-numbered Frykman type adds an {{c1::ulnar styloid}} fracture to the odd-numbered type before it.
+nIF2m+HEg7	A	i0	t1	The {{c1::Fernandez}} classification of distal radius fractures is based on the mechanism of injury.
+LtrdR8JOxC	A	i0	t1	Fernandez type II distal radius fractures are {{c1::shearing}} fractures of the articular surface.
+5R5thspDBw	A	i1	t0	The four Melone components are the radial shaft, the radial styloid, and the {{c1::dorsal medial}} and {{c1::volar medial}} fragments.
+XjpWOay9Kh	A	i0	t1	In the AO classification of distal radius fractures, type A is {{c1::extra-articular}}, type B {{c2::partial articular}}, and type C {{c3::complete in
+giJBRB3fkS	A	i1	t0	A {{c1::Colles}} fracture is a dorsally displaced, extra-articular distal radius fracture from low-energy trauma.
+RaiDqLjm55	A	i1	t0	A {{c1::Smith}} fracture is a volarly displaced, extra-articular distal radius fracture.
+4ozFQGCQGi	A	i1	t0	A {{c1::Barton}} fracture is a fracture-dislocation of the radiocarpal joint with an intra-articular fracture of the volar or dorsal lip.
+C4R3pbpAwr	A	i1	t0	A {{c1::chauffeur}} fracture is a fracture of the radial styloid.
+oCxteAUSIZ	A	i1	t0	A {{c1::die-punch}} fracture is a depressed fracture of the lunate facet of the distal radius.
+uaOZPuAsqt	A	i1	t0	A radial styloid fracture should prompt a search for a {{c1::transradial perilunate}} injury.
+bAAWBUypJG	A	i0	t0	Acute carpal tunnel syndrome follows {{c1::5-8%}} of distal radius fractures, and {{c2::fracture translation}} is the most important risk factor.
+XeFQqYoftb	A	i0	t0	Acute carpal tunnel syndrome with a distal radius fracture is treated with {{c1::carpal tunnel release}} and ORIF.
+sMq3mRir5C	A	i0	t0	EPL rupture after a distal radius fracture is more common in {{c1::nondisplaced::displaced/nondisplaced}} fractures.
+UED6rA6dA7	A	i0	t0	Women over {{c1::50 years}} with a low-energy distal radius fracture should have an {{c2::osteoporosis}} workup.
+BsJ8EU8ytE	A	i0	t0	An ulnar styloid fracture accompanying a distal radius fracture needs fixation only when the {{c1::DRUJ is unstable}}.
+EG5ZHzjBXJ	A	i0	t0	A DRUJ that is unstable only in certain positions after distal radius fixation is splinted or pinned in {{c1::60 degrees of supination}} for 6 weeks.
+d2XKHQHftO	A	i5	t1	Gross DRUJ instability in all positions without a large ulnar styloid fracture warrants {{c1::direct repair of the TFCC}}.
+0Ebn+wQdbK	A	i0	t0	After reduction, a dorsal DRUJ dislocation is most stable in {{c1::supination}} and a palmar dislocation in {{c2::pronation}}.
+58qIroehaQ	A	i0	t0	The forearm compartment with the highest pressure early in compartment syndrome after a distal radius fracture is the {{c1::deep volar}}.
+4QWbO1YaYb	A	i0	t0	The most common fracture causing forearm compartment syndrome is the {{c1::distal radius}} fracture.
+VwUuKkbP8z	A	i0	t0	All displaced distal radius fractures are first managed with closed reduction and a {{c1::sugar-tong}} splint.
+9OoIYshih5	A	i0	t0	For a stable, reduced distal radius fracture, a {{c1::short-arm}} cast gives the same outcome as a long-arm cast with less shoulder pain.
+mwAD8lx4z9	A	i0	t0	Operative thresholds for a distal radius fracture after reduction are shortening over {{c1::3 mm}}, dorsal tilt over {{c2::10 degrees}}, and step-off 
+qM50JztCvN	A	i0	t0	Restoring {{c1::volar cortical continuity}} at the initial reduction is the strongest predictor of final volar tilt and carpal alignment.
+MFrwjxo4R2	A	i1	t0	In {{c1::Kapandji}} pinning, K-wires placed dorsally into the fracture site are used as reduction tools to restore volar tilt.
+7n41nveLGa	A	i1	t0	Proximal external fixator pins in the radial shaft are placed under direct vision to protect the {{c1::superficial radial nerve}}.
+1E7h/6C2ZX	A	i0	t0	Overdistraction in a wrist external fixator is avoided by keeping carpal distraction under {{c1::5 mm}}.
+8u71ZyrQNU	A	i1	t0	Distal radius fractures with marked comminution or metadiaphyseal extension are suited to {{c1::dorsal spanning bridge plate}} fixation.
+3Su74IvqDx	A	i1	t0	Bridge plate fixation of a distal radius fracture allows immediate {{c1::forearm weight bearing}}.
+IGhb/3VzFw	A	i1	t0	In the FCR approach, dissection stays {{c1::radial::radial/ulnar}} to the FCR tendon to avoid the {{c2::palmar cutaneous branch of the median nerve}}.
+hmiVJtgNhS	A	i1	t0	During volar plating, the {{c1::brachioradialis}} can be released from the radial styloid to reduce the deforming force on the distal fragment.
+efneSJsmo1	A	i0	t0	Distal screws of a volar plate are sized about {{c1::2 mm}} short of the dorsal cortex to protect the extensor tendons.
+NeRYPBgetq	A	i0	t0	FPL weakness after volar distal radius plating occurs in up to {{c1::50%}} of patients and usually recovers spontaneously by {{c2::2 months}}.
+ky09ntCDc5	A	i0	t0	First-generation dorsal plates fell out of favor because of {{c1::extensor tendon}} irritation and rupture.
++orGRTwH+1	A	i1	t0	{{c1::Fragment-specific}} fixation is used when a volar rim fragment would require a volar plate distal to the watershed line.
+5vLNeYE2Lk	A	i0	t0	Distal radius malunion with ulnocarpal impaction is treated with {{c1::corrective osteotomy}} and bone grafting.
+URz1+H2EXB	A	i0	t0	The {{c1::central band}} is the most important component of the interosseous membrane and controls load transfer between the forearm bones.
+gIU2hmTtRJ	A	i0	t0	The primary restraint to proximal migration of the radius is the {{c1::radial head}}, and the secondary restraint is the {{c2::central band}}.
+KJQGDKDG/O	A	i0	t0	An {{c1::Essex-Lopresti}} injury is a radial head fracture with an interosseous membrane tear and DRUJ instability.
+uxWrsOsHMY	A	i0	t0	DRUJ instability after a longitudinal load through an outstretched hand calls for {{c1::forearm and elbow}} radiographs next.
+6CzKWOlI8g	A	i0	t0	A {{c1::nightstick}} fracture is an isolated ulnar shaft fracture from a direct blow to the ulnar aspect of the forearm.
+ui+0rMJgsQ	A	i0	t0	Isolated ulnar shaft fractures with under {{c1::10 degrees}} of angulation and under {{c2::50%}} displacement are treated in a long-arm cast.
+av4IETeeQ8	A	i1	t0	When both forearm bones have a similar fracture pattern, the {{c1::ulna}} is fixed first.
+TJVdy/WaDO	A	i1	t0	Both bone forearm fractures are plated through {{c1::two separate}} approaches to minimize the risk of {{c2::synostosis}}.
+ca7fvJu6UE	A	i0	t0	The {{c1::Henry}} approach to the radius runs between the brachioradialis and FCR.
+8QY4JAOqi3	A	i0	t0	The {{c1::Thompson}} approach to the proximal third of the radius runs dorsally between ECRB and EDC.
+lKSLzH2F5z	A	i1	t0	Forearm shaft fractures are fixed with {{c1::3.5 mm}} plates and {{c2::three}} bicortical screws in each main fragment.
+gomWacm9Bk	A	i0	t0	After forearm fracture fixation, recovery of pronation and supination correlates with restoration of the {{c1::radial bow}}.
+hYlrW2wNAZ	A	i0	t0	Refracture follows forearm plate removal in 5-10% of patients when hardware is removed earlier than {{c1::1 year}} after implantation.
+0Dl6nv3KSE	A	i0	t0	Forearm compartment syndrome with multiple positive clinical findings is treated with {{c1::emergent fasciotomy}} without compartment pressure measure
+xvXQgawDpb	A	i1	t0	A {{c1::Monteggia}} fracture is a proximal ulna fracture with an associated radial head dislocation.
+g6akgvKibN	A	i0	t1	Bado type I Monteggia fractures have {{c1::anterior}} dislocation of the radial head.
+EPJP/1DGQv	A	i0	t1	Bado type II Monteggia fractures have {{c1::posterior}} dislocation of the radial head.
+FYq5BTYzT1	A	i0	t1	Bado type III Monteggia fractures have {{c1::lateral}} dislocation of the radial head with a fracture of the ulnar metaphysis.
+0cCKWpf3y7	A	i1	t0	The Jupiter classification subdivides Bado type {{c1::II}} Monteggia injuries by the location of the ulna fracture.
+DFJZ5aGb/T	A	i1	t0	On every elbow view, the {{c1::radiocapitellar}} line should bisect the capitellum.
+BR13o9eDiB	A	i1	t0	Acute adult Monteggia fracture-dislocations are treated with {{c1::ORIF of the ulna}} and closed reduction of the radial head.
+5lSgLMXEOO	A	i0	t0	Persistent radial head subluxation after Monteggia fixation means the {{c1::ulna}} is malreduced.
+Sm1HbrP7E9	A	i0	t0	{{c1::Posterior interosseous}} nerve palsy occurs in up to 10% of acute Monteggia fracture-dislocations and usually resolves spontaneously.
++nB4BsK6hI	A	i1	t0	A {{c1::Galeazzi}} fracture is a fracture of the distal to middle third of the radial shaft with an associated DRUJ injury.
+U/msD1YHO9	A	i0	t0	Radial shaft fractures more than {{c1::7.5 cm}} proximal to the lunate facet are usually not associated with DRUJ instability.
+niGTczLfA2	A	i1	t0	Galeazzi fractures are treated with {{c1::ORIF of the radial shaft}} followed by assessment of DRUJ reduction and stability.
+1YM/q2mX2i	A	i1	t0	After Galeazzi fixation, a DRUJ that stays reduced in supination is immobilized in {{c1::supination}} for {{c2::6 weeks}}.
+9rVrlf64K+	A	i0	t0	After Galeazzi fixation, a reducible but unstable DRUJ is {{c1::pinned across the distal radius and ulna}} for 4 to 6 weeks.
+Z4lAzyvTSX	A	i0	t0	An irreducible DRUJ in a Galeazzi injury is usually blocked by the interposed {{c1::ECU}} tendon.
+kQjgAblUyL	A	i0	t0	The Lafontaine criteria predict {{c1::subsequent displacement}} of a reduced distal radius fracture when {{c2::three}} or more are present.
+s4LIEHhZkY	A	i0	t0	In patients over 65 years, volar plating of a displaced distal radius fracture improves {{c1::radiographic parameters}} but not {{c2::pain, motion, or
+ed2l3oQlcy	A	i0	t0	Operative management of a distal radius fracture is indicated for {{c1::open}} fractures, {{c1::unstable}} fracture patterns, and {{c1::associated inj
+C9ZVGj1kvG	A	i1	t0	Distal radius fracture patterns treated with ORIF include {{c1::Barton}}, {{c1::Smith}}, and {{c1::die-punch}} fractures.
+K4TF/qsL1O	A	i0	t0	Radiographic signs of instability that favor ORIF include volar or dorsal {{c1::comminution}}, an associated {{c2::ulnar fracture}}, and severe osteop
+Cm0cUGc1o+	A	i0	t0	Progressive loss of {{c1::volar tilt}} and {{c1::radial length}} after closed reduction and casting is an indication for ORIF.
+63xQfEKgYP	A	i0	t0	The best predictor of distal radius fracture stability is the {{c1::prereduction}} radiograph.
+1vuifgDwpd	H	i0	t0	The radiographic finding most predictive of distal radius fracture instability is {{c1::radial shortening}}, followed by dorsal comminution.
+c7Z8/69Mor	A	i0	t0	Acceptable distal radius alignment is under {{c1::5 mm}} of radial shortening and dorsal angulation under {{c2::5 degrees}} or within 20 degrees of th
+IBzjvtiuu0	A	i1	t0	The {{c1::volar ulnar corner}} of the distal radius supports the volar lunate facet, and leaving it unfixed risks {{c2::volar carpal subluxation}}.
+t5DewsGzWe	A	i1	t0	The {{c1::short radiolunate}} ligament originates from the lunate facet of the distal radius and is important for radiocarpal stability.
+/8MbPzUMnW	A	i1	t0	The {{c1::radioscaphocapitate}} ligament, anchored on the radial styloid, prevents ulnar translation of the carpus.
+1QdWWYVelK	A	i0	t0	Soft tissue injuries accompany {{c1::70%}} of distal radius fractures, most often a {{c2::TFCC}} injury.
+AQH2eCTvCk	A	i1	t0	Closed reduction and percutaneous pinning is indicated for an extra-articular distal radius fracture with a stable {{c1::volar cortex}}.
+nbh3qn3wda	A	i1	t0	External fixation of a distal radius fracture is indicated for {{c1::open}} fractures with soft tissue injury and {{c1::highly comminuted}} fractures.
+ZMO+DglZoZ	A	i0	t0	External fixation alone cannot reliably restore the normal {{c1::palmar tilt}} of the distal radius.
+czc87pzCqX	A	i0	t0	A wrist-spanning external fixator for a distal radius fracture is removed at about {{c1::8 weeks}}.
+NYpUik+TtV	A	i0	t0	A non-spanning external fixator requires a {{c1::large::small/large}} distal articular fragment.
+LE9EpX5LFD	A	i1	t0	The most commonly used internal fixation for distal radius fractures is the {{c1::volar locking plate}}.
+MMTxquilh5	A	i0	t0	Dorsal plating is reserved for {{c1::dorsal shear}} fractures and dorsal comminution that a volar plate cannot control.
+vNYj4zGS1C	A	i0	t0	After volar plating, joint penetration by screws is checked on a lateral view elevated {{c1::23 degrees}} and dorsal penetration on a {{c2::skyline}} 
+OKjP/8lE4o	A	i0	t0	Immobilization in extreme wrist flexion and ulnar deviation, the {{c1::Cotton-Loder}} position, risks carpal tunnel syndrome.
+QdBGTHn7pu	A	i0	t0	Repeat closed reduction of a distal radius fracture gives satisfactory results in under {{c1::50%}} of cases.
+1NsS5Pnn29	A	i0	t0	After a distal radius fracture, formal hand therapy gives no long-term benefit over a {{c1::home exercise program}}.
+5Mp882nQfz	A	i0	t0	After a distal radius fracture, median paresthesias that persist over {{c1::24 to 48 hours}} after reduction are an indication for carpal tunnel relea
+i4n/HWjO0D	A	i0	t0	Articular step-off over {{c1::1 to 2 mm}} after a distal radius fracture leads to radiocarpal arthrosis in {{c2::90%}} of young adults.
+Quoc2wWAh6	A	i0	t0	Radial shortening malunion of the distal radius is treated with {{c1::ulnar shortening}}.
+
+# chapter 88 Distal Radius and Forearm Fractures | PENDING | notes 106 | no image 62 | scope figures 205, open 186 | tables open 5 of 9
+scope: grabb 88, janis 75, michigan 39, greens 14, greens 15, neligan V6-8, optech P6-23
+## janis3:75
+  janis3:75:75.2	p1085	Intra-articular anatomy of distal radius and ulna. (Adapted from Spinner EB.
+  janis3:75:75.3	p1086	Types of fractures. (Adapted from Berger RA, Weiss APC. Hand Surgery.
+  janis3:75:75.4	p1086	Mayo classiﬁcation. (Adapted from Wolfe S, Hotchkiss RN, Pederson W, Kozin S.
+  janis3:75:75.5	p1087	Frykman classiﬁcation.
+  janis3:75:75.6	p1091	Treatment algorithm for distal radius fracture. (DRU joint, distal radioulnar
+  janis3:75:75.7	p1093	External ﬁxation device used for
+  janis3:75:75.8	p1093	Fractures stabilized with volar plates
+  janis3:75:75.9	p1095	Clinical assessment of the distal
+## michigan2:39
+  michigan2:39:39.1	p423	Bones of the hand and wrist. (From Moore KL, Dalley AF, Agur AM, eds. Clinically
+  michigan2:39:39.2	p424	The Salter–
+  michigan2:39:39.5	p432	Measurement of normal unin-
+  michigan2:39:39.7	p434	Various types of distal radius fractures and their eponyms.
+## greens8:14
+  greens8:14:14.1	p610	Distal radial ulnar joint with triangular fibrocartilage complex.
+  greens8:14:14.3	p610	Three morphologies of the articular surfaces of the distal
+  greens8:14:14.2	p610	Cross section through distal radial ulnar joint in a cadaver.
+  greens8:14:14.4	p611	Various shapes of the articular surfaces of distal radial ulnar joint exist in the axial plane. The shapes
+  greens8:14:14.5	p611	Arthroscopic evaluation of the ulnocarpal joint in the interval
+  greens8:14:14.7	p612	Coronal proton density weighted MRI demonstrating the
+  greens8:14:14.6	p612	A and B, Normal division of dorsal and palmar radioulnar
+  greens8:14:14.8	p613	Triangular fibrocartilage complex (TFCC) is well vascularized
+  greens8:14:14.9	p614	A, Appearance of the right distal ulnar forearm and wrist demonstrating the dorsal prominence of
+  greens8:14:14.10	p615	Ulnar variance is measured by drawing a line through the
+  greens8:14:14.11	p616	Measurement methods for assessing distal radial ulnar joint instability on axial computed tomogra-
+  greens8:14:14.12	p621	Coronal 3D magnetic resonance image of ulnar-peripheral
+  greens8:14:14.13	p622	Palmer’s classification separates triangular fibrocartilage complex lesions into two broad cate-
+  greens8:14:14.14	p623	Example of the volar translation of the ulnar carpus and dor-
+  greens8:14:14.15	p624	A and B, Class 1D injury involving dorsal radioulnar ligament
+  greens8:14:14.16	p625	A to C, Open repair of class IB tear is performed through a dorsal approach, “L”-shaped capsulot-
+  greens8:14:14.17	p625	Radiograph of volar dislocation of distal radial ulnar joint shows overlap of ulnar head and sigmoid
+  greens8:14:14.18	p626	A and B, Galeazzi fracture disrupts distal radial ulnar joint
+  greens8:14:14.19	p627	A to C, Several methods are available to fix an ulnar styloid fracture depending partially on the size
+  greens8:14:14.20	p628	A 16-year-old female with a history of mild bilateral Madelung deformity and left forearm fracture
+  greens8:14:14.21	p629	Technique described by Boyes and Bunnell122 for chronic
+  greens8:14:14.22	p629	Hui and Linscheid procedure reconstructs volar ulnocarpal
+  greens8:14:14.23	p630	Method of reconstruction of both distal radioulnar ligaments that uses palmaris longus tendon
+  greens8:14:14.24	p631	Surgical steps for the completion of a distal radioulnar ligament reconstruction demonstrated
+  greens8:14:14.25	p632	Sigmoid notch osteoplasty used for distal radial ulnar joint
+  greens8:14:14.26	p633	A and B, Radial shortening with disruption of distal radial ulnar joint can be effectively treated by
+  greens8:14:14.27	p633	A and B, Views of distal radius malunion with distal radial ulnar joint (DRUJ) instability (i.e., angula-
+  greens8:14:14.28	p634	Comparison radiographs showing positive-ulnar variance with ulnar impaction syndrome (note
+  greens8:14:14.29	p635	Resection of distal dome of ulnar head (wafer procedure)
+  greens8:14:14.30	p636	Ulnar-shortening osteotomy through the shaft is shown using oblique skeletal cut, compression
+  greens8:14:14.31	p637	A to C, Hemiresection arthroplasty of distal ulna with soft tissue interposition for arthritis of distal
+  greens8:14:14.32	p638	Sauvé-Kapandji procedure forms a fusion between ulnar
+  greens8:14:14.33	p639	Darrach procedure resects distal ulna through ulnar neck.
+  greens8:14:14.34	p640	Tenodesis for stabilization of resected distal ulna using strips
+  greens8:14:14.35	p640	Radiograph showing excision and consequent radioulnar
+  greens8:14:14.36	p641	Weighted radiograph of the pronated forearm to demon-
+  greens8:14:14.37	p643	A, Partial ulnar head replacement prosthesis is designed to resurface only the articulating portion
+  greens8:14:14.38	p643	A and B, Radiographs of distal ulna implant arthroplasty
+  greens8:14:14.39	p644	Subluxation of extensor carpi ulnaris tendon from groove in
+  greens8:14:14.40	p645	Extensor carpi ulnaris (ECU) stabilized by sling created from
+## greens8:15
+  greens8:15:15.1	p651	The typical bayonet malunion in a Colles’ fracture with radial
+  greens8:15:15.2	p653	Artist’ s drawing of the distal radius and its articulating surfaces. A, Dorsal view illustrating the
+  greens8:15:15.3	p654	The hand and the radius rotate as one unit around the ulna.
+  greens8:15:15.4	p655	The distal radioulnar joint DRUJ and its main static stabilizers. A, The volar and dorsoradioulnar
+  greens8:15:15.5	p658	The carpus and its ligament. The intrinsic ligaments connect the carpal bones to each other (A). The
+  greens8:15:15.6	p659	The basic measures used when evaluating the radiographic position of the radius joint surface.
+  greens8:15:15.7	p660	The joint line as seen in the lateral view should be visible to evaluate the quality of the reduction
+  greens8:15:15.8	p661	Radiographic landmarks. A, A lateral view of the wrist with (B) the contours of the radial styloid,
+  greens8:15:15.9	p662	A, The teardrop angle is measured as a tangent to the articular surface of the volar teardrop with
+  greens8:15:15.10	p662	The anteroposterior (AP) distance. A, In an uninjured wrist, the AP distance is approximately 20
+  greens8:15:15.11	p669	The position of the lunate bone relative the lunate facet may reveal a subluxation or dislocation.
+  greens8:15:15.12	p670	Radiographic landmarks in the frontal plane. The position of the volar (red arrow) and dorsal (black
+  greens8:15:15.13	p671	Coronal shift. The posteroanterior radiograph with a residual
+  greens8:15:15.14	p671	A, The typical features of a Colles’ fracture, with dorsal compression/angulation, often radial compression, a
+  greens8:15:15.15	p673	The Fernandez classification of distal radius fractures. (Copyright © Elizabeth Martin.)
+  greens8:15:15.16	p674	The AO classification. A, Extraarticular fracture affecting neither the articular surface of the radio-
+  greens8:15:15.17	p675	The columnar concept of the wrist as introduced by Rikli and
+  greens8:15:15.18	p675	A, A chauffeur’s fracture as illustrated with the carpus translated ulnarly by the radial styloid frac-
+  greens8:15:15.19	p677	Carpal malalignment is related to volar/dorsal tilt following a distal radius fracture. Reducing the
+  greens8:15:15.20	p678	Various types of plaster for fixation. A, Sugar tong splint for a distal radius fracture controls forearm
+  greens8:15:15.21	p679	Comminution of the cortex makes closed reduction less likely to be successful, in particular volarly
+  greens8:15:15.22	p680	The volar cortex shown as the calcar of the wrist with the
+  greens8:15:15.23	p681	The reduction of the volar cortex is important for the short-term stability. Preoperatively (A) and
+  greens8:15:15.24	p682	A and B, Distal radius (Colles’) fracture. C and D, After suspending the arm from finger traps and
+  greens8:15:15.25	p684	“Six-pack” exercises. Drawings illustrate the position of the patient’s hand when performing the
+  greens8:15:15.26	p685	Avoid the slippery slope! A, Volarly dislocated fracture. B, Fracture reduced in the ER to an accept-
+  greens8:15:15.27	p685	Different techniques of percutaneous pinning of unstable bending fractures. A, Pins placed primar-
+  greens8:15:15.28	p687	The Kapandji technique of “double intrafocal wire fixation” to reduce and maintain distal radius frac-
+  greens8:15:15.29	p688	Three-part fracture fixed with an external fixator.
+  greens8:15:15.30	p689	Augmented external fixation. A and B, Radiographs of an unstable extraarticular fracture. C and D,
+  greens8:15:15.31	p690	External fixation. Two 3-mm half-pins are introduced into the base
+  greens8:15:15.32	p690	A, Limited exposure of the radial metaphyseal void between the third and fourth dorsal compart-
+  greens8:15:15.33	p693	Nonbridging external fixation. A, Unstable dorsally displaced extraarticular fracture of the distal
+  greens8:15:15.34	p696	A, In fractures operated in the first few weeks, the sub-
+  greens8:15:15.35	p701	Volar plating technique. A and B, A radiogram showing a dorsally dislocated fracture with dorsal,
+  greens8:15:15.36	p703	Volar FCR approach to the distal radius. The incision is placed
+  greens8:15:15.37	p703	The cutaneous branch of the median nerve runs along the
+  greens8:15:15.38	p706	A, Note the close proximity volarly between the flexor tendons and the lunate facet (arrow). B,
+  greens8:15:15.39	p707	The Soong criteria grades the prominence of the plate in
+  greens8:15:15.40	p707	The extended volar approach enables direct disimpaction of articular fragments by (A) subperi-
+  greens8:15:15.41	p708	Hybrid fixation—the volar plate is augmented with a radial pin plate for 90-90 fixation in severe
+  greens8:15:15.42	p709	A volarly comminuted Barton fracture before (A) and after (B) reduction with a very distal fracture
+  greens8:15:15.43	p710	Volar shear fracture with comminuted volar fragments and a
+  greens8:15:15.44	p711	A volar intermediate column fracture shearing off the volar ulnar corner. The fragment is large
+  greens8:15:15.45	p712	In intraarticular fractures the preoperative comparison
+  greens8:15:15.46	p713	A to D, First postoperative radiogram and CT scan of a volar and radial shearing fracture in which
+  greens8:15:15.47	p714	Four discrete types of dorsal shear fractures as described by Lozano-Calder. A, A relatively com-
+  greens8:15:15.48	p714	A, A dorsal shearing luxation fracture with total rupture of all volar stabilizing ligaments. B, Once
+  greens8:15:15.49	p715	A, Fracture dislocation with a volar avulsion fracture, ripping off the volar capsule and its bony
+  greens8:15:15.50	p716	A dorsal shearing fracture before (A) and after (B) reduction with the volar lip torn off but with an
+  greens8:15:15.51	p716	A and B, A chauffeur fracture most often is uncomplicated, but with increasing dislocation by the
+  greens8:15:15.52	p717	A, Dorsal fracture dislocation and shearing fracture. B, In the CT scan, a small dorsoulnar fragment
+  greens8:15:15.53	p718	High-energy distal radius fracture shearing off the radial col-
+  greens8:15:15.54	p719	Operative technique for arthroscopic reduction and pinning of distal radius fractures. A, The arm is
+  greens8:15:15.55	p720	Mechanism of injury of intercarpal ligament disruption. A, Extension and radial deviation produce
+  greens8:15:15.56	p720	A three-part fracture, which looks innocent in the presurgery radiograms (A) but worse in the CT
+  greens8:15:15.57	p721	A complex metadiaphyseal fracture (A) was temporarily externally fixated (B) for later open sur-
+  greens8:15:15.58	p721	The fragment-specific classification by Rob Medoff.
+  greens8:15:15.59	p722	A, A volar Barton fracture with comminuted volar cortex. B, The ulnar corner is large enough to be
+  greens8:15:15.60	p722	Joint line congruity and the volar and dorsal rims. A and B, The joint line and the dorsal and volar
+  greens8:15:15.61	p724	A comminuted fracture (A) with a reasonable large volar lunate facet fragment (B) and a dorsal
+  greens8:15:15.62	p725	Fixation of a small volar rim fragment (A) by the volar buttress pin (B), reaching past the watershed
+  greens8:15:15.63	p726	A and B, Severely displaced dorsally dislocated fracture with the whole distal fragment sliding off
+  greens8:15:15.64	p727	A and B, The dorsoulnar pin plate as used in dorsal fractures. (A, Copyright © Elizabeth Martin.)
+  greens8:15:15.65	p727	A, Distraction plating is performed through a limited dorsal incision with tunneling of the plate
+  greens8:15:15.66	p728	Fernandez classification of DRUJ injuries. (Copyright © Elizabeth Martin.)
+  greens8:15:15.67	p729	After fixation of a distal radius fracture, the TFCC is tested
+  greens8:15:15.68	p729	A, In a coronal shift, the radius shaft is dislocated ulnarly. B, The DOB slackens and loses its
+  greens8:15:15.69	p730	A and B, The interosseous membrane connects the ulna and the
+  greens8:15:15.70	p734	The cutaneous nerve from the ulna nerve as seen during ulna plate fixation.
+  greens8:15:15.71	p734	A to D, Four types of ulna metaphyseal implants and one case of synostosis after an ulnar meta-
+  greens8:15:15.72	p735	A to C, Dangers by the Henry approach.
+  greens8:15:15.73	p736	If a carpal tunnel release is added to the distal radius fracture
+  greens8:15:15.74	p736	Scapholunate ligament injury in a distal radius fracture. A dynamic widening was observed in the
+  greens8:15:15.75	p737	Natural course of an acute complete SLiL injury in a distal radius fracture. After 1 year a static
+  greens8:15:15.76	p737	Degenerative SLiL in a distal radius fracture. A static widening
+  greens8:15:15.77	p738	A, Comminuted fracture with an intraarticular fracture line entering the joint between the lunate
+  greens8:15:15.78	p738	A and B, Radiogram of a patient presenting with an FPL rupture 6 years after fracture. Note the
+  greens8:15:15.79	p748	A, Malunion in a fracture healed with a rather discrete radial
+  greens8:15:15.80	p748	It is imperative that the osteotomy be parallel to the articular surface to avoid creating a secondary
+  greens8:15:15.81	p749	DRUJ salvage operations. Apparently uncomplicated two- or three-fragment, fracture (A) operated by
+  greens8:15:15.82	p752	A and B, Malunion in an elderly patient after distal radius fracture. Mild dorsal tilt and axial com-
+  greens8:15:15.83	p754	A, Malunion after distal radius fracture healed in axial compression but normal volar tilt and radial
+  greens8:15:15.84	p754	A, A dorsally malunited distal radius fracture is corrected with a dorsal opening wedge osteotomy
+  greens8:15:15.85	p755	Nonunion is rare but may occur after surgery or in compromised patients. A, Symptomatic mal-
+## neligan5_6:V6-8
+  neligan5_6:V6-8:8.1	p249	Age-related variation in radius/ulna fracture incidence.
+  neligan5_6:V6-8:8.2	p250	Posteroanterior radiograph of the wrist, with carpal bones identified.
+  neligan5_6:V6-8:8.3	p251	Examples of common distal radius fracture eponyms: (A) Colles fracture, (B) Smith fracture, (C) dorsal Barton 
+  neligan5_6:V6-8:8.4	p252	The Gilula arcs are used to detect alterations in carpal alignment and
+  neligan5_6:V6-8:8.5	p253	(A) Dorsal extrinsic wrist ligaments. (B) Volar extrinsic wrist ligaments. (C) Intrinsic wrist ligaments. C, C
+  neligan5_6:V6-8:8.6	p254	Mayfield stages of perilunate instability: (I) scapholunate ligament
+  neligan5_6:V6-8:8.7	p254	Lateral radiograph
+  neligan5_6:V6-8:8.8	p255	(A) Lunate position in DISI and VISI deformities of the wrist. X-rays of
+  neligan5_6:V6-8:8.9	p256	Fracture at the waist of the scaphoid, resulting in a humpback deformity.
+  neligan5_6:V6-8:8.10	p256	Watson scaphoid shift test.
+  neligan5_6:V6-8:8.11	p257	Kleinman shear test.
+  neligan5_6:V6-8:8.12	p257	The normal angle between the mid-axis of the scaphoid to the lunate
+  neligan5_6:V6-8:8.13	p258	(A) Radial height measured as the distance between two lines, the first line perpendicular to the longitudinal
+  neligan5_6:V6-8:8.14	p259	(A) Scaphoid fracture to be treated with
+  neligan5_6:V6-8:8.15	p261	(A) X-rays of a 22-year-old patient with scaphoid non-union. (B) Volar approach, showing the defect in the sca
+  neligan5_6:V6-8:8.16	p262	(A) The medial femoral condyle flap is taken from the leg and (B,C) grafted into the wrist.
+  neligan5_6:V6-8:8.17	p262	A widened interval between scaphoid and lunate as a result of a
+  neligan5_6:V6-8:8.18	p263	A mini-bone anchor used to anchor the distal pole of the scaphoid to
+  neligan5_6:V6-8:8.19	p264	(A) PA X-ray showing mild scapholunate diastasis
+  neligan5_6:V6-8:8.20	p265	Disruption of the first Gilula arc as a result of a lunotriquetral ligament
+  neligan5_6:V6-8:8.21	p266	(A) Lateral X-ray showing
+  neligan5_6:V6-8:8.22	p267	(A) A complex distal radius
+  neligan5_6:V6-8:8.23	p267	Fluoroscopic 30° offset lateral view, showing that each of the distal
+  neligan5_6:V6-8:8.24	p268	(A,B) X-rays of a 75-year-old woman with a very distal, comminuted, displaced distal radius fracture. (C) Fixa
+  neligan5_6:V6-8:8.25	p270	Options for ulnar styloid fixation
+## optech3:P6-23
+  optech3:P6-23:1	p4609	The distal radius.
+  optech3:P6-23:2	p4610	Volar (A) and dorsal (B) surface anatomy of the
+  optech3:P6-23:4	p4610	Dorsal (A) and cross-sectional (B) views of the
+  optech3:P6-23:3	p4611	Tendons and muscles of the dorsal forearm and
+  optech3:P6-23:5	p4611	Dinner fork deformity.
+  optech3:P6-23:6	p4613	A. Distal radius radial length and radial
+  optech3:P6-23:7	p4614	Eponyms and nicknames for distal radius
+  optech3:P6-23:8	p4615	A. General setup for closed reduction of a distal
+  optech3:P6-23:9	p4617	Hand table setup.
+  optech3:P6-23:T1	p4619	A power hand drill is used to insert K-
+  optech3:P6-23:T2	p4620	The Kapandji intrafocal technique. A. A
+  optech3:P6-23:T3	p4623	A. Fluoroscopy shows fracture
+  optech3:P6-23:T4	p4624	A. External fixator pin placement. B.
+  optech3:P6-23:T5	p4627	A. Skin incision with FCR exposed. B.
+  optech3:P6-23:T6	p4628	A. Volar plate placement. B,C.
+  optech3:P6-23:T7	p4629	A. The PQ is reattached, covering most
+  optech3:P6-23:T8	p4629	A,B. AP and lateral postoperative
+  optech3:P6-23:T9	p4632	Planned incision on wrist.
+  optech3:P6-23:T10	p4634	A. In situ plate placement. B–D. AP,
+  optech3:P6-23:T11	p4635	A–C. AP, oblique, and lateral
+  optech3:P6-23:T12	p4637	A,B. PA and lateral radiographs
+  optech3:P6-23:T13	p4638	A. Planned incisions. B. Incision over
+  optech3:P6-23:T14	p4639	A. Dorsal plate placement.
+  optech3:P6-23:T15	p4641	A,B. PA and lateral postoperative
+  table grabb9:88:tbl88.3
+  table janis3:75:tbl75.2
+  table greens8:14:tbl14.1
+  table greens8:15:tbl15.1
+  table neligan5_6:V6-8:tbl8.1

@@ -1,0 +1,319 @@
+### Grabb ch. 92: Principles and Applications of Tendon Transfers (PDF pp.3056-3099, grabb9)
+<<p.3056>>
+CHAPTER 92 Principles and
+Applications of Tendon Transfers
+Erin L. Weber and Ines C. Lin
+KEY POINTS
+Before performing tendon transfers, soft tissues and fractures must be well-healed, passive joint motion fully maximized, and sensation restored, if possible.
+The donor muscle should be expendable, possess sufficient force and excursion, and ideally be used to restore one wrist or digit motion.
+Tendon transfers for radial nerve palsy aim to restore wrist, finger, and thumb extension.
+Tendon transfers for median nerve palsy aim to restore thumb opposition, as well as index finger, middle finger, and thumb flexion, depending on the level of injury.
+Sensory loss can be problematic.
+Tendon transfers for ulnar nerve palsy aim to restore thumb adduction for pinch and to correct clawing for grasp, as well as ring and small finger flexion in more proximal injury.
+INTRODUCTION
+Tendon transfers can be used to restore hand function after nerve or tendon/muscle injury. The distal tendon of a functioning muscle is disinserted and interwoven into that of the nonfunctioning muscle, utilizing the power of the functional muscle to restore lost motion.
+However, although motion can be reconstructed, one must counsel
+<<p.3057>> patients that associated strength and dexterity will likely be less than normal.
+Tendon transfers are indicated after nerve injury, traumatic tendon or muscle injury, disease-induced tendon or muscle injury, and spasticity. Primary nerve repair after injury provides the opportunity for restoration of both sensation and complex motor function.
+However, when nerve repair is not possible (such as with root avulsions, nerve avulsions with large gap deficits, other proximal injuries, or delayed presentation when axonal regeneration will not reach distal targets before irreversible motor end plate fibrosis occurs between 12 and 24 months post-injury), tendon transfers offer an opportunity to restore hand and upper extremity function.
+Similarly, tendon transfers are performed when primary nerve repair or grafting has failed or when nerve transfers are not possible or have yielded poor outcomes.
+Although simple mid-tendon injuries can be primarily repaired, certain tendon injuries are irreparable, such as injury to the musculotendinous junction, loss of large segments of muscle belly, and dysvascular, denervated, or otherwise fibrotic muscle. Tendon transfers may also be used to salvage a failed tendon repair, such as when complicated by rupture. Certain systemic disease states may induce tendon or muscle dysfunction amenable to tendon transfer.
+For example, rheumatoid arthritis is notorious for rupture of digital extensor tendons from chronic wrist synovitis. Viral poliomyelitis and acute flaccid myelitis induce permanent muscle weakness in segmental spinal cord levels. Finally, extensor pollicis longus (EPL) rupture can occur after distal radius fractures and is typically treated with extensor indicis proprius (EIP) tendon transfer.
+In this chapter, we will review several described combinations of tendon transfers for specific nerve injuries. The key to successful implementation of tendon transfers lies in a thorough understanding of and adherence to core principles of practice.
+PRINCIPLES OF TENDON TRANSFER
+Timing
+<<p.3058>>
+In contrast to nerve repair, there is no strict time frame during which tendon transfer must be performed. Tendon transfers can be performed in the acute setting if nerve recovery is not expected, nerve transfers or nerve repair are not viable options, or significant muscle loss has occurred because of trauma. Occasionally, tendon transfers may be used to provide interim function while awaiting nerve regeneration. For example, in the setting of radial nerve repair, the pronator teres (PT) tendon can be transferred end-to-side to the extensor carpi radialis brevis (ECRB) tendon to internally splint the wrist in extension, placing the digits in a more functional position for grip and grasp, until the nerve regenerates, and the reinnervated
+ECRB muscle can exert force again. More commonly, however, tendon transfers are performed as a delayed procedure, after more than sufficient time has elapsed for potential nerve recovery following the guidance of nerve regeneration at a rate of one inch per month. Thus, an expected time frame for nerve regeneration and return of function can be estimated. Beyond this, tendon transfers are recommended if no return of function is evident.
+Restoration of Sensation
+Restoration of sensation, if possible, should be performed prior to (or in conjunction with) tendon transfer, as an insensate digit or hand is frequently excluded from use. Direct visualization of the hand during activity with reliance on visual cues can compensate for a lack of sensation, but this lack of sensation significantly limits hand function in dark settings or when the hand is otherwise obscured from view.
+Poor sensation also risks inadvertent injury to the affected digits, such as deep burns and lacerations, that can advance to more severe infections or digital loss, akin to diabetic patients with severe peripheral neuropathy. The most critical sensory areas of the hand are the ulnar aspect of the volar thumb and radial aspect of the volar index finger—for pinch—and the ulnar border of the hand and small finger. Branches of the radial sensory nerve, the dorsal cutaneous branch of the ulnar nerve, or the digital nerves to the fourth web space can be transferred to the digital nerves to the first web space for restoration of thumb and index finger sensation in median nerve injury.1-3 Transfer of the digital nerve to the middle finger to the ulnar
+<<p.3059>> digital nerve to the small finger is effective for partial hand sensation in ulnar nerve injury.1,3 The goal is to recover protective sensation, at a minimum, as return of full sensation is rare. Of the three main nerves to the hand, loss of sensation is the least critical with radial nerve injury, which does not affect sensation in the tactile areas of the hand, and tendon transfers for radial nerve injury are typically performed without specific consideration for sensory recovery first.
+Skeletal Stability
+Fractures and ligamentous injuries should be treated and healed before tendon transfers are performed. An unstable or painful limb will detract from the strength of any tendon transfer.
+Supple Joints
+Joint contractures and stiffness also must be addressed before any tendon transfer is attempted. No tendon transfer will achieve active range of motion greater than the amount of passive motion present at the time of surgery. Therefore, capsulotomy and tenolysis should be performed first if joint motion is fixed or limited. Preferably, joint contracture should be prevented through splinting and occupational therapy, implemented shortly after injury, to maintain passive range of motion.
+Soft-Tissue Equilibrium
+Like joints, soft tissues must similarly be intact and supple for successful tendon transfer. Tendon transfer should be delayed until wounds have healed, inflammation has resolved, and scars have matured. A tendon transfer will not glide through a scarred bed. If significant scar is present or a skin graft was required for wound closure in the region of planned tendon transfer, resurfacing with a local, regional, or free flap should be considered. Incisions should be planned carefully to avoid overlying anticipated junctures of tendon repair.
+Single Function
+<<p.3060>>
+One donor muscle–tendon unit should ideally be used for restoration of one function. Transfer of a single donor tendon to two or more recipient tendons with conflicting functions will result in compromised motion and power. However, a single donor tendon may be transferred to multiple recipient tendons with similar function, such as the flexor carpi radialis (FCR) to extensor digitorum communis (EDC) tendon transfer, in which the wrist flexor is used to drive extension of index through small fingers. This common tendon transfer restores simultaneous digit extension but does not permit independent digit motion.
+Selection of Donor Muscle
+Expendability
+The donor muscle should have redundant function such that the use of the donor muscle does not create a new deficit. For example, only one of the two wrist flexors should be used to power a tendon transfer, leaving the other tendon intact to maintain active wrist flexion. Additionally, donor muscles should have independent function. For example, each of the four flexor digitorum superficialis (FDS) muscles functions independently from the other three muscles, whereas the flexor digitorum profundus (FDP) muscles would make poor donors, as the muscle bellies are more conjoined.
+Thus, a tendon transfer created with a single FDP muscle as the donor would be inappropriately activated by flexion of any of the digits and could lead to undesirable or uncontrolled function.
+Similarly, attempts at using the FDP tendon transfer would lead to undesirable simultaneous flexion of the other digits.
+Power
+The strength, or force, of the donor muscle should match or slightly exceed the strength of the recipient muscle, without overpowering antagonistic muscles working to produce opposing joint motion. A complete ranking of force potential and excursion of the forearm and hand muscles was initially authored by Brand and later reevaluated by Lieber, both of whom used cadaveric specimens to evaluate
+<<p.3061>> muscle cross-sectional area, which is proportional to force potential, and fiber length, which is proportional to excursion potential.4,5 Table
+92.1 lists the relative force potential of commonly used donor and recipient muscles in the upper extremity.4 Transfer of a donor muscle typically downgrades muscle strength by one level on the Medical
+Research Council (MRC) Scale for Muscle Strength. Therefore, in nerve injuries, while it is possible to use a reinnervated muscle as a donor for tendon transfers, the reinnervated muscle must have regained full or near-full strength (MRC 4-5) to have sufficient power as a donor.
+TABLE 92.1. RELATIVE FORCE POTENTIAL OF DONOR AND
+RECIPIENT MUSCLES IN THE FOREARM
+Relative Force
+Muscle
+Potential
+Donor
+Flexor carpi ulnaris (FCU) 8.4
+Pronator teres (PT) 6.9
+Extensor carpi ulnaris (ECU) 5.6
+Flexor carpi radialis (FCR) 5.1
+Extensor carpi radialis longus (ECRL) 4.4
+Flexor digitorum superficialis, middle 4.3 (FDS-M)
+Brachioradialis (BR) 3.0
+Flexor digitorum superficialis, ring 2.5 (FDS-R)
+Palmaris longus (PL) 1.5
+Extensor indicis proprius (EIP) 1.3
+Recipient
+<<p.3062>>
+Extensor carpi radialis brevis (ECRB) 5.3
+Abductor pollicis longus (APL) 3.9
+Flexor pollicis longus (FPL) 3.4
+Extensor digitorum communis (EDC) 2.3
+Extensor pollicis longus (EPL) 1.6
+Abductor pollicis brevis (APB) 1.4
+Extensor pollicis brevis (EPB) 1.0
+Excursion
+Excursion is the change in muscle-tendon unit length, which produces full joint motion. Donor excursion should match recipient tendon excursion for optimal range of motion after tendon transfer.
+Table 92.2 lists the relative excursion potential of commonly used donor and recipient muscles in the upper extremity.4 Wrist flexors and extensors are characterized by an average excursion length of approximately 30 mm, digit and thumb extensors possess an average excursion length of 50 mm, and digit flexors possess an excursion length of 70 mm, a pattern which is known as the 3-5-7 rule.6 A wrist flexor, with an excursion length of 30 mm, cannot restore full excursion of digit extension, which requires 50 mm.
+However, wrist tenodesis, which naturally creates passive digit extension through wrist flexion, adds 20 to 30 mm of tendon excursion and, thus, allows a wrist flexor tendon transfer to the EDC tendons to create full digit extension. For this reason, wrist arthrodesis is generally avoided in those patients needing tendon transfers for digit function.
+TABLE 92.2. RELATIVE EXCURSION POTENTIAL OF DONOR
+AND RECIPIENT MUSCLES IN THE FOREARM
+Muscle Relative Excursion
+<<p.3063>>
+Potential
+Donor
+Brachioradialis (BR) 4.4
+Extensor carpi radialis longus 2.5 (ECRL)
+Flexor digitorum superficialis, ring 2.0 (FDS-R)
+Flexor digitorum superficialis, middle 1.9 (FDS-M)
+Extensor indicis proprius (EIP) 1.5
+Flexor carpi radialis (FCR) 1.4
+Pronator teres (PT) 1.4
+Palmaris longus (PL) 1.4
+Extensor carpi ulnaris (ECU) 1.2
+Flexor carpi ulnaris (FCU) 1.1
+Recipient
+Extensor carpi radialis brevis (ECRB) 1.6
+Extensor digitorum communis (EDC) 1.6
+Flexor pollicis longus (FPL) 1.6
+Extensor pollicis longus (EPL) 1.5
+Abductor pollicis longus (APL) 1.2
+Extensor pollicis brevis (EPB) 1.2
+Abductor pollicis brevis (APB) 1.0
+Vector
+<<p.3064>>
+Optimal excursion is achieved by a straight line of pull such that the donor muscle origin to recipient tendon insertion is a linear vector.
+Any deviation from the linear vector creates friction, resulting in loss of power and excursion. Release of fascial and soft-tissue attachments to the donor muscle–tendon unit and the recipient tendon, as well as the creation of a sufficiently wide subcutaneous tunnel for tendon gliding, can improve the linear vector. However, it should also be noted that release of myofascial connections reduces the force-generating capacity of the donor muscle; therefore, excessive release should be avoided.7,8 On occasion, a straight line of pull is not possible, and it is necessary to then route the donor tendon around a fixed point, creating a pulley to maintain donor power. For example, a pulley is often used for opponensplasty tendon transfers in median nerve palsy.
+Synergy
+Choice of a donor muscle with similar or in-phase function to the recipient muscle is ideal, as retraining to use the transfer is less arduous. For example, digit extension and abduction occur naturally with wrist flexion, while digit flexion and adduction occur with wrist extension. Therefore, wrist flexors are commonly used as donors for restoration of digit extension and wrist extensors for digit flexion.
+PREOPERATIVE EVALUATION
+Initial assessment of a patient with irreparable nerve or tendon injury involves a thorough history and examination of those upper extremity functions which are missing versus those that remain intact and could serve as potential donors for tendon transfers. Expendable donor muscles with redundant function should be noted. The goal of tendon transfer is to maintain the hand in a position of function that allows grip and pinch. Thus, restoration of wrist extension, digit flexion, and digit extension is top priority. In situations of multiple nerve or tendon injuries where useful donors may be limited, the use of splints or selective arthrodesis can be considered to refine the number of tendon transfers needed to restore useful hand function.
+<<p.3065>>
+Previous interventions, including nonoperative management and prior surgeries, should be recorded. Additionally, an assessment of compliance with previous treatments and therapy is important, as postoperative protocols require periods of consistent immobilization followed by regular and often intensive physical/occupational therapy to retrain and regain function while minimizing risk of rupture. It is also important to consider staging tendon transfers, which seek to restore contradictory functions, as postoperative therapy will have conflicting goals.
+Before proceeding with surgery, ensure that passive motion has been maximized, joint contractures are released if necessary, wounds are healed, scars have matured, and soft tissue has reached equilibrium (as delineated in the tendon transfer principles section). Infections should be fully treated. Systemic diseases, such as diabetes, which can affect surgical outcomes, should be optimized. Poorly controlled systemic diseases that may have led to tendon or nerve injury should be medically controlled, and, in the case of rheumatoid arthritis in which joint destruction can lead to tendon rupture, synovectomy with possible arthrodesis or arthroplasty may be necessary to prevent recurrent tendon injury after transfer.
+Contraindications to tendon transfer include a lack of suitable donors, poor compliance, and an inability to attend or lack of access to hand therapy. Patients with athetoid movements of the upper extremities are at high risk for failure, as forceful or uncontrolled movements can abruptly disrupt tendon transfers. Finally, advanced age is a relative contraindication, as retraining is considered more difficult, and outcomes may be less predictable.
+TENORRHAPHY TECHNIQUE
+Tenorrhaphy, or the suturing of two tendon ends, for tendon transfer has traditionally been performed with a Pulvertaft weave, in which one tendon is passed through the midsubstance of the second tendon, secured with a suture, and the process is repeated at least twice more, with each pass through the tendon at 90° from the prior
+<<p.3066>> pass.9 Numerous alternatives for tenorrhaphy have also been described. Biomechanical studies have shown that the side-to-side tenorrhaphy, with tendon overlap of at least 3 cm secured with a running cross-stitch suture on either side, creates a stronger repair than the Pulvertaft weave with less bulk and may be performed more easily when tendon length is limited.10,11 When donor or recipient tendon length is too short for tenorrhaphy, tendon grafts or tendon lengthening of the donor or recipient tendon can be used.12 Common examples are traumatic avulsions where tendon length is lost or with the PT to ECRB tendon transfer, which requires an extension of periosteum to create sufficient PT length. Tenorrhaphy is most frequently performed in an end-to-end fashion, with detachment of the recipient tendon from muscle and the donor tendon from its insertion. In cases where the tendon transfer has been performed to permit temporary function while nerves regenerate, tenorrhaphy can be performed end-to-side, leaving the recipient tendon attached to muscle, which is ultimately expected to regain function following reinnervation.
+The work capacity of a muscle is determined primarily by two biomechanical characteristics: tension and excursion.13 Muscle tension is dictated by the opposing forces of active contraction and passive recoil. The sarcomere, the contractile subunit of the muscle fiber, is composed of rows of overlapping microfilaments, actin, and myosin. Tension is created by muscle contraction, in which the myosin chains pull on the actin chains, bringing the Z-bands, or ends of the sarcomere, closer together. Each muscle has an optimal sarcomere length at rest, usually 2.6 to 2.8 µm in humans, which can generate the greatest tension or contractile force. When a musculotendinous unit is overstretched, the sarcomeres elongate, resulting in less microfilament overlap with which to generate contraction. Conversely, when a muscle is allowed to fully recoil, as when the tendon is disinserted, the sarcomere becomes fully shortened; the muscle cannot generate a contractile force because the sarcomere cannot shorten any further.
+Appropriate tensioning of the tendon transfer is important for ultimate functional outcome, but, unfortunately, it remains
+<<p.3067>> challenging to determine the ideal amount of muscle tension intraoperatively. It is generally recommended that tendon coaptations be performed with sufficient tensioning to re-create a neutral wrist position and the resting digit cascade. However, laser diffraction studies of sarcomere length in such passively tensioned donor muscles from tendon transfers performed by experienced surgeons have demonstrated sarcomere lengths 35% longer than those of the native muscle, correlating with a calculated 72% reduction in muscle contraction.14 Overlengthening of sarcomeres may be one reason that donor muscle strength is reduced by one MRC scale grade on average after transfer. Further studies are needed to determine ways to accurately measure appropriate tensioning of the tendon transfer intraoperatively.
+RADIAL NERVE PALSY
+The radial nerve arises from C5-T1 nerve roots and courses along the posterior upper arm from medial to lateral, wrapping around the humerus in the spiral groove. Twelve percent of humerus fractures result in radial nerve laceration. The radial nerve innervates the triceps, brachialis, brachioradialis (BR), and ECRL muscles (and sometimes ECRB) before dividing into the posterior interosseous nerve (PIN) and superficial radial nerve in the proximal dorsal forearm at the level of the supinator muscle. The superficial radial nerve carries no motor axons and provides sensory innervation to the distal dorsoradial wrist and hand and dorsal thumb, index, and middle fingers up to the interphalangeal (IP) joint and proximal interphalangeal (PIP) joints, respectively. The PIN innervates the
+EDC, extensor carpi ulnaris (ECU), extensor digiti minimi (EDM), abductor pollicis longus (APL), extensor pollicis brevis (EPB), EPL, and EIP muscles. Supinator motor branches from the radial nerve usually lie adjacent to the PIN as it travels deep to the supinator muscle. There is variability in the origin of the ECRB motor branch, arising from the superficial sensory nerve in 25% and at the bifurcation of the PIN and radial sensory nerve in 30%.15
+Proximal, or high, radial nerve injury occurs above the elbow and results in an inability to extend the wrist, digits at the
+<<p.3068>> metacarpophalangeal (MP) joints, and thumb (Table 92.3). Low radial nerve injury occurs distal to the elbow and, therefore, distal to the innervation of the wrist extensor(s), resulting in loss of digit and thumb extension in the setting of intact wrist extension. Loss of sensation may or may not occur with low radial nerve injury, depending on the location of injury with respect to the radial sensory nerve take-off. Restoration of function after irreparable radial nerve injury involves restoration of wrist extension (depending on the level of nerve injury), MP joint extension, and thumb extension. IP joint extension is maintained by the intrinsic muscles of the hand, and supination is provided by the biceps brachii muscle.
+TABLE 92.3. FUNCTIONAL RECONSTRUCTIVE GOALS BY
+INJURED NERVE
+Injured
+Reconstructive Goals
+Nerve
+Radial
+Low Radial Finger extension
+Thumb extension
+High Radial Finger extension
+Thumb extension
+Wrist extension
+Median
+Low Thumb opposition
+Median
+High Thumb opposition
+Median Thumb interphalangeal flexion
+Index finger distal interphalangeal (DIP) flexion (± middle finger DIP flexion)
+Ulnar
+<<p.3069>>
+Low Ulnar Clawing
+Key pinch (Thumb adduction ± index finger abduction)
+High Ulnar Clawing
+Key pinch (Thumb adduction ± index finger abduction)
+Ring and small finger DIP flexion
+There are several well-known sets of tendon transfers for radial nerve palsy (Table 92.4), each of which uses the PT to ECRB tendon transfer to restore wrist extension. The difference between the sets of radial nerve tendon transfers lies in the donor muscles used to restore digit and thumb extension. Carl Nicoladoni originally described tendon transfers in 1882. Jones, who is credited as the innovator of the radial nerve tendon transfers, described PT to ECRB and ECRL for wrist extension, flexor carpi ulnaris (FCU) to middle, ring, and small finger EDC for digit MP extension, and FCR to EPL and index EDC for extension of the thumb and index finger.16
+Several modifications were made to Jones’ set of transfers over the following decades, and an evaluation of outcomes demonstrated that utilization of both wrist flexors led to absent or limited wrist flexion, depending on whether palmaris longus (PL) was present, as well as incomplete digit extension, because of absence of the wrist tenodesis effect.17 The use of PL was later recommended for transfer to EPL, and FCR to EDC, keeping the FCU tendon intact; these combinations are known as Starr or Brand transfers (Figure 92.1).18
+In 1960, Boyes advocated the use of the FDS of the middle finger (FDS-III) to EDC for common digit extension, FDS of the ring finger (FDS-IV) to EIP and EPL, and FCR to APL and EPB for thumb abduction.19
+TABLE 92.4. COMMON SETS OF TENDON TRANSFERS FOR
+RADIAL NERVE PALSY
+Donor Recipient
+<<p.3070>>
+Jones Transfer
+Pronator teres (PT) Extensor carpi radialis brevis (ECRB)
+Extensor carpi radialis longus (ECRL)
+Flexor carpi ulnaris Extensor digitorum communis to (FCU) middle, ring, and small fingers (EDC
+—III-V)
+Flexor carpi radialis EDC to index (II) (FCR) Extensor indicis proprius (EIP)
+Extensor pollicis longus (EPL)
+FCU Transfer
+PT ECRB
+FCU EDC
+Palmaris longus (PL) EPL
+FCR (Starr) Transfer
+PT ECRB
+FCR EDC
+PL EPL
+Superficialis (Boyes) Transfer
+PT ECRB
+Flexor digitorum EDC superficialis to middle (FDS-III)
+Flexor digitorum EIP superficialis to ring EPL (FDS-IV)
+FCR Abductor pollicis longus (APL)
+Extensor pollicis brevis (EPB)
+<<p.3071>>
+FIGURE 92.1 Flexor carpi radialis (FCR) tendon transfer for radial nerve palsy consisting of pronator teres to
+<<p.3072>> extensor carpi radialis brevis, FCR to extensor digitorum communis, and palmaris longus to extensor pollicis longus.
+There is no consensus as to the most efficacious combination of tendon transfers for radial nerve palsy and there have been few direct comparisons described in the literature.20 The exact choice of tendon transfer is typically made according to surgeon preference or specified by additional injuries beyond radial nerve palsy, which may limit donor choices. Proponents of the FCR to EDC tendon transfer argue that use of the FCU tendon eliminates the stronger of the two wrist flexors as well as the dart thrower’s motion of flexion with ulnar deviation, a wrist motion which is more frequently used than flexion with radial deviation. Harvest of the FCU tendon produces more limited wrist range of motion than harvest of the FCR tendon.21,22
+However, a functional assessment of FCU to EDC tendon transfers, including the dart throwing motion for swinging a hammer, did not show any significant deficit compared to normal controls.23 The use of an FDS tendon to drive digit extension better balances the excursion lengths of the donor and recipient tendons and eliminates the need for wrist tenodesis for full digit extension. PL is absent in
+15% to 30% of patients and may not always be present to use for restoration of thumb extension. Arguments for use of the FDS tendon over the PL tendon include the greater excursion and power of the FDS muscle. The use of FCR for digit extension permits the use of an FDS tendon for restoration of thumb extension or, as with the Boyes transfer, the middle finger FDS tendon may be transferred to the EDC tendons and the ring finger FDS tendon to the EPL tendon.
+Several studies have evaluated functional outcomes of nerve transfers compared to tendon transfers for radial nerve palsy. Bertelli compared radial nerve injury patients who had nerve transfers of the anterior interosseous nerve (AIN) to the nerve to ECRB and the nerve to FCR to the PIN to patients who had tendon transfers PT to
+ECRB, FCU to EDC, and PL to EPL.24 Wrist flexion was limited in
+75% of the tendon transfer patients, along with a high rate of
+<<p.3073>> permanent radial wrist deviation, inability to fully extend the digits with the wrist in neutral or extension, and inability to extend the thumb at the carpometacarpal joint. He concluded that nerve transfers, if feasible, yielded fewer functional limitations. Patterson et al. compared nerve transfers for FDS to ECRB and FCR to PIN with tendon transfers for PT to ECRB, FCR to EDC, and PL to EPL.25
+Nerve transfers yielded significantly stronger grip strengths but pinch strengths, pain scores, and patient-reported functional outcomes were equivalent. If nerve transfer is an option, it is recommended as the primary treatment option. However, when nerve transfer for radial nerve injury is not possible, tendon transfers provide successful return of wrist, digit, and thumb extension.
+MEDIAN NERVE PALSY
+The median nerve has contributions from the medial and lateral cords of the brachial plexus. As it crosses the elbow, the median nerve travels between the deep and superficial heads of PT and provides innervation to PT, FCR, PL, and FDS. The AIN tends to branch 5 to 8 cm from the lateral epicondyle and innervates FDP to index and middle fingers, flexor pollicis longus (FPL), and pronator quadratus (PQ). In contrast to the motor predominance of AIN, the median nerve distal to AIN provides primarily sensory function. The palmar cutaneous branch arises from the median nerve about 4 to
+8 cm proximal to the wrist flexion crease and gives sensation to the proximal palm and thenar eminence. The remaining median nerve travels through the carpal tunnel and branches to the digital nerves to the thumb, index, middle, and radial ring fingers. The motor branches to the lumbricals to the index and middle fingers arise from the respective common digital nerves. The remaining motor function of the median nerve is carried by the recurrent motor branch traveling radially to the abductor pollicis brevis (APB), superficial head of flexor pollicis brevis (FPB), and opponens pollicis.
+A median nerve injury results in loss of sensation to the thumb, index, middle, and radial ring fingers and potentially the palmar skin, depending on the level and mechanism of injury. This sensory loss can be particularly problematic, as discussed earlier in the chapter,
+<<p.3074>> and sensory nerve transfers or innervated skin flaps should be considered to restore protective sensation, which is particularly important for pinch. The primary motor deficit in a low median nerve injury (at the level of the wrist or forearm distal to AIN take-off) is loss of thumb opposition. A high median nerve injury (proximal forearm or above) will also include loss of FPL, all FDS, FDP to index and middle fingers, PT and PQ, and FCR. Because FCU is ulnar- innervated, wrist flexion is maintained and, thus, the primary motor goals are thumb opposition, thumb IP flexion, and index and middle finger distal interphalangeal (DIP) flexion (Table 92.3). Low median nerve palsy involves only thumb opposition, like advanced carpal tunnel syndrome with thenar atrophy. Importantly, opposition is a multiaxial motion of thumb palmar abduction, pronation, and MP flexion. Some patients can accommodate relatively well with median nerve loss because of the preserved MP flexion from the ulnar- innervated deep head of FPB, and, thus, a careful clinical assessment of the patient is important before executing a surgical plan.
+Treatment of the median nerve palsy typically includes a thumb opposition transfer, and four opponensplasty techniques are primarily described (Table 92.5). PL with a distal extension of superficial palmar fascia (Camitz) is often used in the setting of thenar atrophy and advanced carpal tunnel syndrome. Its advantages include an approachable harvest (particularly with a simultaneous incision to access the carpal tunnel though it requires careful preservation of the palmar fascia with the tendon), minimal donor site morbidity, and straightforward tunneling of the transfer over the thenar eminence to the APB tendon. Its disadvantages are poor donor muscle strength and a high risk of simultaneous injury with the median nerve in mechanisms of sharp laceration. The
+Camitz transfer also does not produce a true opposition vector; however, it can place the thumb well in palmar abduction and, thus, is still a good candidate for a donor.
+TABLE 92.5. COMMON SETS OF TENDON TRANSFERS FOR
+MEDIAN NERVE PALSY
+<<p.3075>>
+Donor Recipient
+Low Median Nerve
+Opponensplasties
+Palmaris longus (Camitz) Abductor pollicis brevis (APB)
+Flexor digitorum superficialis APB (FDS) ring (Royle-
+Thompson/Bunnell)
+Extensor indicis proprius (EIP) APB (Zancolli, Burkhalter)
+Abductor digiti minimi (ADM) APB (Huber)
+High Median Nerve
+Smith and Hastings
+EIP APB
+Brachioradialis (BR) Flexor pollicis longus (FPL)
+Flexor digitorum profundus FDP index and middle (side- (FDP), ring and small to-side tenodesis)
+Burkhalter
+EIP APB
+BR FPL
+Extensor carpi radialis longus FDP index and middle (ECRL)
+Boyes
+Extensor carpi ulnaris (ECU) Thumb proximal phalanx with graft
+BR FDP index and middle
+<<p.3076>>
+ECRL or extensor carpi radialis FPL brevis (ECRB)
+Brand
+ECU with graft Thumb proximal phalanx
+FDP, ring and small FDP index and middle (side- to-side tenodesis)
+ECRL FPL
+Flexor carpi ulnaris (FCU) Split to flexor carpi radialis (FCR) and FCU to balance wrist
+The FDS ring finger opponensplasty is another popular thumb opposition transfer; however, it is not an option in a high median nerve palsy or if the FDS tendon has been lacerated (such as a spaghetti wrist injury). The tendon must be rerouted to create the opposition vector through a window in the palmar fascia/flexor retinaculum, through Guyon canal, around the FCU/pisiform, or through a loop of FCU tendon. A more distal pulley provides greater flexion motion and strength while a more proximal pulley results in greater abduction and pronation.26
+The EIP transfer is an excellent opponensplasty technique for high median nerve palsy given its innervation by the radial nerve. Thus, it is a reliably present option (unless the patient has both a combined median and radial palsy), and the dissection to harvest is straightforward. The functional loss is negligible, provided the index finger EDC tendon is present, and the opposition vector is ideal when tunneled around the ulnar wrist (Figure 92.2).
+<<p.3077>>
+FIGURE 92.2. Extensor indicis proprius (EIP) opponensplasty. A and B. Incision markings for harvest of
+EIP tendon and tenorrhaphy site at the abductor pollicis brevis (APB) tendon. C. EIP tendon is divided over the metacarpophalangeal joint. D. EIP is routed subcutaneously around the ulnar border of the hand. E.
+Planned path of the tendon transfer (note the position of
+<<p.3078>> the pisiform marked with dotted line). F. Tendon passed subcutaneously to the APB tendon using a curved tendon passer. G. EIP tendon transferred to the APB to hold the thumb in abduction (photograph of different patient).
+Lastly, the abductor digiti minimi (ADM), or Huber, transfer to APB can also restore thumb opposition. The ADM muscle should be carefully maintained on its neurovascular pedicle, turned over, and tunneled to the APB tendon (Figure 92.3). Advantages include ulnar innervation, good replication of the opposition vector, and addition of muscle bulk to the thenar eminence. However, the muscle has limited reach and is most often used for pediatric hypoplastic thumb reconstruction.
+<<p.3079>>
+FIGURE 92.3. Huber transfer. The abductor digiti minimi muscle (Abd dig v.) is isolated on its neurovascular pedicle and freed from its attachments to the pisiform and the hypothenar eminence. It is rotated across the palm and tunneled sub­cutaneously to the abductor tubercle or abductor pollicis brevis tendon (a, b). Abd dig v., abductor digiti minimi muscle; F.C.U., flexor carpal ulnaris tendon;
+Flex. br., flexor digiti minimi brevis muscle; P.M. lig, pisometacarpal ligament.
+In high median nerve injury, thumb opposition is typically restored with the EIP transfer, as stated earlier, with the Huber/ADM transfer as an alternative. The remaining functional goals in high median nerve injuries are thumb IP flexion and index and middle finger
+<<p.3080>> flexion. Some patients maintain middle finger FDP flexion through ulnar cross-innervation. Thumb IP flexion is usually restored with the
+BR to FPL transfer. Index and middle finger flexion can be reconstructed with an FDP side-to-side tenodesis, whereby the ulnar-innerved FDP to ring and small fingers are sutured to the paralyzed radial FDP tendons in a resting cascade so that composite grip is powered by the ulnar FDP muscles. Alternatively, ECRL can be transferred to FDP for stronger composite grip. Both PT and PQ are affected in a high median nerve injury; however, patients can accommodate for a lack of forearm pronation through shoulder abduction and gravity assistance. Alternatively, rerouting the biceps can allow a greater arc of forearm pronation.27,28
+ULNAR NERVE PALSY
+The ulnar nerve originates from the C8 and T1 nerve roots via the medial cord. The ulnar nerve crosses the elbow posterior to the medial epicondyle and motor branches to FCU and FDP to ring and small finger are found in the proximal forearm deep to the FCU muscle bellies. The dorsal ulnar sensory nerve branch arises 5 to
+8 cm proximal to the wrist, providing sensation to the dorsal and ulnar hand. The ulnar nerve then crosses the wrist through Guyon canal where it separates into sensory nerves to the ulnar ring and radial and ulnar small fingers and the deep motor branch that innervates the interossei muscles, lumbricals to ring and small fingers, adductor pollicis (AP), and FPB in most people. Motor branches to hypothenar muscles and palmaris brevis also arise from the ulnar nerve. Two anatomic variants of median and ulnar nerve connections are well-described: the Martin-Gruber anastomosis in the forearm and the Riche-Cannieu anastomosis in the palm. The presence of one of these may muddle the clinical examination of a patient with a median or ulnar nerve injury.
+An ulnar nerve injury results in loss of sensation of the ulnar ring and radial and ulnar small fingers and weakness of most intrinsic hand muscles. This results in abnormal grip because of lumbrical weakness of the ring and small fingers, poor digit abduction and adduction, and weak key pinch from loss of AP and first dorsal
+<<p.3081>> interosseous (FDIO) muscles. Pertinent exam findings include clawing of the ring and small fingers (Figure 92.4A), a Froment sign (greater thumb IP flexion when performing key pinch because of activation of FPL to compensate for AP weakness) (Figure 92.4B), and Wartenberg sign (the small finger rests abduction because of third volar interosseous muscle weakness and the unopposed weak digit abduction function of EDM). Prolonged nerve injury can lead to atrophy of the FDIO in the first web space and hypothenar atrophy. A higher ulnar nerve injury will additionally demonstrate loss of FDP to ring and small fingers and FCU. As a result, patients will not have active DIP flexion of ring and small fingers but will maintain wrist flexion through the median-innervated FCR. High ulnar nerve injury also results in loss of dorsal ulnar hand sensation.
+<<p.3082>>
+FIGURE 92.4 Patient with ulnar nerve palsy. A. Ring and small fingers with clawing. B. Right thumb showing
+Froment sign with greater thumb interphalangeal flexion when performing key pinch because of activation of flexor pollicis longus to compensate for adductor pollicis weakness.
+The ulnar-innervated lumbricals activate MP flexion (with the interossei) and IP extension. Thus, an ulnar nerve palsy results in unopposed extrinsic extensor and flexor activity of the fingers, producing the claw position of MP hyperextension and IP flexion (Figure 92.4A). The loss of initial MP flexion for grasp significantly inhibits gripping. With intact ulnar nerve function, MP flexion preceding IP flexion allows for the fingers to wrap around an object for grasp. In ulnar nerve motor loss, the extrinsic finger flexors initiate grasp distally at the DIP, followed by PIP then MP flexion, which can push an object out of the palm.
+The functional goals for ulnar nerve injury are to improve key pinch and grip, through a combination of thumb adduction transfer and claw correction procedures (Tables 92.3 and 92.6). Ring and small
+<<p.3083>> finger DIP flexion in a high ulnar nerve injury can be addressed with a side-to-side FDP tenodesis to the index and middle fingers.
+Although tendon transfers to FDIO have been described,26 key pinch restoration primarily focuses on restoration of AP function as index finger counterforce for key pinch can usually be supported by the adjacent ulnar fingers. Many donors exist for thumb adduction transfer. These include ECRB or BR with a tendon graft coursing around the third metacarpal as a pulley to mimic the vector of AP (Figure 92.5).29 Alternatively, the FDS to middle or ring finger can be harvested distally and passed deep to the flexor tendons and neurovascular bundles to the AP insertion.26 Potential concerns for using FDS for thumb adduction include weaker donor strength for pinch compared to ECRB or BR, weakening of grip in an already compromised hand, possible predisposition for PIP hyperextension of the finger, and avoidance of FDS ring finger in high ulnar nerve palsy because of loss of FDP function.
+TABLE 92.6. EXAMPLES OF DYNAMIC TENDON
+TRANSFERS FOR CLAW CORRECTION IN ULNAR NERVE
+PALSY
+Donor/Technique Description Comments
+Dynamic Free tendon graft Tenodesis tenodesis attached to central loosens with (Fowler, Tsuge) extensor retinaculum time and passed from dorsal to palmar, deep to deep transverse metacarpal ligaments (DTMLs), and inserted into lateral bands
+Flexor digitorum Long finger flexor Alternative superficialis digitorum superficialis insertions split into four slips, include
+<<p.3084>> (modified Stiles- routed through lumbrical Phalanx
+Bunnell) canal of each finger (Burkhalter), volar to the DTMLs, Pulley sutured to the lateral (Riordan, bands Zancolli), and
+Interosseous insertion (Zancolli,
+Palande).
+PIP extensor lag can occur in donor finger.
+Extensor indicis Extensor indicis May produce proprius and proprius and extensor excessive extensor digiti digiti minimi tendons are tension in minimi (Fowler) transferred to lateral extensor bands mechanism (intrinsic plus deformity) and reverse metacarpal arch
+Does not add grip strength
+Extensor carpi Extensor carpi radialis Uses tendon radialis brevis brevis lengthened by graft for length (Brand) free tendon graft (split (adhesions) into two/four tails); Does not passed through improve intermetacarpal spaces, metacarpal deep to DTMLs, and arch or grip attached to lateral strength bands Extensor carpi radialis longus (ECRL) can also be used.
+<<p.3085>>
+ECRL (flexor ECRL is used as the Uses tendon route) (Brand) motor and brought graft for length around the forearm to (adhesions) the volar side with free Requires tendon graft passed extensive through the carpal therapy tunnel and split for Postoperatively lateral band insertion Possible crowding of carpal tunnel can occur.
+Flexor carpi FCR is augmented with Removes FCR, radialis (FCR; free tendon graft a strong wrist
+Riordan) brought dorsally around flexor the forearm and then routed in similar fashion to dorsal Brand transfer
+<<p.3086>>
+FIGURE 92.5 Extensor carpi radialis brevis adductorplasty. Extensor carpi radialis brevis is extended with a free tendon graft and passed around the third metacarpal (as a pulley) before inserting into the adductor tubercle or adductor pollicis tendon.
+<<p.3087>>
+Clawing can be either simple or complex, as assessed by the
+Bouvier test, which involves holding the patient’s MP joints in flexion and testing active IP extension. MP extension is achieved through extrinsic EDC action, whereas IP extension is produced by intrinsic muscles. Conversely, MP flexion is produced by intrinsic muscles, while IP flexion is generated by FDS and FDP. With the loss of intrinsic function from ulnar nerve palsy, MP hyperextension occurs because of the loss of counterbalancing intrinsic flexion. Similarly, IP flexion predominates as intrinsic-mediated IP extension is absent (Figure 92.4). In some cases, the EDC tendons are able to secondarily extend the IP joints if MP hyperextension is prevented.
+However, if the central slip of the EDC tendon is attenuated or injured, IP extension cannot occur even with blockage of MP hyperextension. The Bouvier test eliminates MP hyperextension to allow isolated assessment of IP extension and, thus, helps to determine the appropriate reconstruction to optimize return of digit function. The Bouvier test is considered positive if the patient is able to fully extend the IP joints when MP hyperextension is blocked (MP joints are passively held in flexion by the examiner). In this case, a static procedure is recommended. Static procedures aim to block MP hyperextension, thereby directing the extrinsic extensors to execute
+IP extension. One example is the Zancolli volar MP capsulodesis though the main criticism of this technique is the risk of tissue stretch over time, resulting in relapse of the deformity. Alternative reconstructions include the static tenodeses described by Riordan (transfer of a distally based wrist extensor to the lateral bands) and
+Parkes (tendon graft from the flexor retinaculum to the lateral bands).30 Fowler also described a dynamic tenodesis using tendon graft from the extensor retinaculum passed between the metacarpals volarly to insert into the lateral bands (Figure 92.6).
+<<p.3088>>
+FIGURE 92.6 Dynamic tenodesis for claw hand correction. A free tendon graft is anchored in the extensor
+<<p.3089>> retinaculum, and each of four slips is passed through the lumbrical canal to insert into the lateral bands.
+When the Bouvier maneuver is negative, the patient is unable to fully extend the IP joints when MP extension is blocked. A dynamic claw correction procedure is then indicated. Examples include the
+Stiles-Bunnell transfer of the FDS tendon from either ring or long fingers, depending on the level of ulnar nerve injury, to the lateral bands and the Brand transfer of ECRB or ECRL, with a tendon graft extension, tunneled volarly to insert on the lumbrical/lateral bands (Figures 92.7 and 92.8). The FDS transfer may risk a subsequent swan neck deformity.31 Dynamic claw correction transfers may also be used for patients with positive Bouvier tests to reduce the risk of tendon attenuation over time seen with static transfers. The transferred tendon can be wrapped around the A1/A2 pulley or inserted directly into the proximal phalanx to create a flexion force that prevents MP hyperextension (Figure 92.9). Notably, insertion into the pulley or the proximal phalanx will not achieve any IP extension and is, thus, only useful for patients with simple clawing.
+<<p.3090>>
+<<p.3091>>
+FIGURE 92.7. Transfer of extensor carpi radialis tendon elongated with tendon graft to the radial lateral bands of the ring and small fingers for dynamic correction of clawing.
+FIGURE 92.8 Brand extensor carpi radialis tendon transfer for ulnar nerve palsy. A. A free tendon graft is harvested and divided into four equal slips. B. The radial lateral bands are identified and isolated with vessel loops and the free tendon grafts are laid out in the position of the transfer. C. A curved tendon passer is used to deliver the tendons through the lumbrical canal of each finger to perform the distal tenorrhaphy first. D. The tension of the transfer is set using a rolled towel to simulate a functional grasp position.
+<<p.3092>>
+FIGURE 92.9. Insertion sites for tendon transfers (eg, flexor digitorum superficialis) to correct clawing: lateral
+<<p.3093>> band (A) , proximal phalanx (B) , and flexor tendon sheath (C) .
+COMBINED PALSIES AND OTHER INJURIES
+Combined nerve palsies have more limited options for donors. The prior sections still apply regarding the principles of tendon transfers and the functional goals of reconstruction; however, the more extensive motor deficits and fewer donors may lead to compromises in what can be performed and may require a combination of surgical techniques such as tendon transfer, tenodesis, arthrodesis, and free innervated muscle flaps. For example, a high median and ulnar nerve palsy patient will only have radial-innervated donors; the only routine tendon transfers available are BR to FPL, EIP to restore thumb opposition, and ECRB or ECRL to FDP.
+Other clinical scenarios where tendon transfers are frequently considered are tendon ruptures, such as in distal radius fractures and rheumatoid arthritis. EPL ruptures in distal radius fractures are typically reconstructed with EIP transfers. Finger extensor ruptures in rheumatoid arthritis patients can be repaired with side-to-side tenodesis or an EIP transfer.
+POSTOPERATIVE MANAGEMENT
+Postoperative rehabilitation of tendon transfers typically follows a delayed motion protocol to allow for healing of the tenorrhaphies.
+Patients are often immobilized for 4 weeks in a splint or cast and then transitioned to an orthosis to begin active range-of-motion exercises. Strengthening typically begins 8 weeks postoperatively with a return to normal activity at 12 weeks from surgery. Further therapy for neuromuscular retraining may be needed to allow the patient to use the transfer(s) more intuitively.
+QUESTIONS
+<<p.3094>>
+1. A 25-year-old man presents with a median and ulnar nerve palsy from an upper arm laceration repaired 3 years ago with no other areas of injury to the extremity. He has no active finger flexion and has full strength finger and wrist extension.
+His MP joints remain in extension with passive manipulation.
+What surgical intervention is recommended prior to tendon transfer? a. Exploration and nerve reconstruction with autograft b. Skin grafting c. Groin flap d. Volar capsulodesis e. Dorsal capsulotomy
+2. What present function distinguishes an isolated low radial nerve palsy from an isolated high radial nerve palsy? a. Elbow extension b. Wrist extension c. MP extension d. PIP extension e. Supination
+3. A patient sustained a humerus fracture 2 years ago with loss of radial nerve function that has not recovered following exploration and nerve repair. What donor muscle is most commonly used for wrist extension? a. Pronator teres b. Pronator quadratus c. Flexor carpi radialis d. Flexor carpi ulnaris e. Palmaris longus
+4. In the patient with a high median and ulnar nerve palsy, the optimal tendon transfer for thumb opposition utilizes which of the following as a pulley to re-create the ideal vector? a. Window in palmar fascia b. Guyon canal c. Third metacarpal
+<<p.3095>> d. Ulnar side of wrist e. Interosseous membrane
+5. A patient has clawing of the ring and small fingers. The MP of the fingers are held in gentle flexion, and the patient is able to actively extend the PIP joints to 0°. What muscle is responsible for the PIP extension? a. Extensor digitorum communis b. Lumbrical c. Volar interossei d. Dorsal interossei e. Abductor digiti minimi
+ANSWERS AND EXPLANATIONS
+1. Answer: e. This patient has a combined high median and ulnar nerve palsy with no recovered active finger flexion. Prior to performing tendon transfers to restore this function, he should have supple joints and supple soft tissues. However, his MP joints are stiff in extension with passive manipulation and, thus, he requires a capsulotomy and likely extensor tenolysis to improve the passive motion prior to a tendon transfer to his FDP tendons. He is 3 years out from his nerve repair, which is too long for a repeat nerve surgery to be considered, especially a reconstruction at the upper arm level. Because he has no other injuries to the hand, he should not have scarring on the hand that would require a skin graft or flap. Volar capsulodesis of the
+MP joint is typically used to address MP hyperextension in clawing seen with ulnar nerve palsy.
+2. Answer: b. A patient with a low radial nerve injury distal to the elbow will have preserved radial wrist extension because
+ECRL’s innervation arises proximal to the elbow. Thus, even if the ECRB motor branch is compromised in a low radial nerve
+<<p.3096>> injury, wrist extension will be maintained. Finger MP and PIP extension—innervated by PIN—will be affected in all radial nerve injuries. Elbow extension is provided by the triceps muscle, which is typically preserved in both levels of nerve injury. Although the supinator motor branch can be affected in many radial nerve injuries, forearm supination is maintained through biceps function.
+3. Answer: a. Although there are many variations in how to reconstruct finger and thumb extension in radial nerve palsy, the many described sets of radial nerve tendon transfers all utilize the pronator teres for wrist extension, with typical attachment to
+ECRB given its more central insertion onto the third metacarpal.
+PQ is not used for tendon transfers. FCR and FCU are typically used as finger extension donors. PL is usually considered for thumb extension.
+4. Answer: d. In a patient with a high median and ulnar nerve palsy, EIP is the main typical donor for thumb opposition, as PL,
+FDS, and ADM would all be compromised by the nerve injury.
+EIP is routed around the ulnar side of the wrist to create the thumb palmar abduction/opposition vector. A window in the palmar fascia and Guyon canal are routing options for an FDS transfer for thumb opposition. The third metacarpal is typically used to create a vector for thumb adduction transfer. A window in the interosseous membrane can be used to move a flexor tendon to the dorsal forearm or an extensor tendon to the volar side of the forearm.
+5. Answer: a. The described maneuver is the Bouvier test. The patient has a positive test in that they are able to extend the PIP joint by blocking the MP hyperextension, which arises from clawing. This maneuver creates sufficient tension and length for the extrinsic EDC.

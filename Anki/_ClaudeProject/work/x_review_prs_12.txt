@@ -1,0 +1,504 @@
+### Review of PRS ch. 12: Trunk Reconstruction and Pressure Sores (PDF pp.123-138, review_prs)
+<<p.123>>
+SECTION 3
+1 Trunk
+Craniofacial, and Lower
+Head,
+Extremity and Neck
+12
+Trunk Reconstruction and Pressure Sores
+Typically soft-tissue reconstruction, with vascularized tissue
+GENERAL CHEST WALL ANATOMY is all that is required
+1. The chest wall is composed of a bony shell that protects critical 3. Mediastinitis following sternotomy is reported to occur in 0.25% structures (e.g., heart, lungs, liver, kidneys) with a muscular compo- to 5% of cases nent that assists with respiration as well as stabilization and motion • Risk factors include diabetes, bilateral internal mammary artery of the upper extremities (Fig. 12.1) (IMA) harvest, and obesity
+2. There are 12 paired ribs that make up the bony framework of the 4. Pairolero and Arnold classified sternal wound infections into three chest wall types (Table 12.2)
+• The first 7 ribs articulate posteriorly with the thoracic vertebrae 5. Reconstruction of sternal wounds largely depends on the type of and anteriorly with the sternum via a true sternocostal joint infection, degree of purulence, and presence of bone and/or carti-
+• The last 5 ribs are often called “false ribs” because they articulate lage infection or necrosis anteriorly with the 7th rib costal cartilage (ribs 8 to 10) or have • For type 1 sternal wounds, if the wound is not purulent and the no anterior articulation and are said to be “floating ribs” (ribs 11 sternal bone is viable, sternal reconstruction with plates and/or and 12) wires, followed by flap coverage or closure, is possible
+3. The sternum contains three bony parts • In general, for type 2 and 3 sternal wound infections, staged
+• The manubrium articulates with the first ribs and clavicles reconstruction is required with serial washouts, debridement,
+• The body articulates with ribs 2 to 7 and removal of hardware required to obtain a clean wound
+• The xiphoid process is insignificant before flap reconstruction
+4. Chest wall musculature • Vacuum-assisted closure (VAC) therapy is often used between
+• Intercostal muscles (external, internal, innermost m.) run serial debridement for assistance with wound control between ribs, contain neurovascular bundles, and function to 6. Common flaps for reconstruction of sternal wounds include increase chest wall volume during inspiration • Pectoralis major
+• The neurovascular bundles run between the internal inter- • Vascular supply: thoracoacromial artery (major), IMA costal muscles and the innermost intercostal muscles, just perforators (minor, segmental) inferior to each rib (Table 12.1) • Can be used as an advancement flap or turnover flap based off of the IMA perforators (requires intact IMA system)
+• Limited coverage of inferior sternal wounds
+CHEST WALL RECONSTRUCTION • Muscle can be disinserted to allow for additional reach
+1. Chest wall defects are often the result of tumor resection, deep • Rectus abdominis sternal wound infections, chronic empyemas, and/or trauma • Vascular supply: superior and inferior epigastric arteries
+2. Chest wall defects following tumor extirpation often result in large • Useful for coverage of inferior sternal wounds segmental composite defects • With ipsilateral IMA harvest sacrificing the superior epigastric
+• In general, stabilization of the chest wall, in addition to soft- artery, the flap can survive off of the 8th intercostal pedicle tissue coverage, is required in defects ! 5 cm or more than 2 to • Latissimus dorsi
+3 contiguous ribs • Vascular supply: thoracodorsal artery (major), lumbar
+• Options for skeletal support include mesh (e.g., polypropyl- perforators (minor, segmental) ene, polytetrafluoroethylene [PTFE]), methylmethacrylate, • Useful for lateral chest wall defects and acellular dermal matrix • May require skin grafts
+• Larger posterior rib defects may be tolerated because of the • Omentum scapula • Vascular supply: gastroepiploic artery (major), short gastrics
+• Exception: chest wall involvement from recurrent breast (minor) cancer in the setting of prior radiation therapy often does • Useful for large sternal wounds not require skeletal reconstruction following resection due • Requires laparotomy and tunneling of flap through the to the excessive fibrosis of the chest wall from radiation diaphragm or extrathoracic therapy which prevents loss of respiratory efficiency. • Requires skin graft (Fig. 12.2)
+109
+<<p.124>>
+110 SECTION 3 Trunk and Lower Extremity
+External intercostal 7. Pectus excavatum membrane over the • Most common congenital chest wall deformity internal intercostal muscles • Characterized by a concave anterior chest wall defect from ab-
+Intercostal nerve normal formation of the ribs and sternum
+External
+• Positive family history in 30%–40% of patients
+1 intercostal • Males ! females muscle 2 • Etiology: multifactorial, associated with increased risk of con-
+Internal genital cardiac abnormalities, connective tissue disorders, and intercostal 3 scoliosis muscle (dissected) 4 • Treatment: surgical; ideal timing between the ages of 6–12 years old
+Innermost 5 i. Nuss procedure: open sternal osteotomy, resection of ab- intercostal normal costal cartilage muscle 6 ii. Minimally invasive repair of excavatum: thoracoscopy
+Lateral and placement of intrathoracic retrosternal support
+7 cutaneous bars to reposition the sternum and allow gradual branch of intercostal remodeling
+8 nerves and 8. Pectus carinatum
+9 • Characterized by a convex or anteriorly projecting sternum and arteries
+10
+Anterior intercostal ribs creating a “pigeon chest” branches of the internal thoracic (mammary) artery
+ABDOMINAL WALL ANATOMY
+1. The abdominal wall is a hexagonal-shaped structure that functions to:
+Fig. 12.1 Anterior chest wall showing the sternum. Note where the
+• Protect critical intra-abdominal structures costal cartilages articulate with the sternum. In the intercostal space lie
+• Stabilize the pelvis during walking, running, and jumping different structures: several kinds of intercostal muscles, intercostal arteries, and associated veins, lymphatics, and nerves. (Reprinted from • Flex the vertebral column
+Rendina EA, Ciccone AM. The intercostal space. Thorac Surg Clin. • Increase intra-abdominal pressure (e.g., to assist with expira-
+2007;17[4], e491–e501; with permission.) tion and defecation)
+TABLE 12.1 Extrathoracic Chest Wall Muscles
+Muscle Origin Insertion Artery Nerve Action Use and Consequence
+Trapezius Midline from the external At the shoulders, Transverse cervical Cranial nerve XI; Retraction of Used for upper chest and occipital protuberance, into the lateral artery cervical nerves III scapula neck defects nuchal ligament, third of the and IV receive medial part superior clavicle, the information nuchal line, spinous acromion process, about pain processes vertebrae into the spine of
+C7–T12 the scapula
+Latissimus Spinous processes of Floor of Subscapular artery, Thoracodorsal Pulls the forelimb Lateral and anterior chest dorsi thoracic T6–T12, intertubercular dorsal scapular nerve dorsally and wall defect; excellent thoracolumbar fascia, groove of the artery caudally musculocutaneous iliac crest, inferior humerus collaterals allow significant
+3 or 4 ribs skin to be taken
+Pectoralis Anterior surface of Intertubercular Pectoral branch Lateral and medial Clavicular head; Anterior and midline (sternal major medial half of clavicle groove of the thoracoacromial pectoral nerve flexes the humerus defects); used as a pedicle sternocostal head, humerus trunk and internal clavicular head: sternocostal head; graft based on the primary anterior surface of mammary, lateral C5/6; sternocostal extends the hu- blood supply or as a turn- the sternum, superior intercostal arteries, head: C7/8 T1 merus; as a whole, over flap on secondary
+6 costal cartilages lateral thoracic adducts and medially supply, possible displace- perforators rotates the humerus; ment of the breast and draws scapula abduction medial rotation anterioinferiorly loss of arm
+Serratus Fleshy slips from the Costal aspect of Lateral thoracic Long thoracic nerve Protracts and Small muscle best suited as anterior outer surface of medial margin of artery (upper part), from roots of stabilizes scapula, an intrathoracic flap upper 8 or 9 ribs the scapula thoracodorsal brachial plexus assists in upward artery (lower part) C5–C7 rotation
+<<p.125>>
+CHAPTER 12 Trunk Reconstruction and Pressure Sores 111
+TABLE 12.1 Extrathoracic Chest Wall Muscles—cont’d
+Muscle Origin Insertion Artery Nerve Action Use and Consequence
+Rectus Pubis Costal cartilages Superior epigastric Segmentally by Flexion of trunk/ Lower anterior chest wall; abdominis of ribs 5–7, artery supply thoracoabdominal lumbar vertebrae some muscle atrophy oc- xiphoid process and deep inferior nerves T7–T12 postural muscle; curs owing to denervation; of sternum epigastric artery assists with if based on superior breathing, helps epigastric, adequate to create intra- blood flow by way of abdominal pressure the IMA required
+External Fleshy digitations from Lower iliac crest, Lower thoracic Intercostal nerves Rotates torso Upper abdomen and lower oblique lower 8 costae; inguinal ligament, intercostal T5–T11, subcostal thoracic defects as far as broad, thin, and irreg- upper aponeurosis vessels nerve T12 the inframammary fold ularly quadrilateral, anterior abdominal its muscular portion wall, decussates occupying the side at the linea alba with contralateral fibers
+IMA, internal mammary artery. (Reprinted from Naidu BV, Rajesh PB. Relevant surgical anatomy of the chest wall. Thorac Surg Clin. 2010;20:453–463.)
+TABLE 12.2 Classification of Infected Sternotomy Wounds
+Type I Type II Type III
+Occurs within first few days Occurs within first few weeks Occurs months to years later
+Serosanguineous drainage Purulent drainage Chronic draining sinus tract
+Cellulitis absent Cellulitis present Cellulitis localized
+Mediastinum soft and pliable Mediastinal suppuration Mediastinitis rare
+Osteomyelitis and costochondritis absent Osteomyelitis frequent, costochondritis rare Osteomyelitis, costochondritis, or retained foreign
+Cultures usually negative Cultures positive body always present
+Cultures positive (Reprinted from Pairolero PS, Arnold PG. Chest wall tumors. Experience with 100 consecutive patients. J Thorac Cardiovasc Surg. 1985;90:367–372.)
+Original Omentum incision
+Incision
+A
+Omentum
+C
+B
+Left gastroepiploic vessels divided
+Fig. 12.2 Omentum anatomy. (Reprinted from Neligan PC, Song DH, eds. Plastic Surgery. 3rd ed. Elsevier;
+2013:239–255.)
+<<p.126>>
+112 SECTION 3 Trunk and Lower Extremity
+2. Vascular supply: deep inferior epigastric, superior epigastric, super- • Vascular supply: intercostal artery, circumflex iliac artery, ficial inferior epigastric, intercostal and lumbar arteries iliolumbar artery
+3. Innervation: nerves travel with the intercostal and lumbar arteries • Origin: thoracolumbar fascia, iliac crest, inguinal ligament in the plane between the internal oblique (IO) and transversalis • Insertion: inferior and posterior borders of ribs T10 to T12; muscles pubic crest via the conjoint tendon
+• Sensory: anterior branches of the T7 to L1 intercostal and subcostal • Deep to the external oblique; above arcuate line, the IO fascia nerves splits to supply the anterior and posterior rectus sheath
+• Motor: T7 to L2 intercostal nerves, iliohypogastric nerve, ilioin- • Transversus abdominis guinal nerve • Vascular supply: intercostal and subcostal arteries
+4. Abdominal wall musculature • Origin: iliac crest, inguinal ligament, inner surface of T6 to
+• Rectus abdominis T12 costal cartilages
+• Vascular supply: primary—deep inferior epigastric artery • Insertion: posterior rectus sheath (above arcuate line); pubic and vein arising from the external iliac vessels; secondary— crest via the conjoint tendon superior epigastric artery and vein arising from the internal 5. The rectus sheath is located in the midline of the abdominal wall and mammary vessels is formed via the aponeuroses of the abdominal musculature. The
+• Origin: Pubic symphysis and pubic crest components of the anterior and posterior rectus sheath change ac-
+• Insertion: anterior surfaces of 5th to 7th costal cartilages and cording to position with respect to the arcuate line (located midway xiphoid between the umbilicus and pubic symphysis)
+• Principle flexor of the abdomen, stabilizes pelvis, protects • Above the arcuate line, the anterior rectus sheath is formed by ex- abdominal organs ternal oblique fascia and part of the IO fascia, whereas the posterior
+• External oblique rectus sheath is formed by the IO fascia and transversalis fascia
+• Vascular supply: segmental intercostal artery, deep circum- • Below the arcuate line, the anterior rectus sheath is formed by the flex iliac artery. iliolumbar artery external and IO fascia and transversus abdominis fascia, whereas the
+• Origin: lower 8 ribs posterior rectus sheath is formed solely by the transversalis fascia
+• Insertion: pubic crest; forms the inguinal ligament 6. The linea semilunaris or semilunar line marks the junction between
+• Contributes to the anterior rectus sheath through aponeurosis; the medial border of the external oblique muscle and lateral border most superficial of the lateral abdominal wall muscles of the rectus muscle where the anterior rectus fascia merges with
+• Internal oblique the external oblique aponeurosis (Figs. 12.3–12.5)
+Xiphoid process Pectoralis major muscle
+Serratus anterior muscles
+Costal margin 5
+6 Rectus
+Parietal abdominis peritoneum 7 muscles
+Extraperitoneal
+8 Linea alba (subserosa) fascia
+9
+Transversalis fascia Linea semilunaris
+Transversus 10 abdominis muscle Tendinous inscriptions
+Posterior rectus sheath Midaxillary line (above arcuate line)
+• Transversalis fascia External oblique
+• Internal oblique fascia muscle and aponeurosis
+Internal oblique muscle
+External oblique muscle Iliac crest
+Anterior rectus sheath Anterior superior iliac (above arcuate line) spine (ASIS)
+• Internal oblique fascia
+• External oblique fascia Umbilicus
+Superficial fascia Arcuate line
+• Camper fascia
+• Scarpa fascia Inguinal ligament
+Fascia lata Pyramidalis muscle
+Superficial epigastric and Pubic tubercle circumflex iliac arteries
+Symphysis pubis
+Femoral vessels Intercrural fibers
+Fig. 12.3 Anatomy of the anterior abdominal wall. (Reprinted from Rosen M, ed. Atlas of Abdominal Wall
+Reconstruction. Saunders; 2012:2–20.)
+<<p.127>>
+CHAPTER 12 Trunk Reconstruction and Pressure Sores 113
+• Stage 2: skin grafting of the granulating abdominal wound
+Pectoralis major muscle
+• Generally performed after 2 to 3 weeks of VAC therapy, when
+External oblique the granulation scar is strong enough to prevent evisceration muscle
+Serratus anterior • Stage 3: formal hernia repair and abdominal wall reconstruction muscles after the wound has settled
+5 • Generally performed 6 to 12 months after skin graft closure
+Xiphoid process
+5. Components separation (Figs. 12.6 and 12.7)
+Midaxillary line 6
+• Mobilization of the rectus abdominis muscles bilaterally by
+7 Costal margin release of the external oblique aponeurosis from the anterior rectus fascia at the linea semilunaris allows for advancement of
+8 Linea alba the rectus muscle component toward the midline with preser-
+9 Rectus abdominis
+Latissimus dorsi muscle vation of the intercostal nerves
+10 muscles
+11 Umbilicus
+• The external oblique is bluntly dissected off of the underlying
+12 IO muscle to allow for greater advancement
+Tendinous inscriptions
+Iliac crest • The posterior rectus sheath can also be incised internally
+Linea semilunaris (preferably at a site distant from the location of the anterior
+Arcuate line release) to allow for an extra 2 to 3 cm of advancement
+• The IO should not be dissected off of the transversus abdomi-
+Pubic tubercle nis muscle to avoid injury to neurovascular bundles
+Anterior superior iliac • Components separation can allow for primary muscle reap- spine (ASIS) proximation of defects as large as 20 cm at the level of the
+Inguinal ligament umbilicus
+External oblique aponeurosis • The umbilical region will have the greatest advancement
+Fig. 12.4 Anatomy of the lateral trunk. (Reprinted from Rosen M, ed. during components release
+Atlas of Abdominal Wall Reconstruction. Saunders; 2012:2–20.) • The subcostal region will have the least advancement during components release
+• Fascial repair should be supported by mesh to reduce recur- rence in all cases
+• Underlay with synthetic mesh (e.g., polypropylene) has been reported to have the lowest recurrence rates; however, synthetic
+ABDOMINAL WALL RECONSTRUCTION mesh is generally not recommended in contaminated fields. In
+1. Abdominal wall defects commonly result from ventral hernia for- this case, a biologic mesh (e.g., acellular dermal matrix) should mation, oncologic tumor resection, and abdominal catastrophes be used because of its inherent ability to incorporate and revas-
+2. Goals of abdominal wall reconstruction cularize
+• Soft-tissue coverage • Biologic mesh is useful in cases of fascial defects, or inadequate
+• Reestablish abdominal domain fascia for direct supported closure (e.g., bridging defects) or in
+• Prevent hernia recurrence contaminated cases. The most likely complication from use of
+• Protect abdominal organs biologic mesh is abdominal bulge
+3. To simplify the approach to abdominal wall reconstruction, the • Posterior components separation with retrorectus mesh fascia and soft-tissue envelope should be considered as two distinct placement has become a popular technique for abdominal problems, each approached separately wall reconstruction
+• Common approach to fascia defects • Advantages: lower recurrence rate compared with placement
+• Components separation of mesh in other positions, preserves dynamic function of
+• Mesh placement the rectus muscle by protecting the lateral neurovascular
+• Synthetic (e.g., polypropylene) bundles
+• Biologic (e.g., acellular dermal matrix) • The incision for posterior component release is typically
+• Autologous fascia/flaps made just medial to the linea semilunaris and continues
+• Tensor fascia lata (TFL) flap laterally in the avascular plane posterior to the transversalis
+• Anterolateral thigh (ALT) flap muscle
+• Common approaches to skin/soft-tissue deficits • To provide further mobility, and preserve the innervation of
+• Regional flaps (e.g., TFL, ALT, rectus femoris) the rectus muscle, a transversus abdominis release (TAR)
+• Difficult for epigastric coverage can be performed
+• Free flaps (e.g., TFL, ALT, latissimus) • Mesh is placed between the rectus muscle and the posterior
+• May require vein grafting sheath
+• Tissue expansion • If the posterior sheath cannot be reapproximated in the
+• Useful when a significant skin deficit exists, and the ab- midline, an interposition patch of omental fat, hernia sac, or dominal defect can be approached in staged fashion biologic/absorbable mesh can be used
+4. Staged reconstruction: often performed for management of the 6. Congenital abdominal wall defects open abdomen or after abdominal catastrophe a. Omphalocele and gastroschisis are most common congenital
+• Stage 1: temporary fascia closure (e.g., Vicryl mesh) and VAC abdominal wall defects therapy b. Prevalence 3–4/10,000 births
+<<p.128>>
+114 SECTION 3 Trunk and Lower Extremity
+Xiphoid Linea alba Linea alba
+Costal margin process (midline) (midline)
+Variations of anterior and posterior rectus sheath at different levels (right side)
+Level
+EO RA above costal margin
+Right
+Costal cartilage rectus
+5, 6, 7 muscle Superior epigastric vessels
+External oblique muscle
+Level
+EO RA above arcuate
+IO line
+Arcuate TA line TF
+Lateral and medial branch of (behind type-ll deep epigastric vessels rectus (DIEA and DIEV) muscle)
+EO Level
+RA below
+IO arcuate
+TA line
+RA = Rectus abdominis TF
+EO = External oblique Inferior epigastric
+EO Level
+IO = Internal oblique vessels above
+IO
+TA = Transversus abdominis TA pubic
+TF symphysis
+TF = Transversalis fascia Pyramidalis muscle
+Pubic RA symphysis
+Common branching patterns:
+- Type-l DIEA continues as a single vessel (29%).
+- Type-ll DIEA divides into two vessels (57%).
+- Type-lll DIEA is a trifurcation (14%).
+Fig. 12.5 Anatomy of the anterior and posterior rectus sheath. DIEA, deep inferior epigastric artery; DIEV, deep inferior epigastric vein; EO, external oblique muscle; IO, internal oblique muscle; RA, rectus abdominis muscle; TA, transversus abdominis muscle; TF, transversalis fascia. (Reprinted from Rosen M, ed. Atlas of
+Abdominal Wall Reconstruction. Saunders; 2012:2–20.)
+<<p.129>>
+CHAPTER 12 Trunk Reconstruction and Pressure Sores 115 e. Gastroschisis i. Characterized by full-thickness, paraumbilical abdominal wall defect with eviscerated bowel f. Treatment: resuscitation followed by surgical closure i. Primary closure associated with better survival if it can be achieved without compromising intestinal blood flow
+1. In omphaloceles ! 5 cm, traditional component separa-
+4 cm + 2 cm tion and primary closure can often be achieved
+2. In omphaloceles " 5 cm, staged procedures with tissue
+8 cm + 2 cm expansion and delayed closure or autologous options (e.g., TFL flap) may be required
+3 cm + 2 cm ii. Large defects require temporary abdominal silos which are gradually reduced over days/weeks, followed by abdominal wall closure
+RECONSTRUCTION OF THE PERINEUM
+1. Defects of the pelvis and perineum can pose challenges to the recon-
+Fig. 12.6 Maximal unilateral rectus complex mobility in the upper, mid- structive surgeon because of the close proximity to genitalia dle, and lower abdominal levels by means of component separation of 2. Defects of the pelvis and perineum often result from congenital the external and internal oblique muscles to the posterior axillary line. defects, tumor extirpation, trauma, infection, or pressure
+The additional 2 cm of advancement is gained if the rectus abdominis 3. Fortunately, many expendable regional flaps are available for use in muscle is separated off of the posterior rectus fascia. (Reprinted from perineal reconstruction (Fig. 12.8)
+Neligan PC, Buck DW, eds. Core Procedures in Plastic Surgery. Elsevier; 4. Use of vascularized muscle flaps (e.g., vertical rectus abdominis
+2013:211–221.) myocutaneous [VRAM] flap) following abdominoperineal resec- tion for rectal cancer has been shown to reduce the risk of wound healing complications. This is especially true in the setting of recur- rent disease in which the perineum has been previously irradiated
+Rectus abdominis
+Skin
+Fat
+VAGINAL RECONSTRUCITON
+1. Acquired vaginal defects most commonly arise from resection of
+External oblique tumors, including primary vaginal tumors, colorectal tumors, and
+Bovie to identify Internal oblique bladder carcinoma direction of twitch 2. Cordeiro established a useful classification of acquired vaginal de-
+Transversus fects along with an algorithm for reconstruction (Figs. 12.9–12.11 abdominis and Table 12.3)
+3. Singapore flaps
+• Vascular supply: branches of the internal pudendal artery via superficial perineal vessels and posterior labial artery
+• Good for anterior and lateral wall defects; bilateral flaps can be used for total reconstruction
+• Can be sensate by sparing of the superficial perineal nerve
+• Advantages: ease of harvest, thin fasciocutaneous flaps
+• Disadvantages: relatively small, may be in the field of prior radiation
+4. Rectus abdominis myocutaneous (RAM) flaps (vertical: VRAM; oblique: ORAM)
+Fig. 12.7 Cross-sectional illustration showing external oblique muscle
+• Vascular supply: deep inferior epigastric artery release. (Reprinted from Neligan PC, Buck DW, eds. Core Procedures in Plastic Surgery. Elsevier; 2013:211–221.) • Good for posterior and upper two-third circumferential defects
+5. Gracilis myocutaneous flaps
+• Vascular supply: medial circumflex femoral artery branch off of the profunda femoris artery c. Associated with elevated maternal alpha fetoprotein • Bilateral flaps are good for total vaginal reconstruction d. Omphalocele • Disadvantages: can be bulky, vertical skin paddle can be unreliable i. Characterized by midline partial-thickness abdominal wall 6. Other flap options defect covered by a membrane of amnion and peritoneum • Posterior thigh flaps occurring within the umbilical ring and containing abdomi- • Vascular supply: descending branch of the inferior gluteal nal contents artery ii. Associated with chromosomal abnormality in up to 60% of • Fasciocutaneous flap that can be used for anterior and cases posterior defects
+<<p.130>>
+116 SECTION 3 Trunk and Lower Extremity
+C DIEA
+SIEA
+DCIA
+E OA
+D
+SCIA
+DEPA
+B LCFA
+G MCFA
+F
+PLA
+I A
+H
+Fig.12.8 The pivot points of the vascular leash of all of the various musculocutaneous, fasciocutaneous, and perforator flaps in the region are all located within a circle, with a radius of 10 cm centered over the perineum.
+A, V-Y flap, from medial thigh or inferior gluteal area. B, pudendal thigh flap. C, rectus abdominis myocutane- ous or deep inferior epigastric artery (DIEP) flap. D, superficial inferior epigastric perforator (SIEP) flap (or extended superficial circumflex iliac artery [SCIA] flap). E, rectus abdominis musculoperitoneal (RAMP) flap.
+F, gracilis myocutaneous flap. G, anterior lateral thigh (ALT) flap. H, gluteal thigh flap. I, gluteal fold flap. DCIA, deep circumflex iliac artery; DEPA, deep external pudendal artery; DIEA, deep inferior epigastric artery; LCFA, lateral femoral circumflex artery; MCFA, medial femoral circumflex artery; OA, anterior branch of obturator artery; PLA, posterior labial artery (branch of pudendal artery); SCIA, superficial circumflex iliac artery; SIEA, superficial inferior epigastric artery. (Reprinted from Guyuron B, Eriksson E, Persing JA, et al., eds. Plastic
+Surgery: Indications and Practice. 1st ed. Elsevier; 2009:213–227.)
+• Can be sensate by sparing of the posterior femoral cutaneous nerve
+• Gluteal fold flap
+• Sensate flap based off of branches from the superficial perineal vascular network
+• Useful for vulvar or perianal wounds
+• The flap is centered on the infragluteal crease
+• ALT flap
+A P • Useful for vaginal, vulvar, scrotal, or perineal defects
+• To increase the pedicle length and subsequent reach, the flap can be tunneled underneath the rectus femoris and sartorius muscles
+GENITAL RECONSTRUCTION
+1. Penile reconstruction
+• In cases of sharp amputation, replantation should be considered
+• Care should be made to repair the dorsal nerves, veins, and
+Fig. 12.9 Vaginal vault. A, anterior; P, posterior. (Reprinted from Neligan deep dorsal penile artery
+PC, ed. Plastic Surgery. 3rd ed. Elsevier; 2013:326–335.) • Free radial forearm flap
+<<p.131>>
+CHAPTER 12 Trunk Reconstruction and Pressure Sores 117
+TYPE I: PARTIAL DEFECT
+TABLE 12.3 Previously Described Flap
+Options for Vaginal Reconstruction
+Defect Type Flap Option
+IA Singapore flap (also known as pudendal fasciocutaneous flap)
+A P A P A P IB Pedicled rectus myocutaneous flap
+Pedicled rectus musculoperitoneal flap
+Muscle-sparing rectus myocutaneous flap
+IIA/B Vertical rectus abdominis myocutaneous
+Gracilis
+Singapore flap
+Pedicled jejunum
+Anterior wall Lateral wall Posterior wall Sigmoid colon
+A (Reprinted from Neligan PC, ed. Plastic Surgery. 3rd ed. St. Louis:
+Elsevier; 2013:326–335.)
+TYPE II: CIRCUMFERENTIAL DEFECT
+2. Gender reassignment surgery
+• Preoperative considerations
+• World Professional Association for Transgender Health
+A P A P (WPATH) Standards of Care criteria for surgery:
+• Persistent, well-documented gender dysphoria and the potential benefit from surgery by at least two healthcare providers
+• Capacity to make a fully informed decision and to con- sent for treatment (typically considered to be age 18,
+Upper two-thirds Total those younger than 18 require parental consent)
+B • Age of majority in a given country
+• Well-controlled medical or mental health conditions
+Fig. 12.10 Classification system of acquired vaginal defects. (A) Type I: partial defect. (B) Type II: circumferential defect. A, anterior; P, posterior. • Referral and hormone therapy use dependent upon pro- (Reprinted from Neligan PC, ed. Plastic Surgery. 3rd ed. Elsevier; 2013: cedure (see below)
+326–335.) • Surgery is generally the final phase of transition
+• Male-to-female surgical options
+• Penectomy and orchiectomy with vaginoplasty and labiocli-
+Vaginal defect toroplasty
+• Penile inversion vaginoplasty: most likely long-term compli-
+Type I Type II cation is neovaginal stenosis
+Partial Circumferential • Meet WPATH SOC criteria above
+• Two referrals
+• Completed 1 year of hormonal therapy
+Type IA Type IB Type IIA Type IIB • Have lived in gender role congruent with gender identity
+Anterior or Posterior wall Upper 2/3 Total for at least 1 year lateral wall • Breast augmentation
+• Meet WPATH SOC criteria above
+Singapore Rectus Rolled rectus Bilateral • Completed 1 year of hormonal therapy or colon gracilis • Facial feminization procedures
+Fig. 12.11 Algorithm for reconstruction of the vagina based on defect
+• Female-to-male surgical options type. (Reprinted from Neligan PC, ed. Plastic Surgery. 3rd ed. Elsevier; • Penile reconstruction and scrotal reconstruction:
+2013:326–335.) • Meet WPATH SOC criteria above
+• Two referrals
+• Completed 1 year of hormonal therapy
+• Incorporates an intraflap neourethra reconstruction using • Have lived in gender role congruent with gender identity the forearm skin paddle for at least 1 year
+• Requires implantation of a penile prosthesis • Metoidioplasty: clitoris is released, stretched, and urethra
+• Osteocutaneous free fibula flap lengthened via anterior musculomucosal vaginal flap; one-stage
+• Presence of vascularized bone obviates the need for a penile procedure prosthesis • Advantages: shorter procedure and lower risk of compli-
+• A neourethra is formed via full-thickness skin grafting cations
+<<p.132>>
+118 SECTION 3 Trunk and Lower Extremity
+• Disadvantages: shorter phallus with decreased possibility of standing micturition
+• Radial forearm free flap phalloplasty: most common tech- nique for phalloplasty; most common complication is Extend formation of urethral strictures and fistulas flaps
+• Require a “stiffener” (prosthetic)
+• Phalloplasty with free-fibula flap
+• Provides autologous “stiffener”
+• Results in permanent erection
+• Mastectomy
+• Commonly a subcutaneous mastectomy with free nipple grafting
+• Meet WPATH SOC criteria above
+Fig. 12.13 The muscles are approximated in the midline. The erector
+• Completed 1 year of hormonal therapy spinae muscles unfurl, changing shape from circular to elliptical. (Re-
+• One referral printed from Dumanian GA, Neligan PC, eds. Plastic Surgery. 3rd ed.
+Elsevier; 2013:256–278.)
+BACK RECONSTRUCTION
+1. Defects of the posterior trunk can occur in the setting of congenital defects, following tumor extirpation, and as consequence of spinal • Deep wounds with exposed hardware or critical structures surgery and instrumentation require flap closure
+2. A number of regional muscles can assist with reconstruction of • Erector spinae muscle flap superior back wounds (e.g., trapezius, latissimus, paraspinous/ • Latissimus flap (good for nonfused wounds of the upper erector spinae, external oblique) back)
+3. Wounds of the lumbosacral spine are more challenging and may re- • Trapezius flap quire use of gluteal-based flaps or large random pattern rotation flaps • Superior gluteal artery flap (good for deep wounds of the
+4. Midline defects associated with spinal surgery and spinal instru- lumbosacral region) mentation can often be closed using bilateral paraspinous muscle • External oblique flap flaps because these muscles are expendable after the fusion • Omentum
+5. General approach to back wounds • Tissue expansion
+• Debridement of nonviable tissue and local wound control • Free flaps (often require vein loops because of limited
+• Determination of depth of defect, presence of instrumentation, recipient vessels) integrity of deep fascia, and exposure of critical structures (e.g., 6. Myelomeningocele hardware, spine, dura) • Most common neural tube defect worldwide
+• Reconstructive plan based on above factors (Fig. 12.12 and 12.13) • Often associated with motor and sensory defects
+• Superficial wounds without instrumentation can generally • Characterized by herniation of meninges and cord elements be closed with local wound care and/or VAC therapy outside of the spinal column
+• Early closure is critical for survival, with primary goal of infec- tion prevention, and should be performed within the first 24 to
+Necrotic tissue 48 hours of life
+• Requires neurosurgical assistance for dural repair
+Fascia • Many soft-tissue reconstructive options have been described and
+Incise fascia Cutaneous generally involve fasciocutaneous or myocutaneous rotation or perforator advancement flaps
+• One of the most common techniques is bilateral V-Y ad- vancement flaps from the flanks (Figs. 12.14 and 12.15)
+7. Tethered cord
+• A spinal cord that is fixed or stuck within the spinal canal at birth. If not fixed at birth, with growth, the cord will be placed on traction and spinal nerves can become injured leading to potentially catastrophic neurologic deficits
+• Soft-tissue treatment: local fascial flap and skin advancement
+Longissimus (similar to myelomeningocele reconstruction)
+Iliocostalis
+Lateral perforator
+Spinalis
+Medial perforator
+PRESSURE SORES
+Exposed instrumentation 1. Pressure sores result from prolonged pressure over a bony promi-
+Fig. 12.12 Cross-section of lumbar spine area. Skin flaps are elevated nence leading to irreversible tissue ischemia to expose the thoracolumbar fascia and reach the region of the lateral • Muscle is most sensitive to pressure, followed by fat, and finally pedicle entering the erector spinae muscles. The thoracolumbar fascia skin is incised to allow a medial movement of the muscles. (Reprinted from • Other contributing factors to development of these wounds
+Neligan PC, ed. Plastic Surgery. 3rd ed. Elsevier; 2013:256–278.) include friction, shear, moisture, and malnutrition
+<<p.133>>
+CHAPTER 12 Trunk Reconstruction and Pressure Sores 119
+A C
+Fasciocutaneous crescentic V-Y advancement Modified fasciocutaneous V-Y
+B D
+Fasciocutaneous V-Y advancement Fasciocutaneous transposition, one superior, one inferior
+B’ Y
+A
+45˚
+X b 60˚
+B C’
+A
+C
+E F
+Fasciocutaneous unequal Z plasty Fasciocutaneous Z advancement flap
+G H Fasciocutaneous rhomboid
+Fasciocutaneous bilobed flap
+Fig. 12.14 Fasciocutaneous flaps in meningomyelocele repair. (A) Bilateral crescentic V-Y advancement. (B) Classic bilateral V-Y advancement. (C) Modified bipedicle V-Y advancement. (D) Superior and inferior rotational trans- position. (E) Unequal Z plasty. (F) Z advancement. (G) Bilobed transposition. (H) Rhomboid transposition. (Reprinted from Neligan PC, ed. Plastic Surgery. 3rd ed. Elsevier; 2013:856–876.)
+2. Pressure sores commonly occur in elderly, debilitated patients, pa- •Stage IV: destruction to underlying bone, joints, and/or muscle tients with spinal cord injury, and patients with prolonged hospi- fascia (Fig. 12.16) talizations 4. Preoperative considerations
+3. Pressure sore stages • Wound status
+• Stage I: intact, erythematous, nonblanchable skin • Debridement of all necrotic debris, including the wound
+• Stage II: epidermolysis, blistering, dermal injury bursa, is a critical first step in pressure sore reconstruction
+• Stage III: destruction into subcutaneous tissue and muscle • Establish a clean wound before flap reconstruction
+<<p.134>>
+120 SECTION 3 Trunk and Lower Extremity
+A B
+Distally based lat island musculocutaneous Bilateral lat V-Y advancement
+C D
+Paraspinal muscle flap Muscle-only reverse lat transposition
+E F
+SGAP Musculocutaneous lat without relaxing incisions
+G H
+Musculocutaneous lat with superior gluteal fascia in relaxing Musculocutaneous lat and gluteus advancement incisions, STSG to the sides
+Fig. 12.15 Muscle and musculocutaneous flaps in meningomyelocele repair. (A) Distally based latissimus mus- culocutaneous advancement. (B) Bilateral latissimus V-Y musculocutaneous advancement. (C) Paraspinous muscle advancement or turnover. (D) Distally based latissimus turnover muscle flap with split-thickness skin graft coverage over flap. (E) Superior gluteal artery perforator (SGAP) interposition. (F) Bilateral latissimus musculocu- taneous advancement. (G) Bilateral latissimus musculocutaneous advancement with lateral relaxing incisions covered with split-thickness skin grafts (STSG). (H) Bilateral latissimus and gluteus maximus interconnected musculocutaneous advancement. lat, latissimus. (Reprinted from Neligan PC, ed. Plastic Surgery. 3rd ed.
+Elsevier; 2013:856–876.)
+<<p.135>>
+CHAPTER 12 Trunk Reconstruction and Pressure Sores 121
+A B
+C D
+E
+F
+Fig. 12.16 The National Pressure Ulcer Advisory Panel staging system. (A,E) Stage I: intact skin with non- blanchable redness of a localized area, usually over a bony prominence. Darkly pigmented skin may not have visible blanching; its color may differ from the surrounding area. (B,F) Stage II: partial-thickness loss of dermis presenting as a shallow open ulcer with a red pink wound bed, without slough. May also present as an intact or open/ruptured serum-filled blister. This should not be used to describe skin tears, tape burns, perineal dermatitis, maceration, or excoriation. (C,G) Stage III: full-thickness tissue loss. Subcutaneous fat may be visible, but bone, tendon, or muscle is not exposed. Slough may be present but does not obscure the depth of tissue loss. May include undermining and tunneling. (D,H) Stage IV: full-thickness tissue loss with exposed bone, tendon, or muscle. Exposed bone is sufficient but not necessary to define a stage IV pressure sore.
+Continued
+<<p.136>>
+122 SECTION 3 Trunk and Lower Extremity
+G H
+I J
+Fig. 12.16 cont’d, Slough or eschar may be present on some parts of the wound bed. Often includes undermining or tunneling. May extend into muscle and/or supporting structures (e.g., fascia, tendon, or joint capsule), making osteomyelitis possible. Bone/tendon is visible or directly palpable. (I) Suspected deep-tissue injury: Purple or maroon localized area of discolored intact skin or blood-filled blister due to damage of underlying soft tissue from pressure and/or shear. The area may be preceded by tissue that is painful, firm, mushy, boggy, warmer, or cooler as compared to adjacent tissue. The wound may evolve and become covered by thin eschar. Evolution may be rapid, exposing additional layers of tissue even with optimal treatment. (J) Unstageable: full-thickness tissue loss in which the base of the ulcer is covered by slough (yellow, tan, gray, green, or brown) and/or eschar (tan, brown, or black) in the wound bed. Until the base of the wound is exposed, the true depth, and therefore stage, cannot be determined. (Reprinted from Kwon R, Janis JE. Pressure sores. In: Neligan PC, ed. Plastic Surgery. 3rd ed. Elsevier; 2013:352.)
+• Nutrition • Osteomyelitis
+• Inadequate nutrition is a marker of poor capacity to heal • Presence of active osteomyelitis is a relative contraindication wounds and incisions to flap reconstruction
+• Some advocate for albumin ! 3–3.5, prealbumin ! 15–30, • Bone biopsy is the gold standard for the diagnosis of and transferrin ! 200 mg/dL before reconstruction osteomyelitis
+• Recommended 1.5–3 g/kg/day of protein intake and 25–35 • Elevated erythrocyte sedimentation rate is suggestive of cal/kg/day of nonprotein calories osteomyelitis and warrants work-up with bone biopsy
+• Age, comorbidities, surgical history (e.g., diabetes, cardiovascular • Social support disease, prior surgeries) • Lack of social support at home may affect patient’s ability to
+• Smoking status care for wounds and/or incisions
+• Incontinence • If elder abuse is suspected, it should be reported to adult
+• Consider bowel diversion through colostomy before recon- protective services struction for challenging perineal wounds • Anesthesia
+<<p.137>>
+CHAPTER 12 Trunk Reconstruction and Pressure Sores 123
+• Anesthetic complications can occur in paraplegic patients SUGGESTED READINGS and require rapid recognition and management
+• Succinylcholine in paraplegic patients can result in acute Althubaiti, G., Butler, C.E., 2014. Abdominal wall and chest wall reconstruction. hyperkalemia and subsequent cardiac compromise Plast. Reconstr. Surg. 133 (5), 688e–701e.
+Bauer, J.D., Mancoll, J.S., Phillips, L.G., 2007. Chapter 74: Pressure sores. In:
+• Characterized by: acute onset of tachycardia and cardiac
+Thorne, C.H. (Ed.), Grabb & Smith, 6th ed. Lippincott Williams & Wilkins, arrhythmia with peaked T waves following induction
+Philadelphia, pp. 722–729. with succinylcholine. Will have a normal temperature CMS.gov. Gender Reassignment Surgery Model NCD. Page 6. Available at: and normal end-tidal CO2 "https://www.cms.gov/medicare/coverage/determinationProcess/downloads/
+• Etiology: upregulation of acetylcholine receptors in Kalra_comment_01022016.pdf.! Accessed on: May 25, 2018. denervated muscle Dumanian, G.A., 2013. Chapter 11: Reconstruction of the soft tissues of the
+• Initial treatment: calcium chloride back. In: Neligan, P.C. (Ed.), Plastic Surgery, 3rd ed. Elsevier, Philadelphia,
+• Compliance pp. 256–278.
+• Poor compliance is a contraindication to reconstruction Erdmann, D., Meade, R.A., Lins, R.E., et al., 2013. Chapter 12: Back reconstruction. because compliance with postoperative restrictions and In: Neligan, P.C., Buck, D.W. (Eds.), Core Procedures in Plastic Surgery.
+Elsevier, Philadelphia, pp. 196–210. pressure off-loading regimen is critical to the likelihood of
+Friedman, J.D., 2007. Chapter 72: Reconstruction of the perineum. In: Thorne, successful reconstruction
+C.H. (Ed.), Grabb & Smith, 6th ed. Lippincott Williams & Wilkins,
+• Spasms Philadelphia, pp. 708–716.
+• Treat spasms postoperatively to prevent undue tension and Gottlieb, L.J., Aycock, J.K., 2009. Chapter 20: Reconstruction of the shear on incisions and flaps (e.g., with benzodiazepines, genitalia. In: Guyuron, B., Eriksson, E., Persing, J.A., et al. (Eds.),
+Baclofen) Plastic Surgery: Indications and Practice, 1st ed. Elsevier, Philadelphia,
+• Ambulatory status pp. 213–227.
+• Nonambulatory patients may be reconstructed with sacrifice Gottlieb, L.J., Reid, R.R., Lee, J.C., 2013. Chapter 41: Pediatric chest and of muscle and advancement of myocutaneous flaps trunk defects. In: Neligan, P.C. (Ed.) Plastic Surgery, 3rd ed. Elsevier,
+• The best surgical options for ambulatory patients are fascio- Philadelphia, pp. 856–876.
+Kwon, R., Janis, J.E., 2013. Chapter 16: Pressure sores. In: Neligan, P.C. (Ed.), cutaneous flaps which avoid sacrifice of muscle
+Plastic Surgery, 3rd ed. Elsevier, Philadelphia, p. 352.
+5. Common flaps by location
+Manahan, M., Silverman, R.P., 2009. Chapter 21: Chest and abdominal wall
+• Sacral pressure sores reconstruction. In: Guyuron, B., Eriksson, E., Persing, J.A., et al. (Eds.),
+• Gluteal rotation flaps Plastic Surgery: Indications and Practice, 1st ed. Elsevier, Philadelphia,
+• Gluteal V-Y advancement flaps pp. 229–238.
+• Ischial pressure sores Medalie, D.A., 2012. Chapter 13: Tissue and fascial expansion of the abdominal
+• Posterior thigh fasciocutaneous flap wall. In: Rosen, M.J. (Ed.), Atlas of Abdominal Wall Reconstruction.
+• Posterior thigh V-Y myocutaneous advancement flap Saunders, Philadelphia, pp. 224–243.
+• Includes the hamstring muscles Naidu, B.V., Rajesh, P.B., 2010. Relevant surgical anatomy of the chest wall.
+• Hamstring muscle sacrifice is reserved for nonambulatory Thorac. Surg. Clin. 20, 453–463.
+Netscher, D.T., Baumholtz, M.A., 2009. Chest reconstruction: I. Anterior and patients anterolateral chest wall and wounds affecting respiratory function. Plast.
+• TFL flap
+Reconstr. Surg. 124 (5), 240e–252e.
+• Trochanteric pressure sores Netscher, D.T., Baumholtz, M.A., Bullocks, J., 2009. Chest reconstruction II:
+• TFL flap regional reconstruction of chest wall wounds that do not affect respiratory
+• Girdlestone procedure function (axilla, posterolateral chest, and posterior trunk). Plast. Reconstr.
+• Removal of the femoral head with interposition of vastus Surg. 124 (6), 427e–435e. lateralis muscle Netscher, D.T., Baumholtz, M.A., 2009. Chest reconstruction: I. Anterior and
+6. Postoperative considerations anterolateral chest wall and wounds affecting respiratory function. Plast.
+• Pressure relief: pressure off-loading mattresses, frequent turning Reconstr. Surg. 124 (5), 240e–252e.
+• Bed rest, with a limited progressive sitting protocol (typically Rosen, M., 2012. Chapter 1: Clinical anatomy. In: Rosen, M. (Ed.), Atlas of
+Abdominal Wall Reconstruction. Saunders, Philadelphia, pp. 2–20. starting after a period of 2 to 4 weeks)
+Selvaggi, G., Bellringer, J., 2011. Gender reassignment surgery: an overview.
+• Autonomic dysreflexia
+Nat. Rev. Urol. 8 (5), 274–282.
+• Presents postoperatively with severe hypertension and bra- Shell, D.H., Vasconez, L.O., de la Torre, J., et al., 2010. Chapter 91: Abdominal dycardia wall reconstruction. In: Weinzweig, J. (Ed.), Plastic Surgery Secrets Plus,
+• Common symptoms: headache, hypertension, bradycardia, 2nd ed. Mosby, Philadelphia, pp. 587–593. flushing, blotching, or sweating above the paralysis level Singh, N.K., Khalifeh, M.R., 2013. Chapter 13: Abdominal wall reconstruction.
+• Often secondary to bladder distension In: Neligan, P.C. (Ed.), Plastic Surgery, 3rd ed. Elsevier, Philadelphia,
+• Can be treated with bladder catheterization pp. 211–221.
+• Recurrence Snell, L., Cordeiro, P.G., Pusic, A.L., 2013. Chapter 14: Reconstruction of
+• High reported recurrence even in ideal settings. Patient edu- acquired vaginal defects. In: Neligan, P.C. (Ed.), Plastic Surgery, 3rd ed.
+Elsevier, Philadelphia, pp. 326–335. cation and careful operative planning is important to allow
+Song, D.H., Roughton, M.C., 2013. Chapter 10: Reconstruction of the chest. In: for the possibility of reelevation and readvancement of prior
+Neligan, P.C., Song, D.H. (Eds.), Plastic Surgery, 3rd ed. Elsevier, Philadelphia, flaps in the setting of recurrent wounds pp. 239–255.
+• Risk factors for recurrence: paraplegia (#1), age ! 70, im- Souza, J.M., Dumanian, G.A., 2012. An evidence-based approach to abdominal mobility, poor nutrition (albumin " 3.5), low BMI, anemia, wall reconstruction. Plast. Reconstr. Surg. 130 (1), 116–124. diabetes (HgbA1c ! 6%), ischial location, and prior pressure ulcer surgery
+<<p.138>>
+124 SECTION 3 Trunk and Lower Extremity
+Standards of Care for the Health of Transsexual, Transgender, and Gender Weinzweig, J., 2010. Chapter 90: Chest wall reconstruction. In: Weinzweig,
+Nonconforming People, 7th ed. The World Professional Association for J. (Ed.), Plastic Surgery Secrets Plus, 2nd ed. Mosby, Philadelphia,
+Transgender Health, 2011. pp. 587–593.
+Vargo, D., 2012. Chapter 16: Managing the open abdomen. In: Rosen, M.J. Zochowski, C.G., Soltanian, H., 2012. Chapter 15: Rotational and free flap (Ed.), Atlas of Abdominal Wall Reconstruction. Saunders, Philadelphia, closure of the abdominal wall. In: Rosen, M.J. (Ed.), Atlas of Abdominal pp. 290–301. Wall Reconstruction. Elsevier, Philadelphia, pp. 259–289.

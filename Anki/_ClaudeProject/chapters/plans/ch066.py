@@ -1,0 +1,111 @@
+import sys, os; sys.path.insert(0, os.path.expanduser("~/mnt/Anki/_ClaudeProject/scripts")); import upd
+SOURCES = ["Grabb ch66", "ISE Breast reconstruction deck (2010-2024), prosthetic and oncologic items", "Hoppe in-service review: Breast Reconstruction"]
+G = " [Grabb Ch. 66]"; I = " [ASPS in-service rationale]"; H = " [Hoppe in-service review]"
+XT = {}
+BR = "!!PSU::Board.Recall::Breast.Reconstruction"
+F5 = 'Figure 66.5. In dual-plane reconstruction, biologic or synthetic mesh is sutured to the inframammary fold and the caudal border of the pectoralis major as an inferolateral sling to support the prosthesis and allow for lower pole projection.<br><img src="GrabbSmith9_ch66_fig66.5.png" style="width: 420px;">'
+
+NEW = [
+# ---------------- mastectomy and nipple sparing
+dict(t="The limits of a mastectomy are the clavicle, sternum, inframammary fold, and the anterior border of the {{c1::latissimus dorsi}}.",
+     a="The borders of the breast and, therefore, the limits of the mastectomy are the sternum, clavicle, inframammary fold, and anterior border of the latissimus dorsi muscle."+I, tags=[BR]),
+dict(t="Mastectomy flap thickness under {{c1::70%}} of the preoperative subcutaneous thickness is associated with ischemic complications.",
+     g="Instead, the ratio of postmastectomy flap thickness in comparison to preoperative subcutaneous tissue thickness is more relevant, as postoperative thickness less than 70% of preoperative values has been associated with ischemic complications."+G),
+dict(t="The traditional oncologic cutoff for nipple-sparing mastectomy is a tumor-to-nipple distance of {{c1::2 cm}}.", x="recent studies accept 1 cm",
+     g="Oncologic indications for NSM have typically cited a 2-cm tumor-to-nipple distance cutoff, though recent studies have shown similar recurrence rates up to 1-cm distances."+G,
+     a="Those criteria are: tumor size of 3 cm or less, at least 2 cm from the nipple, not multicentric, and with clinically negative nodes."+I, tags=[BR]),
+dict(t="During nipple-sparing mastectomy, a positive {{c1::retroareolar frozen section}} requires removal of the nipple-areolar complex.",
+     a="Exclusion criteria for nipple-sparing mastectomy include tumors greater than 3 cm, clinical invasion of the nipple-areola complex, tumors within 2 cm of the nipple, evidence of multicentric disease, positive intraoperative retroareolar frozen section, or nodal disease. If carcinoma is found in the retroareolar tissue, the nipple-areola complex must be removed."+I, tags=[BR]),
+dict(t="The nipple-sparing mastectomy incision with the highest rate of nipple necrosis is the {{c1::periareolar}} incision.", x="the inframammary fold incision is standard",
+     g="The IMF incision has become a standard in NSM and implant-based reconstruction with low complication rates and cosmetically favorable access. Periareolar incisions are typically avoided given their association with a higher rate of nipple necrosis."+G,
+     a="Periareolar incisions are associated with an increased risk of NAC necrosis in NSMs. Type of reconstruction, small breast size, and patient age have not been shown to be linked to increased rates of NAC necrosis."+I, tags=[BR]),
+dict(t="A lateral radial incision for nipple-sparing mastectomy can cause {{c1::lateralization}} of the nipple-areolar complex.",
+     g="Lateral radial incision also provides excellent access with low rates of ischemic complications but can result in lateralization of the NAC."+G),
+dict(t="Long-term recurrence after nipple-sparing mastectomy is about {{c1::3.3%}} at a median of 10 years.",
+     g="Long-term outcome studies have demonstrated the safety of NSM with recurrence rates of 3.3% at median 10-year follow-up."+G),
+dict(t="A patient with macromastia and ptosis who wants nipple-sparing mastectomy can first undergo a {{c1::staged breast reduction}}.",
+     g="Staged breast reduction, as originally described by Spear et al in 2012, is also an excellent option to patients with macromastia and ptosis who may otherwise not be morphologic candidates for nipple-sparing procedures."+G),
+dict(t="Topical {{c1::nitroglycerin}} ointment reduces mastectomy flap necrosis after immediate expander reconstruction.",
+     a="Topical nitroglycerin ointment application has been shown in a prospective randomized clinical trial to decrease the incidence of mastectomy flap necrosis in immediate tissue expander breast reconstruction."+I, tags=[BR]),
+# ---------------- implant plane and support
+dict(t="The three planes for implant-based reconstruction are total submuscular, {{c1::dual plane}}, and {{c2::prepectoral}}.",
+     g="Three primary planes of implant placement exist in immediate prosthetic breast reconstruction: total submuscular (pectoralis major + serratus muscle/fascia), dual plane (pectoralis major ± support materials), prepectoral (with or without support materials)."+G+"<br>"+F5),
+dict(t="Total submuscular coverage of a breast prosthesis uses the pectoralis major and the {{c1::serratus}} muscle or fascia.",
+     g="Total submuscular (pectoralis major + serratus muscle/fascia). The serratus fascia is then elevated from the serratus muscle to provide lateral coverage."+G),
+dict(t="In dual-plane reconstruction, acellular dermal matrix is sutured from the inframammary fold to the {{c1::caudal border of the pectoralis major}}.",
+     g="The desired ADM or synthetic mesh is subsequently sutured to the chest wall at the IMF and laterally along the anterior axillary line. After placement of the prosthesis, the support material is trimmed to the appropriate size and sutured to the caudal and lateral border of the pectoralis major muscle."+G+"<br>"+F5),
+dict(t="The dual-plane technique of implant reconstruction with acellular dermal matrix was described by {{c1::Breuing}} in 2005.",
+     g="In 2005, Breuing et al described the dual-plane ADM-assisted technique of immediate prosthetic breast reconstruction, which ushered in the “era of ADM” over the next 15 years."+G),
+dict(t="Acellular dermal matrix in breast reconstruction is associated with higher rates of {{c1::seroma}} and {{c1::infection}}.", x="may decrease capsular contracture",
+     g="ADM has been associated with higher rates of infection and seroma in large meta-analyses and also comes with significant cost."+G,
+     a="ADM has enhanced prosthesis-based reconstruction and remains useful in immediate prosthetic breast reconstruction. However, it has been found to have higher rates of postoperative seroma and infection. It has also been reported to decrease capsule contracture."+I, tags=[BR]),
+dict(t="Use of acellular dermal matrix in breast reconstruction is {{c1::off-label}}, as it is not FDA cleared for that indication.",
+     g="Furthermore, the U.S. Food and Drug Administration Medical Devices Advisory Committee stated that ADM is considered nonhomologous use and not cleared or approved for use in breast reconstruction in 2019."+G),
+dict(t="Animation deformity after subpectoral implant reconstruction is treated by changing the pocket to the {{c1::prepectoral}} plane.",
+     g="The first-line treatment for animation deformity is a pocket change to the prepectoral position."+G,
+     a="This patient is experiencing significant movement because her implants were placed beneath the pectoralis major muscles."+I, tags=[BR]),
+dict(t="A thin patient with a prepectoral implant is at higher risk of a superior pole {{c1::step-off}} deformity, treated with fat grafting.",
+     g="A very thin patient with implant placement in the prepectoral plane is more likely to have a superior pole “step-off” contour deformity at the junction of the superior edge of the implant and the native tissue. This contour deformity can be addressed with autologous fat grafting at the time of implant exchange or a later revisionary stage."+G, tags=[BR]),
+dict(t="Prepectoral implant reconstruction should be avoided in patients with {{c1::prior radiation}}.",
+     g="Prepectoral reconstruction, however, should be avoided in patients with prior radiation therapy. Patients with a history of prior radiation are ideally suited for autologous reconstruction techniques."+G),
+dict(t="Inflating prepectoral tissue expanders initially with {{c1::air}} rather than saline may lower complications by reducing weight on the flaps.",
+     g="Recent studies have demonstrated that inflation of prepectoral expanders with air, rather than saline, may have lower rates of complication, potentially because of the decreased weight on mastectomy flaps in the immediate postoperative period."+G),
+# ---------------- staging and timing
+dict(t="A patient who wants to be larger than her current breast size is best reconstructed with {{c1::two-stage tissue expander}} reconstruction.",
+     g="Patients who desire a final breast size that is larger than their current breast size are best treated with two-stage tissue expander reconstruction to allow for gradual skin expansion to the appropriate size."+G, tags=[BR]),
+dict(t="The ideal candidate for immediate implant reconstruction wants a breast size {{c1::equal to or slightly smaller}} than her current size.",
+     g="Ideal patients for immediate implant placement desire a breast size equal or slightly smaller than their preoperative breast size. Patients with significant ptosis, poor skin quality, or large breast size are often best suited for two-stage reconstruction."+G),
+dict(t="Tissue expander size is chosen primarily by matching expander {{c1::width}} to the chest wall width.",
+     g="The appropriately sized expander is chosen primarily based on its width in relation to the patient’s chest wall width, as well as the general capacity in relation to mastectomy weight."+G),
+dict(t="Expander to implant exchange is performed a minimum of {{c1::3 months}} after mastectomy, or about {{c2::6 months}} after radiation.",
+     g="Tissue expander to implant exchange is performed at a minimum of 3 months after mastectomy once the desired size has been attained. Regardless, when performing implant exchange after completion of radiation therapy, providing adequate time, usually 6 months, for tissues to heal before exchange is a critical factor."+G, tags=[BR]),
+dict(t="A Goldilocks mastectomy without an implant best suits {{c1::high-BMI}} patients with thick subcutaneous tissue.",
+     g="Goldilocks procedures without implant placement are best suited for high-BMI patients with a thick layer of subcutaneous tissue who are otherwise very high-risk candidates for implant reconstruction or do not desire implants."+G),
+dict(t="The carbon dioxide tissue expander cannot be {{c1::deflated}}, which is its main limitation.", x="AeroForm, needle-free and patient controlled",
+     a="The carbon dioxide-based tissue expander (AeroForm) is a fixed-volume device and has an inability to deflate the expander. Advantages of the carbon dioxide–based expander include a more rapid expansion process and a shorter time to implant exchange."+I),
+dict(t="Most breast tissue expanders are labeled MRI unsafe because the port is {{c1::ferromagnetic}}.",
+     a="The majority of breast tissue expanders include a ferromagnetic port and are currently labeled as MRI-unsafe due to the potential interaction with the magnetic field of the machine."+I),
+# ---------------- radiation
+dict(t="Postmastectomy radiation is indicated for tumors larger than {{c1::5 cm}} or {{c2::four}} or more positive axillary nodes.", x="also T4 or inflammatory cancer and positive margins",
+     g="Radiation can also be indicated after mastectomy for reasons including: inflammatory breast cancer, T4 tumors, four or more positive axillary lymph nodes, tumors greater than 5 cm in size, positive (or close) margins, high-risk tumor features."+G, tags=[BR]),
+dict(t="Radiation raises overall complication rates of implant-based reconstruction about {{c1::fourfold}}, with failure rates near 20%.",
+     g="Overall rates of complications in implant-based reconstructions have been found to be fourfold higher in cases requiring radiation with reconstructive failure rates around 20%."+G),
+dict(t="Irradiating the tissue expander causes more {{c1::reconstructive failure}}, whereas irradiating the permanent implant causes more {{c2::capsular contracture}}.",
+     g="Irradiation of tissue expanders prior to implant exchange has been associated with higher rates of reconstructive failure, whereas irradiation of implants after exchange has demonstrated higher rates of capsular contracture."+G,
+     a="The authors found that radiating the tissue expander, as opposed to the permanent implant, increased the rate of reconstructive failure by 46%. However, aesthetic results were better and capsular contracture was less frequent."+I, tags=[BR]),
+dict(t="A patient who wants autologous reconstruction but may need radiation is managed with {{c1::delayed-immediate}} reconstruction using an expander.",
+     g="In patients who desire autologous reconstruction but will likely need adjuvant radiation, delayed-immediate reconstruction techniques can be considered to avoid radiation injury to the flap."+G,
+     a="For this patient in whom postoperative radiation therapy is possible, the best first-stage, immediate reconstructive approach is placement of tissue expanders with acellular dermal matrix. The outcome of immediate autologous flap reconstruction may be compromised if subjected to adjuvant radiation therapy and is best delayed until after such treatment has been rendered."+I, tags=[BR]),
+dict(t="An implant that becomes exposed during adjuvant radiation or chemotherapy should be {{c1::removed}}, with the pocket closed over a drain.",
+     a="Therefore, in the event of implant exposure during adjuvant therapy, the device should be removed and the mastectomy pocket closed over a surgical drain. This strategy will allow for the shortest delay in further oncologic treatments and does not preclude reconstruction at a later date."+I, tags=[BR]),
+# ---------------- infection
+dict(t="The most common organisms in breast implant reconstruction infection are {{c1::Staphylococcus}} species, and the most common gram-negative is {{c2::Pseudomonas}}.",
+     a="The mean reported incidence of implant infection after breast reconstruction is 8%, with a range of 1 to 35%. When cultures are obtained, the most common causative bacteria on microbiology examination are gram-positive organisms (41 to 83%), specifically, Staphylococcus species (56 to 76.5%). Gram-negative bacteria accounted for 15.3 to 28.6%, with Pseudomonas (10.7 to 14%) being the most common gram-negative bacteria."+I, tags=[BR]),
+dict(t="Extended postoperative antibiotics after expander reconstruction have {{c1::not}} been shown to reduce surgical site infection.",
+     g="Antibiotics are usually continued until drains are removed; however, studies have not demonstrated a correlation with extended antibiotics and decreased surgical site infections compared to short-course perioperative antibiotics alone."+G),
+# ---------------- oncology and policy
+dict(t="The Women's Health and Cancer Rights Act of {{c1::1998}} mandates coverage of reconstruction after mastectomy and contralateral symmetry procedures.", x="does not apply to breast conservation therapy",
+     a="The Women’s Health and Cancer Rights Act, signed into law in 1998, requires insurance plans to cover the cost of breast reconstruction after mastectomy. The law includes all stages of reconstruction as well as contralateral procedures to provide symmetry. It does not apply to individuals undergoing breast conservation therapy (lumpectomy with radiation)."+I, tags=[BR]),
+dict(t="BRCA1 and BRCA2 are {{c1::tumor suppressor}} genes inherited in an autosomal dominant pattern.", x="BRCA1 carries a 50% to 80% breast cancer risk",
+     a="The breast cancer-susceptibility gene types 1 and 2 (BRCA1 and BRCA2) are tumor suppressor genes. Mutations in BRCA1 and BRCA2 are associated with hereditary breast and ovarian cancers."+I+"<br>BRCA hereditary cancer is characterized by autosomal dominant genetics. For patients with BRCA1 mutation, the risk of breast cancer has been estimated to be between 50 and 80% by age 65 years."+I, tags=[BR]),
+dict(t="Male breast cancer is more strongly associated with mutation of {{c1::BRCA2}}.",
+     a="Male breast cancer, pancreatic cancer, and prostate cancer appear to be more strongly associated with BRCA2 gene mutations."+I),
+dict(t="Lobular carcinoma in situ is treated as a {{c1::benign risk marker}} and is no longer staged as carcinoma in situ.",
+     a="Lobular carcinoma in situ (LCIS) has been removed from the staging classification system in the 8th edition and is no longer included in the pathologic tumor in situ (pTis) category. LCIS is treated as a benign entity with an associated risk for developing carcinoma in the future but not as a malignancy capable of metastases."+I),
+dict(t="Aromatase inhibitors such as anastrozole block conversion of {{c1::androgens to estrogens}}.",
+     a="Aromatase inhibitors such as anastrozole impair conversion of androgens to estrogens. Estrogens promote normal breast tissue growth as well as growth of many breast cancers."+I),
+dict(t="A tender cord on the breast or chest wall after surgery or biopsy is {{c1::Mondor disease}}, superficial thrombophlebitis that resolves in 4 to 6 weeks.",
+     a="Mondor disease, or superficial thrombophlebitis of the breast, involves the superficial veins of the breast and anterior chest wall. It may occur following surgery, core biopsy, irradiation, or trauma. Clinical manifestations include pain, redness and swelling, and the presence of a thickened tender cord. This condition usually resolves in 4 to 6 weeks with symptomatic treatment using pain relief."+I, tags=[BR]),
+dict(t="The most common nonepithelial breast neoplasm is the {{c1::phyllodes tumor}}, which is excised with 1 cm margins.",
+     a="Phyllodes tumors represent about 1% of tumors in the breast; they are the most commonly occurring nonepithelial neoplasm of the breast."+I+"<br>Phyllodes tumor: perimenopausal, bluish hue with dilated veins and sharply demarcated and freely movable, excise with 1 cm margins."+H),
+]
+
+UPD = {
+ "r#{]o2k@iT": dict(add=dict(a="Tissue expansion typically begins around 2 to 3 weeks after expander placement if there are no concerns with incisional healing or mastectomy skin viability. [Grabb Ch. 66]")),
+}
+DUP_OK = []
+NOTES = [
+ "Chapter 66 had only 3 hand-written breast implant illness notes; this run is new cards. Implant, BIA-ALCL, capsular contracture and rupture surveillance facts already exist under chapter 62 and were not repeated.",
+ "Nipple-sparing mastectomy tumor-to-nipple cutoff: 2 cm traditional (Grabb, most in-service rationales) versus 1 cm in recent studies and a 2021 in-service update.",
+ "Janis ch58 and Michigan ch37 were not mined in this run.",
+]

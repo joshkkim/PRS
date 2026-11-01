@@ -1,0 +1,380 @@
+### Op Tech ch. P7-46: Lymphedema: Lymph Node Transfer (PDF pp.6071-6095, optech3)
+<<p.6071>>
+46 Lymphedema: Lymph Node
+CHAPTER
+Transfer
+Adrian S. H. Ooi and David W. Chang
+DEFINITION
+■ The lymphatic system is responsible for reabsorption of excess interstitial fluid, protein, and waste products, as well as filtration and removal of foreign material from interstitial fluid and absorption of lipids from intestines. Up to
+50% of the body’s circulating albumin is processed through the lymphatic system every day.
+■ Lymphedema is an abnormal accumulation of protein-rich fluid in the interstitial compartment resulting in edema formation.
+■ It occurs when the generalized or regional lymphatic load exceeds its transport capacity.
+■ Long-standing lymphedema leads to chronic inflammation, adipose tissue hypertrophy and fibrosis, and eventually lymphatic channel fibrosis.
+■ Lymphedema is a problem that affects about 200 million people worldwide.
+■ Distribution: Lower limb 90% greater than upper limb 10% greater than genitalia 1%.
+ANATOMY
+■ Endothelial cells bud off from veins during early embryonic development and transdifferentiate to form the lymphatic vasculature.
+■ The lymphatic primary plexus is composed of capillary-like vessels and is further remodeled to form pre-collecting, collecting, and ductal components.
+The major lymphatic ducts are formed by two paired lymph sacs (jugular and iliac) and two unpaired sacs (retroperitoneal and cisterna chyli).
+■ Lymphatic channels are thin-walled vessels composed of endothelial cells connected by discontinuous junctions and surrounded by smooth muscle. The
+<<p.6072>> basement membranes of the larger, deeper lymphatic vessels have multiple intercellular gaps, which form valves through which fluid flows unidirectionally.
+■ The superficial dermal lymphatics are unvalved and drain into the valved subfascial deep dermal system, which run with the superficial veins.
+■ Lymphatic fluid is then transported through afferent lymphatic channels to lymph nodes, which are gathered in basins throughout the body. After undergoing immunological processes within the lymph nodes, the fluid flows out through efferent lymphatic channels and ultimately into the thoracic ducts and subclavian veins where they rejoin the venous circulation.
+■ Lymph nodes are bean-shaped structures distributed along the lymphatic channels. They consist of a capsule, an outer cortex and an inner medulla.
+Multiple afferent lymphatics can enter via the outer cortex, and a lymph node is supplied by an artery and a vein at the hilar region, which accompany a single efferent lymphatic vessel. The lymph nodes contain lymphocytes and macrophages, which are responsible for removal of organisms, foreign substances, and tumor cells.
+■ Lymph nodes are distributed deep in the body along the respiratory and gastrointestinal tract and superficial in the cervical, thoracic, and inguinal regions.
+■ Lymphatic fluid transportation is under humoral influences and is propelled by a combination of:
+■ Smooth muscle surrounding the collecting vessels that have an intrinsic autocontractile mechanism
+■ Extrinsic compression by neighboring skeletal muscles
+■ Negative intrathoracic pressure
+PATHOGENESIS
+■ Lymphatic homeostasis is a function of filtration of plasma across the capillary walls into the interstitial compartment and absorption by the lymphatic system.
+This rate of filtration is governed by the Starling equation whereby net filtration is determined by intra- and extracapillary hydrostatic and oncotic forces.
+■ Lymphedema arises when the rate of filtration exceeds absorption by 2 to 4
+L/d.
+■ This disruption can occur at the level of the lymphatic vasculature or the lymph nodes and can arise due to a primary or secondary disease process.
+<<p.6073>>
+■ True primary lymphedema can be classified as congenital (Milroy disease), pubertal/praecox (Meige disease), and tarda, which occurs in the adult age group. Lymphedema praecox is the most common form of primary lymphedema.
+■ Lymphedema can also arise secondary to acquired damage to the lymphatic system. These include infection, trauma, malignancy, surgery, and radiation.
+■ The most common cause worldwide is filariasis, caused by the parasite
+Wuchereria bancrofti. In the developed world, it is most commonly due to treatment for cancer.
+■ For breast cancer treatment, it occurs in up to 40% of cases with lymph node dissection and radiation and 5% of cases with sentinel lymph node biopsy.
+■ 41% after gynecological cancer treatment.
+■ 12% to 55% after groin lymph node dissection.
+NATURAL HISTORY
+■ When there is disruption in the lymphatic system and as lymphatic pressure builds, flow within the lymph vessels stagnates, leading to valvular incompetence and dermal backflow.
+■ Lymphedema is confined to the subcutaneous compartment as the deeper lymphatics are driven by the skeletal muscle pump.
+■ Over time, macromolecular protein and hyaluronan are deposited in the interstitium leading to increased tissue colloid osmotic pressure.
+■ Fibroblast, monocytes, adipocytes, and keratinocytes also increase within the tissue, leading to increased collagen deposition, degeneration of elastic fibers, and fibrovascular proliferation.
+■ The basement membranes of lymphatic vessels are obliterated and the vessels become fibrotic.
+■ This combination results in nonpitting edema, and eventually a chronic inflammatory state ensues.
+■ The cytokines arising from the inflammation and the disruption in lymphatic flow of lipids leads to adipose deposition and hypertrophy in the interstitium.
+■ The verrucous appearance of long-standing lymphatic extremities is caused by hyperplasia of skin at the dermal-epidermal junction.
+■ Lymphatic stasis and decreased immunological function predispose the patient to an increased risk of local skin infections, erysipelas, and later, lymphangitis.
+The excess tissue can lead to symptoms of pain, heaviness, and decreased mobility. Long-standing chronic lymphedema can lead to development of
+<<p.6074>> lymphangiosarcoma (Stewart-Treves syndrome). Lymphedema has significant adverse impact on patients’ quality of life and psychosocial health.
+■ The International Society of Lymphangology (ISL) has classified lymphedema into three stages:
+■ 0: Latent/subclinical period
+■ I: Pitting edema which is reversible on elevation
+■ II: Tissue fibrosis and edema, which is nonreversible on elevation
+■ III: Elephantiasis and trophic skin changes
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ The history is targeted at determining the diagnosis and etiology of lymphedema, duration, symptoms, and complications, and how the patient has been managing it.
+■ Elucidating diagnosis and etiology include asking about risk factors for malignancy, travel history, prior surgical procedures, history of radiation therapy, trauma and infection, and family history. Obesity can contribute to lymphedema through the overload of lipids in the body. Other causes of extremity swelling such as congestive cardiac failure, venous insufficiency, and deep vein thrombosis have to be excluded (see differential diagnosis).
+■ Important symptoms and complications to ask about include pain and infections in the affected extremity, a feeling of heaviness and difficulty in movement.
+■ The examination of the patient with lymphedema should include a general physical and a targeted examination of the affected part. The general examination is aimed at excluding any active infection or malignancy and general causes of extremity edema.
+■ Lymphedema is typically unilateral, with the swelling beginning distally and progressing over months to years.
+■ The edema starts off soft and pitting and eventually becomes nonpitting as interstitial fibrosis sets in.
+■ There is minimal pigment change or ulceration and peau d’orange indicating dermal fibrosis can be present.
+■ Late changes in the extremity include hyperkeratosis, papillomatosis, and the development of a positive Stemmer sign in which the skin on the dorsum of the second web space of the foot cannot be pinched as a fold.
+■ Reproducible measurements of the limb should be taken to help with accurate follow-up. These can include circumference measurements and volumetric
+<<p.6075>> measurements such as water displacement tests, perometry, and bioimpedance testing. Digital photographs are also useful for comparative analysis.
+■ Circumference measurements are typically taken at 4- to 10-cm intervals from consistent landmarks such as the patella in the lower extremity and the olecranon in the upper extremity. Figures that are used in the diagnosis of lymphedema include the following:
+• Greater than 2 cm difference from the nonaffected limb.
+• Severity can be graded as mild (greater than 10% difference), moderate (greater than 20%), and severe (greater than 30%).
+■ Water displacement has been the standard for volume measurement and is highly accurate but cumbersome. Lymphedema is diagnosed if the volume differential of the affected limb is greater than 10% of the normal limb.
+■ Perometry utilizes an infrared optical electronic scanner to calculate volume.
+■ Bioimpedance testing calculates the fluid composition of an affected limb using resistance to an electrical current.
+IMAGING
+■ Lymphangiography is the visualization of lymphatic vessels using contrast medium. Vessels can be classified as anaplastic, hypoplastic, or hyperplastic.
+There are the direct and indirect forms of lymphangiography.
+■ Direct lymphangiography involves transecting distal lymphatic vessels and directly injecting water-soluble iodide contrast medium into them. This has largely been abandoned because of patient discomfort and damage to the lymphatic channels.
+■ Indirect lymphangiography injects contrast medium distally into the subepidermis and uses radiographic imaging to delineate the lymphatic system.
+■ Isotopic lymphoscintigraphy is the current standard for lymphatic imaging. It injects Technetium-99–labeled albumin into the subepidermis of the distal affected extremity and timed post injection imaging to determine lymphatic anatomy and function. It has a sensitivity of 97% and specificity of 100%.
+However, when done awake, the injection can be painful, and the length of time required can be distressing to the patient.
+■ The injection of indocyanine green (ICG) and imaging using an infrared camera have become widely used in the imaging of lymphatic vessels and are particularly useful intra-op when needing to delineate the superficial lymphatic system. A classification based on the appearance of the ICG has been
+<<p.6076>> developed and correlated with the Campisi classification (Table 1).1
+■ Computed tomography (CT) and magnetic resonance imaging (MRI) scanning are useful in determining the architecture of the affected limb and elucidating any underlying cause such as neoplasm. There is commonly a “honeycomb” appearance above the deep subcutaneous fascia. MRI with contrast has proven promising in outlining lymphatic vasculature.2
+Table 1 Indocyanine Green Appearance to Classify Severity of
+Lymphedema
+Stage Description
+0 No dermal backflow
+I Splash pattern around the axilla/groin region
+II Stardust pattern proximal to the patella/elbow
+III Stardust pattern distal to the patella/elbow
+IV Stardust pattern in the entire limb
+V Diffuse pattern
+DIFFERENTIAL DIAGNOSIS
+■ Venous insufficiency
+■ Deep venous thrombosis
+■ Vascular malformations
+■ Lipedema
+■ Myxedema
+■ Fluid overload
+■ Congestive cardiac failure
+■ Renal failure
+■ Liver failure
+■ Hypoalbuminemia
+■ Soft tissue tumors
+■ Morbid Obesity
+NONOPERATIVE MANAGEMENT
+■ Nonoperative management is aimed at reducing the amount of swelling and treating any resulting complications. The former is accomplished by
+<<p.6077>> compression and massage therapy, whereas the latter involves adequate skin care and early detection of infection and treatment with the appropriate antibiotics. In a compliant patient, this helps to slow down the progress of lymphedema.
+■ Patients should be educated about lymphedema and its complications, and given responsibility for their own care.
+■ Conservative treatment of lymphedema has been well researched and the regimen described is complete decongestive therapy (CDT). This should be started early to have the most benefit and is useful in cases of lesser than stage
+III lymphedema. Analyses have shown up to 40% to 60% reduction in lymphedema volume. It consists of two phases:
+■ Initial reductive phase (up to 8 weeks) consisting of:
+• Manual lymphatic drainage—Circular tissue stretching massage with varying degrees of pressure
+• Compression therapy during waking hours
+• Regular skin care
+• Targeted exercise
+■ Maintenance phase consisting of
+• Self-conducted lymphatic drainage
+• Continuation of compression garments
+■ Weight loss may help with lymphedema by reducing the flow of fatty acids through lymphatic channels and decreasing fatty deposition in the subcutaneous tissue.
+■ Exercises such as swimming can be useful in reducing the severity of lymphedema.
+■ Unsubstantiated nonoperative measures include coumarin (5,6 benzo-a- pyrone), diuretic use, microwave heating, and intra-arterial injection of lymphocytes.
+SURGICAL MANAGEMENT
+■ Although significant advances have been made in the surgical treatment of lymphedema, no surgical technique offers a cure, and an aggressive trial of nonsurgical therapy should first be done.
+■ Indications for surgical treatment include failed conservative therapy, grossly impaired limb function, debilitating extremity size and weight, recurrent lymphangitis (greater than 3 episodes of infection per year), and uncontrolled
+<<p.6078>> pain.
+■ Surgical techniques for the treatment of lymphedema are classified as excisional and physiological.
+■ Excisional techniques aim to reduce the amount of lymphatic tissue and tighten the skin envelope. They are described elsewhere in this book and include but are not limited to excision and skin grafting (eg, Charles procedure), staged excision, liposuction, and, more recently, radical resection with preservation of perforators (RRPP).3 Unfortunately, as the primary disease process is not addressed, there is a high risk of recurrence with these techniques, and the appearance can be undesirable.
+■ Physiological techniques attempt to replicate the normal lymphatic flow in the affected extremity. Procedures that have been developed and described elsewhere include buried dermal flaps, lymphovenolymphatic bypass, lymphatic bypass, and lymphovenous anastomosis (LVA).4
+■ The vascularized lymph node transfer (VLNT) is a physiological technique that transfers intact autologous lymph nodes from a nonlymphedematous region of the body to the affected extremity. In a sense, this is the most physiological method of addressing the problem in a patient whose lymphedema is due to damage to or paucity of lymph nodes in a particular basin.
+■ The lymph nodes are microsurgically anastomosed to the chosen recipient site vessels and allowed to develop collateral blood supply. Over time, reported mechanisms of lymphedema reduction include reduction of scarring at the recipient site, hydrostatic “pumping” of intraflap lymph via arterial inflow and venous outflow, and lymphangiogenesis aided by the production of VEGF-C by the transplanted lymph nodes.
+■ Though not curative, physiological techniques have proven to alleviate symptoms and reduce lymphedema volume.
+Preoperative Planning
+■ Preoperative workup should include elucidating etiology of the lymphedema, comorbidities, the patient’s treatment to date, limb measurements, weight fluctuations, and ability to comply with therapy.
+■ Severity of lymphedema should be clinically staged according to the ISL grading system, and treatment planned accordingly:
+■ Patients with mild to moderate stage 1 or 2 lymphedema are best candidates
+<<p.6079>> for physiologic procedures such as VLNT and/or LVA.
+■ Patients with stage 3 fibrofatty lymphedema or elephantiasis may benefit from excisional procedures prior to physiologic procedures in order to offset the lymphatic load and optimize the result of physiologic procedures.
+■ Specific history to note with regard to vascularized lymph node (VLN) harvest includes previous surgery in the region of planned harvest or pre-existing lymphedema if harvest is planned from the groin. Scars and surface anatomical landmarks should be noted. Active infection in the affected extremity should be ruled out.
+■ Definitive diagnosis of lymphedema is made with lymphoscintigraphy, which evaluates lymphatic function.
+■ ICG imaging of the affected extremity prior to surgery aids in lymphatic mapping for the simultaneous performance of LVA.
+■ If groin VLNT is planned, reverse lymphatic mapping should be performed to determine the crucial deep groin lymph node basin of the lower extremity, which should be avoided in groin VLNT harvest.
+■ This involves the preoperative injection of technitium-99–labeled albumin subcutaneously into the inner thigh and a gamma probe used intraoperatively to detect the sentinel lymph node of the deep groin lymph node basin.5
+■ Harvest of this lymph node should be avoided at all costs to prevent postoperative lower extremity lymphedema.
+Positioning
+■ For most VLN harvest, the patient is placed in a supine position.
+■ For TAP flap or split LD flap with LNT, the patient is placed in lateral decubitus position.
+■ If the lymph nodes are intended to be placed in the axilla, the arm is extended at right angles to the torso to access and prepare the recipient site.
+■ For specific points for each source of VLN, refer to the subheadings below.
+Table 2 Comparison of Different Vascularized Lymph Node Transfer Donor
+Sites
+Average
+Number of Lymph
+Donor site Nodes Advantages Disadvantages
+<<p.6080>>
+Supraclavicular 2–3 • Inconspicuous donor • Variable anatomy site • Need for meticulous
+• Low risk of causing harvest technique donor site lymphedema
+Submental 3–4 • Consistent anatomy • Visible donor site scar
+• Low risk of causing • Risk of injury to the donor site marginal mandibular lymphedema nerve
+Thoracic Variable • Ability to harvest with • Risk of upper latissimus dorsi or extremity lymphedema thoracodorsal artery perforator flap
+• Inconspicuous donor site scar
+Inguinal 5–8 • Ability to harvest with • Risk of lower extremity abdominally based flap lymphedema
+• Inconspicuous donor site
+Omentum Unknown • No risk of causing • Need to enter donor site abdominal cavity lymphedema • No skin paddle
+• If harvested possible laparoscopically, minimal donor site scar
+Approach
+■ For harvest of VLN, the common sources are the submental, supraclavicular, thoracic, inguinal, and omental lymph nodes. The advantages, disadvantages, and potential complications of each are listed in Table 2.
+■ For recipient sites in the limbs, placement location and the need for a skin paddle for the VLNT are debated.
+■ Some surgeons prefer proximal placement of the lymph nodes, whereas others prefer distal placement. This is dependent on which mechanism the lymph nodes are thought to work.
+• For the “pumping” mechanism, distal sites such as the ankle and wrist are
+<<p.6081>> chosen as gravitational forces aid in the flow of lymphatics.
+• For the argument that VLNT works by promoting lymphangiogenesis, more proximal sites near the vicinity of lymph node damage are chosen. It is thought that dual effect of scar release and placement of well-vascularized lymph nodes enhance the restoration of lymphatic flow.
+■ It is likely that both mechanisms contribute simultaneously to the resolution of lymphedema. A conservative approach to recipient site selection is therefore the best approach.6
+■ The proximal site is chosen when there is a definite area of scarring from previous surgery or radiation.
+• When it is difficult to access or remove scars, the VLNT can be done distal to the site of obstruction. An example is in patients whose pelvic lymph nodes were removed via intra-abdominal surgery.
+• In patients who have no definite site of injury, placement of the VLNs directly proximal to the area of the swelling is effective.
+■ VLNT should be monitored if possible in most cases as in any other free tissue transfers. A skin paddle can be helpful when closure of native skin over the lymph nodes is tight, such as at the wrist, but is not cosmetically appealing. This can be resolved by excision of the skin paddle at a second stage.
+■ Our preference is to harvest supraclavicular lymph nodes without a skin paddle, and place them at the axilla for the upper extremity and the groin for the lower extremity.
+■ We use an implantable Doppler probe postoperatively to monitor the microanastomotic patency.
+TECHNIQUES
+■ Supraclavicular Vascularized Lymph Node
+Harvest
+■ Based on the transverse cervical (TC) artery.
+■ The flap can be harvested with or without a skin paddle.
+■ Surface landmarks (TECH FIG 1A) are a triangle formed by the clavicle (inferior border), lateral edge of the sternocleidomastoid muscle (SCM;
+<<p.6082>> medial border), and external jugular vein (lateral border).
+■ Lymph node harvest from the right neck is preferable to avoid the risk of damaging the thoracic duct in the left side of the neck. Lymph nodes are harvested from the left neck if the lymphedema involves right arm.
+■ In the supine position, the patient’s head is tilted 45 degrees away from the side of harvest.
+■ A longitudinal skin incision is made 1 to 2 cm above the superior border of the clavicle between the medial and lateral borders (TECH FIG 1B).
+■ If harvesting a skin paddle, the perforator to the skin should be marked with a Doppler probe prior to harvest and an ellipse marked encompassing the perforator along the line of the recommended skin incision.
+■ The platysma is breached with sharp dissection, and the omohyoid muscle or tendon is identified and cut to reveal fat and lymphatic tissue posteriorly (TECH FIG 1C).
+■ Medial dissection proceeds along the lateral border of the SCM. The internal jugular vein (IJV) is next identified, and the tissue within the triangle gently dissected off. The anterior scalene muscles are identified at the base.
+■ Proceeding inferiorly from the medial border, the TC artery can usually be identified arising from the thyrocervical trunk (TECH FIG 1D).
+■ Pedicle length should be maximized by dissecting down to the source vessel.
+■ There is usually an accompanying vein supplying the flap arising from the
+IJV or subclavian vein.
+■ The distal ends of the TC vessels are identified and ligated.
+■ Using the EJV as the lateral landmark, lateral dissection then proceeds in a natural plane medial to the trapezius muscle and stops once the anterior scalene muscles are identified at the base.
+■ Once the borders have been dissected, the supraclavicular VLN flap can be lifted off the anterior scalene muscles and the flap isolated on its vascular pedicle (TECH FIG 1E).
+■ The phrenic nerve should be identified and preserved.
+■ When the recipient site is ready, the pedicle can be ligated.
+■ Donor site closure is done over a suction drain placed away from the IJV.
+The platysma is approximated with interrupted absorbable polyfilament sutures, and the skin is closed with a running subcuticular suture.
+<<p.6083>>
+TECH FIG 1 • A. Surface marking of supraclavicular lymph node transfer. B. A ongitudinal skin incision is made 1 to 2 cm above the superior border of the clavicle between the medial and lateral borders. C.
+The platysma is split with sharp dissection, and the omohyoid muscle or tendon is identified and cut to reveal fat and lymphatic tissue posteriorly. D.
+Proceeding inferiorly from the medial border, the thoracodorsal (TD) artery can usually be identified arising from the thyrocervical trunk. E. Once the borders have been dissected the supraclavicular VLN flap can be lifted off the anterior scalene muscles and the flap isolated on its vascular pedicle. (From Ooi AS,
+Chang DW. 5-step harvest of supraclavicular lymph
+<<p.6084>> nodes as vascularized free tissue transfer for treatment of lymphedema. J Surg Oncol. 2017;115:63-
+67.)
+■ Submental Vascularized Lymph Node Harvest
+■ Based on the facial artery and its submental branch.
+■ The flap can be harvested with or without a skin paddle.
+■ Surface landmarks are the symphysis, body and angle of the mandible, and facial artery.
+■ The facial artery is palpated and marked as it crosses the inferior border of the mandible. The skin incision is made 1 cm posterior to the lower border of the mandible.
+■ If a skin paddle is desired, a handheld Doppler probe is used to detect the perforators from the submental artery (SMA). An ellipse encompassing the perforators is designed extending from the symphysis medially to the angle of the mandible laterally, with the upper margin along the lower border of the mandible from the mandible angle to the symphysis. The initial skin incision is then initiated at the upper margin of the ellipse.7
+■ The incision is deepened through the platysma, and the SMA is identified at its junction with the FA. The marginal mandibular branch of the facial nerve is identified as it crosses the FA and must be preserved. The SMA is dissected proximal to distal end along its axis.
+■ The submental lymph nodes are found at the junction of the SMA and FA, and the soft tissue at this region is included to preserve the maximal amount of lymphatic tissue.
+■ If a skin paddle is included, the septocutaneous perforator from the SMA to the skin paddle must be preserved. To aid with this, the anterior belly of the digastric muscle can be included with the perforator.
+■ The distal ends of the facial vessels are ligated, and the submental lymph nodes are harvested with the submental vessels and the proximal facial vessels to maximize pedicle length.
+■ The donor site is closed primarily over a suction drain. The platysma is approximated with interrupted absorbable polyfilament sutures, and the skin is closed with a running subcuticular suture.
+<<p.6085>>
+■ Thoracic Vascularized Lymph Node Harvest
+■ Based on the thoracodorsal (TD) vessels or the lateral thoracic (LT) vessels:
+■ The thoracic lymph nodes can be harvested as part of a muscle-sparing latissimus dorsi (LD) or thoracodorsal artery perforator (TAP) flap, which can be used for simultaneous pedicled breast reconstruction.
+■ A longitudinal line just anterior to the LD muscle and lateral to the breast is marked and incised (TECH FIG 2A).
+■ The TD pedicle is located as it enters the LD muscle, and the LT vessels can be identified just anterior to this as it hugs the serratus anterior muscle fascia.
+■ The lymph nodes to be harvested are located inferior to the lateral border of the pectoralis minor muscle (TECH FIG 2B). These are the level 1 lymph nodes of the axillary region, and harvest of these will avoid damage to the draining lymphatics of the arm.
+■ If the lymph nodes alone are harvested, the LT pedicle is preferred as they are the preferential supply.8
+■ If a pedicled LD or TAP flap is desired for breast reconstruction, the lymph nodes are captured as an anterior extension of the flap skin paddle. As the flap is transposed into the breast anteriorly the lymph nodes are swung upward and placed in the axilla (TECH FIG 2C).
+■ The donor site is closed primarily over a suction drain. The superficial fascia is approximated with strong absorbable polyfilament sutures, and the skin is closed with a running subcuticular suture.
+TECH FIG 2 • A. A longitudinal line just anterior to the
+LD muscle and lateral to the breast is marked and incised. B. The lymph nodes to be harvested are located inferior to the lateral border of the pectoralis minor muscle. C. As the flap is transposed into the
+<<p.6086>> breast anteriorly the lymph nodes are swung upward and placed in the axilla. (From Ooi AS, Chang DW. 5- step harvest of supraclavicular lymph nodes as vascularized free tissue transfer for treatment of lymphedema. J Surg Oncol. 2017;115:63-67.)
+■ Inguinal Vascularized Lymph Node Harvest
+■ Based on the superficial circumflex iliac artery (SCIA) or occasionally on the superficial inferior epigastric artery (SIEA).
+■ The lymph nodes can be harvested alone or as part of an abdominal flap for simultaneous breast reconstruction and VLNT.
+■ For lymph nodes alone, the flap can be harvested with or without a skin paddle.
+■ Surface landmarks (TECH FIG 3A) are the anterior superior iliac spine (ASIS), pubic symphysis, inguinal ligament, and the femoral canal.
+■ Reverse lymphatic mapping is done for the side that lymph nodes are to be harvested from. This first involves the preoperative injection of technitium-
+99–labeled albumin into the medial thigh.
+■ The skin incision is made 2 cm superior to the inguinal ligament and deepened to the level of the cribriform fascia.
+■ If a skin paddle is desired, a handheld Doppler probe can be used to detect the perforators from the SCIA, along a line 1 to 2 cm inferior to the inguinal ligament.
+■ The SCIA and SIEA are identified. The lymph nodes are located in the fat lateral to the SIE vessels and around the SCI vessels, superior to the inguinal ligament (TECH FIG 3B). Their superficial border is the Scarpa fascia and the deep boundary is the muscular aponeurosis.
+■ A gamma probe is used to locate the sentinel lymph node in the leg via reverse lymphatic mapping.
+■ It is imperative that the sentinel lymph nodes along with the deeper lymph nodes that drain the leg are not included in the flap.
+■ Once the deep lymph nodes have been identified and kept away from the dissection, lymph node harvest can be completed.
+■ If an abdominal flap for breast reconstruction is planned together with the
+<<p.6087>>
+VLNT, the lymph nodes should be harvested in continuity with the abdominal tissue along the SIE and/or SCI vessels. The pedicle of the abdominal flap (be it a perforator or muscle-sparing flap) is then anastomosed to the internal mammary vessels, with supercharging of the lymph node vein to an axillary recipient vein (TECH FIG 3C).9
+■ The donor site is closed over a suction drain, ensuring that Scarpa fascia is approximated before a running subcuticular suture for the skin. If an abdominal flap is taken, this is closed in the usual fashion.
+TECH FIG 3 • A. Surface landmarking of inguinal lymph node transfer. B. The lymph nodes are located in the fat lateral to the SIE vessels and around the SCI vessels, superior to the inguinal ligament. C. The pedicle of the abdominal flap is then anastomosed to the internal mammary vessels, with supercharging of the lymph node vein to an axillary recipient vein. (B,C:
+From Ooi AS, Chang DW. 5-step harvest of supraclavicular lymph nodes as vascularized free tissue transfer for treatment of lymphedema. J Surg
+Oncol. 2017;115:63-67.)
+<<p.6088>>
+■ Omental Vascularized Lymph Node Harvest
+■ The omentum has been called the guardian of the abdomen due to its lymphatic and immunological capability.
+■ The omental flap is based on the right gastroepiploic artery and can be harvested via an open or laparoscopic approach. A skin paddle is not possible.
+■ For the open approach, an upper minilaparotomy incision is used.
+■ For the laparoscopic approach, the abdomen is accessed with four ports.
+■ The lymphatic territory of the omentum can be identified with methylene blue dye injection preoperatively. This can be done using upper gastrointestinal endoscopy or via direct injection using the open or laparoscopic approach.
+■ The free border of the omentum is first identified. This is then dissected along its natural anatomical plane toward the greater curve of the stomach.
+Gentle manipulation of the omentum is required throughout the harvest.
+■ The lesser sac is entered and the short gastric and left gastroepiploic vessels are identified and ligated, and the flap is dissected off the greater curve of the stomach with meticulous cautery.
+■ The flap is harvested in its entirety based on the right gastroepiploic artery, which is dissected to its origin. It can be debulked by up to 40% to aid in inset.
+■ Preoperative dye mapping aids in preserving the critical lymphatic tissue.10
+■ Once the flap is rendered ischemic, delivery of the flap extra-abdominally can be done via the minilaparotomy incision or, in the case of the laparoscopic approach, a 3-cm infraumbilical extension of the umbilical port.
+■ The laparotomy or laparoscopic wounds are closed in the usual fashion.
+■ Recipient Site Preparation and Microanastomosis
+■ As mentioned previously, recipient site is dependent on clinical indication and surgeon preference. The advantages and disadvantages of each are summarized in Table 3.
+■ In the upper extremity, the lymph nodes are commonly placed in the axilla or at the dorsal wrist.
+■ In the lower extremity, the lymph nodes are commonly placed in the groin,
+<<p.6089>> anterior ankle and less commonly, the popliteal region.
+Axilla
+■ A skin paddle is usually not required for VLNT to this region.
+■ If available, a previous axillary scar is used for the skin incision.
+■ The incision is deepened toward the axillary fat, releasing and removing any scar tissue. Care must be taken to avoid injury to vital structures within the axilla.
+■ The TD or LT vessels are identified and preserved. Arterial and venous anastomosis is done end to end (ETE) to these vessels. The flap is placed in the pocket created.
+■ The axillary wound is closed over a suction drain. An implantable Doppler probe can be used for monitoring of anastomotic patency.
+Medial Elbow
+■ The VLN flap is usually harvested with a skin paddle for this recipient site.
+■ A curvilinear skin incision is made on the medial volar elbow area at the level of the epicondyle.
+■ A pocket is created for the flap placement.
+■ The anterior recurrent ulnar artery and the basilic vein are identified and used for ETE anastomosis.
+■ The flap is inset loosely over nonsuction drains.
+Table 3 Advantages and Disadvantages of Different Vascularized Lymph
+Node Transfer Recipient Sites
+Advantages Disadvantages
+Upper Axilla Hidden incision/scar Buried flap requiring extremity Scar tissue release implantable Doppler
+Multiple recipient vessels probe for monitoring of anastomotic patency
+Elbow Hidden donor site scar Difficult dissection of medially recipient vessels
+Interruption with elbow flexion
+Wrist Tension-free closure with Aesthetically displeasing skin paddle skin paddle
+Ease of monitoring May require skin graft
+<<p.6090>>
+Lower Groin Hidden incisional scar Potentially deep extremity Scar tissue release dissection
+Buried flap requiring implantable Doppler probe for monitoring of anastomotic patency
+Posterior Hidden incisional scar Difficulty with positioning knee and microanastomosis
+Ankle Tension-free closure with Aesthetically displeasing skin paddle skin paddle
+Ease of monitoring May require skin graft
+Difficulty with footwear
+Dorsal Wrist
+■ The VLN flap is usually harvested with a skin paddle for this recipient site.
+■ A transverse skin incision is used to create a pocket within which the flap can be partially inset.
+■ Arterial microanastomosis is done ETE to a superficial branch of the radial artery at the anatomical snuffbox.
+■ Venous microanastomosis is done ETE to a branch of the cephalic vein.
+■ The skin of the VLN flap is loosely approximated to the wrist skin over nonsuction drains to avoid compression.
+Groin
+■ A skin paddle is usually not required for VLNT to this region.
+■ A vertically oriented linear skin incision is made at the medial groin beneath the inguinal ligament and just above the femoral pulse.
+■ Dissection proceeds toward the superficial femoral vessels, carefully preserving any skin perforators or branches of the greater saphenous vein.
+■ Any scar tissue is aggressively released and removed to create a pocket for the VLNT.
+■ Arterial microanastomosis can be done ETE to a branch of the superficial femoral artery or an adequate skin perforator or end to side (ETS) to the superficial femoral artery.
+■ Venous anastomosis can be done ETE to a branch of the accompanying femoral vein or a branch of the greater saphenous vein.
+■ The axillary wound is closed over a suction drain. An implantable Doppler
+<<p.6091>> probe can be used for monitoring of anastomotic patency.
+Posterior Knee
+■ For the rare occasions where the flap is to be placed at the posterior knee, a skin paddle is usually not required.
+■ A vertical skin incision is made medially just below the popliteal region.
+■ A pocket is created for placement of the VLN.
+■ Microanastomosis can be done ETE to the medial genicular branches or ETS to the posterior tibial vessels.
+■ Closure of the wound is done over a suction drain.
+Dorsal Ankle
+■ The VLN flap is usually harvested with a skin paddle for this recipient site.
+■ A curvilinear incision is made on the dorsal ankle and deepened to the deep fascia.
+■ The superior and inferior skin envelopes are undermined to allow for the inset of the VLN flap.
+■ The dorsalis pedis (DP) vessels are identified and preserved for microanastomosis. This can be done in an ETE or ETS fashion for both the flap artery and vein.
+■ The flap skin paddle is then loosely inset into the skin pocket over nonsuction drains.
+■ A split-thickness skin graft may be required in cases in which the sides of the flap are too large to fit into the created skin pocket.
+PEARLS AND PITFALLS
+Assessment ■ Confirm the diagnosis of lymphedema and find out what therapy has been tried.
+■ Exclude smoking, hypercoagulable states, or bleeding tendencies.
+Donor site ■ The surgeon should be comfortable with harvesting from the selection and chosen donor site. harvest ■ Avoid harvesting the deep lymphatic chain of the thoracic and groin lymph node basins to prevent donor limb lymphedema.
+Recipient site ■ Selection of proximal or distal recipient sites is dependent on
+<<p.6092>> selection surgeon preference, familiarity, and comfort; also, the area of the lymphedema, as well as discussion with the patient.
+■ Release of scar tissue and the introduction of well-vascularized lymph nodes can promote angiogenesis.
+Postoperative ■ The vascularized lymph node transfer is a free flap, and care monitoring should proceed accordingly.
+■ Compression therapy should be continued postoperatively.
+POSTOPERATIVE CARE
+■ Immediate postoperative care would include monitoring of the free VLNT recipient site for anastomotic patency and local wound complications, as well as monitoring of the donor site. Postoperative free flap care is unit dependent, but usually would include:
+■ Hourly monitoring of the flap using clinical parameters for the skin paddle or implantable Doppler probe for buried flaps
+■ Monitoring for development of hematoma at the recipient site
+■ Monitoring for development of hematoma or lymphorrhea at the donor site.
+The latter can usually resolve conservatively with prolonged drain use
+■ Prevention of thromboembolic problems using mechanical and chemical prophylaxis
+■ The patient being kept NPO overnight for emergent flap take back if required
+■ Early mobilization of patients on postoperative day (POD) 1
+■ Early use of compression wrapping by trained lymphedema therapists
+■ Patients are usually discharged on POD 3 or 4.
+■ Follow-up would include regular clinic visits for monitoring for wound complications and results of the VLNT. The latter is preferably done using the same techniques as preoperative assessment of lymphedema severity.
+OUTCOMES
+■ The VLNT is like any free flap, requiring time for neovascularization and lymphangiogenesis. Typically, objective measurement results are not seen until
+1 year postoperatively. Patients often report symptomatic improvement almost immediately postoperatively, especially in cases where scar tissue has been excised and vascularized flap is placed.
+■ As the technique of VLNT gains increasing popularity, the number of studies reporting on its results are growing, with reduction rates of 0% to
+100%.8,9,11–15 It is difficult to directly compare outcomes because there is a
+<<p.6093>> wide range of donor and recipient sites, as well as severity of lymphedema.
+■ In a 20-year follow-up of 1500 cases of VLNT, Becker et al. reported a response rate of 98%, with 40% of patients with stage I and II extremity lymphedema achieving a 100% reduction rate.8
+■ In a study of 13 cases in which the supraclavicular VLNT was used for lymphedematous limbs by Akita et al., there was an improvement in lower extremity lymphedema index of 27% and a 54% improvement in lymphatic function.11
+■ In a study of seven patients receiving submental VLNT to the lower extremity with a mean follow-up of 9 months, Cheng et al. reported significant reduction in the volume of the lymphedematous limb of 23% above the knee, 22% below the knee, and 27% above the ankle, with reduction in episodes of cellulitis.7
+■ In a study on 29 patients receiving simultaneous inguinal lymph node transfer with abdominal-based breast reconstruction with a mean follow-up of 11 months, Nguyen et al. reported a 79% symptomatic improvement and mean volume differential improvement of 10% at 12 months after reconstruction.9
+COMPLICATIONS
+■ Complications of vascularized lymph node transfer
+■ Lymphedema of donor site
+■ Donor site pain
+■ Lymphorrhea
+■ Wound infection
+■ Flap failure
+■ Hematoma
+■ Recurrence of lymphedema
+■ Complications of long-standing lymphedema
+■ Infection
+■ Sensory disturbance
+■ Pain
+■ Reduction in mobility
+■ Reduced quality of life
+■ Stewart-Treves syndrome (lymphangiosarcoma)

@@ -1,0 +1,192 @@
+### Op Tech ch. P5-08: Ventral Hernia: Component Separation Technique (PDF pp.3786-3806, optech3)
+<<p.3786>>
+8Ventral Hernia: Component
+CHAPTER
+Separation Technique
+Mark W. Clemens and Charles E. Butler
+DEFINITION
+■ The component separation technique is a type of rectus abdominis muscle advancement flap that reconstructs ventral hernia and large abdominal wall defects.
+■ Component separation is a fascial release of the external oblique fascia with creation of musculofascial advancement flaps.
+■ The general indications for performing a component separation of the abdominal wall include a deficiency of the abdominal wall fascia, which would require a bridged repair without fascial release.
+■ Ramirez and colleagues’ description of the surgical technique of component separation moves the rectus musculofascia medially, to close midline defect by releasing the external oblique aponeuroses and posterior rectus sheath bilaterally.1
+■ Myofascial advancement techniques, or component separation, takes advantage of the laminar nature of the abdominal wall and the ability to release one muscular or fascial layer to enable medial advancement of another.
+ANATOMY
+■ The lateral abdominal wall musculature is composed of three layers, with the fascicles of each muscle directed obliquely at different angles to create a strong envelope for the abdominal contents.
+■ Each of the muscles forms an aponeurosis that inserts into the linea alba, a midline structure joining the two sides of the abdominal wall.
+■ The external oblique muscle is the most superficial muscle of the lateral abdominal wall.
+<<p.3787>>
+■ The deepest muscular layer of the abdominal wall is the transversus abdominis muscle with its fibers coursing horizontally. These three lateral muscles give rise to aponeurotic layers lateral to the rectus abdominis muscle, which contribute to the anterior and posterior layers of the rectus sheath.
+■ The transversus abdominis muscle inserts into the transversus abdominis aponeurosis to form the posterior rectus sheath and continues as a muscular component laterally in the upper abdomen. This feature is important when considering the technical aspects of a posterior component separation.
+■ At the midline, the two anterior rectus sheaths form the tendinous linea alba.
+On either side of the linea alba is the rectus abdominis muscle, the fibers of which course vertically and run the length of the anterior abdominal wall.
+■ The arcuate line, located 3 to 6 cm below the umbilicus, delineates the point below which the posterior rectus sheath is absent and is composed of the transversalis fascia and peritoneum.
+■ The abdominal wall receives the majority of its innervation from the 7th to
+12th intercostal nerves and the first and second lumbar nerves.
+■ The lateral abdominal muscles receive their blood supply from the lower three to four intercostal arteries, the deep circumflex iliac artery, and the lumbar arteries. The rectus abdominis muscles are perfused by the superior epigastric artery (a terminal branch of the internal mammary artery), the inferior epigastric artery (a branch of the external iliac artery), and the lower intercostal arteries.
+PATHOGENESIS
+■ Indications for abdominal wall reconstruction include tumor ablation, congenital anomalies, and trauma.
+■ Abdominal defects and hernias may result from genetically impaired collagen formation, deposition, organization with sequelae from injury, failed laparotomy closures, or failed hernia repairs.
+■ Risk factors for the development of hernias included tobacco use and a strong family history of hernia, which suggests a genetic predisposition.
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ The most common presentation to reconstructive surgeons is an incisional hernia as sequelae to a previous laparotomy.
+■ There are three general indications to repair an incisional hernia: the hernia is symptomatic, causing pain or alterations in the bowel habits; the hernia results
+<<p.3788>> in a significant protrusion that affects the patient’s quality of life; and the hernia poses a significant risk of bowel obstruction (such as a large hernia with a narrow neck).
+■ Acquired hernias typically occur after surgical incisions and thus are commonly referred to as incisional hernias.
+■ Epigastric hernias occur from the xiphoid process to the umbilicus, umbilical hernias occur at the umbilicus, and hypogastric hernias occur below the umbilicus in the midline.
+■ Although not a true hernia, diastasis recti can present clinically as a bulge in the midline. In this condition, the linea alba is stretched, resulting in bulging at the medial margins of the rectus abdominis muscles. There is no fascial ring or true hernia sac. Unless significantly symptomatic, diastasis recti does not need to be corrected surgically.
+■ Previous rectus abdominis muscle flap harvest does not preclude the future use of component separation techniques.2
+IMAGING
+■ Preoperative computed tomography to examine the defect characteristics and abdominal wall anatomy and vascularity is helpful for surgical planning.
+■ Computed tomography (CT) allows for visualization of intra-abdominal organs, and the abdominal wall, three-dimensional data sets, and multiplanar reformation capabilities.
+■ CT scans may assist in detecting fluid collections, bowel obstruction, incarceration, strangulation, and traumatic wall hernias.
+■ Magnetic resonance (MR) imaging also permits the detection of soft tissue defects and abdominal wall hernias though this modality does not usually offer further sensitivity and therefore may be cost-prohibitive.
+SURGICAL MANAGEMENT
+Preoperative Planning
+■ Physical examination should be performed to assess the patient’s general condition, the abdominal wall integrity, and the extent and location of any abdominal wall abnormalities.
+■ The presence of scars that compromise blood supply could become an obstacle to raising reliable tissue flaps.
+■ Routine laboratory tests and a nutritional workup are advised.
+<<p.3789>>
+■ Patients should be marked in the preoperative holding area, and it is beneficial to evaluate patients in a recumbent and supine position for complete evaluation of abdominal wall defects.
+■ Markings may delineate anatomical boundaries such as the pelvis, midline, and costal margin as well as the fascial extent of any intra-abdominal defects.
+■ Bowel preps may be beneficial in patients with anticipated violation of the gastrointestinal tract.
+■ Intravenous antibiotics are initiated in the holding area.
+Positioning
+■ Patients are placed supine on the operative table, sedated, and intubated.
+■ The abdomen is widely draped and prepped to expose the patient’s flanks and from the pelvis to the midsternal area.
+■ Patients should receive sequential compression devices and or compression hoses for deep vein thrombosis prophylaxis.
+■ Patients requiring greater exposure should have room temperatures maintained above 75°F to minimize postoperative infections.
+Approach
+■ All approaches to abdominal wall closure should be aimed at re-establishment of the abdominal domain integrity with complete fascial coaptation.
+■ All attempts should be made to avoid a bridged mesh repair because there is a clear trend toward higher recurrence rates compared with when the fascia can be reapproximated over a mesh repair.
+■ Component separation release can be done by open or minimally invasive component separation. A minimally invasive component separation can be performed in various ways, but all of the techniques (to a certain degree) maintain the blood supply to the skin from the underlying rectus abdominis muscles.
+TECHNIQUES
+■ Open Component Separation
+■ An open component separation is performed by raising large subcutaneous
+<<p.3790>> flaps to expose the external oblique fascia3 (TECH FIG 1).
+■ The cutaneous perforators emerging from the anterior rectus sheath are ligated and divided to facilitate exposure of the linea semilunaris in its entirety. These flaps are carried laterally past the linea semilunaris.
+■ An anatomically precise external oblique aponeurotomy is made 1 to 2 cm lateral to the linea semilunaris on the lateral aspect of the external oblique aponeurosis from several centimeters above the costal margin to the pubis. It is important to confirm that the incision is not carried through the linea semilunaris, as this would result in a full-thickness defect of the lateral abdominal wall, which is challenging to repair.
+■ The external oblique aponeurosis is then bluntly separated in the avascular plane away from the internal oblique aponeurosis to the midaxillary line, allowing the internal oblique and transversus abdominis muscles with the rectus abdominis muscle or fascia to advance medially as a unit.
+■ These techniques, when performed bilaterally, can yield up to 20 cm of mobilization in the midabdomen.
+■ Once the mesh inset and fascial closure are performed, the subcutaneous skin flaps are advanced and closed at the midline.
+<<p.3791>>
+TECH FIG 1 • Open component separation.
+Subcutaneous flaps are elevated off the anterior rectus sheath to expose the external oblique aponeurosis. The external oblique aponeurosis is released from the inguinal ligament inferiorly to above the costal margin superiorly. This allows exposure of the internal oblique muscle fibers once the external aponeurosis is incised.
+■ To reduce subcutaneous dead space, interrupted quilting sutures should be placed between the Scarpa fascia and musculofascial repair.
+■ This technique also decreases shear stress, which is thought to contribute to postoperative seroma formation, and decreases the total drain output, allowing the surgeon to place fewer drains and leave them in for a shorter period.
+<<p.3792>>
+■ After paramedian skin perfusion is critically assessed, a vertical panniculectomy may be performed so that the skin is reapproximated in the midline without redundancy.
+■ Laparoscopic Component Separation
+■ Laparoscopically, component separation is performed through a 1-cm incision below the tip of the 11th rib overlying the external oblique muscle.4,5
+■ The external oblique muscle is split in the direction of its fibers, and a standard bilateral inguinal hernia balloon dissector is placed between the external and internal oblique muscles and directed toward the pubis (TECH
+FIG 2).6
+■ Three laparoscopic trocars are placed in the space created, and the dissection is carried from the pubis to several centimeters above the costal margin.
+■ The linea semilunaris is carefully identified, and the external oblique aponeurosis is incised from beneath the external oblique muscle at least 2 cm lateral to the linea semilunaris.
+■ The muscle is released from the pubis to several centimeters above the costal margin.
+■ This procedure may be performed bilaterally depending on the width of the defect and the amount of advancement required.
+<<p.3793>>
+TECH FIG 2 • Laparoscopic component separation. A.
+Access to the external oblique aponeurosis is achieved through a small incision at the costal margin through which a balloon dissector is placed. The external oblique aponeurosis is then divided from the pubis to above the costal margin. B. This minimally invasive approach preserves the attachments of the subcutaneous tissue (including myocutaneous
+<<p.3794>> perforators) to the anterior rectus sheath throughout its course.
+■ Periumbilical Perforator-Sparing Technique
+■ A periumbilical perforator-sparing technique of component separation may be performed to preserve the blood supply to the anterior abdominal wall skin near the midline and is based primarily on perforator vessels from the deep inferior epigastric vessels.
+■ Cadaver dissections and radiographic studies confirmed that the majority of these vessels are located within 3 cm of the umbilicus. With preservation of these vessels, ischemic complications involving the subcutaneous flaps are significantly reduced.
+■ To avoid injury to the periumbilical perforator vessels, a line is marked no less than 3 cm cephalad and 3 cm caudal to the umbilicus.
+■ The periumbilical perforator tunnels are begun at the epigastric and suprapubic regions. Subcutaneous tunnels are created using lighted retractors to identify the external oblique fascia.
+■ The superior and inferior tunnels are connected using cautery and retractors while maintaining the subcutaneous attachments of the periumbilical region.
+■ The linea semilunaris is identified by palpation, and the external oblique is incised 2 cm lateral to this junction.
+■ The aponeurotomy is extended several centimeters above the costal margin and to the pubic tubercle.
+■ The external oblique muscle is separated from the internal oblique muscle in an avascular plane toward the posterior axillary line for additional advancement to the midline.
+■ Minimally Invasive Component Separation
+■ The MICS technique is designed to avoid division of the musculocutaneous perforators overlying the rectus sheath and thus maintain perfusion to the paramedian skin.7–9
+■ After lysis of adhesions and identification of the fascial edges, bilateral, 3- cm wide, subcutaneous access tunnels are created over the anterior rectus sheath from the midline to the linea semilunaris at the level of the costal
+<<p.3795>> margin (TECH FIG 3A).
+■ Through these access tunnels, the external oblique aponeurosis is vertically incised 1.5 cm lateral to the linea semilunaris (TECH FIG 3B).
+■ The tip of a metal Yankauer suction handle (Cardinal Health, Dublin, OH), without suction, is inserted through the opening in the avascular plane between the internal and external oblique aponeuroses, separating them at their junction with the rectus sheath.
+TECH FIG 3 • Minimally invasive component separation (MICS). A. Access to the external oblique aponeurosis is achieved through a small tunnel from the midline to the supraumbilical external oblique
+<<p.3796>> aponeurosis. Vertical tunnels are created dorsal and ventral to the planned release site of the external oblique aponeurosis. Periumbilical perforators and the subcutaneous tissue overlying the anterior rectus sheath are left undisturbed. B. The external oblique aponeurosis is then divided from the pubis to above the costal margin. The external oblique aponeurosis in the upper abdomen is released with electrocautery as the muscle is transected at, and superior to, the costal margin. C. Scissors are generally used to release the external oblique aponeurosis inferiorly. This MICS approach preserves the attachments of the subcutaneous tissue (including myocutaneous perforators) to the anterior rectus sheath throughout its course.
+■ The suction tip is advanced inferiorly to the pubis and superiorly to above the costal margin.
+■ Next, lateral dissection between the internal and external oblique muscles is performed to the midaxillary line (TECH FIG 3C).
+■ Minimal subcutaneous skin flaps are then elevated over the anterior rectus sheath circumferentially to the medial row of rectus abdominis perforator vessels, and a retrorectus or preperitoneal mesh inlay is generally used.
+■ If a preperitoneal inset is used, the preperitoneal fat is dissected from the posterior sheath circumferentially to allow the mesh to be inlaid directly against the posterior sheath or rectus abdominis muscle (below the arcuate line).
+■ Mesh is inserted to the semilunar line with no. 1 polypropylene sutures via the horizontal access tunnels and the cranial and caudal aspect of the defect.
+■ Next, the myofascial edges are advanced and reapproximated over the mesh with sutures placed through the myofascia and mesh.
+■ Interrupted resorbable 3-0 sutures are placed to affix the posterior sheath to the mesh, thereby obliterating dead space and reducing the potential for fluid collection.
+<<p.3797>>
+■ Closed suction drainage catheters are placed in each component separation donor-site area, in the space between the rectus complex closure and mesh, and in the subcutaneous space.
+■ The remaining undermined skin flaps are sutured to the myofascia with vertical rows of interrupted resorbable 3-0 quilting sutures to reduce dead space and potential shear between the subcutaneous tissue and myofascia.
+■ Posterior Component Separation
+■ A posterior component separation is based on the retromuscular Rives-
+Stoppa approach to ventral hernia repair.
+■ The posterior component separation focuses on transversus abdominis aponeurosis release.
+■ By incising this myofascial aponeurosis, the surgeon exposes the preperitoneal space. This provides substantial advancement of both the posterior fascial flap and the anterior myofascial compartment.
+■ The initial release is completed by incising the posterior rectus sheath approximately 1 cm lateral to the linea alba, and the posterior rectus sheath is separated from the overlying rectus muscle (TECH FIG 4A).
+■ The transversus abdominis muscle is incised just medial to the intercostal nerves, and the underlying transversalis fascia and peritoneum are identified (TECH FIG 4B). This myofascial release is extended the entire length of the posterior rectus sheath.
+■ The potential space between the transversus abdominis muscle and the peritoneum is developed as far laterally as necessary, even to the psoas muscle if needed. This plane can be extended superiorly to the costal margin, retrosternally above the xiphoid, and inferiorly into the space of Retzius.
+■ The posterior sheath is then closed, to completely exclude any mesh from the viscera. An adequately sized piece of mesh is then secured, similar to a standard retromuscular repair but with greater overlap.
+<<p.3798>>
+TECH FIG 4 • Posterior component separation. A. The initial release is completed by incising the posterior rectus sheath approximately 1 cm lateral to the linea alba, and the posterior rectus sheath is separated from the overlying rectus abdominis muscle.
+Dissection is carried to the lateral border of the rectus muscle, and the perforating intercostal nerves are identified, marking the linea semilunaris. B. Next, the transversus abdominis muscle is incised just medial to the intercostal nerves, and the underlying transversalis fascia and peritoneum are identified.
+This myofascial release is extended the entire length of the posterior rectus sheath. The potential space between the transversus abdominis muscle and the peritoneum is developed as far laterally as necessary.
+PEARLS AND PITFALLS
+Abdominal ■ Although every attempt to re-establish the midline is advisable, not compartment all patients can tolerate the intraperitoneal compression required syndrome (which can result in intraperitoneal hypertension, pulmonary
+<<p.3799>> compromise, or abdominal compartment syndrome).
+Seroma ■ Adequate drainage of the skin flaps should be performed with formation liberal use of drains and quilting sutures. Resection of a previous hernia sac is important to prevent seroma formation.
+Hernia ■ All means necessary should be employed to avoid a bridged repair recurrence as primary fascial coaptation is essential to minimize hernia recurrence.
+Mesh ■ Tissue-based bioprosthetic mesh has gained popularity for its lower explantation rates of mesh infection, fistula formation, and mesh explantation than the rates reported with synthetic mesh.
+Skin ■ Pedicled muscle flaps and free flaps are important to assist in soft coverage tissue coverage for large abdominal wall defects. deficiency
+POSTOPERATIVE CARE
+■ In general, abdominal wall reconstruction patients have prolonged postoperative healing periods due to the dynamic function and mobility of the abdominal musculature.
+■ Perioperative management of high-risk patients should include appropriate deep venous thrombosis (DVT) chemoprophylaxis according to the Caprini risk score.
+■ Sequential compression devices and early ambulation should be utilized with low molecular weight fractionated heparins administered postoperatively.
+■ Perioperative antibiotics are indicated, and cases with violation of the gastrointestinal tract should be offered broader coverage for anaerobic as well as Gram-negative bacteria.
+■ For ventral hernia, closed suction drains are used liberally and are kept in place on average 1 to 2 weeks until less than 30 cc/day.
+■ Abdominal wall reconstruction patients should refrain from strenuous activities and exercises that isolate the abdominal core for at least 6 to 12 weeks.
+■ Patients may gain comfort from the use of an abdominal binder for 3 months and then with any expected heavy physical activity thereafter.
+■ Routine follow-up includes a physical examination in an outpatient clinic, often performed weekly for 1 month after discharge, then every 3 months for 1 year, and then annually thereafter.
+<<p.3800>>
+OUTCOMES
+■ Estimated incidences of hernia recurrence have a wide range from 2% to 54%, depending on the type of repair (mesh 2% to 36% vs suture repair alone 25% to
+54%), patient comorbidities, and surgical technique10 (FIGS 1 to 3).
+■ The number of prior attempts of hernia repair is predictive of the relative risk of recurrence. In a study of approximately 10 000 patients, 5-year reoperative rate was 23.8% after a primary repair, 35.3% following a secondary repair, and
+38.7% after a tertiary repair.
+■ There are few comparative data to suggest the superiority of one myofascial advancement approach over another, and likely, each has a role in abdominal wall reconstruction. Open component separation often allows tension-free closure of large defects, and recurrence rates as low as 20% have been reported with the use of open component separation and mesh reinforcement in large hernias.
+FIG 1 • Abdominal wall reconstruction. A. A 67-year-old
+<<p.3801>> diabetic man with a history of bladder cancer resection presented with recurrence invasive into his anterior abdominal wall. Following tumor ablation, he has an intraoperative defect of the abdominal wall 10 × 14 cm in size. B. Bilateral minimally invasive anterior component separation was performed (C) followed by creation of a retrorectus plane (Rives-Stoppa technique) and closure of the anterior abdominal wall fascia. D. Patient 18 months after abdominal wall reconstruction and ileal conduit construction with urostomy.
+FIG 2 • Hernia repair. A. Patient was a 62-year-old woman with a history of colon cancer, morbid obesity with BMI 46, and previous midline hernia repair with mesh reinforcement. B. She had a recurrent hernia 12 cm in greatest diameter. C. Mesh failure. D. Bilateral
+<<p.3802>> minimally invasive component separation was performed, which allowed for complete fascial coaptation (E). F. Patient at 1 month postoperatively and by CT scan at 1 year postoperatively (G).
+<<p.3803>>
+FIG 3 • Pelvic reconstruction and donor-site management. A. A 47-year-old woman with invasive cervical cancer required a total pelvic exenteration. B.
+Intraoperative defect. C. A pedicled vertical rectus abdominis muscle (VRAM) flap was elevated from the right hemiabdomen and passed through the pelvis (D) and inset for reconstruction of the perineum and posterior vaginal wall (E). F,G. Patient was thin with minimal abdominal wall laxity, and therefore a unilateral component separation was performed to facilitate closure of the VRAM donor site. H. This allowed for complete fascial closure. I. One year postoperative photo and J. CT scan.
+■ Comparative data showed laparoscopic component separation to result in a
+<<p.3804>> lower rate of wound morbidity than open component separation. One series reported a significant reduction in wound morbidity with the periumbilical perforator-sparing technique compared with the standard open component separation technique (2% vs 20%; P < 0.05).
+■ A controlled study demonstrated that patients had significantly fewer wound healing complications (32% vs 14%, P = 0.026) and skin dehiscence (28% vs
+11%, P = 0.01) with MICS than with traditional open component separation.
+COMPLICATIONS
+■ Infection
+■ In patients with clean-contaminated and contaminated wounds, a prospective multi-institutional study evaluating the role of a porcine ADM to repair abdominal wall defects reported a 34% rate of superficial surgical site infections. In contrast, studies of clean wounds have reported infection rates of 0% to 12%.
+■ Mesh infections are reported to occur in 0% to 3.6% of laparoscopic ventral hernia repairs and 6% to 10% of open repairs employing mesh.
+■ The most common organism infecting abdominal wall repair is
+Staphylococcus aureus, seen in up to 81% of cases; this suggests skin flora contamination.
+■ Gram-negative organisms, such as Klebsiella and Proteus spp., have been implicated in up to 17% of mesh infections.
+■ Management of abdominal wall infections is complex and requires patient individualization as well as a knowledge of bacterial susceptibility for a particular hospital.
+■ Seroma
+■ Seroma formation can occur following abdominal wall reconstruction particularly in cases involving large undermined flaps, which create significant dead space.
+■ If symptomatic, seromas can be aspirated percutaneously or under ultrasound guidance.
+■ In open ventral hernia repair, drains are often placed in an attempt to obliterate the dead space caused by the hernia and tissue dissection.
+■ Seroma formation is common after abdominal component separation and muscle flaps of the trunk owing to extensive tissue dissection, and drains may be necessary for up to 4 to 6 weeks.
+■ Intraoperative techniques, such as quilting sutures, fibrin sealant, and
+<<p.3805>> postoperative abdominal binders, may help to prevent or reduce seroma formation.
+■ Enterotomy and enterocutaneous fistulas
+■ Appropriate management of an enterotomy during a hernia repair is controversial and depends on the segment of intestine injured (small vs large bowel) and amount of spillage.11
+■ Options include aborting the hernia repair, continuing the hernia repair and repairing the enterotomy with local tissue or bioprosthetic mesh using a primary tissue or bioprosthetic mesh repair, or performing a delayed repair using mesh in 3 to 4 days.
+■ When there is gross contamination, the use of synthetic mesh is generally contraindicated.
+■ The treatment of patients with enterocutaneous fistulas (ECFs) is complex and approximately 1/3 of ECFs will close spontaneously with appropriate wound care, nutritional support, and medical therapy.
+■ Depending on the location of the fistula along the gastrointestinal tract and the volume of output, significant electrolyte disturbances can occur. In particular, proximal high-output fistulas can result in substantial losses of bicarbonate, which must be adequately replaced.
+■ Diligent protection of the surrounding skin is one of the most important and difficult aspects of ECF management. A dedicated enterostomal nurse is essential to the success of wound management as destruction of local skin can seriously affect eventual reconstructive options.
+■ In cases in which a fistula is already present, negative pressure wound therapy (NPWT) device can be helpful to isolate a fistula from the surrounding wound and to allow a skin graft to heal.
+■ In cases of uncontrolled intestinal leakage, a proximal diverting stoma can be lifesaving.
+■ Nutritional supplementation is one of the most important aspects of reducing deaths related to ECFs. During initial management of an ECF, parenteral nutritional support is preferred. However, once the sepsis is controlled and the patient is stabilized, enteral feedings are initiated.
+■ Hernia
+■ The incidence of incisional hernia is approximately 11% following midline laparotomy.
+■ Functional problems in hernia patients include poor respiratory effort, loss of abdominal domain, and weak abdominal musculature.
+<<p.3806>>

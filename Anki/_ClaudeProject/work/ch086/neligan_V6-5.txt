@@ -1,0 +1,288 @@
+### Neligan V6 ch. V6-5: Principles of internal fixation (PDF pp.169-184, neligan5_6)
+<<p.169>>
+SECTION I • Principles of Hand Surgery
+5
+Principles of internal fixation
+Margaret Fok, Jason R. Kang, Christopher Cox, and Jeffrey Yao
+Access video content for this chapter online at Elsevier eBooks+
+SYNOPSIS
+Patient selection
+ Careful preoperative planning facilitates safe and expeditious surgery.
+ Ligamentotaxis relies on the intact soft-tissue envelope. By applying Fracture considerations linear traction, it indirectly reduces fragments via the intact periosteum, ligaments, and soft tissues. Fracture assessment must begin with a careful, complete
+ The most appropriate method of fracture fixation depends on a careful history and physical examination. Was the mechanism of assessment of the fracture characteristics and patient-related factors. injury a high- or low-energy trauma? How much time has
+ Postoperative care should aim for early mobilization if fixation permits in elapsed since the fracture and the current presentation? order to avoid the development of hand and wrist stiffness.
+Does the patient require early return to functional activities, or does he/she have low daily demands? Does the patient have multiple injuries, or is this an isolated injury? Are there open wounds or significant soft-tissue damage? Is there
+Introduction angular or rotational displacement? It is noted that the vast majority of fractures that are non-displaced or minimally
+Fracture care was significantly advanced in the twentieth cen- displaced with adequate soft-tissue integrity are intrinsi- tury with the introduction of new techniques and instrumenta- cally stable and amenable to treatment with nonoperative tion for internal and external fixation.1,2 Today’s hand surgeon methods.1,5,6 must be well versed in the spectrum of available techniques of fracture fixation to provide optimal care for the myriad of Patient-specific considerations bony injuries that occur within the purview of a hand surgery practice. Fixation of fractures in the hand is notoriously diffi- Apart from fracture fixation, commitment from the patient cult given the relatively small size of the osseous structures to follow the rehabilitation protocol is essential to achieve and complexity of the surrounding anatomy.3 The aim of this favorable outcomes.7 Failure to comply with immobilization, chapter is not to review every possible technique of fracture follow-up care, therapy recommendations, or weight-bearing fixation in the hand, but rather, to present basic concepts and restrictions may compromise results. These include patients general techniques useful in routine fracture care. In general, with mental incapacity and/or patients with neuromuscular we base our fracture management on the Arbeitsgemeinschaft disorders such as epilepsy and Parkinsonism. für Osteosynthesefragen (AO) principles (Box 5.1).4 Certain host factors may increase susceptibility to fracture and/or surgical wound healing. Systemic risk factors for poor healing potential include: diabetes mellitus,8 immunocompro-
+BOX 5.1 AO principles mised state, advanced age,9 and smoking. Local risk factors include: skin quality, integrity of soft tissue, and underlying
+1. Anatomical fracture reduction bone quality (e.g., the presence of osteoporosis/osteopenia or
+2. Appropriate stability of the fixation construct a lytic bone cyst). The type of hardware utilized, and its cor- responding tension created across the wound may also play a
+3. Preservation of blood supply and soft-tissue attachments to fracture fragments role. Failure to recognize and address these factors may result in poor outcomes. Patients with an elevated risk for wound
+4. Early and safe mobilization problems should be counseled accordingly and managed with
+
+<<p.170>>
+110 SECTION I CHAPTER 5 • Principles of internal fixation alternative strategies where appropriate. Non-modifiable risk fragments to other fragments is critical in achieving a satisfac- factors should be recognized and taken into consideration tory reduction in the face of comminution. Due to the small during decision-making. Modifiable risk factors should be size of the oseesous structures, forceps or wires used for tem- addressed and optimized before, during, and after fracture porary fixation should be carefully thought out so as to not treatment. interfere with the planned definitive fixation.
+Preoperative imaging Reduction hints and tips
+Proper radiographic assessment requires a minimum of two Reduction forceps orthogonal views with the X-ray beam centered near the
+Reduction forceps may be useful to achieve and maintain fracture to minimize distortion. Factors to carefully evaluate fracture reduction in fixation of larger fragments. One tine of include: the forceps is introduced firmly onto a fragment and the other
+1. Location of fracture (articular, metaphyseal, diaphyseal) tine is used to tease another fragment into the appropriately
+2. Pattern (transverse, oblique, spiral) reduced position. Careful pronation and supination movements
+3. Presence of comminution while applying the forceps may allow for the restoration of
+4. Displacement length, angulation and rotation in difficult fractures. One has to
+5. Angulation (sagittal, coronal, and axial/rotational be mindful of not to crush or shatter the fragments with exces- planes) sive compression of the clamps.
+6. Potential deforming forces acting across the fracture site
+Occasionally, advanced imaging with computed tomogra- Reduction hints and tips phy (CT) scans10,11 or magnetic resonance imaging (MRI) may be indicated to further characterize complex fracture patterns Kirschner wires (K-wires) or to evaluate for occult injuries to the bones or soft tissue.12
+In fracture reduction, K-wires may be used to temporarily
+After careful consideration of the fracture pattern in the con- secure fractures that are already reduced. They may be used text of the injured patient, a decision must be made regarding to reduce the fractures indirectly like preventing volar joint sub- nonoperative versus operative treatment. luxation in bony mallet and preventing dorsal joint subluxation in PIP joint fracture dislocation15 (Fig. 5.1). In addition, they may be bent and inserted as an intramedullary pin, reducing the
+Treatment/surgical technique fracture and fixing it as a 3-point fixation, or a few K-wires can be inserted together into the intramedullary canal (Fig. 5.2) and are used as a canal filler in metacarpal fractures.16 They may
+Preoperative planning be applied in a unicortical fashion and utilized as “joysticks” or
+“handles” to manipulate pieces into the appropriate position.
+Similar to the “reconstructive ladder” concept for manage-
+After attaining the desired position, they are often advanced ment of soft-tissue defects, the surgeon should, in general, use across the fracture site to transition them from a reduction aid the simplest method that will reliably produce excellent clin- into a tool of temporary or definitive fixation. ical results. Planning should include every detail of the pro- posed operation. This includes patient positioning, operating room setup, type of imaging (fluoroscopy) and instruments desired, implants needed, surgical approach, fracture fixation Reduction hints and tips constructs, and consideration of backup plans. The time spent on planning will save operative time, decrease staff frustra- Kapandji (intrafocal) pinning17–21 tion, and ensure the availability of appropriate tools in order
+This is a special type of application of a K-wire utilized in distal to enable the surgery to run in a safe, smooth, and efficient radius fractures. The wire is introduced through the fracture site manner. (intrafocally). The pin is then tilted in the desired direction of the reduction, then advanced through the far cortex. This has
+Fracture reduction particular applicability to the restoration of volar tilt and radial inclination in distal radial fracture. This may be employed as
+Fracture reduction may be obtained by closed or open means. either temporary or definitive fixation.
+For closed reductions, pulling linear traction across the frac- ture site is usually required. This utilizes the phenomenon of ligamentotaxis,13,14 whereby intact periosteum, soft-tissue attachments, and ligaments help to realign bony fragments Reduction hints and tips as they are stretched. For open reductions, the fracture site is exposed and reduction is obtained through a combination Temporary/supplemental external fixation of external manipulation and instruments placed within the
+For selected, extremely difficult fractures, an external fixator fracture site. The reduction can be provisionally held with may be utilized to hold traction, neutralize shortening, and reduction forceps or Kirschner wires. The concept of reduc- apply ligamentotaxis to assist with fracture reduction. ing the number of fragments by temporary or final fixation of
+
+<<p.171>>
+Treatment/surgical technique 111
+A B
+Figure 5.1 K-wire is used as extension block to reduce fracture dislocation of the proximal phalangeal joint of the left little finger. (A) Preoperative radiograph; (B) postoperative radiograph. (Courtesy of and copyright Dr Esther Chow.)
+Figure 5.2 This 75-year-old man had multiple injuries after being run over by a truck. He sustained fractures of all metacarpals (A). Relative stability through usage of multiple
+A B K-wires (B) was elected to minimize further soft-tissue disruption.
+
+<<p.172>>
+112 SECTION I CHAPTER 5 • Principles of internal fixation
+Intraoperative imaging theoretical advantage of achieving better articular congruity than fluoroscopic-assisted technique which may in turn prevent
+Fluoroscopy provides a valuable adjunct to many fracture fix- secondary osteoarthritis.31,33,34 A complete review of the techni- ation surgeries. A complete review of the physics and princi- cal tips in performing arthroscopic-assisted fracture reduction ples of fluoroscopy is beyond the scope of this chapter, but a is beyond the scope of this chapter. Yet, one must include this as few points are worth mentioning. For upper extremity sur- part of the preoperative planning and ensure the operative staff gery, either an image intensifier or a “mini” fluoroscopic unit is familiar with all of the required instruments used. The oper- may be employed. For the vast majority of hand surgery cases ating room setup and patient positioning must be considered a “mini” fluoroscopy unit provides adequate visualization when both fluoroscopy and arthroscopy are required. with greater mobility and less radiation.22–25
+Many different operating room setups may be employed, Fixation principles but patient positioning should be confirmed preoperatively to allow for adequate fluoroscopic visualization during sur- The hand and wrist are prone to develop stiffness.7 Apart from gery. We typically position the mini fluoroscopic unit parallel restoring alignment and attaining bone union, one of the pur- to the bed, oriented from the foot toward the axilla, so that the poses of surgery is to provide the initial inherent stability to patient’s arm can be adducted off of the hand table to provide allow for early mobilization.1 Surgery must be appreciated unobstructed views. as an additional trauma to the soft tissue. Internal fixation
+The region being examined should always be centered on should attain fracture stability and allow at least some imme- the detector of the fluoroscopic unit to minimize the distortion diate postoperative controlled/supervised mobilization. from the “parallax” effect. Multiple views are often necessary Immobilization should be kept minimal in order to prevent to determine fracture reduction or hardware position in all excessive stiffness.1 planes. In some instances, especially for carpal, metacarpal and proximal phalangeal fractures, the fracture configuration and reduction are difficult to appreciate in true lateral view Absolute stability and interfragmentary due to the overlap of bone. Multiple oblique views are needed compression to evaluate the fracture pattern and subsequent fixation. It may also be helpful to orient the beam directly down a placed Absolute stability is employed when fracture fragments
+K-wire or screw to precisely visualize its placement. Specific are reduced anatomically and secured with rigid fixation. knowledge of certain anatomic regions may also be helpful. Interfragmentary compression is a critical component of fixa-
+For instance, when imaging the distal radius, inclining the tion when the surgeon attempts to achieve absolute stability.35,36 wrist approximately 20–30° from a true lateral can provide This compression, when combined with anatomic reduction, better visualization of the cortex of the lunate facet to evalu- leads to microscopic interdigitation of fracture ends, thus min- ate for screw penetration into the radiocarpal joint.26–28, Live, imizing the distance required for cells to travel from one side dynamic fluoroscopy may be useful to examine the stability of the fracture to the other. The fracture heals by primary bone across a fracture site with controlled motion and the integ- healing and histologically with “cutting cones” that facilitate rity of adjacent collateral ligaments and to evaluate for intra- direct healing of one fragment to another (Fig. 5.4). Minimal articular screw penetration. to no fracture callus is observed. This may be achieved via a variety of methods discussed below, including lag screws,
+Arthroscopy compression plates, and tension bands. Interfragmentary compression should be used in the fixation of intra-articular
+The use of arthroscopy to assess articular reduction in frac- fractures when possible, to rigidly fix the articular surface and ture fixation is growing in popularity in recent decades. This allow for early mobilization. It should be avoided in highly includes its use in the management of distal radius fractures comminuted fractures, as overzealous compression may lead and base of metacarpal fractures 29–32 (Fig. 5.3). It has the to excessive collapse and shortening.
+A B
+Figure 5.3 Arthroscopic views of an intra-articular distal radius fracture showing pre-reduction (A) and post-reduction status (B). (Copyright by Dr Margaret Fok.)
+
+<<p.173>>
+Treatment/surgical technique 113
+A
+B
+Figure 5.4 Compressed osteotomy site. Note the migration of osteocytes across the fracture line, an example of contact healing. (Hematoxylin and eosin: magnification ×100.) C
+Relative stability
+Relative stability is important when treating comminuted fractures where anatomical reduction is not possible or in cases where closed reduction is elected. With relative stability, D the primary focus is on restoring the anatomic relationship of the neighboring articular surfaces in length, alignment, and rotation. Some micromotion occurs at the fracture site, and, in fact, is conducive to this type of healing (secondary bone healing). Stability, however, must be adequate to maintain alignment and prevent excessive motion at the fracture sites. E
+In contrast to primary bone healing via absolute stability, sec- ondary bone healing occurs via progression through cartilag- Figure 5.5 Tension band technique. (A) Transverse midshaft proximal phalangeal inous intermediaries and fracture callus is typically observed. fracture with volar angulation and displacement. (B) Reduction without fixation allows
+Relative stability is typically achieved with external fixation, compression of the volar cortex during digital flexion but unacceptable dorsal cortical bridge plating, or intramedullary fixation. This concept, in instability, causing an unacceptable gap. (C) A figure-of-eight tension band wire is general, is not commonly applied to articular fractures. applied dorsal to the central axis of the proximal phalanx. (D) The loops on either side of the tension band are tightened simultaneously to achieve symmetric tension on both sides of the fracture. After the tension band wire is applied, the compressive
+Methods of fixation forces created during digital flexion are evenly distributed across the entire fracture site. The tension band wire absorbs an amount of tension equal to the compression
+Kirschner wires at the fracture site. (E) Dorsal view of the tightened tension band wire. Holes may be drilled in the bone, and the ends of the wire loops may be inserted into these holes
+Kirschner wires (K-wires) are inexpensive and simple, yet to minimize soft-tissue irritation. (Modified from Freeland AE. Hand Fractures: Repair,
+Reconstruction and Rehabilitation. Philadelphia: Churchill Livingstone; 2000:42.) versatile tools to assist with fracture fixation. They may be inserted in either a percutaneous or open fashion and appro- priate insertion causes minimal tissue trauma. They may be Threaded wires have a tendency to follow prior tracts within implemented either as provisional or definitive fixation.37,38 bone; advancing them with the drill on reverse somewhat
+When used for definitive fixation, relative stability is generally negates this tendency. obtained and healing occurs with callus formation. Insertion of K-wires may be either directly across a fracture site or in an intramedullary fashion, commonly used in metacarpal
+Tension band constructs fracture16 (see Fig. 5.2). The main limitation of K-wires is that When bone is subjected to eccentric axial forces, one side of they do not allow for interfragmentary compression and may the bone is subjected to compression forces and the opposite loosen over time, leading to implant migration. side to tensile forces. A tension band,39–42 either in the form of
+Sizes of Kirschner wires are usually reported either in terms a wire construct or a plate, aims to convert this eccentric ten- of inches or millimeters. For instance, a 0.062-inch K-wire is sile force into compression to assist with fracture compression the same caliber as a 1.6-mm K-wire. Sizes typically utilized and healing (Fig. 5.5). This concept is most applicable to sim- in hand surgery range from 0.035 inches (0.9 mm) to 0.079 ple, transverse fractures in the diaphyseal region and requires inches (2.0 mm), although larger wires may be used for specific an intact cortex (no comminution) on the compression side. circumstances. Most wires are available in either smooth or To accomplish this conversion of eccentric forces into threaded varieties. Smooth wires allow for easy removal in a compression, the tension band must be placed on the ten- clinic setting, but are also more prone to unintended migration. sion surface. Fortunately, in the hand, this is on the dorsal
+
+<<p.174>>
+114 SECTION I CHAPTER 5 • Principles of internal fixation side of the metacarpals and the phalanges, allowing easier combine K-wires with the intraosseous wires, or many other surgical access. As the patient actively flexes the fingers, the techniques. force of flexion on the annular pulleys is transmitted directly In the hand, 28-gauge wire is adequate for a tension band to the attached bone, and the vectors of force are through the in small phalanges; 26-gauge wire serves in larger phalanges volar cortex toward one another. Because the tension band and metacarpals. Rotation may be controlled and stability fixes the dorsal cortex stably, the effect is to force the volar augmented by accurately interdigitating the jagged edges of cortices against each other and, by this process, produce fur- fracture fragments together (Table 5.1). ther compression of the fragments, thus attaining absolute A specific form of intraosseous wiring,43 the 90-90 tech- stability. nique (Fig. 5.7), is useful, especially for arthrodesis, replan-
+The exact configuration of the wires may vary with the tation, and transverse fractures. Although not a tension band individual fracture, but most commonly consists of a “figure- strictly speaking, it is a rigid enough construct that it will per- of-eight” construct with dorsally crossed wires (Fig. 5.6). mit immediate motion.
+Typically, this is employed by passing the wire either through a drill hole or under a tendinous origin/insertion on each side of the fracture. The wire can then be twisted
+External fixation to reduce and compress the fracture. Depending on the spe- External fixation provides a useful, versatile option for frac- cific situation, one may use a twist on either side of the bone, ture stabilization. This typically consists of pins placed on either side of the fracture with the pins connected to each other through an external apparatus. This may be employed as either temporary or definitive fixation.44 Reduction may be achieved through ligamentotaxis.13,44,45 While this may be used with any fracture, it serves a particular purpose when there is severe fracture comminution (Fig. 5.8) and/or an ele- ment of soft-tissue loss requiring reconstruction, thus mini- mizing the risk of infection when compared with internal implants. External fixators can typically be inserted through small incisions away from the fracture site and zone of injury, thus avoiding violation of the fracture hematoma. Knowledge of local anatomy together with proper techniques of pin insertion should be used to avoid damage to neurovascular structures/collateral ligaments. For instance, when placing an external fixator for a distal radius fracture, great care should be used to avoid damage to the radial sensory nerve. Most authors advocate using an open approach and identifying the radial sensory nerve in this instance, although others have advocated percutaneous placement of the pins in a more dor- sal position.46
+Two main categories of external fixators exist: non-bridging and bridging. Non-bridging fixators47 only span the fracture site, while bridging fixators also span a joint. Bridging fixators are more often used with metaphyseal fractures and fractures
+A B associated with severe soft-tissue injuries. Bridging fixators may also be combined with limited K-wire or internal fixation
+Figure 5.6 (A) A displaced transverse fracture of the mid-diaphysis of the middle phalanx resulting from a glancing blow to the dorsum of the long finger. (B) Application for comminuted articular fractures.21,48,49 When bridging joints, of a tension band wire resulting in good interdigitation of the fracture so that it was held care must be taken to avoid unwanted overdistraction.50 Some securely against rotational forces. (From Freeland AE, Jabaley ME, Hughes JL. Stable specialized bridging fixators are hinged to allow mobilization
+Fixation of the Hand and Wrist. New York: Springer-Verlag; 1985:89.) of the spanned joint.51,52 (Fig. 5.9) Relative stability is achieved
+Table 5.1 Techniques for internal fixation
+Interosseous wire (gauge) Kirschner wire (diameter inches) Interosseous (lag) screw (mm) Plate (mm)
+Distal phalanx 28 0.028/0.035 1.3/1.5 N/A
+Middle phalanx 28 0.035 1.3/1.5 1.3/1.5
+Proximal phalanx 26/28 0.045 1.5/2.0 1.5/2.0
+Metacarpal 26 0.045/0.062 1.5/2.0 2.0
+Carpal 24/26 0.045/0.062 1.5/2.0/2.4 2.0/2.4
+Distal radius 2.4/2.7
+
+<<p.175>>
+Treatment/surgical technique 115
+A B C
+Figure 5.7 This 37-year-old male had a saw injury to the palm of the hand. In addition to multiple tendon injuries, he sustained a severe injury to the cartilage of the thumb metacarpophalangeal joint (A). A primary fusion was elected with usage of 90-90 interosseous wires and a supplemental K-wire (B,C).
+Figure 5.8 (A,B) A spanning external
+A B fixator has been applied to this highly comminuted fifth metacarpal shaft fracture. with any method of external fixation and healing occurs with lag screw is not perpendicular to the plane of the fracture, a abundant callus via secondary bone healing. shear force is introduced.
+Interfragmentary lag screws
+Key concept
+Lag screws (Fig. 5.10 & 5.11) provide compression between two fragments to achieve absolute stability. These may be Lagging by technique vs. lagging by design used alone, in combination with another method of fixation, or
+Insertion of a lag screw can be accomplished in two ways. through a plate. Lag screws are most useful in simple oblique
+Lagging by technique relies on screw placement technique or spiral fractures,53 but also may be used to piece together to achieve interfragmentary compression, whereas lagging comminuted fractures. The utility of lag screws is very limited by design applies the design features of the screw to achieve in the fixation of transverse fractures as proper orientation compression. perpendicular to the fracture is difficult. If the trajectory of the
+
+<<p.176>>
+116 SECTION I CHAPTER 5 • Principles of internal fixation
+A B
+C D
+Figure 5.9 Dynamic external fixator. (A) A 35-year-old man sustained a closed base of middle phalangeal fracture of the middle finger and ring finger. (B) Radiograph illustrating the application of dynamic splints to both middle and ring finger. The fracture was reduced by ligamentotaxis (C). (D) Clinical photo illustrating the movement of the proximal interphalangeal joint of the middle and ring fingers with the splint in situ. (Courtesy of and copyright Dr Esther Chow.)
+When placing a lag screw by technique, a proper site the prominence of the screw head, decreasing irritation of the of insertion is selected first (see Fig. 5.10 and Video 5.1 ). overlying soft tissues.
+Ideally, lag screws should be positioned perpendicular to the Finally, the screw length is measured with a depth gauge plane of the fracture. Long spiral fractures may be fixed with and the appropriate length screw is inserted. Visible com- lag screws in different planes, but perpendicular to the frac- pression across the fracture site is frequently observed. Care ture at each position. Screws placed too close to fracture edges should be taken to avoid overcompression. may lead to fracture propagation. In practice, caution must be used when utilizing lag screws
+Second, the near cortex is overdrilled with a drill size in finger fractures especially in the metaphyseal region, as the equivalent to or slightly larger than the outer thread diameter cortex is thin, the bone is soft and the soft tissue overlying the of the planned screw. This allows the screw to “glide” through far side of the fracture is easily irritated if the screw is too long. the near cortex as the screw is tightened. Lagging by design may be achieved by utilizing specially
+Next, the far cortex is drilled with a smaller drill size equiv- designed implants. Two types of screws commonly employed alent to the core diameter of the planned screw. Tapping may are partially threaded screws (Fig. 5.12) and headless com- be done at this stage. However, most modern screws are pression screws. Partially threaded screws have threads at self-tapping. the tip of the screw but no threads below the screw head that
+Next, the near cortex is countersunk. This increases the allows the screw to glide through the near cortex. They may contact area of the screw head on the near cortex, thus dis- be placed after drilling bicortically with the core-diameter tributing the forces more evenly and avoiding the high con- drill and then placing the screw, which saves time intraopera- tact pressure that may lead to fracture propagation from the tively. The utility of partially threaded screws may be limited drill site into the fracture site. Countersinking also decreases by the relatively large size of the implant in many regions of
+
+<<p.177>>
+Treatment/surgical technique 117
+A
+B
+2.4 1.8
+Figure 5.10 Lag screw technique. A long oblique metacarpal fracture (A) is reduced and secured with a
+C D E pointed reduction forceps. (B) A glide hole is drilled perpendicular to the fracture in the near cortex with a
+2.4 2.4 mm drill bit. A drill guide is used to protect adjacent soft tissue and to prevent skating of the drill bit on the bone. (C) The opposite end of this double-ended drill guide inserts into the 2.4 mm gliding hole. It has an internal diameter of 1.8 mm. A concentric 1.8 mm core hole is drilled in the opposite cortex (D). A countersink fashions an area in the proximal half of the dorsal cortex to correspond to and seat the screw head (E). A depth gauge determines the appropriate screw length (F). A
+2.4 mm tap threads the core hole of the opposite cortex (G). A tap sleeve is used to protect the adjacent soft tissues. (This step may be omitted for self-tapping
+F G H screws.) A 2.4 mm screw is inserted. As the screw glides through the proximal hole, its head engages the proximal cortex (H). A second screw is applied in a manner similar to the first but in a plane perpendicular to the long metacarpal axis, thus satisfying the need for
+I a neutralization screw (I). (Redrawn after Freeland AE.
+Hand Fractures: Repair, Reconstruction and Rehabilitation.
+Philadelphia: Churchill Livingstone; 2000:42.) the hand and wrist. Another type of compression screw is the For transverse fractures (Fig. 5.15), the fracture is provision- headless compression screw (Fig. 5.13 and Video 5.2 ). This ally reduced and the plate is affixed to one side of the fracture screw has threads of varying pitches. The threads with greater in a neutralization fashion (holes drilled centrally within the pitch within one fragment lead to more travel per turn within screw holes of the plate). Next, a hole is drilled eccentrically that fragment compared to the finer pitch threads in the other (the portion of screw hole farthest away from the fracture) on fragment (Fig. 5.14). Thus, compression is achieved as the the opposite side of the fracture. As the screw head engages the screw is advanced. A classic example is its use in scaphoid plate, it slides down the incline of the screw hole in the plate, fractures (see Fig. 5.13 and Video 5.2 ). thus causing the screw/plate interface to translate toward the fracture site, leading to interfragmentary compression.
+In oblique fractures (Fig. 5.16), the plate should be affixed
+Compression plating first to the side of the fracture that allows for an acute angle
+Compression plating is a method of obtaining absolute (or axilla) to be created between the undersurface of the plate stability and interfragmentary compression through a specific and the fragment. This allows for the second fragment to be method of plate application. This particular plating method is compressed into the axilla, thus entrapping the fragment and typically employed for oblique or transverse fractures. assisting with reduction and compression. If the opposite
+
+<<p.178>>
+118 SECTION I CHAPTER 5 • Principles of internal fixation
+Head
+Shaft
+Length
+Pitch
+Core diameter
+Figure 5.12 Anatomy of a partially threaded screw.
+A B
+Figure 5.11 This 34-year-old woman sustained an oblique fracture of the ring finger proximal phalanx (A). Absolute stability was achieved through usage of multiple lag screws (B). Note that the screws are placed in different planes, but perpendicular to the fracture at each site. sequence was done and an obtuse angle was created, further compression would lead to shortening and displacement of the fracture. An angled lag screw through the plate placed A B perpendicular to the fracture may be added to provide further interfragmentary compression. Figure 5.13 A 20-year-old woman fell onto her wrist and sustained a left scaphoid fracture (A). A headless compression screw is used for fixation (B). This device allows for interfragmentary compression while avoiding screw-head prominence
+Bridge plating when treating intra-articular fractures.
+Bridge plating (Fig. 5.17) is a useful method of relative stability for stabilization of comminuted metaphyseal and diaphyseal fractures where anatomic reduction is either not possible or would require extensive dissection.54 Ideally, the fracture site should not be opened with this technique to avoid unneces- sary surgical trauma to the surrounding soft tissues and allow
+Figure 5.14 Headless compression screw. Headless compression screws for the preservation of vascularity to the comminuted frag- have threads with variable pitch so that the screw advances at a different rate in ments. Bridge plates are used in a similar manner to that of the proximal and distal bone fragments as the screw is inserted. This achieves an external fixator and can be applied across a joint (Fig. 5.18). compression at the fracture site without the prominence of a screw head at an
+The principal goal is to restore length, alignment, and rotation articular surface.
+
+<<p.179>>
+Treatment/surgical technique 119
+Dorsal view Lateral view
+A
+B
+C
+Plate
+Plate
+D
+Figure 5.15 Compression plate. This illustration demonstrates
+Bone Bone the application of a mini compression plate to a reduced transverse fracture of the mid-metacarpal shaft. The straight miniplate has a graduated bend of about 5° centered at the middle of the plate. (A) Two neutral (centered) screws secure the plate to the left (distal) of the fracture. (B) A drill hole is placed eccentrically away from
+E the fracture site in the first plate hole to the right of the fracture. (C) A screw is inserted in the eccentric drill hole. (D) As the screw is tightened and the screw head engages the plate, translation of the plate and bone in opposite directions causes compression at the fracture site. (E) After compression is obtained, a neutral drill hole is centered in the remaining plate holes. If further compression is desired a second offset hole may be used instead. (F) A neutral screw
+F is inserted, completing the fixation. (Redrawn from Freeland AE. Hand
+Fractures: Repair, Reconstruction and Rehabilitation. Philadelphia:
+Churchill Livingstone; 2000:53.)
+2 1 3 4
+NS NS OS NS
+A B
+2 1 5 3 4
+NS NS CS OS NS
+C
+Figure 5.16 Compression plate – compression screw (CS) within the plate. (A) Lateral view of a short oblique mid-diaphyseal metacarpal fracture in the coronal plane. (B)
+The fracture is reduced and a tension band plate is applied, compressing the fracture. It is essential to place the offset mini compression screw (OS) eccentrically away from the triangle of bone that is compressed into the “axilla” of the miniplate. (C) A large screw is placed across the fracture site, adding compression and stability. (Redrawn from
+Freeland AE. Hand Fractures: Repair, Reconstruction and Rehabilitation. Philadelphia: Churchill Livingstone; 2000:55.)
+
+<<p.180>>
+120 SECTION I CHAPTER 5 • Principles of internal fixation
+A B
+C D
+Figure 5.17 Bridging plate. (A,B) Radiographs showing a comminuted fracture of proximal phalanx of left index finger. (C,D) Bridging plate was placed at the dorsal aspect of proximal phanlanx. (Copyright Dr Margaret Fok.)
+
+<<p.181>>
+Treatment/surgical technique 121
+A
+B
+Figure 5.18 Spanning plate. (A,B) Radiographs showing fracture dislocation of right fifth carpal metacarpal joint (CMCJ) in a 25-year-old man. (C,D) Fracture and joint were reduced and fixed with a locking plate across the CMCJ. It was later removed
+C D when the fracture healed. (Copyright
+Dr Margaret Fok.) of the proximal and distal fragments. Healing is indirect via Video 5.3 ). Special threads on the screw heads themselves callus formation. Alternatively, if inadequate bone is thought allow for interdigitation with threads located within the to be present to allow healing, this technique may be supple- screw hole of the plate.2 The resultant angular stable con- mented with a staged bone grafting procedure to stimulate struct is no longer reliant on screw thread purchase within healing (Fig. 5.19). The bridge plate concept is a powerful one, bone and may present an advantage in osteoporotic bone or but the drawback is that an additional surgery is necessary for in low-density metaphyseal bone. Failure of this construct is the removal of the implants. not at the screw/plate interface, but rather would represent catastrophic failure of the entire construct from the bone.
+Furthermore, because purchase within the far cortex is not
+Locked plating mandatory, screws may be used in a unicortical fashion, thus
+Locking plates allow for the creation of angular stable avoiding soft-tissue irritation in the tissues overlying the far constructs to share load across a healing fracture (see side of the fracture.
+
+<<p.182>>
+122 SECTION I CHAPTER 5 • Principles of internal fixation fracture site.1,7 In certain circumstances such as the protection of any tendon repairs or the presence of associated injuries, the addition of external splints may be applied postopera- tively to allow for controlled movement.7
+Immobilization following fracture fixation may be done for several reasons including: need to protect the soft tissues during initial wound healing, desire to mitigate the possibility of secondary loss of reduction, protection of any neurovascu- lar repairs, and inability of the patients to follow the rehabili- tation protocol (e.g., children).
+Joint immobilization following fracture fixation may result in increased stiffness due to either tendon adhesions or capsu- lar contraction. In the setting of articular fractures, unwanted alterations in cartilage physiology occur with immobilization.
+Several studies have showed a protective effect of early motion on cartilage following articular injury.55,56 Furthermore, some
+Figure 5.19 Bridge plate. A complicated fracture in the first metacarpal with degree of micromotion across the fracture site may be ben- comminution and bone loss has been excised and filled with an autogenous graft. eficial for fracture healing, as illustrated in the examples of
+This plate provides a modicum of compression and screws through it further stabilize bridge plating and external fixation. This micromotion facil- the graft. (Reproduced with permission from Freeland AE, Jabaley ME, Hughes JL. itates callous formation through the secondary bone healing
+Stable Fixation of the Hand and Wrist. New York: Springer-Verlag; 1986:248.) pathway.
+Summary
+Locked plates may be applied in a variety of methods, depending on the particular fracture pattern (see Fig. 5.17 & Hand surgeons must be familiar with various aspects of
+5.18). Compression, if desired, may be achieved through lag proper fracture care and fixation. Decisions regarding optimal screws (either outside or through the plate) or usage of non- treatment rely heavily on careful consideration of patient- locked eccentrically placed compression screws (depending related factors and a detailed analysis of fracture morphology. on plate selected). Once operative management is chosen, a myriad of options are available. Comprehensive preoperative planning should be done to shorten operative times and ensure that adequate
+Postoperative care instrumentation is available. The type of stability desired, planned operative sequence, and desired implants should all
+The hand and wrist are prone to stiffness. Where possible, fix- be included in the preoperative plan. A thorough understand- ation should be stable enough to allow for early postoperative ing of the key concepts underlying proper operative fracture mobilization without allowing unintended motion across the care should lead to excellent surgical outcomes.
+Access the reference list online at Elsevier eBooks+
+
+<<p.183>>
+References 122.e1
+24. Giordano BD, Ryder S, Baumhauer JF, DiGiovanni BF. Exposure to
+References direct and scatter radiation with use of mini-c-arm fluoroscopy.
+J Bone Joint Surg Am. 2007;89:948–952.
+1. Harness NG, Meals RA. The history of fracture fixation of the hand 25. Sinha S, Evans SJ, Arundell MK, Burke FD. Radiation protection and wrist. Clin Orthop Relat Res. 2006;445:19–29. issues with the use of mini C-arm image intensifiers in surgery in
+2. Mudgal CS, Jupiter JB. Plate and screw design in fractures of the the upper limb. Optimisation of practice and the impact of new hand and wrist. Clin Orthop Relat Res. 2006;445:68–80. regulations. J Bone Joint Surg Br. 2004;86:333–336.
+3. Henry MH. Fractures of the proximal phalanx and metacarpals in 26. Soong M, Got C, Katarincic J, Akelman E. Fluoroscopic evaluation the hand: preferred methods of stabilization. J Am Acad Orthop of intra-articular screw placement during locked volar plating of
+Surg. 2008;16:586–595. the distal radius: a cadaveric study. J Hand Surg Am.
+2008;33:1720–1723.
+4. Helfet DL, Haas NP, Schatzker J, et al. AO philosophy and principles of fracture management-its evolution and evaluation. 27. Marsland D, Hobbs CM, Sauve PS. Volar locking plate fixation of
+J Bone Joint Surg Am. 2003;85-A:1156–1160. distal radius fracture: use of an intra-operative “carpal shoot through” view to identify dorsal compartment and distal
+5. Logters TT, Lee HH, et al. Proximal phalanx fracture management. radioulnar joint screw penetration. Hand. 2014;9:516–521.
+Hand. 2017;13:376–383.
+28. Vaiss L, Ichihara S, et al. The utility of the fluoroscopic skyline view
+6. Fok MWM, Ip WY, et al. Ten year results using a dynamic treatment during volar locking plate fixation of distal radius fractures. J Wrist for proximal phalangeal fractures of the hands. Orthopedics. 2013;36:
+Surg. 2014;3:245–249.
+348–352.
+29. Culp RW, Johnson JW. Arthroscopically assisted percutaneous
+7. Hardy MA. Priciples of metacarpal and phalangeal fracture fixation of Bennett fractures. J Hand Surg Am. 2010;35:137–140. management: a review of rehabilitation concepts. J Orthop Sports
+Phys Ther. 2004;34:781–799. 30. del Pinal F. Technical tips for (dry) arthroscopic reduction and internal fixation of distal radius. J Hand Surg Am. 2011;36:
+8. Wukich DK, Lowery NJ, McMillen RL, Frykberg RG. Postoperative
+1694–1705. infection rates in foot and ankle surgery: a comparison of patients with and without diabetes mellitus. J Bone Joint Surg Am. 31. Doi K, Hatori Y, et al. Intra-articular fractures of the distal aspect of
+2010;92:287–295. the radius: arthroscopically assisted reduction compared with open reduction and internal fixation. J Bone Joint Surg Am. 1999;81:
+9. Cowie J, Anakwe R, McQueen M. Factors associated with one year
+1093–1110. outcome after distal radius fracture treatment. J Orthop Surg.
+2015;23(1):24–28. 32. Yamazaki H, Uchiyama S, et al. Arthroscopic assistance does not improve the functional or radiographic outcome of unstable
+10. Katz MA, Beredjiklian PK, Bozentka DJ, Steinberg DR. Computed intra-articular distal radial fractures treated with a volar locking tomography scanning of intraarticular distal radius fractures: does plate: a randomized controlled trial. Bone Joint J. 2015;97:957–962. it influence treatment. J Hand Surg Am. 2001;26(3):415–421.
+33. Pomares G, Strugarek-Lecoanet C, Dap F. Dautel. Bennett fracture:
+11. Welling RD, Jacobson JA, et al. MDCT and radiography of wrist arthroscopically assisted percutaneous screw fixation versus open fractures: radiographic sensitivity and fracture patterns. AJR Am surgery: functional and radiological outcomes. Orthop Traumatol
+J Roentgenol. 2008;190:10–16.
+Surg Res. 2016;102:357–361.
+12. Jorgsholm P, Thomsen N, et al. MRI shows a high incidence of
+34. Burnier M, Le Chatelier Riquier M, Herzberg G. Treatment of carpal fractures in children with posttraumatic radial sided wrist intra-articular fracture of distal radius fractures with fluoroscopic tenderness. Acta Orthop. 2016;87:533–537. only or combined with arthroscopic control: a prospective
+13. Agee JM. Distal radius fractures. multiplanar ligamentotaxis. Hand tomodensitometric comparative study of 40 patients. Orthop
+Clin. 1993;9:577–585. Traumatol Surg Res. 2017;104:89–93.
+14. Dee W, Klein W, Rieger H. Reduction techniques in distal radius 35. Bagby GW, Janes JM. The effect of compression on the rate of fractures. Injury. 2000;31:48–55. fracture healing using a special plate. Am J Surg. 1958;95:761–771.
+15. Newington DP, Davis TRC, Barton NJ. The treatment of dorsal 36. Perren SM, Huggler A, Russenberger M, et al. The reaction of fracture dislocation of the proximal interphalangeal joint by closed cortical bone to compression. Acta Orthop Scand Suppl. 1969;125: reduction and Kirchner wire fixation: a 16 year follow up. J Hand 19–29.
+Surg Eng. 2001;26:537–540.
+37. Belsky MR, Eaton RG, Lane LB. Closed reduction and internal
+16. Corkum JP, Davison PG, Lalonde DH. Systematic review of the best fixation of proximal phalangeal fractures. J Hand Surg Am. evidence in intramedullary metacarpal fractures. Hand. 2013;8: 1984;9:725–729.
+253–260.
+38. Gregory S, Lalonde DH, Fung Leung LT. Minimally invasive finger
+17. Dowdy PA, Patterson SD, King GJ, et al. Intrafocal (Kapandji) fracture management: wide-awake closed reduction, K wire pinning of unstable distal radius fractures: a preliminary report. fixation, and early protected movement. Hand Clin. 2013;30:7–15.
+J Trauma. 1996;40:194–198.
+39. Allende BT, Engelem JC. Tension-band arthrodesis in the finger
+18. Kapandji A. [Internal fixation by double intrafocal plate. Functional joints. J Hand Surg Am. 1980;5:269–271. treatment of non articular fractures of the lower end of the radius
+40. Jupiter JB, Sheppard JE. Tension wire fixation of avulsion fractures (author’s transl)] [in French]. Ann Chir. 1976;30:903–908. in the hand. Clin Orthop Relat Res. 1987:113–120.
+19. Kapandji A. [Intra-focal pinning of fractures of the distal end
+41. Safoury Y. Treatment of phalangeal fractures by tension band of the radius 10 years later] [in French]. Ann Chir Main. 1987;6: wiring. J Hand Surg Br. 2001;26:50–52.
+57–63.
+42. Pehlivan O, Kiral A, Solakoglu C, et al. Tension band wiring of
+20. Silverman AT, Paksima N. Biplanar Kapandji intrafocal pinning unstable transverse fractures of the proximal and middle phalanges of distal radial fractures. Am J Orthop (Belle Mead NJ). 2004;33: of the hand. J Hand Surg [Br]. 2004;29:130–134.
+40–41.
+43. Lister G. Intraosseous wiring of the digital skeleton. J Hand Surg
+21. Trumble TE, Wagner W, Hanel DP, et al. Intrafocal (Kapandji)
+Am. 1978;3:427–435. pinning of distal radius fractures with and without external fixation. J Hand Surg Am. 1998;23:381–394. 44. Agee JM. External fixation. Technical advances based upon multiplanar ligamentotaxis. Orthop Clin North Am. 1993;24:265–274.
+22. Athwal GS, Bueno Jr RA, Wolfe SW. Radiation exposure in hand surgery: mini versus standard C-arm. J Hand Surg Am. 2005;30: 45. Agee JM. Application of multiplanar ligamentotaxis to external
+1310–1316. fixation of distal radius fractures. Iowa Orthop J. 1994;14:31–37.
+23. Giordano BD, Baumhauer JF, Morgan TL, Rechtine 2nd GR. 46. Emami A, Mjoberg B. A safer pin position for external fixation of
+Patient and surgeon radiation exposure: comparison of standard distal radial fractures. Injury. 2000;31:749–750. and mini-C-arm fluoroscopy. J Bone Joint Surg Am. 2009;91: 47. Eichenbaum MD, Shin EK. Nonbridging external fixation of distal
+297–304. radius fractures. Hand Clin. 2010;26:381–390, vi–vii.
+
+<<p.184>>
+122.e2 SECTION I CHAPTER 5 • Principles of internal fixation
+48. Weil WM, Trumble TE. Treatment of distal radius fractures with 53. Horton TC, Hatton M, Davis TR. A prospective randomized intrafocal (kapandji) pinning and supplemental skeletal controlled study of fixation of long oblique and spiral shaft stabilization. Hand Clin. 2005;21:317–328. fractures of the proximal phalanx: closed reduction and
+49. Egol K, Walsh M, et al. Briding external fixation and supplementary percutaneous Kirschner wiring versus open reduction and lag
+Kirchner wire fixation versus volar locking plating for unstable screw fixation. J Hand Surg Br. 2003;28:5–9. fractures of the distal radius – a randomized prospective trial. 54. Hanel DP, Lu TS, Weil WM. Bridge plating of distal radius
+Bone Joint J. 2008;90:1214–1221. fractures: the Harborview method. Clin Orthop Relat Res.
+50. Loebig TG, Badia A, Anderson DD, Baratz ME. Correlation of wrist 2006;445:91–99. ligamentotaxis with carpal distraction: implications for external 55. Salter RB, Simmonds DF, Malcolm BW, et al. The biological fixation. J Hand Surg Am. 1997;22:1052–1056. effect of continuous passive motion on the healing of full-
+51. Hove LM, Krukhaug Y, Revheim K, et al. Dynamic compared with thickness defects in articular cartilage. An experimental static external fixation of unstable fractures of the distal part of the investigation in the rabbit. J Bone Joint Surg Am. 1980;62: radius: a prospective, randomized multicenter study. J Bone Joint 1232–1251.
+Surg Am. 2010;92:1687–1696. 56. Salter RB. The physiologic basis of continuous passive motion for
+52. Ng CY, Oliver CW. Fracture of the proximal interphalangeal joint of articular cartilage healing and regeneration. Hand Clin. the fingers. J Bone Joint Surg Br. 2009;91:705–712. 1994;10:211–219.
+

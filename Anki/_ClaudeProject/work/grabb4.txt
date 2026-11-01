@@ -1,0 +1,753 @@
+### Grabb ch. 4: Principles of Flap Design and Application  (PDF pp.128-158, grabb9)
+<<p.128>>
+CHAPTER 4 Principles of Flap Design
+and Application
+Kevin Chen and Neil Tanna
+
+
+ KEY POINTS
+
+         Understanding the defect will guide flap design and
+         selection.
+         Flap design and selection should take into consideration
+         both donor and recipient needs.
+         Flap classification is imperfect but regardless can help
+         guide flap design.
+         New technological tools can assist with flap design.
+
+
+What is plastic surgery? One hundred surgeons may give you one
+hundred different answers. As a specialty without a specific organ
+system, we rely instead on a set of principles to navigate the entire
+body. Knowledge of flaps is important for knowledge of plastic
+surgery. At their most basic essence, flaps are a body of tissue with
+its own blood supply that can be raised and moved. Though simple
+in description, flaps are the armamentarium that the plastic surgeon
+brings to any complex problem, anywhere from mandible
+reconstruction to facelifts.
+
+HISTORY
+Flaps have been inextricably linked to plastic surgery since around
+800 bc, when Sushruta documented both the first plastic surgery and
+the first flap in his seminal treatise on medicine, Sushruta Samhita.1,2
+With his description of what has become known as the “Indian
+method” of nasal reconstruction through the use of a pedicled flap,
+<<p.129>>
+Sushruta has become known as the “Father of Plastic Surgery.” Half
+a millennium before Hippocrates was even born, Sushruta described
+cutting a pattern to match the defect using a creeper leaf and using
+the pattern to plan the size of the transferred tissue. Though
+Sushruta’s initial description involved the use of a cheek flap, the
+“Indian method” had morphed to the use of forehead skin by the
+early ad and had made its way to Europe by the 18th century (Figure
+4.1).2
+<<p.130>>
+FIGURE 4.1.       A. Early example of design and
+reconstruction of the nose using the Indian Method. B.
+Inset of the flap from the forehead using the Indian
+Method. (A. From Indian method of surgical restoration of
+the nose B.L. to Mr Urban, concerning Cowasjee, a man
+who had his nose reconstructed with the aid of plastic
+surgery. 1764. Wellcome Collection. Public Domain.
+https://wellcomecollection.org/works/rs4aekkb). B. (From
+Carpue JC. An Account of Two Successful Operations for
+Restoring a Lost Nose from the integuments of the
+forehead in the cases of two officers of His Majesty’s
+Army; to which are prefixed historical and physiological
+remarks on the nasal operation; including descriptions of
+the Indian and Italian methods. 1816. Wellcome
+Collection.                 Public               Domain.
+https://wellcomecollection.org/works/bywk8uhq)
+<<p.131>>
+   These early flaps were largely thought to be based on “random”
+blood supply, which limited the size and scope of successful flaps.
+Large flaps went on to either partial or complete flap necrosis and
+flaps were designed with the tenet that the length could not be
+greater than 1.5× the width. In the 1960s and 1970s, the work of
+Milton on porcine skin flaps demonstrated that known blood vessels
+can support long narrow skin flaps3 and was supported by the work
+of McGregor, who described both the forehead flap and the groin
+flap.4 Axial skin flaps fell by the wayside as flaps based on muscles
+grew in popularity. This was reinforced with the development of the
+operative microscope in the 1960s, and free muscle and skin/muscle
+flaps seemed to offer a flexible solution for most reconstructive
+problems. Muscle flaps proved to be a reliable workhorse and were
+seemingly endless in sources across the body. However, the
+morbidity of muscle deficit in the donor site as well as unsightly
+muscle bulk at the recipient site led innovative surgeons to opt for
+perforator flaps based solely on an artery perforating through the
+muscle to the skin.5-7 This made it possible to leave the muscle
+intact in the donor site with preserved innervation and vascular
+supply.
+
+FLAP NOMENCLATURE AND CLASSIFICATION
+The system by which flaps have come to be named and classified
+seems to follow the nebulous and fluid nature of plastic surgery itself.
+Some flaps are named after the region of the body from which they
+are harvested, such as an anterolateral thigh flap, whereas some
+flaps are named after their blood supply, like a deep inferior
+epigastric artery perforator flap. To further confuse the surgeon,
+classifications are frequently overlapping. Nonetheless, the
+vocabulary to describe flaps is necessary to help guide flap selection
+as well as facilitate communication with other medical professionals.
+Overall, flaps are named and classified by a few core characteristics
+that also guide flap design and selection: flap content, blood supply,
+method of transfer/movement of the flap, and manipulation.
+
+Flap Content
+<<p.132>>
+The plastic surgeon’s mantra is to “replace like with like.” As such,
+assuming the patient has no comorbid factors that would steer the
+surgeon’s decision, the first step toward flap selection is an
+evaluation of what is missing in the defect (skin, functional muscle,
+bone, cartilage, fascia). Flaps are similarly classified by what tissues
+are included. When selecting flaps, they should be designed to
+include the necessary tissue to best replace what has been taken.
+Flaps can thus be classified based on what tissues they include.
+   Some of the simplest flaps contain only skin and the subcutaneous
+tissue, which are termed cutaneous flaps. Selection of cutaneous
+flaps generally considers skin quality, thickness, and hair-bearing
+status to match the surrounding skin. Taking fascia with the skin and
+soft tissue then categorizes the flap as a fasciocutaneous flap. The
+inclusion of fascia improves the vascularity of the flap through
+inclusion of the prefascial and subfascial plexus. Fascial flaps or
+adipofascial flaps can be raised without the overlying skin and offer
+thin flaps that can be skin grafted and are easily contoured to even
+complicated anatomical topography. A temporoparietal fascia flap for
+ear reconstruction is a good example of this concept, as the fascia-
+only flap is pliable and thin enough to display even the nuanced
+topography of an ear.
+   Muscle flaps harvest muscle with its blood supply. If these are
+harvested with the overlying skin, they become myocutaneous
+flaps. As mentioned before, given the abundance of option and
+consistency in vascular supply, muscle and myocutaneous flaps are
+a workhorse of reconstructive surgery and have been extensively
+studied. In 1981, Mathes and Nahai formulated what is now the
+accepted classification of muscle flaps based on the type of vascular
+supply, which will be discussed later in this chapter. Dynamic muscle
+flaps can also be harvested to provide volitional movement to an
+area where muscle or nerve has been sacrificed. Temporalis muscle
+can be transferred regionally to provide dynamic smile
+reconstruction. Innervated free gracilis muscle flaps can be
+harvested with their branch of the obturator nerve to provide dynamic
+muscle all over the body including smile or forearm reconstruction.
+<<p.133>>
+  If the defect has a large segment of missing bone, flaps containing
+bone may be needed to provide structural support. These are known
+as osseous flaps. Fibula flaps based on the peroneal artery are a
+common source of vascularized bone for head and neck bony
+reconstruction as well as numerous other sites around the body.
+When additional soft tissue is needed, osteocutaneous flaps ,
+which include a skin paddle, or osteomyocutaneous flaps , which
+contain skin and muscle, can be harvested.
+  More recently, flaps that carry lymphatic nodes and vessels have
+been designed to help treat regions where lymphatics have been
+disrupted. These are known as vascularized lymph node transfers
+and can be effective in treating lymphedema. Omental flaps are a
+source of vascularized lymph node transfer.8
+
+Blood Supply
+The great Sir Harold Gillies once said, “Plastic surgery is a constant
+battle between blood supply and beauty.”9 In accordance with Gillies’
+statement, knowledge and understanding of flap blood supply will
+help guide flap selection to ultimately maximize the esthetic outcome
+of both the recipient and donor site. For cutaneous flaps, the blood
+supply is generally categorized into random or axial. Random
+pattern blood supply lacks a known arterial vessel and is based on
+the subdermal plexus for perfusion (Figure 4.2). Without a more
+robust blood supply, traditionally these flaps have been designed to
+be no longer than three times the width of the base of the flap, or the
+so-called 3:1 rule. Axial flaps carry a known arterial blood supply,
+generally along its longitudinal axis (Figure 4.3). The size of an axial
+flap is limited only by the vessel’s angiosome, which is the territory of
+tissue that is supplied by a vessel.10 Axial flaps can be further
+subdivided into perforator flaps. If we consider the random blood
+supply of the subdermal plexus to be the most microform of blood
+supplies to the skin and an axial vessel to be the most macroform,
+then a perforator flap that is based on a single perforating vessel
+from an axial vessel is somewhere in the middle. The concept of an
+angiosome can then be applied to perforator flaps, and the maximum
+<<p.134>>
+flap size based on a perforator then becomes a perforasome, which
+is the territory of tissue supported by that perforator (Figure 4.4).11
+
+
+
+
+     FIGURE 4.2.       Dermal plexus blood supply. (From
+     Blausen.com staff (2014). Medical gallery of Blausen
+     Medical      2014.        WikiJ     Med.        1(2).
+     doi:10.15347/wjm/2014.010.)
+<<p.135>>
+     FIGURE 4.3 Nasal reconstruction with an axially based
+     nasolabial flap (A , “before”; B , “after”).
+
+
+
+
+     FIGURE 4.4. Representation of the angiosome and
+     perforasome concept. All of this skin would be supplied by
+     one angiosome, and each color represents the skin
+     supplied by one perforasome.
+
+  Flaps carrying different tissues have different blood supply
+classifications. Bringing fascia with a flap inherently increases the
+<<p.136>>
+blood supply, as was discovered by Ponten in 1981.12 The blood
+supply of fasciocutaneous flaps subsequently underwent numerous
+iterations of classification. These flaps were initially classified by
+Cormack and Lamberty in 1984 based on the pattern of
+vascularization from the perforators.13 In 1986, Nakajima grouped
+them based on the path and tissue that the perforator traveled to
+reach the skin.14 In modern discussion, these groups are generally
+simplified into direct cutaneous perforators, which carry a direct
+pedicle to fascia and skin; septocutaneous perforators, which travel
+through a muscular septum without entering the muscle itself; and
+musculocutaneous perforators, which traverse a section of muscle
+before reaching fascia/skin (Figure 4.5).
+
+
+
+
+     FIGURE 4.5 Perforator types: Purple: Direct Cutaneous
+     perforator; Blue: Musculocutaneous Perforator; Green:
+     Septocutaneous Perforator.
+
+  Muscle flaps usually can have variable types and sizes of vessel
+supplying them. They are classified by not only the type of blood
+vessel supplying them but also whether the vessel can support the
+entirety of the muscle flap. This classification was first developed by
+<<p.137>>
+Mathes and Nahai in 1981 (Figure 4.6) and is still widely used
+today.15
+<<p.138>>
+FIGURE 4.6 Mathes and Nahai classification of muscle
+vasculature. Type 1: One vascular pedicle; Type 2: One
+dominant vascular pedicle, one minor pedicle; Type 3: two
+dominant pedicles; Type 4: segmental vascular pedicles;
+<<p.139>>
+     Type 5: One dominant pedicle and secondary segmental
+     pedicles.
+
+   Broadly speaking, the blood supply of any flap can be categorized
+as pedicled or free. A pedicled flap remains attached to its vascular
+supply. For pedicled flap selection, it is crucial for the reconstructive
+surgeon to accurately estimate the reach of any given flap; the last
+thing any surgeon wants to encounter in the operating room is a
+well-raised flap that does not adequately reach the defect. For flaps
+in general, the more isolated the vascular pedicle is from its
+surrounding soft tissue, the greater the freedom of movement of the
+flap. When this concept is carried to the extreme, the flap can be
+taken as a free flap , which has a transected blood supply which is
+then anastomosed to a new blood supply near the recipient site.
+Provided there is a recipient vessel, free flaps offer great flexibility in
+not only movement but also donor site choice, as the surgeon is no
+longer limited by the reach of a flap.
+   Classically, flaps are always raised based on anterograde arterial
+flow; however, certain flaps can be based on reverse or retrograde
+flow. A common example of this is the reverse radial forearm flap,
+which is based on flow from the ulnar artery across the palmar arch
+and then retrograde up the radial artery (Figure 4.7).16
+<<p.140>>
+     FIGURE 4.7. A reverse radial forearm flap based on
+     retrograde flow across the palmar arch. A. Defect; B.
+     Designed on flap on volar forearm; C. Elevated flap; D.
+     Inset flap.
+
+   The blood supply of a flap can also be altered to be more robust
+and for a greater amount of tissue to be harvested. One of the oldest
+techniques is the delay phenomenon. The delay phenomenon
+occurs when a sublethal amount of ischemia is applied to the flap,
+typically through partial elevation and division of a portion of the
+blood supply, which then stimulates dilation of the remaining blood
+supply and preconditions the flap to ischemia. A delayed flap can be
+useful when there is concern for the ultimate perfusion of the flap. A
+well-studied example of this is the increased success in pedicled
+transverse rectus abdominis myocutaneous (TRAM) flaps when the
+superficial and deep inferior epigastric arteries are ligated at a
+preliminary stage, forcing the flap to survive on the superior
+epigastric vessels.17
+<<p.141>>
+   Other techniques to improve blood flow to a flap include
+supercharging or turbocharging the flap (Figure 4.8). These are
+two related but distinct techniques. Supercharging a flap augments
+the vascular flow with an unrelated source vessel. Turbocharging a
+flap siphons off flow from a vessel already intrinsic to the flap
+territory, usually to distribute blood to an otherwise more ischemic
+portion of the flap.18
+
+
+
+
+     FIGURE 4.8       A supercharged and turbocharged flap.
+     Green: Supercharging from an external blood supply;
+     Blue: Turbocharging by connecting an inherent blood
+     supply.
+
+   For more complex defects, the reconstructive surgeon can look to
+compound flaps , which consist of multiple tissue components
+linked together to facilitate simultaneous transfer to a recipient site.19
+Composite flaps are the most commonly used compound flaps and
+consist of multiple tissue types supported by a singular vascular
+source. For example, myocutaneous flaps such as latissimus dorsi
+flaps carry both muscle and skin based on the same pedicle, and
+similarly osteocutaneous flaps such as fibula flaps carry both bone
+<<p.142>>
+and skin on one pedicle. For complex defects that require multiple
+kinds of tissue, composite flaps are necessary. Conjoined flaps are
+flaps that are connected through a common physical boundary but
+are too large to be maintained on a single vascular pedicle and thus
+maintain their independent blood supply.19 Conjoined flaps can be
+used to harvest extremely large flaps to fill large defects. A large
+TRAM flap harvested on both deep inferior epigastric arteries would
+be considered a conjoined flap. With the advent of the perforasome
+theory, any flap harvested on multiple perforators could be
+considered a conjoined flap. Chimeric flaps , also known as
+polyflaps, consist of multiple otherwise independent flaps that can be
+harvested by tracing their pedicles to a single source vessel. The
+most common source of chimeric flaps is the subscapular vessel
+system, as it feeds independent pedicles to fascia, muscle, skin, and
+bone.19
+
+Method of Transfer and Movement
+After determining the amount and type of tissue to be replaced in the
+defect, an important question for the reconstructive surgeon
+becomes: “How will I get the tissue to this defect?” In general, flaps
+can come from local, regional, or distant tissues. When describing
+local flaps, the method of transfer is frequently used to describe the
+flap options (Table 4.1). Regional flaps come from further away and
+thus typically require larger movements, but can still be broadly
+categorized into rotation, advancement, and transposition. Local
+flaps can be islandized on a small perforator; however, more
+commonly, these islandized flaps are regional (Figure 4.9). Distant
+flaps typically harvest a free flap. However, with enough creativity as
+well as freedom of movement of either the donor or recipient site,
+distant tissue can be attached to a recipient site while still attached
+to its site of origin, allowed to heal, then detached in a second stage.
+Groin flaps to cover the hand are a still used example of these tubed
+flaps. Some of the earliest descriptions of nasal reconstruction by
+Branca and Tagliacozzi in the 15th and 16th centuries involved the
+use of a distant tubed arm flap from the nose (Figure 4.10).20
+<<p.143>>
+TABLE 4.1. CLASSIFICATION OF FLAPS BY MOVEMENT
+TYPE
+
+
+Flap
+              Subtypes     Images
+Movement
+Rotation      Rotation
+
+
+                              FIGURE            4.1
+                              Rotation flap.
+
+
+
+
+                              FIGURE            4.2
+                              Rotation     flap.   A.
+                              Defect; B. Design of
+                              rotation flap; C. Inset
+                              and Closure.
+
+Advancement   V-to-Y
+              Keystone
+              Bipedicled
+
+
+
+
+                              FIGURE 4.3 V-to-Y
+                              advancement.
+<<p.144>>
+                           FIGURE           4.4
+                           Karapandzic bilateral
+                           musculocutaneous
+                           advancement flaps.
+                           A.     Defect;     B.
+                           Advancement       and
+                           inset.
+
+Transposition   Z-plasty
+                Rhomboid
+                Bilobed
+                           FIGURE 4.5        Z-
+                           plasty Transposition
+                           flaps.
+
+
+
+
+                           FIGURE            4.6
+                           Rhomboid
+                           transposition flap. A.
+                           Planned excision with
+                           flap   marking;   B.
+                           Defect with flap; C.
+                           Flap transposed and
+                           inset.
+<<p.145>>
+FIGURE    4.9.    An   islandized   thoracodorsal   artery
+perforator flap for axillary reconstruction. A. Defect; B.
+Islandized flap, arrow marks perforator; C. Flap inset and
+closed.
+<<p.146>>
+FIGURE 4.10 Sixteenth century depiction of a tubed flap
+from the arm to nose. (From Tagliacozzi G. On the surgical
+<<p.147>>
+     restoration of defects by grafting. 1597. Wellcome
+     Collection.             Public             Domain.
+     https://wellcomecollection.org/works/h8dvadad)
+
+
+Manipulation
+If necessary, flaps can be manipulated prior to transfer and can be
+classified based on the techniques used to do so. Tissue expansion
+is a useful tool that allows for greater tissue coverage on the same
+vascular pedicle. The stretch of expansion induces both mechanical
+and biologic creep, which increases cellular proliferation and
+angiogenesis. Dermis becomes thinned, epidermis thickens, and
+overall the skin is thinner.21
+   As discussed previously in the chapter, surgical delay involves
+division of a portion of the vascular supply at the initial stage,
+stimulating vessel dilation across choke points and improving flow
+across the remaining blood supply.
+   Prefabrication and prelamination are manipulation terms that
+are frequently confused and conflated. Prefabrication as a term was
+first used in 1981 by Shen and specifically refers to
+neovascularization of a segment of a tissue through implantation of a
+vascular pedicle.22 Second stage will then transfer the flap based on
+that same pedicle. Prelamination describes implantation of a device
+or other tissue types in the flap prior to transfer without any
+manipulation of blood supply. Commonly, this is employed to implant
+cartilage grafts in a flap prior to reconstruction in the head and neck
+region.23
+
+FLAP DESIGN AND CHOICE
+Considering all the classifications mentioned allows us as plastic
+surgeons to select the best flap to suit the defect and patient.
+Ultimately, the goal will always be to maximize the functional and
+esthetic result of both the recipient and donor site.
+
+Evaluation of Defect
+<<p.148>>
+Before planning any sort of reconstruction, the first step is to decide
+what is or will be missing. With improved screening and imaging
+modalities, the ideal reconstructive plan begins well before the defect
+is created. More accurately designed flaps with the use of adjunct
+modalities will be discussed later in the chapter. While this is the
+ideal, there will always be situations in which a surgeon encounters a
+defect they have never seen before. When evaluating a defect, the
+reconstructive surgeon should determine what tissue is lost. This
+should be a detailed, thoughtful analysis that considers not only type
+of tissue but also quality, for example, recognizing skin loss and also
+skin color, thickness, and hair-bearing status. After determination of
+tissue loss should come the determination of the loss of function,
+which may include functional muscle sacrifice, loss of tooth-bearing
+segments of bone, or loss of lymphatic drainage. Looking more
+holistically, evaluation of a defect should additionally include
+evaluation of the overall health status of the patient. Not every
+patient is healthy enough to undergo a lengthy free flap procedure,
+and certainly, individual patient factors such as weight, diabetes,
+smoking status, and clotting disorders will affect the success of any
+given reconstructive option. If risk factors to the patient or flap are
+high, it is prudent to go with simpler, shorter reconstructions.
+   It is important to ensure that the defect is ready for reconstruction
+prior to transfer of a flap. The wound should be adequately debrided
+of necrotic tissue, excess granulation, and otherwise nonviable
+material. If there is sign of infection, the wound should be irrigated
+copiously, and thought should be given to delaying reconstruction
+until infection is fully cleared. Similarly, for oncologic defects, if there
+is concern for pathologic margins, the wound should be temporized
+with dressing or allograft skin substitute. When margins are
+confirmed to be clear, final flap reconstruction can proceed. If
+planning for free flap, it is also essential to identify anatomically
+proximate arterial and venous supply of sufficient caliber that will be
+able to sustain the inflow and outflow of the flap. If these are not
+identifiable, then consideration can be given to performing vein grafts
+or arteriovenous loop to reach a more a distant vessel set.24 Poor
+planning and inadequate preparation of the recipient site can lead to
+reconstructive failure despite a healthy and viable flap harvest.
+<<p.149>>
+  When the surgeon is ready to start designing the flap, accurate
+measurements must be taken of length, width, and depth, which can
+be achieved with simple measurement with a ruler or the use of
+template that can then be transferred to the donor site.
+
+Flap Selection
+Evaluation of the defect as previously mentioned will help guide flap
+and donor site selection. Given their proximity to the wound, local
+flaps typically have the best tissue quality match with regard to skin
+color and thickness; however, depending on the size and location of
+the defect, especially in a high-demand region like the face, local
+tissue may be inadequate. If local flaps are found to be lacking,
+broadening the search to regional and distant flaps significantly
+increases the options available. When faced with such a large
+selection, looking to our flap classifications can help filter through
+flaps that will be helpful. First, tissue classification should filter out
+any flaps that do not contain the requisite tissue types. Of the flaps
+that contain the needed tissue, the surgeon should consider whether
+the tissue is of similar quality. For example, for flaps that contain
+skin, this would include consideration of color, thickness, hair growth,
+and texture; for bony flaps, considerations of bony strength and
+adequacy of bone stock for potential implants are important.
+   Secondly, flap blood supply will help guide selection. For pedicled
+flaps, the vascular leash of the selected flap must allow for the flap to
+reach the defect. Consideration of free flaps should include the
+caliber and length of the pedicle, which should match the caliber of
+the recipient vessel as best as possible and allow for the flap to
+reach the defect from the site of anastomosis.
+   Thirdly, if flap manipulation is required, then this should be
+planned around the site selection. Compound flaps like chimeric
+flaps have blood supply requirements and usually come from the
+subscapular or circumflex femoral arterial systems. Conjoined flaps
+require a body of tissue that is supplied by two major blood vessels.
+  Selection of the donor site should consider ease of access during
+surgery; positional changes should be avoided if possible.
+Furthermore, design of the flap should consider the residual defect
+<<p.150>>
+after harvest. Most commonly, these defects are closed primarily,
+and scars should be designed to sit within resting skin tension lines.
+Hiding scars within clothing lines is also ideal. If a muscle flap is
+needed, functional loss from harvest of the flap should be discussed
+and considered; if possible, muscles with redundant function should
+be chosen.
+
+Adjunctive Tools
+Technology has availed the reconstructive surgeon with numerous
+adjuncts to assist in flap design and selection. Preoperatively, these
+tools are helpful for evaluating the blood supply to any planned flap.
+One of the simplest methods is through handheld or ultrasound
+doppler, which will allow localization of blood vessels. For most
+perforator evaluations, an 8- to 10-MHz probe should be used.
+Lower frequencies have too much soft-tissue penetration and may
+be capturing deeper vessels that are not relevant.25 More
+complicated reconstructions may warrant CT angiography to further
+visualize all of the vessels. This has become popular for evaluating
+deep inferior epigastric perforators, lower extremity perforators, and
+lower extremity runoff to evaluate donor vessels.26
+   CT scan and MRI images have previously been evaluated as 2D
+slices either in the axial, sagittal, or coronal planes, and it is
+incumbent upon the surgeon to synthesize these into a mental 3D
+picture. Advances in software processing now allow us to build
+complex sectioned 3D models from these 2D images that can be 3D
+printed as guidance models or even viewed in virtual reality (Figure
+4.11). Additionally, these models can allow for customized patient-
+specific surgical guides and implants, which can make flap elevation
+and inset more exact and seamless.
+<<p.151>>
+     FIGURE 4.11      Computed tomographic angiography for
+     deep inferior epigastric perforator planning. A. Sectioning
+     of axial images for muscle and vessels; B and C.
+     Construction of 3D model with separated structures.
+
+   Indocyanine green angiography has revolutionized our ability to
+intraoperatively evaluate the perfusion of skin flaps.27,28 By
+selectively clamping certain vessels, the surgeon can see in real
+time the area that is perfused by a blood vessel of their choice
+(Figure 4.12). This tool can help with flap design as well as in blood
+supply selection.
+<<p.152>>
+     FIGURE 4.12       Indocyanine green angiography for flap
+     evaluation.
+
+
+TROUBLESHOOTING
+Even perfectly planned and elevated flaps can develop issues.
+Venous outflow problems are more common than arterial inflow.
+Veins are lower pressure systems and more susceptible to kinking or
+compression. A venously congested skin flap will appear darker than
+normal and will bleed brisk dark blood upon scratching the
+epidermis. One of the first actions that can be taken is to release
+some of the sutures to alleviate pressure. If this is ineffective, it must
+be decided whether the problem can be fixed by urgently returning to
+the operating room. Flaps with large named vessels can be
+reopened and checked for pedicle kinking, and free flaps can be
+checked for anastomotic issues. If all vessels and anastomoses are
+patent, the venous drainage of the remaining blood supply may be
+inadequate. There are a few ways to augment venous drainage. The
+flap can be venously supercharged by hooking up another vein to
+drain the flap. Alternatively, the flap can be simply allowed to bleed
+until inosculation and neovascularization of the flap occur.
+Deepithelialization and application of heparin-soaked dressings will
+promote continued bleeding. The use of medicinal leeches or Hirudo
+<<p.153>>
+medicinalis will also promote outflow of blood by interrupting the
+clotting cascade.29 Arterial system problems are typically recognized
+quickly, as lack of inflow of oxygenated blood rapidly becomes
+evident. These problems may be a result of poor flap planning;
+however, for free flaps, arterial issues are almost always a result of
+issues with the new anastomosis and should prompt examination of
+said anastomosis.30
+
+CONCLUSION
+Flaps are a backbone of reconstructive surgery, and a careful
+consideration of the recipient and donor site can help guide the
+surgeon to the best option for any given defect. Consideration of
+blood supply is always important; however, with improvements in
+technological adjuncts and surgical technique, flaps are only as
+limited as the surgeon’s creativity.
+
+
+  QUESTIONS
+ 1. A 26-year-old man has a degloving injury of the dorsum of his
+    right hand. A pedicled radial forearm flap is designed to cover
+    this defect. Which of the following best describes the blood
+    supply to this flap?
+       a. Random
+       b. Free
+       c. Anterograde
+       d. Retrograde
+ 2. An 18-year-old man is diagnosed with ameloblastoma of the
+    mandible. Segmental resection of the mandible is planned
+    from angle to contralateral parasymphysis with resection of a
+    portion of the intraoral mucosa. Which of the following is the
+    best option for reconstruction for this patient?
+       a. Free fibula osteocutaneous flap
+       b. Nonvascularized rib Graft
+       c. Free iliac crest bone flap
+<<p.154>>
+      d. Free anterolateral thigh flap
+3. A 53-year-old woman with left breast cancer undergoes left
+   mastectomy and immediate reconstruction with deep inferior
+   epigastric perforator flap. While in the recovery room, the skin
+   paddle of the flap looks pale and has no capillary refill. What
+   is the best next step in management of this patient?
+      a. Observation
+      b. Initiation of leech therapy
+      c. Return to operating room
+      d. Release of sutures
+
+
+
+
+ANSWERS AND EXPLANATIONS
+1. Answer: d. Radial forearm flaps are axial flaps based on the
+radial artery. For a pedicled radial forearm to reach the dorsum
+of the hand, it must be distally based on the retrograde flow from
+across the palmar arch through the radial artery.16 It would not
+be considered a free or random pattern flap.
+2. Answer: a. The best option for this patient is a flap that
+contains both bone and skin, as these are the elements being
+resected during extirpation. Free fibula osteocutaneous flap
+would provide both skin and good vascularized bone for
+reconstruction. Nonvascularized rib graft is not ideal for a bony
+defect of this size, nor does it provide skin. A free iliac crest
+bone flap only reconstructs bone without skin. A free
+anterolateral thigh flap provides skin without bone.
+3. Answer: c. A pale flap without capillary refill implies that
+there is an issue with the arterial inflow of the flap. Leech
+therapy and release of sutures can assist with venous
+congestion but not arterial problems. The first item in the
+differential for arterial issues should be a problem with the new
+anastomosis and should prompt urgent return to the operating
+<<p.155>>
+  room for examination and salvage. Observation would not be
+  correct given the time sensitivity of flap salvage and could
+  potentially jeopardize the ability to correct the arterial problem.
+
+
+REFERENCES
+
+1. Bath K, Aggarwal S, Sharma V. Sushruta: father of plastic surgery
+   in      Benares.      J     Med      Biogr.        2019;27(1):2-3.
+   doi:10.1177/0967772016643463
+2. Champaneria MC, Workman AD, Gupta SC. Sushruta: father of
+   plastic    surgery.   Ann      Plast Surg. 2014;73(1):2-7.
+   doi:10.1097/SAP.0b013e31827ae9f5
+3. Milton SH. Pedicled skin-flaps: the fallacy of the length—width
+   ratio. Br J Surg. 1970;57(7):502-508. doi:10.1002/bjs.1800570705
+4. McGregor IA, Jackson IT. The groin flap. Br J Plast Surg.
+  1972;25(1):3-16. doi:10.1016/s0007-1226(72)80003-1
+5. Sinna R, Boloorchi A, Mahajan AL, Qassemyar Q, Robbe M. What
+   should define a “perforator flap”? Plast Reconstr Surg.
+   2010;126(6):2258-2263. doi:10.1097/PRS.0b013e3181f61824
+6. Blondeel PN, Van Landuyt KHI, Monstrey SJM , et al. The “Gent”
+   consensus on perforator flap terminology: preliminary definitions.
+   Plast Reconstr Surg. 2003;112(5):1378-1383. quiz 1383, 1516;
+   discussion 1384-1387. doi:10.1097/01.PRS.0000081071.83805.B6
+7. Hashimoto I, Abe Y, Ishida S , et al. Development of skin flaps for
+   reconstructive surgery: random pattern flap to perforator flap. J
+   Med Invest. 2016;63(3-4):159-162. doi:10.2152/jmi.63.159
+8. Schaverien MV, Badash I, Patel KM, Selber JC, Cheng MH.
+  Vascularized lymph node transfer for lymphedema. Semin Plast
+  Surg. 2018;32(1):28-35. doi:10.1055/s-0038-1632401
+<<p.156>>
+ 9. Abdulrauf BMI. Our field, and the two-edge sword. Plast Reconstr
+    Surg          Glob             Open.           2023;11(1):e4763.
+    doi:10.1097/GOX.0000000000004763
+10. Taylor GI, Corlett RJ, Dhar SC, Ashton MW. The anatomical
+   (angiosome) and clinical territories of cutaneous perforating
+   arteries: development of the concept and designing safe flaps. Plast
+   Reconstr                Surg.               2011;127(4):1447-1459.
+   doi:10.1097/PRS.0b013e318208d21b
+11. Saint-Cyr M, Wong C, Schaverien M, Mojallal A, Rohrich RJ. The
+   perforasome theory: vascular anatomy and clinical implications.
+   Plast        Reconstr        Surg.       2009;124(5):1529-1544.
+   doi:10.1097/PRS.0b013e3181b98a6c
+12. Pontén B. The fasciocutaneous flap: its use in soft tissue defects of
+   the lower leg. Br J Plast Surg. 1981;34(2):215-220. doi:10.1016/s0007-
+   1226(81)80097-5
+13. Cormack GC, Lamberty BG. A classification of fascio-cutaneous
+   flaps according to their patterns of vascularisation. Br J Plast Surg.
+   1984;37(1):80-87. doi:10.1016/0007-1226(84)90049-3
+14. Nakajima H, Fujino T, Adachi S. A new concept of vascular supply
+   to the skin and classification of skin flaps according to their
+   vascularization.    Ann       Plast     Surg.      1986;16(1):1-19.
+   doi:10.1097/00000637-198601000-00001
+15. Mathes SJ, Nahai F. Classification of the vascular anatomy of
+   muscles: experimental and clinical correlation. Plast Reconstr Surg.
+   1981;67(2):177-187.
+16. Rogachefsky RA, Mendietta CG, Galpin P, Ouellette EA. Reverse
+   radial forearm fascial flap for soft tissue coverage of hand and
+   forearm wounds. J Hand Surg Br. 2000;25(4):385-389.
+   doi:10.1054/jhsb.2000.0410
+<<p.157>>
+17. Codner MA, Bostwick J, Nahai F, Bried JT, Eaves FF. TRAM flap
+   vascular delay for high-risk breast reconstruction. Plast Reconstr
+   Surg. 1995;96(7):1615-1622. doi:10.1097/00006534-199512000-00015
+18. Jeong EC, Hwang SH, Eo SR. Vascular augmentation in renal
+   transplantation: supercharging and turbocharging. Arch Plast
+   Surg. 2017;44(3):238-242. doi:10.5999/aps.2017.44.3.238
+19. Hallock GG. The complete classification of flaps. Microsurgery.
+   2004;24(3):157-161. doi:10.1002/micr.20035
+20. Tomba P, Viganò A, Ruggieri P, Gasbarrini A. Gaspare
+   Tagliacozzi, pioneer of plastic surgery and the spread of his
+   technique throughout Europe in “De Curtorum Chirurgia per
+   Insitionem.” Eur Rev Med Pharmacol Sci. 2014;18(4):445-450.
+21. Rivera R, LoGiudice J, Gosain AK. Tissue expansion in pediatric
+   patients.     Clin     Plast   Surg.    2005;32(1):35-44.   viii.
+   doi:10.1016/j.cps.2004.08.001
+22. Yao ST. Microvascular transplantation of prefabricated free thigh
+   flap. Plast Reconstr Surg. 1982;69(3):568. doi:10.1097/00006534-
+   198203000-00051
+23. Pribaz JJ, Fine N, Orgill DP. Flap prefabrication in the head and
+   neck: a 10-year experience. Plast Reconstr Surg. 1999;103(3):808-
+   820. doi:10.1097/00006534-199903000-00006
+24. Lind B, McCarthy W, Derman G, Jacobs C. Arteriovenous loop
+   grafts for free tissue transfer. Vasc Endovascular Surg.
+   2012;46(1):30-33. doi:10.1177/1538574411418843
+25. Leppek R, Hoos O, Sattler A , et al. MR-Imaging of lower leg
+   muscle perfusion. Herz. 2004;29(1):32-46. doi:10.1007/s00059-004-
+   2532-1
+26. Carney MJ, Samra F, Momeni A, Bauder AR, Weissler JM, Kovach
+   SJ. Anastomotic technique and preoperative imaging in
+   microsurgical lower-extremity reconstruction: a single-surgeon
+<<p.158>>
+  experience.     Ann      Plast         Surg.      2020;84(4):425-430.
+  doi:10.1097/SAP.0000000000002227
+27. Mattison GL, Lewis PG, Gupta SC, Kim HY. SPY imaging use in
+   postmastectomy breast reconstruction patients: preventative or
+   overly conservative? Plast Reconstr Surg. 2016;138(1):15e-21e.
+   doi:10.1097/PRS.0000000000002266
+28. Li K, Zhang Z, Nicoli F , et al. Application of indocyanine green in
+   flap surgery: a systematic review. J Reconstr Microsurg.
+   2018;34(2):77-86. doi:10.1055/s-0037-1606536
+29. Nguyen MQ, Crosby MA, Skoracki RJ, Hanasono MM. Outcomes
+   of flap salvage with medicinal leech therapy. Microsurgery.
+   2012;32(5):351-357. doi:10.1002/micr.21960
+30. Khansa I, Chao AH, Taghizadeh M, Nagel T, Wang D, Tiwari P. A
+   systematic approach to emergent breast free flap takeback: clinical
+   outcomes, algorithm, and review of the literature. Microsurgery.
+   2013;33(7):505-513. doi:10.1002/micr.22151

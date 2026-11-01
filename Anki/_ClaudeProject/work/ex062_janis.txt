@@ -1,0 +1,13 @@
+jWRW8qbpC/	i5	051	G:(049)_Fat_Grafting_in_Plastic_Surgery,(071)_Secondary_Procedures_for_Breast_Reconstruction_Fat_Grafting	Breast indications for fat grafting: post-reconstruction contour irregularity, {{c1::tuberous breast}}, and {{c2::radiotherapy}}-damaged skin.
+AczKoSwV6h	i5	051	G:(049)_Fat_Grafting_in_Plastic_Surgery	The {{c1::BRAVA}} external volume expansion technique ({{c2::Khouri}}) is worn a few hours a day for {{c3::2 to 4 weeks}} before grafting.
+Lt1lJE71E2	i2	051	G:(049)_Fat_Grafting_in_Plastic_Surgery	External volume pre-expansion raises tissue {{c1::compliance}} and capacity while inducing {{c2::ischemia-induced angiogenesis}}.
+CA8yNddctq	i2	051	G:(049)_Fat_Grafting_in_Plastic_Surgery	Limitations of the BRAVA technique include lack of consensus on {{c1::pre-expansion protocols}} and lack of {{c2::FDA approval}} for the available devices.
+wML3ZEty8j	i5	051	G:(049)_Fat_Grafting_in_Plastic_Surgery	Survival of large-volume fat grafts is {{c1::higher}} when combined with {{c2::external tissue expansion}}.
+IzZEPPveFu	i5	051	G:(049)_Fat_Grafting_in_Plastic_Surgery	Primary breast augmentation with fat injects {{c1::subcutaneous, prepectoral, and intramuscular}} planes, never the {{c2::parenchyma}}.
+sTc/9MEdxH	i4	051	G:(049)_Fat_Grafting_in_Plastic_Surgery	Fat grafting for primary breast augmentation will not provide the same {{c1::upper pole fullness}} that an {{c2::implant}} provides.
+I9zaLYYw9V	i2	051	G:(049)_Fat_Grafting_in_Plastic_Surgery	{{c1::Composite}} breast augmentation (implant plus fat) corrects asymmetry, adds implant {{c2::soft-tissue coverage}}, or fixes contour.
+jWMTh0/PdG	i3	051	G:(049)_Fat_Grafting_in_Plastic_Surgery	In revision breast surgery, {{c1::lower pole}} fat grafting can correct a {{c2::double-bubble}} deformity.
+u3pKhzODQl	i5	051	G:(049)_Fat_Grafting_in_Plastic_Surgery	{{c1::SIEF}} (simultaneous implant exchange with fat) removes the breast implant and replaces its volume with {{c2::fat grafting}}.
++U2CbvqdlS	i2	051	G:(049)_Fat_Grafting_in_Plastic_Surgery	For recurrent capsular contracture, only {{c1::site change}} and implant exchange reliably reduce recurrence, not {{c2::fat grafting}} around the pocket.
+CwUNV6ZZqZ	i2	049	G:(072)_Reconstruction_of_the_Nipple-Areolar_Complex	After nipple-sparing mastectomy, remaining nipple sensation comes mainly from the {{c1::anterior::anterior/lateral}} branch of the fourth intercostal nerve.
+# 12

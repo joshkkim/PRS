@@ -1,0 +1,1465 @@
+### Janis ch. 4: Basics of Flaps  (PDF pp.64-88, janis3)
+<<p.64>>
+       4.           Basics of Flaps
+                    Deniz Basci, Amanda A. Gosman
+
+
+
+
+       DEFINITION
+       A ﬂap is a unit of tissue that maintains its own blood supply while being transferred
+       from a donor site to a recipient site.
+
+
+       CLASSIFICATION
+       Most ﬂaps can be classiﬁed according to three principles:
+       1. Vascularity
+       2. Tissue composition
+       3. Method of movement
+
+            TIP: The intrinsic vascularity of a flap is the most critical determinant
+            of successful transfer and is therefore the most clinically valid method of
+            classiﬁcation.
+
+
+       VASCULARITY
+       ■     Vascular anatomy of the skin1 (Fig. 4.1)
+             • Microvascular plexuses run parallel to the skin with numerous collaterals
+                supplied by septocutaneous and myocutaneous arteries
+             • Septocutaneous perforators are found in the fascial septa between muscles and
+                are most abundant in thin long muscles of the extremities
+             • Myocutaneous perforators pass perpendicularly through muscles and are
+                found most commonly in broad ﬂat muscles of the torso
+
+
+                                                                            Subepidermal
+                                                                            Dermal
+
+                                                                            Subdermal
+                                                                                             Plexuses
+                                                                            Subcutaneous
+           Fascia
+                                                                            Prefascial and
+                                                                            subfascial
+                                                                            Muscle
+            Musculocutaneous
+                 artery
+                         Regional
+                           artery     Septo-
+                                    cutaneous
+                                      artery
+
+       Fig. 4.1 Cutaneous circulation. (From Zenn MR, Jones G, eds. Reconstructive Surgery:
+       Anatomy, Technique, and Clinical Applications. St Louis: Quality Medical Publishing, 2012.)
+
+       32
+
+
+
+004_Janis_ch04.indd 32                                                                        03/06/22 9:22 PM
+<<p.65>>
+                                                              Chapter 4 ■ Basics of Flaps                           33
+
+
+          • The epidermis, with its higher metabolic activity, receives nutrients via
+            diﬀusion from the dermal vascular plexus
+      ■  Two theories of blood supply to the skin
+      1. Angiosome: A composite unit of skin and its underlying deep tissue supplied by a
+         single source artery and its branches
+         • In 1987, Taylor and Palmer2 proposed
+            40 angiosomes (Fig. 4.2) linked to
+            one other by either true anastomotic                         5
+            arteries of similar caliber or reduced-                                      39
+                                                                              4
+            caliber choke anastomotic vessels3
+                                                                 6                        38
+         • Choke vessels serve to regulate blood                                3
+                                                                                 2         16
+            ﬂow between neighboring angiosomes                     7
+                                                                              1             15
+            and can potentially dilate to the caliber             8
+                                                                 9
+            of a true anastomotic vessel after                                          14
+                                                              10
+            surgical delay or with a decrease in             11
+                                                                                        13
+                                                          12                         11
+            sympathetic tone                                                    12
+                                                        13
+         • A single source vessel may supply                                      37
+                                                       14                          36
+            multiple angiosomes                                      17
+                                                                                                          35
+                                                                                   18
+                                                                15
+
+                                                                    16             19                 34
+      Fig. 4.2 The angiosomes of the source arteries
+                                                                                                     33
+      of the body. 1, Thyroid; 2, facial; 3, buccal
+      internal maxillary; 4, ophthalmic; 5, superﬁcial              40
+      temporal; 6, occipital; 7, deep cervical; 8,                                                        32
+                                                                          20
+      transverse cervical; 9, acromiothoracic;
+      10, suprascapular; 11, posterior circumﬂex
+      humeral; 12, circumﬂex scapular; 13, profunda                           21                                31
+      brachii; 14, brachial; 15, ulnar; 16, radial; 17,
+                                                                                             28
+      posterior intercostals; 18, lumbar; 19, superior                                       27 21              22
+      gluteal; 20, inferior gluteal; 21, profunda                        22
+      femoris; 22, popliteal; 22A, descending
+      geniculate saphenous; 23, sural; 24, peroneal;                                                            22A
+                                                                23                            23
+      25, lateral plantar; 26, anterior tibial; 27, lateral
+      femoral circumﬂex; 28, adductor profunda;
+      29, medial plantar; 30, posterior tibial; 31,                                                            30
+                                                               24                       26
+      superﬁcial femoral; 32, common femoral;
+      33, deep circumﬂex iliac; 34, deep inferior
+      epigastric; 35, internal thoracic; 36, lateral
+      thoracic; 37, thoracodorsal; 38, posterior
+      interosseous; 39, anterior interosseous;                 25                                          29
+      40, internal pudendal.
+
+
+
+          TIP: Knowledge of angiosome boundaries and locations of source vessels can
+          guide ﬂap designs to improve ﬂap viability.
+
+      2. Fasciocutaneous plexus: A communicating network of the subfascial intrafascial,
+         suprafascial, subcutaneous, and subdermal vascular plexuses fed by diﬀerent
+         conﬁgurations of inﬂow vessels
+         • This network extends throughout the body as a continuous system
+            encompassing the dermal, subdermal, superﬁcial, and deep adipofascial layers
+
+
+
+
+004_Janis_ch04.indd 33                                                                                          03/06/22 9:22 PM
+<<p.66>>
+       34        Part I ■ Fundamentals and Basics
+
+
+            • All skin ﬂaps are based on the fasciocutaneous plexus, which is supplied from
+                perforating vessels that penetrate the deep fascia either directly or indirectly
+            • Nakajima et al4 identiﬁed six vessel types that perforate the deep fascia to
+                supply the fasciocutaneous plexus (Fig. 4.3)
+
+            A     B      C         D        E    F      Fig. 4.3 The six distinctive deep
+                                                        fascia perforators. A separate type of
+                                                        fasciocutaneous ﬂap may be named
+                                                        for each diﬀerent perforator. A, Direct
+                                                        cutaneous branch of a muscular vessel;
+                                                        B, septocutaneous perforator; C, direct
+                                                        cutaneous; D, myocutaneous perforator;
+                                                        E, direct septocutaneous; F, perforating
+                                                        cutaneous branch of a muscular vessel.
+
+
+
+
+            • Two systems for venous drainage of skin5 are tied together via anastomotic
+            connections that permit ﬂow reversal in distally based ﬂaps
+           1. Valvular superﬁcial and deep cutaneous veins parallel the course of adjacent
+               arteries
+           2. Avalvular oscillating veins permit bidirectional ﬂow between adjacent
+               venous territories
+       ■ Vascular Classiﬁcation
+         • McGregor and Morgan6 categorized cutaneous ﬂaps as follows:
+            ▶ Random ﬂaps are based on the subdermal plexus and are traditionally
+                limited to 3:1 length-to-width ratios. Random ﬂaps are named for their
+                method of transfer (advancement, rotation, transposition, and island) and
+                shape (Z-plasty, W-plasty, rhombic, bilobed)
+            ▶ Axial pattern ﬂaps contain a single direct cutaneous artery within the
+                longitudinal axis of the ﬂap
+            ▶ Reverse-ﬂow axial pattern ﬂaps are axial ﬂaps in which the source vessel
+                is divided proximally, and blood ﬂows in a retrograde fashion through the
+                distal vessel. This is made possible by venae comitantes, bypass vessels, and
+                valvular incompetence
+            ▶ Island ﬂaps are axial pattern ﬂaps raised on a pedicle devoid of skin to
+                facilitate distant transfer
+         • Skin ﬂaps can be classiﬁed simply and accurately as a direct or an indirect
+            perforator ﬂaps7 (Fig. 4.4)
+            ▶ Direct perforators pierce the deep fascia without traversing any deeper
+                structures
+            ▶ Indirect perforators pass through deeper tissues, usually muscle or septum,
+                before entering the deep fascia
+       ■ Perforator ﬂaps8–14 (Box 4.1) (see also Chapter 5)
+         • Consist of skin or subcutaneous fat supplied by isolated perforator vessel (or
+            vessels)
+         • May pass from their source vessel origin either through or between the deep
+            tissues
+
+
+
+
+004_Janis_ch04.indd 34                                                                      03/06/22 9:22 PM
+<<p.67>>
+                                                                                Chapter 4 ■ Basics of Flaps          35
+
+                               Direct perforators
+
+                    1      2       3                     5
+                                                Indirect perforators
+                                                                                 Fig. 4.4 The distinct deep fascial
+                                               4                  5              perforators of Nakajima can be
+                                                                                 considered more simply to be either
+                                                                                 direct or indirect perforators. These
+                                                                                 perforators all arise from the same
+                                                                                 source vessel, but only indirect
+                                                                                 perforators (dotted lines) ﬁrst course
+                                                                                 through some other intermediary
+      Source
+       vessel
+                                                                                 tissue (here depicted as muscle)
+                                                                       Deep
+                                                                       fascia    before piercing the deep fascia.
+
+
+
+      Box 4.1           ADVANTAGES AND DISADVANTAGES OF PERFORATOR FLAPS
+
+         Advantages                                                     Disadvantages
+         Numerous potential donor sites                                 Tedious pedicle dissection
+         Often able to incorporate muscle, fat,                         Variation in perforator anatomy and size
+          and bone into ﬂap design                                      Increased risk of fat necrosis compared
+         Preserve muscle function                                        with myocutaneous ﬂaps
+         Minimal donor site morbidity
+         Reduced postoperative recovery time
+          and pain medication requirements
+         Versatility of size and thickness
+
+
+
+          • Classiﬁed into three categories based on the three diﬀerent kinds of perforator
+                vessels15 (Fig. 4.5)
+                ▶  Indirect muscle perforator: Myocutaneous perforator ﬂap
+                ▶  Indirect septal perforator: Septocutaneous perforator ﬂap
+                ▶  Direct cutaneous perforator: Direct cutaneous perforator ﬂap
+          •     Perforator ﬂaps are named for their nutrient vessel (e.g., deep inferior
+                epigastric perforator [DIEP] ﬂap), except in areas where multiple perforator
+                ﬂaps can be raised from a single vessel; then the ﬂap is named for its anatomic
+                region or muscle (e.g., anterolateral thigh [ALT] ﬂap)
+
+                                   B. Muscle
+           A. Direct                  perforator
+              cutaneous               (indirect)             Deep       Fig. 4.5 Diﬀerent types of direct and
+              perforator                                     fascia     indirect perforator vessels with regard
+                                                                        to their surgical importance: Direct
+                                                                        perforator perforating the deep fascia
+                                                                        only, indirect muscle perforator traveling
+                                                                        through muscle before piercing the deep
+                                                                        fascia, and indirect septal perforator
+                                           C. Septocutaneous            traveling through the intermuscular
+                                              perforator (direct)       septum before piercing the deep fascia.
+
+                Parent vessel
+
+
+
+
+004_Janis_ch04.indd 35                                                                                             03/06/22 9:22 PM
+<<p.68>>
+       36           Part I ■ Fundamentals and Basics
+
+
+       ■  Neurocutaneous and venocutaneous ﬂaps (e.g., sural nerve and saphenous vein
+          ﬂaps)
+       Skin ﬂaps based on the perforating arteries accompanying cutaneous nerves and veins16
+          • Run in the deep adipofascial layer of the skin17
+          • Sensate (neurocutaneous ﬂaps)
+          • Commonly used as pedicled ﬂaps for coverage of local or regional extremity
+             defects
+       ■ Venous ﬂaps18–22 (Box 4.2)
+       Skin ﬂaps supplied through a venous pedicle
+
+        Box 4.2 ADVANTAGES AND DISADVANTAGES OF VENOUS FLAPS
+
+           Advantages                                             Disadvantages
+           Minimal donor site morbidity requiring only            Poorly understood physiology
+            the sacriﬁce of a vein and no artery                  Unpredictable survival, making
+           Long and very thin                                      application controversial
+           Anatomically constant pedicle (e.g.,
+            saphenous vein)
+           Fast and expedient ﬂap elevation
+
+
+            • Thatte and Thatte23 classify venous ﬂaps into three groups (Fig. 4.6)21
+                ▶  Type I is a unipedicled venous ﬂap, or a pure venous ﬂap with a single
+                   caudal vein as the only vascular conduit
+                ▶ Type II venous ﬂaps are bipedicled “ﬂow-through” ﬂaps with aﬀerent and
+                   eﬀerent veins exhibiting ﬂow from caudal to cephalad
+                ▶ Type III venous ﬂaps are arterialized through a proximal arteriovenous
+                   anastomosis and drained by a
+                                                                      Single-pedicled venous flap
+                   distal vein
+            •   The mechanism of venous ﬂap                      Vein
+                perfusion is still not completely
+                understood and has been
+                attributed to a number of factors,                     Flow-through venous flap
+                including19:
+                ▶ Plasmatic imbibition                           Vein                             Vein
+                ▶ Perfusion pressure
+                ▶ Sites of arteriovenous
+                   anastomosis                                          Arterialized venous flap
+                ▶ Perivenous arterial networks
+                ▶ Vein-to-vein interconnections           Artery Vein                             Vein
+                ▶ Circumvention of venous valves
+
+
+       TISSUE COMPOSITION                                 Fig. 4.6 Three types of venous ﬂaps.
+       ■  Fascial and fasciocutaneous ﬂap                 (Adapted from Inoue G, Suzuki K.
+       Fasciocutaneous ﬂaps are created by                Arterialized venous ﬂap for treating
+       elevating skin with its underlying deep            multiple skin defects of the hand. Plast
+                                                          Recontr Surg 91:299–302; discussion
+       fascia                                             303–306, 1993.)
+          • Fasciocutaneous ﬂaps: Supplied by
+              the fasciocutaneous plexus
+
+
+
+
+004_Janis_ch04.indd 36                                                                           03/06/22 9:22 PM
+<<p.69>>
+                                                         Chapter 4 ■ Basics of Flaps             37
+
+
+          TIP: Including the deep fascia is not necessary for ﬂap survival, although some
+          authors advocate its preservation to protect the suprafascial portion of the
+          fasciocutaneous plexus.
+
+          • Fascial and adipofascial ﬂaps: Created by elevating the deep fascia with or
+              without subcutaneous adipose tissue without the overlying skin component
+              (Box 4.3)
+          •   Mathes24 classiﬁed fasciocutaneous ﬂaps as those supplied by:
+              ▶ Direct cutaneous pedicle
+              ▶ Septocutaneous pedicle
+              ▶ Myocutaneous pedicle
+          •   Can be used as pedicled ﬂaps for coverage of local, regional, and distant defects,
+              or as free tissue transfer ﬂaps
+
+      Box 4.3 ADVANTAGES AND DISADVANTAGES OF FASCIAL AND
+              FASCIOCUTANEOUS FLAPS
+
+          Advantages                                        Disadvantages
+          Preservation of muscle                            Donor site morbidity
+          Thin and pliable                                   (may require skin graft)
+          Amenable to tissue expansion                      Less resistant to infection than
+          Can incorporate sensory nerves                     muscle ﬂaps
+
+
+      ■   Muscle and myocutaneous ﬂaps
+          • Muscle ﬂaps can be transferred as pedicled ﬂaps or as a free tissue transfer
+            based on their dominant vascular pedicle
+          • Myocutaneous ﬂaps are composites of skin and underlying muscle supplied by
+            a dominant vascular pedicle
+          • Myocutaneous ﬂaps are primarily used for breast, head and neck, and pressure
+            sore reconstruction
+          • Muscle ﬂaps are indicated for coverage of infected, radiated, or traumatic
+            wounds
+          • Myocutaneous versus fasciocutaneous ﬂaps (Box 4.4):
+            ▶ Myocutaneous and fasciocutaneous ﬂaps demonstrate a marked increase in
+               blood ﬂow to all levels of tissue after elevation25
+            ▶ The decrease in bacterial concentration is signiﬁcantly greater in
+               wounds covered with myocutaneous ﬂaps than in those covered with
+               fasciocutaneous ﬂaps (104 versus 102)25
+            ▶ Myocutaneous ﬂaps exhibit more collagen deposition than fasciocutaneous
+               ﬂaps26
+          • Mathes and Nahai27 developed a classiﬁcation of muscles based on circulatory
+            patterns (Fig. 4.7)
+            ▶ Type I, III, and V muscle ﬂaps have the most reliable vascularity
+            ▶ Type II and IV muscle ﬂaps are less reliable because the vascular pedicle to
+               distal muscle must be divided to achieve adequate arc of rotation
+
+
+
+
+004_Janis_ch04.indd 37                                                                         03/06/22 9:22 PM
+<<p.70>>
+       38        Part I ■ Fundamentals and Basics
+
+                   Type I      Type II
+                                                                 Type IV
+
+                                                                                   Type V
+                                                Type III
+
+
+
+
+                                           Gluteus
+                                           maximus
+                  Tensor       Gracilis                         Sartorius      Latissimus
+                fascia lata                                                       dorsi
+
+        Fig. 4.7 Patterns of vascular anatomy. Type I, one vascular pedicle; type II, dominant
+        pedicle(s) and minor pedicle(s); type III, two dominant pedicles; type IV, segmental
+        vascular pedicles; type V, one dominant pedicle and secondary segmental pedicles.
+        (Adapted from Mathes SJ, Nahai F. Classiﬁcation of the vascular anatomy of muscles:
+        experimental and clinical correlation. Plast Reconstr Surg 1981; 67:177.)
+
+
+        Box 4.4 ADVANTAGES AND DISADVANTAGES OF MUSCLE AND MYOCUTANEOUS FLAPS
+
+           Advantages                                      Disadvantages
+           Potential to obliterate dead space              Donor site morbidity (functional deﬁcit)
+            with vascularized tissue                       Flap bulk
+           Increased resistance to infection
+
+
+       ■    Vascularized bone ﬂaps (Box 4.5)
+            • Vascularized bone ﬂaps can be transferred in a pedicled or free fashion based
+               on their nutrient vessels
+            • Most commonly transferred vascularized bone ﬂaps:
+               ▶ Fibula (peroneal artery)
+               ▶ Iliac crest (deep circumﬂex iliac artery)
+               ▶ Scapula (transverse branch of circumﬂex scapular artery)
+               ▶ Radius (radial artery)
+
+
+        Box 4.5 ADVANTAGES AND DISADVANTAGES OF VASCULARIZED BONE FLAPS
+
+           Advantages                                                       Disadvantages
+           Can reconstruct large bony defects                               Donor site morbidity
+           Undergo primary bony healing
+           Withstand radiation and implantation
+           Can be transferred as a composite with other tissue
+            types (e.g., scapular ﬂap and free toe transfers)
+
+
+
+
+004_Janis_ch04.indd 38                                                                             03/06/22 9:22 PM
+<<p.71>>
+                                                       Chapter 4 ■ Basics of Flaps         39
+
+
+      ■   Visceral ﬂaps
+          • The omentum, colon, and jejunum can be transferred as visceral ﬂaps based on
+              their dominant pedicles or vascular arcades
+          • Intestinal ﬂaps are primarily useful in pharyngoesophageal reconstruction
+          • The omentum is a versatile ﬂap that can be tailored to many diﬀerent defects
+      ■ Innervated ﬂaps
+      Functional muscle ﬂaps and sensory ﬂaps can be created by inclusion of the appropriate
+      motor or sensory nerve for coaptation at the recipient site after ﬂap transfer.
+         • To restore muscle function after transfer, the original tension and length/width
+            ratio of the ﬁbers need to be recreated during inset
+         • The gracilis, latissimus dorsi, and serratus muscles are often used for functional
+            muscle transfers
+         • Many ﬂaps can be modiﬁed to include a sensory nerve for creating a sensory
+            ﬂap
+      ■ Compound and composite ﬂaps
+      Compound ﬂaps contain diverse tissue components such as bone, skin, fascia,
+      and muscle that are incorporated into an interrelated unit to allow single-stage
+      reconstruction of complex defects.
+         • Classiﬁed into two groups based on vascularization28 (Fig. 4.8):
+            1. Compound ﬂap with solitary vascularization is a composite ﬂap that
+               incorporates multiple tissue components dependent on a single vascular
+               supply
+            2. Compound ﬂaps of mixed vascularization are further subdivided into
+               Siamese ﬂaps, conjoint ﬂaps, and sequential ﬂaps
+
+
+
+                                                                 Siamese
+
+                                        Solitary
+
+               Composite
+
+
+
+
+                             Conjoint                            Sequential
+
+      Fig. 4.8 Compound ﬂaps can be classiﬁed based on solitary or combined vascularity.
+      (Adapted from Hallock GG. Simpliﬁed nomenclature for compound ﬂaps. Plast Reconstr
+      Surg 2000; 105:1465.)
+
+
+
+
+004_Janis_ch04.indd 39                                                                 03/06/22 9:22 PM
+<<p.72>>
+       40        Part I ■ Fundamentals and Basics
+
+
+       ■ Prelaminated ﬂaps
+       Prelamination is a two-stage technique in which a ﬂap is surgically altered by partial
+       elevation, structural manipulation, and incorporation of other tissue layers at the ﬁrst
+       stage to create a specialized composite ﬂap.
+          • The altered ﬂap is allowed to heal, and transfer to the recipient site for the
+              second stage is delayed
+          • Prelamination is useful for nasal reconstruction where skin grafts and cartilage
+              can be used to reconstruct lining and framework in the forehead or free radial
+              forearm ﬂap
+          • Prefabrication is another form of ﬂap manipulation where a new dominant
+              vascular pedicle is buried in the planned ﬂap territory, and 6 weeks later the ﬂap
+              is elevated based on the new pedicle for subsequent transfer
+          • Prefabrication is unreliable and rarely used
+
+       METHOD OF MOVEMENT
+       ■    Local ﬂaps: Adjacent tissue used to close defects that are large and require
+            signiﬁcant tension to close
+            • Advancement ﬂaps: Unidirectional tissue advancement into a defect by
+               stretching the skin, without rotation or lateral movement (Fig. 4.9)
+               ▶ Single-pedicle advancement
+               ▶ Double-pedicle advancement (always design and elevate the ﬁrst ﬂap
+                  completely to verify necessity of second ﬂap before incising)
+               ▶ V-Y advancement (Fig. 4.10)
+
+
+
+
+                                                              Fig. 4.9 Rectangular
+                                                              advancement ﬂap. Burow’s
+                                                              triangles allow increased
+                                                              advancement and eliminate
+                                                              dog-ears.
+
+
+
+
+                                                             Fig. 4.10 V-Y advancement ﬂap.
+                                                             The triangle of skin should have
+                                                             a length two to three times the
+                                                             diameter of the primary defect
+                                                             and a width equal to the greatest
+                                                             width of the primary defect.
+
+
+
+
+004_Janis_ch04.indd 40                                                                     03/06/22 9:22 PM
+<<p.73>>
+                                                                    Chapter 4 ■ Basics of Flaps           41
+
+
+          • Rotation ﬂaps: Semicircular—
+              the leading edge of the ﬂap is                                                       f
+                                                                                            Line o sion
+              on the border of the defect to                                                  al ten
+                                                                                        maxim
+              be closed, the ﬂap is rotated                                            *
+              about a pivot point into the
+              defect (Fig. 4.11)
+              ▶ Donor site can be closed
+                 primarily or with a skin graft
+              ▶ To facilitate rotation, the
+                                                                Backcut    Burow’s triangle
+                 base can be back-cut at the
+                 pivot point, or a triangle of
+                 skin (Burow’s triangle) can
+                 be removed external to the           Fig. 4.11 Rotation ﬂap. (*, Pivot point.)
+                 pivot point
+          •   Transposition ﬂaps: Rotated
+              laterally about a pivot point into an immediately adjacent defect. Maximal
+              possible arc of movement is 90 degrees
+              ▶ Eﬀective length of the ﬂap becomes shorter the farther the ﬂap is rotated;
+                 therefore, the ﬂap must be designed longer than the defect to be covered,
+                 otherwise a back-cut may be necessary (Fig. 4.12)
+              ▶ Donor site can be closed by skin graft, direct suture, or secondary ﬂap
+                 (e.g., bilobed ﬂap) (Fig. 4.13)
+
+
+                                        a
+              True arc
+                                                 b
+                                                               T           Fig. 4.12 A, The eﬀective
+        0°               180°                                LM
+                 *                                                         length of a ﬂap becomes shorter
+                                                                           the farther the ﬂap is rotated.
+                                    *                *
+         A                          B                    C                 Therefore, it should be designed
+                                                                           longer than the defect. B–E,
+                                                                           Transposition ﬂap. (*, Pivot point;
+                                                                           LMT, line of maximal tension.)
+
+
+
+                         D                   E
+
+
+
+
+                             2                                                                2
+                                                     2                 2
+                                                                                                   1
+
+                  *                                                           1
+                                                      1
+                                1
+
+
+
+
+                                        Fig. 4.13    Bilobed ﬂap. (*, Pivot point.)
+
+
+
+
+004_Janis_ch04.indd 41                                                                                  03/06/22 9:22 PM
+<<p.74>>
+       42          Part I ■ Fundamentals and Basics
+
+
+               ▶    Z-plasty is a variation of the transposition ﬂap in which two adjacent
+                    triangular ﬂaps are reversed to lengthen the areas along a tight scar or break
+                    up a linear scar
+                    ♦ The three limbs of the Z must be of equal length, and the two lateral-
+                        limb to central-limb angles should be equivalent
+                    ♦ Gain in length is related to the angles between the central and lateral
+                        limbs29 (Table 4.1)
+
+       Table 4.1 Theoretical Gain in Length of the Central Limb with Various Angles in Z-Plasty
+         Angle of Each Lateral Limb of Z-Plasty (Degrees)      Theoretical Gain in Length of Central Limb (%)
+
+                                   30                                              25
+                                   45                                              50
+                                   60                                              75
+                                   75                                             100
+                                   90                                             120
+
+
+
+           TIP: The 60-degree Z-plasty is most eﬀective because it lengthens the central
+           limb without placing too much tension laterally (Fig. 4.14).
+
+
+
+
+                     Projected
+                                                  r
+                    position of              embe
+                                C e n tral m
+                    transverse
+                       limb     x        Limb
+                                   60°                 y
+                                                x
+                             60°
+                        Limb   y                      Contractural
+                                                      diagonal
+                                                      lengthens
+                                                      when scar
+                                                      tissue cut
+
+
+                                              Fig. 4.14    Z-plasty.
+
+
+
+                    ♦    Gain in central limb length is estimated to be 55 to 84% of predicted and
+                         varies with local skin tension30
+                    ♦    Multiple Z-plasties can be designed in series, but the geometry of one
+                         large Z-plasty is more eﬀective for achieving skin lengthening31
+                    ♦    Curvilinear modiﬁcation of the Z-plasty using double opposing
+                         semicircular ﬂaps can close circular defects32 (Fig. 4.15)
+
+
+
+
+004_Janis_ch04.indd 42                                                                               03/06/22 9:22 PM
+<<p.75>>
+                                                                                   Chapter 4 ■ Basics of Flaps                       43
+
+
+
+
+                                        A                                                                         B
+                                                                              A
+                                              B
+                                                                                                                           x
+                                                                                                          A
+
+                         x'                           x             x'                  x
+                                                                                                          A'
+                                                                                                x'
+                              B'                                              A'                     B'
+                                        A'
+
+
+
+
+      Fig. 4.15 Double opposing semicircular ﬂaps.(Adapted from Keser A, Sensoz O, Mengi AS.
+      Double opposing semicircular ﬂap: a modiﬁcation of opposing Z-plasty for closing circular
+      defects. Plast Reconstr Surg 1998; 102:1001.)
+
+
+
+              ▶ Rhomboid (Limberg) ﬂap is a variation of the transposition ﬂap in which the
+                longitudinal axis of the rhomboid excision parallels the line of minimal skin
+                tension
+                ♦ Rhomboid defect must have 60-degree and 120-degree angles (Fig. 4.16)
+                ♦ Technique can be expanded to create a double or triple rhomboid ﬂap
+              ▶ Dufourmentel ﬂap is similar to the rhomboid ﬂap but can be drawn with
+                angles up to 90 degrees
+
+
+
+
+                         B                                               B                  A        B
+                                                          A
+                                             60                                                                                A
+                                    °
+                             1   20               °
+                                                                         D′                              D′           E′
+                                                                                   E′
+
+
+                  C                           D               C                    D
+                                    D′                                        F                 C                     D
+                                                                                                              F
+
+                                             E′
+                         F                                E                                 E
+                                                                                                                           E
+
+
+
+
+                                                      Fig. 4.16   Rhomboid (Limberg) ﬂap.
+
+
+
+
+004_Janis_ch04.indd 43                                                                                                             03/06/22 9:22 PM
+<<p.76>>
+       44        Part I ■ Fundamentals and Basics
+
+
+       ■ Bilobed ﬂaps: A rotation ﬂap used when a donor site closure of a single lobe the
+         size of the defect is not possible. A second lobe, smaller than the primary lobe, is
+         designed perpendicular to the axis of the ﬁrst lobe to close the donor site
+       ■ Interpolation ﬂaps: A local ﬂap transposed across intervening tissue into a defect
+         that is near but not adjacent to the donor site—ﬂap pedicle must pass over or
+         under intervening tissue. Examples:
+         • Deltopectoral (Bakamjian) ﬂap
+         • Island ﬂaps such as the Littler neurovascular digital pulp ﬂap1 (Fig. 4.17)
+
+
+
+                                               Ring finger
+                                                   A. & N.
+                                                                           Island flap
+
+
+                                                             Long finger
+                                                             A. & N.
+                                       Nerve
+                                      sheath
+                                     opened
+
+
+
+                  A                                                                  B
+
+        Fig. 4.17 Neurovascular island ﬂap (Littler) is a type of interpolation ﬂap. (A and C
+        From Zenn MR, Jones G, eds. Reconstructive Surgery: Anatomy, Technique, and Clinical
+        Applications. St Louis: Quality Medical Publishing, 2012.) (B Adapted from Daniel RK,
+        Kerrigan CL. Principles and physiology of skin ﬂap surgery. In McCarthy JG, ed. Plastic
+        Surgery, vol 1. Philadelphia: WB Saunders, 1990.)
+
+       ■    Distant ﬂaps: Donor and recipient sites not close to one another
+            • Direct ﬂaps can be used when the donor site can be approximated to the
+               defect. Examples:
+               ▶ Thenar ﬂap
+               ▶ Cross-leg ﬂap
+               ▶ Groin ﬂap
+            • When the two sites cannot be approximated, tubed ﬂaps or microvascular free
+               tissue transfers are indicated
+               ▶ Tubed ﬂaps are pedicled ﬂaps that can be “walked” to the recipient site, in
+                   multiple stages, from a distant location
+                   ♦ For example, a pedicled groin ﬂap can be transferred to the forearm, and
+                      then later it can be divided and transferred to a recipient site on the face
+                   ♦ The lateral edges of the ﬂap are sutured together to create a tube and
+                      decrease the risk of infection and the amount of raw surface exposed
+                   ♦ Note: These are rarely used
+               ▶ Free tissue transfer moves a unit of tissue that has a pedicle consisting of a
+                   feeding artery and a draining vein. The pedicle is anastomosed to an artery
+                   and vein at the recipient site to reestablish blood ﬂow to the unit of tissue
+
+
+
+
+004_Janis_ch04.indd 44                                                                      03/06/22 9:22 PM
+<<p.77>>
+                                                      Chapter 4 ■ Basics of Flaps       45
+
+      FLAP PHYSIOLOGY
+
+      REGULATION OF BLOOD FLOW TO SKIN
+      ■ Systemic and local factors regulate cutaneous blood ﬂow at the level of
+        microcirculation33
+      ■ Systemic control
+        • Neural regulation: Occurs primarily through sympathetic adrenergic ﬁbers
+           ▶ Alpha-adrenergic receptors: Vasoconstriction
+           ▶ Beta-adrenergic receptors: Vasodilation
+           ▶ Sympathetic adrenergic ﬁbers: Maintain basal tone of vascular smooth
+               muscle at the arteriovenous anastomoses, arterioles, and arteries
+           ▶ Cholinergic ﬁbers: Bradykinin release → vasodilation
+        • Humoral regulation
+           ▶ Mediators of vasoconstriction
+              ♦ Epinephrine
+              ♦ Norepinephrine
+              ♦ Serotonin
+              ♦ Thromboxane A2
+              ♦ Prostaglandin F2α
+           ▶ Mediators of vasodilation
+              ♦ Bradykinin
+              ♦ Histamine
+              ♦ Prostaglandin-E1
+      ■ Local control (autoregulation)
+        • Metabolic factors (act primarily as vasodilators)
+           ▶ Hypercapnia
+           ▶ Hypoxia
+           ▶ Acidosis
+           ▶ Hyperkalemia
+        • Physical factors
+           ▶ Myogenic reﬂex triggers vasoconstriction in response to distention of
+               isolated cutaneous vessels and maintains capillary ﬂow at a constant level,
+               independent of arterial pressure
+           ▶ Local hypothermia (which acts directly on the smooth muscle in vessel
+               walls) decreases ﬂow
+           ▶ Increased blood viscosity (hematocrit >45%) decreases ﬂow
+      ■ Diﬀerences in blood ﬂow regulation for skin and muscle (Table 4.2)
+
+
+      Table 4.2 Diﬀerences in Blood Flow Regulation for Skin and Muscle
+                                         Skin                       Muscle
+
+          Neuronal Control
+          Sympathetic vasoconstriction   Most important             Less important
+          Humoral Control
+          Epinephrine                    Vasoconstriction           Vasodilation
+          Metabolic Factors
+          Autoregulation                 Important                  Most important
+          Physical Factors
+          Temperature                    Important                  Not important
+          Myogenic tone                  Less important             More important
+
+
+
+
+004_Janis_ch04.indd 45                                                                03/06/22 9:22 PM
+<<p.78>>
+       46        Part I ■ Fundamentals and Basics
+
+
+       FLAP TRANSFER
+       ■ Elevating a skin ﬂap disrupts the equilibrium of homeostasis through:
+         • Loss of sympathetic innervation
+         • Ischemia
+         • Change from aerobic to anaerobic metabolism
+         • Increased lactate production
+         • Increased levels of superoxide radicals
+         • Changes in blood viscosity and clotting
+       ■ Ischemia-induced reperfusion injury (IIRI): Direct cytotoxic injury results
+         from accumulation of oxygen-derived free radicals during ﬂap ischemia. After
+         reperfusion, the free radicals are attacked by free radical scavengers, causing
+         further injury to the cells
+         • The transition from normal reperfusion to reperfusion injury diﬀers according
+            to tissue type
+         • Skin and bone can usually tolerate ischemia for up to 3 hours, but muscle and
+            intestinal mucosa are much less tolerant34
+
+
+       FLAP DELAY
+       Surgical interruption of a portion of the blood supply to a ﬂap at a preliminary stage
+       before transfer
+       ■ Purpose: To overcome the limitations of random pattern ﬂaps and increase the
+          surviving length of a ﬂap, or to improve the circulation of a ﬂap and diminish the
+          insult of transfer
+       ■ Two theories
+          1. The delay conditions tissue to ischemia, allowing it to survive on less nutrient
+             blood ﬂow than normally needed
+          2. The delay improves or increases vascularity through the dilation of choke
+             vessels connecting adjacent vascular territories
+       ■ Contribution to ﬂap survival is likely a combination of both mechanisms acting to
+          a greater or lesser extent at various times during surgical delay
+       ■ Five mechanisms of delay
+          1. Sympathectomy
+          2. Vascular reorganization
+          3. Reactive hyperemia
+          4. Acclimatization to hypoxia
+          5. Nonspeciﬁc inﬂammatory reaction
+       ■ Timing of delay
+          • Flaps can be divided as early as the third day after delay in animal models;
+             however, the clinical delay period should be lengthened to suit speciﬁc
+             anatomy, expected ﬂap viability, and characteristics of the recipient site
+       ■ Most ﬂaps can be divided safely at 10 days to 3 weeks; blood ﬂow to the area of
+          delay reaches a maximum after 1 week
+       ■ Tissue expansion is a form of delay that has histologic features similar to incisional
+          delay
+
+
+
+
+004_Janis_ch04.indd 46                                                                   03/06/22 9:22 PM
+<<p.79>>
+                                                       Chapter 4 ■ Basics of Flaps             47
+
+      FLAP CHOICE35,36 (Box 4.6)
+      ■ The goals of surgical reconstruction are preservation and restoration of form and
+        function while minimizing morbidity
+      ■ An optimal reconstructive solution can be designed through a systematic analysis
+        of the following:
+        • Wound defect
+        • Medical and functional status of the patient
+        • Available reconstructive options
+
+      Box 4.6      CONSIDERATIONS IN FLAP SELECTION
+
+          Patient Factors          Local Factors      Flap Factors
+          Medical comorbidities    Location on the    Surface area and volume
+          Concurrent adjuvant       body              Color and texture match
+           therapy                 Previous surgery   Component parts (muscle, skin, fascia,
+          Ability to undergo       Previous or         bone)
+           surgery                  anticipated       Pedicle length
+          Willingness to accept     radiation         Arc of rotation
+           scars                    therapy           Need for sensibility
+          Desired recovery time    Tissue quality     Need for function (functional muscle,
+          Patient reliability      Local tissue        toe transfer)
+                                    availability      Special characteristics (hair, mucosa)
+
+
+
+      DEFECT ANALYSIS
+      ■ Location
+      ■ Size and surface area of wound after adequate debridement
+      ■ Tissue components missing or exposed in defect (e.g., skin, hair, mucosa,
+        subcutaneous tissue, muscle, vessels, nerves, cartilage, bone)
+        • Which components need to be replaced?
+        • Which components can feasibly be replaced?
+      ■ Vascular status of wound
+        • Presence of vascular disease
+        • Evaluation of zone of injury (trauma)
+        • Adequate microcirculation to support grafts or local ﬂaps
+        • Suitable recipient vessels available for free tissue transfer
+        • Previous radiation
+        • Previous surgery or trauma
+      ■ Infection and bacteriology of wound
+      ■ Future management concerns (e.g., need for postoperative radiation, future
+        surgical needs)
+
+      PATIENT FACTORS
+      ■ Reconstructing wounds that are not life threatening is secondary to treating any
+        vital organ system dysfunction
+      ■ Conditions that inﬂuence the safety and success of reconstructive options:
+        • Diabetes
+        • Peripheral vascular disease
+        • Hypertension
+
+
+
+
+004_Janis_ch04.indd 47                                                                   03/06/22 9:22 PM
+<<p.80>>
+       48        Part I ■ Fundamentals and Basics
+
+
+            •Obesity
+            •Hematologic disorders
+            •Immunosuppression
+            •Pulmonary dysfunction
+            •Tobacco use
+       ■ Functional status, lifestyle, and rehabilitative capacity of the patient also require
+         consideration
+       ■ Complex reconstruction may be questionable in a patient with a limited life
+         expectancy or with central nervous system dysfunction
+       ■ The sacriﬁce of speciﬁc muscles for ﬂap coverage aﬀects individuals diﬀerently,
+         depending on other disabilities present (e.g., paraplegia) or their occupation and
+         lifestyle (e.g., professional athlete versus accountant)
+
+       RECONSTRUCTIVE OPTIONS
+       ■ Reconstructive ladder (Fig. 4.18)
+         • A useful paradigm that organizes reconstructive solutions by complexity37
+         • Systematic consideration of the simplest to the most complex solution
+         • Healing by secondary
+             intention
+         • Primary closure
+         • Negative pressure
+             wound therapy                                              • Free tissue transfer
+         • Skin graft                                                 • Distant flaps
+         • Dermal matrices                                           • Local flaps
+         • Local ﬂap
+         • Regional ﬂap                                             • Tissue expansion
+         • Distant ﬂap                                            • Dermal matrices
+         • Tissue expansion                                      • Skin grafts
+         • Free tissue transfer
+       ■ Free tissue transfer is no                            • Primary closure
+         longer a last resort, and                            • Negative pressure
+         complex solutions often                                wound therapy
+         yield superior results to                          • Healing by secondary
+         simpler options                                      intention
+       ■ Tissue expansion,
+         prefabrication, and
+         composite ﬂaps enable
+         surgeons to optimize the
+         balance between donor
+         site preservation and                Fig. 4.18 A new reconstruction ladder.
+         restoration of defect form
+         and function
+
+
+       FLAP SURVIVAL
+       Flap complications can be categorized as technical, judgment, or patient management.
+
+
+
+
+004_Janis_ch04.indd 48                                                                   03/06/22 9:22 PM
+<<p.81>>
+                                                       Chapter 4 ■ Basics of Flaps       49
+
+
+      PHYSICAL FACTORS
+      ■   Physical factors that have experimentally demonstrated survival advantage
+          include38–40:
+          • Maintenance of a moist environment along ﬂap edges
+          • Avoidance of local hypothermia
+
+      PHARMACOLOGIC FACTORS
+      ■   Anticoagulants
+          • Dextran
+              ▶  Originally designed as a volume expander
+              ▶  Eﬀects:
+                 ♦ Decreased platelet adhesiveness and procoagulant activity
+                 ♦ Inhibition of platelet aggregation
+                 ♦ Increased bleeding time
+                 ♦ Decreased blood viscosity
+              ▶ Has been shown to improve short-term microcirculatory patency41–43
+              ▶ Associated with signiﬁcant systemic morbidity, including:
+                 ♦ Anaphylaxis
+                 ♦ Pulmonary edema
+                 ♦ Cardiac complications
+                 ♦ Adult respiratory distress syndrome
+                 ♦ Renal failure
+              ▶ Routine use in free tissue transfer is discouraged44,45
+          •   Heparin
+              ▶ Anticoagulant
+              ▶ Acts in conjunction with antithrombin III to inhibit thrombosis by
+                 inactivation of factor X
+              ▶ More eﬀective at preventing venous thrombosis than arterial thrombosis
+              ▶ Both unfractionated and low-molecular-weight heparin (LMWH) improve
+                 microcirculatory perfusion, but only LMWH has been shown to improve
+                 anastomotic patency while minimizing hemorrhage46
+          •   Thrombolytic agents
+              ▶ Stimulates the conversion of plasminogen to plasmin, which acts to cleave
+                 ﬁbrin within a thrombus
+              ▶ First-generation agents
+                 ♦ Streptokinase
+                 ♦ Urokinase
+              ▶ Second-generation agents
+                 ♦ Tissue plasminogen activator (t-PA)
+                 ♦ Acylated plasminogen-streptokinase activator complex (APSAC)
+              ▶ Have been eﬀective in salvaging ﬂaps after microvascular thrombosis47,48
+          •   Medicinal leeches (Hirudo medicinalis)
+              ▶ Exert their eﬀect by injecting hirudin at the site of bite
+                 ♦ Hirudin: A naturally occurring anticoagulant that inhibits the conversion
+                    of ﬁbrin to ﬁbrinogen but, unlike heparin, does not require antithrombin
+                    III for activation
+              ▶ Also secrete49:
+                 ♦ Hyaluronidase: Facilitates spread of the anticoagulant within the tissues
+                 ♦ A vasodilator: Contributes to prolonged bleeding (up to 48 hours)
+
+
+
+
+004_Janis_ch04.indd 49                                                                 03/06/22 9:22 PM
+<<p.82>>
+       50          Part I ■ Fundamentals and Basics
+
+
+               ▶Mechanical eﬀect of creating physical channels through which venous
+                drainage can occur
+            ▶ Risks:
+               ♦ Bacterial infection from the gram-negative rod Aeromonas hydrophila
+               ♦ Anaphylaxis
+               ♦ Persistent bleeding
+               ♦ Excessive scarring
+            ▶ Antibiotic prophylaxis recommended against Aeromonas hydrophila
+               ♦ Fluoroquinolones
+               ♦ Resistance to amoxicillin/clavulanate and all generations of
+                    cephalosporins reported50
+       ■ Vasodilators
+         • Calcium-channel blockers
+            ▶ Act on the vascular smooth muscles
+            ▶ Increased ﬂap survival in experimental models after topical and intravenous
+                administration
+            ▶ No clinical evidence to support use
+         • Topical nitroglycerin
+            ▶ Potent vasodilator with a greater eﬀect on venous circulation than arterial
+            ▶ Improved survival of axial ﬂaps reported from treatment with transdermal
+                nitroglycerin51
+         •  Topical  lidocaine and pentobarbital
+            ▶ Inhibit endothelium-dependent relaxation of the vascular smooth muscle52
+            ▶ Have demonstrated eﬀective resolution of mechanically induced vasospasm
+       ■ Anti-inﬂammatory agents
+         • Steroids
+            ▶ Increased ﬂap survival in some experimental models, but no evidence to
+                support clinical use of corticosteroids to enhance ﬂap viability
+         • Aspirin (ASA)
+            ▶ Aspirin acetylates the enzyme cyclooxygenase, thereby decreasing the
+                synthesis of thromboxane A2 (TxA2), a potent vasoconstrictor in platelets,
+                and prostacyclin (PGI2), a potent vasodilator in vessel walls
+            ▶ At low doses the eﬀect of aspirin is selective, and only the cyclooxygenase
+                system in platelets is inhibited, blocking the formation of thromboxane
+            ▶ Experimentally, preoperative aspirin decreases thrombus formation
+                at venous anastomoses and improves capillary perfusion in the
+                microcirculation53
+            ▶ Studies demonstrate increased early anastomotic patency, but there is no
+                diﬀerence from controls after 24 hours to 1 week.34
+            ▶ There is no empirical evidence in the literature for using aspirin
+                postoperatively34
+       CAUTION: Acute exposure of human skin vasculature to nicotine is associated with
+       ampliﬁcation of norepinephrine-induced skin vasoconstriction and impaired of
+       endothelium-dependent skin vasorelaxation.54
+
+
+       POSTOPERATIVE MONITORING55
+       ■    Noninvasive monitoring
+            • Conventional methods (e.g., clinical examination, handheld Doppler)
+
+
+
+
+004_Janis_ch04.indd 50                                                              03/06/22 9:22 PM
+<<p.83>>
+                                                        Chapter 4 ■ Basics of Flaps         51
+
+
+              ▶  Hands-on ﬂap evaluation is the baseline standard and also serves as the
+                 follow-up to any ﬂap concerns arising from other monitoring techniques
+              ▶ Reliability can depend on clinician and frequency
+          • Tissue oximetry (e.g., the T.Ox Tissue Oximeter, ViOptix, Fremont, CA)
+              ▶ Utilizes near-infrared spectroscopy
+              ▶ Early detection of ﬂow failure
+              ▶ Higher tissue penetration than laser Doppler
+              ▶ High positive and negative predictive values
+              ▶ Smartphone monitoring via Wi-Fi
+              ▶ Expensive
+              ▶ Requires adequate skin paddle
+          • Laser-assisted indocyanine green ﬂuorescent dye angiography (SPY Elite,
+              Novadaq, Richmond, British Columbia, Canada)
+              ▶ New handheld version allows portable evaluation outside of the operating
+                 room (OR)
+          • Laser Doppler ﬂowmetry
+              ▶ Measures blood velocity within tissue
+              ▶ High positive and negative predictive values
+              ▶ Can be used in combination with tissue spectrometry and temperature
+                 sensors
+              ▶ Sensitive to vibration and motion of the tissue/probe
+              ▶ Limited tissue penetration
+      ■   Invasive monitoring
+          • Implantable Doppler
+              ▶ Easy to use and interpret (all-or-none phenomenon)
+              ▶ Informative during ﬂap inset
+              ▶ Applicable to all ﬂap types, especially buried
+              ▶ Probe and/or wire can dislodge
+              ▶ Lower positive predictive value
+      ■   Strict evaluation of ﬂap perfusion is essential to prevent, recognize, and treat
+          complications
+      ■   Venous insuﬃciency is the most common cause of ﬂap failure
+      ■   The failure rate of free tissue transfer is reported to be less than 5%. However, the
+          incidence of pedicle thrombosis is higher than the failure rate reﬂects because the
+          salvage rate after pedicle thrombosis ranges from 36 to 70%48
+      ■   Because of more successful salvage within the ﬁrst 24 hours after initial surgery,
+          hourly monitoring is recommended for the ﬁrst 24 hours and then every 4 hours
+          for 48 hours56
+
+      SUBJECTIVE AND PHYSICAL CRITERIA
+      ■   Clinical observation remains the most eﬀective method of ﬂap monitoring
+          • Subjective evaluation of ﬂap viability by color, capillary blanching, and warmth
+              can be unreliable1
+          • Bleeding from a stab wound is the most accurate clinical test
+          • Clinical signs can be used to diﬀerentiate venous from arterial insuﬃciency in
+              ﬂaps57 (Table 4.3)
+
+
+
+
+004_Janis_ch04.indd 51                                                                    03/06/22 9:22 PM
+<<p.84>>
+       52        Part I ■ Fundamentals and Basics
+
+
+       Table 4.3 Signs of Arterial Occlusion and Venous Congestion
+                             Arterial Occlusion                    Venous Congestion
+
+           Skin color        Pale, mottled, bluish, or white       Cyanotic, bluish, or dusky
+           Capillary reﬁll   Sluggish                              Brisker than normal
+           Tissue turgor     Prunelike; turgor decreased           Tense, swollen; turgor increased
+           Dermal bleeding   Scant amount of dark blood or serum   Rapid bleeding of dark blood
+           Temperature       Cool                                  Cool
+
+
+
+       ■    Temperature monitoring can be accomplished by measuring surface temperature
+            and diﬀerential thermometry
+            • Surface temperature is clinically useful for monitoring extrinsic complications
+              but is an inadequate indicator of intrinsic ﬂap failure
+            • Diﬀerential thermometry is useful for monitoring vascular patency in buried
+              free tissue transfers for which a temperature gradient exceeding 3° C is
+              considered signiﬁcant1
+
+       VITAL DYE MEASUREMENTS
+       ■    Fluorescein is reported to be more than 70% accurate as an indicator of circulatory
+            status of a ﬂap58
+            • Fluorescein is usually given as a bolus injection of 500 to 1,000 mg (15 mg/kg)
+            • After waiting for 20 to 30 minutes, the extent of dye staining in tissues that are
+               adequately perfused can be seen with a Wood’s lamp
+            • Laser-assisted indocyanine green (Spy Elite, Stryker, Kalamazoo, MI)59
+               ▶ Intraoperative angiography system which allows real-time assessment of
+                  tissue perfusion
+               ▶ Intravenous indocyanine green dye binds to plasma proteins and emits
+                  ﬂuorescence when exposed to 805-nm laser
+               ▶ 90% sensitivity for predicting mastectomy ﬂap necrosis
+               ▶ Useful adjunct to clinical judgment for assessing zones of tissue perfusion,
+                  inﬂow, and venous outﬂow of free ﬂaps
+
+       PHOTOELECTRIC ASSESSMENT60
+       ■ Two types of Doppler instruments currently in clinical use
+         1. Ultrasound Doppler uses reﬂected sound to pick up pulsatile vessels
+         2. Laser Doppler measures the frequency shift of light and therefore has limited
+            penetration (1.5 mm)
+       ■ Advantages of Doppler probing
+         • High reliability (approaching 100% at 24 hours after ﬂap transfer)
+         • Continuous monitoring by a noninvasive technique
+       ■ Disadvantages of Doppler probing
+         • Not quantitative
+         • Obtains information from a single site
+         • Sensitive to movement of the subject
+         • Limited accuracy below the critical threshold at which tissue necrosis is
+            guaranteed
+
+
+
+
+004_Janis_ch04.indd 52                                                                      03/06/22 9:22 PM
+<<p.85>>
+                                                       Chapter 4 ■ Basics of Flaps          53
+
+
+      METABOLIC
+      ■ Transcutaneous oxygen tension measures the partial-pressure of oxygen and
+        has been shown to be an accurate predictor of the eﬀectiveness of delayed
+        procedures61
+      ■ Photoplethysmography measures ﬂuid volume by detecting variations in infrared
+        light absorption by the skin
+        • A pulse oximeter displays photoplethysmographic waveforms and measures
+           light absorption to derive oxygen saturation of arterial hemoglobin
+        • This method has been inaccurate and disappointing in clinical settings1
+      ■ Vioptix62,63
+        • Tissue oximeter (ViOptix, Fremont, CA)
+           ▶ It is noninvasive monitoring of tissue oxygen saturation using near-infrared
+               spectroscopy
+           ▶ It evaluates oxygen content of hemoglobin in a particular tissue at a depth
+               of 10 mm
+           ▶ Baseline tissue oxygen saturations vary from patient to patient and need to
+               be determined preoperatively as a frame of reference
+           ▶ Changes in patient position, oxygen supplementation, pneumothorax,
+               arrhythmia, and pulmonary embolism can alter tissue oxygen saturation
+           ▶ Tissue oxygen saturation below 30% or a rate of decrease in saturation
+               greater than 20% in 30 minutes suggests vascular compromise
+           ▶ There is controversy over whether this technology can diﬀerentiate arterial
+               or venous compromise and partial versus full vascular compromise
+
+
+          KEY POINTS
+          ☑ Vascularity is the most valid method of ﬂap classiﬁcation because it is the
+            most critical determinant of successful ﬂap transfer.
+          ☑ The  fasciocutaneous plexus is an intercommunicating network between
+            the deep fascia and the dermis fed by diﬀerent conﬁgurations of deep
+            fascial perforators.
+          ☑ All skin and fascial ﬂaps are supplied by the fasciocutaneous plexus.
+            Inclusion of the deep fascia is not required for the survival of cutaneous or
+            fasciocutaneous ﬂaps.
+          ☑ Anastomotic connections between valvular veins (venae comitantes) and
+            avalvular oscillating veins permit reversal of ﬂow in distally based ﬂaps.
+          ☑ Myocutaneous ﬂaps exhibit more collagen deposition and are more
+            resistant to infection than fasciocutaneous ﬂaps.
+          ☑ Muscle   ﬂaps with a segmental vascular pattern (type IV) have the most
+            limited arc of rotation and are the least reliable for transfer (e.g., the
+            sartorius muscle).
+          ☑ The  sympathetic nervous system is the most important factor for
+            regulating blood ﬂow to the skin.
+          ☑ Metabolic autoregulation plays a more important role for regulating blood
+            ﬂow to muscle because muscle has a higher metabolic demand than skin.
+          ☑ Venous insuﬃciency is the most common cause of ﬂap failure.
+          ☑ Clinical observation is the most eﬀective method of ﬂap monitoring.
+
+
+
+
+004_Janis_ch04.indd 53                                                                    03/06/22 9:22 PM
+<<p.86>>
+       54        Part I ■ Fundamentals and Basics
+
+       REFERENCES
+        1. Daniel RK, Kerrigan CL. Principles and physiology of skin ﬂap surgery. In: McCarthy JG,
+           ed. Plastic Surgery, Vol. 1. Philadelphia: Saunders; 1990
+        2. Taylor GI, Palmer JH. The vascular territories (angiosomes) of the body: experimental
+           study and clinical applications. Br J Plast Surg 1987;40(2):113–141
+        3. Taylor G. The blood supply to the skin. In: Aston SJ, Beasley RW, Thorne CH, et al, eds.
+           Grabb and Smith’s Plastic Surgery, 5th ed. Philadelphia: Lippincott-Raven; 1997
+        4. Nakajima H, Fujino T, Adachi S. A new concept of vascular supply to the skin and clas-
+           siﬁcation of skin ﬂaps according to their vascularization. Ann Plast Surg 1986;16(1):1–19
+        5. Taylor GI, Caddy CM, Watterson PA, Crock JG. The venous territories (venosomes) of
+           the human body: experimental study and clinical implications. Plast Reconstr Surg
+           1990;86(2):185–213
+        6. McGregor IA, Morgan G. Axial and random pattern ﬂaps. Br J Plast Surg 1973;26(3):
+           202–213
+        7. Hallock GG. Direct and indirect perforator ﬂaps: the history and the controversy. Plast
+           Reconstr Surg 2003;111(2):855–865, quiz 866
+        8. Geddes CR, Morris SF, Neligan PC. Perforator ﬂaps: evolution, classiﬁcation, and applica-
+           tions. Ann Plast Surg 2003;50(1):90–99
+        9. Nahabedian MY, Momen B, Galdino G, Manson PN. Breast Reconstruction with the free
+           TRAM or DIEP ﬂap: patient selection, choice of ﬂap, and outcome. Plast Reconstr Surg
+           2002;110(2):466–475, discussion 476–477
+       10. Celik N, Wei FC, Lin CH, et al. Technique and strategy in anterolateral thigh perforator
+           ﬂap surgery, based on an analysis of 15 complete and partial failures in 439 cases. Plast
+           Reconstr Surg 2002;109(7):2211–2216, discussion 2217–2218
+       11. Chen HC, Tang YB. Anterolateral thigh ﬂap: an ideal soft tissue ﬂap. Clin Plast Surg
+           2003;30(3):383–401
+       12. Kimata Y, Uchiyama K, Ebihara S, Nakatsuka T, Harii K. Anatomic variations and techni-
+           cal problems of the anterolateral thigh ﬂap: a report of 74 cases. Plast Reconstr Surg
+           1998;102(5):1517–1523
+       13. Craigie JE, Allen RJ, DellaCroce FJ, Sullivan SK. Autogenous breast reconstruction with the
+           deep inferior epigastric perforator ﬂap. Clin Plast Surg 2003;30(3):359–369
+       14. Kroll SS. Fat necrosis in free transverse rectus abdominis myocutaneous and deep inferior
+           epigastric perforator ﬂaps. Plast Reconstr Surg 2000;106(3):576–583
+       15. Blondeel PN, Van Landuyt K, Hamdi M, Monstrey SJ. Perforator ﬂap terminology: update
+           2002. Clin Plast Surg 2003;30(3):343–346, v
+       16. Masquelet AC, Romana MC, Wolf G. Skin island ﬂaps supplied by the vascular axis of
+           the sensitive superﬁcial nerves: anatomic study and clinical experience in the leg. Plast
+           Reconstr Surg 1992;89(6):1115–1121
+       17. Nakajima H, Imanishi N, Fukuzumi S, Minabe T, Aiso S, Fujino T. Accompanying arteries
+           of the cutaneous veins and cutaneous nerves in the extremities: anatomical study and a
+           concept of the venoadipofascial and/or neuroadipofascial pedicled fasciocutaneous ﬂap.
+           Plast Reconstr Surg 1998;102(3):779–791
+       18. Thornton JT, Gosman AA. Skin grafts and skin substitutes and principles of ﬂaps. Sel Read
+           Plast Surg 2004;10(1):1–53
+       19. De Lorenzi F, van der Hulst RR, den Dunnen WFA, et al. Arterialized venous free
+           ﬂaps for soft-tissue reconstruction of digits: a 40-case series. J Reconstr Microsurg
+           2002;18(7):569–574, discussion 575–577
+       20. Koshima I, Soeda S, Nakayama Y, Fukuda H, Tanaka J. An arterialised venous ﬂap using
+           the long saphenous vein. Br J Plast Surg 1991;44(1):23–26
+
+
+
+
+004_Janis_ch04.indd 54                                                                         03/06/22 9:22 PM
+<<p.87>>
+                                                          Chapter 4 ■ Basics of Flaps           55
+
+
+      21. Inoue G, Suzuki K. Arterialized venous ﬂap for treating multiple skin defects of the hand.
+          Plast Reconstr Surg 1993;91(2):299–302, discussion 303–306
+      22. Inoue G, Suzuki K. Arterialized venous ﬂap for treating multiple skin defects of the hand.
+          Plast Reconstr Surg 1993;91(2):299–302, discussion 303
+      23. Thatte MR, Thatte RL. Venous ﬂaps. Plast Reconstr Surg 1993;91(4):747–751
+      24. Mathes SJ. Clinical Applications for Muscle and Myocutaneous Flaps. St Louis: Mosby;
+          1981
+      25. Gosain A, Chang N, Mathes S, Hunt TK, Vasconez L. A study of the relationship between
+          blood ﬂow and bacterial inoculation in musculocutaneous and fasciocutaneous ﬂaps.
+          Plast Reconstr Surg 1990;86(6):1152–1162, discussion 1163
+      26. Calderon W, Chang N, Mathes SJ. Comparison of the eﬀect of bacterial inoculation in
+          musculocutaneous and fasciocutaneous ﬂaps. Plast Reconstr Surg 1986;77(5):785–794
+      27. Mathes SJ, Nahai F. Classiﬁcation of the vascular anatomy of muscles: experimental and
+          clinical correlation. Plast Reconstr Surg 1981;67(2):177–187
+      28. Hallock GG. Simplified nomenclature for compound flaps. Plast Reconstr Surg
+          2000;105(4):1465–1470, quiz 1471–1472
+      29. Rohrich RJ, Zbar RI. A simpliﬁed algorithm for the use of Z-plasty. Plast Reconstr Surg
+          1999;103(5):1513–1517, quiz 1518
+      30. Furnas DW, Fischer GW. The Z-plasty: biomechanics and mathematics. Br J Plast Surg
+          1971;24(2):144–160
+      31. Seyhan A. A V-shaped ruler to detect the largest transposable Z-plasty. Plast Reconstr
+          Surg 1998;101(3):870–871
+      32. Keser A, Sensöz O, Mengi AS. Double opposing semicircular ﬂap: a modiﬁcation of op-
+          posing Z-plasty for closing circular defects. Plast Reconstr Surg 1998;102(4):1001–1007
+      33. Daniel RK, Kerrigan CL. Skin ﬂaps: an anatomical and hemodynamic approach. Clin Plast
+          Surg 1979;6(2):181–200
+      34. Carroll WR, Esclamado RM. Ischemia/reperfusion injury in microvascular surgery. Head
+          Neck 2000;22(7):700–713
+      35. Hoopes JE. Pedicle ﬂaps: an overview. In: Hoopes JE, Krizek TJ, eds. Symposium on Basic
+          Science in Plastic Surgery. St Louis: Mosby; 1976
+      36. Zenn MR, Jones G. Reconstructive Surgery: Anatomy, Technique, & Clinical Application.
+          St Louis: Quality Medical Publishing; 2012
+      37. Janis JE, Kwon RK, Attinger CE. The new reconstructive ladder: modiﬁcations to the tra-
+          ditional model. Plast Reconstr Surg 2011;127(Suppl 1):205S–212S
+      38. Sasaki A, Fukuda O, Soeda S. Attempts to increase the surviving length in skin ﬂaps by a
+          moist environment. Plast Reconstr Surg 1979;64(4):526–531
+      39. McGrath MH. How topical dressings salvage “questionable” ﬂaps: experimental study.
+          Plast Reconstr Surg 1981;67(5):653–659
+      40. Awwad AM, White RJ, Webster MH, Vance JP. The eﬀect of temperature on blood ﬂow in
+          island and free skin ﬂaps: an experimental study. Br J Plast Surg 1983;36(3):373–382
+      41. Rothkopf DM, Chu B, Bern S, May JW Jr. The eﬀect of dextran on microvascular thrombosis
+          in an experimental rabbit model. Plast Reconstr Surg 1993;92(3):511–515
+      42. Zhang B, Wieslander JB. Improvement of patency in small veins following dextran and/
+          or low-molecular-weight heparin treatment. Plast Reconstr Surg 1994;94(2):352–358
+      43. Salemark L, Knudsen F, Dougan P. The eﬀect of dextran 40 on patency following severe
+          trauma in small arteries and veins. Br J Plast Surg 1995;48(3):121–126
+      44. Hein KD, Wechsler ME, Schwartzstein RM, Morris DJ. The adult respiratory distress
+          syndrome after dextran infusion as an antithrombotic agent in free TRAM ﬂap breast
+          reconstruction. Plast Reconstr Surg 1999;103(6):1706–1708
+
+
+
+
+004_Janis_ch04.indd 55                                                                        03/06/22 9:22 PM
+<<p.88>>
+       56        Part I ■ Fundamentals and Basics
+
+
+       45. Brooks D, Okeefe P, Buncke HJ. Dextran-induced acute renal failure after microvascular
+           muscle transplantation. Plast Reconstr Surg 2001;108(7):2057–2060
+       46. Ritter EF, Cronan JC, Rudner AM, Seraﬁn D, Klitzman B. Improved microsurgical anas-
+           tomotic patency with low molecular weight heparin. J Reconstr Microsurg 1998;14(5):
+           331–336
+       47. Serletti JM, Moran SL, Orlando GS, O’Connor T, Herrera HR. Urokinase protocol
+           for free-flap salvage following prolonged venous thrombosis. Plast Reconstr Surg
+           1998;102(6):1947–1953
+       48. Yii NW, Evans GR, Miller MJ, et al. Thrombolytic therapy: what is its role in free ﬂap
+           salvage? Ann Plast Surg 2001;46(6):601–604
+       49. Soucacos PN, Beris AE, Malizos KN, Kabani CT, Pakos S. The use of medicinal leeches,
+           Hirudo medicinalis, to restore venous circulation in trauma and reconstructive micro-
+           surgery. Int Angiol 1994;13(3):251–258
+       50. Patel KM, Svestka M, Sinkin J, Ruﬀ P IV. Ciproﬂoxacin-resistant Aeromonas hydrophila in-
+           fection following leech therapy: a case report and review of the literature. J Plast Reconstr
+           Aesthet Surg 2013;66(1):e20–e22
+       51. Rohrich RJ, Cherry GW, Spira M. Enhancement of skin-ﬂap survival using nitroglycerin
+           ointment. Plast Reconstr Surg 1984;73(6):943–948
+       52. Wadström J, Gerdin B. Modulatory eﬀects of topically administered lidocaine and pen-
+           tobarbital on traumatic vasospasm in the rabbit ear artery. Br J Plast Surg 1991;44(5):
+           341–347
+       53. Peter FW, Franken RJ, Wang WZ, et al. Eﬀect of low dose aspirin on thrombus formation at
+           arterial and venous microanastomoses and on the tissue microcirculation. Plast Reconstr
+           Surg 1997;99(4):1112–1121
+       54. Black CE, Huang N, Neligan PC, et al. Eﬀect of nicotine on vasoconstrictor and vaso-
+           dilator responses in human skin vasculature. Am J Physiol Regul Integr Comp Physiol
+           2001;281(4):R1097–R1104
+       55. Smit JM, Zeebregts CJ, Acosta R, Werker PMN. Advancements in free ﬂap monitoring in
+           the last decade: a critical review. Plast Reconstr Surg 2010;125(1):177–185
+       56. Brown JS, Devine JC, Magennis P, Sillifant P, Rogers SN, Vaughan ED. Factors that inﬂuence
+           the outcome of salvage in free tissue transfer. Br J Oral Maxillofac Surg 2003;41(1):16–20
+       57. Adams JF, Lassen LF. Leech therapy for venous congestion following myocutaneous pec-
+           toralis ﬂap reconstruction. ORL Head Neck Nurs 1995;13(1):12–14
+       58. Lange K, Boyd LJ. The use of ﬂuorescein to determine the adequacy of the circulation.
+           Med Clin North Am 1942;26:943–952
+       59. Duggal CS, Madni T, Losken A. An outcome analysis of intraoperative angiography for
+           postmastectomy breast reconstruction. Aesthet Surg J 2014;34(1):61–65
+       60. Hallock GG, Altobelli JA. Assessment of TRAM ﬂap perfusion using laser Doppler ﬂowm-
+           etry: an adjunct to microvascular augmentation. Ann Plast Surg 1992;29(2):122–127
+       61. Tsur H, Orenstein A, Mazkereth R. The use of transcutaneous oxygen pressure measure-
+           ment in ﬂap surgery. Ann Plast Surg 1982;8(6):510–516
+       62. Keller A. A new diagnostic algorithm for early prediction of vascular compromise in
+           208 microsurgical ﬂaps using tissue oxygen saturation measurements. Ann Plast Surg
+           2009;62(5):538–543
+       63. Najeﬁ A, Leﬀ DR, Nicolaou M, Nduka C, Yang GZ, Darzi AW. Monitoring of free ﬂaps using
+           near-infrared spectroscopy: a systematic review of the initial trials. Plast Reconstr Surg
+           2010;125(4):182e–184e
+
+
+
+
+004_Janis_ch04.indd 56                                                                          03/06/22 9:22 PM

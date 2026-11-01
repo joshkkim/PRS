@@ -1,0 +1,569 @@
+### Review of PRS ch. 14: Lower Extremity Reconstruction and Lymphedema (PDF pp.151-166, review_prs)
+<<p.151>>
+14
+Lower Extremity Reconstruction and Lymphedema
+1. General lower extremity (LE) anatomy • Description based on degree of soft-tissue injury and
+• Vascular supply (Figs. 14.1 and 14.2) presence of vascular injury
+• Muscle compartments • Major vascular injury requiring repair is automatically a
+• Thigh class IIIC
+• Anterior • Classes I and II can generally be managed with local
+• Sartorius, rectus femoris, vastus lateralis, vastus inter- wound care medius, vastus medialis muscles • Class III generally requires flap coverage.
+• Femoral nerve • Classes A, B, and C distinguished according to size of
+• Posterior wound and presence of vascular injury
+• Biceps femoris, semitendinosus, semimembranosus • A: wound ! 10 cm, soft-tissue coverage is usually muscles possible
+• Sciatic nerve • B: wound " 10 cm, regional or free flap needed
+• Medial • C: presence of major vascular injury requiring
+• Gracilis, adductor longus, adductor brevis, adductor repair for limb salvage magnus muscles • IIIB/C: often requires initial stabilization with exter-
+• Obturator nerve (Fig. 14.3) nal fixator (Table 14.1)
+• Lower leg • Byrd classification
+• Anterior • Established based on force of injury and degree of bony
+• Tibialis anterior, extensor hallucis longus, extensor comminution digitorum longus, peroneus tertius muscles • Type I: low-energy, spiral, or oblique fracture with
+• Deep peroneal nerve clean wound ! 2 cm
+• Anterior tibial artery • Type II: moderate-energy, comminuted, or displaced
+• Lateral fracture with " 2 cm laceration and moderate muscle
+• Peroneus longus muscle, peroneus brevis muscle contusion
+• Superficial peroneal nerve • Type III: high-energy, severely displaced, and com-
+• Deep posterior minuted fracture or bony defect with extensive skin
+• Tibialis posterior, flexor hallucis longus, flexor digitorum loss and devitalized muscle longus, popliteus muscles • Type IV: extreme energy, same as class C with deglov-
+• Tibial nerve ing or crush injury and/or vascular injury (Table 14.2)
+• Posterior tibial artery • General management
+• Superficial posterior • Computed tomography angiography provides the most rapid
+• Gastrocnemius, plantaris, soleus muscles method for evaluating LE vasculature
+• Sural nerve (Fig. 14.4) • Preferred irrigation–low-pressure pulse lavage (14 PSI) with
+• Foot 1% surgical soap resulted in a more significant clearing of
+• Medial bone-adherent bacteria than other solutions. Osteoclast and
+• Abductor hallucis muscle, flexor hallucis brevis osteoblast function were also shown to be preserved more muscle significantly with the use of 1% soap or detergent solution
+• Lateral • Best course of treatment for IIIB injuries is intraoperative de-
+• Abductor digiti minimi muscle, flexor digiti minimi bridement and washout with early or immediate fracture stabi- brevis muscle lization (e.g., external fixator), serial debridement (as necessary),
+• Interosseous (4 muscles) and soft-tissue coverage with free flap within 1 week of injury
+• Central (3 muscles) • Free flaps are often required for large defects because of
+• Flexor digitorum brevis, quadratus plantae, adductor paucity of available local tissue (IIIB/C) hallucis muscles (Fig. 14.5) • According to Godina, preferred timing of free-flap recon-
+2. LE trauma struction is within 72 hours; reports suggest immediate
+• Classification of injury reconstruction requires less dissection and carries less
+• Gustilo classification thrombosis and infection risk
+137
+<<p.152>>
+138 SECTION 3 Trunk and Lower Extremity
+Medial circumflex femoral a.
+Profunda Lateral circumflex femoral a. femoris a.
+Perforating branches to medial and posterior thigh
+External lliac a. Femoral a. Medial and lateral sural a.
+Anterior tibial a. Dorsalis pedis a.
+Superficial Popliteal a. femoral a. Medial and lateral
+Tibioperoneal trunk Posterior tibial a. plantar a.
+Peroneal a.
+Fig. 14.1 Major arterial supply to the lower extremities.
+Ascending branch of lateral circumflex femoral artery
+Medial circumflex femoral artery
+Transverse branch
+Femoral artery of lateral circumflex
+Deep artery of thigh femoral artery
+First perforating artery
+Second perforating artery
+Third perforating artery
+Descending genicular artery
+Descending branch of Articular branch of lateral circumflex descending genicular artery femoral artery
+Saphenous branch of descending genicular artery
+Superior lateral genicular artery Superior medial genicular artery
+Inferior lateral genicular artery
+Inferior medial genicular artery
+Circumflex peroneal Popliteal artery branch of posterior tibial artery
+Anterior tibial artery
+Peroneal artery Posterior tibial artery
+Anterior lateral malleolar artery Anterior medial malleolar artery
+Dorsal pedis artery
+Lateral tarsal artery Medial tarsal artery
+Arcuate artery
+Fig. 14.2 Femoral and profunda arteries. (Reprinted from Neligan PC, Chang J, eds. Plastic Surgery. 3rd ed.
+St. Louis: Elsevier; 2013:1–62.)
+<<p.153>>
+CHAPTER 14 Lower Extremity Reconstruction and Lymphedema 139
+Rectus femoris Vastus lateralis
+Vastus medialis
+Vastus intermedius
+Nerve to vastus medialis
+Saphenous nerve
+Femur
+Femoral artery in adductor canal
+Sartorius
+Profunda femoris artery
+Femoral vein
+Long saphenous vein Biceps femoris (short head)
+Gracilis Sciatic nerve
+Biceps femoris (long head)
+Adductor longus
+Semitendinosus
+Adductor magnus
+A Semimembranosus Posterior femoral cutaneous nerve
+LOGIQ
+E9
+AL
+Common origin Medial Lateral
+AB
+ST
+SM BF
+AM
+AM
+B C
+Fig. 14.3 Thigh. (A) Line drawing of the compartmental anatomy of the thigh. The three compartments com- prise the medial (adductor), posterior (hamstring flexor), and anterior (extensor). (B) Transverse sonogram of the medial compartment of the thigh at the level of the pubis. AB, adductor brevis; AL, adductor longus; AM, adductor magnus. (C) Transverse sonogram of the posterior compartment of the thigh. AM, adductor mag- nus; BF, biceps femoris; SM, semimembranosus; ST, semitendinosus. (A, Reprinted with permission from
+Standring S, ed. Gray’s Anatomy. 40th ed. Churchill Livingstone: Edinburgh; 2008. B and C, From Allan PL,
+Baxter GM, Weston MJ, eds. Clinical Ultrasound. 3rd ed. Elsevier; 2011:1137–1157.)
+• Free flaps are also preferred for early exposure of hardware • Reconstruction versus amputation (before osseous union) rather than removal of hardware with • Goal: preserve a limb that will be more functional than an external fixator amputation
+• Adequate debridement is the key to successful reconstruc- • If the extremity cannot be salvaged, the goal is to main- tion in contaminated wounds as well as in the treatment of tain the maximum functional length. posttraumatic osteomyelitis • Minimum of 6 cm is required for adequate prosthetic
+• Autologous nerve grafting is the preferred technique for fitting of below-knee amputation. segmental nerve defects in traumatic LE injuries. The sural • Can consider fillet of foot flap to preserve length; nerve is the preferred donor nerve, and the maximum length otherwise, revision amputation is usually indicated at which functional recovery could be expected is 12 cm following traumatic LE amputation.
+<<p.154>>
+140 SECTION 3 Trunk and Lower Extremity
+Deep fascia of leg (crural fascia) Interosseous membrane
+Anterior compartment Tibia
+Extensor muscles
+Tibialis anterior
+Extensor digitorum longus Deep posterior compartment
+Extensor hallucis longus Deep flexor muscles
+Fibularis (peroneus) tertius Flexor digitorum longus
+Anterior tibial artery and veins Tibialis posterior
+Deep fibular (peroneal) nerve Flexor hallucis longus
+Popliteus
+Posterior tibial artery and veins
+Anterior intermuscular septum Tibial nerve
+Fibular (peroneal) artery and veins
+Lateral compartment
+Fibularis (peroneus) longus muscle Transverse intermuscular septum
+Fibularis (peroneus) brevis muscle
+Superficial fibular (peroneal) nerve
+Superficial posterior compartment
+Posterior intermuscular septum Superficial flexor muscles
+Soleus
+Gastrocnemius
+Fibula Plantaris (tendon)
+Deep fascia of leg (crural fascia)
+Cross section just above middle of leg
+Anterior tibial artery and veins and
+Tibialis anterior muscle deep fibular (peroneal) nerve
+Extensor hallucis longus muscle
+Tibia
+Extensor digitorum longus muscle
+Interosseous membrane
+Superficial fibular (peroneal) nerve
+Great saphenous vein and saphenous nerve
+Anterior intermuscular septum
+Deep fascia of leg Tibialis posterior muscle (crural fascia)
+Fibularis (peroneus) Flexor digitorum longus longus muscle muscle
+Fibularis (peroneus)
+Fibular (peroneal) artery brevis muscle and veins
+Posterior tibial artery
+Posterior intermuscular septum and veins and tibial nerve
+Fibula
+Flexor hallucis longus muscle
+Lateral sural cutaneous nerve
+Deep fascia of leg (crural fascia)
+Transverse intermuscular septum
+Plantaris tendon
+Soleus muscle
+Gastrocnemius muscle (medial head)
+Gastrocnemius muscle (lateral head)
+Medial sural cutaneous nerve
+Sural communicating branch of lateral sural cutaneous nerve Small saphenous vein
+Fig. 14.4 Leg: cross-sections and fascial compartments. (Netter illustration from www.netterimages.com.
+Copyright Elsevier Inc. All rights reserved.)
+<<p.155>>
+CHAPTER 14 Lower Extremity Reconstruction and Lymphedema 141
+Four interosseus compartments Medial compartment (dorsal 4 plantar interosseus muscles)
+Flexor digiti Flexor hallucis minimi brevis brevis muscle
+Abductor hallucis muscle
+Abductor digiti minimi muscle
+Lateral compartment
+Superficial central compartment Adductor compartment (adductor hallucis) (flexor digitorum brevis)
+Deep central compartment (quadratus plantae)
+Dorsal fasciotomy incisions
+Medial fasciotomy incisions
+Fig. 14.5 Muscles of the foot and ankle. (Netter illustration from www.netterimages.com. Copyright Elsevier
+Inc. All rights reserved.)
+TABLE 14.1 Classification of Open Fractures
+Wound Size Contamination Bone Injury Soft-Tissue Injury
+1. 1 cm Clean Simple Minimal
+2. !1 cm Moderate Moderate, some comminution Moderate, some muscle crushing
+3. The following injuries are automatically graded as type 3 injuries:
+• Segmental fracture
+• Severely contaminated wounds (e.g., farmyard injuries)
+• Shotgun wounds
+• High-velocity gunshot wounds
+3a. Usually !10 cm High Usually severe Usually severe, but bone coverage possible
+3b. Usually !10 cm High Usually severe Bone coverage impossible, requires soft-tissue reconstruction
+3c. Usually !10 cm High Usually severe As 3b, with vascular injury requiring repair (Reprinted from McGrath L, Royston S. Fractures of the tibial shaft (including acute compartment syndrome). Surgery. 2003;21[9]:231–235.)
+TABLE 14.2 Byrd Classification of Lower • Absolute contraindications for reconstruction
+Extremity Fractures • Tibial nerve disruption
+• Warm ischemia time ! 8 hours
+Type Energy Fracture Soft Tissue • Replantation
+I Low Spiral or oblique Clean wound, "2 cm • Contraindications for LE replantation include crush mecha-
+II Moderate Comminuted of !2 cm laceration, moderate nism of injury, warm ischemia time ! 8 hours, multilevel displaced muscle contusion injury, poor baseline health, and patient of advanced age
+III High Severely displaced Extensive skin loss and devital- • Vascularized bone flaps versus allogeneic bone grafts and comminuted ized muscle • Vascularized bone flaps or bony defect • Shorten union time
+• Demonstrate increased osteocyte viability
+IV Extreme Severely displaced Extensive skin loss and devital-
+• Osteogenesis through osteoinduction depending solely and comminuted ized muscle with degloving, on creeping substitution (allogeneic) or bony defect crush, and/or vascular injury
+• Indicated for bony defects ! 6 cm
+<<p.156>>
+142 SECTION 3 Trunk and Lower Extremity
+• Use of vascularized fibula flap with structural allograft • Function: plantarflexion (Capanna technique) is the best method for limb salvage • Arterial supply: popliteal artery (27.8%) superiorly (antero- of large (!6 cm) segmental defects in weight-bearing grade flap), posterior tibial artery (38.8%), or peroneal ar- bones following oncologic resection (e.g., for sarcoma) tery (33.3%) distally (retrograde flap)
+• Compartment syndrome • Nerve: tibial nerve
+• Increased pressure in a confined space • Sural artery flap
+• Requires clinical suspicion • Arterial supply: peroneal artery perforators, which emerge 5
+• Symptoms/signs cm proximal to medial malleolus; venous drainage through
+• Pain out of proportion (often first sign) small valveless comitant veins
+• Paresthesias • Flap elevation landmarks: the lesser saphenous vein and
+• Poikilothermia sural nerve, which should bisect the cutaneous paddle.
+• Pallor The lesser saphenous vein must be included within the
+• Pulselessness (late sign) flap
+• Paralysis (late sign) • Can be transferred as a pedicle flap or free flap; partial flap
+• Tense compartment loss due to venous congestion is the most common compli-
+• Compartment pressure ! 30 mmHg cation in a reverse sural artery flap
+• Management • In distally based sural artery flap, the risk factor for highest
+• Fasciotomy rate of flap-related complications is presence of venous in-
+3. Commonly used LE flaps (Fig. 14.6) sufficiency
+• Muscle flaps are considered the work horses for LE reconstruc- • Contraindicated in setting of peroneal artery occlusion tion and best for filling dead space and coverage of large defects, • Posterior tibial artery perforator flap while fasciocutaneous flaps offer the advantage of less donor site • Arterial supply: posterior tibial artery perforators which morbidity emerge between the flexor digitorum longus and the soleus
+• Vascularized flap reconstruction is the most appropriate treat- muscle ment for salvage of fracture fixation (e.g., acute wound devel- • Often used as a propeller-type flap for LE reconstruction opment with exposure of hardware after open reduction and • Fibula flap internal fixation of fracture) • Arterial supply: peroneal artery
+• Sartorius muscle flap • Preferred flap for vascularized segmental bone reconstruc-
+• Origin: anterior superior iliac spine tion in the LE
+• Insertion: anteromedial surface of tibia • Can be taken with a skin paddle with osteoseptocutaneous
+• Function: flex, laterally rotate, and abduct hip; weak knee perforators from peroneal artery or harvested with a seg- flexor ment of soleus muscle as an osteomyocutaneous peroneal
+• Arterial supply: superficial femoral a. provides segmental artery combined flap blood supply (type IV muscle) • Proximal 4–8 cm of fibula should be preserved to prevent
+• Nerve: femoral nerve knee instability and to avoid injury to the peroneal nerve
+• Gracilis muscle flap • If harvested with flexor hallucis longus muscle (deep poste-
+• Origin: ischiopubic ramus rior compartment), can result in claw toe, or lack of active
+• Insertion: medial tibia flexion of the great toe interphalangeal joint
+• Function: flex, medially rotate, and adduct hip; weak knee • Medial plantar artery flap flexor • Arterial supply: medial plantar artery (branch of the poste-
+• Arterial supply: medial circumflex femoral artery rior tibial)
+• Nerve: obturator nerve • Nerve: medial plantar nerve (L4 to 5)
+• Anterolateral thigh myocutaneous or perforator flap • Most reliable sensate flap with glabrous skin for coverage
+• Arterial supply: descending branch of lateral circumflex of the plantar calcaneus femoral artery • Flap elevation landmarks: come from the instep of the foot
+• Nerve: lateral femoral cutaneous nerve between the head of the first metatarsal and the midpoint of
+• Underlying muscle: vastus lateralis muscle the heel
+• Harvest of muscle with this flap can result in weakness of • Elevated starting at the plantar aspect, deep to the muscular knee extension. fascia. The perforator can be found between the flexor
+• Gastrocnemius flap hallucis and abductor hallucis muscles
+• Origin: femoral condyles (medial and lateral) • First dorsal metatarsal artery (FDMA) flap
+• Insertion: calcaneus through Achilles tendon • Arterial supply: FDMA from dorsalis pedis artery
+• Function: plantarflexion; knee flexion • FDMA is also the most common primary arterial blood
+• Arterial supply: sural arteries (medial and lateral) supply to the great toe or second toe flap, which is used in
+• Nerve: tibial n. toe-to-thumb transfer
+• Medial muscle: indicated for medial upper leg one-third 4. Diabetic ulcers defects, longer than lateral gastrocnemius, and does not risk • Primary etiology: peripheral neuropathy damage to the peroneal nerve (Fig. 14.7) • Not associated with large vessel atherosclerosis
+• Donor site morbidity: weakness in plantarflexion (minimal) • Best method for evaluating perfusion in diabetic foot with non-
+• Soleus muscle flap palpable pulses and inability to obtain ankle–brachial index
+• Origin: fibula, medial border of tibia (e.g., noncompressible vessels) is the toe-brachial index (!0.7 is
+• Insertion: calcaneus through Achilles tendon normal)
+<<p.157>>
+CHAPTER 14 Lower Extremity Reconstruction and Lymphedema 143
+Anterior superior iliac spine
+Anterior superior iliac spine
+Iliacus muscle
+Psoas major muscle Sartorius muscle (origin)
+Anterior inferior
+Gluteus medius muscle iliac spine
+Inguinal ligament
+Ligaments
+Pubic tubercle of hip joint
+Iliopsoas muscle Pectineus
+Tensor fasciae latae muscle muscle
+Pectineus muscle
+Tensor fasciae latae muscle (origin)
+Rectus femoris muscle (origin)
+Greater trochanter
+Iliopsoas muscle (cut)
+Adductor longus muscle
+Gracilis muscle
+Sartorius muscle
+Rectus femoris muscle*
+Vastus lateralis muscle*
+Vastus intermedius muscle*
+Vastus medialis muscle*
+Iliotibial tract
+Rectus femoris tendon (becoming part of quadriceps femoris tendon)
+Lateral patellar retinaculum
+Patella Anteromedial intermuscular
+Medial patellar retinaculum septum
+Patellar ligament
+Sartorius tendon
+Gracilis tendon Pes anserinus
+Semitendinosus tendon
+Iliotibial tract (cut)
+Tibial tuberosity
+Rectus femoris tendon (cut)
+Quadriceps femoris tendon
+Patella
+Lateral patellar retinaculum
+Medial patellar retinaculum
+Head of fibula
+Patellar ligament
+Sartorius
+Tibial tuberosity tendon
+*Muscles of quadriceps femoris
+Fig. 14.6 Muscles of thigh: anterior view. (Netter illustration from www.netterimages.com. Copyright Elsevier
+Inc. All rights reserved.)
+<<p.158>>
+144 SECTION 3 Trunk and Lower Extremity
+Superior medial genicular artery
+Superior lateral genicular artery
+Quadriceps femoris tendon
+Fibular collateral ligament
+Lateral patellar retinaculum Tibial collateral ligament
+Iliotibial tract (cut) Medial patellar retinaculum
+Biceps femoris tendon (cut) Infrapatellar branch of saphenous nerve (cut)
+Inferior lateral genicular artery Inferior medial genicular artery
+Common fibular (peroneal) nerve Saphenous nerve (cut)
+Head of fibula Patellar ligament
+Fibularis (peroneus) longus muscle (cut)
+Insertion of sartorius tendon
+Anterior tibial artery
+Anterior tibial recurrent artery and recurrent
+Extensor digitorum longus muscle (cut) branch of deep peroneal nerve
+Superficial fibular (peroneal) nerve Interosseous membrane
+Deep fibular (peroneal) nerve Tibialis anterior muscle (cut)
+Fibularis (peroneus) longus muscle Gastrocnemius muscle
+Extensor digitorum longus muscle
+Soleus muscle
+Fibularis (peroneus) brevis muscle and tendon Tibia
+Superficial fibular (peroneal) nerve (cut)
+Extensor hallucis longus muscle and tendon (cut)
+Fibularis (peroneus) longus tendon
+Interosseous membrane
+Perforating branch of fibular Anterior medial malleolar artery (peroneal) artery
+Anterior lateral malleolar artery Medial malleolus and arterial network
+Lateral malleolus and arterial network Dorsalis pedis artery
+Lateral tarsal artery and lateral Tibialis anterior tendon branch of deep fibular (peroneal) nerve
+Medial tarsal artery
+Extensor digitorum brevis and extensor hallucis brevis muscles (cut) Medial branch of deep fibular (peroneal) nerve
+Fibularis (peroneus) brevis tendon
+Arcuate artery
+Posterior perforating branches Deep plantar artery from deep plantar arch
+Extensor digitorum longus tendons (cut) Dorsal metatarsal arteries
+Extensor digitorum brevis tendons (cut) Extensor hallucis longus tendon (cut)
+Dorsal digital arteries Extensor hallucis brevis tendon (cut)
+Dorsal digital branches of
+Branches of proper plantar deep fibular (peroneal) nerve digital arteries and nerves
+Fig. 14.7 Muscles of leg (deep dissection): anterior view. (Netter illustration from www.netterimages.com.
+Copyright Elsevier Inc. All rights reserved.)
+<<p.159>>
+CHAPTER 14 Lower Extremity Reconstruction and Lymphedema 145
+5. Arterial insufficiency • Bed rest
+• Symptoms: claudication and pain at rest • Hyperflexion of the knee
+• Degree of insufficiency often correlates with the ankle–brachial • Habitual leg crossing pressure index (ABI) • Injury/palsy leads to foot drop and numbness within the
+• Normal ABI range 0.90 to 1.20 first web space
+• Patients with diabetes often have falsely elevated ABIs • Open injury: urgent exploration with repair or grafting because of arterial calcifications that make vessels rela- • Closed injury: evaluate with electromyography (EMG) tively noncompressible and nerve conduction studies (NCSs) 3–4 weeks post-
+• 0.50 to 0.80: moderate disease, may develop ulcers injury, repeat studies in 4 weeks if no improvement,
+• !0.50: severe disease, often requires intervention explore for decompression if no improvement in 2–3
+• Ulcers associated with an ABI ! 0.45 generally do not months (Fig. 14.9) heal without revascularization • Sural nerve
+• Arterial duplex scanning can also be used to evaluate arterial • Origin: comprises tibial nerve (medial sural cutaneous flow nerve) and common peroneal nerve (lateral sural cutaneous
+• Triphasic waveforms are considered normal flow nerve)
+• Biphasic or triphasic arterial waveforms are usually consis- • Innervates posterolateral leg, lateral foot, and 5th toe tent with sufficient vascularity for wound healing • Purely sensory
+• Monophasic waveforms are associated with extremity isch- • Often harvested as nerve graft emia • Tibial nerve
+• If there is good amplitude and a narrow waveform com- • Origin: sciatic nerve plex, monophasic waveforms are not necessarily a con- • Innervates gastrocnemius, popliteus, soleus, plantaris, tibia- traindication for soft-tissue reconstruction lis posterior, flexor digitorum longus, flexor hallucis longus
+• In patients with arterial calcifications, absolute toe pressures are • Course: travels through popliteal fossa and in close proxim- a better indicator of ischemia than ABIs because digital vessels ity to the posterior tibial artery in the leg. It branches distally are frequently spared from calcification in the foot to the medial and lateral plantar nerves
+• A toe pressure ! 30 mmHg indicates ischemia and requires • Injury to the tibial nerve results in deficits in plantarflexion a vascular intervention before soft-tissue reconstruction and numbness to the plantar surface of the foot
+6. Venous stasis ulcers • Branches
+• Pathophysiology: venous valve incompetence n chronic venous • Medial plantar nerve hypertension n elevated capillary hydrostatic pressure n fluid • Motor: abductor hallucis, flexor digitorum brevis, and protein leakage into the extracellular space n impaired flexor hallucis brevis, 1st lumbrical oxygen transport to tissues n localized cellular necrosis and • Sensory: plantar surface of medial foot, plantar sur- ulceration face of toes 1 to 3, and medial half of toe 4
+• Management: compression of the edematous limb • Injury/palsy: burning pain and numbness radiating to
+• Compression reduces interstitial edema and tissue pres- toes 1 to 3, claw toes sure, which improves oxygen delivery and enhances wound • Lateral plantar nerve healing • Motor: quadratus plantae, flexor digiti minimi, ad-
+• Open wounds are best treated with an absorptive and occlu- ductor hallucis, interossei, lumbricals, abductor digiti sive dressing minimi
+• For example, Unna boots • Sensory: plantar surface of lateral foot, plantar surface
+7. Nerve injury/compression (Fig. 14.8) of 5th toe, and lateral half of toe 4
+• Common peroneal nerve • Injury/palsy: burning pain and numbness radiating to
+• Origin: sciatic nerve (L4 to S3) toes 4 and 5, claw toes
+• Innervates: anterior and lateral leg compartments, extensor • Injury/palsy leads to tarsal tunnel syndrome digitorum brevis • Tarsal tunnel is found behind the medial malleolus
+• Branches • Contents include posterior tibial artery, tibial nerve,
+• Superficial peroneal nerve tendons of the tibialis posterior muscle, flexor digito-
+• Motor: peroneus longus and peroneus brevis muscles rum longus muscle, and flexor hallucis longis muscle
+• Sensory: anterolateral leg, skin of dorsum of foot • Symptoms: burning pain and numbness radiating to the (first dorsal web space spared) toes and heel, claw toes (Figs. 14.10–14.12)
+• Injury/palsy: inability to evert foot, numbness along 8. Lymphedema the distal anterolateral leg with sparing of first web • Etiology: inadequate clearance of interstitial fluid n pooling of space fluid and protein within the interstitial space n pitting edema
+• Deep peroneal nerve (early stage) and nonpitting edema with more fibrotic tissue
+• Motor: extensor hallucis longus and brevis muscles, and adipogenesis (late stage) tibialis anterior, extensor digitorum longus and brevis • Diagnosis: lymphoscintigraphy and exclusion of other causes of muscle, peroneus tertius muscle peripheral edema (e.g., renal failure, congestive heart failure,
+• Sensory: first dorsal web space venous stasis disease, deep venous thrombosis, etc.)
+• Injury/palsy: inability to dorsiflex/foot drop, numb- • Diagnosis is typically made by thorough history, physical ness in first dorsal web space exam, and lymphoscintigraphy
+• Etiology of neuropathy • Classic signs
+• Lateral gastrocnemius harvest • Pitting or nonpitting edema
+<<p.160>>
+146 SECTION 3 Trunk and Lower Extremity
+Posterior femoral cutaneous nerve (S1, 2, 3)
+Greater sciatic foramen
+Inferior clunial nerves
+Sciatic nerve (L4, 5, S1, 2, 3)
+Perineal branches
+Common fibular (peroneal)
+Tibial division division of sciatic nerve of sciatic nerve
+Long head (cut) of Short head of biceps femoris muscle Cutaneous innervation biceps femoris muscle
+Adductor magnus muscle (also partially supplied by obturator nerve) Long head (cut) of biceps femoris muscle
+Semitendinosus muscle
+Common fibular
+Semimembranosus muscle (peroneal) nerve
+Tibial nerve
+Articular branch Posterior femoral cutaneous nerve
+Articular branch
+Lateral sural
+Plantaris muscle cutaneous nerve
+Medial sural Sural cutaneous nerve communicating branch
+Common fibular
+Gastrocnemius muscle (peroneal) nerve via lateral sural cutaneous nerve
+Sural nerve
+Medial sural cutaneous nerve
+Soleus muscle From sciatic nerve Superficial fibular (peroneal) nerve
+Tibial nerve
+Sural nerve
+Lateral calcaneal Tibial nerve branches via medial
+Medial calcaneal branches calcaneal branches
+Lateral dorsal
+Medial and lateral cutaneous nerve plantar nerves
+Fig. 14.8 Sciatic nerve (L4, L5; S1, S2, S3) and posterior femoral cutaneous nerve (S1, S2, S3). (Netter illustration from www.netterimages.com. Copyright Elsevier Inc. All rights reserved.)
+<<p.161>>
+CHAPTER 14 Lower Extremity Reconstruction and Lymphedema 147
+Lateral sural cutaneous nerve (phantom)
+Common fibular (peroneal) nerve (phantom)
+Articular branches
+Biceps femoris tendon
+Recurrent articular nerve
+Common fibular (peroneal) nerve (L4, 5, S1, 2) Extensor digitorum longus muscle (cut)
+Head of fibula
+Deep fibular (peroneal) nerve
+Fibularis (peroneus) longus muscle (cut) Tibialis anterior muscle
+Cutaneous innervation
+Superficial fibular (peroneal) nerve
+Extensor digitorum
+Branches of lateral longus muscle sural cutaneous nerve
+Fibularis (peroneus) longus muscle Extensor hallucis longus muscle
+Fibularis (peroneus) brevis muscle
+Lateral sural cutaneous nerve
+Medial dorsal cutaneous
+Superficial fibular nerve (peroneal) nerve
+Lateral branch of
+Intermediate dorsal deep fibular cutaneous nerve (peroneal) nerve
+Extensor hallucis brevis and
+Inferior extensor Extensor digitorum brevis Deep retinaculum (partially cut) muscles fibular (peroneal)
+Medial branch of nerve deep fibular (peroneal) nerve
+Lateral dorsal cutaneous nerve (branch of sural nerve) Sural nerve via lateral dorsal cutaneous branch
+Dorsal digital nerves
+Fig. 14.9 Common fibular (peroneal) nerve (L4, L5; S1, S2). (Netter illustration from www.netterimages. com. Copyright Elsevier Inc. All rights reserved.)
+<<p.162>>
+148 SECTION 3 Trunk and Lower Extremity
+Common fibular (peroneal) nerve
+Tibial nerve Articular branch (L4, 5, S1, 2, 3)
+Lateral sural cutaneous nerve (cut)
+Medial sural
+Medial calcaneal cutaneous nerve (cut) branches (S1, 2)
+Articular branches Medial
+From tibial nerve plantar nerve (L4, 5)
+Plantaris muscle Lateral plantar nerve (S1, 2)
+Gastrocnemius Saphenous nerve muscle (cut) (L3, 4)
+Sural nerve
+Nerve to popliteus muscle (S1, 2) via lateral calcaneal and lateral dorsal
+Popliteus muscle cutaneous branches
+Interosseous nerve of leg Cutaneous innervation of sole
+Flexor
+Soleus muscle (cut and retinaculum Lateral calcaneal partly retracted ) (cut) branch of sural nerve
+Tibial Lateral plantar nerve nerve
+Flexor digitorum
+Medial Nerve to abductor longus muscle calcaneal digiti minimi muscle branch Quadratus plantae
+Medial plantar muscle and nerve
+Tibialis posterior muscle nerve Abductor digiti
+Flexor digitorum minimi muscle
+Flexor hallucis brevis muscle Deep branch longus muscle and nerve to interosseous
+Abductor hallucis muscles, muscle and nerve 2nd, 3rd, and 4th lumbrical muscles
+Sural nerve (cut) Flexor hallucis and brevis muscle adductor hallucis and nerve muscle
+Lateral calcaneal branch 1st lumbrical
+Superficial muscle and branch to nerve
+4th interosseous
+Common muscle
+Medial plantar and calcaneal branch digital flexor digiti minimi nerves brevis muscle
+Proper
+Flexor retinaculum (cut) Common and plantar proper plantar digital digital nerves nerves
+Lateral dorsal cutaneous nerve
+Note: Articular branches not shown
+Fig. 14.10 Tibial nerve (L4, L5; S1, S2, S3). (Netter illustration from www.netterimages.com. Copyright
+Elsevier Inc. All rights reserved.)
+<<p.163>>
+CHAPTER 14 Lower Extremity Reconstruction and Lymphedema 149
+Dorsal view Sural nerve
+Medial dorsal Intermediate dorsal Deep peroneal Superficial Anterior Supplies cutaneous nerve cutaneous nerve nerve Supplies peroneal tibial dorsal and
+Supplies skin on Supplies skin on lateral the muscles tibialis nerve artery calcaneal medial sides and side of dorsum of foot, anterior, extensor areas of dorsum of foot and ankle, and adjacent hallucis longus, the skin of adjacent sides of sides of 3rd, 4th and extensor digitorum the foot
+2nd and 3rd toes 5th toes longus, and peroneus tertius, the ankle joint
+Lateral tarsal
+Lateral dorsal arteries cutaneous nerve (branch of the sural nerve)
+Tibial nerve
+Posterior tibial artery
+Anterior Saphenous nerve and Supplies the skin on the
+Anterior posterior medial side of the foot
+Dorsal Dorsal Medial Dorsalis lateral medial and often the allucial digital metatarsal Arcuate tarsal pedis malleolar malleolar metatarsophalangeal arteries arteries artery arteries artery arteries arteries joint
+Plantar view Saphenous nerve
+Medial plantar nerve Superficial Anterior and Anterior
+Sensitivity of skin of sole and deep posterior tibial
+Sural of foot; both sides of 1st, peroneal medial artery nerve
+2nd, 3rd, and medial toes; nerve malleolar and medial aspect of the arteries
+4th toe, as well as joints Tibial of tarsus and metatarsus nerve of the related toes
+Proper Posterior plantar tibial digital artery arteries
+Lateral plantar nerve
+Lateral Sensitivity of skin of 5th dorsal toe and lateral aspect
+Plantar Plantar cutaneous
+Common plantar arch of the 4th toe. Supplies metatarsal nerve deep muscles of foot digital arteries arteries
+Fig. 14.11 Anatomy of the foot: nerves. (Netter illustration from www.netterimages.com. Copyright Elsevier Inc.
+All rights reserved.)
+<<p.164>>
+150 SECTION 3 Trunk and Lower Extremity
+Flexor • Physical therapy
+Abductor hallucis m. retinaculum • Complete decongestive therapy: includes manual lym-
+MEDIAL PLANTAR
+MEDIAL PLANTAR N. phatic drainage, daily bandaging, exercise, and skin care;
+PROPER DIGITAL N. CDT is mainstay of initial treatment for lymphedema
+INTERDIGITAL N. • Pneumatic pumps
+• Multilayer bandaging
+• Surgical options in carefully selected patients
+TIBIAL N. • Lymphaticovenous anastomosis
+• Vascularized lymph node flap transfer
+• Most effective in early stages of disease prior to devel- opment of fibrosis and excess adipose tissue deposi- tion as noted on imaging (e.g., fluid predominant
+MEDIAL CALCANEAL N. lymphedema with presence of pitting)
+LATERAL PLANTAR N. Abductor digiti quinti m.
+• Increasing in popularity for surgical management
+A
+• Common donor sites: groin flap, supraclavicular flap, lateral thoracic flap, submental flap, omental flap
+• Excisional surgery including suction lipectomy and de-
+MEDIAL CALCANEAL N. bulking procedure or Charles procedure
+MEDIAL PLANTAR N. SAPHENOUS N. • Liposuction is effective for volume reduction in set- ting of fibrosis and excess adipose tissue deposition with minimal fluid component
+• Often considered mainstay of treatment for severe primary lymphedema, and requires postsuction compression garment use
+• Excision of overgrown skin and subcutaneous tissue is the first-line surgical treatment for penile and/or scrotal lymphedema
+SURAL N.
+• Diuretics are not effective in the treatment of lymphedema
+B LATERAL PLANTAR N. • Antibiotics are usually required for the control of infection
+Fig. 14.12 (A) The tarsal tunnel and its neural contents—the terminal and cellulitis portion of the tibial nerve, medial plantar nerve, lateral plantar nerve, and medial calcaneal nerve—as well as the digital nerves. (B) The sen- sory distribution of the five nerves that supply sensation to the sole of SUGGESTED READINGS the foot. (Reprinted from Dyck PJ, Thomas PK, eds. Peripheral Neuropathy.
+4th ed. Elsevier; 2005:1487–1510.) Ali, R.S., Bluebond-Langner, R., Rodriguez, E.D., et al., 2009. The versatility of the anterolateral thigh flap. Plast. Reconstr. Surg. 124 (Suppl. 6), e395–e407.
+Atlas of Microsurgery Techniques and Principles. Available at: !http://www.
+• Peau d’orange changes in skin microsurgeon.org." Accessed April 10, 2020.
+• Inability to tent skin over toes (Stemmer’s sign) Baumeister, R.G.D., Chang, D.W., Neligan, P.C., 2013. Chapter 3: Lymphatic
+• Blunted appearance of the digits reconstruction of the lower extremities. In: Neligan, P.C. (Ed.), Plastic
+• Bilateral LE edema is more likely to be systemic, whereas Surgery, 3rd ed. Elsevier, Philadelphia, pp. 92–100. unilateral edema is more likely to be related to venous insuf- Brem, H., Sheehan, P., Rosenberg, H.J., et al., 2006. Evidence-based protocol ficiency or lymphedema for diabetic foot ulcers. Plast. Reconstr. Surg. 117 (Suppl. 7), 193S–209S.
+• Primary lymphedema (!1 year old), lymphedema praecox (age Capanna, R., Campanacci, D.A., Belot, N., et al., 2007. A new reconstructive of 1–35), and lymphedema tarda ("35 years old) technique for intercalary defects of long bones: the association of massive
+• Lymphedema praecox is the most common form of heredi- allograft with vascularized fibular autograft. Long-term results and com- parison with alternative techniques. Orthop. Clin. North. Am. 38 (1), tary lymphedema. Classic presentation: onset of bilateral
+51–60. lymphedema in puberty Cheng, M.H., Chen, S.C., Steven, L.H., et al., 2013. Vascularized groin lymph
+• Secondary lymphedema: most common cause worldwide is fila- node flap transfer for postmastectomy upper limb lymphedema: flap riasis (Wuchereria bancrofti); endemic in Africa. The most com- anatomy, recipient sites, and outcomes. Plast. Reconstr. Surg. 131 (6), mon cause in western countries is breast cancer–related lymph- 1286–1298. edema, which is a sequela of mastectomy, axillary lymph node Cheng, M.H., Huang, J.J., Nguyen, D.H., et al. 2012. A novel approach to dissection, and radiation. Radiation, chemotherapy, and obesity the treatment of lower extremity lymphedema by transferring a vascular- are the major risk factors ized submental lymph node flap to the ankle. Gynecol. Oncol. 126 (1),
+• Management 93–98.
+• Compression and elevation: mainstay of management Cheng, M.H., Huang, J.J., Wu, C.W., et al., 2014. The mechanism of vascular- ized lymph node transfer for lymphedema—natural lymphatico-venous
+• Compression garments available in multiple classes, with drainage. Plast. Reconstr. Surg. 133 (2), 192e–198e. more severe cases requiring higher class sleeves Chim, H., Drolet, B., Duffy, K., et al., 2010. Vascular anomalies and lymphedema.
+• Class 1: 20–30 mmHg Plast. Reconstr. Surg. 126 (2), 55e–69e.
+• Class 2: 30–40 mmHg Clemens, M.W., Colen, L.B., Attinger, C.E., 2013. Chapter 8: Foot reconstruc-
+• Class 3: 40–50 mmHg tion. In: Neligan, P.C. (Ed.), Plastic Surgery, 3rd ed. Elsevier, Philadelphia,
+• Class 4: "50 mmHg pp. 189–219.
+<<p.165>>
+CHAPTER 14 Lower Extremity Reconstruction and Lymphedema 151
+Colohan, S., Saint-Cyr, M., 2013. Chapter 2: Management of lower extremity Kasabian, A.K., Karp, N.S., 2007. Lower-extremity reconstruction. In: Thorne, trauma. In: Neligan, P.C. (Ed.), Plastic Surgery, 3rd ed. Elsevier, Philadel- C.H., Beasley, R.W., Aston, S.J., et al. (Eds.), Grabb and Smith’s Plastic phia, pp. 63–91. Surgery, 6th ed. Lippincott Williams & Wilkins, Philadelphia, pp. 676–688.
+Dellon, A.L., 2013. Chapter 6: Diagnosis and treatment of painful neuroma Kovach, S.J., Levin, L.S., 2013. Chapter 7: Skeletal reconstruction. In: Neligan, and of nerve compression in the lower extremity. In: Neligan, P.C. (Ed.), P.C. (Ed.), Plastic Surgery, 3rd ed. Elsevier, Philadelphia, pp. 174–188.
+Plastic Surgery, 3rd ed. Elsevier, Philadelphia, pp. 151–173. Kung, T.A., Champaneria, M.C., Maki, J.H., et al., 2017. Current concepts in
+Fix, R.R., Heinz, T.R., 2010. Chapter 93: Reconstruction of the lower extrem- the surgical management of lymphedema. Plast. Reconstr. Surg. 139 (4), ity. In: Weinzweig, J. (Ed.), Plastic Surgery Secrets Plus, 2nd ed. Mosby, 1003e–1013e.
+Philadelphia, pp. 610–615. Lin, C.H., Ali, R., Chen, S.C., et al., 2009. Vascularized groin lymph node trans-
+Follmar, K.E., Baccarani, A., Baumeister, S.P., et al., 2007. The distally based fer using the wrist as a recipient site for management of postmastectomy sural flap. Plast. Reconstr. Surg. 119 (6), 138e–148e. upper extremity lymphedema. Plast. Reconstr. Surg. 123 (4), 1265–1275.
+Griffin, J.R., Thornton, J.F., 2003. Lower Extremity. Reconstr. Sel. Readings Lu, T.C., Lin, C.H., Lin, C.H., et al., 2011. Versatility of the pedicled peroneal
+Plast. Surg. 9, 1–44. artery perforator flaps for soft-tissue coverage of the lower leg and foot
+Henry, G.I., Kleiber, G.M., 2013. Chapter 1: Comprehensive lower extremity defects. J. Plast. Reconstr. Aesthet. Surg. 64 (3), 386–393. anatomy. In: Neligan, P.C. (Ed.), Plastic Surgery, 3rd ed. Elsevier, Mackinnon, S.E., Dellon, A.L., 1988. Tarsal tunnel syndrome. In: Surgery of
+Philadelphia, pp. 1–62. the Peripheral Nerve. Thieme Publishing Group, New York, pp. 305–317.
+Hijjawi, J.B., Dumanian, G., 2006. The diabetic and the ischemic lower ex- Mathes, S.J., 1997. Muscle flaps and their blood supply. In: Aston, S.J., Beasley, tremity. In: McCarthy, J.G., Galiano, R.D., Boutros, S.G. (Eds.), Current R.W., Thorne, C.H. (Eds.), Grabb & Smith’s Plastic Surgery, 5th ed.
+Therapy in Plastic Surgery. Saunders Elsevier, Philadelphia, pp. 658–665. Lippincott-Raven, Philadelphia, pp. 61–72.
+Hollenbeck, S.T., Toranto, J.D., Taylor, B.J., et al., 2011. Perineal and lower Medina, N.D., Kovach, S.J., Levin, L.S., 2011. An evidence-based approach to extremity reconstruction. Plast. Reconstr. Surg. 128 (5), 551–563. lower extremity acute trauma. Plast. Reconstr. Surg. 127 (2), 926–931.
+Hong, J.P. 2013a. Chapter 5: Reconstructive surgery: lower extremity coverage. Suami, H., Chang, D.W., 2010. Overview of surgical treatments for breast
+In: Neligan, P.C. (Ed.), Plastic Surgery, 3rd ed. Elsevier, Philadelphia, cancer-related lymphedema. Plast. Reconstr. Surg. 126 (6), 1853–1863. pp. 127–150. Teo, T.C., 2010. The propeller flap concept. Clin. Plast. Surg. 37 (4), 615–626.
+Hong, J.P., 2013b. Chapter 10: Lower extremity reconstruction. In: Neligan, Yazar, S., Cheng, M.H., Wei, F.C., et al., 2006. Osteomyocutaneous peroneal
+P.C., Buck, D.W. (Eds.), Core Procedures in Plastic Surgery. Elsevier, artery perforator flap for reconstruction of composite maxillary defects.
+Philadelphia, pp. 166–184. Head Neck 28 (4), 297–304.
+<<p.166>>
+This page intentionally left blank

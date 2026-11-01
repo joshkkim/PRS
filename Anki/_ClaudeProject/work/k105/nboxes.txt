@@ -1,0 +1,210 @@
+## neligan5_6 p572 size 612x782
+  img 315,350,561,501
+  txt 373,293,537,313: Figure 19.1 The erosive synovial pannus consists of hypertrophic synovium and inﬂammatory cells.
+  txt 309,505,466,515: Figure 19.2 Gross appearance of synovial pannus.
+## neligan5_6 p573 size 612x782
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## neligan5_6 p574 size 612x782
+  img 346,60,530,304
+  img 346,346,530,612
+  txt 309,308,567,328: Figure 19.3 Posteroanterior (PA) radiograph of the left wrist, demonstrating early involvement of the DRUJ, as well as scattered carpal erosions from invasive synovitis.
+  txt 309,617,562,636: Figure 19.4 PA radiograph of the right wrist, demonstrating severe involvement of the wrist.
+## neligan5_6 p575 size 612x782
+  img 83,60,266,326
+  img 323,60,570,328
+  img 87,385,262,569
+  img 324,385,569,569
+  txt 45,331,297,350: Figure 19.5 Lateral radiograph of the right wrist, demonstrating destruction of the volar lip of the radius, with volar subluxation of the carpus.
+  txt 45,573,304,593: Figure 19.6 PA radiograph of the left wrist, demonstrating ulnar translocation of the carpus. Note that the lunate no longer sits in the lunate fossa.
+  txt 317,332,575,362: Figure 19.7 PA radiograph of the right wrist, demonstrating even more severe ulnar translocation, and relative preservation of the mid-carpal joint as compared to the radiocarpal joint.
+  txt 317,573,556,593: Figure 19.8 Caput ulnae, with dorsal dislocation of the ulnar head and carpal supination.
+## neligan5_6 p576 size 612x782
+  img 74,60,257,333
+  img 315,60,561,199
+  img 313,289,557,417
+  img 43,384,288,568
+  txt 37,338,283,357: Figure 19.9 Lateral radiograph of the wrist, demonstrating a dorsally dislocated ulnar head.
+  txt 37,572,293,592: Figure 19.10 Extensor tensynovitis protruding from under the extensor retinaculum distally.
+  txt 309,204,555,223: Figure 19.11 Patient with Vaughan–Jackson syndrome, demonstrating extensor tendon ruptures associated with a caput ulnae.
+  txt 309,435,567,464: Figure 19.12 Axial cross-section of the radial side of the wrist, demonstrating the Mannerfelt lesion. Note the proximity of the ﬂexor pollicis longus tendon to the sharp erosion on the volar aspect of the scaphoid.
+## neligan5_6 p577 size 612x782
+  img 52,59,298,214
+  img 324,59,570,213
+  img 366,267,516,521
+  img 92,276,257,530
+  txt 46,218,231,228: Figure 19.13 Large proliferative ﬂexor tendon tenosynovitis.
+  txt 45,535,230,545: Figure 19.14 Ulnar deviation at the MCP joints (ulnar drift).
+  txt 318,217,554,237: Figure 19.15 Radiograph of bilateral hands, demonstrating ﬂexion and volar subluxation of the MCP joints.
+  txt 317,525,577,545: Figure 19.16 Radial deviation and ulnar translocation at the wrist contribute to ulnar deviation at the MCP joints.
+## neligan5_6 p578 size 612x782
+  img 43,60,288,377
+  img 314,60,562,423
+  img 43,445,289,598
+  txt 37,382,279,411: Figure 19.17 The extensor tendons displace ulnarly and volarly into the space between the metacarpal heads, making them ineffective as MCP extensors, and adding to ulnar deviation force.
+  txt 37,602,287,622: Figure 19.18 Classic swan-neck deformities of all ﬁngers, with MCP ﬂexion, PIP hyperextension, and DIP ﬂexion.
+  txt 309,427,553,447: Figure 19.19 Boutonnière deformity of the right ring and small ﬁngers, and left small ﬁnger. Left ring ﬁnger demonstrates very early boutonnière deformity.
+## neligan5_6 p579 size 612x782
+  img 145,77,481,185
+  img 140,194,480,306
+  img 148,365,473,512
+  txt 45,325,576,345: Figure 19.20 (A) Swan-neck deformity originating from a mallet ﬁnger, with subsequent increased extension force at the PIP joint. (B) Swan-neck deformity originating at the PIP joint, with volar plate attenuation and possible FDS rupture due to PIP synovitis, and subsequent dorsal subluxation of the lateral bands.
+  txt 45,536,546,546: Figure 19.21 Boutonnière deformity secondary to synovitis at the PIP joint, with attenuation of the central slip, and subsequent volar subluxation of the lateral bands.
+## neligan5_6 p580 size 612x782
+  img 43,60,289,245
+  txt 37,249,193,259: Figure 19.22 Boutonnière deformity of the thumb.
+## neligan5_6 p581 size 612x782
+  img 52,59,298,222
+  img 324,59,570,223
+  txt 46,227,289,246: Figure 19.23 Extensor tenosynovitis of the right wrist, with severely attenuated extensor retinaculum.
+  txt 318,227,575,256: Figure 19.24 The extensor tenosynovitis has been partially removed. Note the redundancy of the extensor tendons, which have been stretched by the long-standing tenosynovitis.
+## neligan5_6 p582 size 612x782
+  img 315,59,561,244
+  img 43,60,288,244
+  img 315,286,561,472
+  txt 309,248,558,268: Figure 19.26 Chevron incision made directly over the ulnar head, with skin ﬂaps elevated and extensor retinaculum exposed.
+  txt 309,476,562,496: Figure 19.27 The DRUJ and ulnar head have been exposed through an incision in the ﬂoor of the ﬁfth extensor compartment.
+  txt 37,248,287,287: Figure 19.25 One retinacular ﬂap (the distal half of the retinaculum) has been placed deep to the extensor tendons to protect them from rough bony surfaces. The other ﬂap (the proximal half of the retinaculum) has been sutured dorsal to the extensor tendons to prevent bow-stringing.
+## neligan5_6 p583 size 612x782
+  img 51,266,297,451
+  img 59,511,563,734
+  txt 45,455,304,475: Figure 19.28 The ulnar head has been removed. The distal end of the stump will be beveled dorsally.
+  txt 46,740,574,750: Figure 19.29 (A–C) The pronator quadratus is released from the volar aspect of the ulna, passed through the interosseous space, and sutured to the dorsal aspect of the ulna.
+## neligan5_6 p584 size 612x782
+  img 61,60,543,336
+  img 43,396,289,539
+  txt 37,543,285,563: Figure 19.31 Pre- and postoperative radiographs demonstrating resection of the ulnar head.
+  txt 37,341,291,351: Figure 19.30 (A,B) Distally based slip of ECU is used to stabilize the ulnar stump.
+## neligan5_6 p585 size 612x782
+  img 51,60,297,235
+  img 324,60,570,228
+  img 338,295,554,557
+  txt 45,239,297,259: Figure 19.32 Bilateral wrist radiographs demonstrating severe involvement of the radiocarpal joint, and relative sparing of the mid-carpal joint.
+  txt 318,233,559,243: Figure 19.33 Radioscapholunate (RSL) arthrodesis, with compression screws.
+  txt 317,559,476,570: Figure 19.34 Radiocarpal arthrodesis with K-wires.
+## neligan5_6 p586 size 612x782
+  img 43,238,289,446
+  img 322,436,554,715
+  img 74,486,257,715
+  txt 309,719,567,739: Figure 19.37 Shaded areas represent the articulations that should be prepared for a complete wrist arthrodesis.
+  txt 37,450,277,470: Figure 19.35 Wrist arthrodesis with fusion plate. Use of a plate and screws is limited to patients with good bone quality.
+  txt 37,719,293,739: Figure 19.36 Wrist arthrodesis with headless compression screws in a patient with good bone quality.
+## neligan5_6 p587 size 612x782
+  img 47,60,294,526
+  img 325,60,568,473
+  img 324,548,570,715
+  txt 45,527,296,557: Figure 19.38 Wrist arthrodesis with a single Steinmann pin. The pin exits the carpus in the second intermetacarpal space, and is cut just below the skin for later removal. The oblique K-wire is optional.
+  txt 318,471,577,500: Figure 19.39 Wrist arthrodesis with two Steinmann pins. The pins exit the carpus in the second and 3rd intermetacarpal spaces, and are cut just below the skin for later removal.
+  txt 318,719,567,739: Figure 19.40 Wrist arthrodesis with two longitudinal Steinmann pins, and a third oblique pin for added ﬁxation.
+## neligan5_6 p588 size 612x782
+  img 315,60,561,270
+  img 52,62,279,525
+  txt 309,275,567,304: Figure 19.42 PA and lateral radiographs demonstrating wrist arthrodesis performed with a single intramedullary pin. Note the large caliber of pin required to ﬁll the medullary canal of the radius.
+  txt 37,529,296,558: Figure 19.41 Wrist arthrodesis with a single Steinmann pin placed in the medullary canal of the long ﬁnger metacarpal. Note that the length of the Steinmann pin should not prohibit future MCP arthroplasty.
+## neligan5_6 p589 size 612x782
+  img 324,59,570,206
+  img 355,254,538,407
+  img 324,456,570,605
+  txt 318,210,561,230: Figure 19.43 A radially based retinacular ﬂap has been elevated, exposing the extensor tendons. Synovectomy is being performed.
+  txt 318,411,573,431: Figure 19.44 A wrist capsulotomy has been made. The capsulotomy is U-shaped, and is distally based, providing full exposure of the wrist joint.
+  txt 318,609,575,629: Figure 19.45 An osteotomy has been made at the distal end of the radius. Note the saw-guide held in place with two K-wires.
+## neligan5_6 p590 size 612x782
+  img 43,363,289,512
+  img 43,554,289,715
+  txt 37,517,284,536: Figure 19.46 The radial and carpal components have been seated, and the joint reduced. Final position of the implant.
+  txt 37,719,267,739: Figure 19.47 PA and lateral radiographs demonstrating good position and alignment of the prosthesis.
+## neligan5_6 p591 size 612x782
+  img 324,132,570,268
+  img 324,319,570,462
+  img 67,501,348,738
+  txt 360,701,577,740: Figure 19.50 The ulnar lateral bands of the index, long, and ring ﬁngers are divided distally, and transferred to the radial lateral bands of the adjacent long, ring, and small ﬁngers. The abductor digiti minimi of the small ﬁnger is divided.
+  txt 318,272,568,302: Figure 19.48 A slightly curved incision has been made over the dorsal aspect of the PIP joint, and skin ﬂaps have been elevated. The synovial pannus can be seen protruding ulnar to the central slip.
+  txt 318,466,556,486: Figure 19.49 Excision of the synovial pannus, working in a proximal to distal direction.
+## neligan5_6 p592 size 612x782
+  img 346,201,530,706
+  img 74,254,257,503
+  img 74,540,257,706
+  txt 37,507,291,527: Figure 19.51 Preoperative (above) and postoperative (below) views of both hands after cross-intrinsic transfers.
+  txt 37,710,290,739: Figure 19.52 Index and long ﬁnger MCP arthroplasties with PyroCarbon implants. The use of PyroCarbon implants should be limited to patients without soft-tissue instability.
+  txt 309,711,555,740: Figure 19.53 MCP arthroplasty with surface replacement implant. The proximal component is made of cobalt-chromium (CoCr), and the distal radiolucent component is made of ultra-high-molecular-weight polyethylene (UHMWPE).
+## neligan5_6 p593 size 612x782
+  img 83,60,266,484
+  img 324,60,570,247
+  img 321,294,572,339
+  txt 46,488,304,527: Figure 19.54 MCP arthroplasty with a silicone implant. The implant is relatively radiolucent, but the broached regions of the metacarpal and proximal phalanx that are occupied by the stems of the implant are visible on radiographs. The barrel of the implant which serves as a spacer between the two bones can be seen.
+  txt 318,252,575,281: Figure 19.55 A starter awl is used to open the subchondral bone at the head of the metacarpal and at the base of the proximal phalanx, in order to gain access to the medullary canal.
+  txt 318,344,574,373: Figure 19.56 In order to be in line with the axis of the medullary canal, the starting point should be created at the junction of the middle and dorsal third of the articular surface.
+## neligan5_6 p594 size 612x782
+  img 42,59,288,414
+  img 315,59,561,248
+  img 42,462,288,654
+  txt 36,418,293,447: Figure 19.57 (A,B) A sagittal saw is used to create osteotomies of the metacarpal head and base of the proximal phalanx. Conservative osteotomies should be made at ﬁrst, and revised if needed. The collateral ligaments should be preserved if possible.
+  txt 36,658,228,668: Figure 19.58 The medullary canals are sequentially broached.
+  txt 309,252,442,262: Figure 19.59 Final position of the implant.
+## neligan5_6 p595 size 612x782
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## neligan5_6 p596 size 612x782
+  img 50,60,348,234
+  img 315,268,561,560
+  img 74,308,257,724
+  txt 357,216,568,235: Figure 19.60 (A,B) K-wire and stainless steel wire conﬁguration for tension band arthrodesis of the PIP joint.
+  txt 37,729,282,739: Figure 19.61 Lateral radiograph of a thumb MCP arthrodesis with tension band.
+  txt 309,564,563,574: Figure 19.62 PA views of DIP joint arthrodesis with headless compression screws.
+## neligan5_6 p597 size 612x782
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## neligan5_6 p598 size 612x782
+  img 83,59,521,614
+  txt 37,618,558,638: Figure 19.63 Sublimis sling for correction of swan-neck deformity. A Bruner incision is made (A) exposing the FDS and FDP. One slip of FDS is isolated (B) and divided proximally (C). The FDS slip is then passed through an incision in the A2 pulley (D,E) and then sutured back on itself (F), creating a block to hyperextension of the PIP joint.
+## neligan5_6 p599 size 612x782
+  img 66,59,295,409
+  img 56,475,292,706
+  txt 45,414,294,434: Figure 19.64 (A–C) An incision is made between the central slip and the lateral bands, allowing the lateral bands to relocate volarly with PIP joint ﬂexion.
+  txt 45,710,304,739: Figure 19.65 When there is an insufﬁciency of dorsal skin in cases of long- standing swan-neck deformity, the distal portion of the incision is allowed to gap and heal secondarily.
+## neligan5_6 p600 size 612x782
+  img 37,60,359,412
+  img 55,462,288,651
+  txt 371,365,560,414: Figure 19.66 (A–C) Correction of boutonnière deformity. Excess central slip is excised and closed, and the volarly subluxated lateral bands are mobilized dorsally and sutured to the central slip. Care must be taken not to create a swan-neck deformity.
+  txt 37,653,297,673: Figure 19.67 Boutonnière deformity of the thumb. Synovitis at the MCP joint results in attenuation or rupture of the EPB near its insertion. The EPL is volarly subluxated.
+## neligan5_6 p601 size 612x782
+  img 52,61,298,247
+  img 83,467,268,715
+  img 324,577,570,714
+  txt 46,719,290,739: Figure 19.69 Intraoperative image of trapeziectomy and suspensionplasty with tendon (LRTI) and suture-button.
+  txt 318,718,562,738: Figure 19.70 Carpal tunnel release in patients with rheumatoid arthritis usually requires an extensive ﬂexor tenosynovectomy using an extensile exposure.
+  txt 46,251,287,281: Figure 19.68 Swan-neck deformity of the thumb. Synovitis and subluxation at the CMC joint results in metacarpal adduction contracture and compensatory hyperextension at the MCP joint.
+## neligan5_6 p602 size 612x782
+  img 43,60,289,197
+  img 43,240,289,405
+  txt 37,409,261,419: Figure 19.72 The carpal tunnel is decompressed after tenosynovectomy.
+  txt 37,201,296,221: Figure 19.71 Tenosynovectomy is performed one tendon at a time, while protecting the median nerve.
+## neligan5_6 p603 size 612x782
+  img 80,60,497,583
+  txt 46,585,569,605: Figure 19.73 (A–D) Mannerfelt lesion. The osteophyte on the volar aspect of the scaphoid is identiﬁed and removed. Next, a ﬂap of volar capsule is elevated and rotated to cover the rough bony surface.
+## neligan5_6 p604 size 612x782
+  img 315,60,561,242
+  img 315,288,561,470
+  txt 309,246,554,266: Figure 19.74 Proliferative synovitis can be seen protruding through rents in the ﬂexor tendon sheath.
+  txt 309,475,564,495: Figure 19.75 A large piece of synovitis is being removed through a small opening in the ﬂexor tendon sheath just distal to the A2 pulley.
+## neligan5_6 p605 size 612x782
+  img 355,59,538,330
+  img 355,368,538,638
+  txt 318,334,572,354: Figure 19.76 The small ﬁnger extensors (EDC and EDQ) have ruptured at the level of the wrist, and their distal ends can be seen just distal to the extensor retinaculum.
+  txt 318,643,575,663: Figure 19.77 The small ﬁnger extensors (EDC and EDQ) have been transferred end- to-side to the ring ﬁnger EDC.
+## neligan5_6 p606 size 612x782
+  img 320,59,523,425
+  img 46,60,251,425
+  txt 309,426,566,456: Figure 19.79 Rupture of the small and ring ﬁnger extensors. The ring ﬁnger EDC is transferred end-to-side to the long ﬁnger EDC. The EIP is transferred end-to-end to the small ﬁnger extensors.
+  txt 37,427,296,446: Figure 19.78 Rupture of the EDC and EDQ to the small ﬁnger. The EIP is transferred to the small ﬁnger extensors.
+## neligan5_6 p607 size 612x782
+  img 107,59,504,422
+  txt 46,423,577,442: Figure 19.80 Rupture of the long, ring, and small ﬁnger extensors. The EDC of the long ﬁnger is transferred end-to-side to the EDC of the index ﬁnger. The EIP (A) or the FDS (B) can be transferred to the small and ring ﬁnger extensors.
+## neligan5_6 p608 size 612x782
+  img 55,60,247,446
+  txt 37,450,289,480: Figure 19.81 Rupture of the extensor tendons to all four ﬁngers. The long ﬁnger FDS is transferred to the index and long ﬁnger extensors, and the ring ﬁnger FDS is transferred to the ring and small ﬁnger extensors.
+## neligan5_6 p609 size 612x782
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 49,63,323,74: Table 19.1 Characteristics of other rheumatologic conditions of the hand
+## neligan5_6 p610 size 612x782
+  img 315,60,561,317
+  txt 309,321,566,341: Figure 19.82 PA radiograph of the hand demonstrating large gouty tophi of the PIP joints, and overhanging erosions.
+## neligan5_6 p611 size 612x782
+  img 83,240,267,385

@@ -1,0 +1,60 @@
+540
+CHAPTER 30 •  Melanoma
+selected patients has been shown to be safe and associated 
+with durable survival and local control.152–155
+Systemic therapy for melanoma
+Both ICI immunotherapy and BRAF/MEK inhibitors have revo- 
+lutionized the treatment of melanoma, showing much greater 
+efﬁcacies compared with older therapies, including immune 
+modulator interferon alfa, chemotherapy (e.g., dacarba-
+zine and temazolamide), and tumor vaccines (e.g., bacille 
+Calmette-Guérin [BCG] vaccine).156–158
+Immune checkpoint inhibitors
+Ipilimumab was the ﬁrst ICI to be approved by the US Food 
+and Drug Administration (FDA) for unresectable metastatic 
+melanoma in 2011. It is an anti-cytotoxic T-lymphocyte anti-
+gen-4 (CTLA-4) monoclonal antibody. Two proteins on the 
+surface of T cells, i.e., CTLA-4 and CD28, play important 
+but opposite roles in the regulation of immune activation 
+and tolerance. They compete for co-stimulatory ligands 
+B7-1 and B7-2 on antigen-presenting cells. CTLA-4 signaling 
+provides negative whereas CD28 provides positive modu-
+latory signals in T-cell activation. CTLA-4 blockade using 
+anti-CTLA-4 monoclonal antibody thereby suppresses the 
+inhibitory signals and enhances anti-tumor T-cell response 
+(Fig. 30.15).
+Many melanoma cells express the ligand programmed 
+death ligand 1 (PD-L1). When the programmed death 1 (PD-1) 
+receptor expressed on cytotoxic T-cells (Tc) binds to PD-L1, 
+the Tc does not kill the melanoma cell but instead enters a 
+state of anergy, thus tumor-mediated immune suppression 
+Pectoralis minor
+Lateral lymph nodes
+Level III
+Medial lymph nodes
+Deep lymph nodes
+Level II
+Level I
+Figure 30.13 Lymphatic anatomy of the axilla shows three subgroups of axillary 
+lymph nodes routinely removed in therapeutic axillary dissection, levels I (lateral),  
+II (deep), and III (medial), in relation to the pectoralis minor muscle.
+External oblique
+Anterior superior
+iliac spine
+Inguinal ligament
+Inguinal nodes
+Femoral nodes
+Spermatic cord
+External iliac
+artery and vein
+Internal iliac
+artery and vein
+Rectus sheath
+External
+iliac nodes
+Fossa ovalis
+Sartorius
+Great
+saphenous vein
+Figure 30.14 Iliofemoral and iliac/obturator nodal basins.
+ 

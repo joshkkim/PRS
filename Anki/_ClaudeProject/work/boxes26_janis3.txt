@@ -1,0 +1,28 @@
+## janis3 p361 size 397x613
+  img 16,421,146,579
+  img 143,429,264,579
+  txt 262,431,364,574: Fig. 26.1 Cranial sutures in the human fetus. Premature closure produces growth restriction perpendicular to the line of the suture and compensatory overgrowth parallel to it. (Adapted from Carson BS, Dufresne CR. Craniosynotosis and neurocranial asymmetry. In: Dufresne CR, Carson BS, Zineich SJ, eds. Complex Craniofacial Problems. New York: Churchill Livingstone, 1992.)
+## janis3 p364 size 397x613
+  img 41,27,354,340
+  txt 47,329,354,373: Fig. 26.2 Skull shapes and aﬀ ected sutures in craniosynostosis. (Adapted from Cohen MM Jr, MacLean RE. Anatomic, genetic, nosologic, diagnostic, and psychosocial considerations. In: Cohen MM Jr, MacLean RE, eds. Craniosynostosis Diagnosis, Evaluation, and Management, 2nd ed. New York: Oxford University Press, 2000.)
+## janis3 p367 size 397x613
+  img 43,228,197,380
+  img 204,228,349,380
+  txt 30,554,337,580: Fig. 26.3 A 2-year-old boy with untreated Crouzon syndrome showing exorbitism, midface hypoplasia, pancraniosynostosis, and an anterior open bite. (Courtesy of Christopher R. Forrest, MD, The Hospital for Sick Children, University of Toronto.)
+## janis3 p368 size 397x613
+  img 35,54,142,216
+  img 147,54,254,216
+  img 259,54,366,216
+  txt 35,225,329,244: Fig. 26.4 A, A 4-week-old child with Apert syndrome. B, Complex syndactyly is characteristic of Apert syndrome.
+## janis3 p369 size 397x613
+  img 30,54,138,162
+  img 142,54,251,162
+  img 254,54,362,162
+  txt 30,175,295,183: Fig. 26.5 Cloverleaf skull deformity in a patient with Pfeiﬀ er syndrome.
+## janis3 p372 size 397x613
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 181,147,368,173: Fig. 26.6 The progress of distraction osteogenesis is followed with weekly radiographs. A, Start of activation. B, End of activation.
+  txt 234,432,367,521: Fig. 26.7 Fronto-orbital advancement. A and B, Preoperative. C, A cranial bone graft buttresses the forward advancement of the bandeau, ﬁ xed with an absorbable plate. D, Cranial bone graft struts can be seen bridging the cut edges of the orbital roof, providing additional anteroposterior (AP) stability to the advanced bandeau.
+## janis3 p374 size 397x613
+  img 82,404,319,506
+  txt 82,518,315,571: Fig. 26.8 Fronto-orbital advancement with or without midline graft for treatment of trigonocephaly. Technique involves transverse expansion of the supraorbital bar using an interpositional bone graft with resorbable ﬁ xation of the closing wedge osteotomy, calvarial bone placed posterior to the interposition bone graft, and inlay bone strut to orbital roof.

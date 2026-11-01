@@ -1,0 +1,6 @@
+figures: {'scope': ['grabb 108', 'janis 61', 'janis 63', 'michigan 49', 'neligan V4-10', 'neligan V4-11', 'neligan V4-12'], 'figures': 94, 'on_card': 90, 'omitted': 4, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 108', 'janis 61', 'janis 63', 'michigan 49', 'neligan V4-10', 'neligan V4-11', 'neligan V4-12'], 'tables': 8, 'on_card': 6, 'omitted': 2, 'open': 0}
+ch108: NEW 54 (stem median 110, max 157) | UPDATED 55 (text-changed 0) | FAILS 0 | WARN 0
+
+
+test import: {'new': 0, 'updated': 109, 'duplicate': 0, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 134644 KB

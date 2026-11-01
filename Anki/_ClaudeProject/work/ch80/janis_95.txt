@@ -1,0 +1,645 @@
+### Janis ch. 95: Hand Infections (PDF pp.1348-1368, janis3)
+<<p.1348>>
+95. Hand Infections
+Tarik M. Husain, Bishr Hijazi, Alexander J. Davit III
+MICROBIOLOGY
+■ Staphylococcus aureus is the most common pathogen in hand infections
+■ Streptococcus spp. are the next most common pathogens
+■ Immunocompromised hosts are more likely to have gram-negative anaerobes or unusual organisms cultured
+TIP: If possible, before initiating antibiotic treatment, obtain cultures using careful antiseptic techniques. Include aerobic, anaerobic, mycobacterial, and fungal cultures.
+■ Mycobacterial and fungal infections are relatively common in chronic infections and can be diﬃcult to culture and diagnose
+TIP: If possible, avoid aspirating through an area of erythema to minimize risk of seeding a potentially sterile environment.
+■ Methicillin-resistant S. aureus (MRSA) is the most common community-acquired organism in S. aureus infections (60%).1 If resistance is common in your area, treat for MRSA until culture results are available
+TIP: Many strains of MRSA are susceptible to trimethoprim/sulfamethoxazole, clindamycin, doxycycline, rifampin, tetracycline, and erythromycin, among others.
+MEDICAL CONDITIONS WITH INCREASED RISK
+■ Diabetes mellitus
+• In 2018, 34.2 million (10.5%) of people in the United States had diabetes.2,3
+▶ 1.5 million Americans diagnosed each year3
+• 23.8% of U.S. adults with diabetes were undiagnosed3
+▶ 17% incidence of undiagnosed diabetes in patients treated for infections of the extremities4
+• Higher rates of deep space infections, amputations, and necrotizing fasciitis
+• Hyperglycemia impairs polymorphonuclear (PMN) cell function and favors bacterial proliferation
+• Peripheral neuropathy may delay presentation
+• Mechanism for increased susceptibility to infections:
+▶ Lymphocyte dysfunction: Less capable of ﬁghting infection
+▶ Decreased chemotaxis
+▶ Decreased phagocytosis
+▶ Decreased intracellular bactericidal activity
+1316
+<<p.1349>>
+NOTE: Diabetes with renal failure is especially morbid, with up to 100% amputation rates reported for extremity infections.5
+■ Immunosuppressive conditions
+• AIDS
+• Major debilitating medical conditions (e.g., liver disease, hematologic disease, or neoplasms)
+• Transplant patients
+• Patients with autoimmune disorders
+■ Alcohol and drug abuse
+■ Malnutrition
+■ Renal failure
+■ Occupational or other behavioral factors that increase risk
+• Dentists, dental hygienists, or others exposed to oral secretions: Herpetic whitlow
+• Dishwashers: Chronic paronychia
+• Nail biting: Paronychia
+EVOLUTION AND BASICS OF TREATMENT
+HISTORY
+■ There is almost always a history of minor trauma, such as a splinter, penetrating injury, or a bite. The etiology of the injury may provide clues into likely causative pathogens
+■ Look for a history of systemic disease such as diabetes
+■ Determine tetanus status
+PHYSICAL EXAMINATION
+■ Expose and examine the entire upper extremity
+• Note discoloration, edema, discharge, or lymphatic streaking; palpate for swelling, lymph node enlargement, or temperature change
+• Compare results with opposite extremity, using it as a control
+R ADIOLOGY
+■ At a minimum, obtain radiographs of the upper extremity, focusing on the general region of concern
+• Review for presence of foreign bodies
+• Review for signs of osteomyelitis (periosteal reaction and osteolytic lesions)
+• Review for gas in the soft tissues (gas gangrene or necrotizing fasciitis)
+■ Ultrasound, CT scan, and/or bone scan may be considered in speciﬁc situations
+• MRI (with contrast) is most useful to evaluate for ﬂuid collections, osteomyelitis, and soft-tissue changes
+SURGICAL PRINCIPLES
+■ Tourniquet should be used but only with gravity exsanguination, because Esmarch wrapping may disperse abscesses into surrounding soft tissues and predispose to bacteremia
+■ Surgical drainage is generally performed through large incision(s) that are able to be extended in order to achieve full debridement and drainage of the infection
+■ Avoid longitudinal incisions across ﬂexion creases—use “lazy-S” or zigzag patterns on ﬂexor surfaces
+<<p.1350>>
+■ Minimize exposure of blood vessels, nerves, and tendons if possible—plan incisions to allow for coverage of these structures
+■ Excise necrotic tissue carefully. It is easy to injure adjacent nerve and tendon when it is inﬂamed and in an infected medium
+■ Obtain cultures (Gram stain, aerobic/anaerobic/acid–fast bacilli [AFB]/fungal cultures, especially for immunocompromised patient or suspected atypical infections)
+■ Copious irrigation: Done with large saline bag via gravity and cystoscopy tubing
+■ Most wounds left at least partially open with Penrose drain
+■ Loose nonadherent dressings and consider splinting
+■ Early mobilization may help prevent signiﬁcant stiﬀness
+■ Consultation with the infectious disease service may assist with selection of most appropriate antimicrobial therapy
+■ Planned return to operating room in 24 to 48 hours is appropriate in many circumstances where infection is severe
+• Allows for reassessment of the wound and decision-making regarding closure/ reconstruction
+SPECIFIC INFECTIONS6–8
+CELLULITIS
+Acute inﬂammation of the skin and subcutaneous tissues
+■ Etiologic factors:
+• Usually caused by minor trauma such as a scratch or splinter
+• Usually by S. aureus or group A streptococcus
+■ Diagnosis: Pain, swelling, and erythema, without abscess formation
+■ Treatment:
+• Intravenous (IV) vancomycin has been advocated as ﬁrst-line antibiotic, given prevalence of MRSA9,10
+• Consider inpatient admission in all but the most mild cases. Study investigating rate of admission for cellulitis after 24-hour observation period in emergency department has demonstrated a hand infection to be a signiﬁcant risk factor (odds ratio: 2.9)11
+• Consider inpatient admission and IV antibiotic therapy for diabetics or when complicated by lymphangitis
+TIP: Monitor antibiotic treatment by encircling the visible cellulitic area using an indelible marker; erythema should retreat from the line centrally. Record date and time of marking.
+▶ Consider changing antibiotic therapy to a more aggressive second line if no response
+▶ Consider the possibility of deep abscess that requires prompt surgical drainage if antibiotic therapy is unsuccessful. Obtain cultures, if present
+• Warm soaks, splinting, and elevation are pain-alleviating adjuncts
+PARONYCHIA12,13
+An infection, including abscess, of the soft tissues surrounding the nail; occurs in acute and chronic forms
+<<p.1351>>
+■ Acute infection
+• Etiologic factors:
+Most common infection type of the hand
+▶
+Associated with nail biting, poor manicure technique, or minor trauma
+▶
+Usually S. aureus, S. pyogenes, Pseudomonas pyocyanea, and Proteus vulgaris;
+▶ occasionally anaerobes14
+• Diagnosis:
+▶ Patients present with pain, redness, and swelling around the nail, and later area of purulent ﬂuctuation
+▶ Patients occasionally report drainage of pus
+• Treatment:
+▶ Early treatment (no purulent collection, or collection that is self-drained):
+Warm soaks, oral antibiotics, rest
+▶ Later treatment (with purulent collection): Drainage of abscess, and necrotic tissue debridement
+▶ Incise perionychial fold with blade directed away from nail bed and matrix
+▶ Culture and place a small wick of gauze under the nail fold (if needed to keep the wound open); remove once hydrotherapy starts
+▶ Prescribe oral antibiotics for 5 to 7 days (Bactrim, clindamycin, or doxycycline)
+▶ If unresponsive to oral antibiotics, consider IV antibiotics (vancomycin or clindamycin)
+▶ Start hydrotherapy (or dilute Betadine soaks) in 24 hours at least twice a day
+▶ If purulence is below nail plate, partial or complete nail plate removal may be required
+▶ May require to pack incision to prevent premature closure and reaccumulation of purulence
+■ Chronic infections
+• Etiologic factors:
+▶ Usually fungal (Candida albicans), occasionally Pseudomonas spp., or atypical mycobacteria
+▶ Associated with diabetes and chronic exposure to moisture (dishwashers, cafeteria workers)
+• Diagnosis:
+▶ Indurated, erythematous eponychium
+▶ May have intermittent drainage, often a “cheesy” consistency
+• Medical treatment:
+▶ Topical antifungals ﬁrst-line therapy
+▶ Eponychial marsupialization when conservative treatment fails
+• Surgical treatment15 (Fig. 95.1):
+▶ A crescent-shaped portion of skin, proximal to eponychial fold, is excised
+▶ Granulation tissue is removed
+▶ Wound is allowed to close by secondary intention
+FELON12,13
+An abscess of the digital pulp
+■ Etiologic factors:
+• Typically, a felon occurs after a traumatic puncture wound
+• S. aureus is the most common pathogen
+• Gram-negative microbes are possible, particularly in immunocompromised patients
+<<p.1352>>
+Fig. 95.1 Eponychial marsupialization for chronic paronychia. A,
+A B Lateral view showing the area of wedge-shaped excision. Undisturbed matrix is stippled. B, Dorsal view of the crescent- shaped area of excision extending to the margins of the nail folds on each side. (Adapted from Green
+DP, Hotchkiss RN, Pederson
+WC, eds. Green’s Operative
+Hand Surgery, 5th ed.
+Philadelphia: Churchill
+Livingstone, 2005.)
+■ Diagnosis:
+• Patients have a red, swollen, ﬂuctuant digital pulp that is exquisitely tender
+• Patients often have throbbing pain that keeps them up at night
+■ Surgical treatment:
+• For an obvious pointing abscess, open longitudinally over the point of maximum ﬂuctuance
+• Otherwise use a lateral incision over the midaxial line: Ulnar for the index, middle, and ring ﬁngers, but radial for the small ﬁnger and thumb
+TIP: Avoid ﬁshmouth incisions, because they may cause vascular compromise.
+• Pack loosely with wick gauze if needed to keep the wound open, remove at the
+ﬁrst hydrotherapy session, and allow the wound to heal secondarily thereafter
+• Start hydrotherapy and daily nonadhesive antibiotic gauze dressing changes after 24 hours, until early epithelialization of the wound
+• Adjust antibiotics to culture results, when obtained
+TIP: Divide enough pulp septa for thorough drainage, and stay dorsal to the neurovascular bundles.
+HERPETIC WHITLOW16
+A herpes simplex infection of the hand:
+■ Often misdiagnosed as an acute bacterial paronychia
+■ Usually self-limiting, 2- to 3-week course
+■ Anti-herpes simplex virus (HSV) antibodies present, although most patients are unaware of a speciﬁc contact event with HSV
+■ Unrooﬁng tense vesicles may provide comfort
+■ Etiologic factors:
+• HSV types 1 and 2
+▶ HSV type 1 more commonly aﬀects young children (< 10 years) and the medical and dental professionals in contact with saliva
+▶ HSV type 2 infections more common in adults, and often associated with sexual contact
+<<p.1353>>
+■ Diagnosis:
+• Patients present with a red, swollen, painful digit
+• Often has associated desquamation or even spontaneous avulsion of the nail plate
+• The pulp is not as tense as with a felon
+• Clear vesicles form, which may coalesce or become turbid (“dewdrops on a rose petal”)
+• Early diagnosis depends on clinical suspicion
+• Perform Tzanck smear on fresh vesicles
+• Viral cultures deﬁnitively establish diagnosis (takes several days)
+NOTE: A whitlow tends to mimic a felon and has often been treated as such with anti- biotics—which does nothing to improve the viral infection.
+TIP: Whitlows and felons can usually be differentiated based on history.
+Whitlows have a prodromal phase of 24 to 72 hours of burning pain before skin changes develop.
+CAUTION: DO NOT incise these lesions (unless secondary bacterial infection is strongly suspected); there is risk of viral encephalitis or death.
+■ Treatment:
+• Unrooﬁng a vesicle is acceptable to obtain viral cultures or a Tzanck smear, if the diagnosis is in doubt
+• Treatment is nonsurgical. Keep digit covered with a dry dressing and avoid contact
+• IV, oral, or topical antivirals may shorten course
+• Acyclovir or valacyclovir may be used in severe cases, or for immunocompromised patients at risk for a life-threatening viremia
+• Advise patients that about 20% recur, but these are typically less severe than the primary attack
+Volar border
+• Misdiagnosis may lead (Tendon sheath of IF to surgical intervention, and palmar fascia) which can result in viral Radial border (adductor insertion) encephalitis and/or death Abscess in thenar space
+• HIV-associated viral infections typically do not self-resolve
+VOLAR/DEEP SPACE
+ABSCESSES
+Abscess formation within one of the potential deep spaces of the
+Dorsal border Ulnar border hand. Knowledge of anatomy is (Vertical midpalmar (adductor pollicis fascia) essential to treatment. septum)
+■ Anatomy
+• Thenar17 (Figs. 95.2 and
+Fig. 95.2 Thenar deep space abscess (deep to volar
+95.3): fascia). (Adapted from Stevanovic MV, Sharpe F,
+▶ Floor (dorsal boundary):
+Wolfe SW, eds. Green’s Operative Hand Surgery, 6th
+Adductor pollicis fascia ed. Philadelphia: Elsevier, 2011.)
+<<p.1354>>
+Volar border
+▶Superﬁcial (volar boundary): (Tendon sheath of IF
+Tendon sheath of index ﬁnger and palmar fascia) and volar fascia Radial border (adductor insertion) Abscess in thenar space
+▶ Radial border: Adductor insertion on thumb P1
+▶ Ulnar border: Vertical mid-palmar septum
+• Mid-volar
+▶ Characterized by loss of volar concavity in area of mid-palm
+Ulnar border between the thenar and (Vertical midpalmar hypothenar eminence Dorsal border septum) (adductor pollicis fascia)
+▶ Floor (dorsal boundary):
+Interossei fascia of second and
+Fig. 95.3 Mid-palmar space abscess (deep third to volar fascia). (Adapted from Stevanovic MV,
+▶ Superﬁcial (volar boundary): Sharpe F, Wolfe SW, eds. Green’s Operative Hand
+Tendon sheath of long ﬁnger, Surgery, 6th ed. Philadelphia: Elsevier, 2011.) ring ﬁnger, small ﬁnger
+▶ Radial border: Vertical mid-palmar septum
+▶ Ulnar border: Hypothenar septum
+• Hypothenar (least frequently seen)
+▶ Area between hypothenar septum and hypothenar muscles
+▶ Floor (dorsal boundary): Periosteum of ﬁfth metacarpal and fascia of deep hypothenar muscles
+▶ Superﬁcial (volar boundary): Volar fascia of superﬁcial hypothenar muscles
+▶ Radial border: Hypothenar septum
+▶ Ulnar border: Hypothenar muscle/fascia
+• Parona’s space
+Conduit for horseshoe abscess
+▶ Located in distal forearm between the pronator quadratus and ﬂexor
+Abscess digitorum profundus (FDP) tendon sheaths
+Radial bursa
+▶ Infection of the thumb
+Ulnar bursa
+ﬂexor tendon sheath may propagate proximally to the radial bursa, and infection of the small ﬁnger ﬂexor tendon sheath may propagate proximally to the ulnar bursa
+▶ Communication between radial bursa and ulnar bursa via Parona’s space is known as a horseshoe abscess18 (Fig. 95.4)
+■ Collar button abscess:
+• Occurs in interdigital web space Fig. 95.4 Radial and ulnar bursas
+• Use dorsal and volar incisions communicating with Parana’s space may cause
+• Preferred not to cross web a horseshoe abscess. (Adapted from Netter FH. space to prevent future web Atlas of Human Anatomy. New York: Novartis, contracture 1997.)
+<<p.1355>>
+■ Etiologic factors:
+• These typically occur after a puncture wound or other penetrating injury
+• S. aureus is the most common pathogen
+■ Diagnosis:
+•Presentation with pain, redness, and swelling over aﬀected area
+•Interdigital web space abscess:
+•Abducted posture of adjacent ﬁngers
+•Thenar abscess: Pain exacerbated by ﬂexion or opposition of the thumb
+•Mid-palmar (subtendinous) space abscess: Pain on ﬂexion of ulnar three ﬁngers, loss of volar concavity
+■ Treatment:
+• Perform incision and drainage in the operating room with tourniquet control (no Esmarch)
+• Incise through palmar fascia to enter deep space
+• Multiple surgical approaches have been described
+• Avoid subsequent scar contractures in the web spaces
+• Avoid the motor branch of the median nerve to the thenar muscles
+• Start dressing changes in 24 to 48 hours
+• Use elevation, splinting, and IV antibiotics
+• Antibiotic choice: IV vancomycin or clindamycin. Consider Piperacillin/
+Tazobactam for broad-spectrum coverage if gram-negative organisms are suspected17
+FLEXOR TENOSYNOVITIS19
+An abscess within the ﬂexor tendon sheath
+■ Etiologic factors:
+• S. aureus is the most common pathogen
+• Usually a history of penetrating trauma; may occur as extension of a felon
+• Rarely caused by hematogenous spread (suspect gonococci)
+■ Diagnosis: Kanavel’s four cardinal signs
+1 Pain out of proportion to exam on passive extension of the aﬀected digit (earliest and most reliable sign of the four)
+2. Fusiform swelling of digit
+3. Tenderness over ﬂexor tendon sheath
+4. Partially ﬂexed posture of digit (added later to original description)
+TIP: Document the status of the ﬂexor tendon’s function, as they could be ruptured in delayed presentation.
+■ Treatment:
+• Very early cases (symptoms <48 hours)
+▶ Splinting
+▶ Elevation
+▶ Short course of IV antibiotics (ampicillin/sulbactam and consider adding cefoxitin, a second-generation cephalosporin)
+▶ May discharge home on oral antibiotics if infection has been caught early and patient improves signiﬁcantly, consider amoxicillin/clavulanic acid; if penicillin (PCN)-allergic, then use a ﬂuoroquinolone and clindamycin
+<<p.1356>>
+CAUTION: Patients must be reassessed after 24 hours and operated on emergently if they fail to improve. Keep patients NPO after midnight when admitting so that they may be operated on the next day.
+• Emergency incision and drainage in the operating room required for most cases
+▶ Surgical principles:
+♦ Perform incision and drainage with tourniquet control. If pus in the sheath is thin enough to be ﬂushable, can make limited incisions. Open the tendon sheath proximal to the A1 pulley and at the FDP insertion, irrigate with saline through a proximally based plastic catheter, gently
+ﬂush the sheath, monitor for entrapment of the irrigation ﬂuid, remove the catheter, drain any associated volar or dorsal abscesses, then loosely approximate the proximal wound with one stitch (OK to leave a Penrose drain for 24–48 hours), then remove at bedside15 (Fig. 95.5)
+Fig. 95.5 Drainage of tendon sheath infections. A, Incision for intermittent through-and- through irrigation. B, Technique
+A1 Pulley for closed tendon sheath irrigation. (Adapted from Green
+DP, Hotchkiss RN, Pederson WC, eds. Green’s Operative Hand
+Surgery, 5th ed. Philadelphia:
+Churchill Livingstone, 2005.)
+♦ If the pus is thick, open widely with a midlateral incision, debride while preserving the pulleys. Close wound loosely over a Penrose drain; once infection is under control, the Penrose drain can be removed and the wound followed up for secondary healing with dressings, usually by 5 to
+7 days
+▶ Midlateral incision is preferred because Bruner incisions can break down and lead to tendon exposure and peri-incisional skin loss/contracture.14
+• Treatment for all cases:
+▶ Rest in a splint
+▶ Heat and pain control
+▶ IV antibiotics
+▶ Aggressive hand therapy as soon as feasible (both self-performed and under hand therapist supervision, if possible)
+<<p.1357>>
+• Outcomes:
+▶ Pang et al20 published level II evidence identifying risk factors with poor outcomes with regard to amputation rates and total active motion. Those at higher risk were identiﬁed as:
+1. Age >43 years
+2. Presence of diabetes, peripheral vascular disease, or renal disease
+3. Presence of subcutaneous purulence
+4. Presence of digital ischemia
+5. Polymicrobial infection
+▶ Fusiform swelling was present in 97% of patients, pain on passive extension in 72%, semiﬂexed posture in 69%, subcutaneous purulence in 68%, tenderness along the ﬂexor sheath in 64%, and fever in only 17%
+BITES
+Classiﬁed according to source: Human or animal
+■ Human
+• Etiologic factors:
+▶ Bites are most common over the ring and small-ﬁnger metacarpal head—“ﬁght bite”17 (Fig. 95.6)
+▶ Organisms include the relatively virulent ﬂora of the human mouth
+♦ Streptococcus viridans
+♦ S. aureus, Bacteroides spp
+♦ Eikenella corrodens
+Extensor tendon
+A B
+Line of injury (from teeth bite)
+Joint capsule Fig. 95.6 A-C, Fight bite mechanism. (Adapted from Stevanovic MV,
+Sharpe F, Wolfe SW, eds. Green’s Operative
+Hand Surgery, 6th ed.
+Philadelphia: Elsevier,
+2011.
+C Joint capsule Extensor tendon
+• Diagnosis:
+▶ Maintain a high index of suspicion for what may be a very unimpressive external wound
+TIP: Patients involved in ﬁghts are notoriously evasive during initial questioning.
+▶ The hand must be examined with the ﬁngers fully ﬂexed to reproduce the orientation of skin, tendons, and joints at the time of impact. It is often diﬃcult to identify the “open joint” because the soft-tissue defects may not be lined up
+<<p.1358>>
+A high index of suspicion should be exercised to avoid a missed diagnosis
+▶ and eventual pyarthrosis or osteomyelitis!
+▶ Radiographs are essential. Look for a tooth fragment, metacarpal head fracture, or air in the joint
+• Treatment:
+1. Explore wound in the operating room
+♦ Patzakis et al21 described surgical ﬁndings in 191 patients with clenched
+ﬁst injuries
+○ 75% had injury to deep tissue layers, including tendon, capsule, and bone
+○ 22% had cartilage and bone involvement
+○ Findings stress importance of surgical exploration and debridement
+2. Irrigate the joint and debride wound edges
+3. Allow to close by secondary intention or after 7 days of dressing changes
+4. IV antibiotics (Unasyn or if PCN-allergic clindamycin plus Cipro), splinting, and elevation17
+5. Start hand therapy to achieve early active range of motion and decrease edema after 48 to 72 hours
+6. Send patient home on PO antibiotics (Augmentin)17
+■ Animal (dog and cat bites)22
+• Dog bites23:
+▶ 4.5 million dog bites are reported annually in the United States (most common of all animal bites)
+▶ 885,000 seek medical care
+▶ 30,000 require repair/reconstructive procedures
+▶ 3 to 18% of dog bite victims develop infections
+▶ 10 to 20 yearly fatalities from dog bites in the United States
+▶ In more than 70% of cases the dog is known by the victim
+▶ 50% of all dog bites occur in children <5 years old
+• Cat bites23:
+▶ Second most common animal bite—400,000 cat bites are reported annually in the United States
+▶ 400,000 cat bites reported annually in the United States
+▶ 66,000 seek medical care in emergency room
+▶ Cat bites represent 76% of infected bites
+• Ascertain rabies immunization status of animal
+• Vaccinate patient if necessary to prevent fatal viral encephalitis
+• Etiologic factors:
+▶ Dog bites are the most common, and typically are associated with more soft-tissue trauma than cat bites
+▶ Cat bites are more likely to cause an abscess, because their long, thin teeth are more likely to cause deep puncture wounds
+▶ Both bite types require coverage for Pasteurella multocida, as well as
+Staphylococcus spp., Streptococcus spp., and anaerobes
+• Diagnosis:
+▶ Determine tetanus status and investigate the possibility of rabies
+▶ Cat bites may cause cat-scratch fever (Bartonella henselae)
+♦ Patient presents with a small pustule at wound site and painful lymphadenopathy proximally
+♦ The process is self-limiting. Treat with nonsteroidal anti-inﬂammatory drugs
+<<p.1359>>
+• Treatment:
+▶ Explore the wound early, with extensive debridement of the skin, subcutaneous tissue, aﬀected tendons, and fracture sites
+▶ Irrigate all wounds and fractures thoroughly
+▶ Explore joints, when indicated, as for human bites
+▶ Loosely close the wound to cover any exposed bone, or tendon, Penrose drained can be used to prevent premature secondary closure; this can be removed once the wound is healing with no signs of active infection
+▶ Substantial bite injuries will require hand therapy
+▶ Splinting needed for extensive injuries associated with fractures or tendon repairs
+▶ Cat bites rarely require closure
+▶ Antibiotics: IV Unasyn or if PCN-allergic clindamycin plus Cipro
+▶ May send home with PO antibiotics (Augmentin)
+SEPTIC ARTHRITIS
+Infection of the joint space:
+■ May degrade articular surface, leading quickly to irreversible arthritic changes
+■ Can progress to osteomyelitis
+■ May aspirate joint to conﬁrm diagnosis, but somewhat diﬃcult in smaller joints
+• Concern of inoculating joint ﬂuid: Do not aspirate through area of erythema
+■ Synovial ﬂuid analysis: WBC >50,000/mm3 strongly suggests joint sepsis
+■ Send ﬂuid for all the following:
+• Gram stain, aerobic/anaerobic, AFB, fungal cultures
+• Crystals—gout and pseudogout mimic pyarthrosis
+• Cell counts
+• Glucose
+■ Etiologic factors:
+• Typically secondary to a penetrating trauma; S. aureus is the most common pathogen
+• The infection may occur from hematogenous seeding
+▶ In children, search for an infectious source elsewhere in the body.
+Streptococcus spp., Staphylococcus spp., and Haemophilus inﬂuenzae are the most common pathogens
+▶ In adults, a single-joint arthritis in an otherwise healthy individual; suspect gonococci. Do not forget gout, however
+■ Diagnosis:
+• A septic joint appears hot, swollen, erythematous, and tender, with marked pain during passive movement
+▶ Hallmark examination ﬁnding: Painful and limited range of motion in aﬀected joint
+TIP: Crystalline arthropathies can mimic septic arthritis or occur simultaneously.
+Always send aspirate of joint for crystal analysis, if feasible.
+• In the absence of a clear history of traumatic penetration, can aspirate to conﬁrm diagnosis (although not always easy to obtain synovial ﬂuid, especially in delayed presentation). Send the aspirate for a Gram stain, culture, antibiotic sensitivity, glucose, and analysis for crystals
+<<p.1360>>
+• Classic diagnostic ﬁndings of septic arthritis—cell count = 50,000, > 75% PMNs, with a ﬂuid glucose 40 mg/dL less than fasting blood glucose level14
+■ Treatment:
+• All septic joints must be explored in the operating room via an arthroscopic or open procedure promptly
+• The joint space is irrigated copiously and gently debrided
+• Status of cartilage surfaces is documented after inspection (only if arthroscopy is used)
+• The wound is loosely approximated over Penrose drain to be removed in few days (so the joint is not exposed to air)
+• Alternatively, the joint is closed over an irrigation catheter and drain and irrigated for 48 to 72 hours
+• IV antibiotics (vancomycin, add ceftriaxone if gonococcal infection is suspected), splinting, and elevation
+• Hand therapy is started as soon as it is tolerated (after the drain is removed, if used)
+NECROTIZING FASCIITIS14,24
+Life- and limb-threatening, rapidly progressive infection of the subcutaneous tissue and fascia
+■ Mortality rates range from 9 to 75%
+■ Early deaths within 10 days after initial debridement are usually from sepsis
+■ Late death is attributable to multiple-organ system failure
+■ Etiologic factors:
+• Commonly follows major or minor trauma
+• Patients most at risk:
+▶ Diabetics
+▶ Elderly
+▶ Immunocompromised
+• Type I is caused by polymicrobial infections with mixed aerobes and anaerobes, and typically aﬀects immunocompromised patients14
+• Type II is typically caused by S. aureus and S. pyogenes, and commonly aﬀects the extremities14
+• Closely related to gas gangrene caused by Clostridium spp
+▶ Demonstrates crepitus during physical examination and air in fascial planes on radiographs
+■ Diagnosis:
+• Initial presentation is a low-grade cellulitis; rapidly followed by cyanosis or bullae in the skin
+• Patients typically appear diaphoretic, obtunded, and pale, with tachycardia (i.e., toxic/septic shock)
+• An area of cutaneous anesthesia often follows the spread of the underlying infection
+• Foul-smelling, “dishwater” pus is evident
+• Subcutaneous gas seen on plain ﬁlms
+<<p.1361>>
+■ Treatment:
+• Perform emergent, aggressive debridement of all nonviable tissues—this is a
+“life and limb,” saving operation
+• Leave wounds open
+TIP: Silver sulfadiazine (Silvadene) cream is an excellent local antibiotic and helps prevent tendons and other critical structures from desiccating.
+• Monitor in the ICU. Sepsis associated with necrotizing fasciitis can cause signiﬁcant hemodynamic instability
+• Repeat planned debridements in the operating room every 24 hours until the infection is under control. Some patients may require life-saving amputations
+• Infectious disease consultation:
+▶ Treat with high-dose, broad-spectrum IV antibiotics—IV vancomycin and
+Zosyn, may add PCN-G or clindamycin for synergistic eﬀect
+▶ Antibiotics are not to be used in place of surgery, and are to be used in addition to aggressive surgical debridement
+• Consider hyperbaric oxygen treatment, particularly for clostridial infections.
+Once infection is controlled, skin graft wounds or perform other form of secondary reconstruction as indicated
+• Prolonged occupational therapy (OT) is required for functional recovery
+GAS GANGRENE
+Uncommon infection of the upper extremity
+■ May be rapidly fatal
+■ Death can occur within 12 hours after onset of infection
+■ Mortality rate is 25%
+■ Etiologic factors:
+• >60 types of Clostridium, but six types cause gas gangrene
+• C. perfringens most common
+• Toxins quickly produce muscle, subcutaneous tissue, and fat necrosis:
+▶ Alpha toxin causes myonecrosis, hemolysis, and myocardial depression by inhibition of the calcium pump
+▶ Theta toxin is a hemolysin and is cardiotoxic
+▶ Kappa toxin destroys blood vessels through collagenase activity
+• Devitalized tissue provides excellent environment for clostridial growth
+• Hydrogen sulﬁde and carbon dioxide gas are produced
+• Severe hemolysis, hemoglobinuria, and ultimately renal failure occur
+■ Diagnosis:
+• Diﬀerential diagnosis includes necrotizing fasciitis, but gas gangrene proceeds more rapidly
+• C. perfringens is diﬃcult to culture and must be grown in an anaerobic environment in a medium with a reducing agent such as sodium thioglycolate
+■ Treatment:
+• Requires rapid recognition and emergent surgical debridement
+• Imperative to leave wounds open
+• Frequent dressing changes shortly after surgery
+• IV antibiotics: Vancomycin, Zosyn, including high-dose penicillin and clindamycin17
+<<p.1362>>
+OSTEOMYELITIS25
+A destructive infection of bone
+■ Etiologic factors:
+• Usually develops as a local extension of an adjacent felon, septic arthritis, ﬂexor tenosynovitis, or after an open fracture
+• Occasionally caused by hematogenous spread
+• Staphylococcus spp. and Streptococcus spp. most common pathogens
+▶ Gram-negative, anaerobic, and polymicrobial infections are possible, particularly in immunocompromised patients
+• Cierney et al26 developed classiﬁcation for osteomyelitis (12 clinical types of osteomyelitis)
+▶ Physiologic class (host characteristics):
+♦ A host: Normal host with good immune system
+♦ B host: Local or systemic compromise
+♦ C host: Markedly compromised host. Treatment of disease is more risky than disease itself
+▶ Anatomic location:
+♦ Type I: Medullary osteomyelitis—limited to endosteum, most common is hematogenous cause or intramedullary ﬁxation
+♦ Type II: Superﬁcial osteomyelitis—involves surface of bone
+♦ Type III: Localized infection—both medullary and superﬁcial; full- thickness sequestrum
+♦ Type IV: Diﬀuse; bony instability
+■ Diagnosis:
+• Patients have pain, swelling, and erythema over the aﬀected bone, and may have a chronically draining sinus
+• In early radiographs, it may be diﬃcult to distinguish demineralization from periosteal reaction of overlying wound infection without bone involvement
+• A bone scan or MRI supports the diagnosis, when in doubt. MRI with contrast is most sensitive
+■ Treatment:
+• Infectious disease consultation is helpful, and often use antibiotics for a minimum of 4 to 6 weeks, continuing as long as symptoms persist
+• Antibiotic choice should be based on bone biopsy culture
+• Nonviable bone must be curetted back to bleeding, viable bone stock
+• Bone loss may require bone grafting and/or fracture ﬁxation
+• Amputation rates as high as 39% have been reported
+FUNGAL INFECTIONS
+Common fungal infections of the upper extremity include onychomycosis (fungal infection of the nail) and sporotrichosis (granulomatous fungal infection of the subcutaneous tissue).
+■ Onychomycosis (tinea unguium)
+• Etiologic factors:
+▶ Trichophyton rubrum is the most common cause in the United States
+▶ C. albicans is common in diabetics
+<<p.1363>>
+• Diagnosis:
+Thickened, discolored nail plate
+▶
+Occasionally, ﬂaky nail plates may separate from nail bed
+▶
+Fungal cultures are obtained before initiating therapy, because diﬀerent
+▶ antifungal agents are used for each organism
+• Treatment:
+▶ T. rubrum: Oral terbinaﬁne
+▶ C. albicans
+♦ Topical: Nystatin, miconazole, or econazole
+♦ Oral: Ketoconazole, itraconazole, or griseofulvin
+▶ Removal of a thickened nail plate can reduce the duration of oral therapy by
+50%
+■ Sporotrichosis
+• Etiologic factors:
+▶ Sporothrix schenckii is the most common fungus on rose thorns, moss, and other plants
+▶ Typically, this infection develops after a puncture wound occurs while handling plants or soil
+• Diagnosis:
+▶ Patients present with a nodule at a puncture site, which later ulcerates
+▶ This is followed by nodule formation along lymphatic channels, which also ulcerate
+▶ Deﬁnitive diagnosis is made by fungal culture of a nodule aspirate
+• Treatment:
+▶ Classic treatment is the use of a saturated solution of potassium iodide
+▶ Currently, potassium iodide is supplanted by itraconazole or ﬂuconazole
+▶ All oral antifungal regimens require long-term treatment for 3 to 6 months (at least 4 weeks after resolution of symptoms)
+TYPICAL AND ATYPICAL MYCOBACTERIAL INFECTIONS27
+Relatively rare infections caused by Mycobacterium spp.
+■ Typical mycobacterial infections are subdivided into six diﬀerent types by
+Al-Qattan and Helmi27:
+1. Cutaneous: Skin nodule develops, and then ulcerates. Axillary lymphadenopathy follows
+▶ Rare/may be seen in hospital workers who are exposed to TB
+2. Tenosynovial: Most common type—rice bodies seen on exploration. Has three distinct presentations:
+▶ Compound palmar ganglion—dumb-bell–shaped nodule proximal and distal to carpal tunnel
+▶ Sausage digit—single digit with fusiform swelling
+▶ Carpal tunnel syndrome caused by tuberculous synovitis
+3 Tuberculous bursitis: Rare; aﬀects olecranon or subdeltoid bursae
+4. Tuberculous arthritis: Rare; may be mono or polyarticular. Often presents with sinus formation and bony destruction
+5. Tuberculous osteomyelitis: Single lesions more common in pediatrics. Multiple lesions with sinuses more common in adults
+▶ Disseminated more common in immunocompromised
+<<p.1364>>
+6. Tuberculous “hypersensitivity”: Seen in patients with known pulmonary disease who develop lesions in the hands (“aseptic” arthritis)
+■ Etiologic factors:
+• While rare, “typical” M. tuberculosis may also cause a chronic infection in the hand
+• Most cases in the hand are caused by “atypical” Mycobacterium species:
+Mycobacterium marinum, M. kansasii, and M. terrae
+• Other species which can cause chronic hand infections include M. leprae, M. africanum, and M. bovis. M. marinum is indigenous to fresh and salt water
+• Patients with any break in the skin can become infected after contact with ﬁsh, contaminated water, or other sources of the organism
+• Often misdiagnosed as trigger digit, and erroneously receive corticosteroid injection, which can exacerbate the condition
+• Leprosy, otherwise known as “Hansen’s disease,” is due to M. leprae, and has three subtypes:
+1. Tuberculoid—presents with single anesthetic macular lesion; positive lepromin skin test
+2. “Borderline”
+3. Lepromatous—presents with multiple small skin lesions, without anesthesia/paraesthesia; negative lepromin skin test
+■ Diagnosis:
+• Suspect mycobacteria when a chronic skin lesion, draining sinus tract, or other infection fails to heal as expected
+• A biopsy will show granulomas with negative fungal staining
+• Rice bodies found at exploration are highly suspicious for mycobacterial infections27
+• Erythrocyte sedimentation rate (ESR) is always elevated27
+• Culture in Lowenstein-Jensen medium at 31°C for up to 8 weeks
+■ Treatment:
+• Surgical debridement of lesions
+• Long-term antibiotics (2–6 months) speciﬁc for the organism; can be challenging to eradicate, and even longer courses (18 months) of multidrug therapy have recently been recommended
+SYPHILIS27
+Extremely rare in modern day—caused by Treponema pallidum
+■ Primary syphilis—skin chancres on the hand and digits
+• May appear to have ulcerative paronychia
+■ Secondary syphilis—dactylitis
+■ Tertiary syphilis—the so-called gumma—a chronic lesion that can frequently involve underlying bone
+■ Treatment: penicillins
+PROSTHETIC/IMPLANT INFECTIONS
+■ Infections after prosthetic implants in the hand range from 0.5 to 3%
+■ Treatment:
+• Removal of aﬀected implant
+• Irrigation and debridement of the wound and possibly bone
+<<p.1365>>
+• Wound cultures
+• Antibiotic therapy
+• Reconstruction of the joint (only after full resolution of the infection)
+▶ Resection arthroplasty
+▶ Joint fusion
+▶ Antibiotic spacer
+Placement of secondary implant—before reimplantation, patient should have normal WBC, ESR, and C-reactive protein. At the time of surgery, obtain Gram stain and frozen section with <5 PMNs/high-power ﬁeld before proceeding
+BACTERIAL BIOFILMS28,29 (Fig. 95.7)
+■ Recognized in the 1970s
+■ Bacterial colonies adhere to inert surfaces such as plastic, metal, or nonviable bone
+■ Exopolysaccharide matrix is secreted, isolating the bacterial colonies from surrounding tissues and protecting them from host defense mechanisms
+■ The bioﬁlm may release bacteria, resulting in a “planktonic state”
+■ Antibiotic concentrations 1,000 times higher than normal may be required to penetrate bioﬁlms
+• Antibiotic cement beads are often used, because they allow up to 1,000 times higher local concentrations of antibiotics when compared with systemic antibiotics
+■ “Aseptic loosening” may be a misnomer28
+Planktonic bacteria
+Bacteria dispersion
+Extracellular polymeric matrix
+Signal molecules (Quorum sensing)
+Initial Irreversible Growth and Colony Mature colony Dispersion attachment attachment division formation
+Fig. 95.7 Bioﬁlm. (Adapted from Costerton J. Bioﬁlm theory can guide treatment for device-related orthopaedic infections. Clin Orthop Rel Res 2005; 437:7–11.)
+<<p.1366>>
+INTRAVENOUS DRUG USE–ASSOCIATED INFECTIONS: “SHOOTER’S
+ABSCESS”
+IV drug abuse abscesses of the forearm and hand
+■ 33.1% of new Hepatitis B cases in 2019 were associated with IV drug abuse (IVDA)30
+■ 39.3% new Hepatitis C cases in 2019 were associated with IVDA31
+■ 6.8% new HIV cases in 2019 were associated with IVDA32
+■ Usually is more associated with subcutaneous “skin popping” or intramuscular injections than with IV injection
+■ From 2011 to 2016, MRSA infections associated with IVDA increased from 4.1 to
+9.2%33
+■ Patients who engage in IVDA are 16.3 times more likely to develop an MRSA infection than patients who do not use IV drugs33
+■ High association with compartment syndrome: Prompt evaluation and surgical management is mandatory to rule out this catastrophic condition
+■ Gram-negative isolates are more common in patients older than 40 years
+■ Prolonged hospitalizations: Social concerns, noncompliance
+■ Patients cannot be discharged from hospital with indwelling IV catheter (PICC line)
+■ Cardiac issues include valvular disease/insuﬃciency, vegetations, and endocarditis
+HIGH-PRESSURE INJECTIONS
+■ Soft-tissue damage is extensive, despite benign appearance of entry wound
+■ Material is injected through the skin at pressures of up to 7,000 psi
+■ Nondominant index ﬁnger is the most common site
+■ Oil-based solvents cause more damage than water-based
+■ Amputation rates of up to 50% are reported with oil-based paints
+■ Emergent surgical decompression and debridement are required
+■ Expect the need for repeated debridement and operating room take backs
+■ Removal of all foreign material is sometimes impossible
+MIMICKERS OF INFECTION: DO NOT BE FOOLED
+■ Gout
+■ Pseudogout
+■ Acute calciﬁc tendinitis
+■ Pyogenic granuloma
+■ Pyoderma gangrenosum
+■ Retained foreign body: Inﬂammatory response
+■ Metastatic or primary tumors
+<<p.1367>>
+KEY POINTS
+☑ Comorbidities can predispose to hand or ﬁnger infections.
+☑ Staphylococcus spp. and Streptococcus spp. are usually the most common pathogens.
+☑ MRSA is the most prevalent community-acquired pathogen.
+☑ Paronychia (acute) is the most common hand infection.
+☑ Chronic paronychia is a common fungal infection.
+☑ Plan incisions carefully, to prevent exposure of underlying vital structures while allowing for adequate drainage. Poor choices in incisions can lead to diﬃcult complications, such as nerve and tendon exposure, loss of function, and need for advanced reconstructive techniques (free tissue transfer, etc.).
+☑ When obtaining cultures, obtain a Gram stain, aerobic, anaerobic, AFB, and fungal cultures.
+☑ When submitting synovial ﬂuid for analysis, request cell count and analysis for crystals, in addition to a Gram stain and cultures. A WBC count of
+>50,000 is likely to be septic arthritis.
+☑ Herpetic whitlow resembles a felon, although they can be diﬀerentiated by the patient’s history and the presence of clear vesicles. Do not incise a herpetic whitlow, because this can lead to dissemination of the virus— encephalitis or death can ensue.
+☑ Know Kanavel’s four cardinal signs to diagnose ﬂexor tenosynovitis—many patients will not have all four.
+☑ Include antibiotic coverage for Eikenella corrodens infections that originate from human bites.
+☑ Include antibiotic coverage for Pasteurella infections that originate from cat and dog bites.
+☑ Suspect necrotizing fasciitis if “dishwater” drainage and rapidly progressing cellulitis are present. Thick purulence is rarely encountered in this life- threatening infection.

@@ -1,0 +1,32 @@
+import sys, os; sys.path.insert(0, os.path.expanduser("~/mnt/Anki/_ClaudeProject/scripts")); import upd
+SOURCES = ["Gap-check of the existing 298-note set against the neuroma, amputation-pain and complex regional pain syndrome items in the ISE Hand nerves, Hand fingertip and amputations, Lower extremity, Microsurgery and Local anesthetic decks (2010-2024), and the Hoppe in-service review: Hand nerves"]
+I = " [ASPS in-service rationale]"; H = " [Hoppe in-service review]"
+XT = {}
+BR = "!!PSU::Board.Recall::Peripheral.Nerve"
+
+NEW = [
+dict(t="Complex regional pain syndrome type {{c1::I}} has no identifiable nerve involvement, whereas type {{c2::II}} has identifiable nerve involvement.",
+     x="type I: reflex sympathetic dystrophy<br>type II: causalgia<br>more common in smokers and in women",
+     a="CRPS is divided into two types. Type I occurs without identifiable nerve involvement (also known as reflex sympathetic dystrophy), and Type II has identifiable nerve involvement (causalgia). It is more common in smokers and in women."+I, tags=[BR]),
+dict(t="In complex regional pain syndrome, the third phase of a triple-phase bone scan shows increased {{c1::periarticular}} uptake in multiple joints.",
+     x="no test is pathognomonic<br>first and second phases: asymmetric flow",
+     a="Although no specific test is pathognomonic, triple-phase bone scans are helpful in adding credence to the diagnosis. First- and second-phase bone scans may show asymmetric flow and autonomic dysfunction, while the third phase demonstrates increased periarticular uptake in multiple joints of the affected extremity."+I+"<br>Bone scan may be helpful in diagnosing CRPS"+H, tags=[BR]),
+dict(t="Osteopenia on plain radiographs is typical of stage {{c1::II}} complex regional pain syndrome, the dystrophic phase.",
+     x="stage I: pain out of proportion, edema, erythema, hyperhidrosis, lasting 3 months<br>stage II: months 3 to 9, stiffness, hard edema, hair loss, osteopenia<br>stage III: atrophic, months 9 to 18, pale cool dry skin, decreased pain",
+     a="Osteopenia is related to disuse and is typical in Stage II of complex regional pain syndrome (CRPS). In Stage I, there is extreme pain out of proportion to the injury, hyperesthesia, edema, erythema, and hyperhidrosis, all of which last for 3 months. Stage II is the dystrophic phase and spans between the third and the ninth month. It is characterized by pain, pronounced stiffness, hard edema, altered blood flow, hair loss, decreased moisture, and osteopenia visible on plain x-ray study. Stage III starts at approximately the ninth month and lasts until 18 months after onset. It represents the atrophic phase, which features increased stiffness and pale, cool, and dry skin, but decreased pain."+I, tags=[BR]),
+dict(t="The most common causative event for complex regional pain syndrome is a {{c1::fracture}}.",
+     x="women to men 3:1 to 4:1<br>upper extremity more often than lower",
+     a="Women are more frequently affected than men, with a ratio of 3:1 to 4:1; the upper extremity is involved more frequently than the lower extremity; and fracture is the most common causative event."+I, tags=[BR]),
+]
+
+UPD = {
+ "PsbNdL5ISO": dict(add=dict(a="Stellate ganglion blocks may be used to anesthetize the stellate ganglion, which is a cluster of sympathetic nerves at the base of the neck, in an effort to decrease the overactivity of the sympathetic nerves seen in CRPS."+I), tags_add=[BR]),
+ "VhG0gapTSz": dict(add=dict(a="C fibers have an afferent function in the mediation of pain (and itch), but also an efferent neurosecretory function. They release neuropeptides such as substance P and calcitonin-gene-related peptide (CGRP). The presence of these neuropeptides might explain trophic and autonomic symptoms such as swelling, erythema, and hyperhidrosis."+I), tags_add=[BR]),
+ "UTFzYddn2e": dict(add=dict(a="Administration of 500 mg vitamin C daily was found to significantly decrease the incidence of CRPS in patients with distal radius fracture. The authors recommend treatment for 50 days."+I)),
+}
+DUP_OK = []
+NOTES = [
+ "Gap-check only: the chapter already had 298 notes. Neuroma, targeted muscle reinnervation, regenerative peripheral nerve interface, desensitization and gabapentinoid items in the in-service decks were already carded; the four missing facts were all complex regional pain syndrome (types, bone scan, stages, epidemiology).",
+ "Nerve-gap, nerve-transfer and compression items in the Hand nerves deck belong to the nerve repair and hand chapters and were not carded here.",
+ "The in-service item on botulinum toxin around the palmar digital vessels for Raynaud phenomenon is not carded anywhere in the collection; it belongs with a hand vascular chapter that has no card set yet.",
+]

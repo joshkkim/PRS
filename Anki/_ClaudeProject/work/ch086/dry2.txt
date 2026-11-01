@@ -1,0 +1,7 @@
+figures: {'scope': ['grabb 86', 'janis 76', 'janis 77', 'neligan V6-5', 'neligan V6-7', 'greens 7', 'greens 8', 'review_prs 17', 'optech P6-05', 'optech P6-06', 'optech P6-07', 'optech P6-08', 'optech P6-09', 'optech P6-10', 'optech P6-11', 'optech P6-12', 'netter 446', 'netter 448', 'netter 454', 'netter 455'], 'figures': 243, 'on_card': 237, 'omitted': 6, 'open': 0, 'existing_without_image': 10}
+tables: {'scope': ['grabb 86', 'janis 76', 'janis 77', 'neligan V6-5', 'neligan V6-7', 'greens 7', 'greens 8', 'review_prs 17'], 'tables': 9, 'on_card': 9, 'omitted': 0, 'open': 0}
+ch086: NEW 110 (stem median 108, max 158) | UPDATED 136 (text-changed 0) | FAILS 1 | WARN 2
+NEW#15 F1 no source statement: A thumb UCL injury with under 30 to 35 degrees of laxity under load is treated with 4 weeks of immobilization.
+NEW#86 sim 0.71 vs 3BaBi+ID9r: A Rolando fracture is a three-part intra-articular thumb metacarpal base fracture in a Y or T pattern.
+       existing: a bennett fracture is a simple intraarticular thumb metacarpal base fracture and a rolando fracture the comminuted version
+FIG 10 existing chapter notes still have no image (rerun: attach one or tag Needs.Figure): IQj/tB9X9j Ue1FCi9lu+ ie5h5OcfJP FCFGjWa5uE JkgQK3Rm0f 84nEuC+iMt PpkomhpUH9 ik3fWCimLA 7ZDP2KD/RL H2dPKZE7jn

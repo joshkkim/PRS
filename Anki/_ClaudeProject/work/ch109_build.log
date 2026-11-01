@@ -1,0 +1,6 @@
+figures: {'scope': ['grabb 109', 'janis 62', 'neligan V4-13', 'flaps 18', 'optech P5-07', 'optech P5-08', 'optech P5-09', 'optech P5-10', 'optech P5-11', 'optech P8-65', 'optech P8-66', 'netter 252', 'netter 253', 'netter 254', 'netter 255', 'netter 256', 'netter 258', 'netter 259', 'netter 260'], 'figures': 106, 'on_card': 87, 'omitted': 19, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 109', 'janis 62', 'neligan V4-13', 'flaps 18', 'optech P5-07', 'optech P5-08', 'optech P5-09', 'optech P5-10', 'optech P5-11', 'optech P8-65', 'optech P8-66'], 'tables': 4, 'on_card': 4, 'omitted': 0, 'open': 0}
+ch109: NEW 72 (stem median 111, max 152) | UPDATED 126 (text-changed 0) | FAILS 0 | WARN 0
+
+
+test import: {'new': 51, 'updated': 145, 'duplicate': 2, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 79413 KB

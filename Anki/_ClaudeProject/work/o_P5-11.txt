@@ -1,0 +1,156 @@
+### Op Tech ch. P5-11: Lower Abdominal Wall Reconstruction With Lateral Thigh-Based Flaps (PDF pp.3842-3862, optech3)
+<<p.3842>>
+Lower Abdominal Wall
+11 Reconstruction With Lateral
+CHAPTER
+Thigh-Based Flaps
+Dhivya R. Srinivasa and Jeffrey H. Kozlow
+DEFINITION
+Abdominal wall reconstruction is required when partial- or full-thickness defects of the abdominal wall do not allow for primary fascial and/or skin closure. This situation can arise in a variety of clinical situations, sometimes presenting as an intraoperative consult requiring immediate closure. Defects should be evaluated for missing components of the abdominal wall including the skin, subcutaneous tissue, fascia, and musculature. Reconstruction should aim to close the intra- abdominal compartment while minimizing the risk of future hernia development.
+Techniques to reapproximate the midline fascia for a ventral hernia are reviewed in a separate chapter. Here, we will focus on restoring soft tissue where it is deficient in the lower abdomen.
+ANATOMY
+The anatomy of the abdominal wall is most readily described in layers. Most superficial is the skin and subcutaneous tissues. Within the subcutaneous tissues is the Scarpa fascia, a layer of variable thickness that provides some additional support to a repair. The critical component of the abdominal wall is the myofascial layer. This layer includes the paired, vertically oriented rectus abdominis muscles adjacent to the midline along with the internal oblique, external oblique, and transversalis muscles laterally. The investing fascia provides significant strength to the abdominal wall and includes both an anterior sheath and a posterior sheath. The central fascia around the rectus abdominis muscles extends from the oblique musculature. In the upper abdomen, the anterior and posterior sheaths are of similar strength; however below the arcuate
+<<p.3843>> line, the posterior sheath is much weaker as only the transversalis fascia contributes to the fascia deep to the rectus abdominis muscles. FIG 1 depicts the layers of the abdominal wall.
+Blood supply to the abdominal wall derives from multiple vessels with notable overlap in distribution. Centrally, the superior and inferior epigastric systems supply the abdominal wall. This is further enriched by branches from the internal mammary artery, specifically musculophrenic branches, as well as the superficial epigastric vessels.
+Laterally, the circumflex vessels from the iliac artery (deep and superficial) add to the redundancy in blood supply. Innervation is via subcostal nerves (from T12) and thoracoabdominal nerves from T7-
+T11. These ventral primary rami branches travel between the internal oblique and transverse abdominal muscles. This is the target for the
+TAP (transverse abdominis plane) block that is used to anesthetize the abdominal wall in select procedures.
+<<p.3844>>
+FIG 1 • Layers of the abdominal wall. A. Axial view of abdominal wall above the arcuate line. B. Axial view of abdominal wall below the arcuate line.
+A thorough understanding of the various meshes used in abdominal wall reconstruction (including the various synthetic and biologic materials) is critical for surgeons planning to use these materials.
+However, details on this topic are beyond the scope of this chapter.
+<<p.3845>>
+PATHOGENESIS
+Abdominal wall defects can arise from a variety of scenarios: trauma, cancer, and hernia reconstruction being the most common. Acquired hernias present as a fascial defect and often require abdominal wall myofascial advancement flaps and/or mesh-related techniques. This chapter will focus on closure of soft tissue defects that arise from traumatic injury and oncologic resections. However, some of the principles used for acquired hernia repair, such as component separation, can also play a role in traumatic and oncologic reconstructions. In trauma, all devitalized tissue should be debrided prior to closure. With respect to cancer, margins should be clear and the need for adjuvant radiation should be consider when choosing a reconstructive technique.
+PATIENT HISTORY AND PHYSICAL FINDINGS
+In addition to the usual key components of a patient’s history, the following specifics should also be documented:
+■ Prior abdominal surgery
+■ Include laparoscopic operations and cesarean sections
+■ Need for stoma postresection. If an ostomy is planned, the estimated location for the stoma should also be noted.
+■ History of radiation therapy or planned radiation therapy
+■ Medical comorbidities that will affect wound healing including diabetes mellitus, steroid use, tobacco use, or connective tissue disorders
+■ Prothrombotic disease states should be noted and a Caprini score should be calculated. Appropriate venous thromboembolism prophylaxis should be tailored accordingly.1
+■ Each patient should be examined thoroughly and all prior incisions should be noted.
+■ Evaluation of the thigh for adequate tissue to support transfer of the necessary tissue from this area to the abdomen.
+■ Incisions within the estimated location of the donor flap should be noted. We also suggest an evaluation of body habitus in this region as thick or thin flaps may be harvested depending on the reconstructive needs.
+IMAGING
+No specific imaging is necessary for the reconstructive portion of the case.
+However, most patients will have an abdominal computed tomography (CT) scan, which can be used for planning purposes to understand the anticipated
+<<p.3846>> defect. In oncologic cases, specifically note involvement of the skin, anterior sheath, musculature, posterior sheath, and intraperitoneal or retroperitoneal contents. CT angiography of the thigh can be performed in select cases to evaluate perforator location or regional anatomy in complex situations.
+SURGICAL MANAGEMENT
+Preoperative Planning
+■ Preoperative planning is incumbent on anticipation of the size and depth of the defect. Whether full-thickness abdominal wall resection is necessary will dictate if fascial advancement and/or mesh will be necessary. The location of the defect is also important to note, as it will affect potential flap options. FIG
+2 illustrates various abdominal wall defects and how they can be covered with a thigh-based flap.
+■ Inguinal defects can often be addressed with ipsilateral tensor fascia lata (TFL) based flaps. These flaps provide strong fascial tissue if needed for reconstruction of the inguinal ligament.
+■ Lower abdominal (below the umbilicus) and flank defects can be addressed with flaps based off the descending branch of the lateral femoral circumflex system such as the anterolateral thigh (ALT) flap, vastus lateralis, or rectus femoris flaps.2,3
+■ Midabdominal defects can be addressed with component separation techniques similar to ventral hernia repairs owing to the freedom of the abdominal wall tissue away from the fixed bony pelvis and rib cage.
+■ Upper abdominal defects are the most difficult as thigh-based flaps will typically not transpose to the upper abdomen without vein grafts.
+<<p.3847>>
+FIG 2 • Lateral thigh-based flaps are a versatile option for a variety of lower abdominal wall defects.
+■ Preoperative discussion with the patient should include possible donor sites, skin grafting, and potential use of mesh.
+■ Any planned stomas or existing stomas should be discussed so modifications can be made accordingly. Existing stomas likely pass through the rectus abdominis muscle. Future stomas should be marked preoperatively.
+■ In cases where primary myofascial repair may be possible, preoperative administration of Botox can be helpful if administered in advance. Typically,
+<<p.3848>> up to 100 units per side can be given at least 1 to 2 weeks prior to surgery to optimize the timing of neuromuscular blockade. The goal is to allow maximal relaxation of abdominal wall musculature in anticipation of myofascial advancement for closure.4
+Positioning
+■ The patient will likely be positioned supine for the abdominal portion of the surgery. All of the lateral thigh-based flaps are most easily harvested in the supine position as well.
+■ A safety belt should be used for all cases, but this most often is placed around the chest area.
+■ A warming blanket should be placed to optimize normothermic core temperatures during the case.
+■ SCDs should be placed bilaterally as the critical areas of the thigh need to be prepped only to the knee and do not require intraoperative rotation of the leg.
+■ The thigh should be prepped circumferentially. The contralateral thigh should also be available in the event skin graft is needed for closure of the defect or donor site.
+Approach
+■ Preoperative markings should be made in the preoperative area, prior to patient positioning in the OR.
+■ Anatomic Landmarks: The anterior superior iliac spine (ASIS) and the superolateral patella are identified. A line connecting these two points is drawn.
+For an ALT flap, the midpoint of this line will be near the central axis of the skin paddle. FIG 3 depicts relevant anatomic landmarks and the axis of the skin paddle.
+■ If a TFL flap is planned, the incision can be adjusted superiorly (cephalad).
+■ If a rectus femoris muscle flap is planned, the incision can be adjusted medially.
+■ If an ALT flap is planned, there are two main approaches to identifying perforators and designing the skin paddle:
+■ Some surgeons define the “A, B, and C” perforators. The perforators are most commonly found approximately 1.5 cm posterior to the line between the
+ASIS and superior lateral patella. The center point of this line should be marked as perforator “B.” Perforators “A” and “C” are 5 cm proximal and
+<<p.3849>> distal to “B.”5
+■ Another approach is to draw a 3-cm-radius circle around the midpoint of the axis line, defining the most common location of skin perforators. A Doppler can be used to confirm and mark the location of these perforators. The skin paddle can be centered over these perforators. Most often the perforators are found in the inferolateral quadrant of the circle (FIG 4).
+FIG 3 • External anatomic landmarks for an ALT flap from the left leg. The hip is on the right side of the photograph and the knee is on the left side.
+■ The initial incision for perforator evaluation is drawn 2 cm anterior/medial to the line between the ASIS and superolateral patella. This is also 4 cm anterior to the expected location of the perforators for an 8- to 9-cm-wide flap. The incision is typically ~15cm in length and centered near the region of the expected perforators (see FIG 3, dotted line). This initial incision is adjusted accordingly if a TFL or rectus femoris flap is planned.
+■ The final skin paddle is designed after the full nature of the defect is known and the planned perforators are identified. Delaying the design of the skin paddle after identification of the selected perforators can optimize flap
+<<p.3850>> perfusion and minimize donor-site morbidity.
+FIG 4 • Perforator location based on center of axis line.
+The red portion of the circle depicts the most likely location of perforators.
+TECHNIQUES
+■ The patient is marked while positioned supine as described earlier. Toes should be in neutral. Internal rotation of the foot can result in inadvertent rotation of the leg, which would affect markings.
+■ The marked incision anterior to the perforators is made and dissection is carried down to the fascia. After dissecting through the superficial fascia, care is taken to identify and preserve any medially directed branches of the lateral femoral cutaneous nerve to decrease the extent of postoperative thigh anesthesia.
+■ In some situations, a suprafascial dissection can be performed with identification of the perforators above the fascia. We prefer including the fascia with the flap for abdominal reconstruction as it provides a robust layer for closure and anchoring of the flap in to the defect.
+■ The muscular fascia is then incised over the rectus femoris muscle. Three
+Allis clamps are placed on the fascia, roughly at the A, B, and C perforators, to gently retract the fascia and visualize the subfascial plane.5
+<<p.3851>>
+■ It is advisable to place a few sutures to hold the skin edge of the flap down to the fascial edge to avoid pulling the subcutaneous tissue and skin off of the fascia inadvertently.
+■ Carry the dissection laterally in the subfascial plane until you encounter the septum between rectus femoris and vastus lateralis. A fat stripe is often visible here, denoting the correct plane of dissection and likely close proximity to the perforators. Proximal perforators are commonly septal perforators and more distal perforators travel intramuscular through the vastus lateralis (TECH FIG 1).
+■ Careful dissection is then performed posterolaterally over the vastus lateralis with preservation of any identified perforators.
+■ After identification of all potential perforators, continue the subfascial dissection behind the perforators as this will make the subsequent posterior flap dissection much easier.
+■ Next, retract the rectus femoris medially and separate the rectus femoris from the vastus lateralis. Care should be taken to dissect anterior to any septal perforators to avoid injury. Muscular branches to the rectus femoris can be divided (TECH FIG 2).
+TECH FIG 1 • Allis clamps applied on fascia at the estimated perforator sites. Subfascial dissection has
+<<p.3852>> been performed over the rectus femoris back toward the vastus lateralis, and an initial perforator (arrow) has been identified.
+TECH FIG 2 • The rectus femoris muscle of this left leg has been retracted superiorly and an additional septocutaneous perforator (arrow) is seen on top of the vastus lateralis.
+■ Deep to the rectus femoris, the descending branch of the LCFA is identified.
+The investing fascial layer can be opened above the pedicle. This is continued proximally to the origin of the pedicle (TECH FIG 3).
+■ The main branch to the rectus femoris is often near the origin and can often be preserved as well.
+■ The main motor nerve to the vastus lateralis runs lateral to the main pedicle and can be dissected free to preserve muscle innervation.
+■ The flap perforators are then selected, and dissection is performed within either the septum or the vastus lateralis, back toward the descending branch of the LCFA. We recommend performing this dissection before clipping other branches of the main pedicle as the perforator course is not always direct to the main pedicle.
+■ Distal perforators of adequate caliber are preferred due to the subsequent increase in functional pedicle length. However, flaps designed around the
+“B” or midthigh perforator will adequately reach the umbilicus in most
+<<p.3853>> patients.
+■ The ALT can be harvested with vastus lateralis muscle if needed. The distal portion of the descending LCFA often runs within the muscle, and one can include the superficial portion of the muscle overlying the pedicle if a chimeric flap is needed.
+TECH FIG 3 • Dissection is performed back to the origin of the descending branch of the lateral femoral circumflex trunk.
+<<p.3854>>
+TECH FIG 4 • The tunnel for the flap should pass below the rectus femoris and sartorius and then through the soft tissue.
+■ The anterior incision is then tailor-tacked closed. A flap template is designed base on the abdominal defect. Positioning of the flap around the perforator is based on the defect and planned location for the tunnel between the thigh and the abdomen.
+■ Flaps up to 9 cm wide and 22 cm long can typically be harvested while still allowing for primary closure of the donor site.
+■ The posterior incision is then made and dissection is performed through the subcutaneous tissue and muscular fascia with care taken to protect the perforators traveling into the flap. Prior dissection of the subfascial plan behind the perforators from the anterior incision allows for rapid flap elevation at this stage.
+<<p.3855>>
+■ With the distal pedicle now divided, the flap is isolated on only the main pedicle and can be evaluated for perfusion.
+■ Transposition of the flap from the thigh to the lower abdomen requires a wide tunnel. The typical tunnel is subrectus femoris, subsartorius, and then subcutaneous into the defect (TECH FIG 4).
+■ The sartorius can also be transected to avoid potential compression in this area.
+■ The flap is transposed through this tunnel once wide enough to easily accommodate the flap. Note that chimeric flaps will require a much wider tunnel to accommodate the additional muscle bulk.
+■ In cases requiring extended reach of the flap, the pedicle of the flap may kink around the vascular branch to the rectus femoris, which can be divided if needed.
+■ The flap is then inset into the defect using ideally a three-layer closure (the superficial fascia, deep dermis, and external skin) in addition to any abdominal fascia inset.
+■ We prefer to use dissolving sutures for the entire inset to avoid the removal of permanent sutures postoperatively.
+■ The donor site is closed in layers over a drain. A compressive dressing is not placed to avoid compression of the pedicle running across the medial upper thigh.
+Resection of Soft Tissue Sarcoma
+■ Resection of a soft tissue sarcoma left the lower abdominal wall soft tissue defect is pictured in TECH FIG 5A. Preoperative markings for a left ALT flap are also shown. The subsequently harvested flap is seen in TECH FIG
+5B with the vascular pedicle and two perforators seen in TECH FIG 5C. The flap is then transposed under rectus femoris and sartorius to the suprapubic defect as seen in TECH FIG 5D with final inset seen in TECH FIG 5E.
+■ A vastus lateralis flap in conjunction with a biologic mesh for reconstruction of a full-thickness lower abdominal wall defect following sarcoma resection is pictured in TECH FIG 6. There is an acquired defect of the lower abdominal wall with resection of all myofascial layers (TECH FIG 6A).
+After using the omentum to cover the bowel (TECH FIG 6B), a piece of acellular dermal matrix was used to close the peritoneum/residual posterior sheath (TECH FIG 6C). A vastus lateralis muscle-only flap was planned from the right thigh (TECH FIG 6D). After harvest of the vastus lateralis
+<<p.3856>> (TECH FIG 6E), it was transposed underneath the rectus femoris, under the sartorius, and then subcutaneously over the inguinal ligament to the lower abdomen (TECH FIG 6F). Inset was performed around the myofascial defect with the muscular fascia next to the acellular dermal matrix (TECH
+FIG 6G). The skin was closed primarily in this case.
+<<p.3857>>
+TECH FIG 5 • This suprapubic soft tissue defect resulted from a sarcoma resection. An ALT flap was harvested for closure. A. Design of the flap axis, expected location of “A, B, and C” perforators, and the defect. B. Harvest of the ALT flap with two perforators.
+C. Vascular pedicle and perforators to the ALT flap. D.
+Transposition of the flap into the defect. E. Final inset of the ALT flap with de-epithelialization of the buried
+<<p.3858>> portion of the flap.
+<<p.3859>>
+<<p.3860>>
+TECH FIG 6 • This 9- × 13-cm full-thickness defect of the abdominal is secondary to sarcoma resection. The defect extended from the pubis (right) to just below the umbilicus (left). A. The defect after a bladder flap was used to cover the pubis. B. The defect with the omentum protecting the bowel. C. A piece of acellular matrix was used to close the peritoneum/transversalis layer of fascia. D. Markings for a right vastus lateralis flap. A vastus lateralis muscle flap was then harvested based on the descending branch of the lateral femoral circumflex system (E) and transposed under the rectus femoris muscle (with the Penrose drain around the muscle (F). G. The muscle was then inset into the abdominal wall defect with the fascial side down against the acellular dermal matrix. The overlying skin was closed primarily over the reconstruction.
+PEARLS AND PITFALLS
+Markings ■ Mark the patient preoperatively.
+■ Toes should be maintained in neutral.
+Positioning ■ Keep toes at neutral for flap harvest (slight internal rotation of the leg).
+■ No bumps under thigh in the OR, as this can distort the soft tissue of the thigh
+Skin ■ For an ALT, cutaneous perforators are most often located 1.5 to 2 cm paddle posterior to the axis line; keep this in mind when defining your skin design paddle. The incision should be adjusted if other flaps are planned.
+Surgical ■ Harvesting flaps from the right thigh is optimal for right-handed efficacy surgeons for dissection of this flap if the defect is midline; otherwise, the leg ipsilateral to the defect should be used if possible to minimize the distance for flap transposition.
+<<p.3861>>
+Perforator ■ More distal perforators should be preserved and more proximal selection perforators can be sacrificed to optimize pedicle length.
+Plan B ■ When using and ALT, expect pedicle variability. Follow the perforators in a systematic fashion.
+■ Vastus lateralis and rectus femoris can be taken for additional bulk and/or muscle coverage.
+■ If no adequate perforators are located, keep in mind that you can always convert to an anteromedial thigh flap (AMT) before committing to your lateral incision. The lateral incision should over the lateral border of the rectus femoris, as most of the AMT perforators are found there.
+Avoid ■ Beware of the descending branch of lateral femoral cutaneous nerve. sensory Preserve as many medial branches as possible to avoid undue deficits numbness in medial thigh.
+Tunnel for ■ The shortest path for a lateral thigh flap to the lower abdomen is transfer to subrectus femoris, subsartorius, and then subcutaneous. the lower abdomen
+POSTOPERATIVE CARE
+■ Drain management: Hematomas and seromas can place undue pressure on the flap and pedicle, therefore compromising flow. Pay careful attention to drain output, and any hematomas should be drained operatively.
+■ Flap monitoring: Nursing staff should monitor the flap overnight, with checks for capillary refill, color, and warmth every 2 to 4 hours. A Doppler stitch can be used if needed. Evidence of congestion or ischemia should be noted immediately. Sometimes, release of sutures can help if undue tension is the source of the problem. Concerns for vascular compromise should prompt operative exploration to evaluate kinking or pressure on the pedicle
+■ Review the pathology results to confirm margins are negative from the original resection for all oncologic procedures.
+COMPLICATIONS
+■ Flap loss: Complete flap loss is due to compromise of the vascular pedicle.
+Ideally, this would be discovered soon postoperatively with subsequent operative salvage. However, in the case of irreversible flap loss, the tissue
+<<p.3862>> should be removed and other reconstructive options should be explored.
+■ Wounds: Recipient site wounds are relatively common and most often can be managed nonoperatively. This would include debridement as needed, local wound care, and close monitoring. The surgeon should avoid the urge to debride aggressively or perform additional procedures as most often, these wounds will heal secondarily.
+■ Infection: Most infections can be managed with antibiotics. Interventional drain placement is helpful for formed abscesses seen on imaging.
+■ Hematoma: Hematomas are possible at both the donor and recipient site. Drain output and physical exam are key. Hematomas should be drained surgically.
+■ Seroma: Late seromas can develop at the donor site. Most can be managed with drains and compression.

@@ -1,0 +1,78 @@
+1 2 0 
+ Michigan Manual of Plastic Surgery
+ e. Major neurovascular structures are generally preserved for low-grade 
+lesions, but are sacrificed and reconstructed as needed for high-grade 
+tumors.
+ f. There is no survival benefit of amputation compared to limb-sparing procedure.
+2. Radiation therapy is not indicated for small (<5 cm) low-grade tumors due 
+to excellent prognosis with WLE alone. It can be used as primary therapy for 
+patients who cannot tolerate or refuse surgery and is also useful as combina-
+tion therapy for sarcomas up to 10 cm.
+3. Chemotherapy is of undetermined benefit in soft tissue sarcoma.
+B. Retroperitoneal and intra-abdominal sarcomas have a uniformly poor progno-
+sis. Excision with tumor-free margins is curative, but difficult to achieve. Radiation 
+is rarely used because surrounding organs cannot tolerate therapeutic doses.
+PEARLS
+ 1. SCC commonly affects the lower lip and upper eyelid; BCC characteristically affects 
+the upper lip and lower eyelid.
+ 2. Spitz nevus: Looks like melanoma (even under a microscope) but does not metastasize; 
+if it spreads, then it is not a Spitz nevus after all!
+ 3. Perform full-thickness biopsies of pigmented lesions (i.e., punch or excisional) rather 
+than shave biopsy or curettage so that the depth of the lesion can be determined 
+whether it is a melanoma.
+ 4. Merkel cell carcinoma has increasing incidence and behaves much like an aggressive 
+melanoma; unlike melanoma, Merkel cell tumors respond to radiotherapy.
+ 5. Fibrosarcoma is generally not sensitive to chemotherapy or radiation therapy.
+TABLE 13-7 
+AJCC “GTNM” Classification and Stage Groupings of  
+Soft Tissue Sarcomas
+Stage
+Description
+Histologic grade
+G1
+G2
+G3
+G4
+Well-differentiated
+Moderately well-differentiated
+Poorly differentiated
+Undifferentiated
+Primary tumor size
+T1
+T2
+Tumor ≤5 cm in greatest diameter
+Tumor >5 cm in greatest diameter
+Regional lymphatic involvement
+N0
+N1
+No known metastases to lymph nodes
+Verified metastases to lymph nodes
+Distant metastasis
+M0
+M1
+No known distant metastases
+Known distant metastases
+Stage
+Groupings
+5-y survival (%)
+IA
+IB
+G1, T1, N0, M0
+G1, T2, N0, M0
+80
+IIA
+IIB
+G2, T1, N0, M0
+G2, T2, N0, M0
+60
+IIIA
+IIIB
+G3-4, T1, N0, M0
+G3-4, T2, N0, M0
+35
+IVA
+IVB
+Any G, any T, N1, M0
+Any G, any T, N1, M1
+<10
+(c) 2015 Wolters Kluwer. All Rights Reserved.

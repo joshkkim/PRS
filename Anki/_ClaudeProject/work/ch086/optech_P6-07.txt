@@ -1,0 +1,208 @@
+### Op Tech ch. P6-07: Metacarpal Shaft Fractures (PDF pp.4317-4336, optech3)
+<<p.4317>>
+7
+CHAPTER
+Metacarpal Shaft Fractures
+John R. Fowler and Thomas B. Hughes
+DEFINITION
+■ A metacarpal head fracture is an intra-articular fracture of the metacarpal that is distal to the metacarpal neck.
+■ A boxer’s fracture is a small finger metacarpal neck fracture.
+■ Metacarpal fractures constitute 30% of all fractures treated in the emergency department.
+■ Eighty-five percent of these fractures occur in males1
+ANATOMY
+■ The metacarpals are concave volarly and articulate distally with the base of the proximal phalanx.
+■ The metacarpal base articulates with the distal carpal row.
+■ The index and middle metacarpal bases articulate with the trapezoid and capitate. There is minimal motion at this articulation.2
+■ The small and ring finger metacarpal bases articulate with the hamate. This articulation provides significant flexion and some rotation.2
+■ The deep intermetacarpal ligament connects the volar plates of each metacarpal, preventing significant shortening in the setting of fracture.3
+■ Tendon insertions and/or origins may contribute to fracture displacement.
+■ FCR inserts on the volar base of the index metacarpal.
+■ ECRL inserts on the dorsal base of the index metacarpal.
+■ ECRB inserts on the dorsal base of the middle metacarpal.
+■ ECU inserts on the dorsal base of the small metacarpal.
+■ Interossei arise from the metacarpal shafts.
+<<p.4318>>
+PATHOGENESIS
+■ Metacarpal neck fractures are the result of an axial load applied to a flexed
+MCP joint.
+■ The most common mechanism of injury is punching a hard object.1
+■ Metacarpal shaft fractures can result from axial load, torsion, and/or a direct blow.3
+■ The ring finger metacarpal has the narrowest shaft and therefore has a higher incidence of shaft fracture from a punching mechanism than do the other metacarpals.1
+■ Metacarpal base/CMC fracture dislocations are almost always the result of axial loading.
+NATURAL HISTORY
+■ Pace et al.4 compared 23 patients who underwent a closed reduction and casting for an isolated small finger metacarpal neck fracture with 43 patients who did not have a closed reduction.
+■ Despite improved angulation after reduction, at final follow-up, there was no difference in volar angulation between the two groups.
+■ Sletten and colleagues5 randomized 85 patients with small finger metacarpal neck fractures that had more than 30 degrees of volar angulation to either nonoperative treatment or antegrade bouquet pinning. The authors found no difference in quickDASH, pain, satisfaction, range of motion, grip strength, or quality of life between the two groups. However, the operative group had a higher rate of complications and longer sick leave.
+■ Every 2 mm of metacarpal shortening results in 7 degrees of extensor lag.6
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ The history often includes an axial load to the hand, usually with the fingers flexed.
+■ The history should include any history of open wounds or punching the mouth of another person to rule out “fight bite.”
+■ “Fight bite” injuries require operative treatment to prevent deep infection.
+■ Special attention should be paid to the rotational alignment of the fingers with flexion.
+■ All fingers should roughly point to the distal pole of the scaphoid.
+■ Ensure that there is no scissoring.
+<<p.4319>>
+■ Compare to the contralateral hand.
+■ The flexor tendons and collateral ligaments at each joint should be evaluated to ensure the absence of associated soft tissue injury.
+IMAGING
+■ AP, oblique, and lateral radiographs of the hand should be obtained.
+■ Volar angulation should be measured on the true lateral view as the oblique view can overestimate true angulation.
+■ Consideration to CT scan can be given in cases of metacarpal base fractures to more accurately determine subluxation and for intra-articular metacarpal head fractures to more accurately determine the amount of articular step-off and displacement.
+NONOPERATIVE MANAGEMENT
+■ Nonoperative treatment is appropriate for the vast majority of metacarpal neck and shaft fractures.
+■ Patients without rotational deformity and/or scissoring and without pseudoclawing are placed into a hand-based (neck fractures) or forearm-based (shaft fractures) ulnar gutter splint with the PIP joints left free for early motion
+■ The splint is worn full-time for 4 weeks and then discontinued if the fracture site is no longer tender.
+■ Patients who are likely to be noncompliant with splint treatment are placed in short-arm ulnar gutter casts with the PIP joints left free.
+SURGICAL MANAGEMENT
+■ Indications3,7
+■ Metacarpal neck fractures with more than 10 to 15 degrees of volar angulation for the index and middle fingers and more than 40 degrees of volar angulation for the ring and small fingers
+■ Metacarpal shaft fractures with more than 10 degrees of volar angulation for the index and middle fingers and more than 20 degrees of volar angulation for the ring and small fingers
+■ Any rotational deformity or scissoring of the finger with flexion
+■ Pseudoclawing
+■ Multiple metacarpal fractures
+■ Segmental bone loss
+■ Open fractures
+<<p.4320>>
+Preoperative Planning
+■ The surgeon should be prepared to perform multiple techniques depending on specific intraoperative findings.
+■ Fractures that may seem treatable with percutaneous pinning are often deemed to require open reduction internal fixation if an acceptable closed reduction cannot be obtained or if intraoperative findings are more severe than previously thought.
+■ Consideration should be given to utilization of the technique that results in the least soft tissue disruption while still restoring alignment and stability.
+Positioning
+■ The hand is placed on a radiolucent table
+■ A forearm tourniquet is used for local-sedation cases and upper arm tourniquet used for regional block/general cases
+Approach
+■ Open approaches to the metacarpal are almost always dorsally based.
+■ Adjacent metacarpal fractures can be exposed through a single incision equidistant between the two bones.
+■ The periosteum is incised and can sometimes be closed over the fracture if lag screws or K-wires are used. This is not usually possible if mini-fragment plates are used.
+■ For intra-articular metacarpal fractures, the extensor mechanism is split longitudinally to access the articular surface and then closed after fixation is completed.
+TECHNIQUES
+■ Closed Reduction and Pinning of Metacarpal Neck
+Fractures
+■ The Jahss technique (TECH FIG 1A) is used to perform a closed reduction of the metacarpal neck.
+■ The reduction is confirmed on the lateral radiograph.
+<<p.4321>>
+■ While the reduction is held by the assistant, a 0.045-in. K-wire is placed into the metacarpal head, just ulnar to the extensor mechanism.
+■ The K-wire is then advanced across the fracture site and down the metacarpal shaft.
+<<p.4322>>
+TECH FIG 1 • A. The Jahss technique. The metacarpophalangeal and proximal interphalangeal joints are flexed to 90 degrees and volar to dorsal force is placed on the proximal phalanx head. This reduces the volar angulation of the metacarpal neck fracture.
+B,C. AP and lateral depictions showing two K-wires placed longitudinally from the metacarpal head into the metacarpal shaft on either side of the extensor mechanism. D. Transverse pinning of a small finger metacarpal neck fracture to the ring finger metacarpal.
+■ A second 0.0450-in. K-wire is then placed into the metacarpal head, just radial to the extensor mechanism and advanced across the fracture site, into the
+<<p.4323>> metacarpal shaft (TECH FIG 1B,C).
+■ The reduction and intramedullary location of the K-wires are confirmed using orthogonal fluoroscopic views.
+■ Alternatively, for border digits, K-wires can be placed perpendicular to the metacarpal shaft and the fracture can be stabilized to the adjacent metacarpal (TECH FIG 1D).
+■ Open Reduction and Internal Fixation of
+Metacarpal Neck or Shaft Fractures with Headless
+Compression Screws
+■ A 1-cm incision is made dorsally over the metacarpal head (TECH FIG 2A).
+■ The extensor tendon is split and dorsal arthrotomy performed (TECH FIG
+2B).
+■ A 1.1-mm K-wire is placed into the metacarpal head and drilled retrograde to the level of the fracture (TECH FIG 2C).
+■ The K-wire should be in the dorsal third of the metacarpal head on the lateral and not through the articular portion of the cartilage.
+■ Consider using a longer K-wire so that you are able to pass the screw and not lose the K-wire into the metacarpal shaft.
+■ The fracture is then reduced and K-wire driven across the fracture site.
+Intramedullary location of the K-wire and adequate reduction is confirmed on orthogonal fluoroscopic views.
+■ A cannulated headless compression screw is then placed over the K-wire (TECH FIG 2D,E).
+■ We recommend a 3.0- to 3.5-mm screw with the exception of the ring finger because of the narrow diameter of its shaft. For the ring finger, we use a 2.0- or 2.5-mm screw.
+• Measure the width of the intramedullary canal as its isthmus prior to surgery to confirm that it is wide enough (at least 2 mm) to accept an implant.
+■ The screw is inserted beneath the articular surface.
+■ Attempt to center the screw on the fracture site to maximize compression, although this is difficult for metacarpal neck fractures given their proximity to the joint.
+■ The extensor split is closed with buried 4-0 Vicryl followed by 4-0 nylon for
+<<p.4324>> the skin.
+<<p.4325>>
+TECH FIG 2 • A. Dorsal skin incision and exposure of
+<<p.4326>> extensor mechanism. B. The extensor mechanism is splint and the metacarpal head exposed. C. A K-wire is placed in the dorsal third of the metacarpal head and driven retrograde across the fracture site after reduction has been performed. D,E. AP and lateral radiographs demonstrating a headless compression screw placed across the fracture site and within the metacarpal shaft.
+■ Closed Reduction and Pinning of Metacarpal Shaft
+Fractures (Bouquet Technique)8
+■ A closed reduction is performed and confirmed on orthogonal radiographs. If an adequate closed reduction cannot be obtained, this technique is abandoned.
+■ A 2-cm longitudinal incision is made centered on the base of the metacarpal.
+■ Dissection is carried out down to bone, taking care to protect the extensor tendons.
+■ A small hole is made on the ulnar aspect of the metacarpal base (TECH FIG
+3A,B), extra-articularly, taking care to not penetrate the radial cortex. This can be done using an awl or a small drill bit.
+■ Three round-tip 0.035-in. K-wires are gently bent (TECH FIG 3C).
+■ The fracture is reduced, and each K-wire is placed into the intramedullary canal and drilled across the fracture site and into the metacarpal head.
+■ The K-wires are placed in divergent directions to form a “bouquet” in the metacarpal head. It is often necessary to get the K-wires in the canal and across the fracture site, then use a needle driver to rotate the pins into divergent directions (TECH FIG 3D,E)
+■ Reduction is confirmed on fluoroscopy.
+■ The pins are cut outside the metacarpal base, taking care to leave enough K- wire protruding for easy removal.
+■ The skin is closed with nylon suture.
+<<p.4327>>
+TECH FIG 3 • A. A radiolucent tool is used to locate the entry site for the pins, and the skin is marked with a marking pen. B. A 1- to 2-cm incision is made and dissection carried out down to bone. A 2.0-mm drill bit
+<<p.4328>> or curette is used to make a hole in the base of the metacarpal taking care to remain well extra-articular. C.
+The pins are bent with a gentle curve at the tip. D,E.
+Three pins are then placed into the intramedullary canal, and a needle driver is used to rotate them into divergent directions after being placed across the fracture site.
+■ Open Reduction and Internal Fixation of
+Metacarpal Shaft Fractures With Lag Screws
+■ Open reduction and internal fixation with lag screws requires an oblique fracture line that is at least twice the width of the metacarpal shaft.
+■ For a single metacarpal fracture, the incision is placed directly over the metacarpal. For multiple adjacent fractures, the incision is placed midway between the metacarpals to allow access to both (TECH FIG 4A).
+■ Dissection is carried out bluntly down to the level of the extensor tendons (TECH FIG 4B).
+■ The tendon is retracted and periosteum incised over the metacarpal.
+■ The fracture is exposed and debrided (TECH FIG 4C).
+■ The fracture is provisionally reduced. For oblique fractures this can often be accomplished with the use of a point-to-point tenaculum clamp or towel clamp (TECH FIG 4D).
+■ Care must be taken not to overcompress with the clamp, as this can cause iatrogenic fracture of the metacarpal.
+■ Rotational alignment is checked (TECH FIG 4E).
+■ A lag screw is then placed perpendicular to the fracture site. The pilot hole is drilled first, followed by the gliding hole. The countersink is then used as well.
+■ An additional lag screw is placed perpendicular to the fracture site as well.
+■ Finally, a third screw is placed perpendicular to the other two screw. (TECH
+FIG 4F).
+■ Close periosteum over the fracture site if possible.
+■ Close skin with nylon sutures.
+■ Place the patient in splint with MCP flexed to 60 to 70 degrees, PIP and DIP fully extended.
+<<p.4329>>
+TECH FIG 4 • A. A longitudinal incision is made over the affected metacarpal shaft. B. Blunt dissection is carried out down to the extensor mechanism. C. The extensor mechanism is retracted and fracture site exposed. D. The fracture site is debrided of soft tissue and callus and provisionally reduced. E. Rotational alignment is confirmed prior to placing screws. F. Lag screws are placed and orthogonal radiographs obtained to confirm anatomic reduction.
+<<p.4330>>
+■ Open Reduction and Internal Fixation of
+Metacarpal Shaft Fractures With Mini-Fragment
+Plates
+■ Open reduction internal fixation with mini-fragment plates and screws may be indicated for transverse fractures or fractures that cannot be adequately reduced and stabilized using percutaneous techniques (TECH FIG 5A,B)
+■ For a single metacarpal fracture, the incision is placed directly over the metacarpal (TECH FIG 5C). For multiple adjacent fractures, the incision is placed midway between the metacarpals to allow access to both.
+■ Dissection is carried out bluntly down to the level of the extensor tendons (TECH FIG 5D).
+■ The tendon is retracted and periosteum incised over the metacarpal.
+■ The fracture is exposed and debrided (TECH FIG 5E).
+■ The fracture is provisionally reduced (TECH FIG 5F).
+■ Sometimes it is easier to fix the plate to one side of the fracture and then reduce the fracture to the plate. This is especially true of transverse fracture that are difficult to hold reduced using fracture clamps.
+■ Place one screw proximally and distally (TECH FIG 5G).
+■ Check rotation of the finger (TECH FIG 5H) and radiographs.
+■ If satisfied with alignment and rotation, fill remaining screw holes (TECH
+FIG 5I–K).
+■ Close periosteum over plate if possible.
+■ Close skin with nylon sutures.
+■ Place the patient in splint with MCP flexed to 60 to 70 degrees, PIP and DIP fully extended.
+<<p.4331>>
+<<p.4332>>
+<<p.4333>>
+TECH FIG 5 • A,B. AP and lateral radiographs demonstrating displaced metacarpal shaft fractures of the small and ring fingers. C. A longitudinal incision is placed over the metacarpal shaft of the affected metacarpal. D. Blunt dissection is carried out down to the extensor tendon. E. The tendon is retracted and periosteum incised. The fracture is exposed and debrided. F. The fracture is preliminarily reduced. G.
+The mini-fragment plate is affixed to the bone proximally and distally with one screw each. H.
+Rotational alignment is evaluated prior to placing the remaining screws. I. The remaining screws are placed and orthogonal radiographs scrutinized. J,K.
+Postoperative AP and lateral radiographs after plate fixation.
+PEARLS AND PITFALLS
+Indications ■ Surgical treatment of metacarpal shaft fractures is indicated for rotational malalignment and/or volar flexion of more than
+10 degrees for the index and middle fingers and more than 20 degrees for the ring and small fingers.
+Rotation ■ Once K-wires or screws have been placed, be sure to check rotation by flexing the fingers prior to definitive fixation and/or closure.
+Open reduction ■ Do not waste time trying to achieve a perfect reduction before and internal plate placement; sometimes it is easier to affix the plate to one fixation with side of the fracture and reduce the other side to the plate. Try mini-fragment to minimize soft tissue stripping. plates
+Therapy ■ If stable fixation, early ROM can be initiated at 10–14 d.
+<<p.4334>>
+POSTOPERATIVE CARE
+■ Patients are immobilized in a nonremovable postoperative splint for the first
+10 to 14 days. This splint flexes the MCP to 60 to 70 degrees and ideally leaves the PIP and DIP free for early motion.
+■ Sutures are removed at 10 to 14 days, and a forearm-based orthoplast splint is fabricated with the MCP joint in 60 to 70 degrees of flexion and PIP and DIP free for early motion.
+■ At 6 weeks, the splint is discontinued and therapy continued to regain full
+ROM.
+OUTCOMES
+■ Ruchelsman et al.7 reported on 20 patients at minimum 3-month follow-up who underwent limited-open retrograde headless screw fixation of metacarpal neck and shaft fractures. The union rate at 6 weeks was 100%, and all patients regained full composite fist by 3 months and extensor lag resolved by 3 weeks.
+Mean grip strength improved to 105% of the contralateral side.
+■ Doarn and colleagues9 reviewed nine patients with nine metacarpal fractures treated with retrograde headless screw fixation at mean follow-up of 36 weeks.
+The union rate was 100% at a mean of 49 days, and mean return to work was 6 weeks. Mean grip strength returned to 95% of the uninjured hand.
+■ Kim and Kim10 randomized 46 patients with metacarpal neck fractures to antegrade or retrograde intramedullary pinning. The authors found similar final radiographic alignment, but improved range of motion and DASH at 3 months in the antegrade pinning group.
+COMPLICATIONS
+■ The complication rate depends greatly on the mechanism of injury and the amount of contamination in open injuries.
+■ Infection
+■ The deep infection rate for closed metacarpal fractures treated operatively is
+0.5% compared to 2% to 11% for operative treatment of open fractures.11
+■ Malrotation
+■ Rotational deformity can significantly affect hand function.
+■ Malrotation of 5 degrees results in up to 1.5 cm of finger overlap with flexion.11
+■ Malunion
+<<p.4335>>
+■ Volar angulation of the fracture or shortening can result in an extensor lag at the MCP joint.
+• For every 2 mm of shortening, there is 7 degrees of extensor lag.6
+• Due to natural hyperextension at the MCP joint, up to 6 mm of shortening may be acceptable in most patients.11
+■ The rate of nonunion approaches 6% in some series after ORIF.12

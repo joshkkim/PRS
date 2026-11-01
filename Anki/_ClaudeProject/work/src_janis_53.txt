@@ -1,0 +1,179 @@
+### Janis ch. 53: Augmentation-Mastopexy (PDF pp.760-766, janis3)
+<<p.760>>
+53. Augmentation-Mastopexy
+Purushottam A. Nagarkar
+GENERAL PRINCIPLES
+■ Augmentation-mastopexy is a technique used to simultaneously augment breast volume, reduce skin excess, and reposition the nipple-areola complex (NAC)
+■ Augmentation alone corrects relative deﬁciency of volume
+■ Mastopexy alone corrects breast ptosis or relative excess of skin
+■ A combined procedure is generally indicated when patients with signiﬁcant ptosis desire volume augmentation
+• In these patients, augmentation alone will not have an aesthetic result
+■ The revision rate of a single-stage combined procedure is high (8–20%)1–3
+• However, reoperation rate of a two-stage procedure is at least 100%, since a second surgery is always required
+■ Gonzalez-Ulloa4 described the technique in 1960, followed by Regnault5 in 1966
+■ Surgical planning depends on relative locations of nipple and inframammary fold (IMF) (i.e., ptosis). Regnault described three categories6,7 (Fig. 53.1):
+• Grade I: Nipple at IMF
+• Grade II: Nipple below IMF
+• Grade III: Nipple at the lowest point on breast
+A B C
+Nipple Nipple
+Inframammary
+Inframammary fold fold
+Fig. 53.1 Regnault classiﬁcation of breast ptosis. A, Grade I. B, Grade II. C, Grade III. (Adapted from Kirwan L. Augmentation of the ptotic breast: simultaneous periareolar mastopexy/breast augmentation. Aesthet Surg J 1999; 19:34–39.)
+■ Pseudoptosis: Nipple at or above IMF but breast parenchyma below IMF8 (Fig. 53.2)
+728
+<<p.761>>
+A B
+Fig. 53.2 Pseudoptosis. (From Hall-Findlay EJ.
+Aesthetic Breast Surgery:
+Concepts & Techniques.
+St Louis: Quality Medical
+Publishing, 2011.)
+Pseudoptosis Glandular ptosis
+ALTERNATIVES
+AUGMENTATION ALONE
+■ Use augmentation alone if skin excess is minimal, that is, minimal gland below
+IMF and minimal ptosis
+■ Augmentation alone can provide appropriate projection and adequately correct ptosis by decreasing relative skin excess
+MASTOPEXY ALONE
+■ Use mastopexy alone if volume deﬁciency is minimal
+■ Skin resection alone will appropriately raise the nipple position and adequately correct projection by decreasing relative volume deﬁciency
+INDICATIONS
+■ Ptosis (skin excess) combined with signiﬁcant volume deﬁciency
+■ Periareolar mastopexy with augmentation requires9:
+• Nipple no more than 2 cm below the fold
+• NAC at or above breast border, not pointing inferiorly
+• No more than 3–4 cm of associated breast ptosis
+■ More signiﬁcant ptosis will require a vertical or Wise-pattern mastopexy
+SINGLE-STAGE VERSUS TWO-STAGE PROCEDURE10
+SINGLE-STAGE PROCEDURE
+■ Initially thought to be unpredictable, with high revision rate11 and high rate of malpractice claims12
+■ Now generally accepted as safe and reliable in appropriately selected patients13
+■ Contraindications14,15:
+• Constricted breast or skin deﬁciency
+• Unclear whether both procedures will be necessary
+▶ For example, no mastopexy required if patient has14:
+♦ No ptosis and no pseudoptosis (<2 cm of breast parenchyma below the IMF)
+♦ Alternatively, as per Lee et al,16 skin stretch <4 cm and nipple-to-IMF (N-IMF) distance <10 cm
+<<p.762>>
+• Signiﬁcant asymmetry that is going to require an asymmetrical mastopexy for correction
+• Signiﬁcant vertical skin excess that will require a large skin resection
+TWO -STAGE PROCEDURE
+■ As per Lee et al,16 >6 cm vertical excess is indication for staging procedure
+• If primary goal is ptosis correction, perform mastopexy ﬁrst, and stage augmentation
+• If primary goal is improved projection or upper pole fullness, place implant
+ﬁrst, and stage the mastopexy
+TIP: In a two-stage procedure, performing the mastopexy ﬁrst will generally have a good aesthetic result while the patient waits for the second-stage augmentation procedure.
+OUTCOMES (See Tables 53.1 and 53.2)
+■ Multiple large series have shown approximately 8–20% reoperation rates for one- stage procedures1–3
+Table 53.1 Complication Rates for One-Stage Augmentation-Mastopexy
+Rate for Calobrace et al3
+Rate for Stevens et al1 (235 primary augmentation-
+Complication (321 patients) (%) mastopexy patients) (%)
+Reoperation 14.6 20
+Tissue related 3.7 11.5
+Implant related 10.9 8.5
+Implant rupture 3.7 0.4
+Unattractive scarring 2.5 2.1
+Recurrent ptosis or bottoming out 2.2 3.0
+Nipple malposition or asymmetry 2.2 3.0
+Capsular contracture 1.9 3.8
+Breast asymmetry 1.6 2.1
+Infection 1.3 0.4
+Loss of nipple sensation 1.2 NA
+Nipple loss or depigmentation 0.6 2.6
+Implant malposition 0.3 0.4
+Hematoma 0.6 1.3
+Seroma NA 0.4 (Adapted from Stevens WG, Freeman ME, Stoker DA, et al. One-stage mastopexy with breast augmentation: a review of 321 patients. Plast Reconstr Surg 2007; 120:1674–1679; and Calobrace MB,
+Herdt DR, Cothron KJ. Simultaneous augmentation/mastopexy: a retrospective 5-year review of 332 consecutive cases. Plast Reconstr Surg 2013; 131:145–156.)
+■ Using his algorithm to select patients for two-stage procedures, Adams achieved:
+• 6.5% reoperation rate for one-stage procedures
+• 7% reoperation rate for two-stage procedures
+<<p.763>>
+Table 53.2 Comparison of Complication Rates in the Series from Adams
+Procedure Number Complication Rate (%) Reoperation Rate (%)
+One-stage augmentation-mastopexy 91 10 6.5
+Two-stage augmentation-mastopexy 14 7 7
+Mastopexy alone 71 14 1.4 (Adapted from Lee MR, Unger JG, Adams WP. The tissue triad: a process approach to augmentation mastopexy. Plast Reconstr Surg 2014; 134(2):215–225.)
+PREOPERATIVE EVALUATION
+■ Mammogram within the last year for selected patients: American Medical
+Association and American College of Obstetricians and Gynecologists (ACOG)17 guidelines
+• Age over 40 years, or
+• Age over 35 years with high risk for breast cancer, or
+• Personal history of breast cancer
+■ Detailed breast history, including previous breast surgery
+■ Understand goals. Does the patient want
+• Greater volume?
+• Greater projection?
+• A “lift” (i.e., nipple and glandular elevation)?
+■ Set expectation that asymmetry is common at baseline; therefore, it is common at end point as well
+■ Set expectation of reoperation rate of up to 20%
+SURGICAL PLANNING AND TREATMENT
+■ Measurements (tissue-based planning)16,18
+• Pinch thickness in the superior pole of the breast: Results useful for choosing implant
+• Skin stretch (SS): Nipple excursion on light traction; provides information on laxity in the anteroposterior dimension16 (Fig. 53.3, A and B)
+A B C
+Nipple
+New nipple position
+Desired
+NIMF length
+Vertical
+Inframammary excess fold
+Fig. 53.3 A, Skin stretch. B, Nipple-to-inframammary fold (IMF) stretch. C, Vertical excess measurement. (Adapted from Lee MR, Unger JG, Adams WP. The tissue triad: a process approach to augmentation mastopexy. Plast Reconstr Surg 2014; 134(2):215–225.)
+<<p.764>>
+• Nipple-to-IMF (N-IMF) distance on maximal stretch: Laxity in vertical dimension16 (Fig. 53.3, C)
+• Vertical excess (VE): Anticipated excess skin/parenchyma to be resected
+• Base diameter (BD): Used to choose implant and deﬁne ideal N-IMF
+■ Determine whether the procedure needs to be staged16 (Fig. 53.4)
+Hypomastia/Ptosis
+SS > 4 cm SS < 4 cm or N-IMF > 10 cm or N-IMF < 10 cm
+VE > 6 cm VE < 6 cm Breast augmentation
+Two-stage One-stage augmentation- augmentation- mastopexy mastopexy
+Fig. 53.4 Algorithm for selecting mastopexy, one-stage augmentation-mastopexy, or two-stage mastopexy. (N-IMF, Nipple-to-IMF distance; SS, skin stretch; VE, vertical excess.) (Adapted from Lee MR, Unger JG, Adams WP. The tissue triad: a process approach to augmentation mastopexy. Plast Reconstr Surg 2014; 134(2):215–225.)
+TIP: When the vertical excess is >6 cm, perform the augmentation-mastopexy as a two-stage procedure.
+■ Choose appropriate implant material, shape, volume, location, and approach
+• Material: Silicone versus saline; usually based on preference of patient and surgeon
+• Tissue-based planning to guide choice of implant volume and tissue plane
+▶ In general, higher risk of complications with subglandular implants
+▶ Risk increased when combined with mastopexy because of increased dissection and soft tissue disruption
+• Incision: Depends on choice of mastopexy incision
+▶ Inferior periareolar incision
+▶ IMF incision for vertical or Wise-pattern mastopexy
+■ Choose mastopexy incision9,19
+• Periareolar for patients with:
+▶ Minimal ptosis: Nipple <2 cm below IMF
+▶ NAC at or above breast border, not pointing inferiorly
+▶ No more than 3–4 cm of associated breast ptosis
+<<p.765>>
+• Vertical for patients with:
+Nipple >2 cm below IMF
+▶
+Horizontal skin excess
+▶
+Minimal vertical skin excess
+▶
+• Wise pattern for patients with:
+▶ Nipple >2 cm below IMF
+▶ Both vertical and horizontal skin excess
+■ Intraoperative details
+• Markings
+▶ Details vary based on choice of mastopexy incision (see Chapter 46)
+▶ Midline, IMF, breast meridian
+• Place implant ﬁrst, then perform mastopexy
+▶ Determine whether augmentation provides adequate ptosis correction
+▶ Tailor-tacking helps to determine ﬁnal skin excision and prevents over- resection of skin20
+TIP: Always place the implant ﬁrst before committing to the skin resection incisions. Performing these steps in reverse order can greatly increase the risk of ﬁnding yourself skin-short or having to place a smaller implant than planned.
+POSTOPERATIVE CARE
+■ Consider covering incisions with semipermeable dressing (e.g., Tegaderm) or skin adhesive (e.g., Dermabond)
+■ Surgical brassiere is worn while upright to provide support and oﬀ-load incisions
+■ No stress should be placed on internal and external incisions for 6 weeks to allow healing
+OUTCOMES AND COMPLICATIONS14,16 (Tables 53.1 and 53.2)
+■ Generally, complication rates are comparable with mastopexy alone
+■ Single-stage and two-stage operations have comparable outcomes, and complication proﬁles with appropriate patient selection and meticulous technique
+■ Single-stage operations have the intrinsic beneﬁt of avoiding the “complication” of the second surgery in a two-stage approach
+KEY POINTS
+☑ The goal of augmentation-mastopexy is to correct ptosis while increasing volume.
+☑ This can be a diﬃcult and unpredictable technique because two opposing breast characteristics and forces are treated simultaneously.
+☑ Augmentation-mastopexy requires excellent patient selection and meticulous technique.
+☑ Generally, if performing a single-stage procedure, place the implant ﬁrst and then reassess to prevent being skin-short.
+<<p.766>>

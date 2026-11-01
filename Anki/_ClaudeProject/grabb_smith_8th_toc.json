@@ -1,0 +1,702 @@
+{
+ "1": {
+  "part": "I",
+  "title": "Fundamental Principles of Plastic Surgery",
+  "start": 21,
+  "book": "grabb8",
+  "end": 37
+ },
+ "2": {
+  "part": "I",
+  "title": "Basic Science of Wound Healing and Management of Chronic Wounds",
+  "start": 38,
+  "book": "grabb8",
+  "end": 75
+ },
+ "3": {
+  "part": "I",
+  "title": "Management of Scars",
+  "start": 76,
+  "book": "grabb8",
+  "end": 106
+ },
+ "4": {
+  "part": "I",
+  "title": "Principles of Flap Design and Application",
+  "start": 107,
+  "book": "grabb8",
+  "end": 140
+ },
+ "5": {
+  "part": "I",
+  "title": "Principles of Microsurgery",
+  "start": 141,
+  "book": "grabb8",
+  "end": 180
+ },
+ "6": {
+  "part": "I",
+  "title": "Concepts of Skin Grafts and Skin Substitutes",
+  "start": 181,
+  "book": "grabb8",
+  "end": 205
+ },
+ "7": {
+  "part": "I",
+  "title": "Principles of Flap Reconstruction: Muscle Flaps, Myocutaneous Flaps, and Fasciocutaneous Flaps",
+  "start": 206,
+  "book": "grabb8",
+  "end": 238
+ },
+ "8": {
+  "part": "I",
+  "title": "Transplantation Biology and Applications to Plastic Surgery",
+  "start": 239,
+  "book": "grabb8",
+  "end": 283
+ },
+ "9": {
+  "part": "I",
+  "title": "Principles of Prosthetics in Plastic Surgery",
+  "start": 284,
+  "book": "grabb8",
+  "end": 333
+ },
+ "10": {
+  "part": "I",
+  "title": "Principles of Nerve Repair and Reconstruction and Neuroma Management",
+  "start": 334,
+  "book": "grabb8",
+  "end": 361
+ },
+ "11": {
+  "part": "I",
+  "title": "Principles of Tissue Expansion",
+  "start": 362,
+  "book": "grabb8",
+  "end": 382
+ },
+ "12": {
+  "part": "I",
+  "title": "Principles of Procedural Sedation and Local and Regional Anesthesia",
+  "start": 383,
+  "book": "grabb8",
+  "end": 413
+ },
+ "13": {
+  "part": "I",
+  "title": "Concepts of Tissue Engineering",
+  "start": 414,
+  "book": "grabb8",
+  "end": 440
+ },
+ "14": {
+  "part": "I",
+  "title": "Standardization of Photography and Videography in Plastic Surgery",
+  "start": 441,
+  "book": "grabb8",
+  "end": 465
+ },
+ "15": {
+  "part": "I",
+  "title": "Principles of Psychology for Aesthetic and Reconstructive Surgery",
+  "start": 466,
+  "book": "grabb8",
+  "end": 495
+ },
+ "16": {
+  "part": "I",
+  "title": "Patient Safety in Plastic Surgery",
+  "start": 496,
+  "book": "grabb8",
+  "end": 526
+ },
+ "17": {
+  "part": "I",
+  "title": "Ethics in Plastic Surgery",
+  "start": 527,
+  "book": "grabb8",
+  "end": 541
+ },
+ "18": {
+  "part": "I",
+  "title": "Principles of Research Designs and Outcomes Research",
+  "start": 542,
+  "book": "grabb8",
+  "end": 583
+ },
+ "19": {
+  "part": "I",
+  "title": "Basic Statistics for the Practicing Physician",
+  "start": 584,
+  "book": "grabb8",
+  "end": 636
+ },
+ "20": {
+  "part": "II",
+  "title": "Skin Care and Benign and Malignant Dermatologic Conditions",
+  "start": 639,
+  "book": "grabb8",
+  "end": 679
+ },
+ "21": {
+  "part": "II",
+  "title": "Thermal, Chemical, and Electrical Injuries",
+  "start": 680,
+  "book": "grabb8",
+  "end": 726
+ },
+ "22": {
+  "part": "II",
+  "title": "Principles of Burn Reconstruction",
+  "start": 727,
+  "book": "grabb8",
+  "end": 758
+ },
+ "23": {
+  "part": "II",
+  "title": "Radiation and Radiation Injury",
+  "start": 759,
+  "book": "grabb8",
+  "end": 783
+ },
+ "24": {
+  "part": "II",
+  "title": "Lasers in Plastic Surgery",
+  "start": 784,
+  "book": "grabb8",
+  "end": 827
+ },
+ "25": {
+  "part": "III",
+  "title": "Cleft Lip and Palate: Embryology, Principles, and Treatment",
+  "start": 830,
+  "book": "grabb8",
+  "end": 864
+ },
+ "26": {
+  "part": "III",
+  "title": "Congenital Melanocytic Nevi and Other Common Skin Lesions",
+  "start": 865,
+  "book": "grabb8",
+  "end": 893
+ },
+ "27": {
+  "part": "III",
+  "title": "Vascular Anomalies",
+  "start": 894,
+  "book": "grabb8",
+  "end": 917
+ },
+ "28": {
+  "part": "III",
+  "title": "Nonsyndromic Craniosynostosis and Deformational Plagiocephaly",
+  "start": 918,
+  "book": "grabb8",
+  "end": 950
+ },
+ "29": {
+  "part": "III",
+  "title": "Syndromic Craniosynostosis",
+  "start": 951,
+  "book": "grabb8",
+  "end": 980
+ },
+ "30": {
+  "part": "III",
+  "title": "Craniofacial Microsomia and Principles of Craniofacial Distraction",
+  "start": 981,
+  "book": "grabb8",
+  "end": 1018
+ },
+ "31": {
+  "part": "III",
+  "title": "Orthognathic Surgery",
+  "start": 1019,
+  "book": "grabb8",
+  "end": 1056
+ },
+ "32": {
+  "part": "III",
+  "title": "Craniofacial Clefts and Orbital Hypertelorism",
+  "start": 1057,
+  "book": "grabb8",
+  "end": 1121
+ },
+ "33": {
+  "part": "III",
+  "title": "Ear Reconstruction",
+  "start": 1122,
+  "book": "grabb8",
+  "end": 1157
+ },
+ "34": {
+  "part": "III",
+  "title": "Management of Velopharyngeal Dysfunction",
+  "start": 1158,
+  "book": "grabb8",
+  "end": 1196
+ },
+ "35": {
+  "part": "III",
+  "title": "Craniofacial Tumors and Conditions",
+  "start": 1197,
+  "book": "grabb8",
+  "end": 1233
+ },
+ "36": {
+  "part": "IV",
+  "title": "Facial Fractures and Soft Tissue Injuries",
+  "start": 1236,
+  "book": "grabb8",
+  "end": 1284
+ },
+ "37": {
+  "part": "IV",
+  "title": "Head and Neck Cancer and Salivary Gland Tumors",
+  "start": 1285,
+  "book": "grabb8",
+  "end": 1326
+ },
+ "38": {
+  "part": "IV",
+  "title": "Reconstruction of the Scalp, Forehead, Calvarium, Skull Base, and Midface",
+  "start": 1327,
+  "book": "grabb8",
+  "end": 1367
+ },
+ "39": {
+  "part": "IV",
+  "title": "Reconstruction of the Eyelids, Correction of Ptosis, and Canthoplasty",
+  "start": 1368,
+  "book": "grabb8",
+  "end": 1414
+ },
+ "40": {
+  "part": "IV",
+  "title": "Nasal Reconstruction",
+  "start": 1415,
+  "book": "grabb8",
+  "end": 1444
+ },
+ "41": {
+  "part": "IV",
+  "title": "Reconstruction of Acquired Lip and Cheek Deformities",
+  "start": 1445,
+  "book": "grabb8",
+  "end": 1476
+ },
+ "42": {
+  "part": "IV",
+  "title": "Facial Paralysis",
+  "start": 1477,
+  "book": "grabb8",
+  "end": 1519
+ },
+ "43": {
+  "part": "IV",
+  "title": "Mandible Reconstruction",
+  "start": 1520,
+  "book": "grabb8",
+  "end": 1548
+ },
+ "44": {
+  "part": "IV",
+  "title": "Reconstruction of the Oral Cavity, Pharynx, and Esophagus",
+  "start": 1549,
+  "book": "grabb8",
+  "end": 1595
+ },
+ "45": {
+  "part": "V",
+  "title": "Nonsurgical Facial Rejuvenation and Skin Resurfacing",
+  "start": 1598,
+  "book": "grabb8",
+  "end": 1640
+ },
+ "46": {
+  "part": "V",
+  "title": "Dermal and Soft-Tissue Fillers: Principles, Materials, and Techniques",
+  "start": 1641,
+  "book": "grabb8",
+  "end": 1674
+ },
+ "47": {
+  "part": "V",
+  "title": "Botulinum Toxin",
+  "start": 1675,
+  "book": "grabb8",
+  "end": 1700
+ },
+ "48": {
+  "part": "V",
+  "title": "Fat Grafting in Plastic Surgery",
+  "start": 1701,
+  "book": "grabb8",
+  "end": 1713
+ },
+ "49": {
+  "part": "V",
+  "title": "Forehead and Brow Rejuvenation",
+  "start": 1714,
+  "book": "grabb8",
+  "end": 1732
+ },
+ "50": {
+  "part": "V",
+  "title": "Blepharoplasty",
+  "start": 1733,
+  "book": "grabb8",
+  "end": 1784
+ },
+ "51": {
+  "part": "V",
+  "title": "Facelift and Necklift",
+  "start": 1785,
+  "book": "grabb8",
+  "end": 1820
+ },
+ "52": {
+  "part": "V",
+  "title": "Rhinoplasty",
+  "start": 1821,
+  "book": "grabb8",
+  "end": 1891
+ },
+ "53": {
+  "part": "V",
+  "title": "Otoplasty",
+  "start": 1892,
+  "book": "grabb8",
+  "end": 1918
+ },
+ "54": {
+  "part": "V",
+  "title": "Facial Skeletal Augmentation With Implants and Osseous Genioplasty",
+  "start": 1919,
+  "book": "grabb8",
+  "end": 1948
+ },
+ "55": {
+  "part": "VI",
+  "title": "Augmentation Mammoplasty, Mastopexy, and Mastopexy-Augmentation",
+  "start": 1951,
+  "book": "grabb8",
+  "end": 1980
+ },
+ "56": {
+  "part": "VI",
+  "title": "Breast Reduction",
+  "start": 1981,
+  "book": "grabb8",
+  "end": 2032
+ },
+ "57": {
+  "part": "VI",
+  "title": "Gynecomastia",
+  "start": 2033,
+  "book": "grabb8",
+  "end": 2051
+ },
+ "58": {
+  "part": "VI",
+  "title": "Breast Cancer: Current Trends in Screening, Patient Evaluation, and Treatment",
+  "start": 2052,
+  "book": "grabb8",
+  "end": 2074
+ },
+ "59": {
+  "part": "VI",
+  "title": "Breast Reconstruction: Prosthetic Techniques",
+  "start": 2075,
+  "book": "grabb8",
+  "end": 2109
+ },
+ "60": {
+  "part": "VI",
+  "title": "Breast Reconstruction: Autologous Flap Techniques",
+  "start": 2110,
+  "book": "grabb8",
+  "end": 2144
+ },
+ "61": {
+  "part": "VI",
+  "title": "Reconstruction of the Nipple-Areolar Complex",
+  "start": 2145,
+  "book": "grabb8",
+  "end": 2159
+ },
+ "62": {
+  "part": "VI",
+  "title": "Congenital Anomalies of the Breast: Tuberous Breasts, Poland Syndrome, and Asymmetry",
+  "start": 2160,
+  "book": "grabb8",
+  "end": 2199
+ },
+ "63": {
+  "part": "VII",
+  "title": "Principles of Plastic Surgery After Massive Weight Loss",
+  "start": 2202,
+  "book": "grabb8",
+  "end": 2224
+ },
+ "64": {
+  "part": "VII",
+  "title": "Liposuction, Abdominoplasty, and Belt Lipectomy",
+  "start": 2225,
+  "book": "grabb8",
+  "end": 2274
+ },
+ "65": {
+  "part": "VII",
+  "title": "Lower Body Lift and Thighplasty",
+  "start": 2275,
+  "book": "grabb8",
+  "end": 2296
+ },
+ "66": {
+  "part": "VII",
+  "title": "Brachioplasty and Upper Trunk Contouring",
+  "start": 2297,
+  "book": "grabb8",
+  "end": 2326
+ },
+ "67": {
+  "part": "VIII",
+  "title": "Functional Anatomy and Principles of Upper Extremity Surgery",
+  "start": 2329,
+  "book": "grabb8",
+  "end": 2365
+ },
+ "68": {
+  "part": "VIII",
+  "title": "Hand Infections",
+  "start": 2366,
+  "book": "grabb8",
+  "end": 2391
+ },
+ "69": {
+  "part": "VIII",
+  "title": "Soft Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries",
+  "start": 2392,
+  "book": "grabb8",
+  "end": 2421
+ },
+ "70": {
+  "part": "VIII",
+  "title": "Management of Compression Neuropathies of the Upper Extremity",
+  "start": 2422,
+  "book": "grabb8",
+  "end": 2456
+ },
+ "71": {
+  "part": "VIII",
+  "title": "Principles and Applications of Nerve Transfers",
+  "start": 2457,
+  "book": "grabb8",
+  "end": 2490
+ },
+ "72": {
+  "part": "VIII",
+  "title": "Management of Brachial Plexus Injuries",
+  "start": 2491,
+  "book": "grabb8",
+  "end": 2518
+ },
+ "73": {
+  "part": "VIII",
+  "title": "Tetraplegia",
+  "start": 2519,
+  "book": "grabb8",
+  "end": 2545
+ },
+ "74": {
+  "part": "VIII",
+  "title": "Management of Hand Fractures",
+  "start": 2546,
+  "book": "grabb8",
+  "end": 2581
+ },
+ "75": {
+  "part": "VIII",
+  "title": "Management of Wrist Fractures",
+  "start": 2582,
+  "book": "grabb8",
+  "end": 2640
+ },
+ "76": {
+  "part": "VIII",
+  "title": "Flexor Tendon Repair and Reconstruction",
+  "start": 2641,
+  "book": "grabb8",
+  "end": 2664
+ },
+ "77": {
+  "part": "VIII",
+  "title": "Extensor Tendon Repair and Reconstruction",
+  "start": 2665,
+  "book": "grabb8",
+  "end": 2710
+ },
+ "78": {
+  "part": "VIII",
+  "title": "Tenosynovitis Disorders of the Upper Extremity",
+  "start": 2711,
+  "book": "grabb8",
+  "end": 2728
+ },
+ "79": {
+  "part": "VIII",
+  "title": "Principles and Applications of Tendon Transfers",
+  "start": 2729,
+  "book": "grabb8",
+  "end": 2769
+ },
+ "80": {
+  "part": "VIII",
+  "title": "Ligament Injuries of the Hand",
+  "start": 2770,
+  "book": "grabb8",
+  "end": 2812
+ },
+ "81": {
+  "part": "VIII",
+  "title": "Ligament Injuries of the Wrist",
+  "start": 2813,
+  "book": "grabb8",
+  "end": 2852
+ },
+ "82": {
+  "part": "VIII",
+  "title": "Management of Mutilating Upper Extremity Injuries",
+  "start": 2853,
+  "book": "grabb8",
+  "end": 2882
+ },
+ "83": {
+  "part": "VIII",
+  "title": "Replantation Strategies of the Hand and Upper Extremity",
+  "start": 2883,
+  "book": "grabb8",
+  "end": 2933
+ },
+ "84": {
+  "part": "VIII",
+  "title": "Thumb Reconstruction",
+  "start": 2934,
+  "book": "grabb8",
+  "end": 2976
+ },
+ "85": {
+  "part": "VIII",
+  "title": "Dupuytren Disease",
+  "start": 2977,
+  "book": "grabb8",
+  "end": 3003
+ },
+ "86": {
+  "part": "VIII",
+  "title": "Hand Tumors",
+  "start": 3004,
+  "book": "grabb8",
+  "end": 3022
+ },
+ "87": {
+  "part": "VIII",
+  "title": "Treatment of Vascular Disorders of the Hand",
+  "start": 3023,
+  "book": "grabb8",
+  "end": 3055
+ },
+ "88": {
+  "part": "VIII",
+  "title": "Comprehensive Management of the Burned Hand",
+  "start": 3056,
+  "book": "grabb8",
+  "end": 3075
+ },
+ "89": {
+  "part": "VIII",
+  "title": "Compartment Syndrome of the Upper Extremity",
+  "start": 3076,
+  "book": "grabb8",
+  "end": 3103
+ },
+ "90": {
+  "part": "VIII",
+  "title": "Common Congenital Hand Anomalies",
+  "start": 3104,
+  "book": "grabb8",
+  "end": 3132
+ },
+ "91": {
+  "part": "VIII",
+  "title": "Upper Limb Amputations and Prosthetics",
+  "start": 3133,
+  "book": "grabb8",
+  "end": 3163
+ },
+ "92": {
+  "part": "VIII",
+  "title": "Rheumatoid Arthritis and Inflammatory Arthropathies",
+  "start": 3164,
+  "book": "grabb8",
+  "end": 3197
+ },
+ "93": {
+  "part": "VIII",
+  "title": "Osteoarthritis",
+  "start": 3198,
+  "book": "grabb8",
+  "end": 3224
+ },
+ "94": {
+  "part": "IX",
+  "title": "Reconstruction of the Chest, Sternum, and Posterior Trunk",
+  "start": 3227,
+  "book": "grabb8",
+  "end": 3264
+ },
+ "95": {
+  "part": "IX",
+  "title": "Abdominal Wall Reconstruction",
+  "start": 3265,
+  "book": "grabb8",
+  "end": 3304
+ },
+ "96": {
+  "part": "IX",
+  "title": "Lower Extremity, Foot, and Ankle Reconstruction",
+  "start": 3305,
+  "book": "grabb8",
+  "end": 3367
+ },
+ "97": {
+  "part": "IX",
+  "title": "Perineal Reconstruction",
+  "start": 3368,
+  "book": "grabb8",
+  "end": 3395
+ },
+ "98": {
+  "part": "IX",
+  "title": "Diagnosis and Treatment of Lymphedema",
+  "start": 3396,
+  "book": "grabb8",
+  "end": 3424
+ },
+ "99": {
+  "part": "IX",
+  "title": "Pressure Injuries",
+  "start": 3425,
+  "book": "grabb8",
+  "end": 3462
+ },
+ "100": {
+  "part": "IX",
+  "title": "Gender-Affirming Surgery",
+  "start": 3463,
+  "book": "grabb8",
+  "end": 3512
+ }
+}

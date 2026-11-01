@@ -1,0 +1,3354 @@
+{
+ "P1-01": {
+  "part": "I",
+  "title": "Injection of Botulinum Toxin to the Glabellar Region",
+  "start": 182,
+  "book": "optech3",
+  "end": 189
+ },
+ "P1-02": {
+  "part": "I",
+  "title": "Injection of Botulinum Toxin to the Forehead",
+  "start": 190,
+  "book": "optech3",
+  "end": 194
+ },
+ "P1-03": {
+  "part": "I",
+  "title": "Injection of Botulinum Toxin to Soften Crows Feet",
+  "start": 195,
+  "book": "optech3",
+  "end": 198
+ },
+ "P1-04": {
+  "part": "I",
+  "title": "Injection of Botulinum Toxin for Treatment of the Gummy Smile",
+  "start": 199,
+  "book": "optech3",
+  "end": 202
+ },
+ "P1-05": {
+  "part": "I",
+  "title": "Injection of Botulinum Toxin for Treatment of Perioral Rhytids",
+  "start": 203,
+  "book": "optech3",
+  "end": 209
+ },
+ "P1-06": {
+  "part": "I",
+  "title": "Injection of Botulinum Toxin to the Depressor Anguli Oris",
+  "start": 210,
+  "book": "optech3",
+  "end": 215
+ },
+ "P1-07": {
+  "part": "I",
+  "title": "Injection of Botulinum Toxin to Platysma Bands",
+  "start": 216,
+  "book": "optech3",
+  "end": 221
+ },
+ "P1-08": {
+  "part": "I",
+  "title": "Injection of Fillers in the Glabella, Forehead, and Brow",
+  "start": 222,
+  "book": "optech3",
+  "end": 227
+ },
+ "P1-09": {
+  "part": "I",
+  "title": "Filler Injection Into the Upper Periorbital Area",
+  "start": 228,
+  "book": "optech3",
+  "end": 234
+ },
+ "P1-10": {
+  "part": "I",
+  "title": "Tear Trough and the Lid-Cheek Junction",
+  "start": 235,
+  "book": "optech3",
+  "end": 243
+ },
+ "P1-11": {
+  "part": "I",
+  "title": "Injection of Fillers in the Malar Region",
+  "start": 244,
+  "book": "optech3",
+  "end": 250
+ },
+ "P1-12": {
+  "part": "I",
+  "title": "Nasolabial Fold With Hyaluronic Acid Filler Injection",
+  "start": 251,
+  "book": "optech3",
+  "end": 263
+ },
+ "P1-13": {
+  "part": "I",
+  "title": "Injection of Fillers to the Lips, Oral Commissures, Marionette Lines, Prejowl Area, and Temporal Region",
+  "start": 264,
+  "book": "optech3",
+  "end": 273
+ },
+ "P1-14": {
+  "part": "I",
+  "title": "Injection of Filler to the Nose",
+  "start": 274,
+  "book": "optech3",
+  "end": 286
+ },
+ "P1-15": {
+  "part": "I",
+  "title": "Fat Grafting at the Time of Facelifting",
+  "start": 287,
+  "book": "optech3",
+  "end": 296
+ },
+ "P1-16": {
+  "part": "I",
+  "title": "Techniques for Laser Resurfacing of the Face",
+  "start": 297,
+  "book": "optech3",
+  "end": 308
+ },
+ "P1-17": {
+  "part": "I",
+  "title": "TCA Peel to Face",
+  "start": 309,
+  "book": "optech3",
+  "end": 313
+ },
+ "P1-18": {
+  "part": "I",
+  "title": "Indications and Technique for Phenol-Croton OilPeels",
+  "start": 314,
+  "book": "optech3",
+  "end": 330
+ },
+ "P1-19": {
+  "part": "I",
+  "title": "Techniques for Dermabrasion to the Face",
+  "start": 331,
+  "book": "optech3",
+  "end": 335
+ },
+ "P1-20": {
+  "part": "I",
+  "title": "Indications and Techniques for Coronal Brow Lifting",
+  "start": 336,
+  "book": "optech3",
+  "end": 357
+ },
+ "P1-21": {
+  "part": "I",
+  "title": "Indications and Technique for Endoscopic Brow Lifting",
+  "start": 358,
+  "book": "optech3",
+  "end": 369
+ },
+ "P1-22": {
+  "part": "I",
+  "title": "Indications and Techniques for Subcutaneous Lateral Brow Lifting",
+  "start": 370,
+  "book": "optech3",
+  "end": 386
+ },
+ "P1-23": {
+  "part": "I",
+  "title": "Lowering the Overelevated Brow",
+  "start": 387,
+  "book": "optech3",
+  "end": 395
+ },
+ "P1-24": {
+  "part": "I",
+  "title": "Indications and Techniques for Transpalpebral Corrugator Resection",
+  "start": 396,
+  "book": "optech3",
+  "end": 402
+ },
+ "P1-25": {
+  "part": "I",
+  "title": "Indications and Techniques for Hairline Lowering",
+  "start": 403,
+  "book": "optech3",
+  "end": 421
+ },
+ "P1-26": {
+  "part": "I",
+  "title": "Techniques for Upper Blepharoplasty",
+  "start": 422,
+  "book": "optech3",
+  "end": 426
+ },
+ "P1-27": {
+  "part": "I",
+  "title": "Transpalpebral Corrugator Resection",
+  "start": 427,
+  "book": "optech3",
+  "end": 436
+ },
+ "P1-28": {
+  "part": "I",
+  "title": "Technique for Ptosis Correction",
+  "start": 437,
+  "book": "optech3",
+  "end": 451
+ },
+ "P1-29": {
+  "part": "I",
+  "title": "Technique for Ptosis Correction",
+  "start": 452,
+  "book": "optech3",
+  "end": 468
+ },
+ "P1-30": {
+  "part": "I",
+  "title": "Asian Blepharoplasty (Double Eyelid Surgery)",
+  "start": 469,
+  "book": "optech3",
+  "end": 479
+ },
+ "P1-31": {
+  "part": "I",
+  "title": "Transconjunctival Approach to Resection and/or Repositioning of Lower Eyelid Herniated Orbital Fat",
+  "start": 480,
+  "book": "optech3",
+  "end": 491
+ },
+ "P1-32": {
+  "part": "I",
+  "title": "Indications and Technique for Skin Pinch Skin Excision in the Lower Eyelids",
+  "start": 492,
+  "book": "optech3",
+  "end": 496
+ },
+ "P1-33": {
+  "part": "I",
+  "title": "Indications and Technique for Transconjunctival Fat Removal and Redraping in the Lower Eyelids",
+  "start": 497,
+  "book": "optech3",
+  "end": 515
+ },
+ "P1-34": {
+  "part": "I",
+  "title": "Indications and Technique for Lower Blepharoplasty via Subciliary Incision",
+  "start": 516,
+  "book": "optech3",
+  "end": 535
+ },
+ "P1-35": {
+  "part": "I",
+  "title": "Lateral Canthal Manipulation With Canthopexy or Canthoplasty",
+  "start": 536,
+  "book": "optech3",
+  "end": 546
+ },
+ "P1-36": {
+  "part": "I",
+  "title": "Indications and Techniques for Fat Grafting for Periorbital Rejuvenation",
+  "start": 547,
+  "book": "optech3",
+  "end": 563
+ },
+ "P1-37": {
+  "part": "I",
+  "title": "Indications and Techniques for Upper and Lower Blepharoplasty with Microfat Injections",
+  "start": 564,
+  "book": "optech3",
+  "end": 585
+ },
+ "P1-38": {
+  "part": "I",
+  "title": "Indications and Technique for Fat Grafting for Periorbital Rejuvenation",
+  "start": 586,
+  "book": "optech3",
+  "end": 606
+ },
+ "P1-39": {
+  "part": "I",
+  "title": "Indications and Techniques for Bridge of Bone Canthopexy",
+  "start": 607,
+  "book": "optech3",
+  "end": 618
+ },
+ "P1-40": {
+  "part": "I",
+  "title": "Indications and Techniques for Palatal Spacer Grafts",
+  "start": 619,
+  "book": "optech3",
+  "end": 629
+ },
+ "P1-41": {
+  "part": "I",
+  "title": "Indication and Technique for Skin-Only Face and Neck Lifting",
+  "start": 630,
+  "book": "optech3",
+  "end": 641
+ },
+ "P1-42": {
+  "part": "I",
+  "title": "Indications and Techniques for Face-Lifting and Neck Lifting",
+  "start": 642,
+  "book": "optech3",
+  "end": 665
+ },
+ "P1-43": {
+  "part": "I",
+  "title": "Indications and Technique for Extended SMAS Facelift and Necklift",
+  "start": 666,
+  "book": "optech3",
+  "end": 675
+ },
+ "P1-44": {
+  "part": "I",
+  "title": "Lamellar High SMAS Face-Lift",
+  "start": 676,
+  "book": "optech3",
+  "end": 709
+ },
+ "P1-45": {
+  "part": "I",
+  "title": "SMASectomy Face-Lift",
+  "start": 710,
+  "book": "optech3",
+  "end": 714
+ },
+ "P1-46": {
+  "part": "I",
+  "title": "Indications and Technique for Deep Plane Face-Lift",
+  "start": 715,
+  "book": "optech3",
+  "end": 729
+ },
+ "P1-47": {
+  "part": "I",
+  "title": "Isolated Neck Lift",
+  "start": 730,
+  "book": "optech3",
+  "end": 737
+ },
+ "P1-48": {
+  "part": "I",
+  "title": "Subplatysmal Neck Lifting",
+  "start": 738,
+  "book": "optech3",
+  "end": 761
+ },
+ "P1-49": {
+  "part": "I",
+  "title": "Indications and Techniques for Short-Scar Face-Lift",
+  "start": 762,
+  "book": "optech3",
+  "end": 766
+ },
+ "P1-50": {
+  "part": "I",
+  "title": "Indications and Techniques for Buccal Fat Pad Excision",
+  "start": 767,
+  "book": "optech3",
+  "end": 773
+ },
+ "P1-51": {
+  "part": "I",
+  "title": "Nonsurgical Neck Contouring using Deoxycholic Acid or Microfocused Ultrasound",
+  "start": 774,
+  "book": "optech3",
+  "end": 789
+ },
+ "P1-52": {
+  "part": "I",
+  "title": "Indications and Technique for Closed Rhinoplasty in Patients With Dorsal Hump and Wide Tip",
+  "start": 790,
+  "book": "optech3",
+  "end": 802
+ },
+ "P1-53": {
+  "part": "I",
+  "title": "Indications and Technique for Treating the Narrow Midvault in Closed Rhinoplasty",
+  "start": 803,
+  "book": "optech3",
+  "end": 821
+ },
+ "P1-54": {
+  "part": "I",
+  "title": "Indications and Techniques for Increasing and Decreasing Tip Projection in Closed Rhinoplasty",
+  "start": 822,
+  "book": "optech3",
+  "end": 836
+ },
+ "P1-55": {
+  "part": "I",
+  "title": "Techniques for Controlling Tip Rotation in Closed Rhinoplasty and Rhinoplasty Anesthesia",
+  "start": 837,
+  "book": "optech3",
+  "end": 848
+ },
+ "P1-56": {
+  "part": "I",
+  "title": "Technique for Ethnic Rhinoplasty by the Closed Technique",
+  "start": 849,
+  "book": "optech3",
+  "end": 863
+ },
+ "P1-57": {
+  "part": "I",
+  "title": "Indications and Technique for Open Rhinoplasty in Patients With Dorsal Hump and Wide Tip",
+  "start": 864,
+  "book": "optech3",
+  "end": 868
+ },
+ "P1-58": {
+  "part": "I",
+  "title": "Treating the Narrow Midvault",
+  "start": 869,
+  "book": "optech3",
+  "end": 884
+ },
+ "P1-59": {
+  "part": "I",
+  "title": "Indications and Technique for Increasing and Decreasing Tip Projection in Open Rhinoplasty",
+  "start": 885,
+  "book": "optech3",
+  "end": 897
+ },
+ "P1-60": {
+  "part": "I",
+  "title": "Techniques for Controlling Tip Rotation in Open Rhinoplasty",
+  "start": 898,
+  "book": "optech3",
+  "end": 898,
+  "missing_pages": [
+   898
+  ]
+ },
+ "P1-61": {
+  "part": "I",
+  "title": "Technique for Ethnic Rhinoplasty Using the Open Approach",
+  "start": 899,
+  "book": "optech3",
+  "end": 919
+ },
+ "P1-62": {
+  "part": "I",
+  "title": "Technique for Treating the Crooked Nose",
+  "start": 920,
+  "book": "optech3",
+  "end": 942
+ },
+ "P1-63": {
+  "part": "I",
+  "title": "Technique for Treating the Long Nose",
+  "start": 943,
+  "book": "optech3",
+  "end": 953
+ },
+ "P1-64": {
+  "part": "I",
+  "title": "Treating the Short Nose",
+  "start": 954,
+  "book": "optech3",
+  "end": 965
+ },
+ "P1-65": {
+  "part": "I",
+  "title": "Technique for Dorsal Augmentation Using Costal Cartilage Graft",
+  "start": 966,
+  "book": "optech3",
+  "end": 981
+ },
+ "P1-66": {
+  "part": "I",
+  "title": "Technique for Dorsal Augmentation Using Alloplastic Material",
+  "start": 982,
+  "book": "optech3",
+  "end": 1004
+ },
+ "P1-67": {
+  "part": "I",
+  "title": "Diced Cartilage in Fascia Graft for Dorsal Augmentation in Rhinoplasty",
+  "start": 1005,
+  "book": "optech3",
+  "end": 1012
+ },
+ "P1-68": {
+  "part": "I",
+  "title": "Indication and Technique for Diced Cartilage and Fascia Grafting in Rhinoplasty",
+  "start": 1013,
+  "book": "optech3",
+  "end": 1030
+ },
+ "P1-69": {
+  "part": "I",
+  "title": "Technique for Surgical Management of theDepressor Septi Nasi Muscle",
+  "start": 1031,
+  "book": "optech3",
+  "end": 1041
+ },
+ "P1-70": {
+  "part": "I",
+  "title": "Alar Contour Grafts",
+  "start": 1042,
+  "book": "optech3",
+  "end": 1049
+ },
+ "P1-71": {
+  "part": "I",
+  "title": "Techniques for Treating Nasal Airway Obstruction",
+  "start": 1050,
+  "book": "optech3",
+  "end": 1063
+ },
+ "P1-72": {
+  "part": "I",
+  "title": "Chin Augmentation With Implant",
+  "start": 1064,
+  "book": "optech3",
+  "end": 1078
+ },
+ "P1-73": {
+  "part": "I",
+  "title": "Techniques for Placing Malar Implants",
+  "start": 1079,
+  "book": "optech3",
+  "end": 1092
+ },
+ "P1-74": {
+  "part": "I",
+  "title": "Mandible Implants",
+  "start": 1093,
+  "book": "optech3",
+  "end": 1109
+ },
+ "P1-75": {
+  "part": "I",
+  "title": "Technique for Chin Reduction",
+  "start": 1110,
+  "book": "optech3",
+  "end": 1119
+ },
+ "P1-76": {
+  "part": "I",
+  "title": "An Osseous Approach to Chin Deformities",
+  "start": 1120,
+  "book": "optech3",
+  "end": 1131
+ },
+ "P1-77": {
+  "part": "I",
+  "title": "Indications and Techniques for Hair Transplantation",
+  "start": 1132,
+  "book": "optech3",
+  "end": 1172
+ },
+ "P2-01": {
+  "part": "II",
+  "title": "Fronto-Orbital Advancement",
+  "start": 1175,
+  "book": "optech3",
+  "end": 1199
+ },
+ "P2-02": {
+  "part": "II",
+  "title": "Fronto-Orbital Distraction",
+  "start": 1200,
+  "book": "optech3",
+  "end": 1216
+ },
+ "P2-03": {
+  "part": "II",
+  "title": "Posterior Cranial Vault Expansion",
+  "start": 1217,
+  "book": "optech3",
+  "end": 1239
+ },
+ "P2-04": {
+  "part": "II",
+  "title": "Posterior Cranial Vault Distraction Osteogenesis",
+  "start": 1240,
+  "book": "optech3",
+  "end": 1255
+ },
+ "P2-05": {
+  "part": "II",
+  "title": "Total Cranial Vault Remodeling",
+  "start": 1256,
+  "book": "optech3",
+  "end": 1269
+ },
+ "P2-06": {
+  "part": "II",
+  "title": "Spring-Assisted Surgery for Sagittal Synostosis",
+  "start": 1270,
+  "book": "optech3",
+  "end": 1285
+ },
+ "P2-07": {
+  "part": "II",
+  "title": "Transparietal/Transtemporal Distraction for Sagittal Craniosynostosis",
+  "start": 1286,
+  "book": "optech3",
+  "end": 1297
+ },
+ "P2-08": {
+  "part": "II",
+  "title": "Monobloc Frontofacial Advancement",
+  "start": 1298,
+  "book": "optech3",
+  "end": 1316
+ },
+ "P2-09": {
+  "part": "II",
+  "title": "Monobloc Distraction",
+  "start": 1317,
+  "book": "optech3",
+  "end": 1333
+ },
+ "P2-10": {
+  "part": "II",
+  "title": "Split Calvarial Bone Graft Harvest",
+  "start": 1334,
+  "book": "optech3",
+  "end": 1345
+ },
+ "P2-11": {
+  "part": "II",
+  "title": "Cranioplasty Reconstruction with Autogenous Rib Graft",
+  "start": 1346,
+  "book": "optech3",
+  "end": 1360
+ },
+ "P2-12": {
+  "part": "II",
+  "title": "Three-Dimensional Implant Reconstruction for the Cranial Vault",
+  "start": 1361,
+  "book": "optech3",
+  "end": 1369
+ },
+ "P2-13": {
+  "part": "II",
+  "title": "Alloplastic Reconstruction of the Calvarium",
+  "start": 1370,
+  "book": "optech3",
+  "end": 1378
+ },
+ "P2-14": {
+  "part": "II",
+  "title": "Craniopagus Twins",
+  "start": 1379,
+  "book": "optech3",
+  "end": 1394
+ },
+ "P2-15": {
+  "part": "II",
+  "title": "Endoscopically Assisted Approaches for Craniosynostosis",
+  "start": 1395,
+  "book": "optech3",
+  "end": 1408
+ },
+ "P2-16": {
+  "part": "II",
+  "title": "Box and U-Shaped Osteotomies",
+  "start": 1409,
+  "book": "optech3",
+  "end": 1422
+ },
+ "P2-17": {
+  "part": "II",
+  "title": "Facial Bipartition",
+  "start": 1423,
+  "book": "optech3",
+  "end": 1451
+ },
+ "P2-18": {
+  "part": "II",
+  "title": "Orbital Expansion for Anophthalmia and Microphthalmia",
+  "start": 1452,
+  "book": "optech3",
+  "end": 1467
+ },
+ "P2-19": {
+  "part": "II",
+  "title": "Surgically Assisted Rapid Palatal Expansion (SARPE)",
+  "start": 1468,
+  "book": "optech3",
+  "end": 1477
+ },
+ "P2-20": {
+  "part": "II",
+  "title": "Premaxillary Segment Setback",
+  "start": 1478,
+  "book": "optech3",
+  "end": 1485
+ },
+ "P2-21": {
+  "part": "II",
+  "title": "Le Fort I Osteotomy and Advancement",
+  "start": 1486,
+  "book": "optech3",
+  "end": 1513
+ },
+ "P2-22": {
+  "part": "II",
+  "title": "Le Fort I Distraction Osteogenesis",
+  "start": 1514,
+  "book": "optech3",
+  "end": 1532
+ },
+ "P2-23": {
+  "part": "II",
+  "title": "Segmental Le Fort I Advancement: Two and Three Piece",
+  "start": 1533,
+  "book": "optech3",
+  "end": 1555
+ },
+ "P2-24": {
+  "part": "II",
+  "title": "Le Fort II Osteotomy and Advancement",
+  "start": 1556,
+  "book": "optech3",
+  "end": 1565
+ },
+ "P2-25": {
+  "part": "II",
+  "title": "Le Fort II Advancement With Distraction Osteogenesis",
+  "start": 1566,
+  "book": "optech3",
+  "end": 1585
+ },
+ "P2-26": {
+  "part": "II",
+  "title": "Le Fort III Advancement",
+  "start": 1586,
+  "book": "optech3",
+  "end": 1597
+ },
+ "P2-27": {
+  "part": "II",
+  "title": "Le Fort III Osteotomy With External Distraction",
+  "start": 1598,
+  "book": "optech3",
+  "end": 1623
+ },
+ "P2-28": {
+  "part": "II",
+  "title": "Minimal Access Le Fort III Osteotomy for Midface Hypolasia",
+  "start": 1624,
+  "book": "optech3",
+  "end": 1641
+ },
+ "P2-29": {
+  "part": "II",
+  "title": "Secondary Alveolar Bone Grafting of the Cleft Alveolar Defect in Cleft Palate",
+  "start": 1642,
+  "book": "optech3",
+  "end": 1659
+ },
+ "P2-30": {
+  "part": "II",
+  "title": "Surgical Management of Facial Clefts",
+  "start": 1660,
+  "book": "optech3",
+  "end": 1675
+ },
+ "P2-31": {
+  "part": "II",
+  "title": "Gingivoperiosteoplasty",
+  "start": 1676,
+  "book": "optech3",
+  "end": 1692
+ },
+ "P2-32": {
+  "part": "II",
+  "title": "BMP Use in the Craniofacial Skeleton",
+  "start": 1693,
+  "book": "optech3",
+  "end": 1709
+ },
+ "P2-33": {
+  "part": "II",
+  "title": "Costochondral Reconstruction for Absent Temporomandibular Joint",
+  "start": 1710,
+  "book": "optech3",
+  "end": 1719
+ },
+ "P2-34": {
+  "part": "II",
+  "title": "Prosthetic Reconstruction of the Temporomandibular Joint",
+  "start": 1720,
+  "book": "optech3",
+  "end": 1738
+ },
+ "P2-35": {
+  "part": "II",
+  "title": "Osteocutaneous Parascapular Flap for Mandibular Reconstruction",
+  "start": 1739,
+  "book": "optech3",
+  "end": 1758
+ },
+ "P2-36": {
+  "part": "II",
+  "title": "Reverse Distraction to Create a Temporomandibular Joint",
+  "start": 1759,
+  "book": "optech3",
+  "end": 1771
+ },
+ "P2-37": {
+  "part": "II",
+  "title": "Bilateral Sagittal Split Osteotomy for Mandibular Deficiency",
+  "start": 1772,
+  "book": "optech3",
+  "end": 1795
+ },
+ "P2-38": {
+  "part": "II",
+  "title": "Inverted L Osteotomy for Mandibular Surgery",
+  "start": 1796,
+  "book": "optech3",
+  "end": 1809
+ },
+ "P2-39": {
+  "part": "II",
+  "title": "Intraoral Vertical Ramus Osteotomy of theMandible",
+  "start": 1810,
+  "book": "optech3",
+  "end": 1823
+ },
+ "P2-40": {
+  "part": "II",
+  "title": "Internal Mandibular Distraction",
+  "start": 1824,
+  "book": "optech3",
+  "end": 1836
+ },
+ "P2-41": {
+  "part": "II",
+  "title": "External Mandibular Distraction for Micrognathia",
+  "start": 1837,
+  "book": "optech3",
+  "end": 1858
+ },
+ "P2-42": {
+  "part": "II",
+  "title": "External Transfacial Mandibular Distraction",
+  "start": 1859,
+  "book": "optech3",
+  "end": 1871
+ },
+ "P2-43": {
+  "part": "II",
+  "title": "Mandibular Setback",
+  "start": 1872,
+  "book": "optech3",
+  "end": 1896
+ },
+ "P2-44": {
+  "part": "II",
+  "title": "Osseous Genioplasty",
+  "start": 1897,
+  "book": "optech3",
+  "end": 1913
+ },
+ "P2-45": {
+  "part": "II",
+  "title": "Alloplastic Chin Augmentation",
+  "start": 1914,
+  "book": "optech3",
+  "end": 1920
+ },
+ "P2-46": {
+  "part": "II",
+  "title": "Surgical Removal of Fibrous Dysplasia From the Craniofacial Skeleton",
+  "start": 1921,
+  "book": "optech3",
+  "end": 1950
+ },
+ "P2-47": {
+  "part": "II",
+  "title": "Autologous Bone Harvest to Correct Open Skull Defects",
+  "start": 1951,
+  "book": "optech3",
+  "end": 1962
+ },
+ "P2-48": {
+  "part": "II",
+  "title": "Frontal Sinus Cranialization",
+  "start": 1963,
+  "book": "optech3",
+  "end": 1977
+ },
+ "P2-49": {
+  "part": "II",
+  "title": "Frontal Sinus Obliteration with Fat",
+  "start": 1978,
+  "book": "optech3",
+  "end": 1988
+ },
+ "P2-50": {
+  "part": "II",
+  "title": "Pericranial Flap Harvest for Frontal Sinus Obliteration",
+  "start": 1989,
+  "book": "optech3",
+  "end": 1996
+ },
+ "P2-51": {
+  "part": "II",
+  "title": "Endoscopic Correction of Frontal Sinus Fractures",
+  "start": 1997,
+  "book": "optech3",
+  "end": 2013
+ },
+ "P2-52": {
+  "part": "II",
+  "title": "Operative Management of a Late Presentation ofFrontal Sinus Mucocele",
+  "start": 2014,
+  "book": "optech3",
+  "end": 2034
+ },
+ "P2-53": {
+  "part": "II",
+  "title": "Correction of Orbital Floor Blow-Out Fractures: Variation 1",
+  "start": 2035,
+  "book": "optech3",
+  "end": 2052
+ },
+ "P2-54": {
+  "part": "II",
+  "title": "Correction of Orbital Floor Blow-Out Fractures: Variation 2",
+  "start": 2053,
+  "book": "optech3",
+  "end": 2067
+ },
+ "P2-55": {
+  "part": "II",
+  "title": "Correction of Lateral Orbital Wall Fractures",
+  "start": 2068,
+  "book": "optech3",
+  "end": 2080
+ },
+ "P2-56": {
+  "part": "II",
+  "title": "Medial Orbital Wall Fractures",
+  "start": 2081,
+  "book": "optech3",
+  "end": 2101
+ },
+ "P2-57": {
+  "part": "II",
+  "title": "Correction of Orbital Roof Fractures",
+  "start": 2102,
+  "book": "optech3",
+  "end": 2119
+ },
+ "P2-58": {
+  "part": "II",
+  "title": "Secondary Correction of Enophthalmos",
+  "start": 2120,
+  "book": "optech3",
+  "end": 2132
+ },
+ "P2-59": {
+  "part": "II",
+  "title": "Closed Nasal Fracture Correction",
+  "start": 2133,
+  "book": "optech3",
+  "end": 2140
+ },
+ "P2-60": {
+  "part": "II",
+  "title": "Open Treatment of Nasal Fractures",
+  "start": 2141,
+  "book": "optech3",
+  "end": 2158
+ },
+ "P2-61": {
+  "part": "II",
+  "title": "Naso-Orbital-Ethmoid (NOE) Fractures",
+  "start": 2159,
+  "book": "optech3",
+  "end": 2172
+ },
+ "P2-62": {
+  "part": "II",
+  "title": "Closed Reduction of Zygomatic Arch Fractures",
+  "start": 2173,
+  "book": "optech3",
+  "end": 2183
+ },
+ "P2-63": {
+  "part": "II",
+  "title": "Open Correction of Zygomatic Fractures",
+  "start": 2184,
+  "book": "optech3",
+  "end": 2203
+ },
+ "P2-64": {
+  "part": "II",
+  "title": "Addressing Late Malpositioning of the Zygomaticomaxillary Complex",
+  "start": 2204,
+  "book": "optech3",
+  "end": 2216
+ },
+ "P2-65": {
+  "part": "II",
+  "title": "Correction of Le Fort I Fracture",
+  "start": 2217,
+  "book": "optech3",
+  "end": 2226
+ },
+ "P2-66": {
+  "part": "II",
+  "title": "Correction of Le Fort II Fracture",
+  "start": 2227,
+  "book": "optech3",
+  "end": 2236
+ },
+ "P2-67": {
+  "part": "II",
+  "title": "Correction of Le Fort III Fractures",
+  "start": 2237,
+  "book": "optech3",
+  "end": 2250
+ },
+ "P2-68": {
+  "part": "II",
+  "title": "Maxillomandibular Fixation of Mandible Fractures",
+  "start": 2251,
+  "book": "optech3",
+  "end": 2259
+ },
+ "P2-69": {
+  "part": "II",
+  "title": "Open Treatment of Mandible Fractures",
+  "start": 2260,
+  "book": "optech3",
+  "end": 2280
+ },
+ "P2-70": {
+  "part": "II",
+  "title": "Open Treatment of Condyle Fractures",
+  "start": 2281,
+  "book": "optech3",
+  "end": 2301
+ },
+ "P2-71": {
+  "part": "II",
+  "title": "Management of Mandibular Coronoid Fractures",
+  "start": 2302,
+  "book": "optech3",
+  "end": 2309
+ },
+ "P2-72": {
+  "part": "II",
+  "title": "Surgical Correction of Nonunion of Mandible Fracture",
+  "start": 2310,
+  "book": "optech3",
+  "end": 2324
+ },
+ "P2-73": {
+  "part": "II",
+  "title": "Surgical Correction of Panfacial Fractures",
+  "start": 2325,
+  "book": "optech3",
+  "end": 2345
+ },
+ "P2-74": {
+  "part": "II",
+  "title": "Pediatric Orbital Fractures",
+  "start": 2346,
+  "book": "optech3",
+  "end": 2360
+ },
+ "P2-75": {
+  "part": "II",
+  "title": "Surgical Correction of Pediatric Midface Fractures",
+  "start": 2361,
+  "book": "optech3",
+  "end": 2380
+ },
+ "P2-76": {
+  "part": "II",
+  "title": "Management of Pediatric Mandible Fractures",
+  "start": 2381,
+  "book": "optech3",
+  "end": 2396
+ },
+ "P3-01": {
+  "part": "III",
+  "title": "Local Anesthesia of the Face",
+  "start": 2399,
+  "book": "optech3",
+  "end": 2420
+ },
+ "P3-02": {
+  "part": "III",
+  "title": "Management of Facial Lacerations",
+  "start": 2421,
+  "book": "optech3",
+  "end": 2433
+ },
+ "P3-03": {
+  "part": "III",
+  "title": "Scalp Reconstruction With Rotation Flaps",
+  "start": 2434,
+  "book": "optech3",
+  "end": 2441
+ },
+ "P3-04": {
+  "part": "III",
+  "title": "Scalp Reconstruction With Free Flaps",
+  "start": 2442,
+  "book": "optech3",
+  "end": 2454
+ },
+ "P3-05": {
+  "part": "III",
+  "title": "Scalp Reconstruction With Tissue Expansion",
+  "start": 2455,
+  "book": "optech3",
+  "end": 2464
+ },
+ "P3-06": {
+  "part": "III",
+  "title": "Calvarial Reconstruction With Split Rib Grafts",
+  "start": 2465,
+  "book": "optech3",
+  "end": 2472
+ },
+ "P3-07": {
+  "part": "III",
+  "title": "Calvarial Reconstruction With Split Calvarial Grafts",
+  "start": 2473,
+  "book": "optech3",
+  "end": 2481
+ },
+ "P3-08": {
+  "part": "III",
+  "title": "Free Fibula Flap for Midface Reconstruction",
+  "start": 2482,
+  "book": "optech3",
+  "end": 2506
+ },
+ "P3-09": {
+  "part": "III",
+  "title": "Soft Tissue Flaps for Maxillary Reconstruction",
+  "start": 2507,
+  "book": "optech3",
+  "end": 2531
+ },
+ "P3-10": {
+  "part": "III",
+  "title": "Mandible Reconstruction with Fibula Free Flap Using CAD/CAM Techniques",
+  "start": 2532,
+  "book": "optech3",
+  "end": 2550
+ },
+ "P3-11": {
+  "part": "III",
+  "title": "Mandible Reconstruction with Fibula Flap with Templates",
+  "start": 2551,
+  "book": "optech3",
+  "end": 2566
+ },
+ "P3-12": {
+  "part": "III",
+  "title": "Mandible Reconstruction With Scapula Flap",
+  "start": 2567,
+  "book": "optech3",
+  "end": 2589
+ },
+ "P3-13": {
+  "part": "III",
+  "title": "Lateral Mandible Reconstruction With Soft Tissue Flaps",
+  "start": 2590,
+  "book": "optech3",
+  "end": 2600
+ },
+ "P3-14": {
+  "part": "III",
+  "title": "Maxillomandibular Fixation",
+  "start": 2601,
+  "book": "optech3",
+  "end": 2606
+ },
+ "P3-15": {
+  "part": "III",
+  "title": "Repair of Lip Commissure Defects with Estlander Flaps",
+  "start": 2607,
+  "book": "optech3",
+  "end": 2615
+ },
+ "P3-16": {
+  "part": "III",
+  "title": "Repair of Lip Defects With Karapandzic Flaps",
+  "start": 2616,
+  "book": "optech3",
+  "end": 2622
+ },
+ "P3-17": {
+  "part": "III",
+  "title": "Repair of Lip Defects With the Abbe Flap",
+  "start": 2623,
+  "book": "optech3",
+  "end": 2632
+ },
+ "P3-18": {
+  "part": "III",
+  "title": "Lower Lip Reconstruction With the Nasolabial Flap",
+  "start": 2633,
+  "book": "optech3",
+  "end": 2643
+ },
+ "P3-19": {
+  "part": "III",
+  "title": "Lip Reconstruction With Radial Forearm Free Flap",
+  "start": 2644,
+  "book": "optech3",
+  "end": 2653
+ },
+ "P3-20": {
+  "part": "III",
+  "title": "Direct Closure and Lateral Cantholysis",
+  "start": 2654,
+  "book": "optech3",
+  "end": 2663
+ },
+ "P3-21": {
+  "part": "III",
+  "title": "Tenzel Semicircular Rotational Flap",
+  "start": 2664,
+  "book": "optech3",
+  "end": 2673
+ },
+ "P3-22": {
+  "part": "III",
+  "title": "Eyelid Reconstruction With the Hughes Flap or Cutler-Beard Flap",
+  "start": 2674,
+  "book": "optech3",
+  "end": 2684
+ },
+ "P3-23": {
+  "part": "III",
+  "title": "Lower Eyelid Reconstruction With Palatal Grafts",
+  "start": 2685,
+  "book": "optech3",
+  "end": 2696
+ },
+ "P3-24": {
+  "part": "III",
+  "title": "Lateral Tarsal Strip Canthoplasty",
+  "start": 2697,
+  "book": "optech3",
+  "end": 2704
+ },
+ "P3-25": {
+  "part": "III",
+  "title": "Cheek Reconstruction With Laterally or Medially Based Cervicofacial Flap",
+  "start": 2705,
+  "book": "optech3",
+  "end": 2718
+ },
+ "P3-26": {
+  "part": "III",
+  "title": "Cheek Reconstruction With Tissue Expanders",
+  "start": 2719,
+  "book": "optech3",
+  "end": 2734
+ },
+ "P3-27": {
+  "part": "III",
+  "title": "Cheek Reconstruction With Free Radial Forearm Flap",
+  "start": 2735,
+  "book": "optech3",
+  "end": 2746
+ },
+ "P3-28": {
+  "part": "III",
+  "title": "Cheek Reconstruction With Skin Grafts",
+  "start": 2747,
+  "book": "optech3",
+  "end": 2760
+ },
+ "P3-29": {
+  "part": "III",
+  "title": "Antia-Buch Flaps for Ear Reconstruction",
+  "start": 2761,
+  "book": "optech3",
+  "end": 2769
+ },
+ "P3-30": {
+  "part": "III",
+  "title": "Postauricular Flap for Ear Reconstruction",
+  "start": 2770,
+  "book": "optech3",
+  "end": 2779
+ },
+ "P3-31": {
+  "part": "III",
+  "title": "Reconstruction of the Ear Lobe",
+  "start": 2780,
+  "book": "optech3",
+  "end": 2788
+ },
+ "P3-32": {
+  "part": "III",
+  "title": "Wedge Reconstruction of Partial Auriculectomy Defects",
+  "start": 2789,
+  "book": "optech3",
+  "end": 2798
+ },
+ "P3-33": {
+  "part": "III",
+  "title": "Nasal Reconstruction With Banner Flaps, Bilobed Flaps, and Nasolabial Flaps",
+  "start": 2799,
+  "book": "optech3",
+  "end": 2815
+ },
+ "P3-34": {
+  "part": "III",
+  "title": "Nasal Reconstruction With Paramedian Forehead Flap",
+  "start": 2816,
+  "book": "optech3",
+  "end": 2840
+ },
+ "P3-35": {
+  "part": "III",
+  "title": "Septal Flaps for Nasal Lining",
+  "start": 2841,
+  "book": "optech3",
+  "end": 2853
+ },
+ "P3-36": {
+  "part": "III",
+  "title": "Radial Forearm Flap for Nasal Lining Reconstruction",
+  "start": 2854,
+  "book": "optech3",
+  "end": 2874
+ },
+ "P3-37": {
+  "part": "III",
+  "title": "Nasal Reconstruction With Skin Grafts and Composite Grafts",
+  "start": 2875,
+  "book": "optech3",
+  "end": 2883
+ },
+ "P3-38": {
+  "part": "III",
+  "title": "V-Y Advancement Flaps for Nasal Reconstruction",
+  "start": 2884,
+  "book": "optech3",
+  "end": 2895
+ },
+ "P3-39": {
+  "part": "III",
+  "title": "Facial Artery Perforator Flap",
+  "start": 2896,
+  "book": "optech3",
+  "end": 2906
+ },
+ "P3-40": {
+  "part": "III",
+  "title": "Facial Artery Musculo-Mucosal (FAMM) Flap",
+  "start": 2907,
+  "book": "optech3",
+  "end": 2919
+ },
+ "P3-41": {
+  "part": "III",
+  "title": "Free Flap for Hemi-Tongue Reconstruction",
+  "start": 2920,
+  "book": "optech3",
+  "end": 2943
+ },
+ "P3-42": {
+  "part": "III",
+  "title": "Floor of Mouth Reconstruction",
+  "start": 2944,
+  "book": "optech3",
+  "end": 2956
+ },
+ "P3-43": {
+  "part": "III",
+  "title": "Reconstruction of Total Glossectomy Defects",
+  "start": 2957,
+  "book": "optech3",
+  "end": 2967
+ },
+ "P3-44": {
+  "part": "III",
+  "title": "Reconstruction of Buccal Mucosal Defects",
+  "start": 2968,
+  "book": "optech3",
+  "end": 2988
+ },
+ "P3-45": {
+  "part": "III",
+  "title": "Jejunum Flap for Pharyngeal Reconstruction",
+  "start": 2989,
+  "book": "optech3",
+  "end": 3005
+ },
+ "P3-46": {
+  "part": "III",
+  "title": "Anterolateral Thigh Flap for Pharyngoesophageal Reconstruction",
+  "start": 3006,
+  "book": "optech3",
+  "end": 3022
+ },
+ "P3-47": {
+  "part": "III",
+  "title": "Pectoralis Major Flap for Pharyngeal Reconstruction",
+  "start": 3023,
+  "book": "optech3",
+  "end": 3034
+ },
+ "P3-48": {
+  "part": "III",
+  "title": "Supraclavicular Island Flap for Oropharyngeal Reconstruction",
+  "start": 3035,
+  "book": "optech3",
+  "end": 3047
+ },
+ "P3-49": {
+  "part": "III",
+  "title": "Facial Reanimation in the Oncologic Patient Using Nerve Grafts and Nerve Transfers",
+  "start": 3048,
+  "book": "optech3",
+  "end": 3066
+ },
+ "P3-50": {
+  "part": "III",
+  "title": "Temporalis Flap and Lengthening Temporalis Myoplasty for Facial Paralysis",
+  "start": 3067,
+  "book": "optech3",
+  "end": 3088
+ },
+ "P3-51": {
+  "part": "III",
+  "title": "Labb Procedure: Lengthening Temporalis Myoplasty",
+  "start": 3089,
+  "book": "optech3",
+  "end": 3101
+ },
+ "P3-52": {
+  "part": "III",
+  "title": "Babysitter Nerves for Facial Reanimation",
+  "start": 3102,
+  "book": "optech3",
+  "end": 3123
+ },
+ "P3-53": {
+  "part": "III",
+  "title": "Gold Weight Insertion for Upper Eyelid Reanimation",
+  "start": 3124,
+  "book": "optech3",
+  "end": 3130
+ },
+ "P4-01": {
+  "part": "IV",
+  "title": "Transaxillary Breast Augmentation",
+  "start": 3134,
+  "book": "optech3",
+  "end": 3150
+ },
+ "P4-02": {
+  "part": "IV",
+  "title": "Breast Augmentation: Subglandular, Subfascial, and Submuscular Implant Placement",
+  "start": 3151,
+  "book": "optech3",
+  "end": 3195
+ },
+ "P4-03": {
+  "part": "IV",
+  "title": "Breast Augmentation Plane: Dual Plane",
+  "start": 3196,
+  "book": "optech3",
+  "end": 3208
+ },
+ "P4-04": {
+  "part": "IV",
+  "title": "Breast Augmentation with Round and Anatomic Implants",
+  "start": 3209,
+  "book": "optech3",
+  "end": 3227
+ },
+ "P4-05": {
+  "part": "IV",
+  "title": "Female to Male Transgender Breast Surgery",
+  "start": 3228,
+  "book": "optech3",
+  "end": 3235
+ },
+ "P4-06": {
+  "part": "IV",
+  "title": "Mastopexy: Periareolar, Vertical, and Wise Pattern",
+  "start": 3236,
+  "book": "optech3",
+  "end": 3257
+ },
+ "P4-07": {
+  "part": "IV",
+  "title": "Reduction Mammaplasty",
+  "start": 3258,
+  "book": "optech3",
+  "end": 3269
+ },
+ "P4-08": {
+  "part": "IV",
+  "title": "Inferior Pedicle",
+  "start": 3270,
+  "book": "optech3",
+  "end": 3282
+ },
+ "P4-09": {
+  "part": "IV",
+  "title": "Breast Reduction with Free Nipple Graft",
+  "start": 3283,
+  "book": "optech3",
+  "end": 3294
+ },
+ "P4-10": {
+  "part": "IV",
+  "title": "Gynecomastia",
+  "start": 3295,
+  "book": "optech3",
+  "end": 3310
+ },
+ "P4-11": {
+  "part": "IV",
+  "title": "Partial Breast Reconstruction With Local Tissue Rearrangement",
+  "start": 3311,
+  "book": "optech3",
+  "end": 3323
+ },
+ "P4-12": {
+  "part": "IV",
+  "title": "Local Flaps in Partial Breast Reconstruction",
+  "start": 3324,
+  "book": "optech3",
+  "end": 3344
+ },
+ "P4-13": {
+  "part": "IV",
+  "title": "Delayed Tissue Expansion",
+  "start": 3345,
+  "book": "optech3",
+  "end": 3352
+ },
+ "P4-14": {
+  "part": "IV",
+  "title": "Tissue Expander with Acellular Dermal Matrix",
+  "start": 3353,
+  "book": "optech3",
+  "end": 3365
+ },
+ "P4-15": {
+  "part": "IV",
+  "title": "Immediate Tissue Expander",
+  "start": 3366,
+  "book": "optech3",
+  "end": 3385
+ },
+ "P4-16": {
+  "part": "IV",
+  "title": "Replacement of Expander with Permanent Implant",
+  "start": 3386,
+  "book": "optech3",
+  "end": 3397
+ },
+ "P4-17": {
+  "part": "IV",
+  "title": "Direct-to-Implant Breast Reconstruction",
+  "start": 3398,
+  "book": "optech3",
+  "end": 3410
+ },
+ "P4-18": {
+  "part": "IV",
+  "title": "Latissimus Flap",
+  "start": 3411,
+  "book": "optech3",
+  "end": 3419
+ },
+ "P4-19": {
+  "part": "IV",
+  "title": "TRAM",
+  "start": 3420,
+  "book": "optech3",
+  "end": 3431
+ },
+ "P4-20": {
+  "part": "IV",
+  "title": "Free TRAM",
+  "start": 3432,
+  "book": "optech3",
+  "end": 3454
+ },
+ "P4-21": {
+  "part": "IV",
+  "title": "Muscle-Sparing Free Transverse Rectus Abdominis Myocutaneous (TRAM) Flap",
+  "start": 3455,
+  "book": "optech3",
+  "end": 3470
+ },
+ "P4-22": {
+  "part": "IV",
+  "title": "DIEP Flap Breast Reconstruction",
+  "start": 3471,
+  "book": "optech3",
+  "end": 3494
+ },
+ "P4-23": {
+  "part": "IV",
+  "title": "Abdominal Breast Reconstruction Using a SIEA Flap Approach",
+  "start": 3495,
+  "book": "optech3",
+  "end": 3515
+ },
+ "P4-24": {
+  "part": "IV",
+  "title": "Recipient Vessel Exposure—Internal Mammary and Thoracodorsal",
+  "start": 3516,
+  "book": "optech3",
+  "end": 3528
+ },
+ "P4-25": {
+  "part": "IV",
+  "title": "Inferior Gluteal Artery Perforator Flap Breast Reconstruction",
+  "start": 3529,
+  "book": "optech3",
+  "end": 3543
+ },
+ "P4-26": {
+  "part": "IV",
+  "title": "Superior Gluteal Artery Perforator Flap Breast Reconstruction",
+  "start": 3544,
+  "book": "optech3",
+  "end": 3556
+ },
+ "P4-27": {
+  "part": "IV",
+  "title": "Profunda Artery Perforator Flap for Breast Reconstruction",
+  "start": 3557,
+  "book": "optech3",
+  "end": 3569
+ },
+ "P4-28": {
+  "part": "IV",
+  "title": "Transverse Upper Gracilis Flap for Breast Reconstruction",
+  "start": 3570,
+  "book": "optech3",
+  "end": 3583
+ },
+ "P4-29": {
+  "part": "IV",
+  "title": "Skate Flap for Nipple Reconstruction",
+  "start": 3584,
+  "book": "optech3",
+  "end": 3598
+ },
+ "P4-30": {
+  "part": "IV",
+  "title": "C-V Flap for Nipple Reconstruction",
+  "start": 3599,
+  "book": "optech3",
+  "end": 3606
+ },
+ "P4-31": {
+  "part": "IV",
+  "title": "Nipple Reconstruction",
+  "start": 3607,
+  "book": "optech3",
+  "end": 3616
+ },
+ "P4-32": {
+  "part": "IV",
+  "title": "Low-Volume Fat Grafting for Contour Correction",
+  "start": 3617,
+  "book": "optech3",
+  "end": 3630
+ },
+ "P4-33": {
+  "part": "IV",
+  "title": "Large-Volume Fat Grafting for the Breast",
+  "start": 3631,
+  "book": "optech3",
+  "end": 3643
+ },
+ "P4-34": {
+  "part": "IV",
+  "title": "Lymphedema Microsurgery for Breast Cancer Related Upper Limb Lymphedema",
+  "start": 3644,
+  "book": "optech3",
+  "end": 3667
+ },
+ "P5-01": {
+  "part": "V",
+  "title": "Pectoralis Flap for Chest Wall Reconstruction",
+  "start": 3670,
+  "book": "optech3",
+  "end": 3687
+ },
+ "P5-02": {
+  "part": "V",
+  "title": "Sternal Debridement and Application of Muscle Flaps",
+  "start": 3688,
+  "book": "optech3",
+  "end": 3701
+ },
+ "P5-03": {
+  "part": "V",
+  "title": "Rectus Abdominis Flap for Thoracic Reconstruction",
+  "start": 3702,
+  "book": "optech3",
+  "end": 3711
+ },
+ "P5-04": {
+  "part": "V",
+  "title": "Omental Flap for Thoracic Reconstruction",
+  "start": 3712,
+  "book": "optech3",
+  "end": 3739
+ },
+ "P5-05": {
+  "part": "V",
+  "title": "Latissimus Dorsi Flap for Chest Wall Defects",
+  "start": 3740,
+  "book": "optech3",
+  "end": 3750
+ },
+ "P5-06": {
+  "part": "V",
+  "title": "Serratus Anterior Flap for Chest Wall Reconstruction",
+  "start": 3751,
+  "book": "optech3",
+  "end": 3768
+ },
+ "P5-07": {
+  "part": "V",
+  "title": "Hernia Repair With Open Component Separation",
+  "start": 3769,
+  "book": "optech3",
+  "end": 3785
+ },
+ "P5-08": {
+  "part": "V",
+  "title": "Ventral Hernia: Component Separation Technique",
+  "start": 3786,
+  "book": "optech3",
+  "end": 3806
+ },
+ "P5-09": {
+  "part": "V",
+  "title": "Abdominal Hernia Reconstruction With Synthetic and Biologic Mesh",
+  "start": 3807,
+  "book": "optech3",
+  "end": 3825
+ },
+ "P5-10": {
+  "part": "V",
+  "title": "Rectus Femoris Flap for Abdominal Wall Reconstruction",
+  "start": 3826,
+  "book": "optech3",
+  "end": 3841
+ },
+ "P5-11": {
+  "part": "V",
+  "title": "Lower Abdominal Wall Reconstruction With Lateral Thigh-Based Flaps",
+  "start": 3842,
+  "book": "optech3",
+  "end": 3862
+ },
+ "P5-12": {
+  "part": "V",
+  "title": "Abdominoplasty",
+  "start": 3863,
+  "book": "optech3",
+  "end": 3878
+ },
+ "P5-13": {
+  "part": "V",
+  "title": "Abdominal Panniculectomy",
+  "start": 3879,
+  "book": "optech3",
+  "end": 3895
+ },
+ "P5-14": {
+  "part": "V",
+  "title": "Abdominal Panniculectomy in Super Obese Patients",
+  "start": 3896,
+  "book": "optech3",
+  "end": 3902
+ },
+ "P5-15": {
+  "part": "V",
+  "title": "Buttock Lift",
+  "start": 3903,
+  "book": "optech3",
+  "end": 3918
+ },
+ "P5-16": {
+  "part": "V",
+  "title": "Circumferential Body Lift",
+  "start": 3919,
+  "book": "optech3",
+  "end": 3930
+ },
+ "P5-17": {
+  "part": "V",
+  "title": "Lower Posterior Torso and Buttock Sculpting",
+  "start": 3931,
+  "book": "optech3",
+  "end": 3957
+ },
+ "P5-18": {
+  "part": "V",
+  "title": "Gynecomastia Procedures after Massive Weight Loss",
+  "start": 3958,
+  "book": "optech3",
+  "end": 3967
+ },
+ "P5-19": {
+  "part": "V",
+  "title": "Mons Pubis Reduction",
+  "start": 3968,
+  "book": "optech3",
+  "end": 3978
+ },
+ "P5-20": {
+  "part": "V",
+  "title": "Upper Arm Lift (Brachioplasty)",
+  "start": 3979,
+  "book": "optech3",
+  "end": 3988
+ },
+ "P5-21": {
+  "part": "V",
+  "title": "Upper Thigh Lift",
+  "start": 3989,
+  "book": "optech3",
+  "end": 4002
+ },
+ "P5-22": {
+  "part": "V",
+  "title": "Vertical Rectus Abdominis Myocutaneous Flap for Perineal Reconstruction",
+  "start": 4003,
+  "book": "optech3",
+  "end": 4013
+ },
+ "P5-23": {
+  "part": "V",
+  "title": "Gluteal Thigh Flap for Perineal Reconstruction",
+  "start": 4014,
+  "book": "optech3",
+  "end": 4021
+ },
+ "P5-24": {
+  "part": "V",
+  "title": "Omental Flap for Pelvic Floor Reconstruction",
+  "start": 4022,
+  "book": "optech3",
+  "end": 4038
+ },
+ "P5-25": {
+  "part": "V",
+  "title": "Posterior Labial Artery Flap for Vulvar and Vaginal Reconstruction",
+  "start": 4039,
+  "book": "optech3",
+  "end": 4047
+ },
+ "P5-26": {
+  "part": "V",
+  "title": "Vertical Rectus Abdominis Flap for Perineal Reconstruction",
+  "start": 4048,
+  "book": "optech3",
+  "end": 4061
+ },
+ "P5-27": {
+  "part": "V",
+  "title": "Gracilis Flap for Perineal and Vaginal Reconstruction",
+  "start": 4062,
+  "book": "optech3",
+  "end": 4076
+ },
+ "P5-28": {
+  "part": "V",
+  "title": "Gender-Affirming Surgery",
+  "start": 4077,
+  "book": "optech3",
+  "end": 4103
+ },
+ "P5-29": {
+  "part": "V",
+  "title": "Gluteal Flaps for Sacral Pressure Injuries",
+  "start": 4104,
+  "book": "optech3",
+  "end": 4120
+ },
+ "P5-30": {
+  "part": "V",
+  "title": "Posterior Thigh and Hamstring Flaps for Ischial Ulcers",
+  "start": 4121,
+  "book": "optech3",
+  "end": 4144
+ },
+ "P5-31": {
+  "part": "V",
+  "title": "Tensor Fascia Lata Flaps for Trochanteric Ulcers",
+  "start": 4145,
+  "book": "optech3",
+  "end": 4160
+ },
+ "P5-32": {
+  "part": "V",
+  "title": "Repair of Flank and Lumbar Defects",
+  "start": 4161,
+  "book": "optech3",
+  "end": 4176
+ },
+ "P5-33": {
+  "part": "V",
+  "title": "Erector Spinae (Paraspinous) Muscle Flap",
+  "start": 4177,
+  "book": "optech3",
+  "end": 4184
+ },
+ "P5-34": {
+  "part": "V",
+  "title": "Trapezius Muscle Flap",
+  "start": 4185,
+  "book": "optech3",
+  "end": 4194
+ },
+ "P5-35": {
+  "part": "V",
+  "title": "Superior Gluteal Artery Perforator Flap",
+  "start": 4195,
+  "book": "optech3",
+  "end": 4203
+ },
+ "P5-36": {
+  "part": "V",
+  "title": "Tissue Expansion for Trunk Defects",
+  "start": 4204,
+  "book": "optech3",
+  "end": 4214
+ },
+ "P5-37": {
+  "part": "V",
+  "title": "Keystone Flaps",
+  "start": 4215,
+  "book": "optech3",
+  "end": 4228
+ },
+ "P5-38": {
+  "part": "V",
+  "title": "Treatment of Axillary Hyperhidrosis",
+  "start": 4229,
+  "book": "optech3",
+  "end": 4237
+ },
+ "P6-01": {
+  "part": "VI",
+  "title": "Anesthesia and Emergency Procedures",
+  "start": 4240,
+  "book": "optech3",
+  "end": 4253
+ },
+ "P6-02": {
+  "part": "VI",
+  "title": "Fasciotomy for Compartment Syndrome of the Hand and Forearm",
+  "start": 4254,
+  "book": "optech3",
+  "end": 4269
+ },
+ "P6-03": {
+  "part": "VI",
+  "title": "Revision Amputation and Shortening of the Digit",
+  "start": 4270,
+  "book": "optech3",
+  "end": 4279
+ },
+ "P6-04": {
+  "part": "VI",
+  "title": "Drainage of Septic Flexor Tenosynovitis",
+  "start": 4280,
+  "book": "optech3",
+  "end": 4290
+ },
+ "P6-05": {
+  "part": "VI",
+  "title": "Distal Phalanx Fractures",
+  "start": 4291,
+  "book": "optech3",
+  "end": 4302
+ },
+ "P6-06": {
+  "part": "VI",
+  "title": "Proximal Phalanx Fractures",
+  "start": 4303,
+  "book": "optech3",
+  "end": 4316
+ },
+ "P6-07": {
+  "part": "VI",
+  "title": "Metacarpal Shaft Fractures",
+  "start": 4317,
+  "book": "optech3",
+  "end": 4336
+ },
+ "P6-08": {
+  "part": "VI",
+  "title": "Open Reduction for Carpometacarpal Joint Dislocation",
+  "start": 4337,
+  "book": "optech3",
+  "end": 4348
+ },
+ "P6-09": {
+  "part": "VI",
+  "title": "Reconstruction of Acute and Chronic Ulnar Collateral Ligament Injuries of the Thumb",
+  "start": 4349,
+  "book": "optech3",
+  "end": 4366
+ },
+ "P6-10": {
+  "part": "VI",
+  "title": "Closed Reduction and Fixation of Bennett and Rolando Fractures",
+  "start": 4367,
+  "book": "optech3",
+  "end": 4379
+ },
+ "P6-11": {
+  "part": "VI",
+  "title": "Volar Plate Arthroplasty of the Proximal Interphalangeal Joint",
+  "start": 4380,
+  "book": "optech3",
+  "end": 4394
+ },
+ "P6-12": {
+  "part": "VI",
+  "title": "Hemihamate Arthroplasty for the Proximal Interphalangeal Joint Fracture Dislocation",
+  "start": 4395,
+  "book": "optech3",
+  "end": 4416
+ },
+ "P6-13": {
+  "part": "VI",
+  "title": "Thumb Carpometacarpal Joint Fusion With Locking Plates",
+  "start": 4417,
+  "book": "optech3",
+  "end": 4434
+ },
+ "P6-14": {
+  "part": "VI",
+  "title": "Arthroscopic Examination of the Wrist",
+  "start": 4435,
+  "book": "optech3",
+  "end": 4461
+ },
+ "P6-15": {
+  "part": "VI",
+  "title": "Ligament Reconstruction for Chronic Scapholunate Dissociation",
+  "start": 4462,
+  "book": "optech3",
+  "end": 4477
+ },
+ "P6-16": {
+  "part": "VI",
+  "title": "Lunotriquetral Ligament Reconstruction Using a Slip of the Extensor Carpi Ulnaris Tendon",
+  "start": 4478,
+  "book": "optech3",
+  "end": 4496
+ },
+ "P6-17": {
+  "part": "VI",
+  "title": "Fixation of Acute Scaphoid Fractures",
+  "start": 4497,
+  "book": "optech3",
+  "end": 4515
+ },
+ "P6-18": {
+  "part": "VI",
+  "title": "Scaphoid Nonunion: Nonvascularized Bone Reconstruction",
+  "start": 4516,
+  "book": "optech3",
+  "end": 4529
+ },
+ "P6-19": {
+  "part": "VI",
+  "title": "Scaphoid Fracture Nonunion: Vascularized Bone Reconstruction",
+  "start": 4530,
+  "book": "optech3",
+  "end": 4551
+ },
+ "P6-20": {
+  "part": "VI",
+  "title": "Open Reduction and Fixation of Acute Perilunate Fracture Dislocation",
+  "start": 4552,
+  "book": "optech3",
+  "end": 4575
+ },
+ "P6-21": {
+  "part": "VI",
+  "title": "Dorsal Capsulodesis for Scapholunate Stabilization with Extensor Carpi Radialis Longus Tenodesis",
+  "start": 4576,
+  "book": "optech3",
+  "end": 4589
+ },
+ "P6-22": {
+  "part": "VI",
+  "title": "Proximal Row Carpectomy",
+  "start": 4590,
+  "book": "optech3",
+  "end": 4607
+ },
+ "P6-23": {
+  "part": "VI",
+  "title": "Distal Radius Fractures",
+  "start": 4608,
+  "book": "optech3",
+  "end": 4648
+ },
+ "P6-24": {
+  "part": "VI",
+  "title": "Rheumatoid Arthritis of the Hand and Wrist",
+  "start": 4649,
+  "book": "optech3",
+  "end": 4700
+ },
+ "P6-25": {
+  "part": "VI",
+  "title": "Degenerative Disease of the Hand and Wrist",
+  "start": 4701,
+  "book": "optech3",
+  "end": 4742
+ },
+ "P6-26": {
+  "part": "VI",
+  "title": "Carpal Tunnel Release",
+  "start": 4743,
+  "book": "optech3",
+  "end": 4764
+ },
+ "P6-27": {
+  "part": "VI",
+  "title": "Ulnar Tunnel Syndrome",
+  "start": 4765,
+  "book": "optech3",
+  "end": 4778
+ },
+ "P6-28": {
+  "part": "VI",
+  "title": "Cubital Tunnel Syndrome",
+  "start": 4779,
+  "book": "optech3",
+  "end": 4798
+ },
+ "P6-29": {
+  "part": "VI",
+  "title": "Radial Tunnel Decompression",
+  "start": 4799,
+  "book": "optech3",
+  "end": 4809
+ },
+ "P6-30": {
+  "part": "VI",
+  "title": "Primary Nerve Repair and Nerve Graft for Traumatic Nerve Injuries",
+  "start": 4810,
+  "book": "optech3",
+  "end": 4826
+ },
+ "P6-31": {
+  "part": "VI",
+  "title": "Tendon Transfers for Median Nerve Injury",
+  "start": 4827,
+  "book": "optech3",
+  "end": 4840
+ },
+ "P6-32": {
+  "part": "VI",
+  "title": "Tendon Transfers for Ulnar Nerve Injury",
+  "start": 4841,
+  "book": "optech3",
+  "end": 4856
+ },
+ "P6-33": {
+  "part": "VI",
+  "title": "Tendon Transfers for Radial Nerve Injury",
+  "start": 4857,
+  "book": "optech3",
+  "end": 4869
+ },
+ "P6-34": {
+  "part": "VI",
+  "title": "Tendon Transfers for Combined Median and Ulnar Nerve Injury",
+  "start": 4870,
+  "book": "optech3",
+  "end": 4897
+ },
+ "P6-35": {
+  "part": "VI",
+  "title": "Distal Anterior Interosseous Nerve Transfer to Motor Branch of Ulnar Nerve",
+  "start": 4898,
+  "book": "optech3",
+  "end": 4907
+ },
+ "P6-36": {
+  "part": "VI",
+  "title": "Nerve Transfers for High Radial Nerve Palsy",
+  "start": 4908,
+  "book": "optech3",
+  "end": 4920
+ },
+ "P6-37": {
+  "part": "VI",
+  "title": "Acute Repair of Flexor Tendon Injuries",
+  "start": 4921,
+  "book": "optech3",
+  "end": 4936
+ },
+ "P6-38": {
+  "part": "VI",
+  "title": "Repair of Multiple Flexor Tendon Injury at Wrist Zone V (Spaghetti Wrist)",
+  "start": 4937,
+  "book": "optech3",
+  "end": 4945
+ },
+ "P6-39": {
+  "part": "VI",
+  "title": "Staged Flexor Tendon Grafting and Pulley Reconstruction",
+  "start": 4946,
+  "book": "optech3",
+  "end": 4962
+ },
+ "P6-40": {
+  "part": "VI",
+  "title": "Tenolysis of Flexor Tendons",
+  "start": 4963,
+  "book": "optech3",
+  "end": 4974
+ },
+ "P6-41": {
+  "part": "VI",
+  "title": "Acute Repair of Extensor Tendon Injuries in Zones I to VI",
+  "start": 4975,
+  "book": "optech3",
+  "end": 4992
+ },
+ "P6-42": {
+  "part": "VI",
+  "title": "Stabilization of Extensor Carpi Ulnaris Tendon Subluxation With Extensor Retinaculum",
+  "start": 4993,
+  "book": "optech3",
+  "end": 5004
+ },
+ "P6-43": {
+  "part": "VI",
+  "title": "Trigger Finger Release",
+  "start": 5005,
+  "book": "optech3",
+  "end": 5011
+ },
+ "P6-44": {
+  "part": "VI",
+  "title": "First Dorsal Compartment (de Quervain) Release",
+  "start": 5012,
+  "book": "optech3",
+  "end": 5017
+ },
+ "P6-45": {
+  "part": "VI",
+  "title": "Flap Coverage of Fingertip Injuries",
+  "start": 5018,
+  "book": "optech3",
+  "end": 5039
+ },
+ "P6-46": {
+  "part": "VI",
+  "title": "Flap Coverage of Thumb Defects",
+  "start": 5040,
+  "book": "optech3",
+  "end": 5057
+ },
+ "P6-47": {
+  "part": "VI",
+  "title": "Reverse Flow Radial Forearm Flap",
+  "start": 5058,
+  "book": "optech3",
+  "end": 5071
+ },
+ "P6-48": {
+  "part": "VI",
+  "title": "Ulnar Artery Perforator Flap",
+  "start": 5072,
+  "book": "optech3",
+  "end": 5086
+ },
+ "P6-49": {
+  "part": "VI",
+  "title": "Posterior Interosseous Artery Flap",
+  "start": 5087,
+  "book": "optech3",
+  "end": 5106
+ },
+ "P6-50": {
+  "part": "VI",
+  "title": "Free Lateral Arm Flap",
+  "start": 5107,
+  "book": "optech3",
+  "end": 5107,
+  "missing_pages": [
+   5107
+  ]
+ },
+ "P6-51": {
+  "part": "VI",
+  "title": "Pedicled and Free Groin Flap",
+  "start": 5108,
+  "book": "optech3",
+  "end": 5123
+ },
+ "P6-52": {
+  "part": "VI",
+  "title": "Free Anterolateral Thigh Flap",
+  "start": 5124,
+  "book": "optech3",
+  "end": 5131
+ },
+ "P6-53": {
+  "part": "VI",
+  "title": "Revascularization and Replantation of Digits",
+  "start": 5132,
+  "book": "optech3",
+  "end": 5151
+ },
+ "P6-54": {
+  "part": "VI",
+  "title": "Digital Artery Sympathectomy",
+  "start": 5152,
+  "book": "optech3",
+  "end": 5159
+ },
+ "P6-55": {
+  "part": "VI",
+  "title": "Ulnar Artery to Superficial Arch Bypass With a Vein Graft for Ulnar Artery Thrombosis",
+  "start": 5160,
+  "book": "optech3",
+  "end": 5178
+ },
+ "P6-56": {
+  "part": "VI",
+  "title": "Second Toe to Thumb Transfer",
+  "start": 5179,
+  "book": "optech3",
+  "end": 5195
+ },
+ "P6-57": {
+  "part": "VI",
+  "title": "Dupuytren Contracture",
+  "start": 5196,
+  "book": "optech3",
+  "end": 5220
+ },
+ "P6-58": {
+  "part": "VI",
+  "title": "Elbow Extension Procedures",
+  "start": 5221,
+  "book": "optech3",
+  "end": 5242
+ },
+ "P6-59": {
+  "part": "VI",
+  "title": "Wrist Extension Procedures",
+  "start": 5243,
+  "book": "optech3",
+  "end": 5253
+ },
+ "P6-60": {
+  "part": "VI",
+  "title": "Finger Extension Procedures",
+  "start": 5254,
+  "book": "optech3",
+  "end": 5263
+ },
+ "P6-61": {
+  "part": "VI",
+  "title": "Lateral Key Pinch Reconstruction",
+  "start": 5264,
+  "book": "optech3",
+  "end": 5272
+ },
+ "P6-62": {
+  "part": "VI",
+  "title": "Grasp Improvement Procedures",
+  "start": 5273,
+  "book": "optech3",
+  "end": 5286
+ },
+ "P6-63": {
+  "part": "VI",
+  "title": "Release of Finger Syndactyly Using Dorsal Rectangular Flap",
+  "start": 5287,
+  "book": "optech3",
+  "end": 5305
+ },
+ "P6-64": {
+  "part": "VI",
+  "title": "Hypoplastic Thumb Reconstruction",
+  "start": 5306,
+  "book": "optech3",
+  "end": 5326
+ },
+ "P6-65": {
+  "part": "VI",
+  "title": "Reconstruction of Radial Polydactyly",
+  "start": 5327,
+  "book": "optech3",
+  "end": 5346
+ },
+ "P6-66": {
+  "part": "VI",
+  "title": "Index Finger Pollicization for Hypoplastic Thumb",
+  "start": 5347,
+  "book": "optech3",
+  "end": 5361
+ },
+ "P6-67": {
+  "part": "VI",
+  "title": "Second Toe-to-Thumb Transfer for Hypoplastic Thumb",
+  "start": 5362,
+  "book": "optech3",
+  "end": 5382
+ },
+ "P6-68": {
+  "part": "VI",
+  "title": "Reconstruction of Amniotic Constriction Bands",
+  "start": 5383,
+  "book": "optech3",
+  "end": 5398
+ },
+ "P6-69": {
+  "part": "VI",
+  "title": "Centralization for Radial Longitudinal Deficiency",
+  "start": 5399,
+  "book": "optech3",
+  "end": 5419
+ },
+ "P6-70": {
+  "part": "VI",
+  "title": "Excision of Vascular Malformation of the Hand",
+  "start": 5420,
+  "book": "optech3",
+  "end": 5428
+ },
+ "P6-71": {
+  "part": "VI",
+  "title": "Lumps and Bumps of the Hand and Wrist",
+  "start": 5429,
+  "book": "optech3",
+  "end": 5444
+ },
+ "P6-72": {
+  "part": "VI",
+  "title": "Excision of Glomus Tumors",
+  "start": 5445,
+  "book": "optech3",
+  "end": 5454
+ },
+ "P6-73": {
+  "part": "VI",
+  "title": "Excision of Hemangioma of the Hand",
+  "start": 5455,
+  "book": "optech3",
+  "end": 5462
+ },
+ "P6-74": {
+  "part": "VI",
+  "title": "Excision of Metacarpal Enchondroma",
+  "start": 5463,
+  "book": "optech3",
+  "end": 5469
+ },
+ "P6-75": {
+  "part": "VI",
+  "title": "Excision of Peripheral Nerve Schwannoma",
+  "start": 5470,
+  "book": "optech3",
+  "end": 5477
+ },
+ "P6-76": {
+  "part": "VI",
+  "title": "Excision of Malignant Skin Tumors",
+  "start": 5478,
+  "book": "optech3",
+  "end": 5490
+ },
+ "P7-01": {
+  "part": "VII",
+  "title": "Femoral and Adductor Canal Blocks",
+  "start": 5494,
+  "book": "optech3",
+  "end": 5505
+ },
+ "P7-02": {
+  "part": "VII",
+  "title": "Popliteal Nerve Blocks",
+  "start": 5506,
+  "book": "optech3",
+  "end": 5523
+ },
+ "P7-03": {
+  "part": "VII",
+  "title": "Ankle Block",
+  "start": 5524,
+  "book": "optech3",
+  "end": 5531
+ },
+ "P7-04": {
+  "part": "VII",
+  "title": "Epidural Anesthesia",
+  "start": 5532,
+  "book": "optech3",
+  "end": 5544
+ },
+ "P7-05": {
+  "part": "VII",
+  "title": "Fasciotomy of the Thigh, Lower Leg, and Foot",
+  "start": 5545,
+  "book": "optech3",
+  "end": 5553
+ },
+ "P7-06": {
+  "part": "VII",
+  "title": "Drainage of Abscesses of Lower Leg and Foot",
+  "start": 5554,
+  "book": "optech3",
+  "end": 5560
+ },
+ "P7-07": {
+  "part": "VII",
+  "title": "Excision of Soft Tissue Tumors of the Foot and Ankle",
+  "start": 5561,
+  "book": "optech3",
+  "end": 5570
+ },
+ "P7-08": {
+  "part": "VII",
+  "title": "Ankle and Foot Bone Tumors",
+  "start": 5571,
+  "book": "optech3",
+  "end": 5586
+ },
+ "P7-09": {
+  "part": "VII",
+  "title": "Debridement of Soft Tissue Infections of the Foot and Ankle",
+  "start": 5587,
+  "book": "optech3",
+  "end": 5593
+ },
+ "P7-10": {
+  "part": "VII",
+  "title": "Debridement of Infected Bone of the Foot and Ankle",
+  "start": 5594,
+  "book": "optech3",
+  "end": 5600
+ },
+ "P7-11": {
+  "part": "VII",
+  "title": "Bony Reconstruction of Foot and Ankle (Bone Grafts)",
+  "start": 5601,
+  "book": "optech3",
+  "end": 5618
+ },
+ "P7-12": {
+  "part": "VII",
+  "title": "Reconstruction of the Forefoot",
+  "start": 5619,
+  "book": "optech3",
+  "end": 5640
+ },
+ "P7-13": {
+  "part": "VII",
+  "title": "The Medial Plantar Flap",
+  "start": 5641,
+  "book": "optech3",
+  "end": 5652
+ },
+ "P7-14": {
+  "part": "VII",
+  "title": "Reconstruction of Heel and Plantar Defects: Free Flap",
+  "start": 5653,
+  "book": "optech3",
+  "end": 5674
+ },
+ "P7-15": {
+  "part": "VII",
+  "title": "The Reverse Sural Artery Flap for Lower Extremity Reconstruction",
+  "start": 5675,
+  "book": "optech3",
+  "end": 5682
+ },
+ "P7-16": {
+  "part": "VII",
+  "title": "Ankle Reconstruction With Free Flap",
+  "start": 5683,
+  "book": "optech3",
+  "end": 5700
+ },
+ "P7-17": {
+  "part": "VII",
+  "title": "Vascular Reconstruction of Lower Extremity, Foot, and Ankle",
+  "start": 5701,
+  "book": "optech3",
+  "end": 5716
+ },
+ "P7-18": {
+  "part": "VII",
+  "title": "Management of Diabetic Foot Ulcers",
+  "start": 5717,
+  "book": "optech3",
+  "end": 5721
+ },
+ "P7-19": {
+  "part": "VII",
+  "title": "Nerve Repair and ReconstructionPeroneal Nerve",
+  "start": 5722,
+  "book": "optech3",
+  "end": 5735
+ },
+ "P7-20": {
+  "part": "VII",
+  "title": "Achilles Tendon Reconstruction",
+  "start": 5736,
+  "book": "optech3",
+  "end": 5746
+ },
+ "P7-21": {
+  "part": "VII",
+  "title": "Excision of Soft Tissue Tumors of the Lower Leg",
+  "start": 5747,
+  "book": "optech3",
+  "end": 5754
+ },
+ "P7-22": {
+  "part": "VII",
+  "title": "Excision of Bone Tumors of the Lower Leg",
+  "start": 5755,
+  "book": "optech3",
+  "end": 5764
+ },
+ "P7-23": {
+  "part": "VII",
+  "title": "Debridement of Soft Tissue Infections of the Lower Leg",
+  "start": 5765,
+  "book": "optech3",
+  "end": 5775
+ },
+ "P7-24": {
+  "part": "VII",
+  "title": "Tibial Reconstruction",
+  "start": 5776,
+  "book": "optech3",
+  "end": 5790
+ },
+ "P7-25": {
+  "part": "VII",
+  "title": "Soft Tissue Coverage of Lower LegFree Flap",
+  "start": 5791,
+  "book": "optech3",
+  "end": 5809
+ },
+ "P7-26": {
+  "part": "VII",
+  "title": "Soft Tissue Coverage of Lower LegSoleus Flap",
+  "start": 5810,
+  "book": "optech3",
+  "end": 5821
+ },
+ "P7-27": {
+  "part": "VII",
+  "title": "Nerve Repair and Reconstruction Tibial Nerve",
+  "start": 5822,
+  "book": "optech3",
+  "end": 5833
+ },
+ "P7-28": {
+  "part": "VII",
+  "title": "Excision of Soft Tissue Tumors of the Knee",
+  "start": 5834,
+  "book": "optech3",
+  "end": 5841
+ },
+ "P7-29": {
+  "part": "VII",
+  "title": "Excision of Bone Tumors of the Knee",
+  "start": 5842,
+  "book": "optech3",
+  "end": 5853
+ },
+ "P7-30": {
+  "part": "VII",
+  "title": "Bony and Soft Tissue Debridement Around the Knee",
+  "start": 5854,
+  "book": "optech3",
+  "end": 5874
+ },
+ "P7-31": {
+  "part": "VII",
+  "title": "Bone Reconstruction of the Knee",
+  "start": 5875,
+  "book": "optech3",
+  "end": 5897
+ },
+ "P7-32": {
+  "part": "VII",
+  "title": "Soft Tissue Coverage of the Knee: Gastrocnemius Muscle Flap",
+  "start": 5898,
+  "book": "optech3",
+  "end": 5908
+ },
+ "P7-33": {
+  "part": "VII",
+  "title": "Soft Tissue Coverage of the Knee: Free Flaps",
+  "start": 5909,
+  "book": "optech3",
+  "end": 5924
+ },
+ "P7-34": {
+  "part": "VII",
+  "title": "Repair of Patella Tendon",
+  "start": 5925,
+  "book": "optech3",
+  "end": 5935
+ },
+ "P7-35": {
+  "part": "VII",
+  "title": "Excision of Soft Tissue Tumors of the Thigh",
+  "start": 5936,
+  "book": "optech3",
+  "end": 5946
+ },
+ "P7-36": {
+  "part": "VII",
+  "title": "Excision of Bone Tumors of the Femur",
+  "start": 5947,
+  "book": "optech3",
+  "end": 5954
+ },
+ "P7-37": {
+  "part": "VII",
+  "title": "Femoral Bone Debridement",
+  "start": 5955,
+  "book": "optech3",
+  "end": 5964
+ },
+ "P7-38": {
+  "part": "VII",
+  "title": "Reconstruction of Femur",
+  "start": 5965,
+  "book": "optech3",
+  "end": 5982
+ },
+ "P7-39": {
+  "part": "VII",
+  "title": "Soft Tissue Coverage of the ThighPedicled Rectus Flap",
+  "start": 5983,
+  "book": "optech3",
+  "end": 5991
+ },
+ "P7-40": {
+  "part": "VII",
+  "title": "Soft Tissue Coverage of Thigh-Free Flaps",
+  "start": 5992,
+  "book": "optech3",
+  "end": 6007
+ },
+ "P7-41": {
+  "part": "VII",
+  "title": "Nerve Repair and ReconstructionSciatic Nerve and Femoral Nerve",
+  "start": 6008,
+  "book": "optech3",
+  "end": 6026
+ },
+ "P7-42": {
+  "part": "VII",
+  "title": "Keystone and Related Perforator Flaps",
+  "start": 6027,
+  "book": "optech3",
+  "end": 6043
+ },
+ "P7-43": {
+  "part": "VII",
+  "title": "Amputation of the Lower Extremity: Toes, Foot, Ankle",
+  "start": 6044,
+  "book": "optech3",
+  "end": 6051
+ },
+ "P7-44": {
+  "part": "VII",
+  "title": "Amputation of the Lower Extremity: Above-Knee Amputation, Below-Knee Amputation,Through-Knee Amputation",
+  "start": 6052,
+  "book": "optech3",
+  "end": 6058
+ },
+ "P7-45": {
+  "part": "VII",
+  "title": "Lymphaticovenous Anastomosis",
+  "start": 6059,
+  "book": "optech3",
+  "end": 6070
+ },
+ "P7-46": {
+  "part": "VII",
+  "title": "Lymphedema: Lymph Node Transfer",
+  "start": 6071,
+  "book": "optech3",
+  "end": 6095
+ },
+ "P7-47": {
+  "part": "VII",
+  "title": "Fasciocutaneous Debulking of Extremity Lymphedema: The Charles Procedure",
+  "start": 6096,
+  "book": "optech3",
+  "end": 6106
+ },
+ "P7-48": {
+  "part": "VII",
+  "title": "Liposuction for Treatment of Lymphedema",
+  "start": 6107,
+  "book": "optech3",
+  "end": 6116
+ },
+ "P7-49": {
+  "part": "VII",
+  "title": "Acute Management: Tangential Excision and Skin Grafting",
+  "start": 6117,
+  "book": "optech3",
+  "end": 6130
+ },
+ "P7-50": {
+  "part": "VII",
+  "title": "Reconstruction of Contractures: Z-Plasty, SkinGrafting, and Flaps",
+  "start": 6131,
+  "book": "optech3",
+  "end": 6149
+ },
+ "P7-51": {
+  "part": "VII",
+  "title": "Soft Tissue Reconstruction with Propeller Flaps",
+  "start": 6150,
+  "book": "optech3",
+  "end": 6162
+ },
+ "P8-01": {
+  "part": "VIII",
+  "title": "Anatomical Subunit Repair of Unilateral Cleft Lip",
+  "start": 6165,
+  "book": "optech3",
+  "end": 6185
+ },
+ "P8-02": {
+  "part": "VIII",
+  "title": "Unilateral Cleft Lip Repair: Millard/Mohler Modifications",
+  "start": 6186,
+  "book": "optech3",
+  "end": 6207
+ },
+ "P8-03": {
+  "part": "VIII",
+  "title": "Salyer Unilateral Cleft Lip/Nose Repair",
+  "start": 6208,
+  "book": "optech3",
+  "end": 6239
+ },
+ "P8-04": {
+  "part": "VIII",
+  "title": "Lip Adhesion",
+  "start": 6240,
+  "book": "optech3",
+  "end": 6256
+ },
+ "P8-05": {
+  "part": "VIII",
+  "title": "Bilateral Cleft Lip Repair",
+  "start": 6257,
+  "book": "optech3",
+  "end": 6274
+ },
+ "P8-06": {
+  "part": "VIII",
+  "title": "Secondary Deformities",
+  "start": 6275,
+  "book": "optech3",
+  "end": 6305
+ },
+ "P8-07": {
+  "part": "VIII",
+  "title": "Delayed Hard Palate Repair in UCLP Patients",
+  "start": 6306,
+  "book": "optech3",
+  "end": 6313
+ },
+ "P8-08": {
+  "part": "VIII",
+  "title": "Furlow Palatoplasty",
+  "start": 6314,
+  "book": "optech3",
+  "end": 6328
+ },
+ "P8-09": {
+  "part": "VIII",
+  "title": "von Langenbeck Palatoplasty",
+  "start": 6329,
+  "book": "optech3",
+  "end": 6345
+ },
+ "P8-10": {
+  "part": "VIII",
+  "title": "Sommerlad Palatoplasty",
+  "start": 6346,
+  "book": "optech3",
+  "end": 6363
+ },
+ "P8-11": {
+  "part": "VIII",
+  "title": "Two-Flap Palatoplasty",
+  "start": 6364,
+  "book": "optech3",
+  "end": 6380
+ },
+ "P8-12": {
+  "part": "VIII",
+  "title": "Tongue-Lip Adhesion/Floor of Mouth Muscle Release for Pierre Robin Sequence",
+  "start": 6381,
+  "book": "optech3",
+  "end": 6394
+ },
+ "P8-13": {
+  "part": "VIII",
+  "title": "Palatal Fistula",
+  "start": 6395,
+  "book": "optech3",
+  "end": 6418
+ },
+ "P8-14": {
+  "part": "VIII",
+  "title": "Velopharyngeal Insufficiency",
+  "start": 6419,
+  "book": "optech3",
+  "end": 6438
+ },
+ "P8-15": {
+  "part": "VIII",
+  "title": "Secondary Cleft Rhinoplasty",
+  "start": 6439,
+  "book": "optech3",
+  "end": 6449
+ },
+ "P8-16": {
+  "part": "VIII",
+  "title": "Tessier 3 and 4 Clefts (Nasal-Cheek Region)",
+  "start": 6450,
+  "book": "optech3",
+  "end": 6471
+ },
+ "P8-17": {
+  "part": "VIII",
+  "title": "Tessier 7Macrostomia Repair",
+  "start": 6472,
+  "book": "optech3",
+  "end": 6484
+ },
+ "P8-18": {
+  "part": "VIII",
+  "title": "Tissue Expansion for Congenital Nevi",
+  "start": 6485,
+  "book": "optech3",
+  "end": 6508
+ },
+ "P8-19": {
+  "part": "VIII",
+  "title": "Surgical Treatment of Congenital Midline Nasal Mass",
+  "start": 6509,
+  "book": "optech3",
+  "end": 6528
+ },
+ "P8-20": {
+  "part": "VIII",
+  "title": "Surgery of Neurofibromatosis in the Pediatric Patient",
+  "start": 6529,
+  "book": "optech3",
+  "end": 6543
+ },
+ "P8-21": {
+  "part": "VIII",
+  "title": "Vascular Anomalies",
+  "start": 6544,
+  "book": "optech3",
+  "end": 6556
+ },
+ "P8-22": {
+  "part": "VIII",
+  "title": "Functional Burn Reconstruction",
+  "start": 6557,
+  "book": "optech3",
+  "end": 6563
+ },
+ "P8-23": {
+  "part": "VIII",
+  "title": "Harvesting a Skin Graft",
+  "start": 6564,
+  "book": "optech3",
+  "end": 6569
+ },
+ "P8-24": {
+  "part": "VIII",
+  "title": "Burned Hand Reconstruction",
+  "start": 6570,
+  "book": "optech3",
+  "end": 6579
+ },
+ "P8-25": {
+  "part": "VIII",
+  "title": "Reconstruction of Burned Eyelids",
+  "start": 6580,
+  "book": "optech3",
+  "end": 6585
+ },
+ "P8-26": {
+  "part": "VIII",
+  "title": "Burn Neck Contracture Release",
+  "start": 6586,
+  "book": "optech3",
+  "end": 6592
+ },
+ "P8-27": {
+  "part": "VIII",
+  "title": "Adolescent Burned Breast Reconstruction",
+  "start": 6593,
+  "book": "optech3",
+  "end": 6598
+ },
+ "P8-28": {
+  "part": "VIII",
+  "title": "Pressure Injuries (Sacral and Pelvic Region, ColumellaFrom CPAP)",
+  "start": 6599,
+  "book": "optech3",
+  "end": 6608
+ },
+ "P8-29": {
+  "part": "VIII",
+  "title": "Pressure Injuries",
+  "start": 6609,
+  "book": "optech3",
+  "end": 6626
+ },
+ "P8-30": {
+  "part": "VIII",
+  "title": "Vascular Lesions",
+  "start": 6627,
+  "book": "optech3",
+  "end": 6641
+ },
+ "P8-31": {
+  "part": "VIII",
+  "title": "Laser Burn Scar Revision",
+  "start": 6642,
+  "book": "optech3",
+  "end": 6654
+ },
+ "P8-32": {
+  "part": "VIII",
+  "title": "Fat Grafting for Nerve Entrapment Within Burn Scars",
+  "start": 6655,
+  "book": "optech3",
+  "end": 6665
+ },
+ "P8-33": {
+  "part": "VIII",
+  "title": "Auricular Reconstruction for Microtia and Post-Traumatic Deformities",
+  "start": 6666,
+  "book": "optech3",
+  "end": 6682
+ },
+ "P8-34": {
+  "part": "VIII",
+  "title": "Stahl Ear",
+  "start": 6683,
+  "book": "optech3",
+  "end": 6691
+ },
+ "P8-35": {
+  "part": "VIII",
+  "title": "Constricted Ear",
+  "start": 6692,
+  "book": "optech3",
+  "end": 6704
+ },
+ "P8-36": {
+  "part": "VIII",
+  "title": "Cryptotia",
+  "start": 6705,
+  "book": "optech3",
+  "end": 6712
+ },
+ "P8-37": {
+  "part": "VIII",
+  "title": "Prominent Ear",
+  "start": 6713,
+  "book": "optech3",
+  "end": 6726
+ },
+ "P8-38": {
+  "part": "VIII",
+  "title": "Eyelid Coloboma",
+  "start": 6727,
+  "book": "optech3",
+  "end": 6744
+ },
+ "P8-39": {
+  "part": "VIII",
+  "title": "Congenital Ptosis",
+  "start": 6745,
+  "book": "optech3",
+  "end": 6763
+ },
+ "P8-40": {
+  "part": "VIII",
+  "title": "Epiblepharon",
+  "start": 6764,
+  "book": "optech3",
+  "end": 6776
+ },
+ "P8-41": {
+  "part": "VIII",
+  "title": "Canthopexy",
+  "start": 6777,
+  "book": "optech3",
+  "end": 6790
+ },
+ "P8-42": {
+  "part": "VIII",
+  "title": "Nasolacrimal Duct Obstruction",
+  "start": 6791,
+  "book": "optech3",
+  "end": 6806
+ },
+ "P8-43": {
+  "part": "VIII",
+  "title": "Management of the Microphthalmic or Anophthalmic Orbit",
+  "start": 6807,
+  "book": "optech3",
+  "end": 6827
+ },
+ "P8-44": {
+  "part": "VIII",
+  "title": "Nasal Tip Hemangioma",
+  "start": 6828,
+  "book": "optech3",
+  "end": 6840
+ },
+ "P8-45": {
+  "part": "VIII",
+  "title": "Nasal Septal Hematoma",
+  "start": 6841,
+  "book": "optech3",
+  "end": 6853
+ },
+ "P8-46": {
+  "part": "VIII",
+  "title": "Branchial Cleft Sinuses and Cysts",
+  "start": 6854,
+  "book": "optech3",
+  "end": 6869
+ },
+ "P8-47": {
+  "part": "VIII",
+  "title": "Thyroglossal Duct Cysts",
+  "start": 6870,
+  "book": "optech3",
+  "end": 6881
+ },
+ "P8-48": {
+  "part": "VIII",
+  "title": "Sural Nerve Harvest",
+  "start": 6882,
+  "book": "optech3",
+  "end": 6887
+ },
+ "P8-49": {
+  "part": "VIII",
+  "title": "Cross Face Nerve Graft",
+  "start": 6888,
+  "book": "optech3",
+  "end": 6902
+ },
+ "P8-50": {
+  "part": "VIII",
+  "title": "Motor Branch of Masseter for Innervation of Free Muscle Flap",
+  "start": 6903,
+  "book": "optech3",
+  "end": 6913
+ },
+ "P8-51": {
+  "part": "VIII",
+  "title": "Masseter-to-Facial Nerve Transfer",
+  "start": 6914,
+  "book": "optech3",
+  "end": 6933
+ },
+ "P8-52": {
+  "part": "VIII",
+  "title": "Pediatric Facial Reanimation Using a Functional Gracilis Muscle Transfer",
+  "start": 6934,
+  "book": "optech3",
+  "end": 6957
+ },
+ "P8-53": {
+  "part": "VIII",
+  "title": "Corneal Neurotization",
+  "start": 6958,
+  "book": "optech3",
+  "end": 6972
+ },
+ "P8-54": {
+  "part": "VIII",
+  "title": "Primary Treatment of Neonatal Brachial Plexus Palsy",
+  "start": 6973,
+  "book": "optech3",
+  "end": 6997
+ },
+ "P8-55": {
+  "part": "VIII",
+  "title": "Secondary Neonatal Brachial Plexus Palsy Reconstruction",
+  "start": 6998,
+  "book": "optech3",
+  "end": 7026
+ },
+ "P8-56": {
+  "part": "VIII",
+  "title": "Rotationplasty of the Lower Extremity",
+  "start": 7027,
+  "book": "optech3",
+  "end": 7042
+ },
+ "P8-57": {
+  "part": "VIII",
+  "title": "Poland Syndrome",
+  "start": 7043,
+  "book": "optech3",
+  "end": 7057
+ },
+ "P8-58": {
+  "part": "VIII",
+  "title": "Gynecomastia",
+  "start": 7058,
+  "book": "optech3",
+  "end": 7080
+ },
+ "P8-59": {
+  "part": "VIII",
+  "title": "Juvenile Hypertrophy",
+  "start": 7081,
+  "book": "optech3",
+  "end": 7102
+ },
+ "P8-60": {
+  "part": "VIII",
+  "title": "Pectus Excavatum and Pectus Carinatum",
+  "start": 7103,
+  "book": "optech3",
+  "end": 7115
+ },
+ "P8-61": {
+  "part": "VIII",
+  "title": "Myelomeningocele: Postnatal Repair",
+  "start": 7116,
+  "book": "optech3",
+  "end": 7124
+ },
+ "P8-62": {
+  "part": "VIII",
+  "title": "Myelomeningocele, Prenatal (Fetal) Repair",
+  "start": 7125,
+  "book": "optech3",
+  "end": 7134
+ },
+ "P8-63": {
+  "part": "VIII",
+  "title": "Sacrococcygeal Teratoma",
+  "start": 7135,
+  "book": "optech3",
+  "end": 7146
+ },
+ "P8-64": {
+  "part": "VIII",
+  "title": "Prune Belly",
+  "start": 7147,
+  "book": "optech3",
+  "end": 7155
+ },
+ "P8-65": {
+  "part": "VIII",
+  "title": "Gastroschisis and Omphalocele",
+  "start": 7156,
+  "book": "optech3",
+  "end": 7164
+ },
+ "P8-66": {
+  "part": "VIII",
+  "title": "Management of the Open Abdomen",
+  "start": 7165,
+  "book": "optech3",
+  "end": 7183
+ },
+ "P8-67": {
+  "part": "VIII",
+  "title": "Umbilicoplasty",
+  "start": 7184,
+  "book": "optech3",
+  "end": 7192
+ },
+ "P8-68": {
+  "part": "VIII",
+  "title": "Hypospadias Repair",
+  "start": 7193,
+  "book": "optech3",
+  "end": 7217
+ },
+ "P8-69": {
+  "part": "VIII",
+  "title": "Vaginal and Vulvar Reconstruction",
+  "start": 7218,
+  "book": "optech3",
+  "end": 7242
+ },
+ "P8-70": {
+  "part": "VIII",
+  "title": "Ambiguous Genitalia",
+  "start": 7243,
+  "book": "optech3",
+  "end": 7272
+ },
+ "P8-71": {
+  "part": "VIII",
+  "title": "Facial Laceration Emergency Room Closure Techniques",
+  "start": 7273,
+  "book": "optech3",
+  "end": 7296
+ },
+ "P8-72": {
+  "part": "VIII",
+  "title": "Craniofacial Anaplastology: Prosthetic Osseointegration",
+  "start": 7297,
+  "book": "optech3",
+  "end": 7314
+ },
+ "P8-73": {
+  "part": "VIII",
+  "title": "Conjoined Twin Separation",
+  "start": 7315,
+  "book": "optech3",
+  "end": 7338
+ }
+}

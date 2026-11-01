@@ -1,0 +1,5 @@
+figures: {'scope': ['grabb 112', 'grabb 70', 'janis 69', 'prs 26', 'neligan V1-28', 'neligan V4-3.1', 'neligan V4-3.2', 'neligan V4-3.3', 'neligan V4-3.4', 'neligan V4-3.5', 'neligan V5-47', 'optech P4-34', 'optech P7-45', 'optech P7-46', 'optech P7-47', 'optech P7-48', 'flaps 8', 'netter 7', 'netter 407', 'netter 475'], 'figures': 140, 'on_card': 106, 'omitted': 34, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 112', 'grabb 70', 'janis 69', 'prs 26', 'neligan V1-28', 'neligan V4-3.1', 'neligan V4-3.2', 'neligan V4-3.3', 'neligan V4-3.4', 'neligan V4-3.5', 'neligan V5-47', 'optech P4-34', 'optech P7-45', 'optech P7-46', 'optech P7-47', 'optech P7-48', 'flaps 8'], 'tables': 21, 'on_card': 21, 'omitted': 0, 'open': 0}
+ch112: NEW 467 (stem median 101, max 157) | UPDATED 2 (text-changed 0) | FAILS 0 | WARN 0
+
+

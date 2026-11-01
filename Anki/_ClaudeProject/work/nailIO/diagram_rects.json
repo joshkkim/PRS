@@ -1,0 +1,171 @@
+{
+ "size": [
+  1500,
+  1500
+ ],
+ "rects": {
+  "A_free": [
+   70,
+   146,
+   115,
+   36
+  ],
+  "A_body": [
+   76,
+   266,
+   110,
+   36
+  ],
+  "A_paro": [
+   38,
+   346,
+   147,
+   36
+  ],
+  "A_root": [
+   87,
+   482,
+   99,
+   36
+  ],
+  "A_lun": [
+   515,
+   360,
+   80,
+   36
+  ],
+  "A_cut": [
+   515,
+   402,
+   193,
+   36
+  ],
+  "A_epo": [
+   515,
+   444,
+   140,
+   36
+  ],
+  "A_wall": [
+   515,
+   502,
+   98,
+   36
+  ],
+  "B_dist": [
+   858,
+   274,
+   147,
+   36
+  ],
+  "B_waist": [
+   786,
+   358,
+   220,
+   36
+  ],
+  "B_vda": [
+   802,
+   654,
+   203,
+   36
+  ],
+  "B_prox": [
+   1257,
+   392,
+   179,
+   36
+  ],
+  "B_sup": [
+   1257,
+   562,
+   201,
+   36
+  ],
+  "C_lymph": [
+   55,
+   841,
+   261,
+   36
+  ],
+  "C_br_lun": [
+   325,
+   841,
+   252,
+   36
+  ],
+  "C_br_fold": [
+   595,
+   841,
+   329,
+   36
+  ],
+  "C_veins": [
+   995,
+   841,
+   139,
+   36
+  ],
+  "C_dist": [
+   55,
+   1284,
+   323,
+   36
+  ],
+  "C_prox": [
+   325,
+   1344,
+   303,
+   36
+  ],
+  "C_dorsN": [
+   595,
+   1284,
+   320,
+   36
+  ],
+  "C_dip": [
+   955,
+   1344,
+   97,
+   36
+  ],
+  "C_vda": [
+   1035,
+   1284,
+   203,
+   36
+  ],
+  "C_vdn": [
+   1175,
+   1344,
+   200,
+   36
+  ]
+ },
+ "text": {
+  "A_free": "Free edge",
+  "A_body": "Nail body",
+  "A_paro": "Paronychium",
+  "A_root": "Nail root",
+  "A_lun": "Lunula",
+  "A_cut": "Cuticle (nail vest)",
+  "A_epo": "Eponychium",
+  "A_wall": "Nail wall",
+  "B_dist": "Distal arcade",
+  "B_waist": "Distal phalanx waist",
+  "B_vda": "Volar digital artery",
+  "B_prox": "Proximal arcade",
+  "B_sup": "Superficial arcade",
+  "C_lymph": "Hyponychial lymphatics",
+  "C_br_lun": "Dorsal branch at lunula",
+  "C_br_fold": "Dorsal branch at nail fold base",
+  "C_veins": "Dorsal veins",
+  "C_dist": "Distal branch to hyponychium",
+  "C_prox": "Proximal fascicle to nail bed",
+  "C_dorsN": "Dorsal branch of digital nerve",
+  "C_dip": "DIP joint",
+  "C_vda": "Volar digital artery",
+  "C_vdn": "Volar digital nerve"
+ }
+}

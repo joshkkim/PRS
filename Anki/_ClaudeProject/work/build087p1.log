@@ -1,0 +1,6 @@
+figures: {'scope': ['grabb 87', 'janis 73', 'janis 74', 'netter 442', 'netter 443', 'netter 444', 'netter 445', 'netter 447'], 'figures': 45, 'on_card': 39, 'omitted': 6, 'open': 0, 'existing_without_image': 25}
+tables: {'scope': ['grabb 87', 'janis 73', 'janis 74'], 'tables': 5, 'on_card': 5, 'omitted': 0, 'open': 0}
+ch087: NEW 18 (stem median 109, max 135) | UPDATED 121 (text-changed 0) | FAILS 0 | WARN 1
+
+FIG 25 existing chapter notes still have no image (rerun: attach one or tag Needs.Figure): 3uPzU+sMSy XhoH8rcoQq HDeE5B5Hh/ 02QwZQE1vT rikCCn9Toe ammnFxxAsW Rx/EYHO3Zn WtMy44Ohoe qZBtLu3j/S VWiWNlC2nj Xs+Lc1o1rG bXMjnwsKBt jlHFFbpm2n A59bpeXD3o OmEQqBuJD0 IeAXDCQpPm vL7f5D3MaD EdyiJmzGO4 J6EIXeJ3Tj QDgPzZTA+3 VrrCj0H8N/ 5osHbHZQQC H2cgvMRBzp E/4Ezcf7Yi ROkNjnmUY8
+test import: {'new': 0, 'updated': 130, 'duplicate': 9, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 45698 KB

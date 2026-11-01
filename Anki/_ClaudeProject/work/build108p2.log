@@ -1,0 +1,6 @@
+figures: {'scope': ['grabb 108', 'janis 61', 'janis 63', 'michigan 49', 'neligan V4-10', 'neligan V4-11', 'neligan V4-12', 'flaps 11', 'flaps 17', 'review_prs 12', 'prs_essentials 13', 'optech P5-01', 'optech P5-02', 'optech P5-03', 'optech P5-04', 'optech P5-05', 'optech P5-06', 'optech P5-32', 'optech P5-33', 'optech P5-34', 'optech P5-35'], 'figures': 180, 'on_card': 164, 'omitted': 16, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 108', 'janis 61', 'janis 63', 'michigan 49', 'neligan V4-10', 'neligan V4-11', 'neligan V4-12', 'flaps 11', 'flaps 17', 'review_prs 12', 'prs_essentials 13', 'optech P5-01', 'optech P5-02', 'optech P5-03', 'optech P5-04', 'optech P5-05', 'optech P5-06', 'optech P5-32', 'optech P5-33', 'optech P5-34', 'optech P5-35'], 'tables': 12, 'on_card': 9, 'omitted': 3, 'open': 0}
+ch108: NEW 54 (stem median 110, max 157) | UPDATED 73 (text-changed 0) | FAILS 0 | WARN 0
+
+
+test import: {'new': 0, 'updated': 127, 'duplicate': 0, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 238805 KB

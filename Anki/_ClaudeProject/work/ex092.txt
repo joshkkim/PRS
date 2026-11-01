@@ -1,0 +1,169 @@
+# ch 92: 101 notes | tag !!PSU::Resources::Grabbs.Smith::Part.VIII::(092)_Principles_and_Applications_of_Tendon_Transfers
+/jIBp9tLSU	A	-GJ--	i0	In a tendon transfer, the distal tendon of a {{c1::functioning}} muscle is disinserted and woven into that of a {{c2::nonfunctioning}} muscle.
+ViQr59m0fi	A	-G---	i0	After tendon transfer, patients should be counseled that motion is reconstructed but strength and dexterity will likely be {{c1::less than normal}}.
+sa8E/82SmF	A	-GJ--	i0	The four indications for tendon transfer: nerve injury, {{c1::traumatic tendon or muscle injury}}, {{c1::disease-induced injury}}, and {{c1::spasticity}}.
+				X: nerve injury: most common principles: Mayer and Bunnell
+pTnHvTDZgG	A	-G---	i0	Irreversible motor end plate fibrosis occurs between {{c1::12 and 24 months}} post-injury, after which reinnervation of distal targets fails.
+				X: why proximal or delayed injuries get tendon or nerve transfer, not repair
+VVm6jzm07c	A	MGJ-A	i0	EPL rupture after a distal radius fracture is typically treated with an {{c1::extensor indicis proprius}} transfer.
+				T: Hand
+lHyTpr057Y	A	-GJ-A	i0	Rheumatoid arthritis is notorious for rupture of digital {{c1::extensor}} tendons caused by chronic {{c2::wrist synovitis}}.
+				T: Rheumatoid.Hand
+j3u72OhY3P	A	-G---	i0	In contrast to nerve repair, there is {{c1::no strict time frame}} during which a tendon transfer must be performed.
+pPdBM4gs7y	A	-GJ--	i0	When performed as a delayed procedure, tendon transfer follows nerve regeneration estimated at a rate of {{c1::one inch per month}}.
+				X: Janis: distance in mm from injury to muscle plus 30 = days
+z7NnxdDrqX	A	-GJ--	i0	While awaiting radial nerve regeneration, {{c1::PT}} is transferred end-to-side to {{c2::ECRB}} as an internal splint holding the wrist in extension.
+LlnZVVeOKL	A	--J--	i0	In poliomyelitis, tendon transfers wait until no recovery of weakness is documented for at least {{c1::6 months}}, since muscles often regain function.
+rPR6m1jfnQ	A	-G---	i0	Restoration of sensation should ideally precede or accompany tendon transfer, because an insensate hand is frequently {{c1::excluded from use}}.
+OJOutdx/D/	A	-G---	i0	The most critical sensory areas are the ulnar volar {{c1::thumb}} and radial volar {{c1::index}} for pinch, and the ulnar border with the {{c2::small finger}}.
+AVk7PolJMF	A	-G---	i0	Of the three main nerves to the hand, loss of sensation is least critical with {{c1::radial}} nerve injury, which does not affect the tactile areas of the hand.
+2UNOI8vbUS	A	-GJ--	i0	No tendon transfer will achieve active range of motion greater than the {{c1::passive}} range of motion present at the time of surgery.
+				X: fixed or limited joints: capsulotomy and tenolysis first
+hozalMRc9i	A	-GJ--	i0	A tendon transfer will not glide through a {{c1::scarred}} bed, so significant scar is resurfaced with a flap before transfer.
+s+rWtZnDOd	A	-GJ--	i0	One donor muscle-tendon unit should ideally restore {{c1::one}} function, since conflicting recipients compromise motion and power.
+HOLLvqNKAU	A	-G---	i0	One donor may drive several recipients of similar function, as in {{c1::FCR to EDC}} for digit extension, but without {{c2::independent digit motion}}.
+RQvb49Y7Yl	A	-GJ--	i0	Because a transfer must be expendable, only {{c1::one}} of the two wrist flexors should be used as a donor, leaving the other to maintain active wrist flexion.
+V6s8x7ylgt	A	-G---	i0	FDS muscles make good donors because each functions {{c1::independently}}, whereas {{c2::FDP}} muscles are poor donors due to conjoined muscle bellies.
+x2zfye4lf4	A	-GJ--	i0	A donor muscle should match or slightly {{c1::exceed}} the recipient's strength without overpowering the antagonists.
+TetYKwKPp7	A	-G---	i0	Transfer of a donor muscle typically downgrades its strength by {{c1::one level}} on the MRC scale.
+tpboszz/zL	A	-G---	i0	A reinnervated muscle must regain full or near-full strength, {{c1::MRC 4 to 5}}, before serving as a transfer donor.
+A5PNEXaEXf	A	-G--A	i0	Forearm force and excursion rankings were first authored by {{c1::Brand}} and later reevaluated by {{c2::Lieber}} using cadaveric muscle architecture.
+				X: Cross-sectional area is proportional to force potential; fiber length is proportional to excursion potential.
+P2k9f/ivMp	A	-GJ--	i0	By relative force potential, the strongest common forearm donor is the {{c1::flexor carpi ulnaris}} at 8.4.
+				X: PT next at 6.9 Grabb and Janis scales differ, numbers not comparable
+8ERr83CGUQ	A	-GJ--	i0	By the 3-5-7 rule, wrist flexors and extensors have about {{c1::30 mm}} excursion, digit and thumb extensors {{c2::50 mm}}, and digit flexors {{c3::70 mm}}.
+				X: Janis: 3.3 cm wrist, 5.0 cm MCP-level extensors, 7.0 cm fingertips Boyes: 33, 50, 70 mm
+gqVfEz68Jq	A	-GJ--	i0	A wrist flexor alone cannot produce digit extension, but wrist {{c1::tenodesis}} adds {{c2::20 to 30 mm}} of excursion, enough for the transfer.
+				X: Janis: wrist tenodesis increases excursion by 2.5 cm.
+hnftL/zwVq	A	-G---	i0	Wrist {{c1::arthrodesis}} is avoided in patients needing tendon transfers for digit function, since it eliminates the tenodesis effect.
+rOIC3jP9nJ	A	-GJ--	i0	Optimal excursion needs a {{c1::straight line of pull}} from donor origin to recipient insertion, since any deviation costs power and excursion.
+4UMp7cZ9VG	A	-G---	i0	Excessive release of myofascial connections should be avoided because it {{c1::reduces}} the force-generating capacity of the donor muscle.
+JiJnnwW55W	A	-G---	i0	When a straight line of pull is impossible, the donor is routed around a fixed point as a {{c1::pulley}}, as in {{c2::opponensplasty}} for median palsy.
+WaHGs5+FCW	A	-GJ--	i0	By synergy, digit extension and abduction occur naturally with wrist {{c1::flexion}}, while digit flexion and adduction occur with wrist {{c2::extension}}.
+				X: wrist flexors donate to digit extension, wrist extensors to digit flexion (in-phase transfers retrain easily)
+8yzqSOS+qp	A	-G---	i0	The top-priority functions to restore for grip and pinch are wrist {{c1::extension}}, digit {{c1::flexion}}, and digit {{c1::extension}}.
+WI13Kuw0gC	A	-GJ--	i0	Contraindications to tendon transfer include a lack of suitable {{c1::donors}}, poor {{c1::compliance}}, and lack of access to {{c1::hand therapy}}.
+F07gmypq9T	A	-GJ--	i0	Patients with {{c1::athetoid}} upper extremity movements are at high risk for tendon transfer failure, since uncontrolled movement can disrupt the transfer.
+PpdAe3dKou	A	-GJ--	i0	Advanced {{c1::age}} is a relative contraindication to tendon transfer because retraining is more difficult and outcomes less predictable.
+Rx9SLrcr/x	A	-G---	i0	The traditional tenorrhaphy is the {{c1::Pulvertaft weave}}: one tendon woven through the other at least three times, each pass {{c2::90 degrees}} apart.
+				T: Hand
+M6Gi4Ak0tk	A	-G---	i0	A {{c1::side-to-side}} tenorrhaphy with at least {{c2::3 cm}} overlap and a running cross-stitch is stronger than the Pulvertaft weave, with less bulk.
+RIrW8R+2l6	A	-G---	i0	Tenorrhaphy is usually {{c1::end-to-end}}, whereas {{c2::end-to-side}} leaves the recipient attached to its muscle for function during nerve regeneration.
+hrV/zOFl7v	A	-G---	i0	The optimal resting sarcomere length for greatest contractile force in human muscle is about {{c1::2.6 to 2.8 µm}}.
+84ySnKYHti	A	-G--A	i0	Passively tensioned transfer donors show sarcomere lengths {{c1::35%}} longer than native, correlating with a {{c2::72%}} reduction in contraction.
+				X: This overlengthening may explain the one-MRC-grade strength loss after transfer.
+65lEyuO4As	A	-G-N-	i0	The radial nerve arises from the {{c1::C5-T1}} nerve roots and wraps around the humerus in the spiral groove.
+				X: ECRB: superficial radial nerve in 58% PIN exits supinator about 8 cm distal to the elbow
+RewzrZMtno	A	-G---	i0	{{c1::Twelve}} percent of humerus fractures result in radial nerve laceration.
+				T: Hand
+8d6VM/QEK1	A	-G---	i0	The posterior interosseous nerve innervates the EDC, ECU, EDM, APL, {{c1::EPB}}, {{c1::EPL}}, and {{c1::EIP}}.
+3jPBjPwaQm	A	-G---	i0	A {{c1::low}} radial nerve injury spares wrist extension because the ECRL branch arises {{c2::proximal to the elbow}}, losing only digit and thumb extension.
+				X: High radial injury (above the elbow) additionally loses wrist extension.
+				T: Hand
+okLL0vlumo	A	-G---	i0	After radial nerve injury, IP joint extension is maintained by the {{c1::intrinsic}} muscles and supination by the {{c2::biceps brachii}}.
+qK8FjFbNUz	A	-GJ-A	i1	Every described set of tendon transfers for radial nerve palsy uses the {{c1::PT to ECRB}} transfer to restore wrist extension.
+				X: The only universally accepted component of the Jones radial transfers is use of the pronator teres for wrist extension. [Green Ch. 31]
+				T: Hand
+V05on/qJ7G	A	-G--A	i0	{{c1::Jones}} is credited with the radial nerve transfers: PT to ECRB and ECRL, FCU to EDC, and FCR to EPL and index EDC.
+				X: Nicoladoni described tendon transfers in 1882
+KSGEyrEaAx	A	-GJ-A	i1	The {{c1::Starr or Brand}} radial nerve transfer set uses PT to ECRB, FCR to EDC, and PL to EPL, keeping the {{c2::FCU}} intact.
+				X: FCU intact preserves the dart thrower's motion and the stronger flexor
+8YvQHlpJl7	A	-G--A	i0	The {{c1::Boyes}} superficialis transfer for radial nerve palsy uses FDS-III to EDC, FDS-IV to EIP and EPL, and FCR to APL and EPB.
+				X: FDS donors match recipient excursion, no tenodesis needed FCU: too strong, too short an excursion
+aTwJ3nOBmA	A	-GJ--	i0	The palmaris longus is absent in {{c1::15-30%}} of patients, so it may not be available for thumb extension.
+				X: [GRABB: PL absent 15-30%; JANIS: absent bilaterally 9%, unilaterally 16%]
+pgXqtu4nM+	A	-G--A	i0	If a nerve transfer is a feasible option for radial nerve injury, it is recommended as the {{c1::primary}} treatment over tendon transfer.
+				X: Bertelli: wrist flexion limited in 75% after tendon transfer Patterson: nerve transfer gave stronger grip; pinch, pain, PROs equivalent
+hCvwc/4d4V	A	-G---	i0	The anterior interosseous nerve branches {{c1::5 to 8 cm}} from the lateral epicondyle to supply FDP to index and middle, {{c2::FPL}}, and pronator quadratus.
+h71J+fvA/v	A	-G---	i0	The median nerve palmar cutaneous branch arises about {{c1::4 to 8 cm}} proximal to the wrist flexion crease and supplies the proximal palm and thenar eminence.
+m8h7/CZExJ	A	-G---	i0	The recurrent motor branch of the median nerve supplies the {{c1::abductor pollicis brevis}}, superficial head of FPB, and {{c1::opponens pollicis}}.
+gShyu8JxSP	A	-G---	i0	The primary motor deficit in a {{c1::low}} median nerve injury is loss of thumb {{c2::opposition}}, like advanced carpal tunnel syndrome.
+kp3JJ0Iqyn	A	-GJ--	i0	Thumb opposition is a multiaxial motion combining palmar {{c1::abduction}}, {{c1::pronation}}, and MP {{c1::flexion}}.
+rP2dxxCf49	A	-GJ--	i0	The four opponensplasty donors, all inserted into the {{c2::abductor pollicis brevis}}, are the PL, ring FDS, EIP, and {{c1::ADM}}.
+				X: Camitz: PL Royle-Thompson, Bunnell: FDS Zancolli, Burkhalter: EIP Huber: ADM
+Rq7FHhSF8K	A	-GJ--	i0	The {{c1::Camitz}} opponensplasty uses PL extended with superficial palmar fascia, favored in {{c2::thenar atrophy}} and advanced carpal tunnel syndrome.
+				X: no true opposition vector, but good palmar abduction PL lengthened with palmar aponeurosis, no graft (Bunnell 1924, Camitz 1929)
+Oqag3AzHb0	A	-G---	i0	In FDS opponensplasty, a more {{c1::distal}} pulley gives greater flexion and strength, a more {{c2::proximal}} pulley greater abduction and pronation.
+QES7qG7w43	A	-GJ--	i1	The {{c1::EIP}} opponensplasty is preferred for high median nerve palsy because its {{c2::radial}} innervation makes it reliably available.
+				X: tunneled around the ulnar wrist for the vector; index EDC must be present Aguirre and Caplan (1956)
+CA2n9SxluV	A	-GJ--	i1	The {{c1::Huber}} transfer moves the abductor digiti minimi to APB, adding thenar bulk, most often for pediatric {{c2::hypoplastic thumb}} reconstruction.
+				X: kept on its neurovascular pedicle and turned over; ulnar innervated, good vector, limited reach
+nK7U1gHpDX	A	-GJ--	i0	In high median nerve injury, thumb IP flexion is usually restored with the {{c1::BR to FPL}} transfer.
+imtdaSLVTF	A	-GJ--	i0	In high median injury, index and middle flexion is restored by {{c1::FDP side-to-side tenodesis}} to the ulnar FDP, or {{c2::ECRL to FDP}} for stronger grip.
+OknP7arone	A	-G---	i0	The ulnar nerve originates from the {{c1::C8 and T1}} nerve roots via the medial cord.
+xuV1cFmh4t	A	-G---	i0	The ulnar nerve deep motor branch innervates the interossei, lumbricals to the ring and small fingers, {{c1::adductor pollicis}}, and FPB in most people.
+sMLCbLl5TI	A	-G---	i0	Two median-ulnar interconnections: the {{c1::Martin-Gruber}} anastomosis in the forearm and the {{c2::Riche-Cannieu}} anastomosis in the palm.
+				T: Hand
+9ZKxlSFsqJ	A	-G---	i1	A {{c1::Froment}} sign is greater thumb IP flexion during key pinch, as the FPL compensates for {{c2::adductor pollicis}} weakness.
+				T: Hand
+gIVJXvqb5h	A	-G---	i0	A {{c1::Wartenberg}} sign is resting abduction of the small finger from third volar interosseous weakness and the unopposed abduction of {{c2::EDM}}.
+				T: Hand Hand
+jPLqD83E9m	A	-G---	i0	A {{c1::high}} ulnar nerve injury also loses FDP to the ring and small fingers and FCU, but the median-innervated {{c2::FCR}} keeps wrist flexion.
+6A6FjrMc2N	A	-G---	i1	The ulnar claw of MP {{c1::hyperextension}} and IP {{c1::flexion}} follows loss of the lumbricals, which flex the MP and extend the IP joints.
+2XYHnd9xWP	A	-GJ--	i0	Ring and small finger DIP flexion in a high ulnar nerve injury can be restored with a {{c1::side-to-side FDP tenodesis}} to the index and middle fingers.
+octIcYsMXt	A	-GJ-A	i0	Key pinch in ulnar palsy is restored by reconstructing {{c1::adductor pollicis}} with ECRB or BR and a graft around the {{c2::third metacarpal}} as a pulley.
+				T: Hand
+s6j01Pd+sq	A	-G---	i0	The {{c1::Bouvier}} test assesses clawing by holding the MP joints in flexion and testing active IP extension.
+				T: Hand
+b1JKarVO9l	A	-GJ--	i0	A {{c1::positive}} Bouvier test, full IP extension with MP hyperextension blocked, calls for a {{c2::static}} claw correction such as Zancolli capsulodesis.
+				X: static procedures stretch over time and relapse
+m6fup9qAeg	A	-GJ--	i0	A {{c1::negative}} Bouvier test, IP joints unable to extend with the MP blocked, calls for a {{c2::dynamic}} correction such as Stiles-Bunnell or Brand.
+				T: Hand
+esgdp0Cc6G	A	-GJ--	i0	The modified {{c1::Stiles-Bunnell}} FDS transfer for dynamic claw correction risks a subsequent {{c2::swan neck}} deformity.
+zUgZYPFsE0	A	-GJ--	i1	For simple clawing, a dynamic transfer into the {{c1::proximal phalanx}} or A1/A2 pulley blocks MP hyperextension but gives no {{c2::IP extension}}.
+/aSdDQI3QA	A	-GJ--	i2	Dynamic ulnar claw corrections include the {{c1::Fowler/Tsuge}} tenodesis, the modified {{c1::Stiles-Bunnell}} FDS, and the {{c1::Brand}} ECRB/ECRL transfers.
+3GbgLZtEfh	A	-G---	i0	In combined high {{c1::median and ulnar}} palsy, only radial-innervated donors remain: BR to FPL, EIP for opposition, and {{c2::ECRB or ECRL}} to FDP.
+				T: Hand
+hKkGbseErg	A	-GJ--	i0	After tendon transfer, immobilization lasts {{c1::4 weeks}}, strengthening starts at {{c2::8 weeks}}, and normal activity returns at {{c3::12 weeks}}.
+				X: Janis adds: 6 weeks for muscle retraining and activation of the transferred unit.
++4zWziTNcn	A	--J--	i0	Overall outcomes of tendon transfers are excellent or good in {{c1::80-90%}} of cases, though large comparative studies are limited.
+				T: Hand
+WVQAfemAjo	A	--J--	i0	The {{c1::Merle d'Aubigne}} radial set, FCU to EPL and EDC, PT to ECRB, PL to APL and EPB, had 95% satisfaction in a long-term series.
+yRY2FuVRnn	A	--J--	i0	The three main complications of tendon transfer are tendon {{c1::adhesions}}, transfer {{c1::rupture}}, and transfer {{c1::weakness}}.
+				X: Adhesions: aggressive hand therapy, then tenolysis once inflammation resolves. Rupture: immediate operative repair. Weakness: reset tension or move insertion to lengthen the moment arm.
+rdoyrkYZtR	A	--J-A	i0	Brachioradialis has {{c1::one third}} the cross-sectional area of pronator teres despite similar mass, favoring {{c2::excursion}} over force (Lieber).
+				X: Long BR fibers at a small pennation angle favor excursion; short highly pennated PT fibers favor force.
+HX4x60iiNI	H	-----	i0	Steindler's {{c1::tissue equilibrium}}, with induration resolved, wounds matured, joints supple, and scars soft, must precede tendon transfer.
+				T: Hand
+PIbxbDbgF+	H	-----	i0	Paradoxically, a {{c1::high}} ulnar nerve injury claws {{c2::less}} than a low injury, because the ring and small finger FDP is also paralyzed.
+				X: ulnar (Duchenne) paradox
+				T: Hand
+vG4rk9ysQ5	H	-----	i0	The flexor pollicis brevis stays functional in {{c1::73%}} of complete median and {{c2::58%}} of complete ulnar injuries, reflecting dual innervation.
+				X: variable thenar innervation: thumb abduction and opposition often retained after complete median injury
+nv+3fNcnM5	H	-----	i0	Opponensplasty is required in only about {{c1::14%}} of median nerve injuries, because adequate opposition is often retained through preserved ulnar function.
+				X: Foucher: only 7% of severe carpal tunnel patients lacked opposition Jensen: 14%
+				T: Hand
+usVmu0K8j6	H	-----	i0	The ideal opponensplasty motor has a tension fraction near {{c1::3.0}} and a fiber length at least as long as the APB.
+				X: APB 1.1 plus opponens 1.9 more donor excursion, more margin for error in tensioning
+JcoQypsYjn	A	----A	i0	A standard radial palsy transfer set is PT to ECRB, {{c1::FCU}} to EDC of index to small, and PL to rerouted {{c2::EPL}}.
+				X: Merle d'Aubigne variant: FCU to EDC and EPL, PL to EPB and APL Starr (1922) first spared the FCU
+				T: Hand
+I8hqaqkLJS	A	-----	i0	{{c1::Steindler}} is credited with the first opponensplasty (1917), attaching a radial slip of FPL to the base of the thumb proximal phalanx.
+				X: Huber (1921) and Nicolaysen (1922) later described the abductor digiti minimi opponensplasty. [Green Ch. 31]
+KZMPJPnjaX	A	-G--A	i0	EPL rupture after a distal radius fracture presents on average {{c1::7 weeks}} after the injury.
+				X: attritional rupture from devascularization range 2 weeks to 11 months thumb retropulsion lost
+				T: Hand
+Dz50yFjWhC	A	----A	i0	Volkmann contracture with no functioning forearm flexor muscle is treated with debridement and a {{c1::free functioning muscle}} transfer.
+				X: gracilis: good strength and excursion match for the finger flexors flexor pronator slide or tendon lengthening only when some muscle still functions
+				T: Hand
+4Cjehu0kPo	A	----A	i0	A functional gracilis transfer is inset at {{c1::the same tension}} it was under in the leg.
+				X: overstretched or slack fibers lose actin and myosin overlap and contract weakly
+				T: Hand
+TUbZbnMSJi	A	----A	i0	A spastic clenched fist with palmar hygiene problems is opened with a {{c1::superficialis-to-profundus}} tendon transfer.
+				X: botulinum toxin to the flexors first
+				T: Hand
+gebYlCfnH9	A	----A	i0	Spiral oblique retinacular ligament reconstruction is used to treat {{c1::swan neck}} deformity.
+				X: links PIP and DIP extension with a free tendon graft
+				T: Hand
+0qv0u4FU69	A	----A	i0	In an anesthetized patient, digital extensor continuity is tested by passive wrist {{c1::flexion}}, which should extend the MCP joints by tenodesis.
+				X: passive wrist extension flexes the fingers and tests the flexors
+				T: Hand
+MQYRt2U4bp	A	-G--A	i1	The Brand transfer for clawing must pass {{c1::volar}} to the deep transverse metacarpal ligament to have the correct vector of pull.
+				X: ECRL or ECRB lengthened with a tendon graft to the lateral bands
+				T: Hand
+OPeAUpnXxK	A	----A	i0	In cerebral palsy with loss of wrist extension, the transfer of choice is {{c1::FCU to ECRB}}.
+				T: Hand
+uh+OjcRyWh	A	----A	i0	The most useful function to restore in tetraplegia is {{c1::elbow extension}}.
+				T: Hand
+3Esq0jVIU2	A	----A	i0	A supination deformity in tetraplegia is corrected by rerouting the {{c1::biceps}} tendon through the interosseous membrane.
+				T: Hand

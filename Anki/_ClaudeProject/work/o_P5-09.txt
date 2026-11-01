@@ -1,0 +1,176 @@
+### Op Tech ch. P5-09: Abdominal Hernia Reconstruction With Synthetic and Biologic Mesh (PDF pp.3807-3825, optech3)
+<<p.3807>>
+Abdominal Hernia
+9 Reconstruction With
+CHAPTER
+Synthetic and Biologic Mesh
+Sergey Y. Turin and Gregory A. Dumanian
+DEFINITION
+■ A hernia is a defect in at least one of the layers of the abdominal wall, permitting intra-abdominal contents such as bowel and fat to protrude past their normal confinement layer of transversalis fascia. This is in contradistinction to a bulge, which is an imbalance between the outward force of the viscera and the containing force of the intact abdominal wall, as seen in denervation injuries or rectus diastasis.
+■ We will focus on the treatment of incisional hernias in this chapter—hernias due to a defect in the repaired abdominal wall after a prior laparotomy.
+ANATOMY
+■ The key in a hernia defect is the disruption of the continuity of the abdominal wall—depending on the etiology of the hernia and the patient’s surgical history, this may be one or many layers of the abdominal wall. In incisional hernias, this often means a midline defect at the site of the previous midline laparotomy incision (FIG 1).
+■ As shown in FIG 2, the abdominal wall lateral to the rectus muscle is intact, and we can clearly see all three layers—the external and internal oblique and the transversus abdominis muscles inserting onto the linea semilunaris. The defect is clearly between the rectus muscles (FIG 2).
+PATHOGENESIS
+■ Coughing, the Valsalva maneuver, and contraction of the stomach muscles for postural stability all increase intra-abdominal pressure. This pressure is normally opposed by the abdominal wall, which is a muscular and elastic organ
+<<p.3808>> and can provide inward force to maintain the viscera in their domain.
+■ When one of the portions of the abdominal wall is unable to oppose the intra- abdominal pressure either due to denervation (as in a bulge) or due to discontinuity of the musculature (as in a hernia), the viscera are forced through that portion by the rest of the competent musculature. The abdominal wall functions uniformly as a pressurized cylinder, whereas sizeable hernias and bulges serve to lower intra-abdominal pressure.
+■ The abdominal wall is muscular but also elastic. This has great bearing on the choice of reconstructive technique, in that the reconstructed muscular and fascial components must be able to stretch, so they can absorb and dampen the sharp rises in intra-abdominal pressure that come with coughing, sudden exertion, and Valsalva.
+■ The most successful repairs occur in the most elastic abdomens, whereas a fibrotic, scarred abdominal wall that is unyielding will have more of a tendency for stitches tearing in the postoperative period. A bridging mesh (synthetic or biologic), besides its inherent inability to provide an inward force, is also inelastic and has a compliance mismatch with the intact abdominal wall, leading to a higher rate of dehiscence and suture pull-through, as shown in FIG
+3.
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ A full history and physical exam is performed, with a focus on prior abdominal surgeries and the means of closure. Patients are encouraged to obtain all previous abdominal operative reports. The medical history looking for bowel dysfunction and comorbid conditions such as diabetes, cardiac anomalies, and chronic obstructive pulmonary disease is obtained.
+■ Gestational history is important in order to ascertain if women have had their abdominal walls stretched previously.
+■ History of weight loss, prior abdominal wall sepsis, or peritoneal dialysis is a factor that will either increase or decrease the elasticity of the abdominal muscles.
+■ Examine the abdominal wall with the patient both standing and lying down.
+Attempt to reduce the hernia to assess the degree of bowel adhesions and the compliance of the abdomen.
+■ Document the scars of previous surgeries. Evaluate rectus diastasis by watching the patient on the descent phase of a sit-up—a maneuver that clearly shows muscle separation in all but the most obese patients.
+<<p.3809>>
+■ Evaluate the skin and subcutaneous tissues for scarring, excess, and wounds because this will need to be addressed for optimal closure.
+■ Social history is necessary, as return to work issues and help at home after surgery will need to be planned in advance.
+IMAGING
+■ We routinely obtain a CT scan of the abdomen and pelvis using oral contrast to assess the layers of the abdominal wall, any implanted meshes, or biologic materials and measure the size of the defect for all major incisional hernias. If the patient has no kidney issues, we add IV contrast for an optimal study and to obviate the need to explore the abdomen at the time of hernia closure to save dissection time, limit tissue swelling, and avoid possible bowel injury.
+<<p.3810>>
+<<p.3811>>
+FIG 1 • A,B. Anatomy of the abdominal wall.
+NONOPERATIVE MANAGEMENT
+■ The indications for repair of an incisional hernia are local hernia pain, a history of an obstruction, patient discomfort from an inability to raise core intra-abdominal pressure, unsightliness, and the need for intra-abdominal visceral surgery.
+■ Small asymptomatic defects can be observed (so long as the patient is not traveling to an area lacking modern medical care), as the risk of surgery approximates the risk of observation.
+■ For every patient, there should be a comparison of the expected benefits with the magnitude of the procedure required for repair.
+FIG 2 • CT Scan demonstrating an incisional hernia.
+<<p.3812>>
+SURGICAL MANAGEMENT
+Preoperative Planning
+■ These repairs are invasive procedures usually performed on an elective basis, so every patient should be optimized for surgery, including an appropriate perioperative evaluation, nutritional optimization and weight loss, and lifestyle changes such as smoking cessation.
+■ The Caprini risk stratification model is used to assess the individual patient’s risk for DVT/PE and assign chemoprophylaxis if appropriate.
+■ Perioperative antibiotics are routinely given for 24 hours, and topical antibiotic irrigation is used during the procedure.
+■ The history and imaging must be reviewed and an operative plan put in place:
+■ What incisions have been previously made? What layers of the abdominal wall are no longer continuous?
+■ Is there mesh? If so, what kind, how large, and how was it affixed?
+FIG 3 • Suture pull-through or “cheese wiring” due to high focal stress placed by the suture on the tissues.
+■ Is there a concurrent procedure that needs to be performed (eg, stoma takedown or relocation or other bowel surgery)?
+■ Assume that some level of adhesiolysis will be required, and backup plans for an enterotomy repair or bowel resection should be in place.
+<<p.3813>>
+Positioning
+■ The patient is in a supine position with the arms out to the sides. The field should extend from the xiphoid to pubis and down to the midaxillary line on the sides. Flank defects are repaired in the lateral decubitus position.
+Approach
+■ We use the prior incision for access into the abdominal cavity. In general, the incision must be longer than the prior scar, and so extensions into an unscarred skin are the rule.
+■ At the end of the procedure, the prior incision, redundant skin and subcutaneous tissue, and hernia sac are excised so that healing will occur with unscarred tissue and so that the soft tissues will lie flat against the abdominal wall.
+■ For improved aesthetics and healing, the umbilicus is removed and a neoumbilicus created (see umbilicoplasty technique in associated chapter).
+TECHNIQUES
+■ Laparotomy and Development of Tissue Planes
+00:00 / 00:00
+Video p5-c009_02
+■ Make a generous incision.
+■ Enter the abdominal cavity immediately rather than trying to preserve the
+<<p.3814>> hernia sac. In general, start where the hernia sac is most mobile and softest, as this is where adhesions will be least. After entry into the abdomen, extend the dissection in either direction until one reaches unscarred tissue, the xiphoid, and/or the symphysis pubis.
+■ Bowel adhesions to the hernia sac and the peritoneal surface of the abdominal wall should be widely taken down from the anterior abdominal wall, though a full abdominal exploration is not performed (TECH FIG 1).
+■ If there is a mesh, it must be removed completely at this point—it is a foreign body and will not contribute to the closure. We typically split the mesh for ease of dissection and take it off as two “halves.” Alternatively, when there is infected mesh and an enterocutaneous fistula, the mesh is removed “en bloc.”
+■ Using cautery, dissect through the hernia sac to identify the medial borders of the rectus muscle in their entirety. Clear 4 cm of anterior rectus fascia.
+■ To assess the need for a components release, the patient should be under general anesthesia and the patient fully muscle relaxed.
+■ Grasp the dissected rectus muscles in their midportion with two fingers on either side. If they cannot be brought together to the midline, the patient will require a components release.
+■ This occurs in a patient with normal compliance of the abdominal wall with a preoperative CT scan that shows a 6- to 10-cm separation.
+<<p.3815>>
+TECH FIG 1 • Midline laparotomy from the symphysis pubis to midepigastrium with division of hernia sac.
+■ External Abdominal Oblique Release (Anterior
+Components Release)
+00:00 / 00:00
+Video p5-c009_01
+<<p.3816>>
+■ In cases where a components release is required, palpate the inferior costal margin and make a 6-cm transverse subcostal incision in order to approach the linea semilunaris.
+■ Using a combination of cautery and spreading with curved Mayo scissors, the anterior-most external oblique fibers are identified as they blend into their insertion into the lateral aspect of the rectus sheath.
+■ Bluntly dissect a tunnel along the semilunar line going inferiorly and superiorly.
+■ Using electrocautery, make a small, finger-sized incision in the external oblique muscle just lateral to the rectus sheath. Then, bluntly dissect the plane between the internal and external obliques and use the cautery against your finger to release the external oblique just lateral to the rectus sheath. A narrow Deaver retractor will help visualization.
+■ These incisions are continued in the tunnels going inferiorly and superiorly from the subcostal incision far above the rib cage down to the anterior superior iliac spine (ASIS). Especially superiorly, a deep fascia of the external oblique exists and should be divided for maximal movement—it is completely distinct from the internal oblique muscle.
+■ A suprapubic tunnel is brought into continuity with this lateral dissection, all with blunt dissection and remaining near the ASIS to avoid the periumbilical perforators.
+■ The external oblique release is completed inferiorly with “grabbing” the cut end of the muscle/fascia from the midline tunnel to allow it to be cut under direct vision. Once these releases are complete bilaterally, the rectus muscles should come together in the midline for the majority of hernias (TECH FIG
+2) (Videos 1 and 2).
+<<p.3817>>
+TECH FIG 2 • A. Transverse incisions for perforator sparing anterior components release located at the inferior aspect of the costal margins. B. Narrow
+Deaver retractor permitting release of external oblique muscle and fascia over the rib cage. C. From the suprapubic midline incision, a dissecting finger creates a tunnel and joins it with the dissections of the lateral incisions. The cut end of the external oblique muscle is captured by the index finger. The dissecting index finger pulls the external oblique fascia into the midline incision to be visualized and subsequently cut.
+■ This approach to releasing the external obliques preserves the periumbilical perforators that will be supplying the soft tissues overlying the midline closure and has been shown to decrease surgical site occurrences (SSO).
+■ Choice of mesh remains extremely controversial. General guidelines are that all hernias should be closed with a mesh to distribute forces and to limit suture pull-through.
+<<p.3818>>
+■ Achievement of a “direct supported repair” with closure of biologic tissue over mesh has been shown to decrease hernia rates in comparison with a mesh that bridges a fascial defect.
+■ For prosthetic meshes, coated meshes against adhesions are generally recommended when placed against bowel, whereas uncoated macroporous meshes with pore sizes greater than 1 mm to limit bridging scar and encapsulation are generally used in the retrorectus and onlay positions.
+■ Absorbable meshes distribute forces but for only a limited amount of time.
+Animal experimentation implies that the foreign body response recedes when the foreign body is absorbed. Whether absorbable meshes translate to improved long-term closure remains to be seen. Similarly, biologic meshes are known to incorporate into surrounding tissues.
+■ Whether a net benefit exists or not of added long-term scar or even tissue regeneration of a fascia is completely unclear at the writing of this chapter.
+■ The retrorectus space is developed by incising the linea alba to mobilize the posterior rectus fascia (above the arcuate line) and the preperitoneal fat (below the arcuate line) off the rectus muscle for 4 cm. Care is taken to not injure the inferior epigastric vessels, blood vessels supplying this tissue layer, or intercostal nerves entering the muscles on their deep and lateral surface.
+■ The posterior sheath is then closed with a running 2-0 polydioxanone suture (TECH FIG 3).
+TECH FIG 3 • A,B. Development of retrorectus space.
+C. Closure of posterior rectus sheath.
+■ Mesh Inset
+■ The key of the procedure is a well-fixed narrow mesh that is held flat and
+<<p.3819>> tight against the rectus muscles. Wrinkled mesh will not incorporate well into the tissues as a load-sharing component of the abdominal wall. Loose mesh is not load sharing and defeats the purpose of mesh placement.
+■ Cut a piece of uncoated midweight macroporous polypropylene mesh to a width of 7.5 cm and length equal to the length of the abdominal wall defect.
+Tension across the narrow width of mesh should maintain macroporosity, as opposed to allowing the holes of the mesh to close down. Macroporous meshes have improved tissue incorporation and biocompatibility in comparison with microporous meshes made of the same material.
+■ The mesh is then secured in place using #0 polypropylene sutures in an interrupted fashion. These stitches start at the lateral edge of the dissection superficial to the rectus muscle (approximately 4 cm away from medial edge), traverse the muscle and its anterior fascia, then take a small bite of the mesh near its edge before coming back out superficially and tying the knot.
+■ Large bites of mesh will distort and wrinkle the mesh, hindering incorporation.
+■ Bites should be spaced 2 cm apart or so.
+■ The undersurface of the rectus muscle should be well visualized to limit the injury of segmental nerves and blood vessels during placement of these transrectus sutures (FIG 4A–C).
+■ Most techniques in the hernia literature that look to Rives-Stoppa repairs for inspiration use few or no sutures to fix the mesh in place. The mesh is held in place by its size and friction, with medial aspect of the rectus muscles approximated in the midline to cover the mesh.
+■ Placement of even larger meshes requires the release of the transversus abdominis muscles in what is called the TAR (transversus abdominis release or posterior components) procedure.
+■ Instead, we promote the use of a well-fixed narrow mesh and believe it has numerous advantages over wide meshes that require additional tissue dissection including less total foreign material, less opening of wide tissue planes, and speed of the procedure. SSO and surgical site infection (SSI) rates for a well-fixed narrow mesh are lower than that for large unfixed meshes in recently submitted data from our institution.
+■ As the mesh is 7.5-cm wide and the bites are taken 4 cm away from the medial rectus edge on both sides, once the lateral mesh sutures are in place, the medial borders of the rectus muscles should be able to be approximated
+<<p.3820>> with no tension with #0 polypropylene sutures (FIG 4D–F).
+TECH FIG 4 • A. Illustration of retrorectus mesh position. B. Mesh positioning in the retrorectus space with placement of upper transfascial sutures. C.
+Narrow mesh placed flat and tight in the retrorectus space. D. Diagram of placement of narrow mesh. E.
+Rectus muscles and anterior rectus sheath closed over the mesh—one can see the lateral suture lines outlining the borders of the mesh and the midline closure of the rectus muscles over the mesh. F.
+Diagram of the abdominal wall reconstruction
+<<p.3821>> construct.
+■ Closure
+■ We place at least 1 drain in the subcutaneous tissues, and for patients with
+BMI over 30, we place drains in each components release space.
+■ At this point, we turn our attention to the soft tissues of the abdomen. With the fascia closed, redundant skin and soft tissue are excised and yet still achieving a tension-free closure. This maneuver removes the poorest vascularized tissue and decreases the potential space where fluid can collect.
+■ We routinely excise the umbilical stalk and reconstruct the depression using
+“pumpkin-teeth” flaps as described in the umbilicoplasty chapter.
+■ Closure is performed with polyglactin dermal sutures and either staples or a running subcuticular stitch (TECH FIG 5).
+Biologic Implant Placement
+■ In situations where wounds are contaminated and the clinical situation still requires abdominal wall closure, there are numerous options, though none of them are optimal.1,2
+TECH FIG 5 • A. Redundant soft tissue after abdominal wall closure. B. Markings for soft tissue excision with “pumpkin-teeth” umbilicoplasty flaps. C.
+After soft tissue excision, prior to completion of closure, the umbilicoplasty flaps are approximated at the edge that will be in the deep aspect of the umbilicus. D. Preoperative appearance of the patient illustrated above. E. Postoperative appearance of the patient illustrated above.
+■ A bridging piece of biologic mesh can be placed, with the idea of limiting further tissue dissection. These bridging biologics have extremely high failure rates and more likely than not will require a delayed hernia
+<<p.3822>> reconstruction.
+■ Primary closure of the abdominal wall augmented by a components release, biologics, and retrorectus meshes has all been documented to have recurrence rates in the 20% range.
+■ Our current management for contaminated closures is to perform a “mesh sutured repair.”
+• Strips of polypropylene 18 to 20 mm wide are introduced through the substance of the abdominal wall and tied as simple sutures.
+• Conceptually somewhere between a suture repair and a planar mesh, these mesh sutured repairs in our hands have demonstrated SSI in the 6% range,
+SSO to be 18%, and a hernia recurrence rate of 4% with 7.6 months’ follow-up.
+■ In the interim, we would recommend that, when a biologic mesh is indicated, the surgeon use the technique as laid out above—the principles of flat and tight placement, scar excision, and lateral EAO release all apply in the same fashion. Secure attachment of the mesh is crucial to allow vascularization and integration of the material as quickly as possible. All manufacturer instructions must be followed regarding rehydration of the mesh and optimal tension of inset.
+PEARLS AND PITFALLS
+Scar is not ■ Scar in the subcutaneous tissues, and even more so the scarred your friend edges of the rectus muscles, may seem like strong tissue that can hold a stitch, but it is avascular, is inelastic, and has decreased potential to heal. With time, the suture will simply cheese wire through the noncompliant tissue leading to failure. We routinely excise all scar and make it a priority to close healthy tissue to healthy tissue.
+Suture pull- ■ Not using enough suture fixation points to spread out the load of through is the closure along the suture lines will lead to disproportionately the enemy high force per unit area in the sutures that are placed, leading to a high risk of cheese wiring through the tissues.
+Umbilicus ■ Counsel the patient preoperatively that you may need to remove the management umbilicus as part of the closure—if they do want an neoumbilicus,
+<<p.3823>> plan for the extra time needed for an umbilicoplasty.
+Lysis of ■ As above, make sure that you or a colleague is prepared to deal adhesions with bowel adhesions and any intra-abdominal anatomy challenges, as well as the possible enterotomy and need for bowel excision.
+Mesh ■ Are efficacious and efficient means to close abdominal wall, though sutured long-term follow-up does not yet exist for this novel closure repairs method. Strips of macroporous mesh 18 to 20 mm wide are passed through the abdominal wall and used as sutures. The strips of mesh use the same concepts of force distribution and reduction of pull- through as tenants of successful abdominal wall surgery. Despite the permanent material, they have been placed successfully in contaminated closures.
+POSTOPERATIVE CARE
+■ Diet management
+■ Bowel preps do not decrease SSI or SSO, but a mechanical prep with
+Dulcolax that does not alter bowel flora may be helpful to reduce visceral volume and pressure during and immediately after surgery. An aggressive antiemetic regimen is necessary to prevent emesis and the associated high abdominal wall stresses. Patients are allowed to eat after passing flatus, typically on POD 3 or 4 for major hernias.
+■ Activity
+■ Patients are up to chair on POD no. 1 and instructed to ambulate on POD no.
+2. Patients can ambulate as tolerated thereafter. They can begin nonimpact exercise (walking, swimming, elliptical training) at 6 weeks. They can do isometric abdominal exercise at 3 months and gentle impact exercise at 6 months. They have no restrictions at 9 to 12 months after surgery.
+■ Foley and UOP monitoring
+■ We routinely place and leave a Foley catheter for 24 hours to monitor urine output. A drop-off in urine output in a patient that otherwise appears adequately resuscitated raises concern for abdominal compartment syndrome
+—a rare but possible complication. Rising intra-abdominal pressure by Foley catheter monitoring, low urine output, and difficulty with ventilation all point toward a compartment syndrome.
+■ Tidal volume monitoring
+■ Returning a large volume of viscera to the abdominal compartment can significantly impair ventilatory capacity by limiting diaphragm excursion.
+<<p.3824>>
+Pulmonary therapy is necessary during the immediate postoperative state to optimize the patient’s respiratory status.
+■ Valium
+■ We routinely prescribe diazepam to patients postoperatively to reduce muscle spasms, improve pain control, and off-load the closure.
+■ Pain management
+■ We avoid the use of ketorolac given the fairly large dissection. Patients who we anticipate will have pain control difficulties undergo placement of an epidural catheter by the anesthesia pain team for the immediate postoperative period. Use of epidurals may help blunt the body’s inflammatory response to surgical trauma but can lead to greater forces on abdominal sutures from greater patient activity.
+■ DVT prophylaxis
+■ DVT prophylaxis must be administered as dictated by patient risk stratification on the Caprini score.
+OUTCOMES
+■ In our series of 101 patients who have been treated with a narrow well-fixed mesh as described above, there was a 0% rate of hernia recurrence, SSO of
+7.9%, and SSI of 3%. There were no enterocutaneous fistulae, and no meshes required removal. Minor complications included 3 infections, 2 hematomas, 2 seromas, 1 reoperation for a subcutaneous collection, and 5 readmissions within 30 days.3
+COMPLICATIONS
+■ Hematoma/seroma
+■ Soft tissue infection and prosthetic mesh infection
+■ Bowel-related complications involving delayed return of bowel function and compartment syndrome
+■ Medical complications including DVT/PE, pneumonia, UTI, and coronary ischemia
+■ Abdominal wall pain

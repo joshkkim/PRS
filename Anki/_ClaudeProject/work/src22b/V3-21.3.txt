@@ -1,0 +1,221 @@
+[p684] 548 CHAPTER 21.2 • Straight line repair with intravelar veloplasty (IVVP) SECTION I
+[p684] Summary and key points
+[p684] The key points of the operation described are:
+[p684] Magniﬁcation – the microscope is strongly recommended
+[p684] Elevation of oral mucous glands from back of the hard
+[p684] palate
+[p684] Dissection of the oral mucosa from the palatopharyngeus
+[p684] Mobilization of the greater palatine neurovascular bundle
+[p684] Limited lateral releasing incisions are used if necessary
+[p684] Dissection is by knife – not scissors
+[p684] The nasal myomucosal layer is closed before the muscle
+[p684] dissection
+[p684] Paramedian incisions are made to leave mucous glands in
+[p684] the midline
+[p684] Dissection is performed in the plane between the nasal
+[p684] mucosa and levator
+[p684] Access the reference list online at Elsevier eBooks+
+[p684] 
+[p684] The nasal component of the tensor tendon is divided from
+[p684] hard palate and hamulus
+[p684] The palatopharyngeus is split to further expose the levator
+[p684] Non-absorbable sutures are used to unite the muscle –
+[p684] especially levator
+[p684] Drainage holes are made in the nasal layer – if not
+[p684] accidental – to avoid hematoma
+[p684] A twisted loop mattress suture is inserted to join the oral
+[p684] and nasal layer in front of the united muscle
+[p684] The technique has been shown by the author and others to produce good outcomes. However, there is a long learning curve. It is not suitable for the occasional operator. There is the potential for harm. It is better to carry out no muscle repair than to do irreversible damage.
+[p685] References
+[p685] 1. Sommerlad BC. A technique for palate repair. Plast Reconstr Surg.
+[p685] 2003;112:1542–1548. 2. Sommerlad BC. The use of the operating microscope in cleft palate
+[p685] repair and pharyngoplasty. Plast Reconstr Surg. 2003;112:1540–1541. 3. Baillie L, Sell D. Benchmarking speech, velopharyngeal function
+[p685] outcomes and surgical characteristics following the Sommerlad protocol and palate repair technique. Cleft Palate Craniofac J. 2020; 57:1197–1215. 4. Boorman JG, Sommerlad BC. Levator palati and palatal dimples
+[p685] their anatomy, relationship and clinical signiﬁcance. Br J Plast Surg. 1985;38:326–332. 5. Sommerlad BC, Mehendale FV. A modiﬁed gag for cleft palate
+[p685] repair. Br J Plast Surg. 2000;53:63–64. 6. Rees LS, Sommerlad BC. Twisted loop mattress suture. Ann R Coll
+[p685] Surg Engl. 2012;94:274. 7. Gault DT, Brain A, Sommerlad BC, Ferguson DJP. The loop
+[p685] mattress suture. Br J Surg. 1987;74:820–821.
+[p685] 
+[p685] References 548.e1
+[p685] 8. Sommerlad BC, Fenn C, Harland K, et al. Submucous cleft palate
+[p685] a system of grading and a review of a consecutive series of 40 submucous cleft palate repairs. Cleft Palate Craniofac J. 2004;41: 114–123. 9. Sommerlad BC, Mehendale FV, Birch MJ, Sell D, Hattee C, Harland
+[p685] K. Palate re-repair revisited. Cleft Palate Craniofac J. 2002;39:295–307. 10. Jigjinni V, Kangesu T, Sommerlad BC. Do babies require arm splints
+[p685] after cleft palate repair? Br J Plast Surg. 1993;46:681–685. 11. D’Andrea G, Maschi C, Salvodelli C, Caci H, Bailleux S. Otologic
+[p685] outcomes with two different surgical protocols in patients with a cleft palate. A retrospective study. Cleft Palate Craniofac J. 2018;55:1289–1295. 12. Hay N, Patel B, Haria P, Sommerlad B. Maxillary growth in cleft lip
+[p685] and palate patients, with and without vomerine ﬂap closure of the hard palate at the time of lip repair: A retrospective analysis of prospectively collected nonrandomised data, with 10-year cephalometric outcomes. Cleft Palate Craniofac J. 2018;55: 1205–1210.
+[p686] Introduction
+[p686] The double opposing Z-palatoplasty technique for soft palate repair was ﬁrst presented in the United States by Leonard Furlow at the Southeastern Society of Plastic Surgeons Annual Meeting in 1978. Dr. Furlow pioneered the technique in his own plastic surgery practice at the University of Florida in 1976.1 At that time, the standard of care for palate repair in most centers was either a combination of the von Langenbeck procedure with a V–Y pushback palatoplasty or a two-stage palate repair with early soft palate straight-line repair followed by repair of the hard palate at a later date.1 Dr. Furlow noted that only 50%–70% of patients undergoing von Langenbeck/V–Y pushback palatoplasty developed normal speech after palate repair. Believing the etiology of poor speech outcomes to be related to velar shortening, he proposed using mirror-image double opposing Z-plasties in order to lengthen the soft palate and reorient the levator muscles posteriorly, recreating the levator sling.1,2 Furlow’s technique from his sentinel article is illustrated in Fig. 21.3.1.
+[p686] When Dr. Furlow ﬁrst presented his new approach to palate repair at the Southeastern Society of Plastic Surgeons meeting, his presentation included only a small series of three patients and their short-term outcomes.2 Peter Randall, MD, from the Children’s Hospital of Philadelphia, was present at this meeting and believed the technique to be a promising and innovative way to approach palatoplasty. Dr. Randall began performing his palatoplasty using the Furlow double-opposing Z-plasty technique in 1979 and published his own outcomes in 106 patients in 1986, the same year that Leonard Furlow ﬁrst published his results in a smaller series of patients.1,3 Modiﬁcations proposed by Dr. Randall in his sentinel article included the addition of lateral relaxing incisions and vomer ﬂaps as needed for tension-free closure (Fig. 21.3.2) and the utilization of a posterior pharyngeal ﬂap in cases where the palate was deemed to be very short (Fig. 21.3.3). Preliminary speech outcomes in Dr. Randall’s
+[p686] 
+[p686] SECTION I • Clefts
+[p686] Jordan N. Halsey and Richard E. Kirschner Double opposing Z-palatoplasty 21.3
+[p686] Access video content for this chapter online at Elsevier eBooks+
+[p686] series were encouraging, and minimal postoperative complications were observed. Similarly, in Dr. Furlow’s series, 18 of his 22 patients demonstrated normal resonance postoperatively, and two had only mild velopharyngeal dysfunction on initial speech evaluation, further supporting the efﬁcacy of the Furlow palatoplasty in improving speech outcomes.
+[p686] Concurrent with Dr. Furlow’s presentation in 1978, Claus Walter and Hans-Henning Meisel of Germany published a very similar technique of velar repair in the Journal of Maxillofacial Surgery.4 Their technique varied from Furlow’s technique in that they advocated leaving the muscle attached to the nasal/oral mucosal ﬂaps and did not speciﬁcally retain the muscle within the posteriorly-based ﬂaps.4,5 Their original article noted adequate postoperative healing but did not report speech outcomes.4 Although Walter and Meisel’s technique was published around the same time as Dr. Furlow’s ﬁrst presentation of his technique, the double opposing Z-palatoplasty has been classically referred to as the “Furlow palatoplasty”.
+[p686] Relevant palatal anatomy (Fig. 21.3.4)
+[p686] The palate is composed of the primary and the secondary palate. The primary palate includes structures anterior to the incisive foramen, whereas the secondary palate includes the structures of the hard palate posterior to the incisive foramen along with those of the soft palate.6 The soft palate is composed of oral and nasal mucosa, the levator veli palatini (LVP) muscle, which forms a sling across the central portion of the velum in non-cleft patients,7 as well as the tensor veli palatini, palatoglossus, palatopharyngeus, and muculus uvulae. The levator muscle originates along the posterior aspect of the Eustachian tube, at the junction of the bony and cartilaginous segments; its insertion in non-cleft patients is the contralateral LVP at the palatal midline. Palatoglossus and palatopharyngeus are also present within the soft palate; the palatoglossus muscle originates along the dorsolateral tongue and fans out
+[p687] 550 CHAPTER 21.3 • Double opposing Z-palatoplasty SECTION I
+[p687] A B C D E
+[p687] Figure 21.3.1 Dr. Leonard Furlow’s illustration of the double opposing Z-palatoplasty. (A) Z-plasty markings are performed along the oral mucosa. (B) Oral myomucosa and contralateral oral mucosa ﬂaps are elevated. (C) Opposing nasal mucosa and nasal myomucosa ﬂaps are then elevated. (D) Closure is performed along the nasal mucosa Z-plasty incisions. (E) The oral mucosa Z-plasty incisions are then closed. (From Furlow LT. Cleft palate repair by double opposing Z-plasty. Plast Reconstr Surg. 1986; 78(6):725, used with permission.)
+[p687] Figure 21.3.2 Peter Randall’s modiﬁcation of the Furlow Z-palatoplasty using lateral relaxing incisions and a vomer ﬂap to assist with closure of the nasal mucosa. (From Randall P, LaRossa D, Solomon M, et al. Experience with the Furlow double-reversing Z-plasty for cleft palate repair. Plast Reconstr Surg. 1986;77(4):572, used with permission.)
+[p687] Figure 21.3.3 Peter Randall’s modiﬁcation of the Furlow Z-palatoplasty incorporating a posterior pharyngeal ﬂap at the time of primary repair in cases where the palate was deemed to be of inadequate length. (From Randall P, LaRossa D, Solomon M, et al. Experience with the Furlow double-reversing Z-plasty for cleft palate repair. Plast Reconstr Surg. 1986;77(4):573, used with permission.)
+[p687] along the superﬁcial aspect of the soft palate and palatopharyngeus has a superior and inferior heads that originate along the nasal and oral surfaces of LVP, respectively, forming the posterior tonsillar pillar.8,9 The anterior 25% of the soft palate is relatively static and contains the tensor veli palati muscle, which originates along the greater wing of the sphenoid and Eustachian tube and inserts onto the hamulus, forming the tensor aponeurosis.10 The posterior 25% of the soft palate includes the palatopharyngeus, palatoglossus, and muscularis
+[p687] 
+[p687] uvulae muscles. The muscularis uvulae originates on the tensor aponeurosis and terminates at the uvular base.11
+[p687] In patients with a cleft palate, the palatal musculature is oriented longitudinally along the margin of the cleft and the LVP does not form the normal muscular sling (Fig. 21.3.4B). Without an intact levator sling, the soft palate is unable to elevate properly for speech. Restoration of the levator sling, normal velopharyngeal function, and anatomic palatal integrity are essential elements of cleft palate repair.
+[p688] Lower lip
+[p688] Tongue
+[p688] Palatoglossus and palatopharyngeus muscles (reflected)
+[p688] Uvulus muscle Uvulus muscle
+[p688] Tensor muscle
+[p688] Hamulus
+[p688] Levator muscle
+[p688] Aponeurosis
+[p688] Neurovascular bundle
+[p688] Upper lip
+[p688] A B
+[p688] Figure 21.3.4 Palatal anatomy in (A) a normal patient, (B) in a patient with cleft palate. (From Mesa J, Buchman SR, Mackay DE, Losee JE, Havlik RL. Cleft palate repair. In: Atlas of Operative Craniofacial Surgery. New York: Thieme; 2019: Fig. 37.1, used with permission.)
+[p688] Z-plasty design
+[p688] The Z-plasty was ﬁrst described in the plastic surgery literature by Charles Denonvilliers of Paris in the mid-nineteenth century.12 David Furnas published an article in 1968 deﬁning the four fundamental functions of the Z-plasty to be: (1) increase length, (2) break up a straight line, (3) shift topographic features from one place to another, and (4) to efface or create a web or a cleft.2,13 A basic Z-plasty design involves the creation of two triangular ﬂaps along a shared straight line, allowing for their positions to be reoriented in a horizontal fashion. This accomplishes Furnas’ principles, creating length and diminishing the scar contraction that occurs along the straight-line vector.
+[p688] In the context of the Furlow palatoplasty, mirror image Z-plasty patterns are designed on the oral and nasal surfaces of the soft palate. The posteriorly oriented ﬂaps contain the LVP muscle along with either oral or nasal mucosa, whereas the anteriorly based ﬂaps only contain mucosa. For the beneﬁt of right-handed surgeons, the posteriorly based ﬂap on the oral side is typically marked on the left side of the palate and the anteriorly based ﬂap is typically marked on the right side.2 It is important to note that the Z-plasty design is based on the underlying palatal anatomy and not on a predetermined geometric pattern. Thus, the Z-plasty limb of the oral myomucosal ﬂap is marked from the hook of the hamulus, along the posterior edge of the hard palate, and to the cleft margin. On the contralateral side, the anteriorly based oral mucosal ﬂap limb is marked from the base of the uvula to the hamulus (Fig. 21.3.5).
+[p688] Once the oral ﬂaps are elevated, the “opposing” Z-plasty can then be designed on the nasal side. On the left side, an anteriorly based mucosal ﬂap is designed with the incision marked from the base of the uvula to the hamulus, not
+[p688] 
+[p688] Z-plasty design 551
+[p688] Palatoglossus and palatopharyngeus muscles (reflected)
+[p688] Tensor muscle
+[p688] Hamulus
+[p688] Levator muscle
+[p688] Aponeurosis
+[p688] Neurovascular bundle
+[p688] Vomer
+[p688] Figure 21.3.5 Furlow palatoplasty markings in a Veau III cleft palate. (From Kirschner RE, Losee JE. The Furlow double-opposing Z-plasty repair for cleft palate. In: Comprehensive Cleft Care. Volume II. Boca Raton, FL: CRC Press; 2016: Fig. 49-2, used with permission.)
+[p688] extending laterally beyond the Eustachian tube. In the same manner, on the right side, a posteriorly based ﬂap is designed to include LVP musculature with nasal mucosa, extending from the cleft margin at the hard–soft palate junction to the hamulus. In its overall design, the oral mucosa Z-plasty mirrors that of the nasal mucosa.
+[p689] 552 CHAPTER 21.3 • Double opposing Z-palatoplasty SECTION I
+[p689] Goals of Furlow palatoplasty
+[p689] In any cleft palate repair, the primary goal is to optimize speech outcome by restoring the anatomy and function of the velopharyngeal valve. Anatomically, the palate repair should also provide a durable and reliable separation between the oral and nasal cavities. This should be performed with a surgical repair that is well planned and properly executed during the primary surgical intervention, as secondary surgery to correct oronasal ﬁstulas and to restore velopharyngeal function can be quite challenging and the outcomes less than ideal.
+[p689] The Furlow palatoplasty successfully addresses these goals. Utilizing double opposing Z-plasties for palatal closure and reconstructing the LVP muscle sling allows for palatal lengthening, prevents contraction-induced palatal shortening, and optimizes velopharyngeal function for speech. Moreover, limited studies assessing the impact of Furlow palatoplasty on midfacial growth are encouraging.2 Overall, the repair has proved to be durable and reliable, allowing for excellent speech outcomes and a comparable ﬁstula rate to other palate repair techniques.2
+[p689] Comparison with other palate repair techniques
+[p689] Determining which palatoplasty technique will best restore the anatomic and functional anatomy of the palate and achieve the best speech outcomes has long been debated. Critics of the double opposing Z-plasty repair have noted that the repair is “non-anatomic”, can be asymmetric, is difﬁcult in wide clefts, and can be difﬁcult to revise.14 There remain many proponents of the intervelar veloplasty (IVVP) for the repair of the soft palate, whether in one or two stages.15 Sommerlad advocates for the meticulous dissection of the LVP musculature using an operative microscope in order to reorient the muscle posteriorly using a straight-line repair.16
+[p689] There have been several studies that directly compare Furlow palatoplasty to other palate repair techniques, many of which demonstrate superior speech outcomes in the Furlow cohorts. A prospective randomized clinical trial was performed in 2011 that directly compared various outcome measures between Furlow palatoplasty and von Langenbeck palatoplasty combined with IVVP.17 The results showed improved speech outcomes in the Furlow cohort but also demonstrated a higher incidence of ﬁstulas in Furlow repairs versus straightline repairs. In the study, ﬁstula occurence was associated with wider clefts and occurred more commonly when relaxing incisions were not used.17 A systematic review by Timbang et al. showed an overall increased need for secondary operations, and consequently an increased incidence of velopharyngeal dysfunction in patients who underwent straight-line repairs when compared to those who underwent Furlow palatoplasty.18 Recently, several studies have supported the use of the Furlow palatoplasty as a secondary procedure to correct velopharyngeal dysfunction in patients with a previous straight-line repair without or with an incomplete IVVP.19,20
+[p689] The Furlow palatoplasty has also been compared with Veau–Wardill–Kilner V–Y pushback palatoplasty, with early retrospective studies showing similar velopharyngeal
+[p689] 
+[p689] outcomes.21 A more recent study suggests that patients may beneﬁt from a secondary Furlow palatoplasty to correct velopharyngeal dysfunction uncorrected by their initial V–Y repair.22 Similarly, the Furlow technique has been described to correct velopharyngeal dysfunction in patients that underwent primary two-ﬂap palatoplasty.23
+[p689] Surgical indications and timing
+[p689] The Furlow technique was initially developed as a technique designed for the primary repair of a cleft palate. However, its utility has expanded to now include secondary revision procedures, wherein the Z-plasty can serve to lengthen the palate and the levator more properly reconstructed in order to improve velopharyngeal dysfunction (VPD).24 This is especially useful in cases where there is only a small velopharyngeal (VP) gap (<5 mm) present on nasoendoscopy.25 The Furlow palatoplasty is also used commonly for the treatment of submucous cleft palate that is associated with VPD.
+[p689] The appropriate timing of palatoplasty has been long been debated in the literature. Two-stage palatoplasty procedures using the Furlow technique have been proposed, with varying algorithms suggested for the timing of the soft palate repair versus the hard palate repair.26 This would allow for earlier velar repair for speech development, while delaying hard palate dissection that could negatively affect maxillary bone growth. Nonetheless, studies have not shown a statistical beneﬁt of a two-stage palate repair when compared to one-stage repairs.27
+[p689] Kirschner et al. assessed speech outcomes in patients who underwent Furlow palatoplasty at age 3 months to 7 months and compared these results to patients whose repairs were performed at greater than 7 months.28 Results showed no signiﬁcant difference in overall velopharyngeal function between the two cohorts. A study by Shaffer et al. demonstrated that performing palate repair beyond 13 months is associated with poorer speech outcomes at 18 months and at 5 years of age.29 Based on the literature, most agree that the optimal time for palate repair in a healthy patient is around 10–12 months of age. This is also the author’s preference, as this age allows for a repair to be performed early enough to optimize speech outcomes but without excessive surgical risk.
+[p689] Exceptions to this proposed timeline are syndromic patients and patients with signiﬁcant comorbidities, including Pierre Robin sequence. Multiple recent studies support delaying surgical intervention for palate repair to improve outcomes in these higher-risk patients.30,31 Additionally, submucous cleft palate, when diagnosed early, should not be routinely repaired in infants. In this population, the timing of surgical intervention often depends upon the emergence of speech and the diagnosis of velopharyngeal dysfunction. There have been some studies that demonstrate earlier repair in these patients does not improve speech outcomes,32 whereas other studies suggest that repair by age 4 could improve overall speech, including articulation.33,34
+[p689] Surgical technique (Fig. 21.3.6; Video 21.3.1 )
+[p689] Prior to performing any palatoplasty procedure, a detailed discussion of the surgical procedure should be held with the
+[p690] parent or guardian, one that outlines the short- and longterm risks associated with the procedure. Speciﬁc postoperative risks associated with Furlow palatoplasty that should be discussed include bleeding, airway compromise, incisional dehiscence, palatal ﬁstula, and velopharyngeal dysfunction potentially necessitating another surgical intervention.35–37
+[p690] Endotracheal intubation should be performed by a skilled pediatric anesthesiologist, with the tube positioned at
+[p690] Superior pharyngeal constrictor
+[p690] Levator veli palatini
+[p690] Palatopharyngeous and palatoglossus muscles A B
+[p690] C D
+[p690] Figure 21.3.6 (A) Elevation of the posteriorly-based oral myomucosal ﬂap. (B) Complete release of the aberrant levator attachment to the hard palate to allow for retropositioning of the muscle. (C) Elevation of the anteriorly-based oral mucosal ﬂap. (D) Incision of the anteriorly-based nasal mucosal ﬂap.
+[p690] 
+[p690] Surgical technique 553
+[p690] midline. This allows for the best visualization of the palatal structures during repair when the Dingman mouth gag is placed. Appropriate endotracheal tube placement should be conﬁrmed prior to beginning the surgical procedure and all connections should be secured. All pressure points should be padded and the neck slightly extended to allow for maximal exposure. Local anesthetic should be injected prior to surgical incision in order to provide hemostasis and decrease the risk
+[p690] Superior pharyngeal constrictor
+[p690] Levator
+[p690] Tensor aponeurosis
+[p691] 554 CHAPTER 21.3 • Double opposing Z-palatoplasty SECTION I
+[p691] E
+[p691] G
+[p691] Figure 21.3.6, cont’d (E) Elevation of the posteriorly-based nasal myomucosal ﬂap. (F) Closure of the nasal surface of the palate. (G) Closure of the oral surface of the palate. (From Kirschner RE, Losee JE. The Furlow double-opposing Z-plasty repair for cleft palate. In: Comprehensive Cleft Care. Volume II. Boca Raton, FL: CRC Press; 2016: Fig. 49-3, used with permission.)
+[p691] of excessive bleeding. Additionally, injectable saline solution can be inﬁltrated into the soft palate after surgical markings are performed in order to facilitate incisions and dissection.
+[p691] The ﬁrst step of the procedure is to mark the planned oral incisions. This can be performed using a cotton tip applicator and methylene blue or a surgical marking pen. The cleft margin should be marked, with the incisions carried slightly to the oral surface of the hard palatal mucosa. The hamulus should be carefully palpated and marked. The posteriorly based ﬂap, typically designed on the left side, is marked along the hard palate–soft palate junction from the hamulus to the posterior nasal spine. The anteriorly based ﬂap on the right should be
+[p691] 
+[p691] F
+[p691] marked from the uvular base to the hamulus. As noted above, the angles of the Z-plasty are determined by the underlying anatomic landmarks and may be unequal.
+[p691] Once local anesthetic has been injected and adequate time has elapsed for epinephrine effect, the incision along the cleft margin on the left side is made, along with that of the lateral limb of the oral Z-plasty. Sharp curved tenotomy scissors are used to dissect the oral myomucosal ﬂap off of the nasal submucosa, ensuring the levator muscle ﬁbers are completely released from their aberrant attachment to the posterior edge of the hard palate. The anteriorly based nasal mucosa ﬂap is then incised, the incision extended from the base of the uvula
+[p692] toward the hamulus. The extent of this incision can be modiﬁed depending upon the width of the cleft. The contralateral side is approached in a similar fashion. The cleft margin is incised, and the anteriorly based oral mucosa ﬂap raised, leaving the muscle attached to the nasal submucosa. The posteriorly based nasal myomucosal ﬂap can then be released from the hard palate as it is incised in the direction of the hamulus. Again, care must be taken to ensure release of the entire levator from the posterior edge of the hard palate.
+[p692] At this point, relaxing incisions can be made to facilitate mobilization of the mucoperichondrial ﬂaps and to allow for tension-free closure. In his original description, Furlow emphasized avoiding the use of relaxing incisions due to concerns for maxillary growth restriction.1 When Randall adapted the Furlow technique, he advocated the use of relaxing incisions as needed to allow for tension-free palatal closure.38 Randall’s adaptation, the Children’s Hospital of Pennsylvania (CHOP) modiﬁcation of the Furlow technique, includes the use of relaxing incisions if needed, with deepening these incisions posteriorly into the space of Ernst.38 The CHOP modiﬁcation also includes the use of vomer ﬂaps for closure of the hard palate in complete Veau III and Veau IV clefts.38 Long-term evaluation of the CHOP modiﬁcation of the Furlow technique has shown that maxillary growth, occlusion, and the need for orthognathic surgery do not appear to be affected by the use of relaxing incisions.39
+[p692] Once relaxing incisions are made, the oral mucoperiosteum can be elevated off of the hard palate using periosteal elevators. The greater palatine artery can be visualized during dissection exiting its foramen along the posterior aspect of the hard palate. Periosteal attachments to the pedicle are carefully released, allowing for full mobilization of the pedicle. The nasal mucosa is then dissected off the hard palate using
+[p692] A
+[p692] Figure 21.3.7 Closure of the anterior palate by detachment and medial translocation of the mucoperiosteal ﬂaps on the cleft side(s) in a unilateral (A) and a bilateral (B) cleft. (From Kirschner RE, Losee JE. The Furlow double-opposing Z-plasty repair for cleft palate. In: Comprehensive Cleft Care. Volume II. Boca Raton, FL: CRC Press; 2016: Fig. 49-3, used with permission.)
+[p692] 
+[p692] Postoperative management 555
+[p692] periosteal elevators. In wide clefts, the nasal mucosa can be released off the medial pterygoid plates in order to facilitate tension-free closure.
+[p692] Palatal closure begins with the closure of the Z-plasty ﬂaps using interrupted 4-0 chromic suture to suture the limbs along the nasal mucosal surface. This closure should continue posteriorly to include the uvula, which should be reapproximated along its nasal and oral surfaces. The Z-plasty incisions along the oral mucosal surface are closed with 4-0 chromic interrupted sutures. The nasal mucosal closure of the hard palate can be performed with a running 4-0 chromic suture and may include a vomer ﬂap if the closure cannot be otherwise be performed without undue tension. The oral mucoperiosteal ﬂaps are approximated with everting horizontal mattress sutures of 4-0 chromic. In Veau III and Veau IV clefts, the mucoperiosteal ﬂaps may be detached on the cleft side(s) and translocated medially to facilitate complete closure of the cleft anteriorly to the alveolus (Fig. 21.3.7). The relaxing incisions are inspected for hemostasis, and any bleeding is controlled with electrocautery, taking care to avoid thermal injury to the vascular pedicles. Some advocate the use of gelfoam and other hemostatic agents to decrease postoperative bleeding.40
+[p692] Postoperative management
+[p692] A tongue suture or nasopharyngeal airway can be used to protect the airway during anesthesia emergence and may remain in place during the immediate postoperative period. In most centers, the patients are admitted to the hospital for at least one night of observation to closely monitor the airway and to ensure adequate resumption of feeding. Close airway monitoring is essential, and supplemental oxygen is
+[p692] B
+[p693] 556 CHAPTER 21.3 • Double opposing Z-palatoplasty SECTION I
+[p693] used as needed. Snoring is common during recovery and may last for a few weeks, especially in patients with Pierre Robin sequence.41
+[p693] Elbow splints may be used to protect the repaired palate, and diet restrictions may include feeding of only liquids and pureed foods for 3 weeks. Patients should follow up at 3–4 weeks following palatoplasty to ensure adequate healing.
+[p693] Surgical outcomes
+[p693] Furlow palatoplasty has been shown to be a safe, effective technique for primary cleft palate repair, conversion from a straight-line repair for velopharyngeal dysfunction, and in the repair of submucous cleft palate. Outcome measures most often used to evaluate palatoplasty techniques are the occurrence of palatal ﬁstulas and the development of velopharyngeal dysfunction. In the treatment of infants with cleft palate, a well-executed Furlow palatoplasty has been shown to be superior to many other techniques with regard to long-term speech outcomes.39,42 The Children’s Hospital of Philadelphia team evaluated speech outcomes in 261 non-syndromic patients that underwent Furlow palatoplasty in 2004. Using the Pittsburgh Weighted Speech Score, an incompetent velopharynx was present in only 6% of patients who underwent Furlow palatoplasty, and secondary surgery was performed in only 6.5% of patients. Moreover, the palatal ﬁstula rate in
+[p693] Access the reference list online at Elsevier eBooks+
+[p693] 
+[p693] the study was 6.8%, comparable if not better than other techniques overall.39
+[p693] A more recent meta-analysis published in the Journal of Plastic, Reconstructive, and Aesthetic Surgery in 201942 directly compared Furlow palatoplasty to other palate repair techniques, including straight-line repair, Bardach palatoplasty, two-stage palate repair, and the Veau–Wardill–Kilner technique. The Furlow technique was shown to be associated with less palatal ﬁstula formation and improved velopharyngeal outcomes when compared to all other techniques.40 Although the results of a randomized-controlled clinical trial indicate that the ﬁstula rate is higher in Furlow patients when compared to a von Langenbeck straight-line repair,17 the ﬁstulas only occurred in wide clefts where relaxing incisions were not used.
+[p693] Conclusion
+[p693] The Furlow double-opposing Z-plasty palatoplasty is a well-established, effective technique for the repair of cleft palate in both primary and secondary cases and for the treatment of submucous cleft palate. It should be noted that the Furlow palatoplasty is a velar repair that may be combined with any of several hard palate repair techniques. When properly executed, the Furlow palatoplasty yields outstanding speech outcomes with a low complication rate.
+[p694] References
+[p694] 1. Furlow LT. Cleft palate repair by double opposing Z-plasty. Plast
+[p694] Reconstr Surg. 1986;78(6):724–736. 2. Kirschner RE, Losee JE. The Furlow double-opposing Z-plasty
+[p694] repair for cleft palate Comprehensive Cleft Care. Volume II. Boca Raton, FL: CRC Press; 2016.ch. 49. 3. Randall P, LaRossa D, Solomon M, et al. Experience with the
+[p694] Furlow double-reversing Z-plasty for cleft palate repair. Plast Reconstr Surg. 1986;77(4):567–574. 4. Walter C, Meisel HH. A new method for the closure of a cleft
+[p694] palate. J Maxillofac Surg. 1978;6:222–226. 5. Millard Jr. DR. Cleft Craft: The Evolution of Its Surgery. Vol. 3. Boston,
+[p694] MA: Little Brown & Co; 1980. 6. Friedman O, Wang TD, Milczuk HA. Cleft lip and palate. In:
+[p694] Cummings CW, ed. Otolaryngology: Head and Neck Surgery. Philadelphia, PA: Saunders; Elsevier; 2005:4052–4082. 7. Huang MH, Lee ST, Rajendran K. Anatomic basis of cleft palate
+[p694] and velopharyngeal surgery: implications from a fresh cadaveric study. Plast Reconstr Surg. 1998;101:613–627. 8. Fara M, Dvorack J. Abnormal anatomy of the muscles of
+[p694] palatopharyngeal closure in cleft palates: anatomical and surgical considerations based on the autopsies of 18 unoperated cleft palates. Plast Reconstr Surg. 1970;46(5):488–497. 9. Mesa J, Buchman SR, Mackay DE, Losee JE, Havlik RL. Cleft palate
+[p694] repair. Atlas of Operative Craniofacial Surgery. New York: Thieme; 2019; Ch. 37. 10. Huang MH, Lee ST, Rajendran K. A fresh cadaveric study of the
+[p694] paratubal muscles: implications for Eustachian tube function in cleft palate. Plast Reconstr Surg. 1997;100(4):833–842. 11. Huang MH, Lee ST, Rajendran K. Structure of the muscularis
+[p694] uvulae: functional and surgical implications of an anatomic study. Cleft Palate Craniofac J. 1997;34(6):466–474. 12. Ivy RH. Who originated the Z-plasty? Plast Reconstr Surg.
+[p694] 1971;47:67–72. 13. Furnas DW. The four fundamental functions of the Z-plasty. Arch
+[p694] Surg. 1968;96:458–463. 14. Kirschner RE, Losee JE. Cleft palate repair with minimal hard
+[p694] palate dissection and radical muscle reconstruction (Sommerlad) Comprehesive Cleft Care. Volume II. Boca Raton, FL: CRC Press; 2016; Ch. 50. 15. Kriens OB. Fundamental anatomic ﬁndings for an intervelar
+[p694] veloplasty. Cleft Palate J. 1970;7:27–36. 16. Sommerlad BC. The use of the operating microscope in cleft palate
+[p694] repair and pharyngoplasty. Plast Reconstr Surg. 2003;112:1540–1541. 17. Williams WN, Seagle MB, Pegoraro-Krook MI, et al. Prospective
+[p694] clinical trial comparing outcome measures between Furlow and von Langenbeck palatoplasties for UCLP. Ann Plast Surg. 2011;66(2):154–163. 18. Timbang MR, Gharb BB, Rampazzo A, et al. A systematic review
+[p694] comparing Furlow double-opposing Z-plasty and straight-line intravelar veloplasty methods of cleft palate repair. Plast Reconstr Surg. 2014;134(5):1014–1022. 19. Noorchashm N, Dudas JR, Ford M, et al. Conversion Furlow
+[p694] palatoplasty: salvage of speech after straight-line palatoplasty and “incomplete intravelar veloplasty”. Ann Plast Surg. 2006;56(5):505–510. 20. Nayar HS, Cray JJ, MacIsaac ZM, et al. Improving speech outcomes
+[p694] after failed palate repair: evaluating the safety and efﬁcacy of conversion Furlow palatoplasty. J Craniofac Surg. 2014;25(2):343–347. 21. Brothers DB, Dalston RW, Peterson HD, et al. Comparison of the
+[p694] Furlow palatoplasty with the Wardill–Kilner procedure for isolated clefts of the soft palate. Plast Reconstr Surg. 1995;95(6):969–977. 22. Deren O, Ayhan M, Tuncel A, et al. The correction of
+[p694] velopharyngeal insufﬁciency by Furlow palatoplasty in patients older than 3 years undergoing Veau–Wardill–Kilner palatoplasty: a prospective clinical study. Plast Reconstr Surg. 2005;116(1):85–93.
+[p694] 
+[p694] References 556.e1
+[p694] 23. Dong Y, Dong F, Zhang X, et al. An effect comparison between
+[p694] Furlow double opposing Z-plasty and two-ﬂap palatoplasty on velopharyngeal closure. Int J Oral Maxillofac Surg. 2012;41(5): 605–611. 24. Abdel-Aziz M, Nassar A, Rashed M, et al. Furlow palatoplasty for
+[p694] previously repaired cleft palate with velopharyngeal insufﬁciency. Int J Pediatr Otorhinolaryngol. 2015;79(10):1748–1751. 25. Chen PK, Wu J, Hung KF, et al. Surgical correction of submucous
+[p694] cleft palate with Furlow palatoplasty. Plast Reconstr Surg. 1996;97(6): 1136–1146. 26. Nishio J, Yamanishi T, Kohara H, et al. Early two-stage palatoplasty
+[p694] using modiﬁed Furlow’s veloplasty. Cleft Palate Craniofac J. 2010;47(1):73–81. 27. Rautio J, Anderson M, Bolund S, et al. Scandcleft randomised trials
+[p694] of primary surgery for unilateral cleft lip and palate: 2. Surgical results. J Plast Surg Hand Surg. 2017;51(10):14–20. 28. Kirschner RE, Randall P, Wang P, et al. Cleft palate repair at
+[p694] 3 to 7 months of age. Plast Reconstr Surg. 2000;105(6):2127–2132. 29. Shaffer AD, Ford MD, Losee JE, et al. The association between age
+[p694] at palatoplasty and speech and language outcomes in children with cleft palate: an observational chart review study. Cleft Palate Craniofac J. 2020;57(2):148–160. 30. Skolnick GB, Keller MR, Baughman EJ, et al. Timing of cleft palate
+[p694] repair in patients with and without Robin sequence. J Craniofac Surg. 2021;32(3):931–935. 31. Kalmar CL, Patel VA, Zapatero ZD, Kosyk MS, Taylor JA. Optimal
+[p694] timing of palatoplasty in infants with comorbidities. Cleft Palate Craniofac J. 2021;58(8):937–942. 32. Ettinger RE, Kung TA, Wombacher N. Timing of Furlow
+[p694] palatoplasty for patients with submucous cleft palate. Cleft Palate Craniofac J. 2018;55(3):430–436. 33. Swanson JW, Mitchell BT, Cohen M, et al. The effect of Furlow
+[p694] palatoplasty timing on speech outcomes in submucous cleft palate. Ann Plast Surg. 2017;79(2):156–161. 34. Jung SE, Ha S, Koh KS, et al. Clinical interventions and speech
+[p694] outcomes for individuals with submucous cleft palate. Arch Plast Surg. 2020;47(6):542–550. 35. Gilbert F, Leclerc JE, Deschênes M, et al. Furlow palatoplasty,
+[p694] nasopharyngeal size, and sleep oximetry. Cleft Palate Craniofac J. 2020;57(7):819–827. 36. Kim BJ, Choi TH, Kim S. Prospective study on the intraoperative
+[p694] blood loss in patients with cleft palate undergoing Furlow’s double opposing Z-palatoplasty. Cleft Palate Craniofac J. 2018;55(7): 954–958. 37. Jackson O, Basta M, Sonnad S, Stricker P, Larossa D, Fiadjoe J.
+[p694] Perioperative risk factors for adverse airway events in patients undergoing cleft palate repair. Cleft Palate Craniofac J. 2013;50(3): 330–336. 38. Kirschner RE, Wang P, Jawad AF, et al. Cleft-palate repair by
+[p694] modiﬁed Furlow double-opposing Z-plasty: the Children’s Hospital of Philadelphia Experience. Plast Reconstr Surg. 1999;104(7): 1998–2009. 39. LaRossa D, Jackson OH, Kirschner RE. The Children’s Hospital of
+[p694] Philadelphia modiﬁcation of the Furlow double-opposing Z-palatoplasty: long-term speech and growth results. Clin Plast Surg. 2004;31(2):243–249. 40. Li J, Gerety PA, Johnston J, Taylor JA. Gelfoam interposition
+[p694] minimizes risk of ﬁstula and postoperative bleeding in modiﬁedFurlow palatoplasty. J Craniofac Surg. 2017;28(8):1993–1996. 41. Horswell BB, Castiglione CL, Poole AE, et al. The double-reversing
+[p694] Z-plasty in primary palatoplasty: operative experience and early results. J Oral Maxillofac Surg. 1993;51:145–149. 42. Stein MJ, Zhang Z, Fell M, et al. Determining postoperative
+[p694] outcomes after cleft palate repair: a systematic review and meta-analysis. J Plast Reconstr Aesthet Surg. 2019; 72(1):85–91.
+[p695] Robert Joseph Mann Buccal myomucosal ﬂap palate repair 21.4
+[p695] In this chapter, we approach the use of buccal myomucosal ﬂaps in great detail for what they are, a fundamental and core surgical procedure. They are incredibly useful, but are not the magic bullet we sometimes seek. The magic bullet of radical success comes not from any single procedure, but from the process of approaching each cleft as a tissue deﬁciency, then building a unique, long-term treatment plan to match. An overarching framework, the Anatomic Cleft Restoration Philosophy, or ACRP,1 guides the formation of that plan.
+[p695] Treatment planning guided by the concepts of the ACRP deﬁnes a path. From a Veau I to a Veau IV, the plan literally creates the next conditions we’ll face, the complexities we have introduced or avoided, and the complications we have created or forestalled. It deﬁnes the outcomes we’ll see in the exam room, at both interim steps and at patient maturity.
+[p695] Importantly, a cleft is not its Veau category. Each cleft is unique in anatomy and expression. The illogic of approaching this huge variety of defects in the same basic manner is what drove the development of the ACRP over 35 years of practice. The treatment plan, governed by the four key principles of the ACRP, creates a clear guide to address this uniqueness, with the target of restoring as normal an anatomy as is possible given current understanding.
+[p695] To work through this, the chapter is presented in several sub-sections: (1) the four key concepts of the ACRP; (2) treatment plan development; (3) a practical review of how ACRP treatment planning improves the results for two cleft classiﬁcations: two small Veau I malformations and one severe Veau III.
+[p695] Realistically, this is far too much ground to cover in one chapter. The bibliography will take you to research, photos, videos, and more examples.
+[p695] The four key concepts of the ACRP
+[p695] The ACRP has achieved statistically and clinically superior results at maturity for patients born with clefts.1,2 It uses many, but not all, of the surgical techniques of the traditional cleft repair
+[p695] 
+[p695] SECTION I• Clefts
+[p695] Access video lecture content for this chapter online at Elsevier eBooks+
+[p695] approach, and adds a few. Buccal myomucosal ﬂaps are one key technique. And they are a magniﬁcent component in replacing tissue. Guiding when and how to use these techniques is the objective of the four key concepts, setting the course during preoperative planning and helping to guide choices during surgery. These four key concepts are fundamental to success: 1. Planning for the unique anatomy of the patient. 2. Assessing the tissue deﬁciency and establishing a tissue
+[p695] replacement plan. 3. Reducing overall scar load by using fundamental wound
+[p695] healing principles. 4. Protecting irreplaceable tissues by using tissue only
+[p695] when you can achieve maximum success.
+[p695] It is critical to remember that the ACRP is a process not a procedure. For too long we have searched for the one operation that can be used in all cases, and this does work in some surgical specialties. For example, in ophthalmologic lens replacement it can be safely assumed that the lens will be 8 mm in diameter, as that anatomy is essentially always the same. But in cleft surgeries, the only given is that the anatomy will not be the same even within a single Veau classiﬁcation.
+[p695] The remainder of the chapter (and Video lecture 21.4.1 ) will describe how this works in different situations, in practice. To do this, we’ll begin with treatment planning in some detail.
+[p695] Treatment plan development
+[p695] The overall treatment plan is a 20-year plan that should be done for all patients regardless of cleft type. The overall plan encompasses the anticipated treatments and surgeries necessary to achieve the end goal of a normal face and normal speech at maturity, with no remaining cleft-related issues. Each step and surgery is shared with the patient/family. Smaller clefts will require fewer interventions and larger clefts more, however in both cases, the end result should be the same.

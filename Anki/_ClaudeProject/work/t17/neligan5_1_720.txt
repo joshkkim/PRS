@@ -1,0 +1,114 @@
+Surgical considerations and management
+531
+Where SLNB is not performed, USS surveillance of the nodal 
+basin may be undertaken, but is not as sensitive as SLNB and 
+therefore is not a substitute.80
+In patients with stage IIB disease and above, NCCN recom-
+mends regular staging with cross-sectional imaging with or 
+without brain MRI performed (see Table 30.4). Cross-sectional 
+imaging is undertaken with either CT or "urodeoxyglucose 
+(FDG) positron emission tomography (PET) combined with 
+CT. The CT should be done with intravenous (IV) contrast 
+unless contraindicated. Since the normal brain has a high 
+glucose uptake, FDG-PET does not visualize brain metasta-
+ses well. Consequently, an MRI of the brain is usually done 
+in addition to the whole-body PET-CT if there are concerns 
+about the possibility of a brain lesion.
+Surgical considerations and 
+management
+Biopsy of a clinically suspicious melanocytic 
+lesion
+Suspicious pigmented/melanocytic (this may be amelanotic) 
+lesions should have an excision biopsy with a 2 mm margin 
+where possible, as this offers the best opportunity for cor-
+rect pathologic diagnosis.81,82 Incomplete biopsies of a lesion, 
+including punch, incision, curette, and shave biopsies, may 
+contribute to a signiﬁcant pathologic misdiagnosis rate, with 
+both false-positives and false-negatives.83 The rate of incom-
+plete excision with shave biopsies has been shown to be up 
+to 97%.83 There may be unrepresentative sampling of a het-
+erogeneous tumor risking an incorrect diagnosis, or insufﬁ-
+cient tissue for adequate assessment of the pathologic criteria 
+necessary to permit correct diagnosis. In addition, a shave 
+biopsy transecting the base of a melanoma precludes accurate 
+measurement of the Breslow thickness.84,85 A patient might not 
+have been offered SLNB due to this error. However, there are 
+situations where an incisional biopsy is not feasible, e.g., for 
+a large facial lentigo maligna, a very broad superﬁcial shave 
+biopsy may be more appropriate where the suspicion for der-
+mal invasion is low.82 Importantly, the rate of false-negative 
+diagnoses can be signiﬁcantly reduced by writing the sus-
+pected diagnosis on the pathology request form.83 Since mela-
+nocytic tumors can be difﬁcult to diagnose, they should be sent 
+for histological assessment by an expert dermatopathologist.
+Wide local excision of primary melanoma
+Standard management of primary cutaneous melanoma 
+involves wide local excision of the diagnostic excision biopsy 
+scar or residual primary lesion with a surrounding margin of 
+normal skin en bloc with the underlying subcutaneous tissue, 
+usually down to the deep fascia.
+The optimal width of an excision margin has been a matter 
+of controversy for decades. The vast majority of 1 cm surgical 
+margins allow primary closure of the resultant surgical defect, 
+and can be accomplished under local anesthesia, at minimal 
+cost with little or no morbidity.86 On the other hand, wider 
+excision margins of 2 cm and above are often performed with 
+the patient under general anesthesia and, depending on the 
+anatomic site, may require skin graft or complex locoregional 
+"ap reconstruction.
+Surgical margin for melanoma has been the topic of many 
+randomized clinical trials (Table 30.5).87–100 Based on the ﬁnd-
+ings of these studies, the current recommendations can essen-
+tially be summarized as: for melanomas <2 mm and >2 mm 
+in Breslow thickness, 1 cm and 2 cm margins, respectively, 
+appear to be adequate. There is still some lingering uncer-
+tainty about the appropriate margin in the 1–2 mm subgroup. 
+It is hoped that Melanoma Margins Trial-II (MELMART-II) 
+(NCT03860883), a phase III, multicenter randomized con-
+trolled trial investigating 1 cm versus 2 cm wide surgical exci-
+sion margins for pT2b-pT4b primary cutaneous melanoma 
+will provide some clarity. No data exist that margins wider 
+than 2 cm result in any superior disease-speciﬁc outcome.
+It is important to appreciate that all current treatment rec-
+ommendations refer to surgical margins, i.e., the in vivo mar-
+gins determined by the surgeon before wide local excision 
+and before histologic examination of the specimen by the 
+pathologist. This distinction is important because the mac-
+roscopic margins measured by the pathologist at the time of 
+specimen cut-up will be less than the margins marked out by 
+the surgeon prior to the wide local excision. This is due to a 
+typical 14% tissue shrinkage rate after the specimen has been 
+removed and ﬁxed in formalin.101
+Wide excision of melanoma in situ
+There have been no randomized trials and only a limited 
+number of case series to guide excision margins for mel-
+anoma in situ102–104and therefore treatment is based on 
+consensus from clinical experience. Until recently, most 
+guidelines suggested an excision margin of 5 mm for mel-
+anoma in situ. However, there is increasing evidence that 
+5 mm may be inadequate, leading to disease recurrence in 
+some cases.103,105,106 European guidelines suggest 5 mm exci-
+sion margins for melanoma in situ107–109 although a British 
+Best Practice statement110 includes the caveat that 5 mm is 
+inadequate in up to 50% of cases of melanoma in situ, par-
+ticularly melanoma in situ of lentigo maligna subtype, and 
+10 mm margins, staged excision or Mohs surgery are alter-
+natives. Dermatology guidelines from the US recommend 
+5–10 mm excision margins and state that wider margins may 
+be necessary for lentigo maligna.111 Based on all the available 
+evidence, it would seem most appropriate to recommend 
+a minimum margin of 5 mm, but increasing it to 10 mm for 
+melanoma in situ where feasible.112
+One study reported that the use of in vivo confocal micros-
+copy (see Fig. 30.7) may improve lesion boundary identiﬁca-
+tion and allow for more effective excision.12 However, further 
+studies are required to validate this technique.
+Sentinel lymph node biopsy
+The concept of melanoma metastasis to the regional lymph 
+nodes is that this will occur in a consistent manner ﬁrst to 
+those nodes directly draining that area of skin, termed “sen-
+tinel lymph nodes”. The technique of sentinel lymph node 
+biopsy (SLNB) was ﬁrst described by Donald Morton and 
+Alistair Cochrane’s team in melanoma patients.53 The senti-
+nel nodes are identiﬁed by dual lymphatic mapping using a 
+ 

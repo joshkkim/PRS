@@ -1,0 +1,47 @@
+scope 57 figures | on a card 11 | omitted 0 | OPEN 46
+- grabb9:62:62.4	p2175	Before and after breast augmentation. A-
+- janis3:49:49.1	p699	A–D, Toward the end of fetal development, acini develop around tips of
+- janis3:49:49.2	p700	Tanner Stages 1 through 5 anterior and lateral views.
+- janis3:49:49.3	p702	Vascular supply of the breast. (A: From Nahai F. The Art of Aesthetic Surgery:
+- janis3:49:49.5	p704	Würinger’s septum. (From Hall-Findlay EJ. Aesthetic Breast Surgery: Concepts &
+- janis3:49:49.6	p705	Lobules are situated in
+- janis3:49:49.7	p706	Ideal breast measurements. IMF, inframammary fold; INP, ideal nipple plane;
+- janis3:49:49.8	p706	Breast footprint. (From
+- janis3:49:49.9	p707	A, B, Underlying musculature.
+- janis3:50:50.1	p710	Milk line mammary ridge. (From
+- janis3:50:50.2	p715	Tubular breast reconstruction. (From Bostwick’s Plastic and Reconstructive
+- janis3:51:51.1	p725	Implant location. A, Subglandular augmentation.
+- janis3:51:51.3	p732	Development of subglandular capsular contracture in smooth versus textured
+- janis3:52:52.1	p744	Regnault classiﬁcation of breast ptosis. A, Pseudoptosis. B, Grade I ptosis. C, Grade
+- janis3:52:52.2	p747	Benelli
+- janis3:52:52.3	p748	Vertical mastopexy without undermining. Inferior skin, fat, and gland are
+- janis3:52:52.4	p749	Vertical scar mastopexy techniques of Lassus (left), Lejour (center), and
+- janis3:52:52.5	p750	Skin incision patterns for inverted-T mastopexy techniques. (Adapted from
+- janis3:52:52.6	p754	Breast appearance after massive weight loss. (From Rubin JP, Toy J. Mastopexy
+- janis3:52:52.7	p755	Wise-pattern markings. Shading
+- janis3:52:52.8	p755	Medial and lateral areas
+- janis3:52:52.9	p755	The breast
+- janis3:53:53.1	p760	Regnault classiﬁcation of breast ptosis. A, Grade I. B, Grade II. C, Grade III.
+- janis3:53:53.2	p761	Pseudoptosis.
+- janis3:53:53.3	p763	A, Skin stretch. B, Nipple-to-inframammary fold (IMF) stretch. C, Vertical excess
+- janis3:53:53.4	p764	Algorithm for selecting mastopexy, one-stage augmentation-mastopexy, or
+- review_prs:9:9.3	p102	Statistical standards for the dimensions of the breast. (Reprinted
+- review_prs:9:9.1	p102	The milk lines. (Reprinted with permission from Standring S,
+- review_prs:9:9.4	p102	Blood supply to the breast. (Reprinted from Neligan PC, ed.
+- review_prs:9:9.2	p102	Tangential and sagittal view of the breast. The breast lies in the
+- review_prs:9:9.5	p102	Blood supply to the breast; cross-sectional view. (Reprinted
+- review_prs:9:9.6	p103	Comprehensive breast anatomy. (Reprinted from Drake RL, Vogl AW, Mitchell AVM, eds. Gray’s Atlas
+- review_prs:9:9.7	p103	Stages of breast development at puberty. (A) Breast bud eleva-
+- review_prs:9:9.9	p104	Benign giant fibroadenoma of adolescence. Rapid growth,
+- review_prs:9:9.8	p104	Preoperative appearance of a 19-year-old woman with a fully de-
+- review_prs:9:9.10	p105	(A) A 17-year-old female patient with Poland syndrome. (B) Custom silicone chest wall implant made
+- review_prs:9:9.11	p106	Rohrich algorithm. CT, computed tomography; DHEAS, dehydroepiandrosterone; FSH, follicle-
+- review_prs:11:11.1	p118	Preoperative measures (taken before breast augmentation) in-
+- review_prs:11:11.2	p118	Statistical standards for the dimensions of the breast. (Re-
+- review_prs:11:11.3	p119	Breast ptosis classification as described by Regnault. (A)
+- review_prs:11:11.4	p119	Different types of breast ptosis. IMF, inframammary fold.
+- prs_essentials:18:1	p146	Ideal nipple position is based on its
+- prs_essentials:18:2	p147	Periareolar mastopexy with mesh support
+- prs_essentials:18:3	p148	Vertical mastopexy
+- prs_essentials:18:4	p148	Wise pattern or inverted T mastopexy incision types
+- prs_essentials:18:5	p151	Anatomy and blood supply to the breast

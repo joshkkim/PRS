@@ -1,0 +1,582 @@
+## BoDgCL131J
+T: Acute paronychia symptoms begin {{c1::2 to 5 days}} after minor nail trauma.
+X: manicure, nail biting (onychophagia), ingrown nail (onychocryptosis)
+## EY0Tq2mAA7
+T: Herpetic whitlow incubates {{c1::2 to 20 days}} and resolves in {{c2::3 to 4 weeks}}.
+X: ~20% recur<br>purulent discharge: bacterial superinfection
+## Lp8odBcXUJ
+T: In open drainage of the septic wrist, the {{c1::extensor pollicis longus}} is freed from the third compartment and transposed {{c2::radially}}.
+X: left transposed for easy identification at any later surgery<br>drain out at 12 to 24 hours; heals by secondary intention
+## ORic94HpZ3
+T: Arthroscopic washout of the septic wrist gave {{c1::fewer operations and shorter stay}} than open treatment (Sammer and Shin).
+X: retrospective; selection bias, superiority unproven
+## 5j3JvaG9lh
+T: Cat bites become infected in about {{c1::50%}} of cases, dog bites in only about {{c2::4%}}.
+X: cat bite: deep puncture, deep inoculum<br>augmentin, close follow-up, tetanus and rabies
+## dJyGcsFVBd
+T: After forearm necrotizing-infection debridement, leave a {{c1::skin bridge}} over the distal forearm to keep the {{c2::median nerve}} covered.
+X: median nerve is superficial after extended carpal tunnel release
+## 0kgX1ykMhB
+T: Adjunct treatment for paronychia is warm soapy water soaks, optionally with dilute {{c1::chlorhexidine, povidone-iodine, Burrow solution, or vinegar}}.
+X: early soaks may decompress spontaneously<br>topical antibiotics: early nonsuppurative cases
+## tLLcbKRrlX
+T: In paronychia, the most common aerobic isolate is {{c1::Staphylococcus aureus}} (34%) and the most common anaerobic isolate is {{c2::Peptostreptococcus}} (69%).
+X: 
+## BFZKnxy0dV
+T: For onychomycosis, topical {{c1::ciclopirox 8%}} nail lacquer is better than no treatment but has a cure rate of only {{c2::29-36%}} after 48 weeks.
+X: topicals first-line for mild-to-moderate disease (side-effect profile)
+## h1dOvOsi8q
+T: Nail plate avulsion for recalcitrant onychomycosis works by decreasing {{c1::fungal load}} and facilitating penetrance of topical medication.
+X: office procedure under local; evidence limited by poor compliance
+## 2WW98NyxU4
+T: The typical flexor tenosynovitis patient: a {{c1::middle-aged man}} with {{c1::diabetes}} and {{c1::penetrating trauma}} to the dominant {{c2::middle finger}}.
+X: mean age ~47; fusiform swelling in 97%
+## 9HqWZXrAwF
+T: For flexor tenosynovitis, single intraoperative irrigation is {{c1::noninferior}} to continuous postoperative irrigation.
+X: continuous irrigation: troubleshooting burden on unfamiliar nursing teams
+## CTE2TwNeZv
+T: A dorsal subaponeurotic space infection causes {{c1::profound dorsal hand swelling}} that is difficult to distinguish from a subcutaneous abscess.
+X: between extensor tendons (superficial) and metacarpals with interosseous fascia (deep)<br>drain over the 2nd metacarpal and 4th web space
+## ANyoQPiVhi
+T: A hypothenar space infection causes localized {{c1::painful hypothenar swelling}}, and drainage must spare the {{c2::neurovascular bundle}}.
+X: 
+## nf5MNlsaha
+T: Aspirate a septic MCP joint off the {{c1::central tendon axis}}, and an IP joint between the {{c2::central slip and lateral band}}.
+X: small joints: lavage with 0.5 mL saline for a testable sample
+## 9LYfMc48RR
+T: Close the extensor defect after septic arthritis drainage with {{c1::monofilament}} absorbable suture, since {{c2::braided}} suture harbors bacteria.
+X: 
+## 2cghgFBWni
+T: In septic wrist arthritis, all cases had elevation of at least {{c1::two}} of WBC, CRP, or ESR, versus 50% of nonseptic arthritis.
+X: individually nonspecific
+## nxT6xJ64Jy
+T: Extremity necrotizing infections: commonest isolates {{c1::Staphylococcus and Streptococcus}} (72%), commonest comorbidity {{c2::diabetes}} (31%).
+X: 
+## CO3SkifzsX
+T: The diagnostic standard for necrotizing fasciitis is {{c1::soft tissue biopsy}} showing necrosis, with the {{c2::finger test}} intraoperatively.
+X: serial debridements on consecutive or alternating days
+## K4jWytcoBv
+T: Mycobacterium marinum hand infection is treated with clarithromycin (or minocycline/TMP-SMX/rifampin) plus {{c1::ethambutol}} for {{c2::3 to 18 months}}.
+X: Lowenstein-Jensen culture up to 8 weeks; may mimic carpal tunnel syndrome
+## nicD+dNYGm
+T: {{c1::Staphylococcus aureus}} causes most hand infections.
+X: 
+## RncqZR2BGJ
+T: After Staphylococcus aureus, the next most common pathogens in hand infections are {{c1::Streptococcus}} species.
+X: 
+## aXFztOaPpg
+T: Community-acquired {{c1::methicillin-resistant Staphylococcus aureus (MRSA)}} may now be the most common pathogen among all bacterial hand infections.
+X: CA-MRSA: community-acquired MRSA.<br>Panton-Valentine leukocidin is the MRSA toxin associated with abscess formation.
+## 94B8kbrP7F
+T: MRSA is the most common community-acquired organism in S. aureus hand infections, accounting for about {{c1::60%}}.
+X: Many MRSA strains are susceptible to trimethoprim/sulfamethoxazole, clindamycin, doxycycline, rifampin, tetracycline, and erythromycin.
+## NxzJSSA31h
+T: A thorough {{c1::incision and drainage}} is the mainstay of treating pyogenic bacterial hand infections.
+X: 
+## qnFB3mrVM1
+T: Antibiotics {{c1::should not::should/should not}} wait for surgery, since early dosing does not reduce culture yield from drained hand abscesses.
+X: 
+## a6p0gNb0xE
+T: After adequate drainage, patients with uncomplicated superficial hand infections {{c1::may not need}} ongoing antibiotics.
+X: 
+## p8jv3j0ZEE
+T: In hand infections, immunosuppression is associated with deeper involvement and a {{c1::lower}} white blood cell count at presentation.
+X: 
+## bMGVViVGbb
+T: Poorly controlled diabetics get deeper hand infections with more {{c1::repeat drainage}} and {{c2::amputation}}.
+X: 
+## Z0Tdv8mnez
+T: Hyperglycemia in diabetes impairs {{c1::polymorphonuclear (PMN) cell}} function and favors bacterial proliferation.
+X: 
+## VGOZjsO3aL
+T: Diabetes combined with {{c1::renal failure}} is especially morbid, with up to 100% amputation rates reported for extremity infections.
+X: 
+## AMuS5U1x3P
+T: About {{c1::17%}} of patients treated for extremity infections have previously undiagnosed diabetes.
+X: 
+## W5GGp7pMSJ
+T: When using a tourniquet for hand infection surgery, the extremity should be {{c1::gravity}}-exsanguinated, not compressed with an Esmarch bandage.
+X: Esmarch compression can spread infection through soft-tissue planes and predispose to bacteremia.
+## oqSTKehzDY
+T: On flexor surfaces, avoid longitudinal incisions across flexion creases; use {{c1::lazy-S or zigzag (Bruner)}} patterns.
+X: Linear incisions crossing flexion creases risk function-limiting scar contracture.
+## I9sCgIzSTa
+T: A synovial white blood cell count greater than {{c1::50,000}}/mm3 strongly suggests joint sepsis.
+X: 
+## jn94mDGsnr
+T: When obtaining cultures for hand infection, send Gram stain plus {{c1::aerobic, anaerobic, acid-fast bacilli (AFB), and fungal}} cultures.
+X: 
+## 3XtHFJ79Qg
+T: Avoid aspirating a joint through an area of {{c1::erythema}} to minimize seeding a potentially sterile environment.
+X: 
+## 8Rv2AtTAZV
+T: Paronychia most precisely describes inflammation of the {{c1::paronychium (lateral nail fold)}}.
+X: Eponychia is the more precise term when the eponychium (proximal fold) is inflamed.
+## RGL7cmqS1G
+T: {{c1::Acute paronychia}} is the most common acute hand infection.
+X: 
+## FSNfHURpeq
+T: By duration, an acute paronychia has been present less than {{c1::6 weeks}} and a chronic paronychia greater than {{c1::6 weeks}}.
+X: 
+## gg1EIoSgeF
+T: Acute bacterial paronychia is most frequently caused by {{c1::staphylococci}}.
+X: 
+## tsu50/RG1m
+T: Among cultured paronychia, polymicrobial infections were found in {{c1::49%}}, aerobic in {{c2::28%}}, and anaerobic in {{c3::23%}}.
+X: 
+## 0Zawc/Kj2H
+T: The mainstay of treatment for purulent bacterial paronychia is {{c1::drainage}}, which may include partial or complete nail plate removal.
+X: 
+## RZfeux8Xau
+T: In the absence of associated cellulitis, antibiotics {{c1::may not be necessary}} after complete incision and drainage of an acute uncomplicated paronychia.
+X: 
+## eU4nfy282R
+T: Advanced acute bacterial paronychia with cellulitis requires antibiotics to prevent progression to a {{c1::felon}} or {{c2::flexor tenosynovitis}}.
+X: 
+## +bb5gzo5Uy
+T: Chronic paronychia is most associated with the fungus {{c1::Candida albicans}}, isolated in up to 95% of cases.
+X: 
+## VnY5Pt1x4I
+T: Chronic paronychia risk occupations (prolonged water or irritant exposure): {{c1::dishwashers, housekeepers, swimmers, florists, bartenders, gardeners}}.
+X: 
+## TbPh25WxQF
+T: Disruption of nail growth in chronic paronychia may produce nail plate hypertrophy and transverse grooves called {{c1::Beau lines}}.
+X: 
+## VB0KUYIv+g
+T: Topical {{c1::steroids}} beat oral {{c2::antifungals}} for chronic paronychia (Tosti), implicating contact dermatitis.
+X: 
+## Tx8XS/7AL8
+T: For chronic paronychia, topical 0.1% {{c1::tacrolimus}} twice daily for 3 weeks had a 100% cure rate versus 71% for betamethasone and 0% for placebo.
+X: 
+## 7WXuBKl6FP
+T: En bloc proximal nail fold excision for chronic paronychia cures {{c1::70%}} with nail plate avulsion versus {{c2::41%}} without.
+X: 
+## AzaKjtW8sY
+T: In the {{c1::Swiss-roll}} technique for chronic paronychia, the eponychium is incised laterally, reflected, and sutured proximally over gauze for 1 to 2 weeks.
+X: 
+## 6vAzdC82Hc
+T: Eponychial {{c1::marsupialization}} for chronic paronychia excises a crescent of skin proximal to the eponychial fold, healing secondarily.
+X: 
+## J7LV2GINQH
+T: Drug-related paronychia is important to recognize because it {{c1::does not require surgical treatment}}.
+X: taxanes 35%, EGFR inhibitors 17%, antiretrovirals 4%, retinoids, methotrexate
+## xL00qLoI6Q
+T: The most common cause of drug-related paronychia by prevalence is {{c1::taxanes}} (35% prevalence).
+X: 
+## 0ywgEnPDuC
+T: Chloronychia (green nail syndrome) is a triad of proximal paronychia, distal onycholysis, and {{c1::green discoloration}} of the nail plate.
+X: Green pigment is within (not deep to) the nail plate.
+## b+LirtDLEL
+T: Chloronychia (green nail syndrome) is most commonly caused by {{c1::Pseudomonas}}, via pigments such as {{c2::pyocyanin, pyoverdine, pyorubin}}.
+X: Pyoverdine is a siderophore that increases iron bioavailability for Pseudomonas virulence.
+## GjoHk3j7b5
+T: Sodium hypochlorite {{c1::2%}} solution can remove the pseudomonal green stain of chloronychia.
+X: 
+## 8JJ/lgDZVC
+T: Onychomycosis (tinea unguium) is a dermatophyte infection most commonly caused by {{c1::Trichophyton rubrum}}.
+X: Trichophyton rubrum secretes keratinase as a virulence factor.
+## QDn4LYohpb
+T: Among diabetic, immunosuppressed, and vascular-disease patients, an important onychomycosis isolate is {{c1::Candida albicans}}.
+X: 
+## +mzsqM0Amu
+T: Onychomycosis is diagnosed by nail clippings showing fungal elements within the nail plate on {{c1::periodic acid-Schiff (PAS)}} staining.
+X: point of care: KOH prep of nail scrapings
+## rSXz8MUvKw
+T: The first-line oral agent for severe onychomycosis is {{c1::terbinafine}}, more effective than placebo (RR 6.0) and slightly more effective than azoles.
+X: 
+## Qsery3t4Ha
+T: Griseofulvin is considered a {{c1::third-line}} agent for onychomycosis because of more adverse events despite efficacy similar to azoles.
+X: 
+## 61aEXRtVbI
+T: Removal of a thickened nail plate can reduce the duration of oral antifungal therapy by about {{c1::50%}}.
+X: 
+## atEkZniogP
+T: A felon is an infection/abscess of the {{c1::fingertip pulp}}.
+X: 
+## n7+TXDnzWq
+T: Felons account for about {{c1::15-20%}} of all hand infections.
+X: 
+## m6QN4VruUW
+T: The fingertip pulp is divided into small compartments by rigid {{c1::septa}} extending from periosteum to skin.
+X: As a felon swells, these septa produce a compartment syndrome-like phenomenon with rapid fingertip necrosis.
+## LgiQqGG1Ne
+T: The most common pathogen in a felon is {{c1::Staphylococcus aureus}}.
+X: 
+## kreUGbCfR8
+T: The mainstay of treatment for a felon with abscess formation is {{c1::incision and drainage}}.
+X: Early felon without abscess may be treated with oral antibiotics +/- warm soaks.
+## QG5/XmU2iu
+T: A felon without a pointing abscess gets a {{c1::midaxial (lateral)}} noncontact-side incision: ulnar for index to ring, radial for small and thumb.
+X: Incise on the non-contact (border) side to spare pinch surfaces.
+## tnk/MQJ3rQ
+T: When draining a felon, avoid {{c1::fishmouth}} incisions because they may cause vascular compromise and an unstable fat pad.
+X: 
+## /hEatnNCmU
+T: When draining a felon, divide enough pulp septa for thorough drainage but stay {{c1::dorsal}} to the neurovascular bundles.
+X: 
+## MAOWRDscqM
+T: Pyogenic flexor tenosynovitis represents about {{c1::2.5-9.4%}} of potentially surgical hand infections.
+X: 
+## W7cgANwO11
+T: Pyogenic flexor tenosynovitis is most often caused by trauma violating the flexor sheath or {{c1::contiguous spread}} from adjacent tissue.
+X: 
+## 21Oduvu3pe
+T: Kanavel signs of flexor tenosynovitis: {{c1::flexed posture}}, {{c1::fusiform swelling}}, {{c1::sheath tenderness}}, {{c1::pain on passive extension}}.
+X: Fusiform swelling was the fourth sign, added later to the original three.
+## eQJGEMMtMn
+T: The earliest and most sensitive/reliable Kanavel sign is {{c1::pain on passive extension}} of the affected digit.
+X: 
+## KZCVu53hkH
+T: For any single Kanavel sign, sensitivity is high ({{c1::91%-97%}}) but specificity is only {{c2::51%-69%}}.
+X: Low negative predictive value: absent Kanavel signs do NOT rule out pyogenic flexor tenosynovitis.
+## zp0yh9iq3H
+T: In operatively confirmed flexor tenosynovitis, {{c1::CRP}} had the highest sensitivity (76%) of the inflammatory markers, versus WBC (39%) and ESR (41%).
+X: WBC, ESR, and CRP each had 100% specificity/PPV but poor NPV; normal markers do not rule out PFT.
+## prnne1hCeY
+T: On contrast CT, PPV >96% for pyogenic flexor tenosynovitis exists with a sheath-to-tendon diameter ratio {{c1::>=1.3}} plus at least two Kanavel signs.
+X: 
+## fdms/6PHkb
+T: Early flexor tenosynovitis on ultrasound: synovial sheath thickening and tendon enlargement over {{c1::25%}} versus the contralateral side.
+X: 
+## GJoUGPSYHZ
+T: The most common bacterial isolate in pyogenic flexor tenosynovitis is {{c1::Staphylococcus aureus}} (43%-64%).
+X: 
+## PO5dslJIut
+T: In flexor tenosynovitis, isolation of {{c1::Streptococcus}} species is associated with more operations and worse final range of motion.
+X: 
+## SZ5FW5qQCq
+T: Many surgeons now trial {{c1::antibiotics for 24 to 48 hours}} in mild flexor tenosynovitis, reserving surgery for those who fail to improve.
+X: 
+## OZvH90g0d/
+T: Limited {{c1::catheter irrigation}} of flexor tenosynovitis gives better range of motion than open drainage without more infections.
+X: 
+## GYhajo83fD
+T: There is no evidence that antibiotic irrigation is superior to {{c1::normal saline}} for flexor tenosynovitis irrigation.
+X: 
+## I0aTAqrkJJ
+T: For flexor tenosynovitis irrigation, incisions are typically made over the {{c1::A1}} pulley proximally and the {{c1::A5}} pulley distally.
+X: distal midaxial incision on the noncontact side (ulnar index, radial small)<br>16-gauge angiocatheter, gravity saline toward the worse segment
+## +oFGSKUzY+
+T: Among flexor tenosynovitis patients with treatment initiated within {{c1::48 hours}}, about 80% achieve excellent range of motion.
+X: 
+## 3t5AOzNDSp
+T: Flexor tenosynovitis amputation rate is about {{c1::4.5%}} overall, higher with diabetes (39%), vascular disease (71%), and renal failure (64%).
+X: 
+## LOSgYOFoCt
+T: Pang poor-prognosis factors: age over {{c1::43}}, DM, PVD, renal failure, {{c2::subcutaneous purulence}}, {{c3::digital ischemia}}, polymicrobial infection.
+X: 
+## rE4e93raz4
+T: In the Pang flexor tenosynovitis classification, Group I (no purulence or ischemia) had {{c1::no}} amputations and 80% return of total active motion.
+X: 
+## uLAC2WpNSQ
+T: In the Pang flexor tenosynovitis classification, Group III (subcutaneous purulence plus digital ischemia) had a {{c1::59%}} amputation rate.
+X: 
+## qlopGtV2r7
+T: Subfascial (deep space) infections account for about {{c1::5-15%}} of hand infections.
+X: 
+## poIjpc0LOh
+T: The deep space bounded superficially by the index finger tendon sheath and deeply by the {{c1::adductor pollicis}} fascia is the {{c2::thenar space}}.
+X: 
+## 5YRaOxbrFZ
+T: A thenar space abscess characteristically causes pain with thumb {{c1::opposition or flexion}} and abduction posturing of the thumb.
+X: 
+## 8/+hJZMm0k
+T: Loss of the normal palmar concavity between the thenar and hypothenar eminences suggests a {{c1::midpalmar space}} infection.
+X: 
+## q3KGldO7lT
+T: The least frequently involved deep space of the hand is the {{c1::hypothenar space}}.
+X: 
+## h6qZF2ISIa
+T: The space of Parona lies in the distal forearm between the {{c1::pronator quadratus}} and the flexor tendons.
+X: infection here: acute carpal tunnel syndrome
+## Q7ku3YoC85
+T: A {{c1::horseshoe abscess}} results when infection communicates between the radial and ulnar bursae via the space of Parona.
+X: A thumb felon can spread along the radial bursa, across Parona space, into the ulnar bursa.
+## y9kATuwS2Q
+T: The radial bursa is continuous with the flexor sheath of the {{c1::thumb}}, and the ulnar bursa with the flexor sheath of the {{c2::small (little) finger}}.
+X: 
+## wCFB0MNWyU
+T: A {{c1::collar button}} abscess occurs in the interdigital web space and is drained through both {{c2::dorsal and volar}} incisions.
+X: Characteristic "V" abduction of adjacent digits distinguishes it from a simple subcutaneous abscess.
+## e9cpZwylxU
+T: For deep space infections, if operating room access is delayed, cautious {{c1::bedside decompression}} may temporize while awaiting formal washout.
+X: 
+## C+8lOvrLCM
+T: When draining a deep space infection, avoid injuring the {{c1::motor branch of the median nerve}} to the thenar muscles.
+X: 
+## rbm8t2ea2I
+T: Herpetic whitlow is an acute hand infection caused by {{c1::herpes simplex virus (HSV) 1 or 2}}.
+X: 
+## bBM642O4XA
+T: Herpetic whitlow classically shows clustered {{c1::vesicles}} on an erythematous base ("dewdrops on a rose petal").
+X: 
+## gW7XAgMDwJ
+T: Herpetic whitlow is {{c1::not::is/is not}} incised unless bacterial superinfection is strongly suspected.
+X: Incision risks viremia, dissemination, viral encephalitis, or death.
+## O/8RML7/E6
+T: A whitlow can be differentiated from a felon by a prodromal phase of {{c1::24 to 72 hours}} of burning pain before skin changes, and a pulp that is less tense.
+X: 
+## 9/IJ23Zq3k
+T: A {{c1::Tzanck}} smear from a whitlow lesion base shows multinucleated giant cells with eosinophilic inclusion bodies.
+X: 
+## 52FbbcALJG
+T: Verruca vulgaris (common wart) is most frequently caused by {{c1::human papillomavirus (HPV)}}, a nonenveloped double-stranded DNA virus.
+X: Common HPV types for verruca vulgaris: 1, 2, 4, 27, 57.
+## TVSylzPkZG
+T: The two treatments with the strongest evidence for verruca vulgaris are topical {{c1::salicylic acid}} and {{c2::cryotherapy}}.
+X: 
+## 4aFvaEtaW1
+T: The most common human poxvirus infection is {{c1::molluscum contagiosum}}, presenting as dome-shaped, waxy, umbilicated papules.
+X: self-limited: 6 to 12 months in immunocompetent hosts
+## 5p7cuELBS1
+T: {{c1::Orf}} is a sheep and goat poxvirus of butchers, farmers, and veterinarians, and {{c2::milker nodule}} is the cow analogue.
+X: self-limited, heals with a scar in 6 to 8 weeks
+## Ag5bajGQkT
+T: Septic arthritis represents about {{c1::12-13%}} of surgical hand infections.
+X: 
+## NNkbvgdrt+
+T: Septic arthritis of the MCP joint classically follows a clenched-fist injury known as a {{c1::fight bite}}.
+X: 
+## G8T1K9xJx9
+T: Septic arthritis of the distal interphalangeal joint may occur secondary to a ruptured {{c1::digital mucous cyst}}.
+X: 
+## HfJeDrc2V6
+T: In a septic joint, the digit is held in the position of {{c1::maximum volume}} because of intra-articular fluid influx.
+X: 
+## tvRgvLWQj4
+T: Among patients presenting with an acutely inflamed wrist, only about {{c1::5%}} have septic arthritis of the radiocarpal joint.
+X: 
+## DD1l7I67Pv
+T: Septic wrist arthritis has a {{c1::higher}} incidence of diabetes mellitus (54% vs 8%) than noninfectious inflammatory arthritis.
+X: lower rates of chronic renal failure, gout, hyperuricemia
+## LiYk90HarK
+T: Septic arthritis odds rise with fever, positive blood culture, {{c1::smoking}}, and symptoms severe enough for empiric antibiotics.
+X: 
+## z9E7bnn1uF
+T: On wrist radiograph, {{c1::chondrocalcinosis}} correlates strongly with a nonseptic cause of arthritis.
+X: 
+## 02JmWXOoPg
+T: A synovial WBC count cutoff of {{c1::87,750}} cells/uL has a sensitivity of 73% and specificity of 86% for septic arthritis.
+X: 
+## KCXe1dR/11
+T: As a single blood test for septic arthritis, serum {{c1::procalcitonin}} (cutoff 0.4 ng/mL) outperforms CRP or WBC count.
+X: 
+## SXOmFLYPGx
+T: For wrist arthrocentesis, insert an 18-gauge needle about 1 cm distal to {{c1::Lister tubercle}}, angled 10 degrees proximally to follow the radius volar tilt.
+X: 
+## /PqFo2tIxE
+T: A treatment delay greater than {{c1::3 days}} in septic arthritis correlates with increasing joint stiffness.
+X: 
+## d1P8YG+4pX
+T: In fight-bite septic arthritis, an important pathogen requiring specific coverage is {{c1::Eikenella corrodens}}.
+X: Amoxicillin-clavulanate is often chosen as a single agent covering oral and skin flora.
+## dNkytdQSpv
+T: Human fight bites occur most commonly over the {{c1::ring and small finger}} metacarpal heads.
+X: 
+## 98eVUehOGU
+T: All human bite wounds over the metacarpal head must be treated as though the {{c1::joint has been violated}}.
+X: 
+## PxZtcZXUNP
+T: {{c1::75%}} of clenched-fist injuries involve tendon, capsule, or bone (Patzakis), so they are explored surgically.
+X: 
+## goJUMTiC+u
+T: Antibiotic coverage for a human bite must include {{c1::Eikenella corrodens}}; first-line is amoxicillin-clavulanate (or ampicillin-sulbactam).
+X: 
+## NgxL0/aILD
+T: Both dog and cat bites require antibiotic coverage for {{c1::Pasteurella multocida}}.
+X: 
+## wo0SqCqKxq
+T: {{c1::Cat}} bites are more likely to cause deep puncture wounds and abscesses because of their long, thin teeth.
+X: Cat bites represent about 76% of infected bites; dog bites are the most common overall.
+## Wq1ukeXtdl
+T: Cat-scratch fever is caused by {{c1::Bartonella henselae}} and presents with a wound pustule and painful proximal lymphadenopathy.
+X: 
+## 7QIdR2rVLn
+T: Necrotizing fasciitis {{c1::type I}} is polymicrobial, whereas {{c2::type II}} is monomicrobial, typically group A streptococcus.
+X: 
+## 480BNWiTbQ
+T: In necrotizing fasciitis, pain is characteristically {{c1::out of proportion}} to the examination.
+X: 
+## 89jiwVF0wo
+T: The characteristic surgical findings of necrotizing fasciitis are soft-tissue planes that separate with finger passage and {{c1::"dishwater"}} drainage.
+X: 
+## HJ6Kr6vz+B
+T: The {{c1::LRINEC}} score uses CRP, WBC, hemoglobin, sodium, creatinine, and glucose to distinguish necrotizing fasciitis from other soft-tissue infections.
+X: LRINEC: Laboratory Risk Indicator for Necrotizing Fasciitis.
+## dLsEzjdaGD
+T: On the LRINEC score, a composite of {{c1::>=8}} indicates a high likelihood of necrotizing infection warranting emergent debridement.
+X: Score 6-7 = intermediate; <=5 = low likelihood. Original Wong cutoff was >=6 (PPV 92%, NPV 96%).<br>[VERIFY: the Grabb Table 80.2 OCR was corrupted for several point thresholds; the embedded table uses the standard published Wong 2004 LRINEC values. Confirm exact cutoffs against a clean source before high-stakes use.]
+## /mtkOA5lCI
+T: Regardless of the LRINEC score, any patient with strongly suspected necrotizing infection should receive {{c1::emergent operative debridement}}.
+X: 
+## YC5yW63Pld
+T: For necrotizing infection, the LRINEC score is more useful for {{c1::ruling out}} than for confirming disease (specificity 72-93% > sensitivity 36-77%).
+X: 
+## lJnOnSb/Yy
+T: Empiric necrotizing-infection therapy: an MRSA agent (vancomycin), a gram-negative agent (piperacillin-tazobactam), and an {{c1::anti-anaerobe}} (clindamycin).
+X: 
+## k0jjEBLjST
+T: Clindamycin is added in necrotizing soft-tissue infection partly to suppress {{c1::toxin (exotoxin)}} production.
+X: Clindamycin inhibits bacterial protein/toxin synthesis (the "Eagle effect").
+## VVccsw/PwJ
+T: Gas gangrene is most commonly caused by {{c1::Clostridium perfringens}}.
+X: 
+## 54EZv95kR7
+T: In clostridial gas gangrene, the {{c1::alpha toxin}} (a lecithinase) causes myonecrosis, hemolysis, and myocardial depression.
+X: 
+## UmYgh3eL7O
+T: Hyperbaric oxygen may be considered as an adjunct in necrotizing infection, particularly for {{c1::clostridial}} infections.
+X: 
+## B6E2Plf5sx
+T: Hand osteomyelitis usually develops as local extension of an adjacent {{c1::felon, septic arthritis, or flexor tenosynovitis}}, or after an open fracture.
+X: 
+## ngDdKfME8Q
+T: The gold standard for diagnosing hand osteomyelitis is {{c1::bone biopsy}}, which also guides antibiotic therapy.
+X: 
+## 6j3eGrow0b
+T: The {{c1::Cierny-Mader}} classification of osteomyelitis combines an anatomic type (I-IV) with a physiologic host class (A, B, C).
+X: A host = normal; B host = local/systemic compromise; C host = treatment more risky than the disease.
+## Ioxyy/sHCr
+T: In Cierny-Mader, a {{c1::B}} host has local or systemic compromise and a {{c1::C}} host is one for whom treatment is worse than the disease.
+X: 
+## xFFJAIM6BQ
+T: Antibiotic therapy for hand osteomyelitis is typically continued for a minimum of {{c1::4 to 6 weeks}}.
+X: 
+## V/ts+sJdCc
+T: The freshwater gram-negative rod seen in alligator/crocodile bites and leech therapy is {{c1::Aeromonas hydrophila}}.
+X: Aeromonas has a symbiotic relationship with the medicinal leech (used for congested flaps).
+## wIxv/sdI2U
+T: Aeromonas hydrophila hand infection is treated with surgery plus {{c1::ciprofloxacin, levofloxacin, or a third-generation (or later) cephalosporin}}.
+X: 
+## XWV7c0ZzRY
+T: The saltwater/freshwater curved gram-negative organism causing severe necrotizing infection in liver disease is {{c1::Vibrio vulnificus}}.
+X: Risk with shark/crab bites, stingray injury, or scaling-knife cuts; worse in summer warm water. Immunosuppression and liver disease increase severity.
+## qGLzIB7B1T
+T: The first-line antibiotic adjunct for Vibrio vulnificus hand infection is {{c1::levofloxacin}} (alternatively doxycycline plus ceftazidime).
+X: 
+## sycROs+eOE
+T: The gram-positive seawater rod affecting fish handlers, causing cutaneous erysipeloid, is {{c1::Erysipelothrix rhusiopathiae}}.
+X: 
+## 5rAR6nW1xK
+T: The most common atypical mycobacterial infection of the hand is {{c1::Mycobacterium marinum}}, found in fresh and marine water.
+X: Can masquerade as carpal tunnel syndrome; often misdiagnosed as trigger digit and worsened by steroid injection.
+## Dc8fyXNc75
+T: Mycobacterium marinum is cultured on {{c1::Lowenstein-Jensen}} medium for up to 8 weeks.
+X: 
+## tLB6bs0Hkk
+T: The classic fungus causing lymphocutaneous disease after a rose-thorn puncture in gardeners is {{c1::Sporothrix schenckii}}.
+X: 
+## s8LrBtiy3s
+T: The treatment of choice for sporotrichosis is {{c1::itraconazole}} (classically potassium iodide) for 3 to 6 months.
+X: 
+## vDDN8hIc7C
+T: On staining, {{c1::Blastomyces dermatitidis}} shows broad-based budding yeast approximately the size of erythrocytes.
+X: 
+## cdjvTnlFNE
+T: {{c1::Histoplasma capsulatum}}, endemic to the Mississippi and Ohio River valleys, appears on biopsy as macrophages filled with yeast smaller than erythrocytes.
+X: Classic exposures: bat guano (spelunkers), bird cages (ornithophiles).
+## Jy7Znqmju5
+T: {{c1::Coccidioides immitis}}, endemic to the southwestern US and northern Mexico, may cause primary cutaneous disease by direct inoculation.
+X: 
+## i4s5RN0XMA
+T: Al-Qattan and Helmi subdivided typical mycobacterial hand infections into {{c1::six}} types, the most common being {{c2::tenosynovial}}.
+X: 
+## 7bz38xJF2m
+T: The pathognomonic finding of mycobacterial tenosynovitis at exploration is {{c1::rice bodies}}.
+X: 
+## l3M6bVf3e1
+T: A dumbbell-shaped mycobacterial tenosynovial mass proximal and distal to the carpal tunnel is called a {{c1::compound palmar ganglion}}.
+X: 
+## +zVEElgVq0
+T: Hansen disease (leprosy) is caused by {{c1::Mycobacterium leprae}}; the tuberculoid form shows a single anesthetic macule with a positive lepromin test.
+X: 
+## Hx0OnIsRt1
+T: Primary syphilis of the hand, caused by {{c1::Treponema pallidum}}, may present as chancres resembling ulcerative paronychia.
+X: 
+## elTXNr1uPi
+T: Bacterial biofilms secrete an {{c1::exopolysaccharide (extracellular polymeric) matrix}} that shields colonies from host defenses and antibiotics.
+X: 
+## WMUlZssEac
+T: Penetrating a bacterial biofilm may require antibiotic concentrations up to {{c1::1,000 times}} higher than normal.
+X: Antibiotic cement beads deliver ~1,000x higher local concentrations than systemic antibiotics.
+## S01ACKcRhz
+T: Infection rates after prosthetic/implant surgery in the hand range from {{c1::0.5-3%}}.
+X: 
+## 6rOQBuda4j
+T: An IV-drug-use abscess of the hand or forearm is called a {{c1::shooter's abscess}} and is usually from "skin popping" rather than IV injection.
+X: 
+## 06X7W46NSg
+T: IV drug users are about {{c1::16 times}} more likely to develop an MRSA infection than non-users.
+X: 
+## RZwyMza8UK
+T: High-pressure injection injuries deposit material through the skin at pressures up to {{c1::7,000 psi}}, with an innocuous-appearing entry wound.
+X: 
+## vej1QsQqII
+T: In high-pressure injection injuries, {{c1::oil-based}} solvents cause more damage than water-based, with amputation rates up to 50% for oil-based paints.
+X: 
+## D883N7jLa2
+T: The overall amputation rate after high-pressure injection injury is about {{c1::30%}}, highest for {{c2::finger}} injection (47%).
+X: 
+## Ne1/gG6WjH
+T: For organic-solvent high-pressure injection, debridement within {{c1::6 hours}} lowers the amputation rate (38%) versus delayed debridement (58%).
+X: 
+## 5dCJy7xZk2
+T: The most common site of high-pressure injection injury is the {{c1::nondominant index finger}}.
+X: 
+## PBaXUxZBoS
+T: {{c1::Pyoderma gangrenosum}} gives painful ulcers, associates with inflammatory bowel disease, and worsens with surgery ({{c2::pathergy}}).
+X: Diagnosis of exclusion; treated with immunosuppression, not debridement.
+## iVIcHN87Z3
+T: {{c1::Sweet syndrome}} (acute febrile neutrophilic dermatosis) presents with fever, leukocytosis, and neutrophil-infiltrated erythematous plaques.
+X: treatment: systemic steroids or potassium iodide<br>may follow infection or vaccine, or signal malignancy
+## TWy0upqxUt
+T: Focal {{c1::eosinophilic myositis}} can mimic a pyogenic hand infection; biopsy shows eosinophils infiltrating muscle and blood eosinophilia.
+X: 
+## nugTkPtxsP
+T: Crystalline arthropathies ({{c1::gout and pseudogout}}) can mimic septic arthritis, so joint aspirate should always be sent for crystal analysis.
+X: 
+## ObQzLf/sUh
+T: For an animal bite in a penicillin-allergic patient, coverage is {{c1::trimethoprim-sulfamethoxazole}} plus clindamycin or metronidazole.
+X: alternative: a fluoroquinolone plus clindamycin or metronidazole
+## 3Vn7wYUGg5
+T: Eikenella species are resistant to {{c1::clindamycin}}.
+X: doxycycline and trimethoprim-sulfamethoxazole miss the anaerobes of a human bite
+## Nzr5SyM3i8
+T: Herpetic whitlow that lasts longer than {{c1::3 weeks}} suggests immunosuppression.
+X: 
+## zi+EWLTrEJ
+T: Infections of the long, ring, and small fingers drain to the {{c1::midpalmar}} space, and those of the index finger to the thenar space.
+X: 
+## JOvPfzkw7T
+T: A web space abscess is never incised through the {{c1::apex of the web}}, because this risks a web space contracture.
+X: drained through proximal dorsal and volar incisions
+## TcKhPrNImA
+T: Gonococcal joint infection is treated with a {{c1::third-generation cephalosporin}}.
+X: 
+## //9avvblbg
+T: Mucormycosis shows {{c1::right-angle, nonseptate}} branching hyphae on microscopy.
+X: class Zygomycetes<br>Candida: septate, nonbranching
+## ezdu45GaZF
+T: Rhinocerebral mucormycosis affects diabetic and immunocompromised patients and is treated with {{c1::amphotericin}} and surgical debridement.
+X: spreads to the orbit and brain by bone erosion and vascular invasion
+## qEshfeRoso
+T: A surgical site infection is one arising within {{c1::30 days}} of surgery, or within {{c2::1 year}} if a prosthetic implant was placed.
+X: 
+## 0lvAy4JHVA
+T: Decolonization of methicillin-resistant Staphylococcus aureus uses nasal {{c1::mupirocin}} and a chlorhexidine body wash for 5 days.
+X: 
+## sPAC0pJ9OJ
+T: The antidote for anthracycline extravasation is intravenous {{c1::dexrazoxane}}.
+X: alternative: topical dimethyl sulfoxide<br>given in the opposite arm<br>cold compresses localize the drug, hot packs spread it
+## Lt1Im5FIQX
+T: After a pit viper bite, antivenom is given only for signs of {{c1::progressive venom injury}}.
+X: tetanus toxoid for all
+## Zjz5DIe4q2
+T: A brown recluse spider bite is treated with debridement and {{c1::dapsone}}.
+X: monitor for hemolysis
+## 8wl5/aGmjO
+T: Black widow venom is a neurotoxin, and envenomation is treated with {{c1::calcium gluconate}}.
+X: 
+## xYGm4hVqS8
+T: Rabies prophylaxis places rabies immunoglobulin into the {{c1::wound margin}} and the vaccine into the deltoid.
+X: 

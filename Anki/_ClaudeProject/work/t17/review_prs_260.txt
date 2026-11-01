@@ -1,0 +1,131 @@
+246
+SECTION 5 Integument
+• Diagnosis is often made by clinical exam and CT or MRI
+• Treatment: wide local excision with margin clearance, radia-
+tion, and hormonal therapy (e.g., Tamoxifen)
+ 12. Papilloma/skin warts
+• Caused by human papilloma virus (HPV)
+• ! 100 types of HPV; types 2 and 4 most common cause of 
+warts on hands
+• Risk factors: occupations that expose hands to wet environ-
+ments (e.g., meat, poultry, and ﬁsh handlers; veterinarians)
+• Transmission: HPV can be transmitted on shared clothing 
+and public spaces (e.g., showers) with entry through breaks 
+in skin
+• Characterized by: painless cauliﬂower-like growths that 
+result from altered squamous epithelium by the virus; 
+noncancerous
+• Treatment: generally self-limited with 50% resolving within 
+1 year in children and 90% within 5 years; treatments typically 
+involve topical acids or cryotherapy
+ 13. Cylindroma
+• Benign adnexal tumors showing an eccrine and apocrine 
+differentiation
+• Most commonly found on the scalp and face; women ! 
+men
+• Characterized by ﬁrm, nodular, pink-colored lesions of the 
+scalp; solitary cylindromas are often sporadic, while multiple 
+cylindromas may be associated with an autosomal dominant 
+syndrome (Brooke-Spiegler)
+• Carry potential for malignant transformation
+• Treatment: surgical excision
+OTHER SKIN DISORDERS
+ 1. Genetic skin disorders (also known as “genodermatoses”) (see 
+Table 24.1)
+ 2. Xeroderma pigmentosum (XP)
+• Rare, autosomal, recessive skin disorder
+• Caused by defective DNA repair mechanisms within the nucleo-
+tide excision repair (NER) pathway associated with ultraviolet 
+(UV) light-induced damage
+• Characterized by severe photosensitivity to UV radiation 
+including severe burns and blistering
+• Signiﬁcant risk of skin cancer, often developing within the ﬁrst 
+decade of life
+• 
+Diagnosis: largely clinical, although DNA testing is available; sus-
+pect XP in children " 2 years old who present with freckling on 
+sun-exposed skin and severe sunburn after minimal sun exposure
+• Treatment: UV protection (e.g., sunscreen, skin cover with 
+clothing/hats, sunglasses, UV protection over windows), regular 
+skin exams, early excision of skin cancers
+ 3. Calcifying skin disorders (also known as “calcinosis cutis”)
+• Characterized by deposition of insoluble calcium salts within 
+the skin and subcutaneous tissues
+• Generally divided into four broad categories
+• Dystrophic: occurs in the setting of localized tissue damage 
+with normal metabolic calcium regulation
+• Metastatic: occurs in the setting of dysfunction in calcium 
+regulation (e.g., renal failure)
+• Iatrogenic: calciﬁcation related to medial therapy or testing
+• Idiopathic: calciﬁcation of unknown etiology
+TABLE 24.1 Key Features of Genodermatoses
+Syndrome
+Inheritance
+Genetic Mutation
+Noncutaneous Features
+Cutaneous Features
+Gardner syndrome (familial 
+adenomatous polyposis)
+AD
+APC
+GI polyps and adenocarcinoma, 
+osteomas, supernumerary or 
+unerupted teeth
+Epidermoid cysts, lipomas, Gardner ﬁbroma, 
+desmoid tumor
+Gorlin syndrome (nevoid BCC 
+syndrome)
+AD
+PTCH
+Odontogenic keratocysts, medulloblastoma, 
+calciﬁcation of the falx, biﬁd ribs, ovarian 
+ﬁbromas, macrocephaly, frontal bossing, 
+pectus deformity
+Palmar pits, BCCs
+Multiple endocrine neoplasia, 
+type 1 (Wermer syndrome)
+AD
+MEN1
+Endocrine tumors including parathyroid, 
+pituitary, adrenocortical, gastrinoma
+Multiple angioﬁbromas, collagenomas, 
+lipomas
+Muir-Torre syndrome
+AD
+MSH2 and MLH1
+Colorectal, breast, genitourinary cancers
+Keratoacanthomas, sebaceous adenoma, 
+sebaceous epithelioma, sebaceous carcinoma
+Neuroﬁbromatosis (von 
+Recklinghausen disease)
+AD
+Neuroﬁbromin
+Lisch nodules of the iris, optic nerve 
+glioma, sphenoid dysplasia
+Café-au-lait macules, axillary freckling, 
+numerous neuroﬁbromas (often including 
+plexiform neuroﬁbroma)
+Porphyria cutanea tarda
+AD
+Uroporphyrinogen 
+decarboxylase
+Liver function abnormalities
+Blisters, erosions, milia on the dorsal hands 
+and photoexposed sites, hypertrichosis, 
+hyperpigmentation, sclerodermoid plaques
+Tuberous sclerosis
+AD
+Tuberin (TSC2) and 
+hamartin (TSC1)
+Retinal nodular hamartoma, cortical 
+tuber, subependymal nodule, 
+subependymal giant cell astrocytoma, 
+epilepsy, mental retardation, cardiac 
+rhabdomyoma, lymphangiomyomatosis, 
+renal angiomyolipoma
+Adenoma sebaceum (angioﬁbromas), 
+periungual ﬁbromas, shagreen patch, 
+hypopigmented ash leaf macules
+(Reprinted from Elston DM, Ferringer T, Ko CJ, et al., eds. Dermatopathology. 2nd ed. Elsevier; 2014:208–212.)
+AD, autosomal dominant; APC, adenomatous polyposis coli; AR, autosomal recessive; BCC, basal cell carcinoma; GI, gastrointestinal; MEN1, 
+multiple endocrine neoplasia 1; MLH1, human mutL homolog 1; MSH2, human mutS homolog 2; PTCH, patched.

@@ -1,0 +1,478 @@
+{
+ "1": {
+  "part": "I",
+  "title": "Preferred Anatomic Terms for Rhinoplasty",
+  "start": 43,
+  "book": "dallas4",
+  "end": 48
+ },
+ "2": {
+  "part": "I",
+  "title": "Advanced Rhinoplasty Anatomy",
+  "start": 49,
+  "book": "dallas4",
+  "end": 59
+ },
+ "3": {
+  "part": "I",
+  "title": "Nasal Physiology",
+  "start": 60,
+  "book": "dallas4",
+  "end": 66
+ },
+ "4": {
+  "part": "I",
+  "title": "Medical Management of Rhinologic Disorders in the Rhinoplasty Patient",
+  "start": 67,
+  "book": "dallas4",
+  "end": 73
+ },
+ "5": {
+  "part": "I",
+  "title": "Preoperative Concepts for Rhinoplasty",
+  "start": 74,
+  "book": "dallas4",
+  "end": 79
+ },
+ "6": {
+  "part": "I",
+  "title": "Nasofacial Proportions and Systematic Nasal Analysis",
+  "start": 80,
+  "book": "dallas4",
+  "end": 93
+ },
+ "7": {
+  "part": "I",
+  "title": "Digital Imaging and Standardized Photography in Rhinoplasty",
+  "start": 94,
+  "book": "dallas4",
+  "end": 107
+ },
+ "8": {
+  "part": "I",
+  "title": "Postoperative Management of the Rhinoplasty Patient",
+  "start": 108,
+  "book": "dallas4",
+  "end": 114
+ },
+ "9": {
+  "part": "I",
+  "title": "Coding for Rhinoplasty Procedures",
+  "start": 115,
+  "book": "dallas4",
+  "end": 120
+ },
+ "10": {
+  "part": "II",
+  "title": "Getting It Right the First Time—Precision Rhinoplasty Planning and Execution",
+  "start": 123,
+  "book": "dallas4",
+  "end": 132
+ },
+ "11": {
+  "part": "II",
+  "title": "Frequently Used Grafts in Rhinoplasty: Nomenclature and Analysis",
+  "start": 133,
+  "book": "dallas4",
+  "end": 148
+ },
+ "12": {
+  "part": "II",
+  "title": "Harvesting Autologous Grafts for Rhinoplasty",
+  "start": 149,
+  "book": "dallas4",
+  "end": 156
+ },
+ "13": {
+  "part": "II",
+  "title": "Principles of Preservation Rhinoplasty",
+  "start": 157,
+  "book": "dallas4",
+  "end": 169
+ },
+ "14": {
+  "part": "II",
+  "title": "Closed Approach in Primary Rhinoplasty",
+  "start": 170,
+  "book": "dallas4",
+  "end": 176
+ },
+ "15": {
+  "part": "III",
+  "title": "Evaluation and Surgical Approach to the Nasal Dorsum: The Component Approach",
+  "start": 179,
+  "book": "dallas4",
+  "end": 194
+ },
+ "16": {
+  "part": "III",
+  "title": "The Role of Spreader Flaps, Spreader Grafts, and Tension Spanning Sutures",
+  "start": 195,
+  "book": "dallas4",
+  "end": 201
+ },
+ "17": {
+  "part": "III",
+  "title": "Nasal Osteotomies—Structural Preservation",
+  "start": 202,
+  "book": "dallas4",
+  "end": 213
+ },
+ "18": {
+  "part": "III",
+  "title": "Dorsal Augmentation: Role of Rib Cartilage Grafts",
+  "start": 214,
+  "book": "dallas4",
+  "end": 222
+ },
+ "19": {
+  "part": "III",
+  "title": "Dorsal Augmentation: Diced Cartilage–Fascia",
+  "start": 223,
+  "book": "dallas4",
+  "end": 232
+ },
+ "20": {
+  "part": "IV",
+  "title": "Nasal Tip Surgery Finesse: Anatomy and Technique",
+  "start": 235,
+  "book": "dallas4",
+  "end": 254
+ },
+ "21": {
+  "part": "IV",
+  "title": "The Nasal Tip Tripod: Controlling Tip Projection and Rotation",
+  "start": 255,
+  "book": "dallas4",
+  "end": 269
+ },
+ "22": {
+  "part": "IV",
+  "title": "Nasal Tip Grafting: Traditional Techniques and Modern Refinements",
+  "start": 270,
+  "book": "dallas4",
+  "end": 293
+ },
+ "23": {
+  "part": "IV",
+  "title": "Correction of the Bulbous and Boxy Nasal Tip Deformities Using the Open Approach",
+  "start": 294,
+  "book": "dallas4",
+  "end": 304
+ },
+ "24": {
+  "part": "IV",
+  "title": "Role of the Columellar Strut Graft",
+  "start": 305,
+  "book": "dallas4",
+  "end": 310
+ },
+ "25": {
+  "part": "IV",
+  "title": "Predictable Control of Tip Projection and Rotation: Septal Extension Grafts",
+  "start": 311,
+  "book": "dallas4",
+  "end": 320
+ },
+ "26": {
+  "part": "IV",
+  "title": "Decreasing Nasal Tip Projection: An Incremental Approach",
+  "start": 321,
+  "book": "dallas4",
+  "end": 328
+ },
+ "27": {
+  "part": "IV",
+  "title": "Adjusting Rotation of the Nasal Tip",
+  "start": 329,
+  "book": "dallas4",
+  "end": 338
+ },
+ "28": {
+  "part": "V",
+  "title": "Importance of the Alar –Columellar Relationship",
+  "start": 341,
+  "book": "dallas4",
+  "end": 348
+ },
+ "29": {
+  "part": "V",
+  "title": "Finesse in Alar Contour Grafts: Four Subtypes",
+  "start": 349,
+  "book": "dallas4",
+  "end": 354
+ },
+ "30": {
+  "part": "V",
+  "title": "Lateral Crural Strut Grafts",
+  "start": 355,
+  "book": "dallas4",
+  "end": 368
+ },
+ "31": {
+  "part": "V",
+  "title": "Retrograde Alar Contour Grafts",
+  "start": 369,
+  "book": "dallas4",
+  "end": 374
+ },
+ "32": {
+  "part": "VI",
+  "title": "Aesthetics and Surgical Refinement of the Nasal Base",
+  "start": 377,
+  "book": "dallas4",
+  "end": 389
+ },
+ "33": {
+  "part": "VI",
+  "title": "Alar Base Surgery: Diagnosis and Analysis",
+  "start": 390,
+  "book": "dallas4",
+  "end": 395
+ },
+ "34": {
+  "part": "VI",
+  "title": "Finesse in Alar Base Surgery",
+  "start": 396,
+  "book": "dallas4",
+  "end": 404
+ },
+ "35": {
+  "part": "VII",
+  "title": "Important Role of Profileplasty in Rhinoplasty",
+  "start": 407,
+  "book": "dallas4",
+  "end": 418
+ },
+ "36": {
+  "part": "VII",
+  "title": "Management of the Chin in the Rhinoplasty Patient",
+  "start": 419,
+  "book": "dallas4",
+  "end": 423
+ },
+ "37": {
+  "part": "VII",
+  "title": "The 7-Step 7-Minute Chin Augmentation",
+  "start": 424,
+  "book": "dallas4",
+  "end": 428
+ },
+ "38": {
+  "part": "VIII",
+  "title": "Why Primary Rhinoplasty Fails",
+  "start": 431,
+  "book": "dallas4",
+  "end": 436
+ },
+ "39": {
+  "part": "VIII",
+  "title": "Structural Grafting in Secondary Rhinoplasty",
+  "start": 437,
+  "book": "dallas4",
+  "end": 446
+ },
+ "40": {
+  "part": "VIII",
+  "title": "Achieving Consistent Results in Secondary Rhinoplasty",
+  "start": 447,
+  "book": "dallas4",
+  "end": 457
+ },
+ "41": {
+  "part": "VIII",
+  "title": "Advances in Secondary Rhinoplasty: Personal Perspective",
+  "start": 458,
+  "book": "dallas4",
+  "end": 464
+ },
+ "42": {
+  "part": "VIII",
+  "title": "Role of Fresh Frozen Rib in Secondary Rhinoplasty",
+  "start": 465,
+  "book": "dallas4",
+  "end": 472
+ },
+ "43": {
+  "part": "IX",
+  "title": "Surgical Management of the Nasal Airway",
+  "start": 475,
+  "book": "dallas4",
+  "end": 485
+ },
+ "44": {
+  "part": "IX",
+  "title": "Classification of Septal Deviation and Reconstructive Technique",
+  "start": 486,
+  "book": "dallas4",
+  "end": 492
+ },
+ "45": {
+  "part": "IX",
+  "title": "Acute Nasal Fracture Management: Minimizing Secondary Nasal Deformities",
+  "start": 493,
+  "book": "dallas4",
+  "end": 499
+ },
+ "46": {
+  "part": "IX",
+  "title": "Comprehensive Management of the Deviated Nose",
+  "start": 500,
+  "book": "dallas4",
+  "end": 516
+ },
+ "47": {
+  "part": "X",
+  "title": "The Black Patient’s Nose",
+  "start": 519,
+  "book": "dallas4",
+  "end": 527
+ },
+ "48": {
+  "part": "X",
+  "title": "The Hispanic Patient’s Nose",
+  "start": 528,
+  "book": "dallas4",
+  "end": 537
+ },
+ "49": {
+  "part": "X",
+  "title": "The Middle Eastern Patient’s Nose",
+  "start": 538,
+  "book": "dallas4",
+  "end": 553
+ },
+ "50": {
+  "part": "X",
+  "title": "The Asian Patient’s Nose",
+  "start": 554,
+  "book": "dallas4",
+  "end": 564
+ },
+ "51": {
+  "part": "XI",
+  "title": "The Important Role of Dead Space Closure in Rhinoplasty",
+  "start": 567,
+  "book": "dallas4",
+  "end": 570
+ },
+ "52": {
+  "part": "XI",
+  "title": "Correction of the Long Nose",
+  "start": 571,
+  "book": "dallas4",
+  "end": 580
+ },
+ "53": {
+  "part": "XI",
+  "title": "Elongation of the Short Nose",
+  "start": 581,
+  "book": "dallas4",
+  "end": 588
+ },
+ "54": {
+  "part": "XI",
+  "title": "The Importance of the Depressor Septi Nasi Muscle in Rhinoplasty",
+  "start": 589,
+  "book": "dallas4",
+  "end": 595
+ },
+ "55": {
+  "part": "XI",
+  "title": "The Aging Nose",
+  "start": 596,
+  "book": "dallas4",
+  "end": 603
+ },
+ "56": {
+  "part": "XI",
+  "title": "The Male Nose",
+  "start": 604,
+  "book": "dallas4",
+  "end": 611
+ },
+ "57": {
+  "part": "XI",
+  "title": "Cleft Rhinoplasty",
+  "start": 612,
+  "book": "dallas4",
+  "end": 627
+ },
+ "58": {
+  "part": "XI",
+  "title": "Management of the Cocaine Nose",
+  "start": 628,
+  "book": "dallas4",
+  "end": 634
+ },
+ "59": {
+  "part": "XI",
+  "title": "The Role of Soft Tissue Fillers in Rhinoplasty",
+  "start": 635,
+  "book": "dallas4",
+  "end": 641
+ },
+ "60": {
+  "part": "XI",
+  "title": "Prevention and Management of Rhinoplasty Complications",
+  "start": 642,
+  "book": "dallas4",
+  "end": 654
+ },
+ "61": {
+  "part": "XI",
+  "title": "Patient Education",
+  "start": 655,
+  "book": "dallas4",
+  "end": 664
+ },
+ "62": {
+  "part": "XI",
+  "title": "Management of the Unhappy Patient",
+  "start": 665,
+  "book": "dallas4",
+  "end": 672
+ },
+ "63": {
+  "part": "XII",
+  "title": "Rohrich’s Approach: Primary Structural Rhinoplasty",
+  "start": 675,
+  "book": "dallas4",
+  "end": 677
+ },
+ "64": {
+  "part": "XII",
+  "title": "Ahmad’s Approach: Primary Structural Rhinoplasty",
+  "start": 678,
+  "book": "dallas4",
+  "end": 682
+ },
+ "65": {
+  "part": "XII",
+  "title": "Rohrich’s Approach: Preservation Rhinoplasty",
+  "start": 683,
+  "book": "dallas4",
+  "end": 685
+ },
+ "66": {
+  "part": "XII",
+  "title": "Kosins’ Approach: Preservation Rhinoplasty",
+  "start": 686,
+  "book": "dallas4",
+  "end": 688
+ },
+ "67": {
+  "part": "XII",
+  "title": "Most’s Approach: Preservation Rhinoplasty",
+  "start": 689,
+  "book": "dallas4",
+  "end": 696
+ },
+ "68": {
+  "part": "XII",
+  "title": "Rohrich’s Approach: Secondary Rhinoplasty",
+  "start": 697,
+  "book": "dallas4",
+  "end": 700
+ }
+}

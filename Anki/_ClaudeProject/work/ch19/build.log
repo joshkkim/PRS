@@ -1,0 +1,8 @@
+# note: no numbered figures indexed for michigan 55
+# note: no numbered figures indexed for michigan 56
+figures: {'scope': ['grabb 19', 'grabb 18', 'janis 21', 'michigan 54', 'michigan 55', 'michigan 56', 'michigan 57', 'neligan V4-18', 'neligan V4-19', 'neligan V4-20', 'neligan V4-21', 'greens 57', 'review_prs 23', 'prs_essentials 24', 'optech P7-49', 'optech P7-50', 'optech P8-22', 'optech P8-24', 'optech P8-25', 'optech P8-26', 'optech P8-27', 'optech P8-31', 'optech P8-32'], 'figures': 151, 'on_card': 132, 'omitted': 19, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 19', 'grabb 18', 'janis 21', 'michigan 54', 'michigan 55', 'michigan 56', 'michigan 57', 'neligan V4-18', 'neligan V4-19', 'neligan V4-20', 'neligan V4-21', 'greens 57', 'review_prs 23', 'prs_essentials 24', 'optech P7-49', 'optech P7-50', 'optech P8-22', 'optech P8-24', 'optech P8-25', 'optech P8-26', 'optech P8-27', 'optech P8-31', 'optech P8-32'], 'tables': 39, 'on_card': 38, 'omitted': 1, 'open': 0}
+ch019: NEW 73 (stem median 91, max 130) | UPDATED 10 (text-changed 0) | FAILS 0 | WARN 0
+
+
+test import: {'new': 0, 'updated': 82, 'duplicate': 1, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 185773 KB

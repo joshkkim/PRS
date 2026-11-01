@@ -1,0 +1,405 @@
+# ch 86: 145 notes, 122 without an image
+cAgQm0QBP2	A	i0	t0	The overarching goal of treating hand fractures is {{c1::preserving digital range of motion}}.
+z4MXXI|M6]	A	i0	t0	The overarching goal of treating the larger long bones and joints of the extremities is {{c1::stabilization}} for union.
+D}(lJp7pz;	A	i0	t0	In hand fractures, {{c2::overdissection}} and prolonged {{c1::immobilization}} can be counterproductive.
+dB%?pP~-qn	A	i0	t0	In hand fractures, immobilization for over {{c1::3 to 4 weeks}} was uniformly associated with worse outcomes.
+Ri4y?XhBX=	A	i0	t0	Nonunion of {{c1::metacarpal and phalangeal::2, upper extremity}} fractures is rare.
+bsG6kId`e[	A	i2	t0	The four radiographic locations of a metacarpal fracture are the {{c1::head, neck, shaft, and base}}.
+skUcHPxZ}6	A	i2	t0	The four radiographic locations of a phalangeal fracture are the {{c1::condyles (head), tuft (distal phalanx), shaft, and base}}.
+m>Gu!-e&6=	A	i3	t0	When describing diaphyseal fractures, the {{c1::angulation}} is the {{c2::direction of the apex of the angle at the fracture}}.
+q(gbf-P#R}	A	i3	t0	The fracture {{c1::displacement}} is the distance between {{c2::fracture fragments}}.
+M{lRHKw;Vk	A	i3	t0	The {{c1::comminution}} of a fracture describes the {{c2::amount of fragmentation of the bone at the fracture site}}.
+bT,`74V`EU	H	i4	t0	Fractures of the immature skeleton are often graded with the {{c1::Salter-Harris}} classification system.
+vFIa{j5Vn-	H	i4	t0	Fractures of the immature skeleton often involve the bony {{c1::physis}} due to the lower rigidity of this region compared to the remainder of the bon
+B*Hm6{G(a&	H	i4	t0	The growth plate in children is through the {{c1::physis}}.
+hY8`{c]kx@	A	i4	t0	Salter-Harris type {{c2::I}} describes a fracture that is {{c1::through the physis (growth plate) without impaction}}.
+l_aXln<Me0	A	i4	t0	Salter-Harris type {{c2::II}} describes a fracture that is {{c1::extra-articular and involving the physis}}.
+rxK:*/.tZH	A	i4	t0	Salter-Harris type {{c2::III}} describes a fracture that is {{c1::intra-articular and involving the physis}}.
+jR(^;Zl+a6	A	i4	t0	Salter-Harris type {{c2::IV}} describes a fracture that {{c1::involves the metaphyseal extraphyseal bone and the articular surface}}.
+G``O}|~0?<	A	i4	t0	Salter-Harris type {{c2::V}} describes a fracture that {{c1::goes through the physis with impaction or physeal destruction}}.
+zN5hRKB9X4	A	i0	t0	Prolonged immobilization of the digits leads to stiffness and ultimately {{c1::joint contractures}}, which are more difficult to treat than {{c2::nonu
+CSkTswAqz6	A	i0	t0	Operative versus nonoperative hand fracture management turns on the {{c1::stability of reduction}} and the chance for {{c2::early active motion}}.
+Nefscd6Mjz	A	i0	t0	Symptomatic arthritis from articular malunion is {{c1::rare::common/rare}} in the hand, unlike the load-bearing joints of the extremities.
+Vd4qUMBdar	A	i0	t0	Metacarpal and phalangeal fractures are the most common fractures of the upper extremity, representing about {{c1::10%}} of fractures.
+14A4MLI1cq	A	i0	t0	The most commonly injured rays in metacarpal and phalangeal fractures are the {{c1::outer rays::thumb and fifth finger}}.
+jfKElKQzTg	A	i0	t0	Hand fractures are radiographically described by location, {{c1::articular involvement}}, {{c1::displacement}}, {{c1::angulation}}, and {{c1::comminut
+X4TYV5vnhA	A	i0	t0	The primary imaging modality for suspected hand fractures is {{c1::plain radiographs}}, and acute CT is {{c2::exceptionally rare}}.
+wvlUXJ2FDc	A	i0	t0	Diaphyseal angulation is reported as the direction of the {{c1::apex}} and the degree of the angle.
+esD3715B7S	A	i0	t0	For phalangeal fractures, dedicated {{c1::finger}} radiographs should be obtained rather than whole-hand views.
+Jr0OMTPv7f	A	i1	t0	A rotational deformity, or {{c1::scissoring}}, of the digits is one of the primary indications for reduction or operative intervention.
+txrN/zXND3	A	i0	t0	With normal digital alignment, the fingertips all point toward the {{c1::scaphoid}}.
+1SkPsCz4Xj	A	i0	t0	A {{c1::digital block}} can aid in evaluating a patient's range of motion after injury because they will be less hindered by pain.
+jXh2154sCO	A	i0	t0	Neurovascular status must be checked and documented {{c1::before anesthetization::timing}} of a hand fracture.
+t58G6yFyBe	A	i0	t0	The Salter-Harris classification is used only with {{c1::pediatric}} fractures.
+IQj/tB9X9j	A	i0	t0	A {{c1::simple}} fracture has two bone fragments, whereas a {{c2::comminuted}} fracture has more than two.
+Dd2rCUdfoI	A	i0	t0	The term {{c1::compound fracture}} is outdated and should be replaced by the term {{c2::open}} fracture.
++ShQyJg/u3	A	i0	t0	A {{c1::transverse}} fracture is perpendicular to the long axis, while a {{c2::spiral}} fracture is oblique and rotates around the long axis.
+Ue1FCi9lu+	A	i0	t0	A {{c1::greenstick}} fracture is an incomplete fracture involving only one cortex.
+8PhD9DjXsY	A	i0	t0	An {{c1::avulsion}} fracture is a bone chip caused by distraction forces on a tendon or ligament.
+WKpgkqYaEk	A	i0	t0	The three phases of fracture healing are {{c1::inflammation}}, {{c1::repair}}, and {{c1::remodeling}}.
+YDfCCrtc/m	A	i0	t0	The repair phase of fracture healing begins at {{c1::less than 24 hours}} and peaks at {{c2::2 to 3 weeks}}.
+DUSoVoS1ZQ	A	i0	t0	External callus is initially cartilaginous and is not visible on plain radiographs until {{c1::3 to 6 weeks}} after formation, when it ossifies.
+06Q0iTQyMs	A	i0	t0	Clinical bony union of hand fractures averages {{c1::4 to 8 weeks}}, and total bony healing time is approximately {{c2::5 to 7 months}}.
+M98uFAnEV5	A	i0	t0	{{c1::NSAIDs}} disrupt the inflammatory phase of fracture healing, with animal studies reporting increased nonunion rates.
+5hg2ccptw2	A	i0	t0	The overwhelming majority of metacarpal and phalangeal fractures can be treated with {{c1::nonoperative}} means.
+KZAFfi0scn	A	i0	t0	After initial splinting, hand fractures are re-evaluated at {{c1::1 week}}, and loss of reduction with functional deficit prompts operative fixation.
+edhL7PbrQ4	A	i0	t0	Fractures more than {{c1::10 to 14 days}} old develop callus solidification, which can interfere with obtaining a closed reduction.
+eM5TMaCnwr	A	i0	t0	Closed reduction of a metacarpal neck fracture is difficult if the fracture is more than {{c1::5 to 7 days}} old.
+r3XnMhoG1o	A	i0	t0	Unlike plates or screws, Kirschner wires cannot produce {{c1::compression}} and usually need a period of postoperative {{c2::immobilization}}.
+Ybok3qgrf9	A	i0	t0	The most common complication of K-wire fixation is {{c1::pin-site infection}}, treated by {{c2::pin removal and oral antibiotics}}.
+K0nEHD+0T+	A	i0	t0	Plate and screw fixation allows earlier active motion but often causes {{c1::tendon adhesions}} and loss of motion requiring reoperation.
+Tdnh/Uxc2X	A	i0	t0	{{c1::Intramedullary}} screw fixation of hand fractures allows early motion while better preserving {{c2::soft tissue integrity}}.
+1fnKqMIxOq	A	i0	t0	Optimal hand-fracture function is most easily achieved by pursuing the {{c1::least-invasive}} treatment method possible.
+TY01Jo8+Zp	A	i0	t1	{{c1::External fixation}} avoids the fracture site and allows soft tissue reconstruction but rarely provides a definitive solution.
++dpcFgdcnL	A	i0	t0	The advantages of {{c1::K-wire}} fixation are that it is easily removed, low cost, and causes limited soft tissue damage.
+48G//5fNrh	A	i0	t0	Intra-articular fractures of the distal phalanx base lie within the spectrum of {{c1::mallet fingers}} or bony {{c2::FDP}} avulsions.
+YucpG2vnZz	A	i0	t0	The {{c1::terminal tendon}} of the extensor mechanism attaches to the base of the distal phalanx, allowing extension of the DIP joint.
+Oy/evR26yg	A	i0	t0	Bony mallet fractures involving over {{c1::30%}} of the articular surface are traditionally unstable and prone to {{c2::volar subluxation}}.
+kaX/D+1tQI	A	i0	t0	Bony mallet fractures treated nonoperatively can achieve full painless range of motion even with {{c1::fibrous union or articular malunion}}.
+jUuo9YEN0H	A	i1	t0	When an articular gap persists after dorsal reduction of a bony mallet, {{c1::extension block pinning}} is used.
+gSKFk9AzJ9	A	i0	t0	A {{c1::Seymour fracture}} is a pediatric distal phalanx injury that presents with a mallet-like deformity.
+5uC8C1IhUe	A	i0	t0	Seymour fractures are open injuries with {{c1::nail bed}} entrapment in the fracture, requiring washout to prevent {{c2::osteomyelitis}}.
+MrW0NnjFhk	A	i0	t0	In Seymour fractures, early {{c1::washout}} and prophylactic {{c1::antibiotics}} matter most for preventing complications, regardless of treatment loc
+ddacZqSoHS	A	i0	t0	For a bony FDP avulsion with a large fragment, {{c1::screw fixation}} is used because {{c2::bone-to-bone}} healing is more reliable than tendon-to-bon
+lrwRxhFkbo	A	i0	t0	Extra-articular distal phalangeal shaft fractures are generally stable when reduced and can be splinted with a {{c1::Stack splint}} or custom orthosis
+Lc/2uwjDAk	A	i0	t0	The most common fracture of the hand is the {{c1::distal phalanx}} fracture.
+kixWjBCddP	A	i0	t0	In tuft fractures, the {{c1::nail plate}} alone can serve as a splint.
+cBauPLnsSS	A	i0	t0	Tuft fractures often go on to {{c1::nonunion}}, but this is {{c2::rarely painful::rarely/frequently}}.
+FmxwlyDDDt	A	i0	t0	A {{c1::hook nail}} deformity can occur after distal resorption or bone loss because of loss of support for the nail plate.
+yrYGH71R6i	A	i0	t0	There is a {{c1::50%}} chance of bony injury when there is a nail bed injury.
+PUJfmZUMhI	A	i1	t0	Proximal phalanx shaft fractures angulate {{c1::apex volar}} because the {{c2::intrinsic muscles}} flex the proximal fragment.
+N0LmVKNi0o	A	i0	t0	Proximal phalanx malunion with apex volar angulation over {{c1::15 to 25°}} reduces total active motion and prevents a full composite fist.
+c7cEmJRAPb	A	i0	t0	A {{c1::pseudoclaw}} deformity is hyperextension at the metacarpophalangeal joint with an extensor lag at the {{c2::PIP}} joint.
+5dZgzeSXRD	A	i0	t0	A change in intrinsic muscle resting tension caused by {{c1::2 mm}} of proximal phalanx shortening leads to {{c2::30°}} of extensor lag at the PIP.
+9TVQ8xsScp	A	i0	t0	Malrotation of the phalanges is {{c1::less::less/more}} tolerated than of the metacarpals, which the intermetacarpal ligaments stabilize.
+YB85H4VfeZ	A	i0	t0	A middle phalanx fracture distal to the FDS insertion causes {{c1::apex volar}} angulation, as the proximal fragment flexes.
+MH+uEfRLxu	A	i0	t0	A middle phalanx fracture proximal to the FDS insertion angulates {{c1::apex dorsal}}: FDS flexes the distal fragment, the central slip extends the pr
+35fXIJB7xJ	A	i0	t0	Many phalangeal shaft fractures can be stabilized by {{c1::buddy taping}} to a border digit while leaving the interphalangeal joints free for motion.
+ALUq4CLRlg	A	i0	t0	Operative fixation of a phalangeal shaft fracture is considered for shortening over {{c1::2 mm}}, angulation over {{c2::15°}}, or significant malrotat
+uujDGThYS2	A	i0	t0	Weiss and Hastings phalangeal head fractures: type {{c1::I}} stable nondisplaced, type {{c1::II}} unicondylar unstable, type {{c1::III}} bicondylar co
+xqEDlpRsxV	A	i0	t0	Comminuted phalangeal base fractures are termed {{c1::pilon}} fractures.
+r/6uCHeUHG	A	i0	t0	{{c1::PIP fracture dislocations}} were uniformly associated with worse pain, motion, and radiographic arthritis at 11-year follow-up (O'Rourke).
+BS+o18NW/e	A	i0	t0	PIP fracture dislocations are managed for joint {{c1::concentricity}} rather than articular {{c2::congruity}} of the middle phalangeal base.
+Yy/JSM0UlT	A	i0	t0	Middle phalangeal base fractures affecting less than {{c1::30%}} of the articular surface are stable with {{c2::extension block splinting}}.
+Q2GECViZU3	A	i0	t0	Middle phalangeal base fractures involving more than {{c1::50%}} of the articular surface are unstable even in flexion and may require operative manag
+iqKUgEvl40	A	i0	t0	Reestablishing joint concentricity allows the PIP to function as a {{c1::hinge}} rather than a {{c2::cam}} joint.
+YgpGfLUAO/	A	i0	t0	When PIP fracture fragments are too small for fixation, a {{c1::dynamic external fixator}} can reestablish joint concentricity.
+pABsxHZCJ7	A	i0	t0	External fixation reduces articular fragments by {{c1::ligamentotaxis}}: joint distraction tightens the surrounding ligaments and soft tissue.
+ZKvMbsFaQm	A	i0	t0	For a PIP pilon fracture with volar comminution but good dorsal bone stock, a {{c1::hemihamate arthroplasty}} resurfaces the volar articular surface.
+LG9R/WQ+Uk	A	i0	t0	A {{c1::unicondylar}} phalangeal head fracture results in a radioulnar angular deformity from depression of the fractured condyle.
+q0tXGOuOR/	A	i0	t0	{{c1::Bicondylar}} phalangeal head fractures angulate apex volar from the extensor mechanism and are often high-energy with impaction.
+y62gpahHC9	A	i0	t0	Isolated metacarpal head fractures are relatively {{c1::rare}}, most often from athletic injuries or direct trauma, and are usually {{c2::intra-articu
+9TgwvoEKvx	A	i0	t0	Simple metacarpal head fractures with greater than {{c1::1 mm}} of displacement are generally indicated for operative fixation.
+CDiiLtDi1h	A	i0	t0	A real risk when operating on metacarpal head fractures is {{c1::avascular necrosis}}, which is more common in {{c2::axially oriented}} fractures.
+wyrGC6mgmb	A	i0	t0	Metacarpal head fractures are fixed by pinning or {{c1::headless compression screws}} to keep intra-articular hardware from blocking motion.
+MIvTtRbhql	A	i0	t0	For comminuted metacarpal head fractures, {{c1::K-wire or cerclage}} fixation is preferred because the risk of avascular necrosis is lower.
+neFLLz9esS	A	i0	t0	Metacarpal neck fractures angulate {{c1::apex dorsal}} because the {{c2::intrinsic muscles}} flex the metacarpal head.
+USVdPRIFty	A	i0	t0	Ulnar-sided digits tolerate more metacarpal angulation because the small and ring finger {{c1::CMC joints}} are more mobile.
+Vmn10hS8dW	A	i0	t1	Acceptable angulation for a metacarpal {{c2::neck}} fracture of the small finger is {{c1::50-60°}}.
+nQdqXm+ttB	A	i0	t0	Acceptable angulation for a metacarpal neck fracture of the {{c2::index}} finger is only {{c1::10°}}.
+ElAiPgtx1T	A	i0	t0	The only absolute indications for intervention on metacarpal neck fractures are {{c1::malrotation}} and {{c1::open fractures}} requiring debridement.
+GvlaT4ZHLH	A	i0	t0	For metacarpal neck fractures, {{c1::plate and screw}} fixation has high complication rates, so {{c2::K-wire}} fixation has been the primary modality.
+ie5h5OcfJP	A	i0	t0	For small and ring finger metacarpal neck fractures, {{c1::buddy taping or compression bandage}} is noninferior regardless of the degree of angulation
+jWkNGC8dmk	A	i0	t0	A {{c1::boxer's fracture}} is a fracture of the {{c2::small finger}} metacarpal neck.
+kFQN7C3oIj	A	i0	t0	True boxers more often sustain {{c1::sagittal band ruptures}} at the MCP joint, the boxer's knuckle, than a metacarpal neck fracture.
+NjL+RkMywN	A	i0	t0	The {{c1::Jahss}} maneuver reduces a boxer's fracture by flexing the MCP and PIP to 90° and pushing the metacarpal fracture apex volarly.
+q8K5tu2rD5	A	i0	t0	Metacarpal shaft fractures present with {{c1::apex dorsal}} angulation, for the same reason as neck fractures.
+ku/pHZl/w+	A	i0	t0	Each degree of malrotation at a metacarpal fracture causes {{c1::5°}} of fingertip rotation, and 10° of rotation gives {{c2::2 cm}} of fingertip overl
+VjLNktuP07	A	i0	t0	Among metacarpal shaft fractures, {{c1::long oblique}} fractures tend to be the least stable, leading to greater shortening over time.
+HFK1FsM++O	A	i0	t0	Traditional radiographic indications for operating on metacarpal shaft fractures include {{c1::2 to 5 mm}} of shortening or multiple fractures.
+FCFGjWa5uE	A	i0	t0	For metacarpal shaft fractures with greater than 2 mm of shortening, a recent RCT showed {{c1::noninferiority}} of early mobilization versus operative
+l8pvvO6Gnz	A	i0	t0	{{c1::Lag screw}} fixation can be used in long oblique and spiral fractures to minimize hardware placement.
+iQ6ybxPJdJ	A	i0	t0	For lag screw fixation, the fracture length should be at least {{c1::twice}} the bone diameter and the screw at least {{c2::two screw-head diameters}}
+cOqkjtDnNw	A	i0	t0	Shortening of a metacarpal in excess of {{c1::3 mm}} alters the length-tension relationship of the intrinsic muscles, causing weakness.
+aYgqFkZn0E	A	i1	t0	Thumb metacarpal base fractures are destabilized by the {{c1::volar beak ligament}}, {{c1::abductor pollicis longus}}, and adductor pollicis, giving a
+3BaBi+ID9r	A	i0	t0	A {{c1::Bennett}} fracture is a simple intra-articular thumb metacarpal base fracture, and a {{c2::Rolando}} fracture the comminuted version.
+wFz242t9We	A	i1	t0	The primary deforming force pulling the large fragment of a Bennett fracture proximally and dorsally is the {{c1::abductor pollicis longus (APL)}}.
+Xu6reeNReD	A	i1	t0	The small volar-ulnar fragment of a Bennett fracture is held in place by the {{c1::volar beak}} ligament.
+gE7ornjteE	A	i1	t0	Bennett fracture reduction: palmar and radial {{c1::abduction}} of the metacarpal shaft, thumb {{c1::pronation}}, and pressure on the metacarpal base.
+m2gSD6uE8p	A	i1	t0	Thumb {{c1::adduction}} is not part of Bennett reduction because it would displace the large fragment and open an intra-articular gap.
+ItpvDGwqHV	A	i0	t0	In thumb metacarpal base fractures, articular gaps greater than {{c1::1 mm}} are associated with development of radiographic arthritis at long-term fo
+0MrfPN6VU0	A	i0	t0	A {{c1::reverse Bennett}} fracture is an unstable intra-articular small finger metacarpal base fracture, displaced by the FCU, ECU, and abductor digit
+W3itGB0CSy	A	i1	t0	A radiographic hint of a CMC fracture dislocation is an abnormal {{c1::cascade}} of the metacarpal heads, implying relative shortening of a metacarpal
+NmoClkmiEj	A	i0	t0	Most finger CMC fracture dislocations can be treated with {{c1::immobilization alone}}.
+GBhXbonUlB	A	i0	t0	Articular incongruity at the CMC joint is clinically important only in the {{c1::ulnar-sided}} digits, as motion of the radial-sided CMC joints is lim
+B6rdJc8qwq	A	i0	t0	The incidence of infection in open hand fractures is {{c1::2-11%}}.
+lb3bXEKmr5	A	i0	t0	Open hand fractures should receive {{c1::preoperative IV antibiotics}}, but routine {{c2::postoperative}} antibiotics have not been shown to have bene
+iI/6RIZeWn	A	i0	t0	Unlike long bone fractures, there is no evidence that debridement within {{c1::8 hours}} of injury reduces infection rates in open hand fractures.
+dN2r0jBiEG	A	i0	t0	{{c1::Atrophic}} nonunion requires bone grafting, whereas {{c2::hypertrophic}} nonunion requires more rigid fixation.
+9G8UV8t8Un	A	i0	t0	The safe, intrinsic-plus position: wrist extended {{c1::20 to 30°}}, MCP joints flexed {{c1::70 to 90°}}, IP joints in {{c1::full extension}}.
+lR3ZLpvbtE	A	i0	t0	The safe position maintains maximum stretch of the {{c1::collateral ligaments}}, decreasing the rate of stiffness.
+zXXQZex3K4	A	i0	t0	In general, metacarpal and phalangeal fractures are treated operatively if there is {{c1::scissoring, rotation, or shortening}}.
+A7aSzWvTPd	A	i0	t0	The fixation construct that gives absolute stability and primary bone healing without callus is the {{c1::lag screw}}.
+JkgQK3Rm0f	A	i0	t0	A PIP fracture-dislocation that needs more than {{c1::30 degrees}} of flexion to stay reduced is unstable and needs surgical management.
+Njc9P0859F	A	i0	t0	A pulseless but well-perfused hand after reduction of a pediatric supracondylar fracture is managed by {{c1::observation}}.
+OHPtzrB3gs	A	i0	t0	An untreated bony mallet nonunion can progress to a secondary {{c1::swan neck}} deformity.
+IUh0BxmdkK	A	i1	t0	Fifth CMC fracture-dislocations are often missed on standard views and are best shown on a lateral view with {{c1::30 degrees of pronation}}.
+OkTFhn9ZoF	A	i0	t0	After a volar PIP dislocation, central slip injury is suspected and the joint is splinted in {{c1::extension}} for 3 to 6 weeks.
+FM9ObO+Q67	A	i0	t0	The bone graft material most likely to provide osteogenesis is {{c1::cancellous autograft}}.
+SLJs8f28OK	A	i0	t0	A bone defect of the hand under {{c1::6 to 8 cm}} is reconstructed with nonvascularized autologous bone graft, typically corticocancellous iliac crest
+84nEuC+iMt	A	i0	t0	In an irreducible dorsal MCP dislocation of the index finger, the metacarpal neck is trapped between the {{c1::lumbrical}} radially and the flexor ten
+PpkomhpUH9	A	i0	t0	A dorsal thumb MCP dislocation is reduced by gentle {{c1::hyperextension}} with direct pressure on the dorsal base of the proximal phalanx.
+ik3fWCimLA	A	i0	t0	In a complete thumb UCL tear, the {{c1::adductor aponeurosis}} can become interposed between the ligament and the bone.
+0SjQ/XK4Qz	A	i0	t0	PIP joint arthrodesis angles from the index to the small finger are {{c1::40, 45, 50, and 55 degrees}}.
+cLcgznsAVJ	A	i0	t0	MCP joint arthrodesis angles are 15 degrees for the thumb and {{c1::25, 30, 35, and 40 degrees}} from the index to the small finger.
+7ZDP2KD/RL	A	i0	t0	In a jersey finger with a bony fragment, the fragment is held in place by the {{c1::A4}} pulley.
+H2dPKZE7jn	A	i0	t0	A thumb UCL injury with under {{c1::30 to 35 degrees}} of laxity under load is treated with 4 weeks of immobilization.
+
+# chapter 86 Hand Fractures | PENDING | notes 145 | no image 122 | scope figures 239, open 233 | tables open 7 of 9
+scope: grabb 86, janis 76, janis 77, neligan V6-5, neligan V6-7, greens 7, greens 8, review_prs 17, optech P6-05, optech P6-06, optech P6-07, optech P6-08, optech P6-09, optech P6-10, optech P6-11, optech P6-12
+## grabb9:86
+  grabb9:86:86.2	p2878	Salter-Harris classification. I Fracture
+  grabb9:86:86.3	p2880	Strategies of nonoperative
+  grabb9:86:86.6	p2887	A-F:
+## janis3:76
+  janis3:76:76.1	p1100	Bones of the hand and wrist. (Adapted
+  janis3:76:76.2	p1101	Soft-tissue landmarks of the hand. (Adapted from American Society for Surgery
+  janis3:76:76.3	p1101	Salter-Harris classiﬁcation
+  janis3:76:76.4	p1104	Safe position or intrinsic plus
+  janis3:76:76.5	p1105	Boxer’s fracture. (From Nikkah D,
+  janis3:76:76.6	p1106	A and B, Jahss maneuver.
+  janis3:76:76.7	p1108	A, Crossed K-wires. B, Tension
+  janis3:76:76.8	p1109	Intramedullary ﬁxation.
+  janis3:76:76.9	p1109	External ﬁxation. (Adapted
+  janis3:76:76.10	p1110	A–C, Corticocancellous bone graft. (Adapted
+  janis3:76:76.11	p1111	A and B, Percutaneous ﬁxation
+  janis3:76:76.12	p1113	Extension block pinning.
+  janis3:76:76.13	p1116	Thumb proximal phalanx base fracture. (From Nikkah D, ed. Hand Trauma:
+  janis3:76:76.14	p1116	A–C, Dynamic external ﬁxation.
+  janis3:76:76.15	p1117	Hook-plate ﬁxation. (Adapted
+## janis3:77
+  janis3:77:77.1	p1120	The deep transverse metacarpal ligaments span in a transverse direction and
+  janis3:77:77.2	p1124	The ligament box complex
+  janis3:77:77.3	p1125	Illustration of the hemi-hamate
+## neligan5_6:V6-5
+  neligan5_6:V6-5:5.1	p171	K-wire is used as extension block to reduce fracture dislocation of the proximal phalangeal joint of the left 
+  neligan5_6:V6-5:5.2	p171	This 75-year-old man had
+  neligan5_6:V6-5:5.3	p172	Arthroscopic views of an intra-articular distal radius fracture showing pre-reduction (A) and post-reduction s
+  neligan5_6:V6-5:5.4	p173	Compressed osteotomy site. Note the migration of osteocytes
+  neligan5_6:V6-5:5.5	p173	Tension band technique. (A) Transverse midshaft proximal phalangeal
+  neligan5_6:V6-5:5.6	p174	(A) A displaced transverse fracture of the mid-diaphysis of the middle
+  neligan5_6:V6-5:5.7	p175	This 37-year-old male had a saw injury to the palm of the hand. In addition to multiple tendon injuries, he su
+  neligan5_6:V6-5:5.8	p175	(A,B) A spanning external
+  neligan5_6:V6-5:5.9	p176	Dynamic external fixator. (A) A 35-year-old man sustained a closed base of middle phalangeal fracture of the m
+  neligan5_6:V6-5:5.10	p177	Lag screw technique. A long oblique
+  neligan5_6:V6-5:5.12	p178	Anatomy of a partially threaded screw.
+  neligan5_6:V6-5:5.11	p178	This 34-year-old woman sustained an oblique fracture of the ring finger
+  neligan5_6:V6-5:5.13	p178	A 20-year-old woman fell onto her wrist and sustained a left scaphoid
+  neligan5_6:V6-5:5.14	p178	Headless compression screw. Headless compression screws
+  neligan5_6:V6-5:5.15	p179	Compression plate. This illustration demonstrates
+  neligan5_6:V6-5:5.16	p179	Compression plate – compression screw (CS) within the plate. (A) Lateral view of a short oblique mid-diaphysea
+  neligan5_6:V6-5:5.17	p180	Bridging plate. (A,B) Radiographs showing a comminuted fracture of proximal phalanx of left index finger. (C,D
+  neligan5_6:V6-5:5.18	p181	Spanning plate.
+  neligan5_6:V6-5:5.19	p182	Bridge plate. A complicated fracture in the first metacarpal with
+## neligan5_6:V6-7
+  neligan5_6:V6-7:7.1	p222	Angular deformity associated with fractures of the metacarpal and phalanges. (A) Metacarpal fractures typicall
+  neligan5_6:V6-7:7.2	p223	Classification of Salter–Harris fractures. Type 1 is through the physis.
+  neligan5_6:V6-7:7.3	p224	Stress view X-ray (A) and MRI (B) demonstrating thumb MCP joint ulnar
+  neligan5_6:V6-7:7.4	p226	Classification of PIP joint fracture dislocations. (A) Volar base fracture
+  neligan5_6:V6-7:7.5	p227	Stability of PIP fracture dislocations. Fractures involving <30% of the
+  neligan5_6:V6-7:7.6	p227	The lateral “V” sign indicating dorsal subluxation of the middle phalanx
+  neligan5_6:V6-7:7.7	p229	(A) Fabrication of external fixator from K-wires. (B) Preoperative radiograph of PIP fracture dislocation invo
+  neligan5_6:V6-7:7.9	p230	Postoperative radiograph of cerclage wire (and K-wire) used to repair
+  neligan5_6:V6-7:7.8	p230	(A) Preoperative and (B) postoperative radiographs of patient with
+  neligan5_6:V6-7:7.10	p231	Technique of hemi-hamate replacement arthroplasty. Preoperative (A) lateral radiograph. Intraoperative picture
+  neligan5_6:V6-7:7.11	p233	Middle phalanx base dorsal articular fracture radiograph (A). Exposure of fracture and placement of plate (B) 
+  neligan5_6:V6-7:7.12	p234	Preoperative lateral radiograph (A) of displaced unicondylar fracture.
+  neligan5_6:V6-7:7.13	p235	Preoperative (A) and postoperative (B) radiographs of proximal phalanx
+  neligan5_6:V6-7:7.14	p238	Fifth metacarpal fracture treated with intramedullary screw. (A) Preoperative lateral radiograph. Postoperativ
+  neligan5_6:V6-7:7.15	p240	Stener lesion of the MCP joint of the thumb. (A) Normal relationship of the adductor aponeurosis. With a radia
+  neligan5_6:V6-7:7.16	p240	Location of thumb MCP joint UCL on metacarpal and proximal phalanx.
+  neligan5_6:V6-7:7.18	p241	Technique of thumb MCP joint UCL reconstruction with palmaris
+  neligan5_6:V6-7:7.17	p241	Surgical repair of thumb MCP joint UCL. (A) Preoperative clinical
+  neligan5_6:V6-7:7.19	p243	(A) Comparison of Bennett and Rolando fracture (Bennett fracture has one articular segment while Rolando fract
+  neligan5_6:V6-7:7.20	p243	Pediatric proximal phalanx neck fractures. Type I is a stable, non-
+  neligan5_6:V6-7:7.21	p244	(A–C) Diagram demonstrating step-cut osteotomy for correction of malunion. This can be used in the metacarpal 
+  neligan5_6:V6-7:7.22	p245	Technique for correction of intra-articular malunion of the proximal phalanx head with condylar advancement os
+## greens8:7
+  greens8:7:7.1	p298	A, Displaced, articular sagittal slice fracture of middle finger
+  greens8:7:7.2	p299	A, A comminuted metacarpal head fracture from a gunshot wound temporized with an antibiotic
+  greens8:7:7.3	p301	A, Jahss maneuver for reduction of metacarpal neck fracture. Arrows indicate direction of pressure
+  greens8:7:7.4	p302	A, Preoperative oblique hand radiograph demonstrating displaced fourth and fifth metacarpal frac-
+  greens8:7:7.5	p303	Intramedullary screw fixation of metacarpal neck fractures of
+  greens8:7:7.6	p303	Cadaveric specimens with a dot placed at the proper entry point for the IM screw. In 20 degrees of
+  greens8:7:7.7	p304	A, Guidepin placement using fluoroscopic guidance for IM
+  greens8:7:7.8	p305	A and B, Clam-digger cast for metacarpal shaft fracture. Wrist
+  greens8:7:7.9	p306	Techniques for Kirschner pin fixation of metacarpal shaft fractures. A, Transverse pins may be
+  greens8:7:7.10	p306	Intramedullary antegrade pinning of a fifth metacarpal shaft
+  greens8:7:7.11	p309	Technique for Kirschner pin fixation of metacarpal shaft frac-
+  greens8:7:7.13	p309	AP radiograph demonstrating internal fixation of long and ring
+  greens8:7:7.12	p309	A cerclage wire utilized to augment IM screw fixation follow-
+  greens8:7:7.14	p310	Fixation of spiral metacarpal fracture with 2.7-mm lag screws. A, A 2-mm bicortical hole is drilled. B,
+  greens8:7:7.15	p311	AP x-ray demonstrating ORIF of an index metacarpal fracture
+  greens8:7:7.16	p311	A, AP x-ray demonstrating use of an external fixator in addition to a longitudinal Kirschner wire for
+  greens8:7:7.17	p312	AP radiograph showing the use of a bridge plate as an “inter-
+  greens8:7:7.18	p313	A, Hand AP demonstrating index and long finger metacarpal fractures with shortening. B and C,
+  greens8:7:7.19	p314	Hand PA radiograph showing ORIF of three metacarpal frac-
+  greens8:7:7.20	p314	A fourth metacarpal shaft fracture managed with retrograde
+  greens8:7:7.21	p315	A, Preoperative radiograph demonstrating extensive metacarpal bone loss of the radial three digits
+  greens8:7:7.22	p317	A fifth CMC joint fracture-dislocation stabilized with pinning of
+  greens8:7:7.23	p318	Schematic drawing of the Dubert procedure involving resection of the fifth metacarpal base with
+  greens8:7:7.24	p318	Schematic drawing illustrating a closing wedge osteotomy
+  greens8:7:7.26	p319	Metacarpal osteotomy for rotational malunion. A, Before osteotomy, a longitudinal mark is placed
+  greens8:7:7.27	p321	A, Lateral x-ray of the ring finger demonstrating a distal phalanx fracture with FDP avulsion. B and
+  greens8:7:7.28	p321	A, Clinical appearance of a Seymour fracture. B, Radiographic appearance of a Seymour fracture.
+  greens8:7:7.29	p323	Weiss–Hastings classification of unicondylar fractures of proximal phalanx. These fractures are
+  greens8:7:7.30	p323	A, Preoperative AP radiograph of a thumb unicondylar fracture of the proximal phalanx. B and C,
+  greens8:7:7.31	p324	AP digital x-ray demonstrating the subtle nature of a
+  greens8:7:7.32	p325	A and B, Pre- and postoperative lateral radiographs demonstrating a central slip avulsion (A) and
+  greens8:7:7.33	p327	A, Radiograph showing displaced avulsion fracture from radial base of proximal phalanx. B, Zigzag
+  greens8:7:7.34	p328	Pilon fracture of PIP joint treated by skeletal traction. A and B, Radiographs of fracture show severe
+  greens8:7:7.35	p329	Method of open reduction of condylar fracture of proximal phalanx. A, Fracture is exposed between
+  greens8:7:7.36	p330	Percutaneous fixation of unstable bicondylar proximal phalangeal fracture. A, Preoperative radio-
+  greens8:7:7.37	p331	Pre- (A) and postoperative (B) lateral x-rays of a displaced
+  greens8:7:7.38	p332	A, Lateral radiographs of a 17-month-old child who sustained a phalangeal neck fracture at the time
+  greens8:7:7.39	p332	A and B, AP and lateral radiographs of a comminuted, contaminated open proximal phalanx fracture.
+  greens8:7:7.40	p333	Three methods of closed reduction and percutaneous pinning of transverse phalangeal fracture. A,
+  greens8:7:7.41	p334	A, Closed reduction and percutaneous pinning of oblique pha-
+  greens8:7:7.42	p335	A, Author’s preferred incision for exposure of proximal and middle phalangeal fractures. For proximal
+  greens8:7:7.43	p335	Technique of composite wiring in proximal phalanx with
+  greens8:7:7.44	p336	Intraosseous wire configurations. A, 90-90 wires. B, Single
+  greens8:7:7.45	p337	A, AP radiograph of a displaced, oblique proximal phalangeal shaft fracture. B and C, AP and lateral
+  greens8:7:7.46	p337	A to D, Pre- and postoperative images of a small finger proximal phalanx fracture managed with
+  greens8:7:7.47	p338	A, Minicondylar plate. B, Open transverse fracture through proximal phalangeal neck. C and D,
+  greens8:7:7.48	p341	Open reduction with retrograde cross-pinning of transverse phalangeal fracture. A, Preview pin held
+  greens8:7:7.49	p342	A to C, Pre- and postoperative radiographs of a comminuted proximal phalanx fracture managed
+  greens8:7:7.50	p343	A and B, A modified step cut osteotomy for correcting mal-
+  greens8:7:7.51	p344	A, PA radiograph demonstrating a malrotated proximal phalangeal base malunion. B and C, PA and
+  greens8:7:7.52	p345	Opening wedge osteotomy for correction of malunion of the proximal phalanx with volar angulation.
+  greens8:7:7.53	p345	Technique for lateral opening phalangeal osteotomy. A, Angu-
+  greens8:7:7.54	p346	A and B, AP and lateral radiographs of an antibiotic spacer placed for an infected nonunion of a
+  greens8:7:7.55	p347	A to C, Preoperative lateral radiograph, clinical intraoperative photo, and postoperative lateral radio-
+  greens8:7:7.56	p348	Exposure of thumb metacarpal and phalanges. Interval
+  greens8:7:7.57	p348	Deforming forces of thumb metacarpal shaft fracture. Abduc-
+  greens8:7:7.58	p349	A, Hyperextension deformity after malunion of thumb meta-
+  greens8:7:7.59	p350	A and B, Percutaneous pin fixation of a Bennett fracture. Reduction is performed by longitudinal
+  greens8:7:7.60	p351	Incision (A) and technique (B) of open reduction and pin fixation of a Bennett fracture. (Copyright
+  greens8:7:7.61	p351	A, Displaced Bennett fracture. B, Fixation with lag screws.
+  greens8:7:7.62	p352	A, Preoperative AP of a Rolando fracture. B, Subsequent plate fixation of the fracture.
+  greens8:7:7.63	p353	Oblique skeletal traction for comminuted fracture of thumb
+  greens8:7:7.64	p353	Quadrilateral frame for comminuted fracture of base of
+## greens8:8
+  greens8:8:8.1	p365	“Three-sided box” of ligaments provides strength with mini-
+  greens8:8:8.2	p365	Subtle proximal interphalangeal joint subluxation is recognized by
+  greens8:8:8.3	p367	Treatment algorithm for proximal interphalangeal (PIP) joint fractures and dislocations. A/PROM,
+  greens8:8:8.4	p368	A, Fracture-dislocation with less than 40% of proximal articular
+  greens8:8:8.5	p368	A and B, Unicondylar depression fracture of the proximal inter-
+  greens8:8:8.6	p369	A, Type III fracture-dislocation of proximal interphalangeal (PIP) joint in which approximately 40% of
+  greens8:8:8.7	p370	A, Anteroposterior radiograph of pilon proximal interphalangeal joint injury with distal extension,
+  greens8:8:8.8	p370	A, Lateral radiograph of proximal wire placement near the center of rotation of the PIP joint. B, Anteroposter
+  greens8:8:8.9	p370	Demonstration of wire placement with hooks made for dental
+  greens8:8:8.11	p371	A third wire is added in midaxial line through middle phalanx.
+  greens8:8:8.12	p371	Full extension is typically the most unstable position. A, Lateral radiograph shows some overall
+  greens8:8:8.13	p372	A, Percutaneous introduction of 18-gauge needle to elevated impacted fragments. B, Reduction
+  greens8:8:8.14	p372	Shotgun approach for proximal interphalangeal joint expo-
+  greens8:8:8.15	p374	After shotgun exposure of joint, fragments are managed with elevation and bone graft as needed.
+  greens8:8:8.16	p375	A, “V”-shaped segment is removed from volar plate. B,
+  greens8:8:8.17	p375	Step-cuts can be made along checkrein ligaments to allow
+  greens8:8:8.18	p376	A, Volar plate advanced into defect of reduced joint and held with pull-out wires over a button. B,
+  greens8:8:8.20	p377	Graft is planned to be shaped such that when in place, it tilts
+  greens8:8:8.19	p377	Incision for hemihamate arthroplasty extends obliquely proxi-
+  greens8:8:8.21	p378	A, A 4-mm sagittal saw is used to free sides of graft. B,
+  greens8:8:8.22	p378	A, Preoperative lateral radiograph showing injury. B, Postoperative lateral radiograph showing
+  greens8:8:8.23	p381	A, Diagram showing transverse and coronal cuts made to
+  greens8:8:8.24	p382	A, Graft is placed and held with provisional Kirschner wire while secured with 1-mm screws. B,
+  greens8:8:8.26	p382	Treatment of flexible swan neck deformity by flexor digitorum
+  greens8:8:8.25	p382	The flexor sheath between the A2 and A4 pulleys is trans-
+  greens8:8:8.27	p383	Treatment of flexible swan neck deformity by volar transposi-
+  greens8:8:8.28	p383	Digit Widget device (Hand Biomechanics Lab, Sacramento,
+  greens8:8:8.29	p384	A, Irreducible dorsal dislocation of index distal interphalangeal joint. B, Posteroanterior view shows
+  greens8:8:8.30	p385	Intervolar plate ligaments that reinforce the ligament-box
+  greens8:8:8.31	p385	Diagram of cam effect of metacarpal head contour and rela-
+  greens8:8:8.32	p386	Radiographs of dorsal irreducible (complex) metacarpophalangeal joint dislocation. A, Oblique view
+  greens8:8:8.33	p389	Diagram of the displacement of the ulnar collateral ligament of a thumb metacarpophalangeal joint.
+  greens8:8:8.34	p390	Incision for repair or reconstruction of ruptured ulnar collateral
+  greens8:8:8.35	p391	A, Exposure and protection of the dorsoradial sensory branch. B, The Stener lesion. The displaced
+  greens8:8:8.36	p391	Ulnar collateral ligament (UCL) repair with bone anchor. A, Acute distal UCL disruption with Stener
+  greens8:8:8.37	p392	A, The internal brace concept involves adding an implantable,
+  greens8:8:8.38	p394	Method for reconstruction of the ulnar collateral ligament
+  greens8:8:8.39	p395	Free tendon graft tensioning. A, The ends of the free graft are whipstitched, and the suture ends
+  greens8:8:8.40	p397	A, Typical radiographic appearance of chronic radial collateral ligament (RCL) instability demon-
+  greens8:8:8.41	p400	Essential anatomy of thumb carpometacarpal joint. A key
+  greens8:8:8.42	p400	Dislocations of the thumb carpometacarpal joint are uncom-
+  greens8:8:8.43	p401	Schema for routing of the flexor carpi radialis tendon in a reconstruction of the volar ligament of
+## review_prs:17
+  review_prs:17:17.1	p186	Malrotation of metacarpal or phalangeal fracture must be cor-
+  review_prs:17:17.2	p186	Observing plane of fingernails helps in detecting malrotation
+  review_prs:17:17.3	p186	Angular deformity associated with fractures of the metacar-
+  review_prs:17:17.4	p187	Hanging fingertip (mallet finger). (Reprinted from Neligan PC,
+  review_prs:17:17.5	p188	Methods of making a tendon-to-bone junction in zone 1. (A) A conventional method of anchoring
+  review_prs:17:17.6	p189	Radiograph of distal interphalangeal dorsal dislocation of index
+  review_prs:17:17.7	p189	(A) Fabrication of external fixator from K-wires (K1, K2). (B) Preoperative radiograph
+  review_prs:17:17.8	p190	Technique of hemi-hamate replacement arthroplasty. (A) Preoperative posteroanterior and (B) lateral radio-
+  review_prs:17:17.9	p191	Classification of proximal interphalangeal joint frac-
+  review_prs:17:17.10	p192	Stability of proximal interphalangeal fracture dislocations.
+  review_prs:17:17.11	p192	Preoperative and postoperative posteroanterior radiograph of proximal phalanx shaft (A,B) and
+  review_prs:17:17.13	p193	The Jahss maneuver for reduction of a metacarpal neck
+  review_prs:17:17.12	p193	Radiograph of metacarpal phalangeal dorsal dislocation.
+  review_prs:17:17.14	p193	Deforming forces of 5th metacarpal base fractures. The hy-
+  review_prs:17:17.15	p194	A 64-year-old woman presents with marked pain and instabil-
+  review_prs:17:17.16	p194	Bennett fractures into three types. (A) Type 1 represents a
+  review_prs:17:17.17	p195	(A) The term “Rolando fracture” is classically used to describe a three-part intra-articular fracture
+## optech3:P6-05
+  optech3:P6-05:1	p4292	Type of distal phalanx fractures. A. Bony mallet
+  optech3:P6-05:T1	p4296	A. Oblique radiograph demonstrating
+  optech3:P6-05:T2	p4297	A. After a K-wire is placed just proximal
+  optech3:P6-05:T3	p4299	Preoperative AP (A) and lateral (B)
+## optech3:P6-06
+  optech3:P6-06:1	p4305	Extra-articular proximal phalanx shaft fractures
+  optech3:P6-06:T1	p4309	AP (A) and lateral (B) radiographs
+  optech3:P6-06:T2	p4310	AP (A), oblique (B), and lateral (C)
+  optech3:P6-06:T3	p4312	AP (A) and lateral (B) radiographs
+  optech3:P6-06:T4	p4314	AP (A) and lateral (B) radiographs
+## optech3:P6-07
+  optech3:P6-07:T1	p4322	A. The Jahss technique. The
+  optech3:P6-07:T2	p4325	A. Dorsal skin incision and exposure of
+  optech3:P6-07:T3	p4327	A. A radiolucent tool is used to locate the
+  optech3:P6-07:T4	p4329	A. A longitudinal incision is made over
+  optech3:P6-07:T5	p4333	A,B. AP and lateral radiographs
+## optech3:P6-08
+  optech3:P6-08:1	p4339	Dorsal ligaments of the carpometacarpal joints.
+  optech3:P6-08:2	p4341	PA (A), oblique (B), and lateral (C) radiographs
+  optech3:P6-08:T1	p4343	A. Photograph of the same injury in FIG 2
+  optech3:P6-08:T2	p4345	A. Fracture of the dorsal lip of the
+## optech3:P6-09
+  optech3:P6-09:1	p4350	The anatomy of the ulnar collateral ligament of
+  optech3:P6-09:2	p4351	A Stener lesion occurs when the stump of the
+  optech3:P6-09:T1	p4355	A. Planned incision for treatment of
+  optech3:P6-09:T2	p4357	A. The proximal phalanx insertion site is
+  optech3:P6-09:T3	p4358	A. Planned curvilinear incision for ulnar
+  optech3:P6-09:T4	p4359	A. The palmaris longus tendon is
+  optech3:P6-09:T5	p4361	A. The bone tunnels are planned to
+  optech3:P6-09:T6	p4363	A. The guide wire is placed at the
+## optech3:P6-10
+  optech3:P6-10:1	p4368	PA radiographs demonstrating a Bennett
+  optech3:P6-10:2	p4369	Anatomy of the thumb carpometacarpal joint
+  optech3:P6-10:3	p4370	The deforming forces in thumb metacarpal base
+  optech3:P6-10:4	p4371	The Gedda classification for Bennett fractures.
+  optech3:P6-10:T1	p4374	A. Illustration demonstrating the
+  optech3:P6-10:T2	p4376	A,B. Preoperative PA and lateral
+  optech3:P6-10:T3	p4377	A,B. PA and lateral radiographs
+## optech3:P6-11
+  optech3:P6-11:1	p4381	Anatomy of proximal interphalangeal (PIP) joint.
+  optech3:P6-11:2	p4382	A. Illustration of volar plate avulsion with dorsal
+  optech3:P6-11:3	p4383	Fracture stability. Fractures with 50% articular
+  optech3:P6-11:4	p4385	A–C. Radiographs of the left ring finger
+  optech3:P6-11:5	p4386	Skin markings to access the volar aspect of the
+  optech3:P6-11:T1	p4387	A. The distal margin of A2 and the
+  optech3:P6-11:T2	p4389	A. Preparation of the middle phalanx
+  optech3:P6-11:T3	p4391	A. Lateral aspect of the joint
+## optech3:P6-12
+  optech3:P6-12:1	p4397	Anatomy of the proximal interphalangeal (PIP)
+  optech3:P6-12:2	p4398	The distal portion of the hamate bone of the
+  optech3:P6-12:3	p4400	A. Lateral radiograph of a middle finger
+  optech3:P6-12:4	p4401	A. Lateral radiograph demonstrating a patient
+  optech3:P6-12:T1	p4404	Shotgun exposure of the PIP joint of the
+  optech3:P6-12:T2	p4406	A. Illustration of the lateral PIP joint
+  optech3:P6-12:T3	p4408	A. The donor site between the base of
+  optech3:P6-12:T4	p4410	A. Provisional fixation of the
+  table grabb9:86:tbl86.1
+  table neligan5_6:V6-5:tbl5.1
+  table neligan5_6:V6-7:tbl7.1
+  table review_prs:17:tbl17.1
+  table review_prs:17:tbl17.2
+  table review_prs:17:tbl17.3
+  table review_prs:17:tbl17.4

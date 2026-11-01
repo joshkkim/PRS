@@ -1,0 +1,143 @@
+Patient selection
+937
+genetic make-up of these lesions and improved, prospec-
+tive data collection techniques, efforts have been made to 
+standardize the classification system. In 2012, Krengel et al. 
+proposed a schema that has been widely accepted by many 
+experts in the field of CMN (Table 30.1).3 By using a stan-
+dardized system to describe these highly variable lesions, 
+clinicians and researchers will be able to correlate morpho-
+genic features with the molecular genetics underlying this 
+rare disease, eventually leading to improved treatment 
+methods, targeted gene therapy, and better understanding 
+of nevomelanocyte behavior.
+Small to medium-sized CMN usually present as round 
+to oval homogeneous pigmented lesions, light to dark 
+brown in color, with sharply demarcated borders, rugous 
+surface, and hypertrichosis. However, larger CMN, in 
+particular, may show asymmetry, irregular borders, mul-
+ticolored pigment pattern, rugous texture, and a nodular 
+surface. In addition, large CMN are often associated with 
+many smaller satellite nevi. As the child grows, especially 
+at puberty, the CMN may change color becoming lighter or 
+darker, develop hair, and become more heterogeneous or 
+more homogeneous. CMN may spontaneously regress, and 
+some patients may develop vitiligo. Nodular proliferation 
+may be present from birth or develop at a later age. CMN 
+are usually asymptomatic; however, patients with larger 
+lesions may present with pruritus, xerosis, skin fragility, 
+erosions, or ulcerations and decreased ability to sweat from 
+the involved skin (Fig. 30.2).
+A review of dermoscopy patterns in congenital nevi found 
+that most nevi demonstrate a reticular, globular, or reticulo-
+globular pattern. The ﬁndings varied with age and the ana-
+tomic location of the nevus, with the globular pattern found 
+more often in younger children and the reticular pattern 
+found in patients aged 12 years or older.29
+Because of the increased risk of melanoma associated with 
+congenital nevi, attempts have been made to distinguish 
+congenital nevi from acquired nevi on the basis of histology. 
+Distinguishing histologic features include: (1) involvement 
+by nevus cells of deep dermal appendages and neurovascular 
+structures (including hair follicles, sebaceous glands, arrector 
+pili muscles, and within walls of blood vessels); (2) extension 
+of nevus cells to deep dermis and subcutaneous fat; (3) inﬁl-
+tration of nevus cells between collagen bundles; and (4) a 
+nevus cell-poor subepidermal zone.30–32 In contrast to congen-
+ital nevi, acquired nevi are usually composed of nevus cells 
+that are limited to the papillary and upper reticular dermis 
+and do not involve the appendages.
+In cases associated with a high index of suspicion for the 
+presence of NCM, magnetic resonance imaging of the central 
+nervous system is a useful diagnostic tool (see Fig. 30.1B).
+Patient selection
+The treatment of large and giant nevi is controversial. 
+Although the risk of malignant transformation in congeni-
+tal pigmented nevi is well established,21,33–36 many feel that 
+the risk of developing melanoma is too low to warrant the 
+unsightly scars or grafts that may follow treatment. There 
+is no evidence in the literature that demonstrates decrease 
+in occurrence of melanoma after excision of large congeni-
+tal melanocytic lesions. Furthermore, these patients have an 
+increased risk of extracutaneous melanoma.36,37 Others feel 
+that, in the presence of NCM, the greatest risk lies within 
+the central nervous system, so the excision of the cutane-
+ous lesion can only have limited beneﬁts. However, the 
+appearance of these lesions clearly produces a stigma with 
+signiﬁcant psychological implications. The challenge for the 
+surgeon involved in treating these often-complex lesions is 
+to develop treatment modalities that not only accomplish the 
+excision of all or most of the nevus but also lead to an optimal 
+aesthetic and functional outcome.
+Although the lifetime risk of malignant melanoma for 
+small and medium congenital pigmented nevi is reported 
+Table 30.1 A schema to standardize the description of 
+congenital melanocytic nevi3
+CMN 
+parameter
+Terminology
+Deﬁnition
+CMN projected 
+adult size
+Small
+<1.5 cm
+Medium
+M1
+1.5–10 cm
+M2
+10–20 cm
+Large
+L1
+>20–30 cm
+L2
+>30–40 cm
+Giant
+G1
+>40–60 cm
+G2
+>60 cm
+Multiple
+>3 medium CMN without a 
+single predominant CMN
+CMN localization
+Head
+Face, scalp
+Trunk
+Neck, shoulder, upper/mid/lower back, breast/
+chest, abdomen, ﬂank, gluteal region, genital 
+region
+Extremities
+Upper arm, forearm, hand, thigh, lower leg, foot
+Number of 
+satellites (refers 
+to the number 
+within the ﬁrst 
+year of life)
+S0
+No satellites
+S1
+<20 satellites
+S2
+20–50 satellites
+S3
+>50 satellites
+Additional 
+morphologic 
+features
+C0, C1, C2
+None, moderate, marked 
+color heterogeneity
+R0, R1, R2
+None, moderate, marked 
+surface rugosity
+N0, N1, N2
+None, scattered, extensive 
+nodules
+H0, H1, H2
+None, notable, marked 
+hypertrichosis
+(Adapted from Krengel S, Scope A, Dusza SW, et al. New recommendations for 
+the categorization of cutaneous features of congenital melanocytic nevi. J Am 
+Acad Dermatol. 2013;68:441–451, Table III.)
+to be 0–4.9%,38 the risk of melanoma is nearly nil prior to
+

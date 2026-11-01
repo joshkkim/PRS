@@ -1,0 +1,226 @@
+### Neligan V4 ch. V4-3.4: Vascularized lymph node transplant (PDF pp.164-174, neligan5_4)
+<<p.164>>
+SECTION I • Lower Extremity Surgery
+3.4
+Vascularized lymph node transplant
+Rebecca M. Garza and David W. Chang
+Access video and video lecture content for this chapter online at Elsevier eBooks+ demonstrating distal migration of indocyanine green (ICG)
+History of VLNT toward a transplanted flap, after proximal intradermal injec- tion in an affected extremity.18
+Vascularized lymph node transplant (VLNT) is one type of The other proposed mechanism of action for VLNT is physiologic surgical treatment for lymphedema that has through lymphangiogenesis. Unlike the almost immediate been shown to be effective in reducing affected limb girth results achieved as a lymphatic pump, this effect is expected and decreasing reliance on decongestive therapy for patients to have longer onset.12,15,19 Transplanted nodes deliver growth with upper and lower extremity lymphedema.1,2 It has been factors such as VEGF-C to the recipient site, stimulating the employed for both primary, or congenital, lymphedema, as generation of new lymphatic channels and repairing dam- well as secondary lymphedema of the extremities that may aged lymphatics.20 Proximal, anatomic positioning of lymph result from infection, trauma, or oncologic resection. VLNT nodes is typically proposed based on this mechanism, and was described in 1979 by Shesol in a rat model and then in postoperative imaging has demonstrated restored lymphatic
+1988 by Becker in an animal model utilizing inguinal node vasculature following VLNT.12 transplant.3,4 Shortly after, Chen and O’Brien described inguinal and omental node transplant in a canine model and showed improvement in affected limb volume.5,6 In humans, Indications for VLNT the first VLNT procedure to gain popularity was transplant of superficial inguinal nodes from the groin to the axilla in All patients considered for physiologic surgery to address postmastectomy upper extremity lymphedema.2,7 However, lymphedema should be optimized non-surgically. This opti- concern was raised over risk of iatrogenic secondary lymph- mization includes weight loss, physical exercise, and effective edema in the lower extremity with the groin donor site.8 To decongestive therapy. A minimum of three months of active decrease or eliminate this risk, alternative donor sites, includ- involvement in a physical therapy program is required, resulting ing submental, lateral thoracic, supraclavicular, and intra- in the reduction of limb fluid prior to surgery. Patients with both abdominal nodes, were developed utilizing microsurgical free primary and secondary lymphedema are evaluated as candi- tissue transplant techniques.9–13 dates for lymphovenous bypass (LVB) and/or VLNT. LVB may not be appropriate for patients with more advanced disease or those with congenital lymphedema. In both instances, affected
+Mechanism of VLNT limbs demonstrate abnormal lymphatic development, struc- ture, and/or function, resulting in inability to perform or failure
+VLNT is thought to have two main mechanisms of action – of LVB. In contrast, VLNT does not rely upon functional native as a lymphatic pump and through stimulation of lymphan- lymphatic vessels. Therefore, it may be used in these patients.14,16 giogenesis. Within the lymph node, there is a plexus through Generally, VLNT is considered for patients with International which the lymphatic and venous systems communicate.14 Society of Lymphology (ISL) stage II–IV lymphedema,21 with
+Particularly when nodes are placed in a dependent, non- earlier stages managed nonoperatively or with LVB. Patients anatomic position within an affected extremity, lymph nodes with active malignancy should not undergo VLNT. have been shown to work through a catchment effect. Fluid In the upper extremity, nodes may be transplanted to the is shunted from the diseased, high-pressure interstitium to axilla, elbow, or wrist, and in the lower extremity, to the groin, the low-pressure environment of the lymph node flap.15–17 distal thigh, proximal leg, or ankle. Recipient artery and vein of
+Experimental studies have supported this mechanism by appropriate caliber to match the flap pedicle should be identified.
+
+<<p.165>>
+Types of VLNT 103
+In the axilla, branches of the thoracodorsal or axillary system are extremity lymphedema, ipsilateral supraclavicular nodes are usually appropriate, and in the groin, superficial branches from not recommended, but contralateral supraclavicular, ipsilat- the femoral vessels just below the inguinal ligament can be used. eral lateral thoracic, groin, submental, or intra-abdominal
+More proximal recipient sites in the axilla or groin are eas- nodes may be used. For lower extremity lymphedema, groin ily camouflaged, and there is typically sufficient surrounding nodes are not harvested, but all other donor sites may be tissue for closure without need for a skin paddle with a small employed. A careful history of previous surgery and trauma lymph node flap. In cases of secondary lymphedema with should be taken for each patient, and patient preference for previous lymph node dissection, tumor removal, or trau- preferred donor site is also considered. matic scar, proximal placement facilitates scar release. In these VLNT may be combined with other forms of physiologic cases, lymph nodes may be harvested with an accompany- or non-physiologic lymphedema surgery. Because of their dif- ing muscle, myocutaneous, or fasciocutaneous flap, with the ferent mechanisms of action, VLNT is frequently performed additional soft tissue used to correct soft-tissue deficiency. For in conjunction with LVB for patients who have functional patients with a history of breast cancer and acquired amastia, lymphatics amenable to bypass. Non-physiologic debulking
+VLNT may be combined with autologous breast reconstruc- procedures may also be done, but the most appropriate timing tion with either pedicled or free flaps.22 of such a combination remains under debate. Some surgeons
+Distal, non-anatomic placement is also possible, but inci- advocate debulking through excision or liposuction prior to sions are more difficult to hide. In these sites, the VLNT is VLNT while others recommend debulking after VLNT and more likely to act as a lymphatic pump.15 In our opinion, distal only if desired volume reduction and symptomatic relief are recipient sites are more appropriate for primary lymphedema not achieved with VLNT alone. or previous abdominal or pelvic node dissection without sig- nificant scar tissue at the recipient site. Another indication would be when a patient is not a candidate for effective lym- phovenous bypass. In these cases, the recipient site may be Types of VLNT selected based on proximal extent of lymphedema. For exam- ple, if a patient has primary lymphedema that affects only Inguinal/Groin the foot and calf, lymph nodes may be placed in the distal thigh. But if the entire limb is involved, VLNT to the groin is Surgical anatomy and technique typically recommended. Our approach to VLNT recipient site selection for the upper and lower extremity is presented in The groin lymph node flap includes superficial inguinal nodes
+Algorithms 3.41 and 3.4.2 included in this chapter. based on the superficial circumflex vascular pedicle, arising
+Donor site selection in VLNT is based on surgeon preference, from the femoral vessels (Fig. 3.4.1). Of all the lymph node as well as patient anatomy (Table 3.4.1). In the case of upper donor sites discussed, the groin carries the second greatest
+Algorithm 3.4.1
+Lower extremity lymphedema
+Primary Secondary
+Entire limb Distal involvement Scar in groin or
+No scar involved only distal LE
+VLNT to Scar release +
+VLNT to groin or
+VLNT to groin ankle/proximal VLNT +/– flap to fill distal LE calf/distal thigh soft-tissue deficit
+Lower extremity lymphedema.
+
+<<p.166>>
+104 SECTION I CHAPTER 3.4 • Vascularized lymph node transplant
+Algorithm 3.4.2
+Upper extremity lymphedema
+Primary Secondary
+Entire limb Distal involvement
+Scar in axilla No scar involved only
+Scar release + VLNT
+VLNT to axilla VLNT to elbow +/– flap to fill soft- VLNT to axilla tissue deficit
+Upper extremity lymphedema.
+Table 3.4.1 Donor site options for vascularized lymph node drainage basins of the lower extremities. These nodes, which transplant should be carefully excluded from the flap, typically lie medial
+Donor site Advantages Disadvantages to the superficial inferior epigastric vessels, in a deeper plane, and inferior to the inguinal ligament.24 Gamma probe is used
+Supraclavicular Less risk of donor Variable vascular supply to identify these sentinel nodes. site lymphedema Unreliable skin paddle
+Visible, but well- Difficult dissection
+1. Transverse groin skin incision is made above the inguinal hidden scar Potential for chyle leak ligament (Fig. 3.4.2A).
+2. A superficial dissection is carried out inferiorly, raising a
+Submental Less risk of donor Risk damage to marginal thin skin flap, until the superficial inferior epigastric and site lymphedema mandibular nerve circumflex vessels are identified.
+Can include small Visible, not well-hidden
+3. The flap is developed by dissecting through the adipose skin paddle scar tissue lateral to the superficial inferior epigastric vein.
+Groin Well-hidden scar Potential for donor site Here, lymph nodes are identified just deep to Scarpa’s
+Reliable anatomy lymphedema fascia.25,26
+Can include large 4. Once the nodes are identified circumferential dissection skin paddle is carried out using cautery and vascular clips. Divided
+Simultaneous breast lymphatics are left open on the flap side and clipped on reconstruction the “stay” side (Fig. 3.4.2B).
+Lateral thoracic Well-hidden scar Potential for donor site 5. The distal vascular pedicle is ligated.
+Known anatomy lymphedema 6. Dissection is carried out along the pedicle in a retrograde
+Can include large fashion, toward the femoral vessels, until desired pedicle skin paddle length is achieved.
+Omentum/ No risk for donor site Intra-abdominal surgery 7. The groin donor site should be obliterated with quilting gastroepiploic lymphedema with associated risks sutures or an adipose flap from the abdomen to decrease risk of seroma.27 risk of iatrogenic lymphedema, reported at 1.6%.23 To mini- If combining groin lymph node transplant with abdominally mize this risk, reverse lymphatic mapping is recommended.24 based free flap for breast reconstruction, the lower abdominal
+Typically on the day prior to surgery, the legs are injected incision is made. Similar to the above description, a thin skin with technetium-99-labeled albumin which allows for intra- flap is elevated toward the inguinal ligament until the super- operative identification and preservation of the primary nodal ficial circumflex and inferior epigastric vessels are identified.
+
+<<p.167>>
+Types of VLNT 105
+Superficial inferior epigastric artery and vein
+Superficial circumflex iliac artery and vein
+Medial artery and vein
+Figure 3.4.1 Groin VLNT anatomy. (From Cheng M-H, Chang D, and Patel K, eds. Principles and Practice of Lymphedema Surgery, 2nd ed. Philadelphia: Elsevier, 2021.)
+In this case, typically only the superficial circumflex vein is structures.23,29 The flap may be harvested with an overlying ligated near the femoral vein. The nodes are similarly dissected skin paddle, although perfusion is variable to the skin, and free from surrounding tissue medially, laterally, and inferiorly. a node-only flap is most commonly employed.10,30 Given the
+However, it is important to maintain continuity between the presence of the thoracic duct on the left, the right neck donor lower abdominal fat and the nodes, as the nodes will be per- site is preferred. However, in cases of right upper extremity fused through the ipsilateral abdominal flap. The breast flap is lymphedema, the left neck is used to avoid any further injury harvested in the standard fashion, based on the deep inferior to the affected side. Due to the small size of the flap, primary epigastric vessels (Fig. 3.4.2C). The flap is transplanted to the closure at the recipient site is possible. chest, with anastomosis of the deep inferior epigastric pedicle 1. Anatomic borders are outlined including the to the internal mammary vessels. A second venous anastomosis sternocleidomastoid muscle (SCM), external jugular vein is performed between the superficial circumflex iliac vein and a (EJV), and clavicle (Fig. 3.4.4A). branch of the thoracodorsal or axillary vein, with nodes placed 2. A transverse skin incision is made 1–2 cm above the in the axilla (Fig. 3.4.2D). Previous descriptions of this flap rec- clavicle, and the skin and platysma muscle are divided. ommended second arterial anastomosis of the superficial cir- 3. Medially, the lateral border of the SCM is identified, and cumflex artery, but we have found venous-only anastomosis dissection is carried along the edge of the SCM. for the lymph node flap to be sufficient.20,22 4. The omohyoid muscle is identified and transected.
+5. The IJV is identified and retracted medially.
+Supraclavicular 6. Deep dissection is carried out medially until the anterior scalene muscle is identified. This is the deepest plane
+Surgical anatomy and technique (Video 3.4.1 ) of dissection, and the phrenic nerve is visualized on the anterior surface of the muscle and protected.
+The supraclavicular flap is based on the supraclavicular artery, a branch of the transverse cervical artery (TCA) arising 7. The proximal TCA is identified, usually with an from the subclavian artery.28 This flap includes lymph nodes accompanying vein. from the neck level Vb (Fig. 3.4.3). There is minimal donor 8. With care taken to maintain attachment between the site morbidity, as these nodes typically drain intrathoracic vascular pedicle and the level Vb nodes, a cluster of
+
+<<p.168>>
+106 SECTION I CHAPTER 3.4 • Vascularized lymph node transplant
+A B
+C D
+Figure 3.4.2 (A) Surface skin landmarks for harvest of the groin flap. (B) Groin flap isolated on the superficial circumflex pedicle. (C) Right groin flap including superficial circumflex iliac vein immediately after harvest with bipedicled deep inferior epigastric perforator flap. (D) Hemi-abdominal deep inferior epigastric perforator flap including an ipsilateral groin flap – the flap has been transplanted to the chest with anastomosis between the inferior epigastric and internal mammary vessels, prior to second venous anastomosis between the superficial circumflex vein and a recipient vein in the right axilla. lymph nodes are then dissected superiorly and laterally with a latissimus dorsi muscle or myocutaneous flap, either (Fig. 3.4.4B) free from adjacent tissue. The distal end of as a pedicled flap to the axilla or a free flap to a more distant the pedicle is clipped and divided as it travels superiorly site.31 and laterally. 1. ICG is injected along the lateral thorax, and near-infrared
+9. The proximal TCA and vein are ligated and transplanted camera is used to identify lymph node basins. to the recipient site for microvascular anastomosis. 2. A longitudinal incision is made overlying the nodes,
+10. The donor site is closed in layers (platysma, skin) over a and dissection is carried down to the chest wall until closed-suction drain. the lateral thoracic artery and vein are identified.
+Nodes within the soft tissue are left in continuity with the pedicle, and the vessels are dissected
+Lateral thoracic proximally until the desired vessel size and length are achieved.
+Surgical anatomy and technique 3. If combined with a latissimus dorsi flap, the thoracodorsal pedicle is used. After nodes are identified
+The lateral thoracic lymph nodes may be harvested off the using ICG, extended medial dissection off the latissimus lateral thoracic artery or a branch of the thoracodorsal axis, dorsi muscle is planned (Fig. 3.4.6). Skin only, partial with care taken to harvest only level I nodes lateral and muscle, or entire muscle can be included depending inferior to the pectoralis minor muscle (Fig. 3.4.5).12 This on the requirement for soft-tissue reconstruction at the flap has been most strongly associated with iatrogenic recipient site. lymphedema, and therefore, reverse mapping is advo-
+4. The incision is closed in layers over a drain. cated.23 The nodes may be harvested alone or in conjunction
+
+<<p.169>>
+Types of VLNT 107
+External jugular vein
+Scalene posterior
+Scalene middle
+Scalene anterior
+Trapezius
+Internal jugular vein
+Transverse cervical artery and vein
+Sternocleidomastoid muscle
+Omohyoid muscle
+Thyrocervical trunk
+Figure 3.4.3 Supraclavicular VLNT anatomy. (From Cheng M-H, Chang D, and Patel K, eds. Principles and Practice of Lymphedema Surgery, 2nd ed. Philadelphia: Elsevier, 2021.)
+Submental 5. Submandibular lymph nodes are identified, and care is taken to maintain their attachment to the vascular pedicle.
+Surgical anatomy and technique (Fig. 3.4.7) 6. A retrograde dissection is performed along the facial
+The submental lymph node flap is based on skin perforators artery and vein until desired pedicle length is obtained. arising from the submental artery, a branch of the facial artery 7. The remaining circumferential dissection is completed, as it passes deep to the submandibular gland, as well as the and the pedicle is ligated. submental vein.9 This form of VLNT was popularized by 8. The skin at the donor site is closed primarily, in layers,
+Ming-Huei Cheng when an alternative to the groin flap was over a drain. desired. Like the supraclavicular flap, the submental lymph node flap carries low risk of donor site morbidity in terms of iatrogenic lymphedema.23 But, there is some risk of injury to
+Intra-abdominal donor sites the facial nerve and submandibular gland. It is a relatively small flap, containing an average of 3.3 nodes, and amenable
+Surgical anatomy and technique to distal, non-anatomic transplant.9 Intra-abdominal lymph node donor sites include the greater
+1. A skin paddle is marked inferior to the border of the omentum and the mesentery. The omental flap is based on mandible, between the angle and symphysis. either the right or left gastroepiploic pedicle but more com-
+2. Superior incision is made through skin and platysma. monly the right32 (Fig. 3.4.8). Benefits of this flap include its abundance of lymphatic and soft tissue, pliability, long vascu-
+3. The facial artery is identified at the lower border of the lar pedicle, and no risk of iatrogenic lymphedema.33 Initially mandible, and the marginal mandibular branch of the described as a pedicled flap to the axilla through an open facial nerve is identified and protected. approach,34 this procedure has evolved to utilize laparoscopic
+4. Perforators from the submandibular portion of the artery or robotic harvest in order to minimize donor site morbid- to the skin are identified and preserved. ity.35,36 The entire greater omentum is often harvested but may
+
+<<p.170>>
+108 SECTION I CHAPTER 3.4 • Vascularized lymph node transplant
+A
+Figure 3.4.5 Lateral thoracic VLNT anatomy. (Adapted from Inbal A, Teven
+CM, Chang DW. Latissimus dorsi flap with vascularized lymph node transfer for lymphedema treatment: technique, outcomes, indications and review of literature. J
+Surg Oncol. 2017;115(1):72–77.)
+B
+Figure 3.4.6 Lateral thoracic node flap marked on the skin surface as an extension of planned muscle-sparing latissimus dorsi myocutaneous flap for pedicled transplant to the axilla. harvested with an artery and vein within the vascular arcade, with care taken to avoid devascularization of the bowel (Fig. 3.4.9).
+C
+Figure 3.4.4 (A) Surface skin landmarks for harvest of the supraclavicular flap – Outcomes the flap is found within an anatomical triangle bordered by the external jugular vein laterally, the sternocleidomastoid muscle medially, and the clavicle inferiorly. Evidence for the ability of VLNT to reduce the severity of (B) Supraclavicular flap isolated on the transverse cervical pedicle. (C) Healed lymphedema is growing, and yet challenges in characterizing supraclavicular donor scar. effectiveness still lie in the heterogeneity of procedures and patient characteristics, as well as lack of uniformity in outcome then be reduced to the desired size or split into two flaps. measures. The clinical impact of lymphedema cannot be under-
+Compared to other VLNT donor sites, the omentum may stood through limb volume measurements alone, and much of allow for a greater number of transplanted nodes.37 Similarly, the disease burden lies in subjective patient experience. Despite mesenteric nodal harvest may be performed via open or lap- limitations, available data seem to adhere to the following aroscopic approaches. It has been described most commonly trends – upper extremity lymphedema responds better than for the jejunum mesentery, but a flap of the mesoappendix lower extremity, and no significant difference in outcome is has also been reported.38,39 Nodes within the mesentery are observed with anatomic vs. non-anatomic node placement.23,40
+
+<<p.171>>
+Outcomes 109
+Figure 3.4.7 Illustration of submental VLNT anatomy. (From Cheng M-H, Chang D, and Patel K, eds. Principles and Practice of Lymphedema Surgery, 2nd ed. Philadelphia:
+Elsevier, 2021.)
+Figure 3.4.8 Omentum VLNT anatomy. (Adapted from Howell AC, Gould DJ,
+Mayfield C, Samakar K, Hassani C, Patel KM. Anatomical basis of the gastroepiploic vascularized lymph node transfer: a radiographic evaluation using computed tomographic angiography. Plast Reconstr Surg. 2018;142(4):1046–1052.) Figure 3.4.9 Mesenteric VLNT anatomy.
+
+<<p.172>>
+110 SECTION I CHAPTER 3.4 • Vascularized lymph node transplant
+In her 20-year experience in over 1500 patients, Becker has size mismatch of the flap pedicle and recipient vessels should reported some degree of improvement in 98% of patients, with be minimized, and surgeons should be prepared to perform
+40% of patients with ISL stage I–II disease experiencing “com- anastomosis of vessels around 1 mm diameter. Other potential plete normalization” of the affected extremity after VLNT.12 complications include hematoma, seroma, cellulitis, scar, and
+Aside from this large cohort, smaller case series dominate the wound healing problems at either the donor or recipient site.
+VLNT literature. Abdominal flaps combined with groin VLNT In addition to these general complications, each of the VLNT have shown improvement in patients’ lymphoscintigraphy donor sites carries its own unique surgical challenges and studies, characterized by increased radionuclide uptake in the complications. For the groin donor site, specific risks include axillary nodal basin and decreased extravasation in the upper chyle leak and iatrogenic lower extremity lymphedema, and extremity.20 In a similar study of combined breast reconstruc- for the supraclavicular flap, chyle leak or thoracic duct injury tion and groin VLNT to the axilla, 79% of patients reported with the left neck donor site. Chyle leak is typically managed symptomatic improvement, and a limb volume reduction of with a low fat diet, but leaks that fail to resolve within a few
+48% was observed.22 This is comparable to other studies of days or that have large volume output require surgical explo- groin VLNT in which lymph nodes were transplanted to the ration for ligation of lymphatics. The submental flap carries wrist rather than the axilla and still resulted in 40%–50% limb the risk of facial nerve or submandibular gland injury, as well volume reduction.15,41 as visible scarring on the face. Intra-abdominal surgery places
+For cases of both upper and lower extremity lymphedema, patients at risk for incisional hernia, minimized through mini- the latissimus dorsi/lateral thoracic node transplant has been mally invasive approaches. Furthermore, in the case of greater shown to reduce volume differential by 46%,31 and submen- omental harvest, some of the more serious reported complica- tal VLNT has demonstrated volume reduction as high as tions are pancreatitis and ileus,36 and for mesenteric node har-
+60%.9,42 Similarly, omental VLNT has been effective in volume vest, internal hernia and bowel obstruction are known risks.45 reduction in the range of 22%–70%, with special consideration given to the omentum’s ability to reduce episodes of cellulitis at the recipient site.43,44 As measurement, imaging modalities, Summary and validated patient assessment tools continue to evolve, so will data for VLNT. VLNT is an effective treatment for both primary and second- ary lymphedema affecting the upper and lower extremities.
+VLNT may be employed even in cases of more advanced clini-
+Complications cal disease, which separates it from the other physiologic form of lymphedema surgery, LVB. Multiple donor sites are avail-
+Universal to all free flap VLNT is the risk of vascular pedicle able for node harvest, each with its own benefits and risk pro- thrombosis and flap failure, though reports of these complica- file. A critical understanding of patient anatomy and recipient tions appear to be under 5%, with larger series reporting flap site requirement, as well as familiarity with a variety of VLNT loss rates under 1%.40 Several of the flaps described are based procedures, are essential for the reconstructive lymphedema on pedicles with a small caliber. To prevent pedicle thromboses, surgeon.
+Access the reference list online at Elsevier eBooks+
+
+<<p.173>>
+References 110.e1
+References 22. Nguyen AT, Chang EI, Suami H, Chang DW. An algorithmic approach to simultaneous vascularized lymph node transfer with microvascular breast reconstruction. Ann Surg Oncol. 2015;22(9):
+1. Silva AK, Chang DW. Vascularized lymph node transfer and
+2919–2924. lymphovenous bypass: Novel treatment strategies for symptomatic lymphedema. J Surg Oncol. 2016;113(8):932–939. 23. Scaglioni MF, Arvanitakis M, Chen Y-C, Giovanoli P, Chia-Shen
+Yang J, Chang EI. Comprehensive review of vascularized lymph
+2. Becker C, Assouad J, Riquet M, Hidden G. Postmastectomy node transfers for lymphedema: outcomes and complications. lymphedema: long-term results following microsurgical lymph
+Microsurgery. 2018;38(2):222–229. node transplantation. Ann Surg. 2006;243(3):313–315.
+24. Dayan JH, Dayan E, Smith ML. Reverse lymphatic mapping: a new
+3. Shesol BF, Nakashima R, Alavi A, Hamilton RW. Successful lymph technique for maximizing safety in vascularized lymph node node transplantation in rats, with restoration of lymphatic function. transfer. Plast Reconstr Surg. 2015;135(1):277–285.
+Plast Reconstr Surg. 1979;63(6):817–823.
+25. Scaglioni MF, Suami H. Lymphatic anatomy of the inguinal region
+4. Becker C, Hidden G. [Transfer of free lymphatic flaps. Microsurgery in aid of vascularized lymph node flap harvesting. J Plast Reconstr and anatomical study]. J Mal Vasc. 1988;13(2):119–122.
+Aesthet Surg. 2015;68(3):419–427.
+5. O’Brien BM, Hickey MJ, Hurley JV, et al. Microsurgical transfer of
+26. Tourani SS, Taylor GI, Ashton MW. Anatomy of the superficial the greater omentum in the treatment of canine obstructive lymphatics of the abdominal wall and the upper thigh and its lymphoedema. Br J Plast Surg. 1990;43(4):440–446. implications in lymphatic microsurgery. J Plast Reconstr Aesthet
+6. Chen HC, O’Brien BM, Rogers IW, Pribaz JJ, Eaton CJ. Lymph node Surg. 2013;66(10):1390–1395. transfer for the treatment of obstructive lymphoedema in the
+27. Maldonado AA, Garza RM, Artz J, Song DH, Chang DW. canine model. Br J Plast Surg. 1990;43(5):578–586.
+Abdominal flap for closing the donor site after groin lymph node
+7. Assouad J, Becker C, Hidden G, Riquet M. The cutaneo-lymph transfer. J Surg Oncol. 2017;115(4):390–391. node flap of the superficial circumflex artery. Surg Radiol Anat.
+28. Ooi ASH, Chang DW. 5-step harvest of supraclavicular lymph nodes
+2002;24(2):87–90. as vascularized free tissue transfer for treatment of lymphedema.
+8. Vignes S, Blanchard M, Yannoutsos A, Arrault M. Complications of J Surg Oncol. 2017;115(1):63–67. autologous lymph-node transplantation for limb lymphoedema.
+29. Liu H, Chung JC. The lymph node content of supraclavicular
+Eur J Vasc Endovasc Surg. 2013;45(5):516–520. lymph node flap: a histological study on fresh human specimens.
+9. Cheng M-H, Huang J-J, Nguyen DH, et al. A novel approach to the Lymphat Res Biol. 2019;17(5):537–542. treatment of lower extremity lymphedema by transferring a
+30. Althubaiti GA, Crosby MA, Chang DW. Vascularized supraclavicular vascularized submental lymph node flap to the ankle. Gynecol lymph node transfer for lower extremity lymphedema treatment.
+Oncol. 2012;126(1):93–98.
+Plast Reconstr Surg. 2013;131(1):133e–135e.
+10. Maldonado AA, Chen R, Chang DW. The use of supraclavicular
+31. Inbal A, Teven CM, Chang DW. Latissimus dorsi flap with free flap with vascularized lymph node transfer for treatment of vascularized lymph node transfer for lymphedema treatment: lymphedema: A prospective study of 100 consecutive cases. J Surg technique, outcomes, indications and review of literature. J Surg
+Oncol. 2017;115(1):68–71.
+Oncol. 2017;115(1):72–77.
+11. Tinhofer IE, Meng S, Steinbacher J, et al. The surgical anatomy of
+32. Cook JA, Sasor SE, Tholpady SS, Chu MW. Omental Vascularized the vascularized lateral thoracic artery lymph node flap-A cadaver
+Lymph Node Flap: A Radiographic Analysis. J Reconstr Microsurg. study. J Surg Oncol. 2017;116(8):1062–1068.
+2018;34(7):472–477.
+12. Becker C, Vasile JV, Levine JL, et al. Microlymphatic surgery for the
+33. Chu Y-Y, Allen RJJ, Wu T-J, Cheng M-H. Greater omental lymph treatment of iatrogenic lymphedema. Clin Plast Surg. 2012;39(4): node flap for upper limb lymphedema with lymph nodes-depleted
+385–398. patient. Plast Reconstr Surg Glob Open. 2017;5(4):e1288.
+13. Ciudad P, Manrique OJ, Date S, et al. A head-to-head comparison
+34. Nakajima E, Nakajima R, Tsukamoto S, Koide Y, Yarita T, Kato H. among donor site morbidity after vascularized lymph node
+Omental transposition for lymphedema after a breast cancer transfer: pearls and pitfalls of a 6-year single center experience. resection: report of a case. Surg Today. 2006;36(2):175–179.
+J Surg Oncol. 2017;115(1):37–42.
+35. Nguyen AT, Suami H. Laparoscopic free omental lymphatic flap for
+14. Becker C, Arrive L, Saaristo A, et al. Surgical treatment of the treatment of lymphedema. Plast Reconstr Surg. 2015;136(1): congenital lymphedema. Clin Plast Surg. 2012;39(4):377–384.
+114–118.
+15. Lin C-H, Ali R, Chen S-C, et al. Vascularized groin lymph node
+36. Frey JD, Yu JW, Cohen SM, Zhao LC, Choi M, Levine JP. transfer using the wrist as a recipient site for management of
+Robotically assisted omentum flap harvest: a novel, minimally postmastectomy upper extremity lymphedema. Plast Reconstr Surg. invasive approach for vascularized lymph node transfer. Plast
+2009;123(4):1265–1275.
+Reconstr Surg Glob Open. 2020;8(4):e2505.
+16. Qiu SS, Chen H-Y, Cheng M-H. Vascularized lymph node flap
+37. Tran BNN, Celestin AR, Lee BT, et al. Quantifying lymph nodes transfer and lymphovenous anastomosis for klippel-trenaunay during lymph node transplantation: the role of intraoperative syndrome with congenital lymphedema. Plast Reconstr Surg Glob ultrasound. Ann Plast Surg. 2018;81(6):675–678.
+Open. 2014;2(6):e167.
+38. Coriddi M, Skoracki R, Eiferman D. Vascularized jejunal mesenteric
+17. Gharb BB, Rampazzo A, Spanio di Spilimbergo S, Xu E-S, Chung lymph node transfer for treatment of extremity lymphedema.
+K-P, Chen H-C. Vascularized lymph node transfer based on the hilar
+Microsurgery. 2017;37(2):177–178. perforators improves the outcome in upper limb lymphedema. Ann
+Plast Surg. 2011;67(6):589–593. 39. Ruter D, Chen W, Garza 3rd R, Eiferman D, Skoracki R.
+Mesoappendix as potential donor site for vascularized lymph node
+18. Patel KM, Lin C-Y, Cheng M-H. From theory to evidence: long- transfer: anatomic study. J Surg Res. 2018;230:143–147. term evaluation of the mechanism of action and flap integration of distal vascularized lymph node transfers. J Reconstr Microsurg. 40. Beederman M, Garza RM, Agarwal S, Chang DW. Outcomes for
+2015;31(1):26–30. physiologic microsurgical treatment of secondary lymphedema involving the extremity. Ann Surg. Published online. September 1,
+19. Gould DJ, Mehrara BJ, Neligan P, Cheng M-H, Patel KM. Lymph
+2020 node transplantation for the treatment of lymphedema. J Surg
+Oncol. 2018;118(5):736–742. 41. Cheng M-H, Chen S-C, Henry SL, Tan BK, Lin MC-Y, Huang J-J.
+Vascularized groin lymph node flap transfer for postmastectomy
+20. Saaristo AM, Niemi TS, Viitanen TP, Tervala TV, Hartiala P, upper limb lymphedema: flap anatomy, recipient sites, and
+Suominen EA. Microvascular breast reconstruction and lymph node outcomes. Plast Reconstr Surg. 2013;131(6):1286–1298. transfer for postmastectomy lymphedema patients. Ann Surg.
+2012;255(3):468–473. 42. Aljaaly HA, Fries CA, Cheng M-H. Dorsal wrist placement for vascularized submental lymph node transfer significantly improves
+21. Raju A, Chang DW. Vascularized lymph node transfer for treatment breast cancer-related lymphedema. Plast Reconstr Surg Glob Open. of lymphedema: a comprehensive literature review. Ann Surg.
+2019;7(2):e2149.
+2015;261(5):1013–1023.
+
+<<p.174>>
+110.e2 SECTION I CHAPTER 3.4 • Vascularized lymph node transplant
+43. Forte AJ, Cinotto G, Boczar D, Huayllani MT, McLaughlin SA. vascularized omental lymphatic flap for the treatment of
+Omental lymph node transfer for lymphedema patients: a lymphedema. J Surg Oncol. 2017;115(1):84–89. systematic review. Cureus. 2019;11(11):e6227. 45. Kraft CT, Eiferman D, Jordan S, Skoracki RJ. Complications after
+44. Nguyen AT, Suami H, Hanasono MM, Womack VA, Wong FC, vascularized jejunal mesenteric lymph node transfer: a 3-year
+Chang EI. Long-term outcomes of the minimally invasive free experience. Microsurgery. 2019;39(6):497–501.
+

@@ -1,0 +1,729 @@
+===  BoDgCL131J | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Acute paronychia symptoms begin {{c1::2 to 5 days}} after minor nail trauma.
+[x] manicure, nail biting (onychophagia), ingrown nail (onychocryptosis)
+[g] Symptoms often start 2 to 5 days after the initial trauma. [Grabb Ch. 80]
+===  EY0Tq2mAA7 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Herpetic whitlow incubates {{c1::2 to 20 days}} and resolves in {{c2::3 to 4 weeks}}.
+[x] ~20% recur<br>purulent discharge: bacterial superinfection
+[g] The incubation period is 2 to 20 days. Resolution within 3 to 4 weeks is the rule. [Grabb Ch. 80]
+[j] Whitlows have a prodromal phase of 24-72h of burning pain before skin changes; pulp not as tense as a felon. [Janis Ch. 95]
+===  Lp8odBcXUJ | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] In open drainage of the septic wrist, the {{c1::extensor pollicis longus}} is freed from the third compartment and transposed {{c2::radially}}.
+[x] left transposed for easy identification at any later surgery<br>drain out at 12 to 24 hours; heals by secondary intention
+[g] We identify the extensor pollicis longus, incise the third dorsal compartment, and transpose the EPL tendon radially for protection. [Grabb Ch. 80]
+===  ORic94HpZ3 | tags: !!PSU::Landmark.Studies::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Arthroscopic washout of the septic wrist gave {{c1::fewer operations and shorter stay}} than open treatment (Sammer and Shin).
+[x] retrospective; selection bias, superiority unproven
+[g] Patients who received arthroscopic incision and drainage had fewer operations and a shorter hospital stay than patients who received open treatment. [Grabb Ch. 80]
+[a] Landmark: Sammer DM, Shin AY. Comparison of arthroscopic and open treatment of septic arthritis of the wrist. J Bone Joint Surg Am. 2010;92(Suppl 1 Pt 1):107-113. <a href="https://pubmed.ncbi.nlm.nih.gov/20194349/">PMID 20194349</a>
+===  5j3JvaG9lh | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] Cat bites become infected in about {{c1::50%}} of cases, dog bites in only about {{c2::4%}}.
+[x] cat bite: deep puncture, deep inoculum<br>augmentin, close follow-up, tetanus and rabies
+[m] Cat bites often infected (50%); P. multocida most common. Dog bites rarely infected (4%); P. multocida, Staph, Strep viridans, Bacteroides. [Michigan Ch. 48]
+[j] Cat bites = second most common animal bite (~400,000/yr); deep puncture inoculation. [Janis Ch. 95]
+===  dJyGcsFVBd | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] After forearm necrotizing-infection debridement, leave a {{c1::skin bridge}} over the distal forearm to keep the {{c2::median nerve}} covered.
+[x] median nerve is superficial after extended carpal tunnel release
+[g] We leave a small skin bridge intact over the distal forearm, whenever possible, to prevent exposure of the median nerve. [Grabb Ch. 80]
+===  0kgX1ykMhB | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] Adjunct treatment for paronychia is warm soapy water soaks, optionally with dilute {{c1::chlorhexidine, povidone-iodine, Burrow solution, or vinegar}}.
+[x] early soaks may decompress spontaneously<br>topical antibiotics: early nonsuppurative cases
+[g] Warm soapy water soaks as an adjunct; dilute chlorhexidine, povidone-iodine, Burrow solution, or vinegar; early soaks can spontaneously decompress acute bacterial paronychia. [Grabb Ch. 80]
+===  tLLcbKRrlX | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] In paronychia, the most common aerobic isolate is {{c1::Staphylococcus aureus}} (34%) and the most common anaerobic isolate is {{c2::Peptostreptococcus}} (69%).
+[g] S. aureus (including MRSA) is the most common aerobic isolate (34%); Peptostreptococcus is the most common anaerobic isolate (69%). [Grabb Ch. 80]
+===  BFZKnxy0dV | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] For onychomycosis, topical {{c1::ciclopirox 8%}} nail lacquer is better than no treatment but has a cure rate of only {{c2::29-36%}} after 48 weeks.
+[x] topicals first-line for mild-to-moderate disease (side-effect profile)
+[g] Ciclopirox nail lacquer 8% is better than no treatment (RR 9.29) but cure rate only 29% to 36% after 48 weeks. [Grabb Ch. 80]
+===  h1dOvOsi8q | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] Nail plate avulsion for recalcitrant onychomycosis works by decreasing {{c1::fungal load}} and facilitating penetrance of topical medication.
+[x] office procedure under local; evidence limited by poor compliance
+[g] Nail plate removal decreases fungal load and facilitates penetrance of topical medication. [Grabb Ch. 80]
+===  2WW98NyxU4 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] The typical flexor tenosynovitis patient: a {{c1::middle-aged man}} with {{c1::diabetes}} and {{c1::penetrating trauma}} to the dominant {{c2::middle finger}}.
+[x] mean age ~47; fusiform swelling in 97%
+[g] Most common presentation is a middle-aged (avg 47 y) man (63%) with diabetes (35%) and penetrating trauma (61%) in the dominant (67%) middle finger (43%), held semi-flexed (69%). [Grabb Ch. 80]
+===  9HqWZXrAwF | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] For flexor tenosynovitis, single intraoperative irrigation is {{c1::noninferior}} to continuous postoperative irrigation.
+[x] continuous irrigation: troubleshooting burden on unfamiliar nursing teams
+[g] Intraoperative irrigation has been shown to be noninferior to continuous postoperative irrigation.<br>Figure 80.1. Pyogenic flexor tenosynovitis (A); initial limited incision and drainage (B); extensile approach for severe infection (C); more limited approach for less severe disease (D).<br><img src="GrabbSmith9_ch80_fig80.1.png" style="width: 450px;"><br>[Grabb Ch. 80]
+===  CTE2TwNeZv | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] A dorsal subaponeurotic space infection causes {{c1::profound dorsal hand swelling}} that is difficult to distinguish from a subcutaneous abscess.
+[x] between extensor tendons (superficial) and metacarpals with interosseous fascia (deep)<br>drain over the 2nd metacarpal and 4th web space
+[g] Table 80.1. Dorsal subaponeurotic space — profound dorsal hand swelling, difficult to distinguish from subcutaneous abscess. [Grabb Ch. 80]
+===  ANyoQPiVhi | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] A hypothenar space infection causes localized {{c1::painful hypothenar swelling}}, and drainage must spare the {{c2::neurovascular bundle}}.
+[g] Table 80.1. Hypothenar space — painful swelling of the hypothenar region, tends to be localized; treatment consideration is to avoid injury to the neurovascular bundle. [Grabb Ch. 80]
+===  nf5MNlsaha | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] Aspirate a septic MCP joint off the {{c1::central tendon axis}}, and an IP joint between the {{c2::central slip and lateral band}}.
+[x] small joints: lavage with 0.5 mL saline for a testable sample
+[g] MCP joints can be approached off the central tendon axis; IP joints can be approached between the central slip and lateral bands. [Grabb Ch. 80]
+===  9LYfMc48RR | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] Close the extensor defect after septic arthritis drainage with {{c1::monofilament}} absorbable suture, since {{c2::braided}} suture harbors bacteria.
+[g] The extensor tendon defect is closed with monofilament absorbable suture because braided suture may theoretically retain bacteria more readily. [Grabb Ch. 80]
+===  2cghgFBWni | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] In septic wrist arthritis, all cases had elevation of at least {{c1::two}} of WBC, CRP, or ESR, versus 50% of nonseptic arthritis.
+[x] individually nonspecific
+[g] All cases of septic wrist arthritis had elevation of at least two of WBC, CRP, ESR (vs 50% of nonseptic arthritis). [Grabb Ch. 80]
+===  nxT6xJ64Jy | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] Extremity necrotizing infections: commonest isolates {{c1::Staphylococcus and Streptococcus}} (72%), commonest comorbidity {{c2::diabetes}} (31%).
+[g] Staphylococcus and Streptococcus are the most common isolates in extremity necrotizing infections (72%); diabetes mellitus (31%) is the most common comorbidity. [Grabb Ch. 80]
+===  CO3SkifzsX | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] The diagnostic standard for necrotizing fasciitis is {{c1::soft tissue biopsy}} showing necrosis, with the {{c2::finger test}} intraoperatively.
+[x] serial debridements on consecutive or alternating days
+[g] Standard for diagnostic confirmation is soft tissue biopsy demonstrating necrosis under light microscopy; planes separate readily with a finger; drainage has a characteristic dishwater-fluid appearance. [Grabb Ch. 80]
+===  K4jWytcoBv | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::Part.V::(048)_Hand_Infections
+[t] Mycobacterium marinum hand infection is treated with clarithromycin (or minocycline/TMP-SMX/rifampin) plus {{c1::ethambutol}} for {{c2::3 to 18 months}}.
+[x] Lowenstein-Jensen culture up to 8 weeks; may mimic carpal tunnel syndrome
+[g] M. marinum treatment may include oral clarithromycin, minocycline, TMP-SMX, or rifampin, plus ethambutol for 3 to 18 months. [Grabb Ch. 80]
+===  nicD+dNYGm | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] {{c1::Staphylococcus aureus}} causes most hand infections.
+[m] Staphylococcus aureus causes about 80% of all hand infections. [Michigan Ch. 48]
+[g] Staphylococcus aureus is the most prevalent pathogen in hand infections. [Grabb Ch. 80]
+[j] Staphylococcus aureus is the most common pathogen in hand infections; Streptococcus spp. are next most common. [Janis Ch. 95]
+===  RncqZR2BGJ | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] After Staphylococcus aureus, the next most common pathogens in hand infections are {{c1::Streptococcus}} species.
+[j] Streptococcus spp. are the next most common pathogens after S. aureus. [Janis Ch. 95]
+===  aXFztOaPpg | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Community-acquired {{c1::methicillin-resistant Staphylococcus aureus (MRSA)}} may now be the most common pathogen among all bacterial hand infections.
+[x] CA-MRSA: community-acquired MRSA.<br>Panton-Valentine leukocidin is the MRSA toxin associated with abscess formation.
+[g] CA-MRSA represents an important and rising subset; it may now be the most common pathogen among all bacterial hand infections and may have increasing antibiotic resistance. [Grabb Ch. 80]
+===  94B8kbrP7F | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] MRSA is the most common community-acquired organism in S. aureus hand infections, accounting for about {{c1::60%}}.
+[x] Many MRSA strains are susceptible to trimethoprim/sulfamethoxazole, clindamycin, doxycycline, rifampin, tetracycline, and erythromycin.
+[j] MRSA is the most common community-acquired organism in S. aureus infections (60%). [Janis Ch. 95]
+===  NxzJSSA31h | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] A thorough {{c1::incision and drainage}} is the mainstay of treating pyogenic bacterial hand infections.
+[g] A thorough incision and drainage is the mainstay of treating pyogenic bacterial hand infections. [Grabb Ch. 80]
+===  qnFB3mrVM1 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Antibiotics {{c1::should not::should/should not}} wait for surgery, since early dosing does not reduce culture yield from drained hand abscesses.
+[g] Early antibiotic administration does not appear to significantly reduce bacterial culture yield from sampled hand abscesses. [Grabb Ch. 80]
+===  a6p0gNb0xE | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] After adequate drainage, patients with uncomplicated superficial hand infections {{c1::may not need}} ongoing antibiotics.
+[g] Uncomplicated superficial infections that are adequately drained may not need ongoing antibiotics. [Grabb Ch. 80]
+===  p8jv3j0ZEE | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] In hand infections, immunosuppression is associated with deeper involvement and a {{c1::lower}} white blood cell count at presentation.
+[g] Immunosuppression is a risk factor for more severe infection, with deeper involvement and lower WBC count at presentation. [Grabb Ch. 80]
+===  bMGVViVGbb | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Poorly controlled diabetics get deeper hand infections with more {{c1::repeat drainage}} and {{c2::amputation}}.
+[g] Diabetics, especially with poor glycemic control, have more severe hand infections involving deeper structures and higher risk of repeat drainage and amputation. [Grabb Ch. 80]
+[j] Diabetes causes higher rates of deep space infections, amputations, and necrotizing fasciitis; hyperglycemia impairs PMN function. [Janis Ch. 95]
+===  Z0Tdv8mnez | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Hyperglycemia in diabetes impairs {{c1::polymorphonuclear (PMN) cell}} function and favors bacterial proliferation.
+[j] Hyperglycemia impairs polymorphonuclear (PMN) cell function and favors bacterial proliferation; peripheral neuropathy may delay presentation. [Janis Ch. 95]
+===  VGOZjsO3aL | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Diabetes combined with {{c1::renal failure}} is especially morbid, with up to 100% amputation rates reported for extremity infections.
+[j] Diabetes with renal failure is especially morbid, with up to 100% amputation rates reported for extremity infections. [Janis Ch. 95]
+===  AMuS5U1x3P | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] About {{c1::17%}} of patients treated for extremity infections have previously undiagnosed diabetes.
+[j] 17% incidence of undiagnosed diabetes in patients treated for infections of the extremities. [Janis Ch. 95]
+===  W5GGp7pMSJ | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] When using a tourniquet for hand infection surgery, the extremity should be {{c1::gravity}}-exsanguinated, not compressed with an Esmarch bandage.
+[x] Esmarch compression can spread infection through soft-tissue planes and predispose to bacteremia.
+[g] The extremity should be gravity exsanguinated; Esmarch compression may spread infection through soft-tissue planes. [Grabb Ch. 80]
+[j] Use a tourniquet with gravity exsanguination only, because Esmarch wrapping may disperse abscesses and predispose to bacteremia. [Janis Ch. 95]
+===  oqSTKehzDY | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] On flexor surfaces, avoid longitudinal incisions across flexion creases; use {{c1::lazy-S or zigzag (Bruner)}} patterns.
+[x] Linear incisions crossing flexion creases risk function-limiting scar contracture.
+[g] Avoid crossing flexion creases with linear incisions to decrease risk of function-limiting scar contracture. [Grabb Ch. 80]
+[j] Avoid longitudinal incisions across flexion creases; use lazy-S or zigzag patterns on flexor surfaces. [Janis Ch. 95]
+===  I9sCgIzSTa | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] A synovial white blood cell count greater than {{c1::50,000}}/mm3 strongly suggests joint sepsis.
+[m] Septic arthritis: joint aspirate cell count >50,000 WBCs with >75% polymorphonuclear cells. [Michigan Ch. 48]
+[j] Synovial fluid WBC >50,000/mm3 strongly suggests joint sepsis; classic findings add >75% PMNs and fluid glucose 40 mg/dL below fasting blood glucose. [Janis Ch. 95]
+===  jn94mDGsnr | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] When obtaining cultures for hand infection, send Gram stain plus {{c1::aerobic, anaerobic, acid-fast bacilli (AFB), and fungal}} cultures.
+[j] Include aerobic, anaerobic, mycobacterial (AFB), and fungal cultures, especially in immunocompromised or suspected atypical infections. [Janis Ch. 95]
+===  3XtHFJ79Qg | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Avoid aspirating a joint through an area of {{c1::erythema}} to minimize seeding a potentially sterile environment.
+[j] Avoid aspirating through an area of erythema to minimize risk of seeding a potentially sterile environment. [Janis Ch. 95]
+===  8Rv2AtTAZV | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Paronychia most precisely describes inflammation of the {{c1::paronychium (lateral nail fold)}}.
+[x] Eponychia is the more precise term when the eponychium (proximal fold) is inflamed.
+[g] Paronychia describes inflammation of the paronychium (lateral nail fold); eponychia is more precise for eponychial involvement. [Grabb Ch. 80]
+===  RGL7cmqS1G | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] {{c1::Acute paronychia}} is the most common acute hand infection.
+[m] Paronychia is the most common soft-tissue infection of the hand. [Michigan Ch. 48]
+[g] Paronychia is one of the most common acute hand infections, often treated in the ED without surgical consultation. [Grabb Ch. 80]
+[j] Acute paronychia is the most common infection type of the hand. [Janis Ch. 95]
+===  FSNfHURpeq | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] By duration, an acute paronychia has been present less than {{c1::6 weeks}} and a chronic paronychia greater than {{c1::6 weeks}}.
+[g] Acute paronychia <6 weeks; chronic paronychia >6 weeks. [Grabb Ch. 80]
+===  gg1EIoSgeF | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] Acute bacterial paronychia is most frequently caused by {{c1::staphylococci}}.
+[m] Acute paronychia causative agent: Staph. aureus. [Michigan Ch. 48]
+[g] Bacterial paronychia are most frequently caused by staphylococci; S. aureus (including MRSA) is the most common aerobic isolate (34%). [Grabb Ch. 80]
+[j] Acute paronychia: usually S. aureus, S. pyogenes, Pseudomonas pyocyanea, Proteus vulgaris; occasionally anaerobes. [Janis Ch. 95]
+===  tsu50/RG1m | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Among cultured paronychia, polymicrobial infections were found in {{c1::49%}}, aerobic in {{c2::28%}}, and anaerobic in {{c3::23%}}.
+[g] Anaerobic organisms isolated in 23% of paronychia, aerobic in 28%, polymicrobial in 49%. [Grabb Ch. 80]
+===  0Zawc/Kj2H | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] The mainstay of treatment for purulent bacterial paronychia is {{c1::drainage}}, which may include partial or complete nail plate removal.
+[m] Acute paronychia with abscess: elevate fold with a Freer, incise abscess avoiding nail bed, send culture; partial/complete nail removal may be required. [Michigan Ch. 48]
+[g] Mainstay of purulent paronychia treatment is drainage, which may entail incision and drainage and/or nail plate removal to prevent reaccumulation. [Grabb Ch. 80]
+[j] With purulent collection: drainage of abscess and debridement; incise perionychial fold with blade directed away from nail bed/matrix. [Janis Ch. 95]
+===  RZfeux8Xau | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] In the absence of associated cellulitis, antibiotics {{c1::may not be necessary}} after complete incision and drainage of an acute uncomplicated paronychia.
+[g] Without associated cellulitis, antibiotics may not be necessary after complete incision and drainage of an acute uncomplicated paronychia. [Grabb Ch. 80]
+[a] Landmark: Pierrart J, et al. Acute felon and paronychia: antibiotics not necessary after surgical treatment. Prospective study of 46 patients. Hand Surg Rehabil. 2016;35(1):40-43.
+===  eU4nfy282R | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Advanced acute bacterial paronychia with cellulitis requires antibiotics to prevent progression to a {{c1::felon}} or {{c2::flexor tenosynovitis}}.
+[g] Advanced acute paronychia often causes cellulitis, requiring antibiotics to prevent progression to felon or flexor tenosynovitis. [Grabb Ch. 80]
+===  +bb5gzo5Uy | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] Chronic paronychia is most associated with the fungus {{c1::Candida albicans}}, isolated in up to 95% of cases.
+[m] Chronic paronychia causative agent: Candida albicans. [Michigan Ch. 48]
+[g] Candida albicans is often associated with chronic paronychia; fungus isolated in up to 95% of cases. [Grabb Ch. 80]
+[j] Chronic paronychia is usually fungal (Candida albicans), occasionally Pseudomonas or atypical mycobacteria. [Janis Ch. 95]
+===  VnY5Pt1x4I | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Chronic paronychia risk occupations (prolonged water or irritant exposure): {{c1::dishwashers, housekeepers, swimmers, florists, bartenders, gardeners}}.
+[g] Chronic paronychia occurs with prolonged exposure to water or irritant chemicals. [Grabb Ch. 80]
+===  TbPh25WxQF | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Disruption of nail growth in chronic paronychia may produce nail plate hypertrophy and transverse grooves called {{c1::Beau lines}}.
+[g] Nail plate hypertrophy and prominent transverse grooves (Beau lines) signal disruption of nail growth in chronic paronychia. [Grabb Ch. 80]
+===  VB0KUYIv+g | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Topical {{c1::steroids}} beat oral {{c2::antifungals}} for chronic paronychia (Tosti), implicating contact dermatitis.
+[g] Tosti et al: topical methylprednisolone was more effective than oral antifungals for chronic paronychia. [Grabb Ch. 80]
+===  Tx8XS/7AL8 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] For chronic paronychia, topical 0.1% {{c1::tacrolimus}} twice daily for 3 weeks had a 100% cure rate versus 71% for betamethasone and 0% for placebo.
+[g] Topical 0.1% tacrolimus BID x3 weeks: 100% cure vs 71% betamethasone vs 0% placebo. [Grabb Ch. 80]
+===  7WXuBKl6FP | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] En bloc proximal nail fold excision for chronic paronychia cures {{c1::70%}} with nail plate avulsion versus {{c2::41%}} without.
+[g] En bloc excision of proximal nail fold: 70% cure with nail plate avulsion, 41% without. [Grabb Ch. 80]
+===  AzaKjtW8sY | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] In the {{c1::Swiss-roll}} technique for chronic paronychia, the eponychium is incised laterally, reflected, and sutured proximally over gauze for 1 to 2 weeks.
+[g] Swiss-roll technique: incise lateral eponychium, reflect distal eponychium from nail plate, suture proximally over gauze for 1-2 weeks. [Grabb Ch. 80]
+===  6vAzdC82Hc | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] Eponychial {{c1::marsupialization}} for chronic paronychia excises a crescent of skin proximal to the eponychial fold, healing secondarily.
+[m] Chronic paronychia: marsupialization excising a 3-mm-wide crescent of skin from the base of the nail, avoiding subcutaneous tissue removal. [Michigan Ch. 48]
+[j] Marsupialization: excise a crescent-shaped skin portion proximal to the eponychial fold, remove granulation tissue, heal by secondary intention. [Janis Ch. 95]
+===  J7LV2GINQH | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Drug-related paronychia is important to recognize because it {{c1::does not require surgical treatment}}.
+[x] taxanes 35%, EGFR inhibitors 17%, antiretrovirals 4%, retinoids, methotrexate
+[g] Medication-related paronychia mimics chronic infectious paronychia but does not require surgical treatment. [Grabb Ch. 80]
+===  xL00qLoI6Q | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] The most common cause of drug-related paronychia by prevalence is {{c1::taxanes}} (35% prevalence).
+[g] Taxanes carry a 35% prevalence of drug-related paronychia; EGFR inhibitors 17%; antiretrovirals 4%. [Grabb Ch. 80]
+===  0ywgEnPDuC | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Chloronychia (green nail syndrome) is a triad of proximal paronychia, distal onycholysis, and {{c1::green discoloration}} of the nail plate.
+[x] Green pigment is within (not deep to) the nail plate.
+[g] Chloronychia (green nail syndrome): triad of proximal paronychia, distal onycholysis, and green nail plate discoloration. [Grabb Ch. 80]
+===  b+LirtDLEL | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Chloronychia (green nail syndrome) is most commonly caused by {{c1::Pseudomonas}}, via pigments such as {{c2::pyocyanin, pyoverdine, pyorubin}}.
+[x] Pyoverdine is a siderophore that increases iron bioavailability for Pseudomonas virulence.
+[g] Green nail syndrome is caused mostly by pseudomonas, which creates pyocyanin, pyoverdine, and pyorubin. [Grabb Ch. 80]
+===  GjoHk3j7b5 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Sodium hypochlorite {{c1::2%}} solution can remove the pseudomonal green stain of chloronychia.
+[g] Sodium hypochlorite 2% solution can remove the pseudomonal green stain. [Grabb Ch. 80]
+===  8JJ/lgDZVC | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Onychomycosis (tinea unguium) is a dermatophyte infection most commonly caused by {{c1::Trichophyton rubrum}}.
+[x] Trichophyton rubrum secretes keratinase as a virulence factor.
+[g] Trichophyton rubrum is the most common isolate in onychomycosis, cultured in 45%-71% of cases. [Grabb Ch. 80]
+[j] Trichophyton rubrum is the most common cause of onychomycosis in the US; C. albicans is common in diabetics. [Janis Ch. 95]
+===  QDn4LYohpb | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Among diabetic, immunosuppressed, and vascular-disease patients, an important onychomycosis isolate is {{c1::Candida albicans}}.
+[g] Candida albicans is an important onychomycosis isolate among diabetics, immunosuppressed, and vascular disease patients. [Grabb Ch. 80]
+===  +mzsqM0Amu | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Onychomycosis is diagnosed by nail clippings showing fungal elements within the nail plate on {{c1::periodic acid-Schiff (PAS)}} staining.
+[x] point of care: KOH prep of nail scrapings
+[g] Nail clippings reveal fungal elements within the nail plate on periodic acid-Schiff staining; KOH prep can be diagnostic at point of care. [Grabb Ch. 80]
+===  rSXz8MUvKw | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The first-line oral agent for severe onychomycosis is {{c1::terbinafine}}, more effective than placebo (RR 6.0) and slightly more effective than azoles.
+[g] Terbinafine is a first-line oral agent for severe onychomycosis (RR 6.0 vs placebo); azoles are slightly less effective (RR 0.82 vs terbinafine). [Grabb Ch. 80]
+[j] T. rubrum onychomycosis: oral terbinafine. [Janis Ch. 95]
+===  Qsery3t4Ha | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Griseofulvin is considered a {{c1::third-line}} agent for onychomycosis because of more adverse events despite efficacy similar to azoles.
+[g] Griseofulvin has efficacy similar to azoles but more adverse events (RR 2.41), making it a third-line agent. [Grabb Ch. 80]
+===  61aEXRtVbI | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Removal of a thickened nail plate can reduce the duration of oral antifungal therapy by about {{c1::50%}}.
+[j] Removal of a thickened nail plate can reduce the duration of oral therapy by 50%. [Janis Ch. 95]
+===  atEkZniogP | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] A felon is an infection/abscess of the {{c1::fingertip pulp}}.
+[m] Felon: deep infection of the pulp of the distal aspect of the fingers or thumb. [Michigan Ch. 48]
+[g] A felon is an infection of the fingertip pulp. [Grabb Ch. 80]
+[j] A felon is an abscess of the digital pulp. [Janis Ch. 95]
+===  n7+TXDnzWq | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] Felons account for about {{c1::15-20%}} of all hand infections.
+[m] Felons represent 15% to 20% of all hand infections. [Michigan Ch. 48]
+===  m6QN4VruUW | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] The fingertip pulp is divided into small compartments by rigid {{c1::septa}} extending from periosteum to skin.
+[x] As a felon swells, these septa produce a compartment syndrome-like phenomenon with rapid fingertip necrosis.
+[g] Rigid septa from periosteum to skin divide the fingertip into compartments; swelling induces a compartment syndrome-like phenomenon and necrosis. [Grabb Ch. 80]
+===  LgiQqGG1Ne | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The most common pathogen in a felon is {{c1::Staphylococcus aureus}}.
+[g] S. aureus is the most common felon pathogen. [Grabb Ch. 80]
+[j] S. aureus is the most common felon pathogen; gram-negatives possible in immunocompromised patients. [Janis Ch. 95]
+[a] Staphylococcus is still the most common organism in hand infections. The most common in felons is Staphylococcus aureus. Methicillin-resistant Staphylococcus aureus community-acquired (MRSA-CA) infections are now the most predominant strain in hand infections, comprising 60% of Staphylococcus aureus infections. [ASPS in-service rationale]
+===  kreUGbCfR8 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] The mainstay of treatment for a felon with abscess formation is {{c1::incision and drainage}}.
+[x] Early felon without abscess may be treated with oral antibiotics +/- warm soaks.
+[m] Fluctuance within the pulp is the indication for incision and drainage of a felon. [Michigan Ch. 48]
+[g] incision and drainage is the mainstay for a felon with abscess; drainage should be prompt to avoid spread to bone, joint, or flexor sheath. [Grabb Ch. 80]
+===  QG5/XmU2iu | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] A felon without a pointing abscess gets a {{c1::midaxial (lateral)}} noncontact-side incision: ulnar for index to ring, radial for small and thumb.
+[x] Incise on the non-contact (border) side to spare pinch surfaces.
+[j] Lateral midaxial incision: ulnar for index/middle/ring fingers, radial for small finger and thumb. [Janis Ch. 95]
+===  tnk/MQJ3rQ | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] When draining a felon, avoid {{c1::fishmouth}} incisions because they may cause vascular compromise and an unstable fat pad.
+[g] Fishmouth incisions and septal disruption may result in an unstable fingertip fat pad after healing. [Grabb Ch. 80]
+[j] Avoid fishmouth incisions because they may cause vascular compromise. [Janis Ch. 95]
+===  /hEatnNCmU | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] When draining a felon, divide enough pulp septa for thorough drainage but stay {{c1::dorsal}} to the neurovascular bundles.
+[j] Divide enough pulp septa for drainage, and stay dorsal to the neurovascular bundles. [Janis Ch. 95]
+===  MAOWRDscqM | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Pyogenic flexor tenosynovitis represents about {{c1::2.5-9.4%}} of potentially surgical hand infections.
+[g] Pyogenic flexor tenosynovitis represents 2.5% to 9.4% of potentially surgical hand infections. [Grabb Ch. 80]
+===  W7cgANwO11 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Pyogenic flexor tenosynovitis is most often caused by trauma violating the flexor sheath or {{c1::contiguous spread}} from adjacent tissue.
+[g] Usually caused by trauma violating the flexor tendon sheath or in-continuity spread from adjacent tissue; rarely hematogenous. [Grabb Ch. 80]
+[j] Usually a history of penetrating trauma; may occur as extension of a felon; rarely hematogenous (suspect gonococci). [Janis Ch. 95]
+===  21Oduvu3pe | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] Kanavel signs of flexor tenosynovitis: {{c1::flexed posture}}, {{c1::fusiform swelling}}, {{c1::sheath tenderness}}, {{c1::pain on passive extension}}.
+[x] Fusiform swelling was the fourth sign, added later to the original three.
+[m] Kanavel's signs: pain with passive extension (earliest, most sensitive), flexed posture, fusiform swelling, pain along the flexor tendon. [Michigan Ch. 48]
+[g] Kanavel: tenderness over the flexor sheath, flexion posturing, pain on passive extension; fusiform swelling added later. [Grabb Ch. 80]
+[j] Kanavel's four cardinal signs: pain on passive extension (earliest/most reliable), fusiform swelling, tenderness over the sheath, partially flexed posture. [Janis Ch. 95]
+===  eQJGEMMtMn | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] The earliest and most sensitive/reliable Kanavel sign is {{c1::pain on passive extension}} of the affected digit.
+[m] Pain with passive extension is the earliest and most sensitive/specific Kanavel sign. [Michigan Ch. 48]
+[j] Pain out of proportion on passive extension is the earliest and most reliable Kanavel sign. [Janis Ch. 95]
+[a] Pain on passive extension most sensitive indicator of tenosynovitis [Hoppe in-service review]
+===  KZCVu53hkH | tags: !!PSU::Landmark.Studies::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] For any single Kanavel sign, sensitivity is high ({{c1::91%-97%}}) but specificity is only {{c2::51%-69%}}.
+[x] Low negative predictive value: absent Kanavel signs do NOT rule out pyogenic flexor tenosynovitis.
+[g] Sensitivity of any single Kanavel sign is 91.4%-97.1%; specificity is 51.3%-69.2%. [Grabb Ch. 80]
+[a] Landmark: Kennedy CD, Lauder AS, Pribaz JR, Kennedy SA. Differentiation between pyogenic flexor tenosynovitis and other finger infections. Hand (N Y). 2017;12(6):585-590.
+===  zp0yh9iq3H | tags: !!PSU::Landmark.Studies::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] In operatively confirmed flexor tenosynovitis, {{c1::CRP}} had the highest sensitivity (76%) of the inflammatory markers, versus WBC (39%) and ESR (41%).
+[x] WBC, ESR, and CRP each had 100% specificity/PPV but poor NPV; normal markers do not rule out PFT.
+[g] For PFT, sensitivity of WBC/ESR/CRP was 39%/41%/76%; specificity and PPV were 100% for all three. [Grabb Ch. 80]
+[a] Landmark: Bishop GB, Born T, Kakar S, Jawa A. The diagnostic accuracy of inflammatory blood markers for purulent flexor tenosynovitis. J Hand Surg Am. 2013;38(11):2208-2211.
+===  prnne1hCeY | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] On contrast CT, PPV >96% for pyogenic flexor tenosynovitis exists with a sheath-to-tendon diameter ratio {{c1::>=1.3}} plus at least two Kanavel signs.
+[g] Contrast CT: PPV >96% for a sheath-to-tendon diameter ratio >=1.3 with at least two Kanavel signs. [Grabb Ch. 80]
+===  fdms/6PHkb | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Early flexor tenosynovitis on ultrasound: synovial sheath thickening and tendon enlargement over {{c1::25%}} versus the contralateral side.
+[g] The involved tendon is typically enlarged >25% of the contralateral tendon diameter on ultrasound. [Grabb Ch. 80]
+===  GJoUGPSYHZ | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The most common bacterial isolate in pyogenic flexor tenosynovitis is {{c1::Staphylococcus aureus}} (43%-64%).
+[g] Most common isolate in PFT is S. aureus (43%-64%); next are Streptococcus (15%-20%) and gram-negative bacilli (24%). [Grabb Ch. 80]
+[j] S. aureus is the most common pathogen in flexor tenosynovitis. [Janis Ch. 95]
+===  PO5dslJIut | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] In flexor tenosynovitis, isolation of {{c1::Streptococcus}} species is associated with more operations and worse final range of motion.
+[g] Streptococcus isolation is associated with an increased number of operations (avg 2.3) and worse final range of motion. [Grabb Ch. 80]
+===  SZ5FW5qQCq | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Many surgeons now trial {{c1::antibiotics for 24 to 48 hours}} in mild flexor tenosynovitis, reserving surgery for those who fail to improve.
+[g] A trial of antibiotics for 24-48 hours is used in mild PFT; in one series only 6.5% failed and required surgery. [Grabb Ch. 80]
+[j] Very early cases (<48 hours): splinting, elevation, IV antibiotics; reassess at 24 hours and operate emergently if no improvement. [Janis Ch. 95]
+===  OZvH90g0d/ | tags: !!PSU::Landmark.Studies::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Limited {{c1::catheter irrigation}} of flexor tenosynovitis gives better range of motion than open drainage without more infections.
+[g] Limited catheter irrigation results in better overall ROM than extensile open drainage, without increased infection risk.<br>Figure 80.1. Pyogenic flexor tenosynovitis (A); initial limited incision and drainage (B); extensile approach for severe infection (C); more limited approach for less severe disease (D).<br><img src="GrabbSmith9_ch80_fig80.1.png" style="width: 450px;"><br>[Grabb Ch. 80]
+[a] Landmark: Giladi AM, Malay S, Chung KC. A systematic review of the management of acute pyogenic flexor tenosynovitis. J Hand Surg Eur Vol. 2015;40(7):720-728. <a href="https://doi.org/10.1177/1753193415570248">doi</a> (PMID 25670687)
+===  GYhajo83fD | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] There is no evidence that antibiotic irrigation is superior to {{c1::normal saline}} for flexor tenosynovitis irrigation.
+[g] There is no evidence to support superiority of antibiotic irrigation over normal saline.<br>Figure 80.1. Pyogenic flexor tenosynovitis (A); initial limited incision and drainage (B); extensile approach for severe infection (C); more limited approach for less severe disease (D).<br><img src="GrabbSmith9_ch80_fig80.1.png" style="width: 450px;"><br>[Grabb Ch. 80]
+===  I0aTAqrkJJ | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] For flexor tenosynovitis irrigation, incisions are typically made over the {{c1::A1}} pulley proximally and the {{c1::A5}} pulley distally.
+[x] distal midaxial incision on the noncontact side (ulnar index, radial small)<br>16-gauge angiocatheter, gravity saline toward the worse segment
+[g] A linear/Bruner incision over the A1 pulley and a midaxial incision over the A5 pulley; a 16-gauge angiocatheter irrigates the sheath. [Grabb Ch. 80]<br>Figure 80.1. Pyogenic flexor tenosynovitis (A); initial limited incision and drainage (B); extensile approach for severe infection (C); more limited approach for less severe disease (D).<br><img src="GrabbSmith9_ch80_fig80.1.png" style="width: 500px;">
+===  +oFGSKUzY+ | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Among flexor tenosynovitis patients with treatment initiated within {{c1::48 hours}}, about 80% achieve excellent range of motion.
+[g] Among patients treated within 48 hours, 80% have excellent range of motion. [Grabb Ch. 80]
+===  3t5AOzNDSp | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Flexor tenosynovitis amputation rate is about {{c1::4.5%}} overall, higher with diabetes (39%), vascular disease (71%), and renal failure (64%).
+[g] Overall amputation rate 4.5%; higher with diabetes (39%), PVD (71%), and renal failure (64%). [Grabb Ch. 80]
+===  LOSgYOFoCt | tags: !!PSU::Board.Recall::Hand !!PSU::Landmark.Studies::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Pang poor-prognosis factors: age over {{c1::43}}, DM, PVD, renal failure, {{c2::subcutaneous purulence}}, {{c3::digital ischemia}}, polymicrobial infection.
+[g] Poor outcome factors: age >43, diabetes, PVD, renal failure, subcutaneous purulence, digital ischemia, polymicrobial infection. [Grabb Ch. 80]
+[j] Pang et al (level II) risk factors: age >43, diabetes/PVD/renal disease, subcutaneous purulence, digital ischemia, polymicrobial infection. [Janis Ch. 95]
+[a] Landmark: Pang HN, Teoh LC, et al. Factors affecting the prognosis of pyogenic flexor tenosynovitis. J Bone Joint Surg Am. 2007;89(8):1742-1748. <a href="https://doi.org/10.2106/JBJS.F.01356">doi</a> (PMID 17671013)
+===  rE4e93raz4 | tags: !!PSU::Landmark.Studies::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] In the Pang flexor tenosynovitis classification, Group I (no purulence or ischemia) had {{c1::no}} amputations and 80% return of total active motion.
+[m] No purulence or digital ischemia: no amputations, 80% return of total motion. [Michigan Ch. 48]
+[j] Pang Group I: no subcutaneous purulence or ischemia; no amputations, mean 80% return of total active motion. [Janis Ch. 95]
+===  uLAC2WpNSQ | tags: !!PSU::Board.Recall::Hand !!PSU::Landmark.Studies::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] In the Pang flexor tenosynovitis classification, Group III (subcutaneous purulence plus digital ischemia) had a {{c1::59%}} amputation rate.
+[m] Subcutaneous purulence and digital ischemia: 59% amputation, 49% return of total motion. [Michigan Ch. 48]
+[j] Pang Group III: extensive purulence and ischemia; 59% amputation, mean 49% return of total active motion. [Janis Ch. 95]
+===  qlopGtV2r7 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] Subfascial (deep space) infections account for about {{c1::5-15%}} of hand infections.
+[m] Deep space infections represent 5% to 15% of all hand infections. [Michigan Ch. 48]
+[g] About 5% to 15% of hand infections involve the subfascial spaces. [Grabb Ch. 80]<br><b>Table 80.1. Boundaries of the subfascial hand compartments.</b><br><table border="1" cellpadding="3" style="border-collapse:collapse;"><tr><th>Compartment</th><th>Deep (dorsal)</th><th>Superficial (volar)</th><th>Radial</th><th>Ulnar</th></tr><tr><td>Thenar</td><td>Adductor pollicis fascia</td><td>Index tendon sheath and volar fascia</td><td>Adductor insertion on thumb P1</td><td>Vertical midvolar septum</td></tr><tr><td>Midpalmar</td><td>Interosseous fascia of 2nd/3rd</td><td>Long, ring, small finger tendon sheaths</td><td>Vertical midpalmar septum</td><td>Hypothenar septum</td></tr><tr><td>Hypothenar</td><td>Hypothenar muscle fascia and 5th MC periosteum</td><td>Superficial hypothenar muscle fascia</td><td>Hypothenar septum</td><td>Hypothenar muscle/fascia</td></tr><tr><td>Dorsal subaponeurotic</td><td>Metacarpals and interosseous fascia</td><td>Extensor tendons and fascia</td><td>-</td><td>-</td></tr><tr><td>Parona</td><td>Pronator quadratus fascia</td><td>Flexor tendons</td><td>-</td><td>-</td></tr></table>
+===  poIjpc0LOh | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The deep space bounded superficially by the index finger tendon sheath and deeply by the {{c1::adductor pollicis}} fascia is the {{c2::thenar space}}.
+[g] Thenar space: deep border = adductor pollicis fascia; superficial = index tendon sheath and volar fascia. [Grabb Ch. 80]
+[j] Thenar space floor (dorsal) = adductor pollicis fascia; superficial (volar) = index finger tendon sheath and volar fascia. [Janis Ch. 95]<br>Figure 95.2. Thenar deep space abscess (deep to volar fascia).<br><img src="Janis_ch95_fig95.2.png" style="width: 500px;">
+===  5YRaOxbrFZ | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] A thenar space abscess characteristically causes pain with thumb {{c1::opposition or flexion}} and abduction posturing of the thumb.
+[g] Thenar space: pain exacerbated by opposition or thumb flexion; thenar swelling and abduction posturing of the thumb metacarpal. [Grabb Ch. 80]
+[j] Thenar abscess: pain exacerbated by flexion or opposition of the thumb.<br>Figure 95.2. Thenar deep space abscess (deep to volar fascia).<br><img src="Janis_ch95_fig95.2.png" style="width: 450px;"><br>[Janis Ch. 95]
+===  8/+hJZMm0k | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Loss of the normal palmar concavity between the thenar and hypothenar eminences suggests a {{c1::midpalmar space}} infection.
+[g] Midpalmar space: loss of palmar concavity between thenar and hypothenar eminences; pain with movement of middle/ring/small fingers. [Grabb Ch. 80]
+[j] Mid-volar space: loss of volar concavity in the mid-palm; pain on flexion of the ulnar three fingers. [Janis Ch. 95]<br>Figure 95.3. Mid-palmar space abscess (deep to volar fascia).<br><img src="Janis_ch95_fig95.3.png" style="width: 500px;">
+===  q3KGldO7lT | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The least frequently involved deep space of the hand is the {{c1::hypothenar space}}.
+[g] Hypothenar space: tends to be a more localized infection; avoid injury to the neurovascular bundle. [Grabb Ch. 80]
+[j] Hypothenar space is the least frequently seen deep space. [Janis Ch. 95]
+===  h6qZF2ISIa | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] The space of Parona lies in the distal forearm between the {{c1::pronator quadratus}} and the flexor tendons.
+[x] infection here: acute carpal tunnel syndrome
+[m] Parona's space is bordered by the flexor tendons volar and the pronator quadratus dorsal. [Michigan Ch. 48]
+[g] Parona space: deep border = pronator quadratus fascia; superficial = flexor tendons. [Grabb Ch. 80]
+[j] Parona's space is in the distal forearm between the pronator quadratus and the FDP tendon sheaths.<br>Figure 95.4. Radial and ulnar bursae communicating via the space of Parona may cause a horseshoe abscess.<br><img src="Janis_ch95_fig95.4.png" style="width: 450px;"><br>[Janis Ch. 95]
+===  Q7ku3YoC85 | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] A {{c1::horseshoe abscess}} results when infection communicates between the radial and ulnar bursae via the space of Parona.
+[x] A thumb felon can spread along the radial bursa, across Parona space, into the ulnar bursa.
+[m] Horseshoe abscess: infection of the thumb and small finger tendon sheaths communicating via Parona's space. [Michigan Ch. 48]
+[g] A thumb felon may progress along the radial bursa, across the space of Parona, into the ulnar bursa: a horseshoe abscess. [Grabb Ch. 80]
+[j] Communication between radial and ulnar bursae via Parona's space is a horseshoe abscess. [Janis Ch. 95]<br>Figure 95.4. Radial and ulnar bursae communicating via the space of Parona may cause a horseshoe abscess.<br><img src="Janis_ch95_fig95.4.png" style="width: 450px;">
+[a] Infectious flexor tenosynovitis can spread from the tendon sheath of the fifth digit to the flexor tendon sheath of the thumb by way of the space of Parona: the potential space in the volar wrist, deep to the flexor tendons but superficial to the pronator quadratus muscle. This has been termed the horseshoe abscess of the upper extremity. [ASPS in-service rationale]
+===  y9kATuwS2Q | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The radial bursa is continuous with the flexor sheath of the {{c1::thumb}}, and the ulnar bursa with the flexor sheath of the {{c2::small (little) finger}}.
+[g] A thumb felon can propagate along the radial bursa and cross into the ulnar bursa. [Grabb Ch. 80]
+[j] Thumb flexor sheath infection may propagate to the radial bursa; small finger flexor sheath infection to the ulnar bursa.<br>Figure 95.4. Radial and ulnar bursae communicating via the space of Parona may cause a horseshoe abscess.<br><img src="Janis_ch95_fig95.4.png" style="width: 450px;"><br>[Janis Ch. 95]
+===  wCFB0MNWyU | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] A {{c1::collar button}} abscess occurs in the interdigital web space and is drained through both {{c2::dorsal and volar}} incisions.
+[x] Characteristic "V" abduction of adjacent digits distinguishes it from a simple subcutaneous abscess.
+[g] Collar button abscesses occur in interdigital spaces with abduction of adjacent digits; treatment requires both volar and dorsal incisions. [Grabb Ch. 80]
+[j] Collar button abscess: occurs in the interdigital web space; use dorsal and volar incisions; avoid crossing the web to prevent contracture. [Janis Ch. 95]
+[a] Pus resides dorsal to and volar to the natatory fibers of the palmar fascia with a small connection between the two spaces passing through the natatory fibers. It is drained through proximal dorsal and volar incisions in the web space. [ASPS in-service rationale]
+===  e9cpZwylxU | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] For deep space infections, if operating room access is delayed, cautious {{c1::bedside decompression}} may temporize while awaiting formal washout.
+[g] Cautious bedside abscess decompression may temporize a deep space infection while awaiting formal OR washout. [Grabb Ch. 80]
+===  C+8lOvrLCM | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] When draining a deep space infection, avoid injuring the {{c1::motor branch of the median nerve}} to the thenar muscles.
+[j] Avoid the motor branch of the median nerve to the thenar muscles during deep space drainage.<br>Figure 95.2. Thenar deep space abscess (deep to volar fascia).<br><img src="Janis_ch95_fig95.2.png" style="width: 450px;"><br>[Janis Ch. 95]
+===  rbm8t2ea2I | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] Herpetic whitlow is an acute hand infection caused by {{c1::herpes simplex virus (HSV) 1 or 2}}.
+[m] Herpetic whitlow causative agent: herpes simplex 1 and 2. [Michigan Ch. 48]
+[g] Herpetic whitlow is acute hand infection from HSV-1 or HSV-2, most often involving the distal pulp. [Grabb Ch. 80]
+[j] Herpetic whitlow: HSV types 1 and 2; often misdiagnosed as acute bacterial paronychia. [Janis Ch. 95]
+===  bBM642O4XA | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Herpetic whitlow classically shows clustered {{c1::vesicles}} on an erythematous base ("dewdrops on a rose petal").
+[g] Characteristic eruption of vesicles on an erythematous base that merge to form bulla. [Grabb Ch. 80]
+[j] Clear vesicles form and may coalesce or become turbid ("dewdrops on a rose petal"). [Janis Ch. 95]
+===  gW7XAgMDwJ | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Herpetic whitlow is {{c1::not::is/is not}} incised unless bacterial superinfection is strongly suspected.
+[x] Incision risks viremia, dissemination, viral encephalitis, or death.
+[g] incision and drainage is discouraged in herpetic whitlow absent bacterial superinfection, as it may cause viremia and disseminated infection. [Grabb Ch. 80]
+[j] Do NOT incise herpetic whitlow; there is risk of viral encephalitis or death. [Janis Ch. 95]
+===  O/8RML7/E6 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] A whitlow can be differentiated from a felon by a prodromal phase of {{c1::24 to 72 hours}} of burning pain before skin changes, and a pulp that is less tense.
+[g] Herpetic whitlow: 2-20 day incubation, occasional flu-like prodrome. [Grabb Ch. 80]
+[j] Whitlows have a 24-72 hour prodrome of burning pain; the pulp is not as tense as a felon. [Janis Ch. 95]
+===  9/IJ23Zq3k | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] A {{c1::Tzanck}} smear from a whitlow lesion base shows multinucleated giant cells with eosinophilic inclusion bodies.
+[g] A Tzanck smear demonstrates multinucleated giant cells with eosinophilic inclusion bodies; PCR/viral culture can confirm. [Grabb Ch. 80]
+[j] Perform a Tzanck smear on fresh vesicles; viral cultures definitively establish the diagnosis. [Janis Ch. 95]
+===  52FbbcALJG | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Verruca vulgaris (common wart) is most frequently caused by {{c1::human papillomavirus (HPV)}}, a nonenveloped double-stranded DNA virus.
+[x] Common HPV types for verruca vulgaris: 1, 2, 4, 27, 57.
+[g] Verruca vulgaris is caused by HPV types 1, 2, 4, 27, 57 — nonenveloped, double-stranded DNA viruses. [Grabb Ch. 80]
+===  TVSylzPkZG | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] The two treatments with the strongest evidence for verruca vulgaris are topical {{c1::salicylic acid}} and {{c2::cryotherapy}}.
+[g] Topical salicylic acid and cryotherapy with liquid nitrogen have the strongest supporting evidence for warts; most regress spontaneously. [Grabb Ch. 80]
+===  4aFvaEtaW1 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] The most common human poxvirus infection is {{c1::molluscum contagiosum}}, presenting as dome-shaped, waxy, umbilicated papules.
+[x] self-limited: 6 to 12 months in immunocompetent hosts
+[g] Molluscum contagiosum is the most common human poxvirus infection; self-limited, resolving in 6-12 months in immunocompetent adults. [Grabb Ch. 80]
+===  5p7cuELBS1 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] {{c1::Orf}} is a sheep and goat poxvirus of butchers, farmers, and veterinarians, and {{c2::milker nodule}} is the cow analogue.
+[x] self-limited, heals with a scar in 6 to 8 weeks
+[g] Orf is a viral disease of sheep and goats; milker nodule is a similar poxvirus from infected cows. [Grabb Ch. 80]
+===  Ag5bajGQkT | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Septic arthritis represents about {{c1::12-13%}} of surgical hand infections.
+[g] Septic arthritis represents 11.8% to 13.3% of surgical hand infections. [Grabb Ch. 80]
+===  NNkbvgdrt+ | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Septic arthritis of the MCP joint classically follows a clenched-fist injury known as a {{c1::fight bite}}.
+[g] Septic arthritis results from direct inoculation, e.g., a clenched-fist "fight bite" to the MCP joint. [Grabb Ch. 80]
+===  G8T1K9xJx9 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Septic arthritis of the distal interphalangeal joint may occur secondary to a ruptured {{c1::digital mucous cyst}}.
+[g] Septic arthritis of the DIP joint may occur secondary to a ruptured digital mucous cyst. [Grabb Ch. 80]
+===  HfJeDrc2V6 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] In a septic joint, the digit is held in the position of {{c1::maximum volume}} because of intra-articular fluid influx.
+[g] Because of fluid influx, the joint posture is held in the position of maximum volume. [Grabb Ch. 80]
+[j] Hallmark examination finding: painful and limited range of motion in the affected joint. [Janis Ch. 95]
+===  tvRgvLWQj4 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Among patients presenting with an acutely inflamed wrist, only about {{c1::5%}} have septic arthritis of the radiocarpal joint.
+[g] Only 5% of patients with an acutely inflamed wrist have septic arthritis of the radiocarpal joint. [Grabb Ch. 80]
+===  DD1l7I67Pv | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Septic wrist arthritis has a {{c1::higher}} incidence of diabetes mellitus (54% vs 8%) than noninfectious inflammatory arthritis.
+[x] lower rates of chronic renal failure, gout, hyperuricemia
+[g] Septic arthritis of the wrist: diabetes 54% vs 8%; lower chronic renal failure, gout, and hyperuricemia than inflammatory arthritis. [Grabb Ch. 80]
+===  LiYk90HarK | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Septic arthritis odds rise with fever, positive blood culture, {{c1::smoking}}, and symptoms severe enough for empiric antibiotics.
+[g] Odds of septic arthritis increase with fever, positive blood culture, smoking, and empiric antibiotics before aspiration. [Grabb Ch. 80]
+===  z9E7bnn1uF | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] On wrist radiograph, {{c1::chondrocalcinosis}} correlates strongly with a nonseptic cause of arthritis.
+[g] Chondrocalcinosis on wrist radiograph is highly correlated with a nonseptic cause for arthritis. [Grabb Ch. 80]
+===  02JmWXOoPg | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] A synovial WBC count cutoff of {{c1::87,750}} cells/uL has a sensitivity of 73% and specificity of 86% for septic arthritis.
+[g] Synovial WBC cutoff of 87,750 cells/uL: sensitivity 73%, specificity 86%. [Grabb Ch. 80]
+===  KCXe1dR/11 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] As a single blood test for septic arthritis, serum {{c1::procalcitonin}} (cutoff 0.4 ng/mL) outperforms CRP or WBC count.
+[g] Procalcitonin cutoff 0.4 ng/mL: sensitivity 85.2%, specificity 87.3%; performs better than CRP or WBC as a single test. [Grabb Ch. 80]
+===  SXOmFLYPGx | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] For wrist arthrocentesis, insert an 18-gauge needle about 1 cm distal to {{c1::Lister tubercle}}, angled 10 degrees proximally to follow the radius volar tilt.
+[g] Insert an 18-gauge needle ~1 cm distal to Lister tubercle, advancing 10 degrees proximally to follow the volar tilt of the radius. [Grabb Ch. 80]
+===  /PqFo2tIxE | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] A treatment delay greater than {{c1::3 days}} in septic arthritis correlates with increasing joint stiffness.
+[g] A delay in treatment greater than 3 days is correlated with increasing stiffness. [Grabb Ch. 80]
+===  d1P8YG+4pX | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] In fight-bite septic arthritis, an important pathogen requiring specific coverage is {{c1::Eikenella corrodens}}.
+[x] Amoxicillin-clavulanate is often chosen as a single agent covering oral and skin flora.
+[g] Eikenella corrodens, enterococci, coryneforms, and coliforms are important pathogens; amoxicillin-clavulanate is often used. [Grabb Ch. 80]
+[j] Human bite organisms include Streptococcus viridans, S. aureus, Bacteroides, and Eikenella corrodens. [Janis Ch. 95]
+===  dNkytdQSpv | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] Human fight bites occur most commonly over the {{c1::ring and small finger}} metacarpal heads.
+[m] Fight bite: all wounds over the metacarpal head must initially be treated as though the joint has been violated. [Michigan Ch. 48]
+[j] Fight bites are most common over the ring and small-finger metacarpal head. [Janis Ch. 95]
+===  98eVUehOGU | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] All human bite wounds over the metacarpal head must be treated as though the {{c1::joint has been violated}}.
+[m] All wounds over the metacarpal head must initially be treated as though the joint has been violated. [Michigan Ch. 48]
+[j] Maintain a high index of suspicion; examine with fingers fully flexed to reproduce the impact orientation. [Janis Ch. 95]
+===  PxZtcZXUNP | tags: !!PSU::Landmark.Studies::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] {{c1::75%}} of clenched-fist injuries involve tendon, capsule, or bone (Patzakis), so they are explored surgically.
+[j] Patzakis et al: 75% of clenched-fist injuries had deep-tissue injury; 22% had cartilage/bone involvement. [Janis Ch. 95]
+[a] Landmark: Patzakis MJ, Wilkins J, Bassett RL. Surgical findings in clenched-fist injuries. Clin Orthop Relat Res. 1987;(220):237-240. (PMID 3594996)
+===  goJUMTiC+u | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] Antibiotic coverage for a human bite must include {{c1::Eikenella corrodens}}; first-line is amoxicillin-clavulanate (or ampicillin-sulbactam).
+[m] Human bites must cover gram-negative Eikenella corrodens: ampicillin/sulbactam, amoxicillin/clavulanate, or clindamycin plus fluoroquinolone. [Michigan Ch. 48]
+[j] Human bites: cover Eikenella corrodens; IV Unasyn or, if PCN-allergic, clindamycin plus a fluoroquinolone. [Janis Ch. 95]
+===  NgxL0/aILD | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] Both dog and cat bites require antibiotic coverage for {{c1::Pasteurella multocida}}.
+[m] Animal bite organisms: Staphylococcus, Streptococcus, oral anaerobes, and Pasteurella multocida (especially cats). [Michigan Ch. 48]
+[j] Both dog and cat bites require coverage for Pasteurella multocida, plus Staphylococcus, Streptococcus, and anaerobes. [Janis Ch. 95]
+[a] Pasteurella multocida is a small, gram-negative coccobacillus that is frequently associated with infections caused by dog and/or cat bites. [ASPS in-service rationale]
+===  wo0SqCqKxq | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] {{c1::Cat}} bites are more likely to cause deep puncture wounds and abscesses because of their long, thin teeth.
+[x] Cat bites represent about 76% of infected bites; dog bites are the most common overall.
+[m] Cat bites often become infected (~50%); P. multocida is present in two-thirds of domestic cats. [Michigan Ch. 48]
+[j] Cat bites are more likely to cause abscesses because their long thin teeth cause deep puncture wounds; dog bites cause more soft-tissue trauma. [Janis Ch. 95]
+===  Wq1ukeXtdl | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Cat-scratch fever is caused by {{c1::Bartonella henselae}} and presents with a wound pustule and painful proximal lymphadenopathy.
+[j] Cat bites may cause cat-scratch fever (Bartonella henselae): a small pustule with painful proximal lymphadenopathy; self-limiting. [Janis Ch. 95]
+===  7QIdR2rVLn | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Necrotizing fasciitis {{c1::type I}} is polymicrobial, whereas {{c2::type II}} is monomicrobial, typically group A streptococcus.
+[g] Type I necrotizing infections are polymicrobial; type II are monomicrobial, typically beta-hemolytic (group A) streptococcus. [Grabb Ch. 80]
+[j] Type I is polymicrobial mixed aerobes/anaerobes (immunocompromised); type II is typically S. aureus and S. pyogenes on extremities. [Janis Ch. 95]
+===  480BNWiTbQ | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] In necrotizing fasciitis, pain is characteristically {{c1::out of proportion}} to the examination.
+[g] Pain out of proportion to examination is characteristic; skin necrosis, crepitus, and systemic toxicity are less common in typical cellulitis. [Grabb Ch. 80]
+===  89jiwVF0wo | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The characteristic surgical findings of necrotizing fasciitis are soft-tissue planes that separate with finger passage and {{c1::"dishwater"}} drainage.
+[g] Soft-tissue planes separate readily with a finger, and drainage has a characteristic "dishwater fluid" appearance. [Grabb Ch. 80]
+[j] Suspect necrotizing fasciitis with "dishwater" drainage and rapidly progressing cellulitis; thick purulence is rarely encountered. [Janis Ch. 95]
+===  HJ6Kr6vz+B | tags: !!PSU::Board.Recall::Hand !!PSU::Landmark.Studies::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] The {{c1::LRINEC}} score uses CRP, WBC, hemoglobin, sodium, creatinine, and glucose to distinguish necrotizing fasciitis from other soft-tissue infections.
+[x] LRINEC: Laboratory Risk Indicator for Necrotizing Fasciitis.
+[g] LRINEC (Laboratory Risk Indicator for Necrotizing Fasciitis) score is the most widely used lab adjunct. [Grabb Ch. 80]
+[a] Landmark: Wong CH, Khin LW, et al. The LRINEC score. Crit Care Med. 2004;32(7):1535-1541. <a href="https://doi.org/10.1097/01.ccm.0000129486.35458.7d">doi</a> (PMID 15241098)
+===  dLsEzjdaGD | tags: !!PSU::Board.Recall::Hand !!PSU::Landmark.Studies::Hand !!PSU::Needs.Review::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] On the LRINEC score, a composite of {{c1::>=8}} indicates a high likelihood of necrotizing infection warranting emergent debridement.
+[x] Score 6-7 = intermediate; <=5 = low likelihood. Original Wong cutoff was >=6 (PPV 92%, NPV 96%).<br>[VERIFY: the Grabb Table 80.2 OCR was corrupted for several point thresholds; the embedded table uses the standard published Wong 2004 LRINEC values. Confirm exact cutoffs against a clean source before high-stakes use.]
+[g] LRINEC >=8: high likelihood; 6-7: intermediate; <=5: low likelihood of necrotizing infection. [Grabb Ch. 80]
+[a] Landmark table: <b>Table 80.2. LRINEC score (Wong 2004).</b><br><table border="1" cellpadding="3" style="border-collapse:collapse;"><tr><th>Criterion</th><th>Value</th><th>Points</th></tr><tr><td>C-reactive protein</td><td>&ge;150 mg/L</td><td>4</td></tr><tr><td>WBC (per mm3)</td><td>15-25</td><td>1</td></tr><tr><td></td><td>&gt;25</td><td>2</td></tr><tr><td>Hemoglobin</td><td>11-13.5 g/dL</td><td>1</td></tr><tr><td></td><td>&lt;11 g/dL</td><td>2</td></tr><tr><td>Sodium</td><td>&lt;135 mEq/L</td><td>2</td></tr><tr><td>Creatinine</td><td>&gt;1.6 mg/dL</td><td>2</td></tr><tr><td>Glucose</td><td>&gt;180 mg/dL</td><td>1</td></tr></table><br><a href="https://doi.org/10.1097/01.ccm.0000129486.35458.7d">Wong CH, et al. Crit Care Med. 2004;32(7):1535-1541</a> (PMID 15241098)
+===  /mtkOA5lCI | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Regardless of the LRINEC score, any patient with strongly suspected necrotizing infection should receive {{c1::emergent operative debridement}}.
+[g] Any strongly suspected necrotizing infection warrants emergent operative intervention regardless of LRINEC score. [Grabb Ch. 80]
+===  YC5yW63Pld | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] For necrotizing infection, the LRINEC score is more useful for {{c1::ruling out}} than for confirming disease (specificity 72-93% > sensitivity 36-77%).
+[g] LRINEC sensitivity 36-77%, specificity 72-93% for extremity necrotizing infection; more useful to rule out than to confirm. [Grabb Ch. 80]
+===  lJnOnSb/Yy | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Empiric necrotizing-infection therapy: an MRSA agent (vancomycin), a gram-negative agent (piperacillin-tazobactam), and an {{c1::anti-anaerobe}} (clindamycin).
+[g] Broad empiric therapy: vancomycin (MRSA), piperacillin-tazobactam (gram-negative), and clindamycin (anaerobes). [Grabb Ch. 80]
+[j] High-dose broad-spectrum IV: vancomycin and Zosyn; may add penicillin-G or clindamycin for synergistic effect. [Janis Ch. 95]
+===  k0jjEBLjST | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Clindamycin is added in necrotizing soft-tissue infection partly to suppress {{c1::toxin (exotoxin)}} production.
+[x] Clindamycin inhibits bacterial protein/toxin synthesis (the "Eagle effect").
+[j] Clindamycin may be added for synergistic effect in necrotizing fasciitis. [Janis Ch. 95]
+===  VVccsw/PwJ | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Gas gangrene is most commonly caused by {{c1::Clostridium perfringens}}.
+[j] Gas gangrene: >60 Clostridium types, but C. perfringens is the most common cause; mortality rate ~25%. [Janis Ch. 95]
+===  54EZv95kR7 | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] In clostridial gas gangrene, the {{c1::alpha toxin}} (a lecithinase) causes myonecrosis, hemolysis, and myocardial depression.
+[j] Clostridial alpha toxin causes myonecrosis, hemolysis, and myocardial depression by inhibiting the calcium pump. [Janis Ch. 95]
+===  UmYgh3eL7O | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Hyperbaric oxygen may be considered as an adjunct in necrotizing infection, particularly for {{c1::clostridial}} infections.
+[j] Consider hyperbaric oxygen treatment, particularly for clostridial infections. [Janis Ch. 95]
+===  B6E2Plf5sx | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] Hand osteomyelitis usually develops as local extension of an adjacent {{c1::felon, septic arthritis, or flexor tenosynovitis}}, or after an open fracture.
+[m] Osteomyelitis mechanism: direct trauma or contiguous spread after trauma; Staph. aureus and Streptococcus are most common. [Michigan Ch. 48]
+[j] Osteomyelitis usually develops as local extension of an adjacent felon, septic arthritis, flexor tenosynovitis, or open fracture. [Janis Ch. 95]
+===  ngDdKfME8Q | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] The gold standard for diagnosing hand osteomyelitis is {{c1::bone biopsy}}, which also guides antibiotic therapy.
+[m] Diagnosis of osteomyelitis is made with bone biopsy (gold standard); ESR and CRP are often normal and X-ray findings arise late. [Michigan Ch. 48]
+[j] Antibiotic choice should be based on bone biopsy culture; nonviable bone must be curetted to bleeding, viable bone. [Janis Ch. 95]
+===  6j3eGrow0b | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The {{c1::Cierny-Mader}} classification of osteomyelitis combines an anatomic type (I-IV) with a physiologic host class (A, B, C).
+[x] A host = normal; B host = local/systemic compromise; C host = treatment more risky than the disease.
+[j] Cierny et al developed a 12-type osteomyelitis classification: anatomic type I-IV crossed with physiologic host class A/B/C. [Janis Ch. 95]
+===  Ioxyy/sHCr | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] In Cierny-Mader, a {{c1::B}} host has local or systemic compromise and a {{c1::C}} host is one for whom treatment is worse than the disease.
+[j] Cierny-Mader physiologic classes: A = normal host; B = local/systemic compromise; C = markedly compromised host. [Janis Ch. 95]
+===  xFFJAIM6BQ | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] Antibiotic therapy for hand osteomyelitis is typically continued for a minimum of {{c1::4 to 6 weeks}}.
+[m] Septic arthritis/osteomyelitis: IV antibiotics usually for a 4- to 6-week course. [Michigan Ch. 48]
+[j] Osteomyelitis: antibiotics usually for a minimum of 4-6 weeks; amputation rates as high as 39% reported. [Janis Ch. 95]
+===  V/ts+sJdCc | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] The freshwater gram-negative rod seen in alligator/crocodile bites and leech therapy is {{c1::Aeromonas hydrophila}}.
+[x] Aeromonas has a symbiotic relationship with the medicinal leech (used for congested flaps).
+[g] Aeromonas hydrophila is a freshwater gram-negative rod seen in alligator/crocodile bites and symbiotic with the medicinal leech. [Grabb Ch. 80]
+===  wIxv/sdI2U | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Aeromonas hydrophila hand infection is treated with surgery plus {{c1::ciprofloxacin, levofloxacin, or a third-generation (or later) cephalosporin}}.
+[g] Ciprofloxacin, levofloxacin, or third-generation or later cephalosporin serve as adjuncts to surgical treatment of Aeromonas. [Grabb Ch. 80]
+===  XWV7c0ZzRY | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] The saltwater/freshwater curved gram-negative organism causing severe necrotizing infection in liver disease is {{c1::Vibrio vulnificus}}.
+[x] Risk with shark/crab bites, stingray injury, or scaling-knife cuts; worse in summer warm water. Immunosuppression and liver disease increase severity.
+[g] Vibrio vulnificus is a gram-negative curved organism that may cause necrotizing fasciitis, osteomyelitis, and septicemia. [Grabb Ch. 80]
+[a] Vibrio vulnificus is a gram-negative bacillus, a cause of necrotizing fasciitis, and is commonly associated with warm saltwater environments (Florida). It also tends to present with hemorrhagic bullae. [ASPS in-service rationale]
+===  qGLzIB7B1T | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] The first-line antibiotic adjunct for Vibrio vulnificus hand infection is {{c1::levofloxacin}} (alternatively doxycycline plus ceftazidime).
+[g] Levofloxacin is a typical first-line adjunct for Vibrio; alternatives include doxycycline with ceftazidime. [Grabb Ch. 80]
+===  sycROs+eOE | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] The gram-positive seawater rod affecting fish handlers, causing cutaneous erysipeloid, is {{c1::Erysipelothrix rhusiopathiae}}.
+[g] Erysipelothrix rhusiopathiae is a gram-positive rod in seawater affecting fish handlers; usually self-limited erysipeloid. [Grabb Ch. 80]
+===  5rAR6nW1xK | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The most common atypical mycobacterial infection of the hand is {{c1::Mycobacterium marinum}}, found in fresh and marine water.
+[x] Can masquerade as carpal tunnel syndrome; often misdiagnosed as trigger digit and worsened by steroid injection.
+[g] Mycobacterium marinum is the most common atypical mycobacterial hand infection, from fresh and marine water. [Grabb Ch. 80]
+[j] M. marinum is indigenous to fresh and salt water; often misdiagnosed as trigger digit and worsened by corticosteroid injection. [Janis Ch. 95]
+===  Dc8fyXNc75 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Mycobacterium marinum is cultured on {{c1::Lowenstein-Jensen}} medium for up to 8 weeks.
+[g] PCR or culture on Loewenstein-Jensen medium for up to 8 weeks confirms M. marinum. [Grabb Ch. 80]
+[j] Culture mycobacteria on Lowenstein-Jensen medium at 31 degrees C for up to 8 weeks. [Janis Ch. 95]
+===  tLB6bs0Hkk | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The classic fungus causing lymphocutaneous disease after a rose-thorn puncture in gardeners is {{c1::Sporothrix schenckii}}.
+[g] Sporothrix schenckii most frequently affects gardeners, farmers, and florists; nodules progress linearly along lymphatics. [Grabb Ch. 80]
+[j] Sporotrichosis: Sporothrix schenckii on rose thorns/plants; nodule at a puncture site that ulcerates, then nodules along lymphatics. [Janis Ch. 95]
+===  s8LrBtiy3s | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The treatment of choice for sporotrichosis is {{c1::itraconazole}} (classically potassium iodide) for 3 to 6 months.
+[g] The treatment of choice for Sporothrix is itraconazole for 3-6 months. [Grabb Ch. 80]
+[j] Classic sporotrichosis treatment was saturated potassium iodide, now supplanted by itraconazole or fluconazole; treat 3-6 months. [Janis Ch. 95]
+===  vDDN8hIc7C | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] On staining, {{c1::Blastomyces dermatitidis}} shows broad-based budding yeast approximately the size of erythrocytes.
+[g] Blastomyces dermatitidis shows broad-based budding yeast about the size of erythrocytes. [Grabb Ch. 80]
+===  cdjvTnlFNE | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] {{c1::Histoplasma capsulatum}}, endemic to the Mississippi and Ohio River valleys, appears on biopsy as macrophages filled with yeast smaller than erythrocytes.
+[x] Classic exposures: bat guano (spelunkers), bird cages (ornithophiles).
+[g] Histoplasma capsulatum is endemic to the Mississippi and Ohio River valleys; biopsy shows macrophages with yeast smaller than erythrocytes. [Grabb Ch. 80]
+===  Jy7Znqmju5 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] {{c1::Coccidioides immitis}}, endemic to the southwestern US and northern Mexico, may cause primary cutaneous disease by direct inoculation.
+[g] Coccidioides immitis and C. posadasii are endemic to the southwestern US and northern Mexico; treat with fluconazole or itraconazole. [Grabb Ch. 80]
+===  i4s5RN0XMA | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Al-Qattan and Helmi subdivided typical mycobacterial hand infections into {{c1::six}} types, the most common being {{c2::tenosynovial}}.
+[j] Al-Qattan and Helmi classify typical mycobacterial infections into six types; tenosynovial is the most common. [Janis Ch. 95]
+===  7bz38xJF2m | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The pathognomonic finding of mycobacterial tenosynovitis at exploration is {{c1::rice bodies}}.
+[j] Rice bodies found at exploration are highly suspicious for mycobacterial infection; ESR is always elevated. [Janis Ch. 95]
+===  l3M6bVf3e1 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] A dumbbell-shaped mycobacterial tenosynovial mass proximal and distal to the carpal tunnel is called a {{c1::compound palmar ganglion}}.
+[j] Tenosynovial mycobacterial disease: compound palmar ganglion (dumbbell-shaped nodule proximal and distal to the carpal tunnel), sausage digit, or carpal tunnel syndrome. [Janis Ch. 95]
+===  +zVEElgVq0 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Hansen disease (leprosy) is caused by {{c1::Mycobacterium leprae}}; the tuberculoid form shows a single anesthetic macule with a positive lepromin test.
+[j] Leprosy (Hansen disease) is due to M. leprae; tuberculoid = single anesthetic macule, positive lepromin; lepromatous = multiple lesions, negative lepromin. [Janis Ch. 95]
+===  Hx0OnIsRt1 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Primary syphilis of the hand, caused by {{c1::Treponema pallidum}}, may present as chancres resembling ulcerative paronychia.
+[j] Syphilis (Treponema pallidum): primary = chancres (may mimic ulcerative paronychia); secondary = dactylitis; tertiary = gumma; treat with penicillin. [Janis Ch. 95]
+===  elTXNr1uPi | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Bacterial biofilms secrete an {{c1::exopolysaccharide (extracellular polymeric) matrix}} that shields colonies from host defenses and antibiotics.
+[j] Biofilm bacteria secrete an exopolysaccharide matrix isolating them from tissues and host defenses; may release bacteria into a "planktonic state". [Janis Ch. 95]
+===  WMUlZssEac | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Penetrating a bacterial biofilm may require antibiotic concentrations up to {{c1::1,000 times}} higher than normal.
+[x] Antibiotic cement beads deliver ~1,000x higher local concentrations than systemic antibiotics.
+[j] Antibiotic concentrations 1,000 times higher than normal may be required to penetrate biofilms. [Janis Ch. 95]
+===  S01ACKcRhz | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Infection rates after prosthetic/implant surgery in the hand range from {{c1::0.5-3%}}.
+[j] Infections after prosthetic implants in the hand range from 0.5% to 3%; treatment includes implant removal and debridement. [Janis Ch. 95]
+===  6rOQBuda4j | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] An IV-drug-use abscess of the hand or forearm is called a {{c1::shooter's abscess}} and is usually from "skin popping" rather than IV injection.
+[j] Shooter's abscess: IV drug abuse abscess, more associated with subcutaneous "skin popping" than IV injection; high association with compartment syndrome. [Janis Ch. 95]
+===  06X7W46NSg | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] IV drug users are about {{c1::16 times}} more likely to develop an MRSA infection than non-users.
+[j] Patients who engage in IVDA are 16.3 times more likely to develop an MRSA infection than non-users. [Janis Ch. 95]
+===  RZwyMza8UK | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] High-pressure injection injuries deposit material through the skin at pressures up to {{c1::7,000 psi}}, with an innocuous-appearing entry wound.
+[m] High-pressure injection tools (paint guns, power washers, hydraulic hoses, grease guns) inject large volumes under high pressure. [Michigan Ch. 48]
+[j] High-pressure injection: material injected at pressures up to 7,000 psi; soft-tissue damage is extensive despite a benign-appearing entry wound. [Janis Ch. 95]
+===  vej1QsQqII | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] In high-pressure injection injuries, {{c1::oil-based}} solvents cause more damage than water-based, with amputation rates up to 50% for oil-based paints.
+[m] Water or air injections: observation. Other agents require decompression and debridement. [Michigan Ch. 48]
+[j] Oil-based solvents cause more damage than water-based; amputation rates up to 50% are reported with oil-based paints. [Janis Ch. 95]
+===  D883N7jLa2 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] The overall amputation rate after high-pressure injection injury is about {{c1::30%}}, highest for {{c2::finger}} injection (47%).
+[m] High-pressure injection overall amputation rate 30%; by site: finger 47%, palm 25%, thumb 15%. [Michigan Ch. 48]
+===  Ne1/gG6WjH | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Michigan.Manuel::(048)_Hand_Infections_Compartment_Syndrome
+[t] For organic-solvent high-pressure injection, debridement within {{c1::6 hours}} lowers the amputation rate (38%) versus delayed debridement (58%).
+[m] Organic solvent injections: <6 hour debridement = 38% amputation; >6 hours = 58% amputation. [Michigan Ch. 48]
+===  5dCJy7xZk2 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] The most common site of high-pressure injection injury is the {{c1::nondominant index finger}}.
+[j] The nondominant index finger is the most common site of high-pressure injection injury. [Janis Ch. 95]
+===  PBaXUxZBoS | tags: !!PSU::Board.Recall::Hand !!PSU::Board.Recall::Lower.Extremity !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] {{c1::Pyoderma gangrenosum}} gives painful ulcers, associates with inflammatory bowel disease, and worsens with surgery ({{c2::pathergy}}).
+[x] Diagnosis of exclusion; treated with immunosuppression, not debridement.
+[g] Pyoderma gangrenosum: painful ulcers with IBD/autoimmune association; pathergy means surgical manipulation worsens it. A diagnosis of exclusion treated with immunosuppression. [Grabb Ch. 80]<br>Pyoderma gangrenosum is a common masquerading condition that involves pathergy, a phenomenon in which more ulceration can occur at the site of the wound with surgical intervention or at distant sites of skin graft harvest. Treatment with immunosuppressives and medical management instead of surgical intervention is the mainstay. [Grabb Ch. 110]
+[a] The most appropriate next therapy option for this patient is systemic corticosteroids. These ulcerative lesions are most likely pyoderma gangrenosum (PG), an ulcerative cutaneous condition of unknown etiology. [ASPS in-service rationale]
+===  iVIcHN87Z3 | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] {{c1::Sweet syndrome}} (acute febrile neutrophilic dermatosis) presents with fever, leukocytosis, and neutrophil-infiltrated erythematous plaques.
+[x] treatment: systemic steroids or potassium iodide<br>may follow infection or vaccine, or signal malignancy
+[g] Sweet syndrome (acute febrile neutrophilic dermatosis): fever, leukocytosis, and neutrophil-infiltrated plaques; treated with systemic steroids or potassium iodide. [Grabb Ch. 80]
+===  TWy0upqxUt | tags: !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Focal {{c1::eosinophilic myositis}} can mimic a pyogenic hand infection; biopsy shows eosinophils infiltrating muscle and blood eosinophilia.
+[g] Eosinophilic myositis: focal form may mimic pyogenic infection; biopsy shows eosinophils in muscle, with peripheral eosinophilia; treat with high-dose steroids. [Grabb Ch. 80]
+===  nugTkPtxsP | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections !!PSU::Resources::Janis::Part.VI::(095)_Hand_Infections
+[t] Crystalline arthropathies ({{c1::gout and pseudogout}}) can mimic septic arthritis, so joint aspirate should always be sent for crystal analysis.
+[j] Crystalline arthropathies can mimic or coexist with septic arthritis; always send aspirate for crystal analysis. [Janis Ch. 95]
+===  ObQzLf/sUh | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] For an animal bite in a penicillin-allergic patient, coverage is {{c1::trimethoprim-sulfamethoxazole}} plus clindamycin or metronidazole.
+[x] alternative: a fluoroquinolone plus clindamycin or metronidazole
+[a] For the patient described with a penicillin or cephalosporin allergy, trimethoprim-sulfamethoxazole (TMP/SMX) and clindamycin or metronidazole, or a fluoroquinolone and clindamycin or metronidazole, are good antibiotic therapy combinations. [ASPS in-service rationale]<br>Animal bite w/ PCN allergy -&gt; Bactrim and clinda/flagyl OR fluoroquinolone and clinda/flagyl [Hoppe in-service review]
+===  3Vn7wYUGg5 | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Eikenella species are resistant to {{c1::clindamycin}}.
+[x] doxycycline and trimethoprim-sulfamethoxazole miss the anaerobes of a human bite
+[a] The most common pathogens in human bite wounds are S aureus, E corrodens, H influenzae, and beta lactamase-producing anaerobic bacteria. Eikenella species are resistant to clindamycin. Meanwhile, doxycycline and trimethoprim-sulfamethoxazole are not effective against anaerobes. Of the options mentioned, only amoxicillin-clavulanate has good activity. [ASPS in-service rationale]
+===  Nzr5SyM3i8 | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Herpetic whitlow that lasts longer than {{c1::3 weeks}} suggests immunosuppression.
+[a] Herpes simplex virus (HSV) infection of the hand is clinically diagnosed when characteristic multiple vesicular lesions on an erythematous base are present. The infection generally resolves within 3 weeks. If symptoms last longer than 3 weeks, suggestion of immunosuppression or AIDS should be raised. [ASPS in-service rationale]
+===  zi+EWLTrEJ | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Infections of the long, ring, and small fingers drain to the {{c1::midpalmar}} space, and those of the index finger to the thenar space.
+[a] Thenar space - drains infections from index finger<br>Midpalmar space - flexor tendons, metacarpals, septum from 3rd metacarpal to FDP fascia, hypothenar eminence - drains infections from long/ring/small fingers [Hoppe in-service review]
+===  JOvPfzkw7T | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] A web space abscess is never incised through the {{c1::apex of the web}}, because this risks a web space contracture.
+[x] drained through proximal dorsal and volar incisions
+[a] The patient described has a web space (collar-button) abscess. Pus resides dorsal to and volar to the natatory fibers of the palmar fascia with a small connection between the two spaces passing through the natatory fibers. It is drained through proximal dorsal and volar incisions in the web space. One should not incise through the apex of the web space, as this may lead to a web space contracture. [ASPS in-service rationale]
+===  TcKhPrNImA | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Gonococcal joint infection is treated with a {{c1::third-generation cephalosporin}}.
+[a] Gonoccal infx -> 3rd gen cephalosporin [Hoppe in-service review]
+===  //9avvblbg | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Mucormycosis shows {{c1::right-angle, nonseptate}} branching hyphae on microscopy.
+[x] class Zygomycetes<br>Candida: septate, nonbranching
+[a] Given the patient's history of diabetes and necrotizing non-purulent infection after minimal trauma, he is likely to have mucormycosis, a life-threatening fungal infection caused by organisms from the class Zygomycetes. On microscopy, tissue samples from patients with mucormycosis demonstrate right-angle nonseptate branching hyphae. [ASPS in-service rationale]<br>Mucormycosis - zygomycetes; right angle, non-septate branching hyphae, requires amphotericin and surgical debridement (candida - septate, nonbranching) [Hoppe in-service review]
+===  ezdu45GaZF | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Rhinocerebral mucormycosis affects diabetic and immunocompromised patients and is treated with {{c1::amphotericin}} and surgical debridement.
+[x] spreads to the orbit and brain by bone erosion and vascular invasion
+[a] Rhinocerebral mucormycosis is a rare opportunistic infection of the nasal cavity and sinuses that can rapidly spread to the orbits and brain by erosion of bone and invasion of blood vessels. Mucormycosis is caused by saprophytic fungi, and usually affects individuals with diabetes mellitus and those who are immunocompromised. [ASPS in-service rationale]<br>Mucormycosis - zygomycetes; right angle, non-septate branching hyphae, requires amphotericin and surgical debridement [Hoppe in-service review]
+===  qEshfeRoso | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] A surgical site infection is one arising within {{c1::30 days}} of surgery, or within {{c2::1 year}} if a prosthetic implant was placed.
+[a] The CDC defines a surgical site infection as an infection that occurs at the incision site or within the organ or space operated on within 30 days after surgery or within 1 year if a prosthetic implant is placed. [ASPS in-service rationale]
+===  0lvAy4JHVA | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Decolonization of methicillin-resistant Staphylococcus aureus uses nasal {{c1::mupirocin}} and a chlorhexidine body wash for 5 days.
+[a] The currently accepted decolonization protocol from the Infectious Diseases Society of America is a combination of topical nasal mupirocin ointment and a chlorhexidine body wash for 5 days. [ASPS in-service rationale]
+===  sPAC0pJ9OJ | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] The antidote for anthracycline extravasation is intravenous {{c1::dexrazoxane}}.
+[x] alternative: topical dimethyl sulfoxide<br>given in the opposite arm<br>cold compresses localize the drug, hot packs spread it
+[a] The most appropriate next step in management is to initiate intravenous dexrazoxane. Recent data support the use of this agent in extravasation of anthracyclines (e.g., doxorubicin) as an antidote.<br>Application of topical dimethyl sulfoxide has been advocated for the treatment of extravasation of anthracyclines and is supported by several studies. In the case of doxorubicin extravasation injury, cold compresses may exacerbate the complication by venous constriction, which localizes the drug, whereas hot packs may cause vasodilatation with further extravasation. [ASPS in-service rationale]<br>Doxorubicin extrav -> dexrazoxane in opposite arm as antidote OR DMSO topically [Hoppe in-service review]
+===  Lt1Im5FIQX | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] After a pit viper bite, antivenom is given only for signs of {{c1::progressive venom injury}}.
+[x] tetanus toxoid for all
+[a] Pit viper bite -> tetanus toxoid, only administer equine antivenom if signs of progressive venom injury [Hoppe in-service review]
+===  Zjz5DIe4q2 | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] A brown recluse spider bite is treated with debridement and {{c1::dapsone}}.
+[x] monitor for hemolysis
+[a] Brown recluse -> debridement and dapsone (monitor for hemolysis) [Hoppe in-service review]
+===  8wl5/aGmjO | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Black widow venom is a neurotoxin, and envenomation is treated with {{c1::calcium gluconate}}.
+[a] Black widow -> neurotoxin, administer CaGluconate [Hoppe in-service review]
+===  xYGm4hVqS8 | tags: !!PSU::Board.Recall::Hand !!PSU::Resources::Grabbs.Smith::Part.VIII::(080)_Hand_Infections
+[t] Rabies prophylaxis places rabies immunoglobulin into the {{c1::wound margin}} and the vaccine into the deltoid.
+[a] Rabies mgt -> rabiesIG into wound margin, vaccine into deltoid [Hoppe in-service review]

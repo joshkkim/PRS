@@ -1,0 +1,112 @@
+Radiotherapy
+543
+include pyrexia and chills, fatigue, diarrhoea, hypertension, 
+and vomiting.172
+Radiotherapy
+Nodal relapses post lymphadenectomy may be difﬁcult to 
+salvage and can cause signiﬁcant morbidity such as bleed-
+ing, pain, edema, or plexopathy. Theefore, patients at high 
+risk of recurrence, including those with multinodal disease 
+(any parotid disease, ≥2 nodes in the neck or axilla, or ≥3 
+nodes in the groin), extranodal spread, large involved node 
+(≥3 cm in the neck, ≥4 cm in the axilla or groin), positive 
+margin or recurrent disease after previous surgery, could 
+potentially beneﬁt from adjuvant radiotherapy. However, 
+although adjuvant radiotherapy improves the nodal basin 
+control in high-risk disease, it confers no OS beneﬁt.173 
+The lack of a survival beneﬁt should therefore be bal-
+anced against the morbidity of salvage lymphadenectomy, 
+especially in the era of more effective systemic therapy.174 
+Despite this limitation it may still have a role, especially 
+if ICI immunotherapy is unlikely to be tolerated or con-
+traindicated (e.g., autoimmune disease and solid organ 
+transplantation).
+Table 30.9 Key trials of adjuvant checkpoint blockade immunotherapy
+Study
+No. of 
+patients 
+enrolled
+Stage 
+(AJCC 7th 
+Edition)
+Treatment 
+arms
+Median 
+follow-up
+Primary 
+endpoint
+Summary of key ﬁndings
+EORTC
+18071
+(Eggermont
+et al., 2016168)
+945
+IIIA,
+IIIB,
+IIIC
+Ipilimumab
+Placebo
+2.74 years
+5.3 years
+RFS
+RFS
+OS
+Median RFS 26.1 months with 
+ipilimumab vs. 17.1 months with 
+placebo (HR 0.75; P = 0.0013)
+5-year RFS 40.8% with ipilimumab 
+vs. 30.3% with placebo (HR 0.76; 
+P <0.001) 5-year OS 65.4% with 
+ipilimumab vs. 54.4% with placebo
+(HR 0.72; P = 0.001)
+Checkmate 238 
+(Weber et al., 
+2017169)
+906
+IIIB,
+IIIC, IV
+Nivolumab
+Ipilimumab
+19.5 months
+RFS
+12-month RFS 70.5% with nivolumab 
+vs. 60.8% with ipilimumab (HR 0.65;
+P <0.001)
+24-month RFS 63% with nivolumab vs. 
+50% with ipilimumab (HR 0.66,
+P <0.0001)
+KEYNOTE-054 
+(Eggermont et al., 
+2018170)
+1,019
+IIIA,
+IIIB,
+IIIC
+Pembrolizumab
+Placebo
+15 months
+RFS
+12-month RFS 75.4% with 
+pembrolizumab vs. 61.0% with 
+placebo (HR 0.57; P <0.001)
+COMBI-AD (Long 
+et al., 2017171; 
+Hauschild et al., 
+2018163)
+870
+IIIA, IIIB, IIIC
+Dabrafenib/
+trametinib
+Placebo
+2.8 years
+RFS
+3-year RFS 58% with combination 
+therapy vs. 39% with placebo (HR 
+0.47;
+P <0.001)
+4-year RFS 54% with combination 
+therapy vs. 38% with placebo
+(HR 0.49; 95% CI, 0.40 to 0.59)
+HR, Hazard ratio; OS, overall survival; RFS, relapse-free survival.
+Access the reference list online at  Elsevier eBooks+
+ 

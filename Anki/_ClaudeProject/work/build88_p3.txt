@@ -1,0 +1,7 @@
+figures: {'scope': ['grabb 88', 'janis 75', 'michigan 39', 'netter 429', 'netter 430', 'netter 439', 'netter 441', 'netter 460', 'optech P6-23', 'greens 15', 'greens 21'], 'figures': 178, 'on_card': 160, 'omitted': 18, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 88', 'janis 75', 'michigan 39', 'optech P6-23', 'greens 15', 'greens 21'], 'tables': 8, 'on_card': 7, 'omitted': 1, 'open': 0}
+ch088: NEW 165 (stem median 105, max 155) | UPDATED 16 (text-changed 0) | FAILS 0 | WARN 0
+
+
+test import: {'new': 59, 'updated': 121, 'duplicate': 1, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 141828 KB
+exit 0

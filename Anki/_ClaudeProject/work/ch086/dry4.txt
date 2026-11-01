@@ -1,0 +1,5 @@
+figures: {'scope': ['grabb 86', 'janis 76', 'janis 77', 'neligan V6-5', 'neligan V6-7', 'greens 7', 'greens 8', 'review_prs 17', 'optech P6-05', 'optech P6-06', 'optech P6-07', 'optech P6-08', 'optech P6-09', 'optech P6-10', 'optech P6-11', 'optech P6-12', 'netter 446', 'netter 448', 'netter 454', 'netter 455'], 'figures': 243, 'on_card': 237, 'omitted': 6, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 86', 'janis 76', 'janis 77', 'neligan V6-5', 'neligan V6-7', 'greens 7', 'greens 8', 'review_prs 17'], 'tables': 9, 'on_card': 9, 'omitted': 0, 'open': 0}
+ch086: NEW 110 (stem median 108, max 158) | UPDATED 130 (text-changed 0) | FAILS 0 | WARN 0
+
+

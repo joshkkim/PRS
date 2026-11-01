@@ -1,0 +1,150 @@
+### Op Tech ch. P7-47: Fasciocutaneous Debulking of Extremity Lymphedema: The Charles Procedure (PDF pp.6096-6106, optech3)
+<<p.6096>>
+Fasciocutaneous Debulking
+47 of Extremity Lymphedema:
+CHAPTER
+The Charles Procedure
+Clifford C. Sheckter and Peter Johannet
+DEFINITION
+■ Lymphedema is the accumulation of interstitial fluid and fibroadiposity in subcutaneous tissues as a result of dysfunction in the lymphatic system.
+■ Compared with generalized edema, lymphedema by definition is caused by poor lymphatic outflow (compared to increased capillary leak).1
+■ The disease is generally described in terms of primary vs secondary (ie, acquired) causes.1
+■ Primary lymphedema: congenital (less than 2 years), praecox (first to third decade of life), and tarda (greater than fourth decade of life).
+■ Secondary lymphedema: malignancy, iatrogenic/surgery (most common in developed world), obesity, trauma, and infection/filariasis (most common worldwide).
+■ Although nonoperative treatment is the mainstay, each case should be evaluated individually. Surgical options including radical excision can offer significant improvement.
+ANATOMY
+■ Lymphedema can occur anywhere in the body where lymphatics are present; however, the disease tends to be most problematic within the extremities and genitals.
+■ In the extremities, the lymphatic system courses within the soft tissue between the dermis and muscle fascia, and thus, the disease is confined to this area.
+Anatomic knowledge of the subcutaneous tissues and its contents is crucial for surgical treatment given many nerves run within or adjacent to muscle fascia.
+<<p.6097>>
+■ Lower extremity considerations:
+• Common peroneal nerve at fibular head
+• Sural nerve at posterior calf
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ Generalized edema due to any underlying medical disorder (heart failure, renal failure, cirrhosis) or medication should be ruled out, given these causes are often reversible with proper medical management.
+■ Other limb-enlarging disorders should be considered including chronic venous insufficiency, deep venous thrombosis, congenital musculoskeletal limb discrepancy disorders, myxedema, and neoplasia.
+■ For lymphedema, determine primary vs secondary lymphedema based on the timing of onset, travel history (endemic filariasis), family history, and any personal history of injury, surgery, or radiation.
+■ Two-thirds of cases involve a single extremity; however, bilateral lymphedema is possible depending on the nature of injury (eg, pelvic lymph node dissection).2
+■ Examination of affected limb reveals supple tissue that often “pits” when gently pressed. Long-standing lymphedema causes skin changes including thickening of the dermis and thickening of the epidermis (hyperkeratosis).
+■ The classic Stemmer sign is considered positive when the examiner is unable to pinch the skin on the affected side at the dorsum of second toe or second finger. The unaffected side will easily tent when gently pinched.3
+■ Measuring the affected limb is important both in terms of comparison to the normal side (if present) and assessing for improvement with anticipated therapy.
+■ Volumetric measurements are the standard and can be achieved through either estimated circumference measurements or water displacement testing.
+• Circumference measurements, while easily accessible, can be plagued by poor interrater reliability.4
+• Water displacement testing, whereby the affected limb is submerged into large containers, is highly precise, albeit cumbersome. Volume in excess of
+200 cc (compared to normal side) is considered diagnostic.4
+IMAGING
+■ In general, imaging is not necessary for diagnosis with a convincing history
+<<p.6098>> and physical exam. If there is uncertainty in diagnosis, tailored imaging can assist in excluding/confirming lymphedema. For surgical planning, some surgeons advocate for ultrasound to ensure competency of the deep venous systems.
+■ Ultrasound can evaluate for deep venous thrombosis.
+■ Computed tomography can evaluate for masses, lipodystrophy, venous thrombosis, and lymphedema with high sensitivity.
+■ Lymphoscintigraphy can help confirm the diagnosis through demonstrating both quantitative and qualitative impairment in trace.
+■ Indocyanine green lymphangiography can assist in delineating drainage patterns and is more often employed in the preoperative planning of lymphovenous anastomosis or vascularized lymph node transfer.
+SURGICAL MANAGEMENT
+■ There are limited prospective studies comparing the different treatments of lymphedema, particularly surgical approaches. There is no defined period of waiting or algorithm for performing the different procedures.
+■ In general, nonoperative therapy is considered first line,1 largely consisting of concentric extremity compression wrapping with or without mechanical compression. Surgery is usually reserved for those patients with the following characteristics:
+■ Failed compression therapy
+■ Recurrent soft tissue infection and/or cellulitis
+■ Quality of life limitations such as pain, limited mobility, and psychosocial distress
+■ Operations are classified into two categories: physiologic and ablative.
+■ Physiologic procedures involve three techniques
+• Creating new lymphatic anastomoses (lympholymphatic bypass).
+• Diverting lymphatic drainage into the venous system (lymphovenous bypass).
+• Autotransplanting lymph nodes from another part of the body (vascularized lymph node transfer). These techniques have their own chapter for further discussion on technique.
+■ Ablative techniques involve directly removing tissue from the affected extremity and fall into two operations:
+• Liposuction
+<<p.6099>>
+• Direct excision
+■ Direct excision is further characterized based on reconstruction modality: skin graft vs flap.
+■ Originally described by Sir Richard Henry Havelock Charles in the early
+20th century from his proceedings in India, the surgery attributed to Charles involves radical debridement of all soft tissue superficial to skeletal muscle with placement of skin grafts from the excised tissue onto the limb muscle.5
+■ Staged excision: the lower extremity is excised in at least two operations staged 3 months apart. Thick tissue flaps are elevated 1 to 2 cm in thickness and then underlying soft tissue is excised down to muscle fascia. Flap skin edges are closed in a single dermal layer using permanent suture (eg, 3-0 nylon). This procedure shares eponyms including Homans, Sistrunk, and
+Thompson procedure.
+■ Though effective in terms of reducing limb volume, the Charles procedure unequivocally yields a poor cosmetic result, which some patients are willing to accept given the burden of lymphedema (FIG 1).
+■ Although the authors do not perform physiologic techniques for lymphedema, it is reasonable to attempt these procedures first, given the lower morbidity.
+■ More recent advances in lymphovenous anastomosis and vascularized lymph node transfer have shown some successes in reducing limb circumference, yet for patients with significant soft tissue redundancy, surgical excision still plays a significant role.
+■ Reports of combined lymph node transfer with a Charles procedure have been described.6,7
+<<p.6100>>
+FIG 1 • Preoperative photo of a lower extremity with severe lymphedema.
+Preoperative Planning
+■ Volumetric measurements should be obtained as mentioned above. This allows for postoperative comparisons to demonstrate effectiveness.
+■ Ultrasound can be useful in assessing the deep venous system to ensure competency.
+Positioning
+■ Majority of cases will only involve a single lower limb; however, even if multiple extremities are involved, only one extremity should be excised at any given time the significant morbidity of the procedure.
+■ The patient is positioned in supine with the leg prepped circumferentially and free. A sterile tourniquet will assist in accessing more proximal upper leg in the event this tissue is involved.
+Approach
+■ This is an elective procedure and should only occur when the patient is free of infection (ie, cellulitis) and healthy. If soft tissue infection exists, there is higher likelihood of graft failure.
+■ General anesthesia due to pain and inability to use local anesthesia due to large surface area.
+■ Consider regional anesthesia blocks and even an epidural if feasible.
+TECHNIQUES
+■ Radical Fasciocutaneous Debridement With Split-
+Thickness Skin Grafts (Charles Procedure)
+■ After the limb has been prepped and draped in sterile fashion, all tissues planned for excision are marked and delineated.
+■ Skin graft harvest trajectories are planned based on surfaces of greatest convexity with longest length (avoid anterior and posterior harvest over
+<<p.6101>> knee and elbow).
+■ Skin graft donor site evaluation:
+■ Evaluate the quality of the skin over the involved tissue planned for excision.
+■ Lymphedema can cause hyperkeratotic skin, which is poor quality for skin grafting. In this event, split-thickness skin grafts may be harvested from a noninvolved area of the same leg (eg, upper thigh) or other sites such as contralateral leg, trunk, etc.
+■ The extremity is exsanguinated with Esmarch from distal to proximal, and the tourniquet is inflated at the proximal limb to 250 mm Hg.
+■ Split-thickness skin grafts are harvested with a dermatome device using the widest guard possible (usually 3–4 in.) with at least 0.012 to 0.015 in. of depth.
+■ Thicker grafts yield better long-term results.
+■ Sheet grafting (ie, nonmeshed) is the preferred method for cosmetic considerations, but this requires frequent graft rolling postoperatively, which may not be institutionally feasible.
+■ Minimal meshing (such as 1:1.5) or graft fenestration can assist in seroma evacuation and graft take. However, graft meshing and expansion are not advised due to increased risks of secondary contracture and poor cosmetic result.
+■ Soft tissues are then excised down to muscle fascia using electrocautery.
+■ Surgeons have the choice of preserving a thin film of adipose tissue overlying the fascia or excising the muscle fascia in entirety (TECH FIG
+1).
+■ Either way, avoid skin grafting directly on muscle fascia as this interferes with graft take.
+■ It is important to work systematically in excision.
+■ It is often easiest to excise from proximal to distal given blood will run proximally when the leg is elevated.
+■ Avoid excising distal to the ankle or proximal to the inguinal crease.
+■ Take care to tie off or clip the large external veins of the leg (greater and lesser saphenous).
+■ Also be careful to preserve the sural nerve and common peroneal nerve.
+■ Obtain meticulous hemostasis to increase likelihood of graft take.
+■ Epinephrine-soaked sponges can assist in blood loss (even with
+<<p.6102>> tourniquet).
+TECH FIG 1 • Lower leg following adipofascial excision. Note that a layer of adipose tissue is preserved over the muscle fascia.
+■ Skin grafts are either stapled or sutured in place depending on surgeon preference.
+■ Skin grafts are covered with nonadhesive dressing such as N-Terface followed by a silver product (eg, Acticoat Ag) to prevent infection. This is then wrapped with Kerlix gauze and elastic ace wrap.
+■ A knee immobilizer is placed in extension.
+■ Of note, skin grafting can be delayed for 1 week if there is concern for problems in graft take (ie, concern for serous drainage or infection).
+■ In this scenario, skin grafts are banked, and negative pressure wound therapy is applied to the circumferential wound.8
+■ Staged Excision9,10
+■ Similar to the Charles procedure, the leg is prepped and draped circumferentially.
+■ A vertical line is drawn on both the medial and lateral leg, dividing the leg into anterior and posterior halves.
+■ Skin is then incised vertically along the medial or lateral leg depending on which half is being excised.
+<<p.6103>>
+■ Adipodermal flaps are lifted in a suprafascial plane, preserving a cuff of adipose tissue (1–2 cm).
+■ The elevation stops at the leg meridian.
+■ Soft tissues are then completely debulked from the adipofascial flap down to muscle.
+■ The anterior and posterior flaps are raised, and two drains are placed underneath.
+■ The two flaps are secured to each other at midline using a single layer of 3-
+0 nylon sutures.
+■ No deep sutures are used.
+■ Dressings are applied and the leg is wrapped circumferentially.
+PEARLS AND PITFALLS
+Hemostasis ■ When performing extremity adipofascial excision, use a sterile tourniquet, and limit runs to less than 2 hours. Let the tourniquet deflate to obtain hemostasis prior to placing skin grafts. Excise proximal to distal. Epinephrine 1:10 000 soaked sponges can assist in hemostasis.
+Skin ■ In general, it is easier to harvest the skin grafts prior to adipofascial harvest excision given the difficultly in making a taught convex surface once the tissue is excised.
+■ If excised donor leg skin is hyperkeratotic and poor quality, harvest skin grafts from contralateral leg or trunk.
+Soft tissue ■ Leave a cuff of soft tissue around the ankle and knee (popliteal fossa, excision patella) to avoid exposing bone and vascular structures.
+■ Be cautious when excising in the posterior calf and lateral upper lower leg to avoid the sural and common peroneal nerves.
+Single vs ■ Consider staged excision in morbid patients who might not tolerate a staged complete leg debulking.
+Cosmetic ■ Appropriately set expectations with patients who these operations result provide extremity debulking at the cost of poor appearance.
+POSTOPERATIVE CARE
+<<p.6104>>
+■ As with any skin graft procedure, patients should be immobilized for 4 or 5 days to allow for graft take. This will almost always involve a hospital inpatient admission, which can allow for physical/occupational therapy assistance for mobility, and intravenous pain medication.
+■ All patients should be started on deep venous thrombosis prophylaxis such as subcutaneous heparin or low molecular weight heparin.
+■ Consider a 5-day course of intravenous antibiotics such as first-generation cephalosporin to prevent infection under the grafts.
+■ On postoperative day 5, all dressings are removed carefully with narcotic premedication. Wound care is targeted as needed to areas of healing difficulty.
+■ Prior to discharge, we recommend evaluation by occupational therapy and physical therapy for ambulation. Range-of-motion exercises are very important at the knee and elbow but are balanced against skin graft take. As soon as feasible, patients should be attempting full active range-of-motion exercises.
+■ Patients often require pressure garments for life to help prevent scar contractures. Lifelong follow-up with occupational therapy is advised.
+OUTCOMES
+■ The largest series evaluating quality of life outcomes showed 63% satisfaction with limb-reducing surgery. 70% of all limb-reducing patients would opt for the surgery again.11
+■ A common problem with the Charles procedure is poor appearance.
+■ This results from the absence of subcutaneous tissues (ie, leg looks much thinner than normal leg).
+■ There can also be a large step off at the junction of normal tissue and excised tissue from lack of contour between these sites (FIG 2).
+■ Additionally, the skin grafts can become hyperkeratotic.
+COMPLICATIONS
+■ These patients are at elevated risk of deep venous thrombosis given postoperative mobility limitations, diverting all venous blood into the deep system, and the significant inflammation from extremity excision.
+■ Suboptimal skin graft take is the most common complication that often results from local hematomas and seroma. Meticulous hemostasis along with meshed grafts can reduce this risk. Also, placing skin graft seems at lower tension points (avoiding joints) can ensure the highest graft take.
+■ Amputation has been reported.12
+<<p.6105>>
+FIG 2 • Six months postoperatively with complete skin graft take. Note the hyperkeratotic appearance that is common following the Charles procedure.

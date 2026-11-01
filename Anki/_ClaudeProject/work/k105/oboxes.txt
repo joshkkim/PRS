@@ -1,0 +1,131 @@
+## optech3 p4650 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4651 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4652 size 612x792
+  img 101,72,540,312
+  img 145,419,467,636
+  txt 101,322,505,399: FIG 1 • Radiographs of rheumatoid hand and wrist showing periarticular osteopenia, joint space loss, and marginal joint erosions. A. AP view. B. Oblique view. C. Lateral view.
+  txt 101,645,374,664: FIG 2 • Rheumatoid nodule on elbow.
+## optech3 p4653 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4654 size 612x792
+  img 101,404,540,585
+## optech3 p4655 size 612x792
+  img 101,72,540,449
+  txt 101,458,465,515: FIG 3 • Palmer (A) and dorsal (B) views of normal anatomy of carpal ligaments and TFCC. C. Wrist changes in RA. D,E. Caput ulna of the right hand.
+## optech3 p4656 size 612x792
+  img 120,161,492,441
+  txt 101,451,447,470: FIG 4 • Extensor tendons of the hand and wrist.
+  txt 76,495,343,510: Table 3 Examining the Tendons of the Hand
+## optech3 p4657 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4658 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 76,232,500,247: Table 4 Tendon Transfer Options for Rheumatoid Attritional Ruptures
+## optech3 p4659 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4660 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4661 size 612x792
+  img 101,72,540,274
+## optech3 p4662 size 612x792
+  img 101,72,540,523
+  txt 101,532,503,609: FIG 5 • A,B. AP and lateral views of normal anatomy of extensor tendons of the finger. C. Anatomy of ulnar deviation deformity. D,E. MCPJ volar subluxation with ulnar deviation of the fingers.
+## optech3 p4663 size 612x792
+  img 101,248,540,391
+  txt 101,400,351,419: FIG 6 • A,B. Swan-neck deformity.
+  txt 76,444,477,459: Table 5 Three Mechanisms Resulting in the Swan-Neck Deformity
+## optech3 p4664 size 612x792
+  img 101,438,540,600
+  txt 101,609,359,628: FIG 7 • A,B. Boutonniere deformity.
+## optech3 p4665 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4666 size 612x792
+  img 101,72,540,238
+  img 101,393,540,621
+  txt 101,247,413,265: FIG 8 • A,B. Thumb boutonniere deformity.
+  txt 101,630,409,648: FIG 9 • A–C. Thumb swan-neck deformity.
+## optech3 p4667 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4668 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4669 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4670 size 612x792
+  img 101,72,540,563
+  txt 101,573,502,708: FIG 10 • Tendon examination maneuvers. A. Check EPL by placing patient’s palm down on tabletop and asking patient to lift the thumb. B. Check EIP and EDM by asking patient to extend the index and small fingers only. C. Check FDS of each digit by blocking all other digits and asking the patient to bend the digit in question. D. Check FDP by blocking the patient’s
+## optech3 p4671 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 76,193,531,223: Table 6 The Nalebuff classification for swan-neck deformities and surgical options
+## optech3 p4672 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 84,655,139,671: FIG 1A).
+## optech3 p4673 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 76,233,527,285: Table 4). All tendon junctures are secured with nonabsorbable braided suture (TECH FIG 1D). ■ If EPL is to be addressed, a separate incision is made at the level of the
+## optech3 p4674 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 85,546,488,579: FIG 3B,C). ■ Through a Bruner incision on the thumb, the flexor tendon sheath is
+## optech3 p4675 size 612x792
+  img 104,72,495,720
+## optech3 p4676 size 612x792
+  img 104,296,540,667
+  txt 104,82,501,276: TECH FIG 1 • Tendon transfer for extensor tendon reconstruction. A. Extensor retinaculum with stair-step design. B. Hypertrophic synovial tissue encasing extensor tendons. C. Extensor tendon ends after debridement (prior to reconstruction). D. Extensor tendon reconstruction with sutures in place. E. Exposure of EPL through separate thumb incision. F. EIP woven into EPL tendon. G. Reconstruction of extensor retinaculum (half under and half over the extensor tendons).
+  txt 104,677,486,715: TECH FIG 2 • Ruptured flexor pollicis longus tendon reconstruction with PL. A. Planned skin incisions. B.
+## optech3 p4677 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4678 size 612x792
+  img 104,72,540,365
+  txt 104,374,487,529: TECH FIG 3 • Long finger FDS tendon transfer for ruptured flexor pollicis longus tendon reconstruction. A. Long finger FDS is identified through a palmar incision. B. The FDS is divided and retracted into palmar wound. C. The FDS is transferred from the long finger to the FPL tendon through a Bruner incision on the thumb. D. The reconstructed FPL tendon is shown.
+## optech3 p4679 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4680 size 612x792
+  img 104,72,540,347
+  txt 104,356,493,492: TECH FIG 4 • FDS tenodesis for correction of swan- neck deformity. A. An FDS slip is divided proximal to A2 pulley. B. A hole is drilled in the proximal phalanx (distal third), from volar to lateral surface. C. FDS slip is passed through the hold from volar to lateral. D. FDS slip is sutured with PIPJ at 15 to 20 degrees of flexion.
+## optech3 p4681 size 612x792
+  img 104,109,540,375
+  txt 104,385,500,482: TECH FIG 5 • Retinacular ligament reconstruction for correction of swan-neck deformity. A. The ulnar lateral band is exposed at midproximal phalanx. B. The ulnar lateral band is passed volar to the Cleland ligament. C. The ulnar lateral band is sutured to the A2 pulley.
+## optech3 p4682 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4683 size 612x792
+  img 104,143,540,423
+  txt 104,433,494,549: TECH FIG 6 • Lateral band mobilization for correction of stiff swan-neck deformity. A. Exposure of extensor apparatus from proximal to mid middle phalanx. B. The lateral bands are identified and separated from the central slip. C. The PIPJ is flexed, allowing the lateral bands to fall volarly
+## optech3 p4684 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4685 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4686 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4687 size 612x792
+  img 104,72,540,706
+## optech3 p4688 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 104,77,499,290: TECH FIG 7 • Silicone metacarpophalangeal joint arthroplasty. A. A transverse incision is made over the metacarpal heads. B. The metacarpal heads are resected with an oscillating saw. C. An awl is used to perforate the medullary cavities of the metacarpals and proximal phalanges. D. Two drill holes are made on the radial edge of the metacarpal. E. Sutures are placed through the drill holes. F. The silicone implants are inserted. G. The sutures are tied down, thereby reconstructing the radial collateral ligament. H. Skin closure, improved alignment of fingers
+## optech3 p4689 size 612x792
+  img 107,198,502,501
+  txt 104,511,502,588: TECH FIG 8 • Cross intrinsic transfer for repair of the index finger radial sagittal band. The common intrinsic tendon is divided distally (slanted lines) and sutured to the extensor tendon of the adjacent finger (arrows).
+## optech3 p4690 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4691 size 612x792
+  img 104,72,540,572
+  txt 104,582,494,717: TECH FIG 9 • A. Planned skin incision over the MCP joints. B. The attenuated radial sagittal band of the long finger is incised to access the MCP joint to facilitate synovectomy. C. The ulnar common intrinsic tendon of the long finger is identified. D. The ulnar common intrinsic tendon of the ring finger has been rerouted to the small finger to be sutured to the
+## optech3 p4692 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4693 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4694 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4695 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4696 size 612x792
+  img 101,424,540,538
+  txt 101,547,491,585: FIG 11 • Results 2 months (A–F) and 5 months (G–L) after silicone metacarpophalangeal joint arthroplasty.
+## optech3 p4697 size 612x792
+  img 101,72,466,720
+## optech3 p4698 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4699 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p4700 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)

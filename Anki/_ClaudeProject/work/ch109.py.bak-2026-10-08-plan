@@ -1,0 +1,111 @@
+import sys, os; sys.path.insert(0, os.path.expanduser("~/mnt/Anki/_ClaudeProject/scripts")); import upd
+SOURCES = ["Gap-check of the existing 128-note set against the abdominal wall items of the ISE Chest and abdomen deck (2010-2024) and the Hoppe in-service review: Chest/abdomen/gyn",
+           "Existing Grabb ch 109 and Janis ch 62 figures reused on new cards; no new figures extracted"]
+I = " [ASPS in-service rationale]"; H = " [Hoppe in-service review]"
+XT = {}
+BR = "!!PSU::Board.Recall::Abdominal.Wall"
+JX = dict(j=upd.tag("janis", 62))
+J3 = 'Figure 62.3. Technique for posterior components separation.<br><img src="Janis_ch62_fig62.3_p885.png" style="width: 450px;">'
+G1 = 'Figure 109.1. Muscular layers, fascial layers, and neurovascular bundles of the abdominal wall.<br><img src="109.1.png" style="width: 450px;">'
+G5 = 'Figure 109.5. Open anterior component separation technique.<br><img src="GrabbSmith9_ch109_fig109.5_p3685.png" style="width: 450px;">'
+
+NEW = [
+# ---- desmoid tumor
+dict(t="A {{c1::desmoid}} tumor, or aggressive fibromatosis, is benign and locally aggressive and does not {{c2::metastasize}}.",
+     x="usually ages 10 to 40<br>frequently recurs",
+     a="The lesion in this patient is a recurrent desmoid tumor, also known as aggressive fibromatosis. It is a benign tumor, usually found in younger patients between 10 and 40 years of age, and is locally aggressive." + I + "<br>It does not metastasize but can have a very unpredictable and aggressive natural history." + I, tags=[BR]),
+dict(t="Abdominal wall desmoid tumors are often associated with {{c1::pregnancy}} and {{c1::previous surgery}}.",
+     a="It is often associated with pregnancy and previous surgery and can frequently recur." + I, tags=[BR]),
+dict(t="Surgical management of an abdominal wall desmoid tumor is en bloc, {{c1::full-thickness}} wide local excision.",
+     x="frozen section to confirm negative margins<br>no role for neoadjuvant chemotherapy or radiation<br>small or slowly changing tumors may be observed",
+     a="Management is en bloc, full-thickness, wide local excision (usually with frozen section confirmation of negative margins)." + I + "<br>There is no role for neoadjuvant chemotherapy or radiation therapy in the treatment of these tumors." + I + "<br>Primary treatment is frequently observation for small or slowly changing tumors. For rapidly growing tumors, radical excision is frequently performed." + I + "<br>Desmoid tumors treated by WLE, no role for chemo/XRT" + H, tags=[BR]),
+dict(t="Desmoid tumors are associated with random mutations of the beta-catenin gene {{c1::CTNNB1}} and of the {{c2::APC}} gene.",
+     x="APC: adenomatous polyposis coli",
+     a="There does not appear to be a genetically inherited component for desmoid tumors, although they are associated with random mutations of the beta-catenin (CTNNB1) and adenomatous polyposis coli (APC) genes." + I),
+# ---- congenital abdominal wall defects
+dict(t="{{c1::Gastroschisis}} is a full-thickness, {{c2::paraumbilical}} abdominal wall defect associated with eviscerated bowel.",
+     a="GS is characteristically a full-thickness, paraumbilical abdominal wall defect associated with eviscerated bowel." + I, tags=[BR]),
+dict(t="{{c1::Omphalocele}} is a midline defect within the umbilical ring that is covered by a membrane of {{c2::amnion and peritoneum}}.",
+     a="OC is characteristically a midline partial-thickness abdominal wall defect covered by a membrane of amnion and peritoneum occurring within the umbilical ring and containing abdominal contents." + I, tags=[BR]),
+dict(t="Chromosomal abnormalities accompany at least {{c1::60%}} of omphalocele cases but only about {{c2::1%}} of gastroschisis cases.",
+     x="omphalocele: trisomy 18, 13 and 21, Turner syndrome, triploidy",
+     a="Multiple chromosomal abnormalities have been associated with at least 60% OC cases, including trisomy -18, -13, -21, Turner syndrome, and triploidy. By contrast, GS is associated with abnormal karyotype in about 1% of cases, usually in the setting of other congenital abnormalities." + I, tags=[BR]),
+dict(t="Both omphalocele and gastroschisis are associated with an elevated maternal serum {{c1::alpha-fetoprotein}}.",
+     a="Both OC and GS are associated with elevated maternal serum alpha fetoprotein (MSAFP)." + I),
+dict(t="Large omphalocele and gastroschisis defects are managed with a temporary abdominal {{c1::silo}} that is gradually reduced before delayed closure.",
+     x="primary closure is preferred when it does not compromise intestinal blood flow or ventilation",
+     a="Large defects are frequently managed with temporary abdominal silos which are gradually reduced over the course of days to weeks in a form of visceral tissue expansion followed by delayed abdominal wall closure." + I),
+dict(t="For most omphaloceles under {{c1::5 cm}} in diameter, a single anterior {{c2::component separation}} is sufficient.",
+     x="over 5 cm: staged tissue expansion and flap advancement<br>mesh only after autologous options fail",
+     a="For most patients with omphaloceles less than 5 cm in diameter, a single operation involving a traditional anterior component separation from costal margin to iliac crest is sufficient to reduce the omphalocele and reapproximate the rectus diastasis." + I + "<br>Once the abdominal wall defect extends past 5 cm in diameter, a staged procedure involving the placement of tissue expanders and subsequent flap advancement must be considered." + I, tags=[BR]),
+# ---- component separation
+dict(t="In component separation, the least advancement is obtained in the {{c1::subxiphoid and subcostal}} regions.",
+     x="greatest advancement: at the waist, level of the umbilicus",
+     g=G5,
+     a="The least amount of advancement is in the subxiphoid and subcostal regions, often making more cranially located defects more difficult to close." + I + "<br>Least advancement possible in subcostal region with component separations" + H, tags=[BR]),
+dict(t="In component separation, incising the posterior rectus sheath longitudinally adds another {{c1::1 to 2 cm}} of mobilization.",
+     a="The posterior rectus sheath can be incised longitudinally to provide an additional 1 to 2-cm mobilization if needed." + I),
+dict(t="In posterior component separation, the {{c1::transversus abdominis}} is divided because dividing the internal oblique would denervate the rectus.",
+     j=J3, xt=JX,
+     a="To extend this dissection laterally for use in larger defects, either the internal oblique or the transversus abdominis muscle can be divided. Division of the internal oblique divides the nerves to the rectus muscle. Division of the transversus abdominis can preserve these nerves." + I, tags=[BR]),
+dict(t="Posterior component separation begins with a vertical incision of the posterior rectus sheath {{c1::0.5 cm}} medial to the {{c2::linea semilunaris}}.",
+     x="dissection continues laterally behind the transversus abdominis, as far as the psoas if needed",
+     j=J3, xt=JX,
+     a="The technique of posterior component separation begins with a vertical incision of the posterior rectus sheath 0.5 cm medial to the linea semilunaris and continues laterally in the avascular plane posterior to the transversalis muscle. It can extend as far posteriorly as the psoas muscle if needed." + I, tags=[BR]),
+dict(t="The Rives-Stoppa retrorectus repair is associated with a hernia recurrence rate of {{c1::3 to 6%}}.",
+     a="The posterior approach reinforces hernia repair with a sublay mesh placed between the rectus muscle and posterior sheath. The Rives-Stoppa approach is associated with a 3 to 6% recurrence rate." + I),
+dict(t="Below the arcuate line, all three aponeuroses pass {{c1::anterior}} to the rectus, leaving no distinct posterior rectus sheath.",
+     x="the rectus is separated from the viscera only by transversalis fascia and peritoneum",
+     g=G1,
+     a="Below the arcuate line, the anterior rectus sheath is derived from the aponeuroses of all three muscles: the external oblique, the internal oblique, and the transversus abdominis muscles. The posterior rectus sheath does not exist below the arcuate line." + I, tags=[BR]),
+# ---- mesh
+dict(t="With biologic mesh, 3-year hernia recurrence is about {{c1::33%}} for a bridged repair versus {{c2::6%}} with midline fascial closure.",
+     x="fascial closure at the midline is the most important predictor of recurrence",
+     a="When the technique of bilateral component separation and inlay biologic mesh repair is being performed, the most important predictor of recurrence is whether the rectus muscle and fascia will be able to be closed at midline, creating a total submuscular repair, or whether the mesh will be bridged. A bridged repair is associated with a 33% chance of recurrence at 3 years compared to 6.2% for total muscle coverage with fascial closure at midline." + I, tags=[BR]),
+dict(t="Biologic scaffolds are degraded over time by {{c1::collagenase}}, which contributes to their higher recurrence rate than synthetic mesh.",
+     x="cross-linking resists collagenase<br>higher cost than synthetic mesh",
+     a="Biologic scaffolds, unlike synthetic mesh, are degraded over time by collagenase. This accounts for at least some of the higher recurrence rates seen with biologics compared to synthetic mesh. Cross-linking of the scaffold may provide resistance to collagenase and improve long-term stability." + I, tags=[BR]),
+dict(t="Acellular dermal matrix succeeds in contaminated fields most likely because it can {{c1::revascularize}}, which helps clear bacteria.",
+     a="The ability of acellular dermal matrix (ADM) to revascularize is most likely the key to its successful application in contaminated scenarios. Revascularization subsequently helps clear bacteria." + I, tags=[BR]),
+dict(t="Dermal matrix grafts can stretch {{c1::50%}} or more under tension, so postoperative {{c2::bulging}} without true herniation is common.",
+     x="prevention: suture the graft under maximal stretch<br>porcine rather than human dermal grafts",
+     a="One recognized drawback in the stretchable nature of dermal matrix grafts is that they can often stretch under tension to 50% or more of their initial dimensions. Postoperative bulging without true herniation is common. Strategies for prevention include suturing the graft under maximal stretch and use of porcine dermal grafts rather than human grafts." + I),
+# ---- perioperative
+dict(t="In prerenal failure, the BUN to creatinine ratio is above {{c1::20 to 1}} and the fractional excretion of sodium is under {{c2::1%}}.",
+     x="urinary sodium under 20 mEq/L<br>urine osmolality over 500 mOsmol/kg<br>normal urinalysis<br>causes: hypovolemia, cardiac failure, sepsis",
+     a="In prerenal failure, the urinalysis is normal, the ratio of blood urea nitrogen (BUN) to serum creatinine is elevated above 20:1, the urinary sodium concentration is less than 20 mEq/L, urine osmolality is higher than 500 mOsmol/kg H2O, and the fractional excretion of sodium (FENa), which compares the differences of the sodium and creatinine in the plasma and urine, is less than 1%." + I),
+]
+
+UPD = {
+"hUGGV1nMHz": dict(add=dict(a="Above the arcuate line, the anterior rectus sheath is derived from the external oblique aponeurosis and the anterior component of the internal oblique aponeurosis. The posterior rectus sheath is derived from the posterior component of the internal oblique aponeurosis and the aponeurosis of the transversus abdominis muscle." + I), tags_add=[BR]),
+"nI)SnIFQ{E": dict(add=dict(a="The internal oblique has two leaves, the deeper of which contributes to the posterior rectus sheath along with the transversus abdominis and transversalis fascia." + I)),
+"5FV2cgjrsZ": dict(add=dict(a="At the level of the arcuate line, the posterior leaf of the internal oblique aponeurosis and the transversus abdominis aponeurosis travel superficially to the rectus abdominis, making the posterior sheath very weak. When the anterior rectus sheath is defective at this level, the likelihood for bulging or hernia is high." + I)),
+"r2aKF9IG5/": dict(add=dict(a="The primary vascular supply to the rectus muscles are the deep inferior epigastric artery and vein, which arise from the external iliac vessels. The internal mammary vessels give rise to the superior epigastric arteries and veins, which is a secondary, nondominant vascular supply of the rectus muscles." + I), tags_add=[BR]),
+"f6Y+llsGhd": dict(add=dict(a="Huger later classified the vascular supply into simple zones for use in abdominal lipectomy. This classification can be applied to abdominal reconstruction. The mid-abdomen is supplied primarily by the deep epigastric arcade." + I), tags_add=[BR]),
+"4u65w4Nwxe": dict(add=dict(a="Placement above the plane of the rectus muscle requires division of vascular perforators that traverse the rectus muscle and perfuse the overlying skin flaps. These perforating branches of the epigastric circulation are most dense in the periumbilical zone." + I)),
+"Hv1MEFzOmX": dict(add=dict(a="The plane below the external oblique and above the internal oblique is an avascular plane that will allow for medial advancement of the rectus muscle flaps while protecting the intercostal nerves that run under the internal oblique." + I), tags_add=[BR]),
+"Famyuolk7P": dict(add=dict(a="The segmental neurovascular bundles course deep to the internal oblique muscle and penetrate into the rectus muscle 10 to 25 mm medial to its lateral margin." + I)),
+"+wHwTmLzgg": dict(add=dict(a="A component separation is performed by making an incision longitudinally in the external oblique aponeurosis, just lateral to the linea semilunaris." + I + "<br>Incision of the anterior rectus sheath is not part of component separation, although some modifications include incision of the posterior rectus sheath to release more fascia available for primary closure." + I), tags_add=[BR]),
+"kAmU2LPefp": dict(add=dict(a="In the classically described procedure, the external oblique aponeurosis is released lateral to the linea semilunaris, allowing for medial advancement of the rectus abdominis along with the internal oblique and transversus muscles." + I), tags_add=[BR]),
+"QXE1SEC323": dict(add=dict(x="IN-SERVICE: one rationale gives about 4 cm epigastric and suprapubic and 10 cm at the waist per side - greatest advancement is at the waist in every source",
+                            a="Per rectus muscle, approximately 4 cm can be gained at the epigastric and suprapubic areas; 10 cm can be advanced at the waist." + I + "<br>Under ideal conditions, mobilization of the rectus-internal oblique muscle flap on both sides allows for closure of defects at the epigastrium, mid abdomen, and low abdomen of 10, 20, and 6 cm, respectively." + I),
+                   tags_add=[BR], why="Extra: in-service advancement figures recorded beside the Grabb and Janis figures; the keyed answer (greatest advancement at the waist) is the same in every source, so no review flag"),
+"HHB7KvaGmC": dict(add=dict(a="Component separation for closure of large abdominal wall defects was first described by Ramirez in 1990. The purpose of the surgery is to achieve abdominal wall closure with well-vascularized, innervated muscle flaps." + I)),
+"Wi7p3ol1Fh": dict(add=dict(a="The posterior components separation technique involves dissection in the retro-rectus plane to release the transversus abdominis muscle medial to the linea semilunaris, allowing medialization of the posterior rectus sheath-transversalis fascia complex." + I), tags_add=[BR]),
+"ApaV1oqbI/": dict(add=dict(a="Although recurrence rates are generally very high for large ventral hernias, placement of mesh in the retrorectal position appears to have the most decreased rate of recurrence compared with other methods." + I + "<br>Placement of mesh between rectus and posterior sheath results in decreased recurrence by preserving perforators" + H), tags_add=[BR]),
+"rIBMbSNZdP": dict(add=dict(a="Regarding onlay mesh placement, in which the mesh is placed superficial to the fascia, hernia recurrence rates have been shown to be higher in obese patients than when the mesh is placed as an underlay." + I)),
+"Vo2vKaZXY3": dict(add=dict(a="Inlay mesh reconstruction, in which primary fascial closure is not possible and the mesh serves as a bridge, is associated with the highest rates of abdominal hernia formation." + I), tags_add=[BR]),
+"EMrfYUCyZp": dict(add=dict(a="The use of bridging mesh without approximation of the fascia is not recommended due to a high recurrence rate. Instead the Ventral Hernia Working Group (VHWG) recommends reapproximation of the rectus muscle at the midline whenever possible without undue tension." + I + "<br>An interposition of acellular dermal matrix is appropriate to bridge the fascial gap if primary fascial closure cannot be achieved." + I)),
+"zVrk1bIMRr": dict(add=dict(a="Long-term hernia risk is lowest following primary fascial closure and placement of mesh, either in the retrorectus position or as an underlay." + I + "<br>Primary fascial closure alone or with component separation results in a higher recurrence rate than primary fascial closure with mesh reinforcement." + I), tags_add=[BR]),
+"UWybFO8Tyr": dict(add=dict(a="If midline fascia can be reapproximated, it should be, as primary fascial closure is associated with the lowest hernia recurrence rates. Reinforcement with mesh has been prospectively demonstrated to reduce recurrence rates even further, especially in defects over 4 cm." + I)),
+"vMBgyFVhuc": dict(add=dict(a="Basic principles, after obtaining proper margins after resection of the tumor, would then be reduction in defect size to the maximal extent possible and wide bridging underlay of mesh with at least 4- to 5-cm margins in all directions." + I)),
+"FTzKfItqCv": dict(add=dict(a="In general, the indication to use biologic scaffolds in hernia repairs and abdominal reconstruction is in contaminated beds." + I + "<br>Their high cost compared with synthetic mesh does not justify their routine use, and the recommendation for their use by the Ventral Hernia Working Group is in contaminated fields, with infected mesh and septic dehiscence." + I), tags_add=[BR]),
+"LhK5nNtptI": dict(add=dict(a="Cross-linking of the scaffold may provide resistance to collagenase and improve long-term stability." + I)),
+"Rm0UH/zAiJ": dict(add=dict(a="Three mechanisms present in ACS lead to multiple organ failure: vascular compression, elevation of the diaphragm, and direct organ compression." + I + "<br>Left untreated, these forces eventually lead to renal failure, respiratory failure, intracranial hypertension, and intestinal and hepatic ischemia." + I)),
+}
+DUP_OK = []
+NOTES = ["In-service component separation advancement figures differ slightly between rationales (4/10/4 cm per side in one, 10/20/6 cm bilateral in another, which equals the Grabb and Janis 5/10/3 cm per side). Recorded on QXE1SEC323; the keyed answer is the same, so no review flag.",
+         "Posterior rectus sheath above the arcuate line: Grabb names internal oblique aponeurosis and transversalis fascia with a transversus contribution; Janis and the in-service rationales name the posterior internal oblique leaf plus the transversus abdominis aponeurosis. The in-service wording is now on hUGGV1nMHz and nI)SnIFQ{E; card text unchanged.",
+         "In-service renal failure rationale: only the prerenal indices were carded. The intrinsic and postrenal lines in that rationale read inconsistently and were left out.",
+         "Chest wall, gynecomastia, Poland, vaginal and perineal reconstruction, panniculectomy and abdominoplasty items in the same in-service deck belong to other chapters and were not carded here.",
+         "The three notes already tagged Needs.Review (JFW4fqBsAk, +vED8iu4gJ, ZPGj6wzcWC) were left as they are."]

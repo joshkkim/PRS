@@ -1,0 +1,340 @@
+### Janis ch. 36: Mandibular Fractures (PDF pp.504-517, janis3)
+<<p.504>>
+36. Mandibular Fractures
+Ryan C. Jeﬀerson, Lance A. Read
+ANATOMY OF THE MANDIBLE1
+BONY ANATOMY
+■ The mandible is a unique, thick, U-shaped bone of the lower face, and the only mobile bone in the face
+■ In reality, it is two hemi-mandibles joined at a midline symphysis
+• Each hemi-mandible features a condyle, coronoid process, ramus, angle, and body that meet at a singular midline symphysis
+■ There is a single, tooth-bearing alveolus
+■ The condyles articulate with the skull in the glenoid fossa of the temporal bone to form the temporomandibular joint (TMJ)
+NEUROVASCULAR ANATOMY
+■ Inferior alveolar nerve and artery
+• Enters the mandible via the mandibular foramen posterior to the lingula
+• Travels within the medullary canal below the tooth roots, to emerge via the mental foramen as the mental nerve
+▶ Mental foramen most often located in the buccal cortex, inferior to the second premolar
+MUSCULAR ANATOMY
+■ Muscles of Mastication
+• Innervated by V3
+• Masseter
+• Temporalis
+• Medial and lateral pterygoids
+■ Suprahyoid muscles: General function is to elevate the hyoid and base of tongue for deglutition
+• Digastric
+• Stylohyoid
+• Mylohyoid
+• Geniohyoid
+■ These muscle groups exert opposite forces on a mandible fracture
+ETIOLOGIC FACTORS OF MANDIBULAR FRACTURES2
+■ Mandibular fractures are a common injury that occur most frequently in men between 25 and 34 years of age
+■ Account for 23.3% of facial fractures seen in the emergency department3
+■ High incidence of concomitant substance abuse
+472
+<<p.505>>
+TWO MOST COMMON CAUSES
+■ Assault
+■ Motor vehicle collisions (MVCs)
+OTHER CAUSES
+■ Gunshot wounds
+■ Falls
+■ Sports injuries
+■ Combat injuries
+INCIDENCE BY LOCATION4 (Fig. 36.1)
+■ Ranking: Angle > symphysis > body > condyle > coronoid > ramus
+■ Assault most commonly results in angle fractures
+■ MVCs most commonly result in body fractures
+■ 50% of mandibular fracture cases involve multiple sites
+Sigmoid notch
+Coronoid process
+Condyle
+2%
+Alveolar 36%
+Ramus process
+3%
+3%
+Angle
+20%
+Parasymphysis 14% 21%
+A B
+Fig. 36.1 A, Anatomic regions of the mandible. B, Frequency of fractures in those regions.
+PATIENT EVALUATION
+■ Any patient who presents with facial trauma requires a complete head and neck trauma evaluation (see Chapters 35)
+■ A mandibular fracture can be an indication of severe trauma
+PHYSICAL EXAMINATION
+■ Inspect occlusion.
+• Subjective malocclusion should greatly raise suspicion for a mandibular fracture
+• Evaluate for presence of anterior or posterior open bite in centric occlusion
+• Evaluate for deviation of mandible upon opening
+• In the unconscious patient, it is important to inspect the wear facets on the teeth to determine the patient’s premorbid dental relationship
+<<p.506>>
+■ Perform bimanual examination of the mandible to assess mobility and tenderness
+■ Palpate condyles, both preauricularly and with ﬁnger in external auditory canal, during excursion to elicit tenderness and assess translation
+■ Evaluate the lingual and buccal aspects for evidence of trauma
+■ All teeth should be accounted for and assessed for mobility5
+■ Document the presence or absence of mental nerve paresthesia
+■ It is important to evaluate for spinal tenderness and place a cervical collar when indicated, as there is a 5.1% occurrence of cervical spine injury in patients with an isolated mandibular fracture6
+TIP: Tongue blades should be used to retract the tongue and cheeks for complete inspection.
+TIP: Ecchymosis in the ﬂoor of the mouth is pathognomonic for mandibular fractures.
+TIP: Deviation of the chin may suggest condyle fracture.
+TIP: Mental nerve paresthesia suggests fracture along the interosseous component of the inferior alveolar nerve.
+R ADIOGRAPHIC EVALUATION7,8
+■ Obtain two views of each region of the mandible and inspect for the following:
+• Evidence of fractured mandible
+• Fractured teeth
+• Presence of teeth in the line of fracture
+• Degree of displacement
+• Direction of fracture (linear versus oblique)
+• Distance of inferior alveolar nerve from teeth and inferior border of mandible
+■ Mandible series includes posteroanterior (PA) skull, lateral skull, right and left lateral oblique, Towne projection, and submentovertex views
+■ Panoramic radiograph (Panorex):
+• Invaluable for assessment of mandibular trauma because it provides views of all areas of mandibular corpus, teeth, and inferior alveolar nerve relationships in a single ﬁlm
+• It is the single best radiograph for screening the mandible, but it is not adequate alone
+• Especially useful for the evaluation of the tooth roots
+• Most limited in fractures of the posterior mandible
+■ Computed tomography (CT) images are superior to plain ﬁlms for mandibular fractures in the acute care setting
+• Higher sensitivity when comparted to panoramic or traditional radiographs
+• Trauma patients are often being scanned for concomitant injuries
+<<p.507>>
+■ Wilson et al found that CT scan was 100% sensitive in diagnosing mandibular fractures versus 86% sensitivity of Panorex8
+TIP: Occasionally, because of the presence of cervical collars, adequate plain ﬁlms are not possible and CT images are necessary.
+CLASSIFICATION OF FRACTURE
+Mandibular fractures are usually described by location, which aﬀects the appropriate treatment.
+■ Dentoalveolar: A fracture without disruption of the underlying osseous structures of the mandible and only involving the tooth-bearing area
+■ Condyle: Any fracture that aﬀects the condylar process of mandible; further classiﬁed as intracapsular, extracapsular, neck, or subcondylar
+■ Coronoid: Any fracture that aﬀects the coronoid process
+■ Ramus: Region superior to the gonial angle up to the sigmoid notch
+■ Angle: Region of the gonial angle, extending to the region of the third molar
+■ Body: Any fracture that extends from the alveolar process through the inferior border and occurs in the region between the mental foramen and the distal aspect of the second molar
+■ Parasymphysis: Any fracture that extends from the alveolar process to the inferior border that occurs between the mental foramen and the distal aspect of the lateral incisor
+■ Symphysis: Any fracture that runs from the alveolar process to the inferior border of the mandible and occurs in the region of the incisors in a vertical or near- vertical direction9
+Mechanism of injury often correlates with the fracture pattern seen
+■ Example: Anterior impacts from an MVC frequently injure the symphyseal/ parasymphyseal region and condyles, while a laterally oriented assault trauma will often injure the angle and body
+Mandibular fractures are also discussed in terms of favorability based on the deforming forces of the mandibular musculature
+GENERAL MANAGEMENT
+ABCS
+■ Initial management always begins with Advanced Trauma Life Support (ATLS) protocols10
+■ Treatment of mandibular fractures may be delayed by up to 2 weeks, with appropriate oral and systemic antibiotic prophylaxis for critically injured patients
+TIMEFRAME OF TREATMENT11–14
+■ While not inherently emergent, most mandibular fractures are open fractures and should be ﬁxed as soon as possible for patient comfort and to expedite discharge
+■ However, delaying treatment, even beyond 72 hours, has not shown to have increased infectious complications
+■ Conﬂicting data on noninfectious complications, such as malocclusion, dehiscence, and failure to achieve union
+<<p.508>>
+ANTIBIOTICS
+■ All patients with open mandibular fractures should receive penicillin-based antibiotics (clindamycin if allergic to penicillin) prophylactically, from presentation to fracture reduction (i.e., preoperatively from the time of presentation)
+• This practice reduced the incidence of postoperative infection to 6% compared with 50% in patients not receiving prophylactic antibiotics15
+• Fractures through tooth roots are considered open fractures and should receive prophylaxis accordingly
+■ Use of postoperative antibiotics has not been shown to aﬀect the incidence of postoperative infection in randomized controlled trials16,17
+TIP: Oral chlorhexidine reduces bacterial counts in the oral cavity in the presence of open fractures.
+TEETH IN THE LINE OF FRACTURE18
+■ Fractures that contain teeth within the line of fracture are considered open because of the communication of the fracture with the gingival sulcus and periodontal attachment19,20
+■ Routine use of antibiotics and internal ﬁxation allows preservation of most teeth within the line of fracture
+■ Indications for removal of teeth18
+1. Grossly mobile teeth showing evidence of periapical pathology or advanced periodontal disease
+2. Tooth contained in a comminuted or displaced segment
+3. Teeth preventing fracture reduction
+4. Fractured roots
+5. Exposed root apices
+■ Nonrestorable teeth may be retained if removal would compromise accurate reduction of the fracture
+■ Complete bony impactions typically require removal of large bony surfaces that otherwise would assist in reduction. These should be removed only when necessary19,20
+PRINCIPLES OF SURGICAL MANAGEMENT
+The goal of treatment is to restore the patients’ occlusion to their preinjury state using the least invasive means possible.
+■ As in fracture healing elsewhere in the body, this is most eﬀectively achieved by anatomic fracture reduction followed by immobilization until osseous union is achieved
+■ Achieved by maxillomandibular ﬁxation (MMF), open reduction and internal
+ﬁxation, or a combination of the two
+NONOPERATIVE MANAGEMENT
+■ The majority of mandibular fractures will require immobilization
+■ Nonoperative management may be considered in singular, nondisplaced fractures, with no evidence of mobility, in a reliable patient
+■ Treatment with 4–6 weeks of soft diet may be adequate for bony union
+<<p.509>>
+MAXILLOMANDIBULAR FIXATION
+■ Many techniques and styles are available on the market with no studies demonstrating superiority21
+■ Options include diﬀerent iterations of arch bars (held by circumdental wires or cortical screws), circumferential-mandibular wiring, or suspension screws. Occlusion is held by wires or elastics depending on indication and surgeon’s preference
+■ Choice of MMF should be based on the patient, the speciﬁc fracture pattern, and the operating surgeon’s familiarity with the system chosen
+OPEN REDUCTION WITH INTERNAL FIXATION
+■ Treatment of fracture under direct visualization with ﬁxation of bone
+■ Adequate exposure and anatomic reduction are paramount
+■ Exposure through transoral or external approaches
+■ Allows more rapid return to mobility and function
+DEFINITIONS OF STABILITY22
+■ Load-bearing stability
+• All load transmitted through the construct
+• Host bone oﬄoaded
+• This is required with the insuﬃcient bony integrity, either by quality or quantity, for the host bone to bear any load (e.g., extreme comminution or atrophic mandibles)
+• Load-bearing stability is most often accomplished by large reconstruction plates, or in some cases, external ﬁxation
+■ Load-sharing stability
+• Functional stability is achieved by the ﬁxation system in conjunction with stabilizing forces provided by anatomic abutment of noncomminuted fracture segments
+■ Rigid (absolute) stability
+• No movement occurs across the fracture gap
+• Allows for primary bone healing without callus formation
+• Rigid stability is an ideal therapeutic principle, but mandates the use of large reconstruction plates, multiple miniplates, or lag screws
+■ Nonrigid stability (functional stability)
+• Micromotion occurs across the fracture gap but is balanced by external forces and remains within limits that allow the fracture to progress to union
+• Bone healing by callus formation and secondary ossiﬁcation
+METHODS OF FIXATION Elevator muscle forces
+The mandible and muscles of mastication represent Tension a complex biomechanical system that is beyond the scope of this text (Fig. 36.2). Simply stated, two main trajectories of stress are present within the mandible: tension and compression.
+Depressor
+Fig. 36.2 Functional forces acting across the intact muscle and mandibular angle or body region. Compression occulusal forces
+<<p.510>>
+Neutralization of these stresses is necessary to achieve stability. Two fundamentally diﬀerent systems have been advanced for the treatment of mandibular fractures.
+■ Arbeitsgemeinschaft für Osteosynthesefragen (AO/Association for the Study of
+Internal Fixation)
+• This system typically advocates the use of larger, bulky plates to provide the most stable ﬁxation
+■ Champy system23
+• Smaller, nonrigid plating system is used to neutralize unfavorable tensile forces, while allowing transmission of more favorable compression forces
+• A single 2.0 locking miniplate along Champy’s line of ideal osteosynthesis with four 8 mm locking monocortical screws plus 1 week of maxillomandibular
+ﬁxation (MMF) is a reliable and eﬀective treatment modality in select cases23,24 (Fig. 36.3)
+Fig. 36.3 Plating of an angle fracture with the Champy technique. The fracture is reduced, and a four-hole monocortical miniplate is placed along the external oblique ridge posteriorly with extension onto the buccal surface anteriorly.
+AO/ASIF
+■ The AO/ASIF was established in 1958 to deﬁne conditions for the highest quality bone surgery
+■ It presented four conditions that must be met to accomplish this goal
+• Anatomic reduction of fragments
+• Functionally stable ﬁxation of the fragments
+• Atraumatic operating technique
+• Early, active, pain-free mobility
+■ Methods of ﬁxation
+• Tension band and stabilization plate: A small plate is placed at the alveolar border to neutralize tensile forces; a larger plate is placed at the inferior border to neutralize compression and torsional stresses
+• Reconstruction plate: A large plate is placed at the inferior border when segmental loss or comminution precludes placement of tension band; a single plate neutralizes tensile, compression, and torsional stresses
+CHAMPY SYSTEM
+This system advocates the use of monocortical miniplates. It was originally introduced by Michelet in 1967 and was later validated by Champy.25,26
+■ It is based on the concept that only tensile stresses are harmful to fracture healing (Fig. 36.4)
+<<p.511>>
+A B
+Fig. 36.4 A, Fractured mandibular angle. Arrows indicate functional forces that lead to tension superiorly and compression inferiorly. B, Application of a small plate inferiorly results in the formation of a gap superiorly.
+■ In biomechanical studies to identify transmission of strains to the mandible,
+Champy deﬁned the lines of ideal osteosynthesis (Fig. 36.5)
+• Posterior or proximal to the ﬁrst premolar, a single plate is eﬀective when placed in the midbody position
+• Anterior to the ﬁrst premolar, two plates are used, which are 4−5 mm apart
+A B
+Fig. 36.5 A, B, Champy’s lines of osteosynthesis.
+TIP: This system requires bone-to-bone abutment of fracture segments and is not applicable to comminuted fractures or situations of segmental bone loss.
+MANAGEMENT OF SPECIFIC FRACTURE PATTERNS27
+■ Operative treatment begins with extraction of indicated teeth followed by MMF
+■ All fractures are exposed and reduced before MMF is placed
+■ Once reduction is conﬁrmed, MMF is placed and fracture ﬁxation proceeds
+CONDYLE FRACTURES22,28,29
+■ The condyles are involved in 25–35% of mandibular fractures
+■ Despite the high incidence, there is no high-level evidence to support either open or closed treatment of condylar fractures30
+■ Fractures of the mandibular condyle require early, active range of motion to rehabilitate the TMJ
+<<p.512>>
+TIP: Regardless of whether closed or open techniques are used, beginning rehabilitation in the immediate postinjury period is probably the most important tenant of therapy.
+TIP: It is important to distinguish between a true condylar fracture and a condylar neck fracture.
+Condylar Head Fractures
+■ More common in children than adults
+■ Frequently treated by closed reduction techniques
+• Diﬃculty with surgical access, risk to the facial nerve, and small fracture segments within the TMJ prevent widespread use of open reduction with internal ﬁxation (ORIF) techniques31
+• It is important to start early range of motion to prevent ankylosis
+Condylar Neck Fractures
+■ More common in adults
+■ More occlusal disturbance compared to condylar head fractures
+■ Condylar fracture without malocclusion
+• This fracture may be treated by soft diet and close observation
+• If malocclusion develops (usually a deviation to the aﬀected side with contralateral posterior open bite), arch bars should be placed and occlusion controlled with elastics31
+■ Condylar fracture with malocclusion
+• Closed reduction
+▶ Arch bars are placed, and occlusion is controlled with elastics
+♦ This is usually possible with a single, class II elastic on the aﬀected side
+♦ The elastics train the patients to restore their own premorbid occlusion
+■ ORIF32
+• Some surgeons advocate for ORIF over closed techniques
+▶ Absolute indications:
+♦ Lateral, extracapsular displacement of the condyle
+♦ Foreign body
+♦ Condyle is displaced into the middle cranial fossa
+♦ Open fracture with potential for ﬁbrosis
+♦ A normal, reproducible occlusion cannot be established
+▶ Relative indications:
+♦ Combination of bilateral mandibular condylar fractures and midface fractures exist (must ﬁx condyle to reestablish posterior vertical facial height)
+♦ Comminuted symphysis and condylar fracture with tooth loss
+▶ Endoscopic techniques have been described to reduce morbidity of ORIF33–36
+♦ Reduced risk to the facial nerve
+♦ Improved cosmesis of external scar
+♦ Drawbacks include a steep learning curve and possibly higher rates of hardware loosening, nonunion, and malocclusion
+<<p.513>>
+ANGLE FRACTURES
+Fractures of the mandibular angle are notorious for being associated with the highest complication rate of any single region of the mandible.
+■ Isolated simple angle fractures can be reliably treated with a single miniplate along the oblique ridge (Champy technique) through an intraoral incision to provide functionally stable ﬁxation
+■ A second 2-mm miniplate can be added to the lower border of the mandible if rigid ﬁxation is necessary
+■ Ellis compared three strategies for angle fractures in a prospective study37
+1. Nonrigid internal ﬁxation, internal wires, and postreduction MMF
+2. Champy technique: Internal ﬁxation with a single miniplate along the oblique ridge
+3. Internal ﬁxation with an upper border and lower border miniplate
+4. Champy technique was found to be the easiest to perform, and also had the lowest rate of complications
+TIP: Surgical access is provided through intraoral approaches, with the assistance of trans-buccal trocar when necessary.
+BODY FRACTURES
+Closed Treatment
+■ Some body fractures are amenable to MMF only, but only in patients with simple, favorable fractures and good dentition allowing for stable MMF
+■ Generally not a favored modality due to the need for long periods of MMF that are uncomfortable, and can result in weight loss and poor oral hygiene
+Open Treatment
+■ Fractures of the mandibular body may be treated with:
+• Two miniplates: One on the mandibular border and one just below the alveolus
+• A single reconstruction plate along the mandibular border
+▶ Better when load-bearing ﬁxation is desired
+■ Key points
+• Restore occlusion with MMF prior to fracture ﬁxation to aid reduction
+• In a patient with good dentition, only minimal internal ﬁxation may be required
+• Miniplates are easier to adapt and place but are useful only in noncomminuted fractures, when accurate abutting of fracture segments provides load-sharing
+• Reconstruction plates are more diﬃcult to adapt and place but may be used with comminuted fractures and when load-bearing ﬁxation is necessary
+• Other options for ﬁxation include three-dimensional miniplates and lag screws
+• MMF is often used after ﬁxation for a variable period of time
+TIP: Always consider the location of root apices and the inferior alveolar nerve in this region of the mandible. Use intraoral access.
+SYMPHYSIS FRACTURES
+Symphysis fractures may be treated with miniplates or reconstruction plates and may be amenable to lag screws.
+■ Because of torsional forces generated at the symphysis, two points of ﬁxation are required, except when using reconstruction plates
+<<p.514>>
+■ Intraoral access is preferred
+■ Lag screws have been used with success for symphyseal fractures, but success is dependent on the surgeon due to technical diﬃculty
+■ Contouring the plate is of critical importance, as an incorrectly bent plate can either splay or narrow the mandible over time
+• This complication can be missed in the operating room due to visualization of only the labial cortex through the intraoral approach
+SPECIAL CONSIDERATIONS
+BILATERAL MANDIBULAR FRACTURES
+■ Roughly half of mandibular fractures are bilateral
+■ Due to increased stability, at least one fracture should be ﬁxated with more rigid plating38
+■ Common patterns include a body/symphysis/angle fracture with a contralateral condylar/subcondylar fracture
+■ The condyle is often treated nonoperatively while the body/symphysis/angle fracture is chosen for rigid ﬁxation
+■ There is no high-level evidence to support one approach over any other21
+COMMINUTED FRACTURES
+■ In situations of comminution, it is best to have bridging of the area of comminution with load-bearing ﬁxation
+• This is best accomplished by larger reconstruction plates on the inferior border of the mandible
+■ It is ideal to have at least three screws in healthy bone on either side of the comminution with additional intervening screws capturing the comminuted segments
+■ In cases of segmental bone loss, the gap can be bone grafted acutely or at a later date
+TIP: It is best to delay bone grafting in heavily contaminated wounds, or if there is poor soft tissue coverage of the construct.
+EDENTULOUS AND ATROPHIC FRACTURES
+Lack of dentition, small bone stock, and poor bone quality compromise the accuracy of reduction and the healing capacity.
+■ Atrophic fractures are characterized by <15 mm of bone height at the fracture
+■ Accuracy of reduction is not as important as in the dentate mandible, as occlusion does not need to be restored
+■ Many surgeons favor conservative approaches using the patient’s dentures or
+Gunning splints to allow for MMF
+■ The Chalmers J Lyons Academy study of edentulous mandibular fractures demonstrated the eﬀectiveness of transfacial approaches to improve reduction and use of reconstruction plates to aid bony union in these situations39
+■ In severely atrophic mandibles, bone grafting at the fracture site may be necessary in the acute setting
+<<p.515>>
+PEDIATRIC PATIENTS22
+■ Mandibular fractures account for 40% of pediatric facial fractures
+• 40–70% of these fractures involve the condyle
+■ Stability of arch bars is compromised by unfavorable height of contour associated with primary teeth or missing teeth (mixed dentition stage)
+• This can aﬀect the quality of immobilization provided by MMF9,20
+■ The presence of developing tooth buds requires selective use of internal ﬁxation to prevent injury
+• Monocortical screw can be placed and miniplates can be used cautiously9,20
+■ Condylar fractures in the pediatric population must be followed very closely because they can lead to ankylosis and growth disturbances
+• Start rehabilitation as early as possible
+■ The favorable healing potential of children usually allows removal of MMF after
+2−3 weeks compared with 4−6 weeks in adults
+• Prolonged MMF can signiﬁcantly compromise rehabilitation
+COMPLICATIONS
+The most common complications of mandibular fracture treatment are:
+■ Malocclusion
+• Almost always the result of a technical error
+• Important not to force occlusion in a malreduced fracture
+• Fixation should be removed or revised
+■ Hardware failure
+• If fracture has not healed, the ﬁxation should be revised with a more solid construct
+• If fracture has healed, the hardware should be removed
+■ Infection
+• Infected hardware is treated the same as hardware failure
+KEY POINTS
+☑ At least two radiographic views of each region of the mandible are required to evaluate injury eﬀectively (mandible series or panoramic radiograph plus selected views).
+☑ The proper treatment sequence is (1) exposure of all fractures, (2) reduction of all fractures, (3) placement of MMF, and (4) ﬁxation of fractures.
+☑ MMF must be removed and occlusion reassessed after application of hardware. If the patient is to remain in MMF, it may be reapplied after proper reduction is conﬁrmed.
+☑ Restoration of preexisting occlusion must be precise in patients treated with internal ﬁxation. Occlusal discrepancies that are present intraoperatively cannot be expected to resolve in the postoperative period.
+☑ Most patients, especially those with fractures of the condylar process, require closely monitored physical therapy to rehabilitate the masticatory apparatus.
+<<p.516>>

@@ -1,0 +1,324 @@
+### Janis ch. 69: Lymphedema (PDF pp.974-988, janis3)
+<<p.974>>
+69. Lymphedema
+Benson J. Pulikkottil, Jason D. Hehr, Roman Skoracki
+DEFINITION
+• Lymph is a byproduct of the exchange of oxygen, nutrients, waste products, and
+CO2 between the bloodstream and each individual cell
+• Lymphedema is the buildup of proteinaceous ﬂuid within the interstitial compartment due to an imbalance of lymphatic ﬂuid production and its clearance by the lymphatic system, secondary to abnormalities in the lymphatic transport system
+• Lymphedema can result in soft and pitting edema that may progress to nonpitting edema and irreversible extremity enlargement,1 leading to progressive ﬁbrosis and obstruction of the lymphatics2
+DEMOGRAPHICS
+■ Aﬀects 200 million people worldwide
+■ Most commonly aﬀects2:
+• Lower extremity (90%)
+• Upper extremity (<10%)
+• Genitalia
+• Trunk
+• Head and neck
+■ Incidence3–5
+• After sentinel lymph node biopsy: 5–10%
+• After complete axillary lymph node dissection and adjuvant therapy: Up to 65%
+• After superﬁcial and deep groin node dissection: Up to 70%
+■ Can occur after treatment of other malignancies1:
+• Sarcomas: 30%
+• Gynecologic malignancies: 20%
+• Melanoma: 16%
+• Genitourinary cancers: 10%
+• Head and neck cancers: 4%
+TIP: Cancer survivors with lymphedema have more than a $10,000/year increase in their treatment costs compared with those without lymphedema.6
+PHYSIOLOGY OF THE LYMPHATIC SYSTEM
+■ Clears the interstitial space of proteins and lipids and transports them to the vasculature via the lymph nodes or direct connections between the circulatory and lymphatic system, such as the thoracic duct7
+■ Superﬁcial and deep systems7
+942
+<<p.975>>
+■ Basic functional unit is the contractile lymphangion
+■ Blood vessels have a deﬁned basement membrane, whereas lymphatic capillaries have several intercellular gaps that allow movement of fat and proteins into the lymphatics
+■ Muscle does not contain lymphatics
+■ Propulsion of lymph relies on valves and smooth muscles in the lymphatic collector vessel wall as well as skeletal muscle contraction to propel ﬂuid from the periphery toward the trunk
+■ Lymphatic system can cycle half of the circulating albumin from the interstitium per day8
+PATHOPHYSIOLOGY OF LYMPHEDEMA (Fig. 69.1)
+■ Staging: Four-stage system designated by
+Mechanical lymphatic vessel interruption the International Society of Lymphology9
+• Stage 0 (or Ia): Latent or subclinical condition. No edema is evident, but lymph transport is impaired. Lymphangiographic changes
+Subtle changes in tissue ﬂuid and interstitium not affected composition. Subjective symptoms may arise
+▶ It can occur months or years before overt edema, or patient may never Edema progress
+• Stage I: Early accumulation of proteinaceous ﬂuid (as compared to
+Increasing intralymphatic pressure
+“venous” edema) with edema that resolves with limb elevation. Pitting edema can occur
+• Stage II: Limb elevation alone rarely Valvular incompetence relieves edema. Pitting may be present in early Stage II. Later, limb may not pit due to increased subcutaneous fat and progressive ﬁbrosis Dermal backflow
+• Stage III: Lymphostatic elephantiasis, pitting not always present. Trophic skin changes include acanthosis,
+Lymphatic channel fibrosis hyperkeratosis, change in character and thickness of skin, continued fat and ﬁbrotic accumulation, and warty Fig. 69.1 Pathophysiology of lymphedema. overgrowths
+NOTE: A single limb may have more than a single stage present.
+• An alternative or additional way of classifying the degree of lymphedema is by relative volume excess as compared to the contralateral unaﬀected side:
+▶ Minimal: <20% volume excess
+▶ Moderate: 20–40% volume excess
+▶ Severe: >40% volume excess
+<<p.976>>
+CLASSIFICATION
+PRIMARY LYMPHEDEMA
+1. Congenital lymphedema
+▶ Isolated and sporadic are the most common presentation
+▶ Occurs within ﬁrst 2 years of life
+▶ Second most common type of primary lymphedema (10–25%)
+▶ Lower extremity/upper extremity ratio is 3:1
+▶ Commonly presents as bilateral lower extremity edema
+▶ Girl/boy ratio is 2:17
+• Milroy’s primary congenital lymphedema: Autosomal dominant, incomplete penetrance of inherited inactivation mutation of the FLT4 gene, which encodes the vascular endothelial growth factor receptor 3 (VEGFR-3), and is implicated in the development of lymphatics10,11
+▶ Can be associated with intestinal lymphangiectasias and cholestasis12
+▶ Relatively rare condition with extremely low incidence
+• Numerous syndromic conditions, with varying genetic mutations, exist in which congenital lymphedema is present among the constellation of other symptoms13
+▶ Examples: Turner syndrome, choanal atresia and lymphedema, Klippel-
+Trenaunay-Weber syndrome, tuberous sclerosis
+2. Familial lymphedema praecox
+• Also known as Meige’s disease14
+▶ Presents during puberty
+▶ Most common form of primary lymphedema (65–80%)
+▶ Incidence 1:100,000
+▶ Female/male ratio is 4:1
+▶ Usually unilateral, aﬀecting the foot and calf
+▶ Autosomal dominant inheritance, linked to a mutation in the family transcription factor (FOXC2) gene, which in turn is linked to lymphatic valve formation
+▶ Associated with multiple anomalies: Vertebral, cerebrovascular malformations, hearing loss, and double row of eyelashes (distichiasis)15
+3. Lymphedema tarda
+• Usually occurs after 35 years of age
+• Rarest form of primary lymphedema (<10%)15
+• Histologically, the lymphatic system is often tortuous and hyperplastic with an absence of competent valves2
+NOTE: FLT4 and FOXC2 have been reported in association with these congenital syn- dromes.16,17
+SECONDARY LYMPHEDEMA
+■ Secondary lymphedema results from obstruction or injury of the normal lymphatic system by a deﬁned disease process2
+■ Worldwide, the most common cause is ﬁlariasis, which aﬀects 90 million people and is caused by the nematode Wuchereria bancrofti
+• Adult worms obstruct the lymphatic systems and cause lymphedema18
+<<p.977>>
+TIP: The drug of choice for W. bancrofti ﬁlariasis is Ivermectin. Circulating ﬁlarial antigen is pathognomonic and used as a means to test eﬃcacy of treatment.
+■ In the United States, secondary lymphedema is most commonly related to cancer and the consequences of treatment (see previously mentioned incidences)15
+■ Secondary lymphedema can also result from brachioplasty and medial thighplasty.19
+■ Axillary, groin, pelvic, and periaortic node dissection and radiation result in increased rates of lymphedema20,21
+■ Other notable etiologies include trauma, infection, and obesity15
+NATURAL COURSE
+■ A signiﬁcant latent period can occur before symptoms (1–5 years after surgery)22
+■ Initial mild soft edema of the involved extremity becomes ﬁbrotic with time
+■ Potential consequences/complications:
+• Erysipelas: Streptococcal dermal infection
+• Cellulitis: Usually very rapid onset, with systemic symptoms within 24 hours (may precede the appearance of signiﬁcant cellulitis to the aﬀected extremity)
+• Lymphangitis: Infection of the lymphatic vessels that starts distally
+• Lymphangiosarcoma: Rare malignant tumor associated with chronic lymphedema
+▶ Appears as bruising with multiple blue-red subcutaneous nodules in the aﬀected extremity
+▶ Known as Stewart-Treves syndrome, if it occurs after mastectomy
+▶ Mean survival ranges from 8 to 15 months7
+• Negative psychological and social impact23
+• Massive local edema, also called pseudosarcoma24
+▶ In severely obese patients, folds of fat compress lymphatics and lead to edema, thickened epidermis, and dermal ﬁbrosis25
+▶ Most common location is the medial thigh, but can also occur in abdominal pannus
+DIAGNOSIS
+■ Diﬀerential diagnosis includes26:
+• Cardiac failure
+• Renal failure
+• Proteinopathies
+• Lipedema
+• Deep venous thrombosis
+• Chronic venous insuﬃciency
+• Myxedema
+• Cyclical/idiopathic edema
+• Obesity
+▶ In a recent study, only 75% of patients referred to a lymphedema specialist actually had lymphedema27
+<<p.978>>
+■ History
+• History of swelling and/or heaviness (onset, progression, ﬂuctuation during the course of the day, alleviating and aggravating factors), family history, recent surgery, infections, travel exposure, and prior episodes of symptoms2
+■ Physical examination
+• “Doughy” swelling of the extremity
+• Positive Stemmer’s sign28 (inability to grasp the skin of the dorsum of the second digit of the feet)
+• Peau d’orange skin changes caused by direct swelling of the dermis
+• Blunting of the involved digits
+• Pitting edema
+• Presence of ﬁbrosis
+• Skin thickening
+• Verrucous skin changes in late stage
+• Volume excess, usually assessed by circumferential limb measurements or volume displacement with a diﬀerence of 2 cm, volume diﬀerence of 200 mL, or 5% volume change29
+■ Diagnostic studies
+• Contrast lymphography
+▶ Direct injection of patent blue dye into the lymphatic channels; due to technical diﬃculty most interventional radiologists now inject directly into lymph nodes to image the eﬀerent lymphatics
+▶ Rarely used because it is diﬃcult and tedious, can worsen ﬁbrosis, and is associated with adverse reactions7
+• Indirect lymphangiography
+▶ Intradermal injection of water-soluble iodinated contrast material in conjunction with xeroradiography to evaluate lymphatics
+• Radionuclide lymphoscintigraphy
+▶ Gold standard for many years, readily available, requires painful injection
+▶ Injection of nonionizing contrast agent (Tc 99m, Tc 99m-HAS, or Tc 99m dextran) into the interstitial space; can assess the function of lymphatic channels and drainage of lymph to nodal basins
+▶ Calculation of Transport Index semiquantitatively characterizes severity of lymphedema
+♦ Measures speed of uptake of contrast agent and time interval to travel to nodal basin30
+▶ Poor resolution prohibits anatomic evaluation and is unable to quantify changes in the limb
+▶ Generally not useful in planning lymphaticovenular anastomoses
+• Magnetic Resonance Lymphangiography (MRL)
+▶ Provides high-resolution details about lymphatic system and characterizes soft tissue changes in limb; able to provide limb circumference measurements necessary for calculating limb volume30
+▶ Good screening tool to determine functioning lymphatics, limb characteristics, and presence of nodal basins
+▶ In chronic lymphedema, the characteristic pattern of “honeycombing” in the epifascial compartment is noted7
+▶ Intravenous ferumoxytol injection can be used to identify veins and eliminate these signals in ﬁnal image production31
+<<p.979>>
+• Computed tomography (CT)
+▶ Shows honeycombing and location of edema but is not as precise as MRI6
+• Indocyanine Green (ICG) Lymphangiography30
+▶ Popular technique providing real-time visualization of superﬁcial lymphatic
+ﬂow after intradermal administration of ICG and use of near-infrared camera, which highlight subdermal lymphatics
+▶ Can be used in operating room to identify target channels during lymphatic surgery
+▶ Lymphaticovenular anastomosis is diﬃcult to perform without this modality
+▶ Linear patterns relate to normal lymphatics, while splash, stardust, and diﬀuse patterns indicate increasing severity of lymphedema and ﬁbrosis,32 providing a useful staging system for the severity of lymphedema
+♦ M.D. Anderson Lymphedema Classiﬁcation Based on ICG
+Lymphangiography for Upper Extremity33
+○ Stage 1: Many patent lymphatic vessels, with minimal, patchy dermal backﬂow
+○ Stage 2: Moderate number of patent lymphatic vessels, with segmental dermal backﬂow
+○ Stage 3: Few patent lymphatic vessels, with extensive dermal backﬂow involving the entire arm
+○ Stage 4: No patent lymphatic vessels seen, with severe dermal backﬂow involving the entire arm and extending to dorsum of hand
+• Noninvasive techniques
+▶ Bioelectric impedance analysis, tonometry, ultrasound, and perometry15
+TREATMENT
+CONSERVATIVE TREATMENT
+■ Benchmark is complete decongestive therapy (CDT)
+• Administered by a certiﬁed lymphedema therapist
+• Initial reductive phase, then a maintenance phase
+▶Reductive phase (3–8 weeks)
+Manual lymph drainage
+♦
+♦ Multilayer short stretch compression bandaging
+♦ Therapeutic exercise
+♦ Skin care
+♦ Education in self-management
+♦ Elastic compression
+▶ Maintenance phase34
+♦ Lifelong self-administered lymph drainage
+♦ Exercise
+♦ Skin care
+♦ Compression garments/bandages
+■ Preventative measures for lymphedema with strong scientiﬁc evidence (levels I and II) include:
+• Maintenance of normal body weight26
+• Participation in supervised exercise programs
+<<p.980>>
+TIP: Beneﬁts from avoidance of venipuncture, limb constriction, limb elevation, heat and cold, air travel, and use of compression while ﬂying have not been substantiated in the literature, and these measures may only provide a theoretical beneﬁt to patients.22
+SURGICAL TREATMENT
+NOTE: Surgical treatments are very rarely curative and should be considered to pro- vide symptom improvement and better quality of life than CDT alone.
+■ Resection/ablative procedures
+• First described by Charles in 191235
+▶ Described radical circumferential excision of lymphedematous tissue above the deep fascial layer, with immediate coverage by a split-thickness skin graft from the excised skin36
+• The modiﬁed Charles procedure uses negative-pressure dressings after the initial debulking surgery, with skin grafting performed by day 5 or 737
+• The Miller procedure is also used for excision. It involves a longitudinal medial excision of skin and subcutaneous tissue with a layered closure and placement of closed-suction drains38
+■ Suction-assisted lipectomy
+• Liposuction of upper extremity lymphedema after breast cancer treatment reduced lymphedema volume by 104% after 1 year39 and maintained results after 4 years with compression therapy40
+• Reduction in volumes was shown to have been sustained in 15-year follow-up studies41
+• It is utilized for volume reduction in patients with well-controlled ﬂuid component of lymphedema (i.e., minimal residual pitting) and volume excess that is largely due to fat hypertrophy in the aﬀected limb
+• Technique: With general anesthesia and tourniquet control, circumferential liposuction is performed in line with the long axis of the aﬀected limb using special cannulas through the lymphedematous tissue until desired fat is removed without damaging the subdermal vascular plexus and placing the overlying skin at risk of necrosis
+• Compression garments must be utilized at all times postoperatively to control excess ﬂuid accumulation and maintain surgically achieved volume reduction
+■ Microsurgical/Physiologic approaches
+• Microsurgery and supermicrosurgery (0.3–0.8 mm vessel diameter) allow lymph node transplantation, interposition lymph vessel transplantation, and lymphaticovenular anastomoses
+• Vascularized lymph node transfer (VLNT) (Fig. 69.2)
+▶ Recipient sites are either the proximal limb, where the prior lymph node dissection was performed, or distally where most of the ﬂuid accumulates
+♦ Distal versus proximal placement is controversial and some advocate dual ﬂap placement in select patients
+▶ The proximal recipient bed in the lymphedematous extremity is prepared through scar release
+<<p.981>>
+▶ The distal recipient site is prepared by removing an adequate amount of lymphedematous fat and superﬁcial fascia to allow tension- free inset of the
+VLNT
+▶ A ﬂap containing
+Anterior view Posterior view lymph nodes is harvested from
+Fig. 69.2 Microvascular lymph node transfer. (Adapted the donor site from The University of Texas M.D. Anderson Cancer Center with an artery as printed in Suami H, Chang DW. Overview of surgical and vein and treatments for breast cancer-related lymphedema. Plast microsurgically Reconstr Surg 2010; 126:1853–1863.) anastomosed to a recipient artery and vein in the aﬀected area1
+▶ Beneﬁts include:
+♦ Scar release
+♦ Recruitment of healthy, vascularized tissue
+♦ Addition of lymph nodes producing lymphangiogenic VEGF-C (vascular endothelial growth factor C)29 and acting as lymph pumping mechanism
+♦ Direct return of lymph ﬂuid into circulation at the level of the transplanted node42
+♦ Immunologic system enhancement
+▶ Potential Donor Sites (see Table 69.1)30,43–54
+• Interposition lymph vessel transplantation55
+▶ Baumeister et al56 ﬁrst reported lymph vessel transplantation in 1986. They also described surgical treatment of lymphedema with interposition grafts across scarred axillae into normal neck lymphatics from lower extremity donor sites57
+▶ Anatomic studies show 6–17 lymph vessels in the medial aspect of the thigh58
+▶ Technique: Patent blue dye is subcutaneously injected into the ﬁrst and second web spaces of the foot. Two or three ventromedial thigh lymph vessels are harvested. Depending on the location of the lymphatic obstruction, the interposition lymph grafts are positioned to bypass the obstruction and optimize lymph ﬂow59
+▶ Felmerer et al59 noted enhanced lymphatic drainage in patients with secondary lymphedema in the upper and lower extremities, with complete symptomatic resolution in 3 of 14 patients and reasonable reduction of lymphedema in 9 of 14
+▶ Beneﬁts: Volume reduction is maintained in the long term
+<<p.982>>
+Table 69.1 Vascularized Lymph Node Donor Sites
+Average
+Number
+Donor Site Blood Supply of Nodes Pearls/Pitfalls
+Inguinal30,43 Superﬁcial 2–4 • Well-hidden groin crease scar circumﬂex iliac • 1.6% iatrogenic lower extremity lymphedema risk
+Axillary/Lateral Lateral thoracic 3 • Iatrogenic lymphedema as high as 13% thoracic44–46,54 artery: 87.5% • Should be performed only with reverse
+Thoracodorsal node mapping artery: 12.5%
+Submental47–49 Submental artery 2–3 • Reliable anatomy
+• Low donor site morbidity
+• Marginal mandibular nerve at risk
+• Visible scar
+Supraclavicular50 Supraclavicular 1.5 on right • Variable anatomy artery 3 on left • Deep neck structures at risk
+• Risk of ipsilateral upper extremity lymphedema
+Omental51 Right, middle, 3–5 • Flap may be split based on lymph node or left omental clusters and vascular arcades vessels • Reliable anatomy
+• No skin paddle
+• Nodes only along the gastroepiploic vessels
+• Risks associated with laparotomy, pancreatic injury
+Mesenteric52,53 Jejunal or • Vascular arcade and nodes identiﬁed appendiceal via transillumination mesentery • Nodes found within the proximal third of jejunal mesentery
+• No donor site lymphedema
+• Ability for multiple node bundles to be transferred
+• Risks associated with laparotomy
+• Risk of damaging the blood supply of the adjacent small bowel
+▶ Risks: Donor site lymphedema and signiﬁcant scar. Campisi et al60 described use of vein grafts, rather than lymphatic graft, to decrease risk of donor site lymphedema
+• Lymphaticovenular Anastomosis (LVA) (Fig. 69.3)
+▶ Describes supermicrosurgical techniques to anastomose distal subdermal lymphatic vessels to adjacent venules of <0.8 mm61
+▶ Indicated in patients with functioning lymphatic channels with a proximal obstruction, which can be identiﬁed using ICG lymphangiography, revealing linear patterns, or with MRL30
+<<p.983>>
+Lymph vessel
+Vein
+Anastomosis of distal subdermal lymphatic vessels and adjacent venules (less than 0.8 mm)
+Fig. 69.3 Lymphovenous shunt. (Adapted from The University of
+Texas M.D. Anderson Cancer Center as printed in Suami H, Chang
+DW. Overview of surgical treatments for breast cancer-related lymphedema. Plast Reconstr Surg 2010; 126:1853–1863.)
+▶ Technique: 30-gauge needle used to inject 0.1–0.2 mL of ICG and isosulfan blue dye intradermally, or subcutaneously, to identify lymph vessels using a near-infrared camera for ICG. The subdermal region is dissected to identify and isolate a lymph vessel and its adjacent venule. A surgical bypass is performed using 11–0 or 12–0 nylon with a 50-micron needle60
+▶ Beneﬁts: Minimally invasive, minimal pain, usually discharged within 24 hours60
+▶ Chang35 described lymphovenular bypass in 20 breast cancer patients and noted eﬀective symptomatic improvement in 19 patients and quantitative lymphedema improvement in 13 patients using an average of 3.5 bypasses per patient
+▶ Chang et al33 detailed 89 upper extremity patients in which symptomatic improvement was noted by 96% and quantitative improvement was seen in
+74% of the patients
+♦ Mean volume diﬀerential reduction was 33% at 3 mos, 36% at 6 mos, and
+42% at 12 mos
+♦ Volume reductions were signiﬁcantly greater in patients with preoperative Stage 1 or 2 lymphedema as compared to Stage 3 or 4
+♦ In seven lower extremity patients, only 57% reported symptom improvement
+<<p.984>>
+Lymphatic Channels
+No active lymphatic Active lymphatic channels channels based on imaging based on imaging
+Pitting Edema Non-Pitting Edema
+Treatment: Treatment: Treatment:
+CDT Consider VLNT Reductive/Ablative Surgery Physiologic surgery
+- Liposuction
+Fig. 69.4 Barcelona Lymphedema Algorithm for Surgical Treatment of
+Lymphedema.
+NOTE: Consider prophylactic LVA at the time of node dissection to minimize the risk of developing lymphedema.
+Barcelona Lymphedema Algorithm for Surgical Treatment of Lymphedema30,62,63 (Fig. 69.4)
+COMPLICATIONS2
+■ Resection procedures
+• Wound dehiscence
+• Lymphocele
+• Infection
+• Hematoma
+• Skin necrosis
+• Worsening of distal lymphedema to the foot
+■ Microsurgical techniques
+• Donor site lymphedema
+• Lymphocele
+• Local infection and wound breakdown
+• Hematoma
+• Vascular anastomotic thrombosis (2% risk)
+• Donor site complications
+■ Suction lipectomy
+• Damage of superﬁcial sensory nerves
+• Skin necrosis
+• Damage to vital structures from cannulas
+• Persistence of ﬂuid accumulation and pitting edema
+TIP: Removal of arm compression garment for only a week has resulted in signiﬁcant arm edema as long as 1 and 3 years after liposuction. However, arm edema is reduced with reapplication of compression garment.7
+<<p.985>>
+KEY POINTS
+☑ Lymphedema is the result of obstruction of the lymphatics, leading to protein-rich ﬂuid buildup in the interstitium and eventually ﬁbrosis.
+☑ It most commonly aﬀects the lower extremity.
+☑ The incidence is 5–10% after sentinel lymph node biopsy and can be as high as 65% in patients undergoing complete axillary node dissection and adjuvant therapy.
+☑ Lymphatics diﬀer from blood vessels in the gapping of their basement membranes.
+☑ Muscle has no lymphatic vessels but serves as a “lymph pump.”
+☑ The International Society of Lymphology has designated a four-stage system to describe lymphedema.
+☑ Lymphedema is divided into primary and secondary lymphedema.
+☑ Primary lymphedema includes congenital lymphedema (Milroy’s disease), familial lymphedema praecox (Meige’s disease), and lymphedema tarda.
+Familial lymphedema praecox is the most common type of primary lymphedema.
+☑ Filariasis is the most common cause for secondary lymphedema worldwide, whereas treatment after malignancy is the most common reason for this type of lymphedema in the United States.
+☑ Chronic lymphedema can progress to lymphangiosarcoma (Stewart-Treves syndrome).
+☑ Stemmer’s sign is associated with lymphedema.
+☑ Isotopic lymphoscintigraphy is the most common diagnostic study for identifying the condition. Honeycombing is a common pattern noted on
+MRI and CT, which is used for describing chronic lymphedema.
+☑ CDT is the benchmark for conservative treatment.
+☑ Patients may opt for surgical interventions, including resection, microsurgical approaches, and suction-assisted lipectomy.

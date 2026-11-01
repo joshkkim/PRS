@@ -1,0 +1,324 @@
+# ch 26: 113 notes, 57 without an image
+w-)w$dHu!*	A	i3	t0	{{c1::Craniosynostosis}} is the {{c2::premature fusion of one or more cranial sutures}}.
+xB6{@jAK>0	A	i3	t0	Approximately {{c1::75}}% of craniosynostosis occurs as an isolated finding or are nonsyndromic.
+zSB|8(KtN0	A	i3	t0	Craniosynostosis that occurs as an isolated finding is called {{c1::nonsyndromic craniosynostosis}}.
+Ez[CYmv2IX	A	i3	t0	Craniosynostosis that occurs with systemic anomalies is called {{c1::syndromic craniosynostosis}}.
+F.sw=J!6xH	A	i3	t0	The order of frequency of major sutures involved in craniosynostosis from greatest to least common is {{c1::sagittal, coronal, metopic, and lamboid}}.
+nn}|a(6Dm4	A	i3	t0	The two primary consequences of craniosynostosis are {{c1::abnormal skull shape}} and {{c1::restriction of brain growth and development}}.
+EKDJj9u!A5	A	i3	t0	The two purposes served by cranial sutures are allowing {{c1::cranial deformation or molding during birthing}} and {{c1::accommodating cranial expansi
+s9>,NiG+U<	A	i3	t0	The four major cranial sutures are the {{c1:: coronal, lambdoid, metopic, sagittal }} sutures.
+GjqI:A+d53	A	i3	t0	The four minor cranial sutures are the {{c1:: frontonasal, frontosphenoidal, sphenoethmoidal, and temporosquamosal }} sutures.
+d::ajsJ|<+	A	i3	t0	Cranial sutures remain biologically active while {{c1::the brain is growing}} and assist in cranial growth.
++<uvR0h^N	A	i3	t0	Cranial suture fusion is defined as {{c1::bone bridging}}, marked by {{c2::interlocking}} with increased {{c3::interdigitation}} of bone from the oppo
+OM.t84*44=	A	i3	t0	Most studies suggest the {{c2::metopic}} cranial suture is the first to close at around {{c1::6 to 8 months}}.
+MscPon2/B:	A	i3	t0	Cranial sutures may remain patent till age {{c1::thirty}}.
+x5Zs~sI%wD	A	i3	t0	{{c2::Virchow's law::Principle}} of cranial sutures suggests fusion results in compensatory skull growth {{c1::parallel}} to the suture.
+HN)b-l*7nC	A	i3	t0	The two most important prognostic variables of craniosynostosis are the {{c1::number of involved sutures}} and {{c2::syndromic}} association.
+nPG%^b.Nl[	A	i3	t1	Fusion of the {{c1::sagittal}} suture results in {{c2::scaphocephaly}}.
+I}vz)csiaw	A	i4	t1	Fusion of the {{c1::u nilateral coronal }} suture results in {{c2::a nterior plagiocephaly }}.
+O!C/>yd&y-	A	i3	t1	Fusion of the {{c1::bi lateral coronal }} suture results in {{c2::b rachycephaly }}.
+nTo#/6R:^m	A	i3	t1	Fusion of the {{c1::m etopic }} suture results in {{c2::t rigonocephaly }}.
+pEm(.pE]}l	A	i3	t1	Fusion of the {{c1::u nilateral lambdoid }} suture results in {{c2::p osterior plagiocephaly }}.
+L]Pa]uPU#Z	A	i3	t1	Fusion of the {{c1::b ilateral lambdoid }} suture results in {{c2::t urricephaly }}.
+f:)uL7ik2m	A	i3	t1	Fusion of the {{c1::s aggital and coronal }} sutures results in {{c2::o xycephaly }}.
+x4Dfu-|%v=	A	i3	t1	Fusion of the {{c1::s aggital, coronal, lambdoid }} sutures results in {{c2:: Kleeblattschädel }}.
+E-!-EEgOX3	A	i3	t1	{{c2::Scaphocephaly}} describes a {{c1::long, narrow}} head.
+x`uJch)d~o	A	i3	t1	{{c2:: Anterior plagiocephaly }} describes an {{c1::a symmetric, unilateral flattened }} forehead.
+Aawmq$ft&r	A	i3	t1	{{c2:: Brachycephaly }} describes a {{c1::s hort, wide }} head.
+I/H^40BWG,	A	i3	t1	{{c2:: Trigonocephaly }} describes a {{c1::t riangular }} forehead.
+B,?K,tuH_Z	A	i3	t1	{{c2:: Posterior plagiocephaly }} describes a {{c1::p osterior asymmetry with ipsilateral occipital flattening }}.
+iqww_P{3l	A	i3	t1	{{c2:: Turricephaly }} describes a {{c1::v ertical elongation }} of the head.
+hQx]@?4sn&	A	i3	t1	{{c2:: Oxycephaly }} describes a {{c1::t all, tower-like }} head.
+eCUV?jvT[w	A	i4	t1	{{c1:: Kleeblattschädel }} describes a {{c2::s evere trilobed ‘cloverleaf’ }} shaped head.
+d~Nw/=aFMU	A	i3	t1	The most definite and objective reason to consider procedural intervention in craniosynostosis is {{c1::elevated intracranial pressure}}.
+r.}WP]mdV:	A	i3	t1	The risk of elevated intracranial pressure in craniosynotosis increases geometrically with {{c1::the number of fused sutures}}.
+cGWPb[tvm$	A	i3	t1	Another mechanism of elevated intracranial pressure in craniosynotosis is {{c1::sleep apnea}} resulting from {{c2::midfacial retrusion}}.
+M/45iIZ<Gc	A	i3	t1	Another mechanism of elevated intracranial pressure in craniosynotosis is {{c1::stenosis of sigmoid or jugular sinus complex closure::neurovascular ca
+EO(|K;l,)9	A	i3	t1	{{c1::Papilledema}} is a key finding for increased intracranial pressures.
+j6/V67WYEn	A	i3	t1	{{c1::Hypertelorism}} is an abnormally increased distance between two organs or bodily parts, usually the {{c2::eyes}}.
+~h9jG**eq	A	i4	t1	Patients with {{c3::unilateral coronal}} synostosis have an elevation of the {{c1::lesser sphenoid wing}} known as a {{c2::harlequin deformity}}.
+Q=_(#1^{=j	A	i3	t1	{{c1::Blood loss}} and hypovolemia are the most critical perioperative concerns in any craniosynostosis procedure
+E)caY|.SU0	A	i3	t1	Two major points in craniosynostosis procedures where blood loss may be signficant are {{c1::incision}} and {{c2::cutting or removal of bone}}.
+eN_i/*6O[o	A	i3	t0	During repair of craniosynostosis, intraoperative administration of {{c1::tranexamic acid}} or {{c1::aminocaproic acid}} have been shown to significan
+l=ZA9:BKzZ	A	i3	t0	Operating earlier to repair craniosynostosis has the benefit of allowing normal {{c1::brain expansion}} while minimizing secondary {{c2::craniofacial 
+D@L=ACNwu}	A	i3	t0	Nonsyndromic craniosynostosis is usually repaired before {{c1::six months::timeframe}} if minimally-invasive endoscopic or spring-mediated distraction
+q@v:9e!=Hq	A	i3	t0	Nonsyndromic craniosynostosis is usually repaired at {{c1::nine to 12 months::timeframe}} of age if open procedures are used.
+k+mpIi=Xku	A	i3	t0	Early open intervention boasts a higher chance of {{c1::spontaneous ossification}} to cover bone defects created by the nonsyndromic craniosynostosis 
+k2._l:mLEt	A	i3	t0	Critical challenges with early open correction of nonsyndromic craniosynostosis center on {{c1::relapse of the correction}} and {{c2::surgical safety 
+4LD0E9hsHa	H	i0	t0	Fontanelles are the membranous {{c1::gaps}} between converging cranial sutures; on closure each becomes a named {{c2::craniometric point}}.
+gzqpfakwXC	H	i0	t0	The anterior (bregmatic) fontanelle closes into the {{c1::bregma}}.
+kCA2u03v0q	H	i0	t0	The posterior (lambdoid) fontanelle closes into the {{c1::lambda}}.
+rEh2daTU8h	H	i0	t0	The sphenoidal (anterolateral) fontanelle closes into the {{c1::pterion}}.
+aM9gbIRvwd	H	i1	t0	The mastoid (posterolateral) fontanelle closes into the {{c1::asterion}}.
+JEC/OYZZ1q	H	i1	t0	The anterior fontanelle lies where the {{c1::metopic}}, {{c1::sagittal}}, and both limbs of the {{c1::coronal}} sutures converge.
+tl//71j+sj	H	i0	t0	The posterior fontanelle lies where the {{c1::sagittal}} suture meets both limbs of the {{c1::lambdoid}} suture.
+oDr0csZkXe	H	i0	t0	The pterion is the confluence of the {{c1::coronal}}, {{c1::sphenofrontal}}, {{c1::sphenoparietal}}, and {{c1::sphenosquamosal}} sutures.
+oQft9gPx3L	H	i0	t0	The asterion is where the {{c1::lambdoid}}, {{c1::occipitomastoid}}, and {{c1::parietomastoid}} sutures converge.
+pF1NH/1VoE	H	i0	t0	The anterior fontanelle closes at {{c1::9 to 18 months}}.
+6z6eB9pJuT	H	i0	t0	The posterior fontanelle closes at {{c1::1 to 3 months}}.
+T8NLCmHoUM	H	i0	t0	The sphenoidal fontanelle closes at about {{c1::6 months}}.
+bQCHXZTpsW	H	i0	t0	The mastoid fontanelle closes at {{c1::6 to 18 months}}.
+w2T5NC4eI/	A	i0	t0	The {{c1::metopic}} suture is the only major calvarial suture that physiologically fuses in infancy.
+TSc+Pd6GFJ	A	i0	t0	The metopic suture physiologically fuses at {{c1::3 to 9 months}}, radiographically complete by {{c2::8 months to 2 years}}.
+e+dVsEtJcp	H	i0	t0	Metopic suture persistence into adulthood, metopism, is a normal variant in about {{c1::10%}}.
+9SHrD330wT	A	i0	t0	Premature fusion of the metopic suture with a ridged forehead produces {{c1::trigonocephaly}}.
+189dj1HdyY	H	i1	t0	The {{c1::pterion}} is the thinnest part of the lateral skull.
+O162m47JLW	H	i0	t0	The pterion overlies the anterior division of the {{c1::middle meningeal artery}}.
+Ql06TBVFrf	H	i1	t0	The {{c1::asterion}} overlies the transverse-sigmoid sinus junction.
+dNpn+jqAOc	H	i0	t0	The asterion is the surface landmark for {{c1::retrosigmoid}} burr holes.
+9pM68aUpjY	H	i0	t0	A {{c1::bulging::bulging/sunken}} anterior fontanelle signals raised intracranial pressure, a {{c2::sunken::bulging/sunken}} one volume depletion.
+2jBopfSfXo	A	i0	t0	About {{c1::85%}} of total cranial growth is achieved by 3 years of age.
+ioiCsM1Efd	A	i0	t0	The cranial vault forms by {{c1::intramembranous}} ossification and the cranial base by {{c2::endochondral}} ossification.
+aJP2vMMjEt	A	i0	t0	About {{c1::85%}} of single-suture craniosynostosis is nonsyndromic, whereas about 75% of multisuture cases are syndromic.
+iXZzRSRczd	A	i0	t0	Secondary craniosynostosis occurs in nearly {{c1::50%}} of patients after ventriculoperitoneal shunting.
+L+Cj30l9DT	A	i0	t0	Elevated intracranial pressure occurs in about {{c1::42%}} of multisuture and up to {{c2::13%}} of single-suture craniosynostosis.
+27fMU3xrTW	A	i0	t0	The standard for diagnosing craniosynostosis is {{c1::physical examination}}, with CT used for confirmation and planning.
+Z5VI/Gx3Pj	A	i0	t0	Intracranial pressure above {{c1::20}} mm Hg on direct monitoring is an absolute indication for cranial expansion.
+T0Aiqy0SV/	A	i0	t0	Papilledema has {{c1::98%}} specificity for elevated intracranial pressure but limited sensitivity in children under 8 years.
+kiwulnHuE2	A	i0	t0	Endocortical scalloping of the skull from chronically raised intracranial pressure is called a {{c1::copper beaten}} skull.
+R/kv0iCWTL	A	i0	t0	Endoscopic suturectomy with helmet therapy is best performed before {{c1::3 to 4}} months of age because it relies on rapid brain growth.
+ZO+2gW7gd2	A	i0	t0	Spring-mediated cranial distraction does not depend on brain growth and is effective up to about {{c1::8}} months of age.
+2w5qISxb6/	A	i0	t0	The only viable option for craniosynostosis in infants older than 6 months is {{c1::open cranial vault remodeling}}.
+yPot7D8JPL	A	i0	t0	Calvarial defects are unlikely to ossify spontaneously in infants older than {{c1::6 to 7}} months.
+mCFqyZwnpD	A	i0	t0	The craniosynostosis most amenable to endoscopic suturectomy is {{c1::sagittal}} synostosis.
+NKAboTz5mU	A	i0	t0	Venous air embolism during cranial vault surgery is monitored with {{c1::precordial Doppler}} and end-tidal carbon dioxide.
+NFbRdz6nyE	A	i0	t0	Blood loss in open cranial vault remodeling is greatest during completion of the {{c1::osteotomies}}.
+K1R+wGYwhR	A	i1	t0	Sagittal synostosis accounts for {{c1::40% to 55%}} of craniosynostosis and has a male to female ratio of {{c2::4:1}}.
+mUVswDPGxN	A	i0	t0	Familial sagittal synostosis is most commonly associated with mutations in {{c1::SMAD6}}.
+Eer+fNVSmJ	A	i0	t0	In sagittal synostosis, the frontal bossing {{c1::corrects naturally}} with growth and does not need to be set back.
+rh9ysXIS19	A	i0	t0	A fused metopic suture on CT is abnormal only when accompanied by {{c1::trigonocephaly}}, since the suture normally closes in infancy.
+rekYs7Nhpk	A	i1	t0	Metopic synostosis is associated with the orbital finding of {{c1::hypotelorism}}.
+vowCJKWYcP	A	i0	t0	About {{c1::28%}} of patients with metopic craniosynostosis have an associated syndrome or chromosomal abnormality.
+X9lDw24dU8	A	i0	t0	The standard open operation for trigonocephaly is {{c1::fronto-orbital advancement}}.
+ZV0kdxpLO9	A	i1	t0	In unilateral coronal synostosis the nasal root deviates {{c1::toward}} the fused side and the chin deviates {{c2::away}} from it.
+lH6qHyHojG	A	i0	t0	About {{c1::25%}} of unilateral coronal synostosis has a molecular diagnosis, most commonly {{c2::Muenke}} syndrome.
+CJ8lUlaz7q	A	i0	t0	Unilateral coronal synostosis causes strabismus with ocular torticollis in nearly {{c1::80%}} of patients.
+sT/mhbNs+m	A	i0	t0	Early endoscopic treatment of unicoronal synostosis yields {{c1::better}} ophthalmologic outcomes than later fronto-orbital advancement.
+9hSoHm4pRU	A	i1	t0	The least common single-suture craniosynostosis is {{c1::lambdoid}} synostosis.
+FNSuUW2a70	A	i0	t0	Lambdoid synostosis is distinguished from positional plagiocephaly by ipsilateral {{c1::mastoid bossing}}.
+n+dkydrgnP	A	i0	t0	In deformational plagiocephaly the ipsilateral ear and forehead are displaced {{c1::anteriorly}}, giving a parallelogram head shape.
+7kkHk5QTt5	A	i0	t0	The most common risk factor for deformational plagiocephaly is {{c1::congenital muscular torticollis}}.
+hzrxSLxwD+	A	i0	t0	The Back to Sleep campaign began in {{c1::1992}} and was followed by a rise in deformational plagiocephaly.
+fMHa9zkyC+	A	i0	t0	Deformational flattening rarely progresses after {{c1::4}} months of age, when infants gain head control.
+wKm1oXG0O6	A	i1	t0	The cephalic index is maximum cranial {{c1::width}} divided by maximum cranial {{c2::length}}.
+IF3rbwu0Cp	A	i1	t0	A cranial vault asymmetry of {{c1::9}} mm or greater is outside the normal range.
+rsIcjy/KmL	A	i0	t0	The first-line treatment of deformational plagiocephaly with torticollis in a young infant is {{c1::repositioning and physical therapy}}.
+1rh/oL94E3	A	i0	t0	Helmet therapy for deformational plagiocephaly improves {{c1::head shape}} but has no proven functional or developmental benefit.
+gQB6BCD3Kz	A	i0	t0	Helmet orthosis is indicated for moderate deformational flattening in infants older than {{c1::4}} months.
+qeBlqbzKqK	A	i0	t0	Apert syndrome is caused by mutation of {{c1::FGFR2}} and features bicoronal synostosis with complex {{c2::syndactyly}} of hands and feet.
+E04Ui5vYeg	A	i0	t0	Crouzon syndrome is caused by mutation of {{c1::FGFR2}} and has {{c2::normal}} hands and feet.
+b2/oqlIKU6	A	i0	t0	Pfeiffer syndrome features craniosynostosis with broad {{c1::thumbs and great toes}}.
+7/fwaUNykk	A	i0	t0	Saethre-Chotzen syndrome is caused by mutation of {{c1::TWIST1}} and is distinguished by eyelid {{c2::ptosis}} and a low frontal hairline.
+FeMpWPOpfZ	A	i0	t0	Carpenter syndrome is autosomal {{c1::recessive}}, caused by {{c2::RAB23}}, with craniosynostosis and preaxial polydactyly.
+thoLIOYwMi	A	i0	t0	{{c1::Exorbitism}} is globe protrusion from decreased bony orbital volume, as in Apert and Crouzon syndromes.
+y3Tyc7SLSg	A	i0	t0	Crouzon syndrome with both raised intracranial pressure and sleep apnea is best treated with a {{c1::monobloc}} frontofacial advancement.
+
+# chapter 26 Nonsyndromic Craniosynostosis Deformational Plagiocephaly | PENDING | notes 113 | no image 57 | scope figures 181, open 178 | tables open 11 of 11
+scope: grabb 26, janis 26, michigan 27, neligan V3-25.1, neligan V3-25.2, neligan V3-25.3, neligan V3-25.4, review_prs 6, optech P2-01, optech P2-02, optech P2-03, optech P2-04, optech P2-05, optech P2-06, optech P2-07, optech P2-08, optech P2-09, optech P2-15
+## grabb9:26
+  grabb9:26:26.1	p770	CT images of a normal newborn cranium with widely patent
+  grabb9:26:26.3	p772	Classification and causes of craniosynostosis in a prospectively
+  grabb9:26:26.4	p773	Three-dimensional reconstruction of a patient at 8 years of age
+  grabb9:26:26.5	p774	Before (left) and after (right) three-dimensional CT
+  grabb9:26:26.6	p776	Fundoscopy showing normal optic nerve (left) and papilledema
+  grabb9:26:26.7	p777	Axial CT scan image (right) and intraoperative (left) appearance
+  grabb9:26:26.8	p781	A and B. Harvest of particulate graft from the endocortical
+  grabb9:26:26.9	p782	A. Three-dimensional CT reconstruction of a patient with sagittal
+  grabb9:26:26.10	p783	Anteroposterior and lateral views of a spring-medicated
+  grabb9:26:26.11	p784	A and B. Exposure of the entire cranium in the supine position.
+  grabb9:26:26.12	p784	Preoperative (A) and immediate postoperative (B) pictures of a
+  grabb9:26:26.13	p785	Three-dimensional reconstruction showing the cuts and
+  grabb9:26:26.14	p786	Three-dimensional reconstruction of a patient with metopic
+  grabb9:26:26.15	p787	Patient with metopic craniosynostosis. A. Preoperative. B.
+  grabb9:26:26.17	p789	Preoperative three-dimensional CT reconstructions of a patient
+  grabb9:26:26.18	p790	Posterior view of a patient with right lambdoid craniosynostosis.
+  grabb9:26:26.19	p791	Patient with left unilateral lambdoid craniosynostosis. Frontal
+  grabb9:26:26.20	p793	Right posterior deformational plagiocephaly. Vertex (A) and
+  grabb9:26:26.21	p794	Patient with deformational brachycephaly.
+  grabb9:26:26.22	p795	Left-sided tangential flattening (deformational scaphocephaly).
+  grabb9:26:26.23	p796	How plagiocephaly develops. Head position preference, almost
+  grabb9:26:26.25	p798	Patient with deformational plagiocephaly (A) after correction
+  grabb9:26:26.26	p799	Patient with cranial orthotic.
+  grabb9:26:26.27	p801	Teenager with untreated right deformational plagiocephaly. Top
+## janis3:26
+  janis3:26:26.1	p361	Cranial
+  janis3:26:26.2	p364	Skull shapes and aﬀected sutures in craniosynostosis. (Adapted
+  janis3:26:26.3	p367	A 2-year-old boy with untreated Crouzon syndrome showing exorbitism,
+  janis3:26:26.4	p368	A, A 4-week-old child with Apert syndrome. B, Complex syndactyly is
+  janis3:26:26.5	p369	Cloverleaf skull deformity in a patient with Pfeiﬀer syndrome.
+  janis3:26:26.6	p372	The progress of distraction osteogenesis
+  janis3:26:26.7	p372	Fronto-orbital
+  janis3:26:26.8	p374	Fronto-orbital advancement with or without
+## michigan2:27
+  michigan2:27:27.1	p280	Major bones, fontanelles, and cranial sutures of the newborn skull as seen from
+  michigan2:27:27.2	p283	Distinguishing features of deformational and synostotic plagiocephaly.
+  michigan2:27:27.3	p284	A: Apert syndrome. B: Crouzon’s syndrome. C: Treacher–Collins syndrome.
+  michigan2:27:27.4	p287	Tessier classification of craniofacial clefts.
+## neligan5_3:V3-25.1
+  neligan5_3:V3-25.1:25.1.1	p961	Image from Vesalius’s De Humani
+  neligan5_3:V3-25.1:25.1.2	p962	Virchow’s law of skull growth across sutures. Cranial sutures allow for expansion and growth at right angles t
+  neligan5_3:V3-25.1:25.1.3	p963	(A,B) Images of the earliest known case of left lambdoid craniosynostosis from the Middle Pleistocene era date
+  neligan5_3:V3-25.1:25.1.4	p964	Embryology of the craniofacial skeleton. Endochondral bone makes up most of the cranial base. Membranous bone 
+  neligan5_3:V3-25.1:25.1.5	p965	Embryology of the craniofacial skeleton with contributions from
+  neligan5_3:V3-25.1:25.1.6	p965	Anatomy of the infant craniofacial skeleton.
+  neligan5_3:V3-25.1:25.1.7	p966	Four sutural arches of the neonatal skull composed of major and minor sutures: sagittal, coronal, lambdoid and
+  neligan5_3:V3-25.1:25.1.8	p967	Anatomy of the deep venous sinuses of the brain.
+  neligan5_3:V3-25.1:25.1.9	p969	Craniosynostosis gene network. The diagram shows known and predicted interactions among candidate genes implic
+  neligan5_3:V3-25.1:25.1.10	p971	FGF signaling network. A typical FGFR gene encodes a tyrosine kinase (TK) receptor. This receptor has an extra
+  neligan5_3:V3-25.1:25.1.11	p972	Cranial suture complex demonstrating the balance of pro-osteogenic and anti-osteogenic mediators to maintain p
+  neligan5_3:V3-25.1:25.1.12	p974	Indicators of elevated ICP. CT scans show areas of mild bone thinning (A) and endocranial scalloping (B); more
+  neligan5_3:V3-25.1:25.1.13	p975	Venous anomalies are commonly seen in syndromic craniosynostosis. Hypoplasia of the transverse sinus may be un
+  neligan5_3:V3-25.1:25.1.15	p980	An infant with sagittal synostosis. (A–C) Clinical images show forehead bossing with bitemporal narrowing, elo
+  neligan5_3:V3-25.1:25.1.16	p981	Metopic synostosis in an infant male. (A–F) Midline forehead ridging is associated with bitemporal narrowing a
+  neligan5_3:V3-25.1:25.1.17	p982	Physiologic ridging of the metopic suture in an infant with no
+  neligan5_3:V3-25.1:25.1.18	p983	(A–G) Left unicoronal synostosis in an infant. The nasal bridge points to the side of the affected suture. The
+  neligan5_3:V3-25.1:25.1.19	p984	Harlequin-eye finding due to elevation of the sphenoid wing in the orbital roof. Normal (left), unicoronal (mi
+  neligan5_3:V3-25.1:25.1.20	p984	Bilateral coronal synostosis is usually associated with a syndrome but can occur in an isolated manner. (A–C) 
+  neligan5_3:V3-25.1:25.1.21	p985	(A–G) Lambdoid synostosis in an infant. Classically the appearance of a “wind-swept” head away from the site o
+  neligan5_3:V3-25.1:25.1.22	p986	Differentiation of deformational plagiocephaly from lambdoid synostosis. The skull has a parallelogram shape w
+  neligan5_3:V3-25.1:25.1.23	p988	(A–F) A young boy with severe cranial vault asymmetry due to a combination of sagittal and left coronal multip
+  neligan5_3:V3-25.1:25.1.24	p989	Fusion of the sagittal and lambdoid sutures is known as Mercedes-Benz synostosis. This child has a degree of a
+  neligan5_3:V3-25.1:25.1.25	p990	(A,B) A newborn boy with tri-lobar Kleeblattschädel skull deformity due to multiple-suture synostosis characte
+  neligan5_3:V3-25.1:25.1.26	p991	Fusion of the left frontosphenoidal suture in an infant (A,B). Ipsilateral forehead flattening and periorbital
+  neligan5_3:V3-25.1:25.1.27	p992	(A–G) This infant girl presents with bicoronal synostosis and turribrachycephaly and was determined to have th
+  neligan5_3:V3-25.1:25.1.28	p993	(A–H) Saethre–Chotzen syndrome in a young girl is characterized by the presence of ptosis, ear anomalies, and 
+  neligan5_3:V3-25.1:25.1.29	p994	(A–E) Apert syndrome with a biconcave shape with a small beak nose, exorbitism due to shallow orbits, downslan
+  neligan5_3:V3-25.1:25.1.30	p995	Crouzon syndrome in a 3-year-old boy characterized by exorbitism and midface retrusion (A,B). Patients with Cr
+  neligan5_3:V3-25.1:25.1.31	p996	Pfeiffer syndrome can be phenotypically difficult to distinguish from Crouzon syndrome. This 3-year-old girl h
+  neligan5_3:V3-25.1:25.1.32	p997	(A–E) Craniofrontonasal dysplasia in a 10-month-old girl with right coronal synostosis and hypertelorism. This
+## neligan5_3:V3-25.2
+  neligan5_3:V3-25.2:25.2.1	p1004	Spring-mediated cranioplasty. 3.5-month-old male presenting with characteristic scaphocephaly consistent with 
+  neligan5_3:V3-25.2:25.2.2	p1006	Bifrontal orbital advancement and remodeling in severe trigonocephaly.
+  neligan5_3:V3-25.2:25.2.3	p1008	Anterior two-thirds bandeau elevation in unicoronal craniosynostosis.
+  neligan5_3:V3-25.2:25.2.4	p1009	Distraction osteogenesis in unilateral coronal craniosynostosis.
+  neligan5_3:V3-25.2:25.2.5	p1010	Bifrontal orbital advancement and remodeling in bicoronal
+  neligan5_3:V3-25.2:25.2.6	p1011	Switch cranioplasty for unilateral lambdoid craniosynostosis. Preoperative evaluation of a female infant with 
+  neligan5_3:V3-25.2:25.2.7	p1017	Virtually planning complex cranial vault expansion. Preoperative three-dimensional CT imaging depicts an unusu
+  neligan5_3:V3-25.2:25.2.8	p1019	Contouring cranioplasty for aesthetic correction. Preoperative examination reveals asymmetric forehead contour
+## neligan5_3:V3-25.3
+  neligan5_3:V3-25.3:25.3.1	p1026	Representative CT scan reformats of patients with syndromic synostosis. (A) Crouzon syndrome, 18 months old, w
+  neligan5_3:V3-25.3:25.3.2	p1027	Clinical presentation of syndromic synostosis can vary from isolated bilateral coronal synostosis seen in Muen
+  neligan5_3:V3-25.3:25.3.21	p1027	(From Fearon JA. Syndromic synostosis. In: Neligan PC, ed. Plastic Surgery .4th ed. Elsevier; 2018.)
+  neligan5_3:V3-25.3:25.3.3	p1027	CT scan with colorized airway cast of a patient with Apert syndrome prior to midface advancement. The primary 
+  neligan5_3:V3-25.3:25.3.4	p1028	Patients with severe presentation of syndromic synostosis such as in Apert and Pfeiffer syndromes can have enl
+  neligan5_3:V3-25.3:25.3.5	p1028	Axial CT scan just above the level of the skull base in a patient
+  neligan5_3:V3-25.3:25.3.6	p1030	MRI scan of a patient with Crouzon syndrome and a Chiari malformation (arrow) before at age 5 months (A) and a
+  neligan5_3:V3-25.3:25.3.7	p1030	Posterior skull view of a 5-month-old
+  neligan5_3:V3-25.3:25.3.8	p1031	Newborn with a severe Pfeiffer phenotype with early cephalocranial
+  neligan5_3:V3-25.3:25.3.9	p1031	Treatment progression of patient shown in Fig. 25.3.8 illustrating the concept of “surfing the bone pressure w
+  neligan5_3:V3-25.3:25.3.10	p1032	(A) Intraoperative image and (B) postoperative CT scan of a Pfeiffer patient who underwent urgent strip cranie
+  neligan5_3:V3-25.3:25.3.11	p1033	For syndromic patients with severe cephalocranial
+  neligan5_3:V3-25.3:25.3.12	p1034	Lateral head radiograph of a patient with Apert syndrome at the
+  neligan5_3:V3-25.3:25.3.13	p1036	Three-dimensional CT scan images of the skull base of a patient with Crouzon syndrome (A) before, (B) immediat
+  neligan5_3:V3-25.3:25.3.14	p1037	(A) CT scan image of a 15-year-old female patient with untreated Crouzon syndrome with brachycephaly, a vertex
+  neligan5_3:V3-25.3:25.3.15	p1037	Skull base images of a patient with Crouzon
+  neligan5_3:V3-25.3:25.3.16	p1039	Profile views of a 9-year-old patient (A) before and (B) after Le Fort III midface distraction advancement. Th
+  neligan5_3:V3-25.3:25.3.17	p1040	(A) CT scan image of a patient with Apert syndrome with (B) simulated en bloc movement of a Le Fort III segmen
+  neligan5_3:V3-25.3:25.3.18	p1041	Artistic rendition of the Le Fort II distraction advancement with
+  neligan5_3:V3-25.3:25.3.19	p1041	Intraoral images of a patient with Crouzon syndrome who previously underwent Le Fort III midface advancement. 
+  neligan5_3:V3-25.3:25.3.20	p1042	Virtual surgical plans of a Le Fort I and bilateral sagittal split osteotomy (BSSO) procedure for the patient 
+## neligan5_3:V3-25.4
+  neligan5_3:V3-25.4:25.4.1	p1052	BMP signaling pathway in craniosynostosis. BMP receptors are stimulated by BMP ligands, inducing phosphorylati
+  neligan5_3:V3-25.4:25.4.2	p1055	Jacobian mapping. Comparison of average maps between sagittal NSC (sNSC) and controls (left) reveals no pronou
+  neligan5_3:V3-25.4:25.4.3	p1056	Diffusion tensor imaging. Map of mean diffusivity in children with sagittal NSC compared to controls (P <0.05)
+  neligan5_3:V3-25.4:25.4.4	p1056	Functional mapping in sagittal craniosynostosis. Map showing the network connections for isolated sagittal cra
+  neligan5_3:V3-25.4:25.4.5	p1058	Event-related potential waveforms. Aggregate ERP waveforms
+## review_prs:6
+  review_prs:6:6.1	p62	Normal sutures and fontanels. Posterior and lateral views of a three-dimensional computed tomog-
+  review_prs:6:6.2	p62	Fusing sutures. Three-dimensional computed tomography: (A) normal suture, (B) fusing suture that has
+  review_prs:6:6.3	p63	Characteristic skull shape depending on sutural involvement in
+  review_prs:6:6.4	p64	Vertex views. (A) Right-sided deformational plagiocephaly exhibiting a parallelogram head shape.
+  review_prs:6:6.5	p65	Apert syndrome. (A) Lateral view of a child with Apert syndrome. (B) Syndactyly of the hand.
+  review_prs:6:6.6	p65	Pfeiffer syndrome. (A) Lateral view. (B) Great toe anomalies. (Reprinted from Zitelli BJ, McIntire SC,
+  review_prs:6:6.7	p65	Crouzon syndrome. Frontal view. (Reprinted from Zitelli BJ,
+  review_prs:6:6.8	p66	Pruzansky classification of the mandibular deformity, as modified by Kaban et al. (A) Type I: man-
+  review_prs:6:6.9	p68	(A) A 7-year-old boy with Treacher Collins syndrome presenting with severe coloboma of the lower
+## optech3:P2-01
+  optech3:P2-01:T1	p1185	A, B. Preferred incision line is placed
+  optech3:P2-01:T2	p1187	Location of bur holes relative to fused
+  optech3:P2-01:T3	p1188	Supraorbital rim osteotomy. A. Orbital
+  optech3:P2-01:T4	p1192	A. Resorbable plate for anterior bony
+  optech3:P2-01:T5	p1193	The absorbable plate is fixed anteriorly
+## optech3:P2-02
+  optech3:P2-02:1	p1204	Female infant with right unicoronal synostosis at
+  optech3:P2-02:T1	p1207	A. Osteotomies for unicoronal
+  optech3:P2-02:T2	p1209	A. Osteotomies for metopic synostosis
+  optech3:P2-02:T3	p1210	When fixating distractors for correction
+  optech3:P2-02:3	p1213	A. Postoperative periorbital aesthetics. B,C. At
+  optech3:P2-02:4	p1214	Girl with metopic synostosis. Preoperative
+## optech3:P2-03
+  optech3:P2-03:1	p1218	Aerial view of infant’s skull showing calvarial
+  optech3:P2-03:2	p1219	Aerial view of two forms of right posterior
+  optech3:P2-03:3	p1221	Schematic of cranial width, cranial AP length,
+  optech3:P2-03:4	p1222	Posterior skull anatomy showing cranial
+  optech3:P2-03:5	p1223	Posterior coronal view of 3D CT scan of infant
+  optech3:P2-03:6	p1225	Prone positioning on a well-padded horseshoe
+  optech3:P2-03:T1	p1229	Inverse transpositions rotate each bone
+  optech3:P2-03:T2	p1230	AP transposition of segments A (vertex)
+  optech3:P2-03:T3	p1232	A. Occipital bandeau harvested from
+  optech3:P2-03:T4	p1234	A. For syndromic associated
+## optech3:P2-04
+  optech3:P2-04:1	p1243	CT scan images of a 4-month-old patient with
+  optech3:P2-04:2	p1245	A patient with Apert syndrome prior to posterior
+  optech3:P2-04:3	p1247	A. The patient’s face and forehead are
+  optech3:P2-04:T1	p1248	The inferior portion of the
+  optech3:P2-04:T2	p1250	Transparent CT scan images of a
+  optech3:P2-04:T3	p1251	The extension arms of the distraction
+## optech3:P2-05
+  optech3:P2-05:1	p1257	Preoperative views: frontal (A), left profile (B),
+  optech3:P2-05:2	p1258	Preoperative skull shape, in comparison with the
+  optech3:P2-05:T1	p1260	The child is placed in a supine position,
+  optech3:P2-05:T2	p1261	A. Design of anterior-based pericranial
+  optech3:P2-05:T3	p1262	A. The new bandeau is designed,
+  optech3:P2-05:T4	p1264	A. Tessier bone bender is used to
+  optech3:P2-05:T5	p1265	The skull base is widened by creating
+  optech3:P2-05:T6	p1266	A. The new bandeau and remodeled
+  optech3:P2-05:3	p1269	Six months postoperative views: frontal (A),
+## optech3:P2-06
+  optech3:P2-06:1	p1271	A. Cranial sutures. B. Most common types of
+  optech3:P2-06:3	p1275	Sphinx positioning with appropriate padding. (©
+  optech3:P2-06:T1	p1277	A. S-shaped incision used for the open
+  optech3:P2-06:T2	p1277	A,B. Springs are selected and placed in
+  optech3:P2-06:T3	p1279	A. Local anesthetic is injected over the
+  optech3:P2-06:T4	p1282	A. Patient is positioned prone in the
+  optech3:P2-06:T5	p1282	A. Springs are inserted through the W
+  optech3:P2-06:4	p1285	Laser scan in use (A) and resultant scans (B, C)
+## optech3:P2-07
+  optech3:P2-07:1	p1288	Anatomy of normal skull bones and suture (left)
+  optech3:P2-07:2	p1289	CT scan with 3D reconstruction of the head
+  optech3:P2-07:3	p1290	Prone positioning with horseshoe headrest.
+  optech3:P2-07:T1	p1293	A,B. Intraoperative markings of the skull
+  optech3:P2-07:4	p1295	Dynamics of transparietal posterior vault
+  optech3:P2-07:5	p1296	CT scan at full distraction after consolidation.
+## optech3:P2-08
+  optech3:P2-08:1	p1299	Francine Gourdin’s drawings of Dr. Tessier’s first
+  optech3:P2-08:2	p1301	Dr. Tessier’s drawings of the osteotomies (A)
+  optech3:P2-08:3	p1303	These results show Dr. Tessier’s ability to treat a
+  optech3:P2-08:4	p1304	This patient underwent a monobloc facial
+  optech3:P2-08:T1	p1306	Normal eyelids cannot be retracted
+  optech3:P2-08:T2	p1308	A. The method of monobloc frontofacial
+  optech3:P2-08:T3	p1309	A. Intraoperative photo demonstrates
+  optech3:P2-08:T4	p1311	Monobloc frontofacial advancement (A)
+  optech3:P2-08:5	p1314	A1-A3. Frontal view of one of Dr. Tessier’s
+  optech3:P2-08:6	p1314	This patient has Crouzon syndrome as well as a
+  optech3:P2-08:7	p1315	A. Preoperative view of a patient with Apert’s
+## optech3:P2-09
+  optech3:P2-09:1	p1320	Significant exorbitism due to maxillary
+  optech3:P2-09:T1	p1324	A. Subperiosteal dissection of the orbit.
+  optech3:P2-09:T2	p1330	A. Placement of Rowe disimpaction
+## optech3:P2-15
+  optech3:P2-15:1	p1396	Sutures and fontanelles of the skull. A. Met,
+  optech3:P2-15:2	p1400	A modified sphinx position is utilized to address
+  optech3:P2-15:T1	p1402	A. Sagittal craniosynostosis. The
+  optech3:P2-15:T2	p1405	A. A craniotomy is developed to permit
+  table grabb9:26:tbl26.1
+  table janis3:26:tbl26.1
+  table michigan2:27:tbl27.1
+  table neligan5_3:V3-25.1:tbl25.1.2
+  table neligan5_3:V3-25.1:tbl25.1.1
+  table neligan5_3:V3-25.1:tbl25.1.3
+  table neligan5_3:V3-25.1:tbl25.1.4
+  table neligan5_3:V3-25.4:tbl25.4.1
+  table review_prs:6:tbl6.1
+  table review_prs:6:tbl6.2
+  table review_prs:6:tbl6.3

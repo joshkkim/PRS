@@ -1,0 +1,7 @@
+# note: no numbered figures indexed for neligan V5-12
+figures: {'scope': ['grabb 62', 'janis 49', 'janis 51', 'janis 52', 'janis 53', 'michigan 36', 'review_prs 11', 'prs_essentials 18', 'netter 194', 'netter 416', 'neligan V5-1', 'neligan V5-2', 'neligan V5-3', 'neligan V5-5', 'neligan V5-6', 'neligan V5-7', 'neligan V5-10', 'neligan V5-11', 'neligan V5-12', 'neligan V5-13', 'neligan V5-14', 'optech P4-01', 'optech P4-02', 'optech P4-03', 'optech P4-04', 'optech P4-06'], 'figures': 216, 'on_card': 167, 'omitted': 49, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 62', 'janis 49', 'janis 51', 'janis 52', 'janis 53', 'michigan 36', 'review_prs 11', 'prs_essentials 18', 'netter 194', 'netter 416', 'neligan V5-1', 'neligan V5-2', 'neligan V5-3', 'neligan V5-5', 'neligan V5-6', 'neligan V5-7', 'neligan V5-10', 'neligan V5-11', 'neligan V5-12', 'neligan V5-13', 'neligan V5-14', 'optech P4-01', 'optech P4-02', 'optech P4-03', 'optech P4-04', 'optech P4-06'], 'tables': 20, 'on_card': 19, 'omitted': 1, 'open': 0}
+ch062: NEW 109 (stem median 97, max 143) | UPDATED 85 (text-changed 0) | FAILS 0 | WARN 0
+
+
+test import: {'new': 68, 'updated': 126, 'duplicate': 0, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 162325 KB

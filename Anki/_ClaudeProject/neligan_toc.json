@@ -1,0 +1,1962 @@
+{
+ "V1-1": {
+  "part": "Vol 1 – Principles",
+  "title": "Plastic surgery and innovation in medicine",
+  "start": 52,
+  "book": "neligan5_1",
+  "end": 61
+ },
+ "V1-2": {
+  "part": "Vol 1 – Principles",
+  "title": "History of reconstructive and aesthetic surgery",
+  "start": 62,
+  "book": "neligan5_1",
+  "end": 78
+ },
+ "V1-3": {
+  "part": "Vol 1 – Principles",
+  "title": "Applying psychology to routine plastic surgery practice",
+  "start": 79,
+  "book": "neligan5_1",
+  "end": 87
+ },
+ "V1-4": {
+  "part": "Vol 1 – Principles",
+  "title": "The role of ethics in plastic surgery and medico-legal issues in plastic surgery",
+  "start": 88,
+  "book": "neligan5_1",
+  "end": 93
+ },
+ "V1-5": {
+  "part": "Vol 1 – Principles",
+  "title": "Business principles for plastic surgeons",
+  "start": 94,
+  "book": "neligan5_1",
+  "end": 119
+ },
+ "V1-6": {
+  "part": "Vol 1 – Principles",
+  "title": "Value-based healthcare",
+  "start": 120,
+  "book": "neligan5_1",
+  "end": 126
+ },
+ "V1-7": {
+  "part": "Vol 1 – Principles",
+  "title": "Digital photography in plastic surgery",
+  "start": 127,
+  "book": "neligan5_1",
+  "end": 144
+ },
+ "V1-8": {
+  "part": "Vol 1 – Principles",
+  "title": "Pre- and intra-operative imaging for plastic surgery",
+  "start": 145,
+  "book": "neligan5_1",
+  "end": 160
+ },
+ "V1-9": {
+  "part": "Vol 1 – Principles",
+  "title": "Patient safety in plastic surgery",
+  "start": 161,
+  "book": "neligan5_1",
+  "end": 169
+ },
+ "V1-10": {
+  "part": "Vol 1 – Principles",
+  "title": "Anesthesia and pain management in plastic surgery",
+  "start": 170,
+  "book": "neligan5_1",
+  "end": 187
+ },
+ "V1-11": {
+  "part": "Vol 1 – Principles",
+  "title": "Evidence-based medicine and health services research in plastic surgery",
+  "start": 188,
+  "book": "neligan5_1",
+  "end": 211
+ },
+ "V1-12": {
+  "part": "Vol 1 – Principles",
+  "title": "Patient-reported outcomes in plastic surgery",
+  "start": 212,
+  "book": "neligan5_1",
+  "end": 224
+ },
+ "V1-13": {
+  "part": "Vol 1 – Principles",
+  "title": "Health services research in plastic surgery",
+  "start": 225,
+  "book": "neligan5_1",
+  "end": 234
+ },
+ "V1-14": {
+  "part": "Vol 1 – Principles",
+  "title": "Principles of cancer management",
+  "start": 235,
+  "book": "neligan5_1",
+  "end": 247
+ },
+ "V1-15": {
+  "part": "Vol 1 – Principles",
+  "title": "Wound healing",
+  "start": 248,
+  "book": "neligan5_1",
+  "end": 275
+ },
+ "V1-16": {
+  "part": "Vol 1 – Principles",
+  "title": "Scar prevention, treatment, and revision",
+  "start": 276,
+  "book": "neligan5_1",
+  "end": 298
+ },
+ "V1-17": {
+  "part": "Vol 1 – Principles",
+  "title": "Skin grafting",
+  "start": 299,
+  "book": "neligan5_1",
+  "end": 315
+ },
+ "V1-18": {
+  "part": "Vol 1 – Principles",
+  "title": "Tissue engineering",
+  "start": 316,
+  "book": "neligan5_1",
+  "end": 333
+ },
+ "V1-19": {
+  "part": "Vol 1 – Principles",
+  "title": "Repair, grafting, and engineering of cartilage",
+  "start": 334,
+  "book": "neligan5_1",
+  "end": 365
+ },
+ "V1-20": {
+  "part": "Vol 1 – Principles",
+  "title": "Repair and grafting of bone",
+  "start": 366,
+  "book": "neligan5_1",
+  "end": 407
+ },
+ "V1-21": {
+  "part": "Vol 1 – Principles",
+  "title": "Repair and grafting of peripheral nerve",
+  "start": 408,
+  "book": "neligan5_1",
+  "end": 424
+ },
+ "V1-22": {
+  "part": "Vol 1 – Principles",
+  "title": "Repair and grafting fat and adipose tissue",
+  "start": 425,
+  "book": "neligan5_1",
+  "end": 440
+ },
+ "V1-23": {
+  "part": "Vol 1 – Principles",
+  "title": "Vascular territories",
+  "start": 441,
+  "book": "neligan5_1",
+  "end": 494
+ },
+ "V1-24": {
+  "part": "Vol 1 – Principles",
+  "title": "Flap physiology, classification, and applications",
+  "start": 495,
+  "book": "neligan5_1",
+  "end": 571
+ },
+ "V1-25": {
+  "part": "Vol 1 – Principles",
+  "title": "Principles and techniques of microvascular surgery",
+  "start": 572,
+  "book": "neligan5_1",
+  "end": 608
+ },
+ "V1-26": {
+  "part": "Vol 1 – Principles",
+  "title": "Tissue expansion and implants",
+  "start": 609,
+  "book": "neligan5_1",
+  "end": 622
+ },
+ "V1-27": {
+  "part": "Vol 1 – Principles",
+  "title": "Principles of radiation therapy",
+  "start": 623,
+  "book": "neligan5_1",
+  "end": 653
+ },
+ "V1-28": {
+  "part": "Vol 1 – Principles",
+  "title": "Lymphedema: pathophysiology and basic science",
+  "start": 654,
+  "book": "neligan5_1",
+  "end": 676
+ },
+ "V1-29": {
+  "part": "Vol 1 – Principles",
+  "title": "Benign and malignant nonmelanocytic tumors of the skin and soft tissue",
+  "start": 677,
+  "book": "neligan5_1",
+  "end": 709
+ },
+ "V1-30": {
+  "part": "Vol 1 – Principles",
+  "title": "Melanoma",
+  "start": 710,
+  "book": "neligan5_1",
+  "end": 736
+ },
+ "V1-31": {
+  "part": "Vol 1 – Principles",
+  "title": "Implants and biomaterials",
+  "start": 737,
+  "book": "neligan5_1",
+  "end": 751
+ },
+ "V1-32": {
+  "part": "Vol 1 – Principles",
+  "title": "Transplantation in plastic surgery",
+  "start": 752,
+  "book": "neligan5_1",
+  "end": 770
+ },
+ "V1-33": {
+  "part": "Vol 1 – Principles",
+  "title": "Technology innovation in plastic surgery: a practical guide for the surgeon innovator",
+  "start": 771,
+  "book": "neligan5_1",
+  "end": 787
+ },
+ "V1-34": {
+  "part": "Vol 1 – Principles",
+  "title": "Robotics in plastic surgery",
+  "start": 788,
+  "book": "neligan5_1",
+  "end": 802
+ },
+ "V1-35": {
+  "part": "Vol 1 – Principles",
+  "title": "Digital technology in plastic surgery",
+  "start": 803,
+  "book": "neligan5_1",
+  "end": 822
+ },
+ "V1-36": {
+  "part": "Vol 1 – Principles",
+  "title": "Aesthetic improvement through noninvasive technologies",
+  "start": 823,
+  "book": "neligan5_1",
+  "end": 829
+ },
+ "V1-37": {
+  "part": "Vol 1 – Principles",
+  "title": "Education and teaching in plastic surgery",
+  "start": 830,
+  "book": "neligan5_1",
+  "end": 836
+ },
+ "V1-38": {
+  "part": "Vol 1 – Principles",
+  "title": "Global plastic surgery",
+  "start": 837,
+  "book": "neligan5_1",
+  "end": 847
+ },
+ "V1-39": {
+  "part": "Vol 1 – Principles",
+  "title": "Gender-affirming surgery",
+  "start": 848,
+  "book": "neligan5_1",
+  "end": 867
+ },
+ "V2-1": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Managing the aesthetic surgery patient",
+  "start": 52,
+  "book": "neligan5_2",
+  "end": 85
+ },
+ "V2-2": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Principles of practice management and social media for cosmetic surgery",
+  "start": 86,
+  "book": "neligan5_2",
+  "end": 91
+ },
+ "V2-3": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Essential elements of patient safety in aesthetic plastic surgery",
+  "start": 92,
+  "book": "neligan5_2",
+  "end": 100
+ },
+ "V2-4": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Pain management in plastic surgery",
+  "start": 101,
+  "book": "neligan5_2",
+  "end": 111
+ },
+ "V2-5": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Anatomic blocks of the face and neck",
+  "start": 112,
+  "book": "neligan5_2",
+  "end": 121
+ },
+ "V2-6": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Local anesthesia",
+  "start": 122,
+  "book": "neligan5_2",
+  "end": 127
+ },
+ "V2-7": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Non-surgical skin care and rejuvenation",
+  "start": 128,
+  "book": "neligan5_2",
+  "end": 134
+ },
+ "V2-8.1": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Editors’ perspective: injectables and non-surgical resurfacing techniques",
+  "start": 135,
+  "book": "neligan5_2",
+  "end": 135
+ },
+ "V2-8.2": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Injectables and resurfacing techniques: Soft-tissue fillers",
+  "start": 136,
+  "book": "neligan5_2",
+  "end": 158
+ },
+ "V2-8.3": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Injectables and resurfacing techniques: Botulinum toxin/neurotoxins",
+  "start": 159,
+  "book": "neligan5_2",
+  "end": 171
+ },
+ "V2-8.4": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Injectables and resurfacing techniques: Lasers in aesthetic surgery",
+  "start": 172,
+  "book": "neligan5_2",
+  "end": 185
+ },
+ "V2-8.5": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Injectables and resurfacing techniques: Chemical peels",
+  "start": 186,
+  "book": "neligan5_2",
+  "end": 208
+ },
+ "V2-8.6": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Minimally invasive multimodal facial rejuvenation",
+  "start": 209,
+  "book": "neligan5_2",
+  "end": 221
+ },
+ "V2-9.1": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Editors’ perspective: surgical facial rejuvenation",
+  "start": 222,
+  "book": "neligan5_2",
+  "end": 222
+ },
+ "V2-9.2": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Facial anatomy and aging",
+  "start": 223,
+  "book": "neligan5_2",
+  "end": 243
+ },
+ "V2-9.3": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Principles and surgical approaches of facelift",
+  "start": 244,
+  "book": "neligan5_2",
+  "end": 287
+ },
+ "V2-9.4": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Facelift: Facial rejuvenation with loop sutures: the MACS lift and its derivatives",
+  "start": 288,
+  "book": "neligan5_2",
+  "end": 313
+ },
+ "V2-9.5": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Facelift: Platysma-SMAS plication",
+  "start": 314,
+  "book": "neligan5_2",
+  "end": 323
+ },
+ "V2-9.6": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Facelift: Lateral SMASectomy facelift",
+  "start": 324,
+  "book": "neligan5_2",
+  "end": 332
+ },
+ "V2-9.7": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Facelift: The extended SMAS technique in facial rejuvenation",
+  "start": 333,
+  "book": "neligan5_2",
+  "end": 350
+ },
+ "V2-9.8": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "High SMAS facelift: combined single flap lifting of the jawline, cheek, and midface",
+  "start": 351,
+  "book": "neligan5_2",
+  "end": 397
+ },
+ "V2-9.9": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "The lift-and-fill facelift",
+  "start": 398,
+  "book": "neligan5_2",
+  "end": 419
+ },
+ "V2-9.10": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Neck rejuvenation",
+  "start": 420,
+  "book": "neligan5_2",
+  "end": 442
+ },
+ "V2-9.11": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Male facelift",
+  "start": 443,
+  "book": "neligan5_2",
+  "end": 469
+ },
+ "V2-9.12": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Secondary facelift irregularities and the secondary facelift",
+  "start": 470,
+  "book": "neligan5_2",
+  "end": 515
+ },
+ "V2-9.13": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Perioral rejuvenation, including chin and genioplasty",
+  "start": 516,
+  "book": "neligan5_2",
+  "end": 530
+ },
+ "V2-9.14": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Facial feminization",
+  "start": 531,
+  "book": "neligan5_2",
+  "end": 553
+ },
+ "V2-10": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Editors’ perspective: brow and eye",
+  "start": 554,
+  "book": "neligan5_2",
+  "end": 554
+ },
+ "V2-11": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Forehead rejuvenation",
+  "start": 555,
+  "book": "neligan5_2",
+  "end": 574
+ },
+ "V2-12": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Endoscopic brow lift",
+  "start": 575,
+  "book": "neligan5_2",
+  "end": 587
+ },
+ "V2-13": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Blepharoplasty",
+  "start": 588,
+  "book": "neligan5_2",
+  "end": 621
+ },
+ "V2-14": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Secondary blepharoplasty",
+  "start": 622,
+  "book": "neligan5_2",
+  "end": 651
+ },
+ "V2-15": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Asian facial cosmetic surgery",
+  "start": 652,
+  "book": "neligan5_2",
+  "end": 704
+ },
+ "V2-16": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Facial fat grafting",
+  "start": 705,
+  "book": "neligan5_2",
+  "end": 713
+ },
+ "V2-17": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Editors’ perspective: nose",
+  "start": 714,
+  "book": "neligan5_2",
+  "end": 714
+ },
+ "V2-18": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Nasal analysis and anatomy",
+  "start": 715,
+  "book": "neligan5_2",
+  "end": 728
+ },
+ "V2-19": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Open technique rhinoplasty",
+  "start": 729,
+  "book": "neligan5_2",
+  "end": 763
+ },
+ "V2-20": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Closed technique rhinoplasty",
+  "start": 764,
+  "book": "neligan5_2",
+  "end": 810
+ },
+ "V2-21": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Airway issues and the deviated nose",
+  "start": 811,
+  "book": "neligan5_2",
+  "end": 828
+ },
+ "V2-22": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Secondary rhinoplasty",
+  "start": 829,
+  "book": "neligan5_2",
+  "end": 862
+ },
+ "V2-23": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Otoplasty and ear reduction",
+  "start": 863,
+  "book": "neligan5_2",
+  "end": 873
+ },
+ "V2-24": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Hair restoration",
+  "start": 874,
+  "book": "neligan5_2",
+  "end": 885
+ },
+ "V2-25.1": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Editors’ perspective: liposuction",
+  "start": 886,
+  "book": "neligan5_2",
+  "end": 886
+ },
+ "V2-25.2": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Liposuction: a comprehensive review of techniques and safety",
+  "start": 887,
+  "book": "neligan5_2",
+  "end": 913
+ },
+ "V2-25.3": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Correction of liposuction deformities with the SAFE liposuction technique",
+  "start": 914,
+  "book": "neligan5_2",
+  "end": 926
+ },
+ "V2-26": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Editors’ perspective: abdominal contouring",
+  "start": 927,
+  "book": "neligan5_2",
+  "end": 927
+ },
+ "V2-27": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Abdominoplasty",
+  "start": 928,
+  "book": "neligan5_2",
+  "end": 977
+ },
+ "V2-28": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Lipoabdominoplasty with anatomical definition: a new concept in abdominal aesthetic surgery",
+  "start": 978,
+  "book": "neligan5_2",
+  "end": 988
+ },
+ "V2-29": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Editors’ perspective: truncal contouring",
+  "start": 989,
+  "book": "neligan5_2",
+  "end": 989
+ },
+ "V2-30": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Bra-line back lift",
+  "start": 990,
+  "book": "neligan5_2",
+  "end": 996
+ },
+ "V2-31": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Belt lipectomy",
+  "start": 997,
+  "book": "neligan5_2",
+  "end": 1025
+ },
+ "V2-32": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Circumferential approaches to truncal contouring in massive weight loss patients: the lower lipo-bodylift",
+  "start": 1026,
+  "book": "neligan5_2",
+  "end": 1041
+ },
+ "V2-33": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Circumferential approaches to truncal contouring: autologous buttocks augmentation with purse-string gluteoplasty",
+  "start": 1042,
+  "book": "neligan5_2",
+  "end": 1049
+ },
+ "V2-34": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Circumferential approaches to truncal contouring: Lower bodylift with autologous gluteal flaps for augmentation and pre ...",
+  "start": 1050,
+  "book": "neligan5_2",
+  "end": 1067
+ },
+ "V2-35.1": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Editors’ perspective: buttock augmentations",
+  "start": 1068,
+  "book": "neligan5_2",
+  "end": 1068
+ },
+ "V2-35.2": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Buttock augmentation with implants",
+  "start": 1069,
+  "book": "neligan5_2",
+  "end": 1083
+ },
+ "V2-35.3": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Buttock shaping with fat grafting and liposuction",
+  "start": 1084,
+  "book": "neligan5_2",
+  "end": 1094
+ },
+ "V2-36": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Upper limb contouring",
+  "start": 1095,
+  "book": "neligan5_2",
+  "end": 1109
+ },
+ "V2-37": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Medial thigh",
+  "start": 1110,
+  "book": "neligan5_2",
+  "end": 1117
+ },
+ "V2-38": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Post-bariatric reconstruction",
+  "start": 1118,
+  "book": "neligan5_2",
+  "end": 1141
+ },
+ "V2-39": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Energy devices in aesthetic surgery",
+  "start": 1142,
+  "book": "neligan5_2",
+  "end": 1151
+ },
+ "V2-40": {
+  "part": "Vol 2 – Aesthetic",
+  "title": "Aesthetic genital surgery",
+  "start": 1152,
+  "book": "neligan5_2",
+  "end": 1178
+ },
+ "V3-1": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Management of craniomaxillofacial fractures",
+  "start": 52,
+  "book": "neligan5_3",
+  "end": 94
+ },
+ "V3-2": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Scalp and forehead reconstruction",
+  "start": 95,
+  "book": "neligan5_3",
+  "end": 108
+ },
+ "V3-3": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Aesthetic nasal reconstruction",
+  "start": 109,
+  "book": "neligan5_3",
+  "end": 195
+ },
+ "V3-4": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Auricular construction",
+  "start": 196,
+  "book": "neligan5_3",
+  "end": 225
+ },
+ "V3-5": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Secondary treatment of acquired cranio-orbital deformities",
+  "start": 226,
+  "book": "neligan5_3",
+  "end": 245
+ },
+ "V3-6.1": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Computerized surgical planning: introduction",
+  "start": 246,
+  "book": "neligan5_3",
+  "end": 247
+ },
+ "V3-6.2": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Three-dimensional virtual planning in orthognathic surgery",
+  "start": 248,
+  "book": "neligan5_3",
+  "end": 264
+ },
+ "V3-6.3": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Computerized surgical planning in head and neck reconstruction",
+  "start": 265,
+  "book": "neligan5_3",
+  "end": 280
+ },
+ "V3-7": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Introduction to post-oncologic reconstruction",
+  "start": 281,
+  "book": "neligan5_3",
+  "end": 282
+ },
+ "V3-8": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Overview of head and neck soft-tissue and bony tumors",
+  "start": 283,
+  "book": "neligan5_3",
+  "end": 313
+ },
+ "V3-9": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Post-oncologic midface reconstruction: the Memorial Sloan-Kettering Cancer Center and MD Anderson Cancer Center approach ...",
+  "start": 314,
+  "book": "neligan5_3",
+  "end": 326
+ },
+ "V3-10": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Local flaps for facial coverage",
+  "start": 327,
+  "book": "neligan5_3",
+  "end": 355
+ },
+ "V3-11": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Lip reconstruction",
+  "start": 356,
+  "book": "neligan5_3",
+  "end": 376
+ },
+ "V3-12": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Oral cavity, tongue, and mandibular reconstructions",
+  "start": 377,
+  "book": "neligan5_3",
+  "end": 411
+ },
+ "V3-13": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Hypopharyngeal, esophageal, and neck reconstruction",
+  "start": 412,
+  "book": "neligan5_3",
+  "end": 448
+ },
+ "V3-14": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Secondary facial reconstruction",
+  "start": 449,
+  "book": "neligan5_3",
+  "end": 473
+ },
+ "V3-15": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Facial paralysis",
+  "start": 474,
+  "book": "neligan5_3",
+  "end": 507
+ },
+ "V3-16": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Surgical management of facial pain, including migraines",
+  "start": 508,
+  "book": "neligan5_3",
+  "end": 520
+ },
+ "V3-17": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Facial feminization",
+  "start": 521,
+  "book": "neligan5_3",
+  "end": 564
+ },
+ "V3-18": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Embryology of the craniofacial complex",
+  "start": 565,
+  "book": "neligan5_3",
+  "end": 575
+ },
+ "V3-19.1": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Unilateral cleft lip: introduction",
+  "start": 576,
+  "book": "neligan5_3",
+  "end": 581
+ },
+ "V3-19.2": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Rotation advancement cheiloplasty",
+  "start": 582,
+  "book": "neligan5_3",
+  "end": 615
+ },
+ "V3-19.3": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Extended Mohler repair",
+  "start": 616,
+  "book": "neligan5_3",
+  "end": 627
+ },
+ "V3-19.4": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Anatomic subunit approximation approach to unilateral cleft lip repair",
+  "start": 628,
+  "book": "neligan5_3",
+  "end": 649
+ },
+ "V3-20": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Repair of bilateral cleft lip",
+  "start": 650,
+  "book": "neligan5_3",
+  "end": 672
+ },
+ "V3-21.1": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Cleft palate: introduction",
+  "start": 673,
+  "book": "neligan5_3",
+  "end": 677
+ },
+ "V3-21.2": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Straight line repair with intravelar veloplasty (IVVP)",
+  "start": 678,
+  "book": "neligan5_3",
+  "end": 685
+ },
+ "V3-21.3": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Double opposing Z-palatoplasty",
+  "start": 686,
+  "book": "neligan5_3",
+  "end": 694
+ },
+ "V3-21.4": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Buccal myomucosal flap palate repair",
+  "start": 695,
+  "book": "neligan5_3",
+  "end": 705
+ },
+ "V3-21.5": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "The buccal fat pad flap",
+  "start": 706,
+  "book": "neligan5_3",
+  "end": 714
+ },
+ "V3-21.6": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Oral fistula closure",
+  "start": 715,
+  "book": "neligan5_3",
+  "end": 724
+ },
+ "V3-21.7": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Alveolar clefts",
+  "start": 725,
+  "book": "neligan5_3",
+  "end": 735
+ },
+ "V3-21.8": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Orthodontics in cleft lip and palate management",
+  "start": 736,
+  "book": "neligan5_3",
+  "end": 780
+ },
+ "V3-21.9": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Velopharyngeal dysfunction",
+  "start": 781,
+  "book": "neligan5_3",
+  "end": 802
+ },
+ "V3-21.10": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Secondary deformities of the cleft lip, nose, and palate",
+  "start": 803,
+  "book": "neligan5_3",
+  "end": 829
+ },
+ "V3-21.11": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Cleft and craniofacial orthognathic surgery",
+  "start": 830,
+  "book": "neligan5_3",
+  "end": 881
+ },
+ "V3-22": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Pediatric facial fractures",
+  "start": 882,
+  "book": "neligan5_3",
+  "end": 902
+ },
+ "V3-23": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Orbital hypertelorism",
+  "start": 903,
+  "book": "neligan5_3",
+  "end": 925
+ },
+ "V3-24": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Craniofacial clefts",
+  "start": 926,
+  "book": "neligan5_3",
+  "end": 957
+ },
+ "V3-25.1": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Craniosynostosis: introduction",
+  "start": 958,
+  "book": "neligan5_3",
+  "end": 1001
+ },
+ "V3-25.2": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Nonsyndromic craniosynostosis",
+  "start": 1002,
+  "book": "neligan5_3",
+  "end": 1024
+ },
+ "V3-25.3": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Multisutural syndromic synostosis",
+  "start": 1025,
+  "book": "neligan5_3",
+  "end": 1050
+ },
+ "V3-25.4": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Neurosurgical and developmental issues in craniosynostosis",
+  "start": 1051,
+  "book": "neligan5_3",
+  "end": 1064
+ },
+ "V3-26": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Craniofacial microsomia",
+  "start": 1065,
+  "book": "neligan5_3",
+  "end": 1096
+ },
+ "V3-27": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Idiopathic progressive hemifacial atrophy",
+  "start": 1097,
+  "book": "neligan5_3",
+  "end": 1115
+ },
+ "V3-28": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Robin sequence",
+  "start": 1116,
+  "book": "neligan5_3",
+  "end": 1143
+ },
+ "V3-29": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Treacher Collins syndrome",
+  "start": 1144,
+  "book": "neligan5_3",
+  "end": 1157
+ },
+ "V3-30": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Congenital melanocytic nevi",
+  "start": 1158,
+  "book": "neligan5_3",
+  "end": 1177
+ },
+ "V3-31": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Vascular anomalies",
+  "start": 1178,
+  "book": "neligan5_3",
+  "end": 1202
+ },
+ "V3-32": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Pediatric chest and trunk deformities",
+  "start": 1203,
+  "book": "neligan5_3",
+  "end": 1218
+ },
+ "V3-33": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Pediatric tumors",
+  "start": 1219,
+  "book": "neligan5_3",
+  "end": 1234
+ },
+ "V3-34": {
+  "part": "Vol 3 – Craniofacial, Head and Neck Surgery and Pediatric Surgery",
+  "title": "Conjoined twins",
+  "start": 1235,
+  "book": "neligan5_3",
+  "end": 1246
+ },
+ "V4-1": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Comprehensive lower extremity anatomy",
+  "start": 52,
+  "book": "neligan5_4",
+  "end": 103
+ },
+ "V4-2": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Management of lower extremity trauma",
+  "start": 104,
+  "book": "neligan5_4",
+  "end": 131
+ },
+ "V4-3.1": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Lymphedema: introduction and editors’ perspective",
+  "start": 132,
+  "book": "neligan5_4",
+  "end": 134
+ },
+ "V4-3.2": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Imaging modalities for diagnosis and treatment of lymphedema",
+  "start": 135,
+  "book": "neligan5_4",
+  "end": 150
+ },
+ "V4-3.3": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Lymphaticovenular bypass",
+  "start": 151,
+  "book": "neligan5_4",
+  "end": 163
+ },
+ "V4-3.4": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Vascularized lymph node transplant",
+  "start": 164,
+  "book": "neligan5_4",
+  "end": 174
+ },
+ "V4-3.5": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Debulking strategies and procedures: liposuction of leg lymphedema",
+  "start": 175,
+  "book": "neligan5_4",
+  "end": 185
+ },
+ "V4-3.6": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Debulking strategies and procedures: excision",
+  "start": 186,
+  "book": "neligan5_4",
+  "end": 194
+ },
+ "V4-4": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Lower extremity sarcoma reconstruction",
+  "start": 195,
+  "book": "neligan5_4",
+  "end": 223
+ },
+ "V4-5": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Reconstructive surgery: lower extremity coverage",
+  "start": 224,
+  "book": "neligan5_4",
+  "end": 253
+ },
+ "V4-6.1": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Diagnosis, treatment, and prevention of lower extremity pain",
+  "start": 254,
+  "book": "neligan5_4",
+  "end": 265
+ },
+ "V4-6.2": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Targeted muscle reinnervation in the lower extremity",
+  "start": 266,
+  "book": "neligan5_4",
+  "end": 280
+ },
+ "V4-6.3": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Lower extremity pain: regenerative peripheral nerve interfaces",
+  "start": 281,
+  "book": "neligan5_4",
+  "end": 289
+ },
+ "V4-7": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Skeletal reconstruction",
+  "start": 290,
+  "book": "neligan5_4",
+  "end": 312
+ },
+ "V4-8": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Foot reconstruction",
+  "start": 313,
+  "book": "neligan5_4",
+  "end": 353
+ },
+ "V4-9.1": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Diabetic foot: introduction",
+  "start": 354,
+  "book": "neligan5_4",
+  "end": 360
+ },
+ "V4-9.2": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Diabetic foot: management of wounds and considerations in biomechanics and amputations",
+  "start": 361,
+  "book": "neligan5_4",
+  "end": 388
+ },
+ "V4-9.3": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Diabetic foot: management of vascularity and considerations in soft-tissue reconstruction",
+  "start": 389,
+  "book": "neligan5_4",
+  "end": 405
+ },
+ "V4-10": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Trunk anatomy",
+  "start": 406,
+  "book": "neligan5_4",
+  "end": 422
+ },
+ "V4-11": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Reconstruction of the chest",
+  "start": 423,
+  "book": "neligan5_4",
+  "end": 454
+ },
+ "V4-12": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Reconstruction of the posterior trunk",
+  "start": 455,
+  "book": "neligan5_4",
+  "end": 492
+ },
+ "V4-13": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Abdominal wall reconstruction",
+  "start": 493,
+  "book": "neligan5_4",
+  "end": 514
+ },
+ "V4-14.1": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Gender confirmation surgery: diagnosis and management",
+  "start": 515,
+  "book": "neligan5_4",
+  "end": 522
+ },
+ "V4-14.2": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Gender confirmation surgery, male to female: vaginoplasty",
+  "start": 523,
+  "book": "neligan5_4",
+  "end": 531
+ },
+ "V4-14.3": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Gender affirmation surgery, female to male: phalloplasty and correction of male genital defects",
+  "start": 532,
+  "book": "neligan5_4",
+  "end": 550
+ },
+ "V4-14.4": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Breast, chest wall, and facial considerations in gender affirmation",
+  "start": 551,
+  "book": "neligan5_4",
+  "end": 565
+ },
+ "V4-15": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Reconstruction of acquired vaginal defects",
+  "start": 566,
+  "book": "neligan5_4",
+  "end": 578
+ },
+ "V4-16": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Pressure sores",
+  "start": 579,
+  "book": "neligan5_4",
+  "end": 615
+ },
+ "V4-17": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Perineal reconstruction",
+  "start": 616,
+  "book": "neligan5_4",
+  "end": 629
+ },
+ "V4-18": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Burn, chemical, and electrical injuries",
+  "start": 630,
+  "book": "neligan5_4",
+  "end": 668
+ },
+ "V4-19": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Extremity burn reconstruction",
+  "start": 669,
+  "book": "neligan5_4",
+  "end": 693
+ },
+ "V4-20": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Management of the burned face and neck",
+  "start": 694,
+  "book": "neligan5_4",
+  "end": 724
+ },
+ "V4-21": {
+  "part": "Vol 4 – Lower Extremity, Trunk and Burns",
+  "title": "Pediatric burns",
+  "start": 725,
+  "book": "neligan5_4",
+  "end": 750
+ },
+ "V5-1": {
+  "part": "Vol 5 – Breast",
+  "title": "Preoperative assessment and planning of the aesthetic breast patient",
+  "start": 52,
+  "book": "neligan5_5",
+  "end": 64
+ },
+ "V5-2": {
+  "part": "Vol 5 – Breast",
+  "title": "Current status of breast implants",
+  "start": 65,
+  "book": "neligan5_5",
+  "end": 81
+ },
+ "V5-3": {
+  "part": "Vol 5 – Breast",
+  "title": "Primary breast augmentation with implants",
+  "start": 82,
+  "book": "neligan5_5",
+  "end": 106
+ },
+ "V5-4": {
+  "part": "Vol 5 – Breast",
+  "title": "Autologous fat transfer: fundamental principles and application for breast augmentation",
+  "start": 107,
+  "book": "neligan5_5",
+  "end": 125
+ },
+ "V5-5": {
+  "part": "Vol 5 – Breast",
+  "title": "Augmentation mastopexy",
+  "start": 126,
+  "book": "neligan5_5",
+  "end": 141
+ },
+ "V5-6": {
+  "part": "Vol 5 – Breast",
+  "title": "Mastopexy after massive weight loss",
+  "start": 142,
+  "book": "neligan5_5",
+  "end": 151
+ },
+ "V5-7": {
+  "part": "Vol 5 – Breast",
+  "title": "Prevention and management of complications following breast augmentation and mastopexy",
+  "start": 152,
+  "book": "neligan5_5",
+  "end": 163
+ },
+ "V5-8": {
+  "part": "Vol 5 – Breast",
+  "title": "Short scar breast reduction",
+  "start": 164,
+  "book": "neligan5_5",
+  "end": 193
+ },
+ "V5-9": {
+  "part": "Vol 5 – Breast",
+  "title": "Reduction mammaplasty with inverted-T techniques",
+  "start": 194,
+  "book": "neligan5_5",
+  "end": 219
+ },
+ "V5-10": {
+  "part": "Vol 5 – Breast",
+  "title": "Breast implant illness: diagnosis and management",
+  "start": 220,
+  "book": "neligan5_5",
+  "end": 226
+ },
+ "V5-11": {
+  "part": "Vol 5 – Breast",
+  "title": "Breast implant-associated anaplastic large cell lymphoma (BIA-ALCL): diagnosis and management",
+  "start": 227,
+  "book": "neligan5_5",
+  "end": 243
+ },
+ "V5-12": {
+  "part": "Vol 5 – Breast",
+  "title": "A critical analysis of irrigation solutions in breast surgery",
+  "start": 244,
+  "book": "neligan5_5",
+  "end": 254
+ },
+ "V5-13": {
+  "part": "Vol 5 – Breast",
+  "title": "Imaging and surveillance in patients with breast implants",
+  "start": 255,
+  "book": "neligan5_5",
+  "end": 264
+ },
+ "V5-14": {
+  "part": "Vol 5 – Breast",
+  "title": "Breast implant explantation: indications and strategies to optimize aesthetic outcomes",
+  "start": 265,
+  "book": "neligan5_5",
+  "end": 275
+ },
+ "V5-15": {
+  "part": "Vol 5 – Breast",
+  "title": "Management strategies for gynecomastia",
+  "start": 276,
+  "book": "neligan5_5",
+  "end": 284
+ },
+ "V5-16": {
+  "part": "Vol 5 – Breast",
+  "title": "Management options for gender affirmation surgery of the breast",
+  "start": 285,
+  "book": "neligan5_5",
+  "end": 300
+ },
+ "V5-17": {
+  "part": "Vol 5 – Breast",
+  "title": "Preoperative evaluation and planning for breast reconstruction following mastectomy",
+  "start": 301,
+  "book": "neligan5_5",
+  "end": 319
+ },
+ "V5-18": {
+  "part": "Vol 5 – Breast",
+  "title": "Perfusion assessment techniques following mastectomy and reconstruction",
+  "start": 320,
+  "book": "neligan5_5",
+  "end": 325
+ },
+ "V5-19": {
+  "part": "Vol 5 – Breast",
+  "title": "Introduction to prosthetic breast reconstruction",
+  "start": 326,
+  "book": "neligan5_5",
+  "end": 334
+ },
+ "V5-20": {
+  "part": "Vol 5 – Breast",
+  "title": "One- and two-stage prepectoral reconstruction with prosthetic devices",
+  "start": 335,
+  "book": "neligan5_5",
+  "end": 354
+ },
+ "V5-21": {
+  "part": "Vol 5 – Breast",
+  "title": "One-stage dual-plane reconstruction with prosthetic devices",
+  "start": 355,
+  "book": "neligan5_5",
+  "end": 370
+ },
+ "V5-22": {
+  "part": "Vol 5 – Breast",
+  "title": "Two-stage dual-plane reconstruction with prosthetic devices",
+  "start": 371,
+  "book": "neligan5_5",
+  "end": 385
+ },
+ "V5-23": {
+  "part": "Vol 5 – Breast",
+  "title": "Two-stage prosthetic reconstruction with total muscle coverage",
+  "start": 386,
+  "book": "neligan5_5",
+  "end": 391
+ },
+ "V5-24": {
+  "part": "Vol 5 – Breast",
+  "title": "Skin reduction using “smile mastopexy” technique in breast reconstruction",
+  "start": 392,
+  "book": "neligan5_5",
+  "end": 398
+ },
+ "V5-25": {
+  "part": "Vol 5 – Breast",
+  "title": "Management of complications of prosthetic breast reconstruction",
+  "start": 399,
+  "book": "neligan5_5",
+  "end": 413
+ },
+ "V5-26": {
+  "part": "Vol 5 – Breast",
+  "title": "Secondary refinement procedures following prosthetic breast reconstruction",
+  "start": 414,
+  "book": "neligan5_5",
+  "end": 434
+ },
+ "V5-27": {
+  "part": "Vol 5 – Breast",
+  "title": "Introduction to autologous breast reconstruction with abdominal free flaps",
+  "start": 435,
+  "book": "neligan5_5",
+  "end": 439
+ },
+ "V5-28": {
+  "part": "Vol 5 – Breast",
+  "title": "Breast reconstruction with the pedicle TRAM flap",
+  "start": 440,
+  "book": "neligan5_5",
+  "end": 455
+ },
+ "V5-29": {
+  "part": "Vol 5 – Breast",
+  "title": "Breast reconstruction with the latissimus dorsi flap",
+  "start": 456,
+  "book": "neligan5_5",
+  "end": 473
+ },
+ "V5-30": {
+  "part": "Vol 5 – Breast",
+  "title": "Autologous breast reconstruction with the DIEP flap",
+  "start": 474,
+  "book": "neligan5_5",
+  "end": 501
+ },
+ "V5-31": {
+  "part": "Vol 5 – Breast",
+  "title": "Autologous breast reconstruction with the free TRAM flap",
+  "start": 502,
+  "book": "neligan5_5",
+  "end": 520
+ },
+ "V5-32": {
+  "part": "Vol 5 – Breast",
+  "title": "Autologous breast reconstruction with the superficial inferior epigastric artery (SIEA) flap",
+  "start": 521,
+  "book": "neligan5_5",
+  "end": 528
+ },
+ "V5-33": {
+  "part": "Vol 5 – Breast",
+  "title": "Introduction to autologous reconstruction with alternative free flaps",
+  "start": 529,
+  "book": "neligan5_5",
+  "end": 533
+ },
+ "V5-34": {
+  "part": "Vol 5 – Breast",
+  "title": "Gluteal free flaps for breast reconstruction",
+  "start": 534,
+  "book": "neligan5_5",
+  "end": 543
+ },
+ "V5-35": {
+  "part": "Vol 5 – Breast",
+  "title": "Autologous breast reconstruction with medial thigh flaps",
+  "start": 544,
+  "book": "neligan5_5",
+  "end": 561
+ },
+ "V5-36": {
+  "part": "Vol 5 – Breast",
+  "title": "Autologous breast reconstruction with the profunda artery perforator (PAP) flap",
+  "start": 562,
+  "book": "neligan5_5",
+  "end": 575
+ },
+ "V5-37": {
+  "part": "Vol 5 – Breast",
+  "title": "Autologous reconstruction with the lumbar artery perforator (LAP) free flap",
+  "start": 576,
+  "book": "neligan5_5",
+  "end": 584
+ },
+ "V5-38": {
+  "part": "Vol 5 – Breast",
+  "title": "Hybrid breast reconstruction: combining flaps and implants",
+  "start": 585,
+  "book": "neligan5_5",
+  "end": 593
+ },
+ "V5-39": {
+  "part": "Vol 5 – Breast",
+  "title": "Innervation of autologous flaps",
+  "start": 594,
+  "book": "neligan5_5",
+  "end": 600
+ },
+ "V5-40": {
+  "part": "Vol 5 – Breast",
+  "title": "Stacked and conjoined flaps",
+  "start": 601,
+  "book": "neligan5_5",
+  "end": 609
+ },
+ "V5-41": {
+  "part": "Vol 5 – Breast",
+  "title": "Management of complications following autologous breast reconstruction",
+  "start": 610,
+  "book": "neligan5_5",
+  "end": 620
+ },
+ "V5-42": {
+  "part": "Vol 5 – Breast",
+  "title": "Enhanced recovery after surgery (ERAS) protocols in breast surgery: techniques and outcomes",
+  "start": 621,
+  "book": "neligan5_5",
+  "end": 641
+ },
+ "V5-43": {
+  "part": "Vol 5 – Breast",
+  "title": "Secondary procedures following autologous reconstruction",
+  "start": 642,
+  "book": "neligan5_5",
+  "end": 652
+ },
+ "V5-44": {
+  "part": "Vol 5 – Breast",
+  "title": "Introduction to oncoplastic breast surgery",
+  "start": 653,
+  "book": "neligan5_5",
+  "end": 660
+ },
+ "V5-45": {
+  "part": "Vol 5 – Breast",
+  "title": "Partial breast reconstruction using reduction and mastopexy techniques",
+  "start": 661,
+  "book": "neligan5_5",
+  "end": 676
+ },
+ "V5-46": {
+  "part": "Vol 5 – Breast",
+  "title": "Oncoplastic breast reconstruction: local flap techniques",
+  "start": 677,
+  "book": "neligan5_5",
+  "end": 687
+ },
+ "V5-47": {
+  "part": "Vol 5 – Breast",
+  "title": "Surgical and non-surgical management of breast cancer-related lymphedema",
+  "start": 688,
+  "book": "neligan5_5",
+  "end": 701
+ },
+ "V5-48": {
+  "part": "Vol 5 – Breast",
+  "title": "Breast reconstruction and radiotherapy: indications, techniques, and outcomes",
+  "start": 702,
+  "book": "neligan5_5",
+  "end": 718
+ },
+ "V5-49": {
+  "part": "Vol 5 – Breast",
+  "title": "Robotic-assisted autologous breast reconstruction",
+  "start": 719,
+  "book": "neligan5_5",
+  "end": 728
+ },
+ "V5-50": {
+  "part": "Vol 5 – Breast",
+  "title": "Total breast reconstruction by external vacuum expansion (EVE) and autologous fat transfer (AFT)",
+  "start": 729,
+  "book": "neligan5_5",
+  "end": 742
+ },
+ "V5-51": {
+  "part": "Vol 5 – Breast",
+  "title": "Current options for nipple reconstruction",
+  "start": 743,
+  "book": "neligan5_5",
+  "end": 751
+ },
+ "V6-1": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Anatomy and biomechanics of the hand",
+  "start": 52,
+  "book": "neligan5_6",
+  "end": 101
+ },
+ "V6-2": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Examination of the upper extremity",
+  "start": 102,
+  "book": "neligan5_6",
+  "end": 123
+ },
+ "V6-3": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Diagnostic imaging of the hand and wrist",
+  "start": 124,
+  "book": "neligan5_6",
+  "end": 152
+ },
+ "V6-4": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Anesthesia for upper extremity surgery",
+  "start": 153,
+  "book": "neligan5_6",
+  "end": 168
+ },
+ "V6-5": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Principles of internal fixation",
+  "start": 169,
+  "book": "neligan5_6",
+  "end": 184
+ },
+ "V6-6": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Nail and fingertip reconstruction",
+  "start": 185,
+  "book": "neligan5_6",
+  "end": 220
+ },
+ "V6-7": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Hand fractures and joint injuries",
+  "start": 221,
+  "book": "neligan5_6",
+  "end": 248
+ },
+ "V6-8": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Fractures and dislocations of the wrist and distal radius",
+  "start": 249,
+  "book": "neligan5_6",
+  "end": 272
+ },
+ "V6-9": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Flexor tendon injuries and reconstruction",
+  "start": 273,
+  "book": "neligan5_6",
+  "end": 318
+ },
+ "V6-10": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Extensor tendon injuries",
+  "start": 319,
+  "book": "neligan5_6",
+  "end": 342
+ },
+ "V6-11": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Replantation",
+  "start": 343,
+  "book": "neligan5_6",
+  "end": 367
+ },
+ "V6-12": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Reconstructive surgery of the mutilated hand",
+  "start": 368,
+  "book": "neligan5_6",
+  "end": 402
+ },
+ "V6-13": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Thumb reconstruction: Non-­microsurgical techniques",
+  "start": 403,
+  "book": "neligan5_6",
+  "end": 419
+ },
+ "V6-14": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Thumb reconstruction: Microsurgical techniques",
+  "start": 420,
+  "book": "neligan5_6",
+  "end": 440
+ },
+ "V6-15": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Infections of the hand",
+  "start": 441,
+  "book": "neligan5_6",
+  "end": 462
+ },
+ "V6-16": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Tumors of the hand",
+  "start": 463,
+  "book": "neligan5_6",
+  "end": 492
+ },
+ "V6-17": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Dupuytren’s disease",
+  "start": 493,
+  "book": "neligan5_6",
+  "end": 524
+ },
+ "V6-18": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Osteoarthritis in the hand and wrist",
+  "start": 525,
+  "book": "neligan5_6",
+  "end": 570
+ },
+ "V6-19": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Rheumatologic conditions of the hand and wrist",
+  "start": 571,
+  "book": "neligan5_6",
+  "end": 614
+ },
+ "V6-20": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Occupational disorders of the hand",
+  "start": 615,
+  "book": "neligan5_6",
+  "end": 623
+ },
+ "V6-21": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Nerve entrapment syndromes",
+  "start": 624,
+  "book": "neligan5_6",
+  "end": 655
+ },
+ "V6-22": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Peripheral nerve repair and reconstruction",
+  "start": 656,
+  "book": "neligan5_6",
+  "end": 685
+ },
+ "V6-23": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Brachial plexus injuries: adult and pediatric",
+  "start": 686,
+  "book": "neligan5_6",
+  "end": 720
+ },
+ "V6-24": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Tetraplegia",
+  "start": 721,
+  "book": "neligan5_6",
+  "end": 742
+ },
+ "V6-25": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Tendon transfers",
+  "start": 743,
+  "book": "neligan5_6",
+  "end": 778
+ },
+ "V6-26": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Nerve transfers",
+  "start": 779,
+  "book": "neligan5_6",
+  "end": 807
+ },
+ "V6-27": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Free-functioning muscle transfer",
+  "start": 808,
+  "book": "neligan5_6",
+  "end": 825
+ },
+ "V6-28": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "The ischemic hand",
+  "start": 826,
+  "book": "neligan5_6",
+  "end": 853
+ },
+ "V6-29": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "The spastic hand",
+  "start": 854,
+  "book": "neligan5_6",
+  "end": 867
+ },
+ "V6-30": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "The stiff hand",
+  "start": 868,
+  "book": "neligan5_6",
+  "end": 887
+ },
+ "V6-31": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "The painful hand",
+  "start": 888,
+  "book": "neligan5_6",
+  "end": 900
+ },
+ "V6-32": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Congenital hand I: Embryology, classification, and principles",
+  "start": 901,
+  "book": "neligan5_6",
+  "end": 927
+ },
+ "V6-33": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Congenital hand II: Malformations – whole limb",
+  "start": 928,
+  "book": "neligan5_6",
+  "end": 949
+ },
+ "V6-34": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Congenital hand III: Malformations – abnormal axis differentiation – hand plate: proximodistal and radioulnar",
+  "start": 950,
+  "book": "neligan5_6",
+  "end": 987
+ },
+ "V6-35": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Congenital hand IV: Malformations – abnormal axis differentiation – hand plate: unspecified axis",
+  "start": 988,
+  "book": "neligan5_6",
+  "end": 1007
+ },
+ "V6-36": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Congenital hand V: Deformations and dysplasias – variant growth",
+  "start": 1008,
+  "book": "neligan5_6",
+  "end": 1034
+ },
+ "V6-37": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Congenital hand VI: Dysplasias – tumorous conditions",
+  "start": 1035,
+  "book": "neligan5_6",
+  "end": 1077
+ },
+ "V6-38": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Congenital hand VII: Dysplasias – congenital contractures",
+  "start": 1078,
+  "book": "neligan5_6",
+  "end": 1089
+ },
+ "V6-39": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Growth considerations in the pediatric upper extremity",
+  "start": 1090,
+  "book": "neligan5_6",
+  "end": 1114
+ },
+ "V6-40": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Treatment of the upper extremity amputee",
+  "start": 1115,
+  "book": "neligan5_6",
+  "end": 1135
+ },
+ "V6-41": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Upper extremity composite allotransplantation",
+  "start": 1136,
+  "book": "neligan5_6",
+  "end": 1155
+ },
+ "V6-42": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Aesthetic hand surgery",
+  "start": 1156,
+  "book": "neligan5_6",
+  "end": 1178
+ },
+ "V6-43": {
+  "part": "Vol 6 – Hand and Upper Extremity",
+  "title": "Hand therapy",
+  "start": 1179,
+  "book": "neligan5_6",
+  "end": 1197
+ }
+}

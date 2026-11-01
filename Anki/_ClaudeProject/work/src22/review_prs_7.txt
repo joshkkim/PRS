@@ -1,0 +1,408 @@
+### Review of PRS ch. 7: Clefts and Orthognathic Surgery (PDF pp.71-86, review_prs)
+<<p.71>>
+7
+Clefts and Orthognathic Surgery
+Donald W. Buck II, M.D. FACS
+• The incidence of isolated cleft palate is approximately 1:2000 in
+EMBRYOLOGY Caucasians
+1. The formation of the face occurs between the 4th and 10th weeks of • Cleft lip/palate is more common in boys human development, secondary to fusion of the midline frontonasal • Isolated cleft palate is more common in girls prominence and the paired maxillary, lateral nasal, and mandibular • Cleft lip/palate affects the left side more often prominences (Fig. 7.1) 2. Isolated cleft palate is associated with a craniofacial syndrome in as
+• Frontonasal prominence many as 50% of patients, whereas only 30% of patients with cleft
+• Forms the forehead, midline of the nose, philtrum, middle lip/palate have an associated syndrome portion of the upper lip, and the primary palate • van der Woude syndrome
+• Gives rise to lateral and medial nasal processes • The most common syndrome associated with cleft lip with
+• Lateral nasal prominence/process or without palate
+• Forms the nasal alae • Autosomal dominant inheritance of mutation in the IRF6 gene
+• Maxillary prominence • Characterized by lower lip sinus tracts (“pits” or indentations),
+• Forms the upper jaw, sides of the face, sides of the upper lip, cleft lip/palate, or cleft palate and the secondary palate • 22q chromosomal deletion (“velocardiofacial syndrome” of
+• Mandibular prominence DiGeorge syndrome)
+• Forms the lower jaw and lip • Common syndrome associated with clefts (particularly, cleft
+2. Cleft lip deformities palate)
+• From disruptions occurring during the 3rd to 7th weeks of • Characterized by “bird-like” facial appearance, soft-palate gestation dysfunction, developmental delay, congenital heart disease,
+• Unilateral cleft lip: failure of fusion of the medial nasal process B-cell immune dysfunction, and medialization of the carotid and the maxillary prominence on one side arteries
+• Bilateral cleft lip: failure of fusion of the merged medial nasal • At higher risk for poor speech outcomes (e.g., velopharyngeal processes with the maxillary prominences bilaterally insufficiency [VPI]) following cleft repair when compared to
+3. Cleft palate deformities nonsyndromic cleft patients
+• From disruptions occurring during the 5th to 12th weeks of gestation • Pierre Robin sequence
+• Cleft of the primary palate (anterior to the incisive foramen): • Characterized by the triad of micrognathia, glossoptosis, and failure of fusion of the frontonasal prominence (median palatine respiratory distress process) and maxillary prominences (lateral palatine process) • About 60%–90% have associated cleft palate, which is typically
+• Cleft of the secondary palate (posterior to the incisive foramen): of the soft palate and is U shaped or wide failure of fusion of the maxillary prominences (lateral palatine • Associated with Stickler syndrome (autosomal dominant processes) inheritance, myopia, and joint problems), craniofacial mi-
+• Fusion of the palate proceeds from anterior to posterior as the crosomia, and Treacher Collins syndrome tongue drops and the lateral palatal shelves rotate from a vertical to • Initial treatment is conservative and focused on airway protec- horizontal orientation (approximately 7th to 8th weeks of gestation) tion including prone positioning and/or tongue-lip adhesion
+In cases that have failed conservative measures, mandibular distraction or tracheostomy should be considered
+EPIDEMIOLOGY 3. Inheritance of clefts
+1. Isolated cleft palate and cleft lip with or without cleft palate are • Cleft lip/palate thought to be two genetically distinct deformities (Table 7.1) • Unaffected parents with one affected child: recurrence risk
+• The incidence of cleft lip/palate differs among ethnicities and is of 4% approximately 1:1000 in those of Caucasian descent, 1:2000 of • Unaffected parents with two affected children: recurrence
+African, and 1:500 of Asian risk of 9%
+57
+<<p.72>>
+58 SECTION 1 Craniofacial, Head, and Neck
+GENERAL ANATOMY
+1. Unilateral cleft lip
+• Orbicularis abnormally inserts onto the columella on the non- cleft side and the ala on the cleft side
+• Complete: cleft includes the nasal sill
+• Incomplete: nasal sill contains some soft-tissue elements (“Simonart’s band”)
+2. Bilateral cleft lip (Fig. 7.2)
+• Orbicularis oris abnormally inserts onto the ala bilaterally
+• Prolabium is void of any orbicularis muscle and is often protruded forward
+• Severe deficiency of columellar height
+• Wide alar bases
+3. Cleft palate
+• The levator palatini abnormally inserts onto the hard palate
+FNP instead of decussating in the midline. Abnormal insertion of
+MXP tensor veli palatini
+LNP • Affects speech
+MNP • Leads to severe Eustachian tube dysfunction; chronic otitis media found in 96% to 100% of patients (Fig. 7.3)
+• Classification
+• Kernahan Y classification (Fig. 7.4)
+• Veau classification (Fig. 7.5)
+• Submucous cleft palate
+• Occurs when the palate has mucosal continuity but the leva-
+Fig. 7.1 Prominences of vertebrate face. Frontonasal prominence tor palatini muscle is discontinuous and abnormally oriented (FNP), which contributes to forehead, middle of the nose, philtrum, and • Characterized by Calnan’s triad: midline clear zone (“zona primary palate; maxillary prominence (MXP), which contributes to sides pellucida”), bifid uvula, palpable notch of the posterior hard of the face, lip, and secondary palate; lateral nasal prominence (LNP), palate which forms sides of the nose; and mandibular prominence (MNP),
+• Requires speech evaluation to determine symptomatology which produces the lower jaw. (Reprinted from Neligan PC, Losee J,
+• If asymptomatic, submucous cleft palate requires no treat- eds. Plastic Surgery. Vol. 3. 3rd ed. Elsevier; 2013:503–516.) ment. In symptomatic patients (approximately 33% of cases), palatoplasty is required. A common technique includes the
+TABLE 7.1 Incidence of Cleft Lip/Palate in Furlow double-opposing Z-plasty
+Differing Ethnic Groups 4. Unilateral cleft nasal deformity
+• Septum is deviated toward the cleft side
+Ethnicity Incidence per 1000 Births • Anterior nasal spine and nasal tip are deviated toward the non-
+Amerindian 3.6 cleft side
+Japanese 2.1 • Piriform and alveolus on the cleft side are displaced posteriorly
+Chinese 1.7 • Ala on the cleft side is flattened and displaced inferior, posterior,
+White 1.0 and lateral
+• Columella is deficient (Fig. 7.6)
+African-American 0.3
+Data from Wyszynski DF, Beaty TH, Maestri NE. Genetics of nonsyn- dromic oral clefts revisited. Cleft Palate Craniofac J. 1996;33:406–417;
+Dislocation and separation
+Vieira AR, Orioli IM. Candidate genes for nonsyndromic cleft lip and palate. ASDC J Dent Child. 2001;68(229):272–279.
+• One affected parent and no affected children: recurrence risk of 4% Web alar rim
+• One affected parent and one affected child: recurrence risk of 17% Flaring alae
+• Cleft palate
+Wide nostril
+• Unaffected parents with one affected child: recurrence risk of 2%
+• Unaffected parents with two affected children: recurrence Obtuse angle
+Short columella risk of 1% Fig. 7.2 Bilateral cleft nose deformity involves bilateral displacement
+• One affected parent and no affected children: recurrence risk and distortion of osseocartilaginous skeleton of the nose. Shortened of 6% columella plays a prominent role in bilateral deformity and must be
+• One affected parent and one affected child: recurrence risk lengthened in subsequent procedures. (Reprinted from Neligan PC, of 15% Losee J, eds. Plastic Surgery. Vol. 3. 3rd ed. Elsevier; 2013:631–654.)
+<<p.73>>
+CHAPTER 7 Clefts and Orthognathic Surgery 59
+Aponeurosis Aponeurosis
+Hamulus Hamulus
+Tensor muscle
+Tensor muscle Accessory muscle
+Levator muscle Levator muscle
+Uvulus muscle
+A B
+Fig. 7.3 (A) Normal anatomy: levator veli palatini muscle can be seen forming a sling across soft palate; ten- sor veli palatini is shown coming around hamulus to fuse with levator. (B) Cleft palate: muscles are seen running more or less parallel with cleft margin. (Reprinted from Neligan PC, Losee J, eds. Plastic Surgery. Vol.
+3. 3rd ed. Elsevier; 2013:569–583.)
+5. Dental anomalies in cleft lip/palate
+Nose • Tooth agenesis
+• Most common dental anomaly in cleft patients (!50%)
+Nasal floor
+1 5 • Most commonly affects the permanent lateral incisor on the cleft side
+• Supranumery teeth
+2 Lip 6 • Second most common dental anomaly in cleft patients
+• Dysplastic/ectopic teeth
+• Least common dental anomalies, but can occur in cleft patients
+Alveolus
+3 7 CLEFT CARE
+1. Requires multidisciplinary team care
+Hard palate 2. Initial treatment should focus on parental reassurance and counseling,
+4 8 feeding, and infant growth
+3. General sequence and timing of repair (Table 7.2)
+4. Presurgical orthopedics
+9 • Useful in wide clefts to align lip/alveolar segments, reduce over-
+Hard all cleft width, and improve cleft nasal deformity (e.g., lengthen columella in bilateral cases) palate
+• Several techniques available, including passive devices (nasoal-
+10 veolar molding [NAM]), active devices (Latham appliance), lip adhesion, and taping
+Soft • Primary goal of NAM: reposition and approximate the palate alveolar segments and reshape the nasal cartilage
+11 5. Unilateral cleft lip repair (Figs. 7.7 and 7.8)
+• Often performed at 3 months of age, following the “rule of 10s”:
+Fig. 7.4 Kernahan’s classification of clefts allows for standardized report- 10 weeks, 10 g hemoglobin, 10 kg ing of severity of both cleft lip and palate. (Reprinted from Neligan PC, • Several techniques have been described and all are variations of
+Losee J, eds. Plastic Surgery. Vol. 3. 3rd ed. Elsevier; 2013:569–583.) the Millard rotation-advancement technique
+<<p.74>>
+60 SECTION 1 Craniofacial, Head, and Neck
+A B
+D
+C
+Fig. 7.5 Veau classification system. (A) Veau I cleft of soft palate. (B) Veau II cleft of soft and hard palates. (C)
+Veau III unilateral cleft. (D) Veau IV bilateral cleft. (Reprinted from Butler CE, ed. Head and Neck Reconstruction.
+Elsevier; 2009:271–294.)
+AP
+Worm’s eye
+Depressed dome on cleft side
+Normal alar cartilage
+Cleft side alar cartilage
+Slanted columella
+Displaced alar base
+Displaced nasal spine Lowered nostril sill
+Deviated septum
+Fig. 7.6 The key aspects of cleft nose deformity involve abnormalities of osseocartilaginous skeleton. AP, an- teroposterior. (Reprinted from Neligan PC, Losee J, eds. Plastic Surgery. Vol. 3. 3rd ed. Elsevier; 2013:631–654.)
+<<p.75>>
+CHAPTER 7 Clefts and Orthognathic Surgery 61
+TABLE 7.2 Surgical Protocol
+3 months Primary cleft lip and nose
+8 months Two-flap palatoplasty
+5 years (35%) Secondary minor lip–nose
+7–9 years (100%) Cancellous iliac bone graft to alveolar cleft
+7 years (full growth) Distraction osteogenesis ! 12 mm, occlusal class III
+Full growth (25%–30%) Orthognathic surgery
+12–18 years Rhinoplasty; other secondary soft tissue
+Reprinted from Guyuron B, Eriksson E, Persing JA, et al., eds. Plastic
+Surgery: Indications and Practice. 1st ed. Elsevier; 2009:473–492.
+Fig. 7.8 Preoperative incisions (dotted lines). (Reprinted from Guyuron
+B, Eriksson E, Persing JA, et al., eds. Plastic Surgery: Indications and
+Practice. 1st ed. Elsevier; 2009:473–492.)
+6. Bilateral cleft lip repair (Figs. 7.9 and 7.10)
+• Prolabial skin is used to create a philtrum
+• Prolabial mucosa is discarded or used to provide lining to the upper labial sulcus
+• Lateral lip vermillion is used to create the median tubercle
+• Orbicularis oris must be reapproximated at the midline beneath the prolabial skin flap
+Fig. 7.7 Preoperative markings. (Reprinted from Guyuron B, Eriksson E,
+Persing JA, et al., eds. Plastic Surgery: Indications and Practice. 1st ed.
+Elsevier; 2009:473–492.) prn c sn
+• Many current techniques involve some component of early cleft nasal repair via release of abnormal alar cartilage and suture techniques al
+• Noncleft side is the rotational component and the cleft side/ lateral lip element is the advancement component of the repair
+• Full release of the abnormally inserted orbicularis oris muscle cphs with meticulous layered closure is critical to a successful repair
+• L flap is taken from the residual mucosa of the lateral lip element and used when necessary to assist with nasal lining
+• C flap is created on the noncleft side and used to lengthen the columella
+• Complications of unilateral cleft lip repair include:
+• Dehiscence: if early, perform re-repair with adequate soft- tissue release to allow tension-free closure sto ls cphi
+• Poor scarring: treat early scar contracture conservatively
+Fig. 7.9 Markings for synchronous repair of bilateral cleft lip and nasal because most will settle deformity (white circles). Anthropometric points (tattooed dots): prona-
+• Whistle deformity: may require surgical correction with sale (prn); highest point of columella nasi (c); subnasale (sn); ala nasi dermal fat grafts, vermillion lip-switch flaps, or re-repair (al); crista philtri superior (cphs); crista philtri inferior (cphi); labiale su-
+• Inadequate rotation: often results in a short lip; may perform perius (ls); stomion (sto). (Reprinted from Neligan PC, Losee J, eds. re-repair with rotation-advancement flap technique Plastic Surgery. Vol. 3. 3rd ed. Elsevier; 2013:550–568.)
+<<p.76>>
+62 SECTION 1 Craniofacial, Head, and Neck prn • The length of philtral flap is typically set at 6 to 7 mm, with a width of 2 mm at columellar-labial junction, and 3.5 to 4 mm c between Cupid’s bow peaks
+• Complications of bilateral cleft lip repair sn • Dehiscence: as above for unilateral cleft lip repair
+• Poor scarring al • Tight lip: may require scar release and Abbe flap for correction
+7. Cleft palate repair
+• Often performed at 9 to 12 months of age
+• Late palate repair (after age 18 months) is associated with worse speech outcomes, higher fistula rates, more hyperna- cphs sality and VPI, and more likely to require additional speech surgery later in life cphi
+• Palate repair surgery is often a balance between obtaining a closed functioning velum and limiting future maxillary growth disturbances
+• Several techniques are available for primary cleft palate repair
+• Furlow double-opposing Z-plasty (Fig. 7.11)
+• Two-flap palatoplasty (Fig. 7.12) sto ls
+• von Langenbeck repair (Fig. 7.13)
+Fig. 7.10 Using cautery Colorado needle dissection in preperiosteal • Veau-Wardill-Kilner repair (Fig. 7.14) plane for additional exposure. Anthropometric points (tattooed dots): • Management of the alveolar cleft in the cleft palate pronasale (prn); highest point of columella nasi (c); subnasale (sn); ala • Goal: stabilize the alveolus, allow adequate bone stock to nasi (al); crista philtri superior (cphs); crista philtri inferior (cphi); labiale support tooth health (e.g., permanent canine) superius (ls); stomion (sto). (Reprinted from Neligan PC, Losee J, eds. • Typically performed between the age of 7 to 9 years (secondary
+Plastic Surgery. Vol. 3. 3rd ed. Elsevier; 2013:550–568.) alveolar bone grafting)
+A B
+C D
+Fig. 7.11 Furlow double-opposing Z-plasty. (A) Oral flap design shown with posteriorly based flap on left side.
+If necessary, relaxing incisions can be continued up to cleft margin behind alveolus, similar to two-flap palato- plasty for hard palate closure. (B) Left-sided oral flap is raised with levator muscle, the right-sided flap above muscle. Reverse pattern is planned for oral side. Vomer flap is shown closing nasal mucosa anteriorly. (C) Nasal flaps transposed and anterior oral mucosa closed. (D) Final appearance after transposition of oral flaps. (Re- printed from Neligan PC, Buck DW, eds. Core Procedures in Plastic Surgery. Elsevier; 2013:156–165.)
+<<p.77>>
+CHAPTER 7 Clefts and Orthognathic Surgery 63
+A B
+C D
+Fig. 7.12 Two-flap palatoplasty. (A) Incisions similar to von Langenbeck repair but they meet cleft margin just behind alveolar ridge. (B) Mucoperiosteal flaps developed on both sides with preservation of greater palatine vessels. (C) Levator veli palatini muscle is freed from posterior border of hard palate and sutured across mid- line. (D) Final closure. It is often possible to close much of lateral incision and minimize raw areas. (Reprinted from Neligan PC, Buck DW, eds. Core Procedures in Plastic Surgery. Elsevier; 2013:156–165.)
+A B
+C D
+Fig. 7.13 von Langenbeck repair. (A) Relaxing incisions made behind the alveolar ridge, creating bilateral bi- pedicle flaps for midline closure. Greater palatine vessels must be preserved. (B) Cleft margins incised in a manner to leave adequate nasal mucosa for complete closure. (C) Closure of nasal mucosa and muscle repair. (D) Final appearance. (Reprinted from Neligan PC, Buck DW, eds. Core Procedures in Plastic Surgery. Elsevier;
+2013:156–165.)
+<<p.78>>
+64 SECTION 1 Craniofacial, Head, and Neck
+A B
+Fig. 7.14 (A) Buccal mucosal flap. Kaplan advocated use of this flap to elongate nasal mucosa. (B) Flap trans- posed into nasal surface. In some situations, bilateral flaps can be used with second flap lining oral surface. (Reprinted from Neligan PC, Buck DW, eds. Core Procedures in Plastic Surgery. Elsevier; 2013:156–165.)
+• A palatal expander may be required prior to bone grafting • Facial artery myomucosal (FAMM) flap: based off buccal depending upon severity of alveolar collapse and alignment branch of the facial artery; includes buccinator muscle
+• Secondary alveolar bone grafting (Fig. 7.15)
+• Considered gold standard for management of alveolar cleft • Tongue flap: based off lingual artery; often used as the last
+• Performed during the time of mixed dentition, preferably resort because tongue must be tethered for 2 to 3 weeks before the canine has fully erupted (e.g., when the canine (Fig. 7.16) is crowning)
+• Common bone graft harvest site: iliac crest
+VELOPHARYNGEAL DYSFUNCTION
+• Most common complication following iliac crest bone grafting is pain 1. Borders of the velopharyngeal port
+• Primary alveolar bone grafting • Soft palate (anterior)
+• Grafting performed at the time of primary dentition • Lateral pharyngeal walls
+• Relatively rare, requires proper patient selection based on • Posterior pharyngeal wall family ability to manage staged surgical and orthodontic 2. Muscles involved in velopharyngeal port function appliance protocols associated with primary bone grafting • Levator veli palatini
+• Higher risk of iatrogenic impairment to midface growth • Palatoglossus (anterior tonsillar pillar)
+• Complications after cleft palate repair • Palatopharyngeus (posterior tonsillar pillar)
+• Dehiscence: if early, re-repair can be performed • Musculus uvulae
+• Fistula: see below • Superior pharyngeal constrictor
+• Velopharyngeal dysfunction (VPD): see below 3. All muscles of the velopharynx are innervated by the pharyngeal
+• Absence of, or abnormal, teeth in the alveolar cleft: plexus (cranial nerves IX, X, and XI) except the tensor veli palatini,
+• Lateral incisors most commonly affected which is innervated by the mandibular branch of the trigeminal
+• Alveolar bone grafting during mixed dentition restores nerve (cranial nerve V3) bone support for eventual placement of osseointegrated 4. Levator veli palatini is the primary muscle responsible for velopha- implant and permanent crown ryngeal closure
+8. Palatal fistula repair 5. Tensor veli palatine is key in the equalization of pressure between
+• Symptomatic fistulas require repair the middle ear and nasopharynx. Abnormal tensor veli palatini
+• First option in fistula repair is often local random pattern tissue insertion in the cleft palate is responsible for increased incidence flaps or reelevation of tissues and layered closure of middle ear infection and Eustachian tube dysfunction
+• If local random pattern flaps are not possible or reelevation 6. VPI: inadequate closure of velopharyngeal port secondary to ana- fails, then more advanced techniques include: tomic or structural defects (e.g., clefts, postsurgical cicatrix)
+• Acellular dermis interposition with mucosal reelevation and 7. Velopharyngeal incompetence: inability to close velopharyngeal layered closure port secondary to neuromuscular or neurologic deficits
+<<p.79>>
+CHAPTER 7 Clefts and Orthognathic Surgery 65
+Buccal branch of facial artery
+FAMM flap
+A B
+Buccal fat pad Buccal branch of facial artery Submucosa
+Muscles of facial expression
+Buccinator Mucosa
+Skin
+C D
+Cross section through cheek
+Fig. 7.15 (A–D) Buccal tissue can be harvested via axial pattern flap based off facial artery. FAMM, facial ar- tery myomucosal. (Reprinted from Neligan PC, Losee J, eds. Plastic Surgery. Vol. 3. 3rd ed. Elsevier;
+2013:631–654.)
+<<p.80>>
+66 SECTION 1 Craniofacial, Head, and Neck
+•Posterior pharyngeal flap (Fig. 7.17)
+• Useful when there is good lateral wall motion and poor posterior wall motion
+• Flap is often superiorly based, and donor site closed primar- ily. Includes the superior pharyngeal constrictor muscle
+• Take care when dissecting the flap in patients with velocar- diofacial syndrome because of risk for medialization of carotid vessels
+• A flap that is too wide can cause severe airway obstruction and/or obstructive sleep apnea
+• Sphincter pharyngoplasty
+• Useful when there is good posterior wall motion, and poor lateral wall motion
+• The palatopharyngeus muscles/posterior tonsillar pillars are elevated bilaterally and interdigitated to create a sphincter
+• Similar risks to pharyngeal flaps (Fig. 7.18)
+• Posterior pharyngeal wall augmentation
+• Useful in patients who have good overall velar motion with a small gap, in which augmentation may reduce the overall port size
+Fig. 7.16 The tongue offers another regional option for palatal fistula • Typically used as a secondary option for VPD repair. (Reprinted from Neligan PC, Losee J, eds. Plastic Surgery. Vol. 3. • Possible materials used for augmentation can include autol-
+3rd ed. Elsevier; 2013:631–654.) ogous fat, calcium hydroxyapatite, or other soft-tissue fillers
+10. Nonsurgical treatments: often used if surgery is not possible or desired
+• Prostheses: palatal lift and speech bulb, palatal elevator
+• Particularly useful with neurogenic etiologies for VPD
+8. Diagnosis of VPD (e.g., hypotonia and poor lateral and posterior pharyngeal
+• Speech assessment (Box 7.1) wall motion)
+• Video nasal endoscopy: best initial tool for diagnosis of VPD • Behavioral speech therapy
+• Videofluoroscopy • Continuous positive airway pressure (CPAP): useful in young
+• Nasopharyngoscopy patients diagnosed with obstructive sleep apnea via abnormal
+9. Surgical treatments: treatment is often directed by the motion or polysomnogram following palate surgery, and/or with midface lack thereof detected on videofluoroscopy and nasopharyngoscopy hypoplasia. CPAP is an appropriate first treatment when max-
+• Furlow palatoplasty illary advancement surgery is contraindicated (e.g., during
+• Useful to lengthen a velum that is too short to contact the mixed dentition when orthognathic surgery could injure un- posterior pharyngeal wall erupted permanent teeth)
+BOX 7.1 Common Speech Pathology Terminology
+• Intelligibility: perceived amount of speech (i.e., number of words) understood a pattern of producing sounds in a posterior place of vocal tract, such as
+• Resonance: perceptual balance of oral and nasal sound energy in speech. pharynx or larynx, where pressure and airflow can be “valved” before their
+Speakers with velopharyngeal dysfunction (VPD) have an abnormal escape of escape to level of velopharynx or oral cavity excessive nasal sound energy through velopharyngeal port and into nasal • Glottal stop substitutions: Most common type of compensatory articulation er- cavity, referred to as hypernasality rors seen in children with cleft palate or history of VPD, produced by adducting
+• Hypernasality: perception of excessive nasal sound energy in speech, typically vocal folds together and abruptly releasing pressure beneath to create the on vowels, glides (W, Y), and liquid sounds (L, R) sound of an oral pressure consonant. Often used as a replacement (substitution)
+• Hyponasality: perception of decreased nasal sound energy in speech, typically on for pressure consonants such as P, B, T, D, K, and G nasal sounds M and N, and usually due to structural obstruction (e.g., enlarged • Nasal substitutions: active replacement of oral sounds P, B, T, and D with adenoid pad, nasal congestion) nasal sounds M and N
+• Mixed resonance: combination of hypernasality and hyponasality perceived • Active nasal fricative: learned articulatory behavior in which oral sound (usu- by listener. Cul-de-sac resonance is sometimes considered a form of mixed ally S, SH, CH) is replaced with voiceless nasal sound (i.e., all airflow is resonance, in which sound energy escapes to anterior nasal cavity and be- emitted through the nose); sometimes accompanied by nasal grimace comes trapped by some form of nasal obstruction or constriction, such as a • Weak pressure consonants: perception of decreased pressure in oral deviated septum consonants such as P, B, T, D, and F, resulting from fistula or velopharyn-
+• Nasal emission: abnormal escape of airflow through the nose during conso- geal gap, causing these sounds to take on nasalization (e.g., B sound is nant production (audible or inaudible). When audible, may also be referred to perceived as an M; D perceived as an N), even though speaker is accu- as nasal turbulence rately attempting to produce correct sound. Often co-occurs with nasal
+• Compensatory articulation errors: category of articulation errors typically ob- emission served in populations with cleft palate or VPD, believed to result from an • Sibilant distortions: incorrect tongue placement resulting from faulty learning active strategy to regulate pressure and airflow for speech. Typically includes or malocclusion, resulting in imprecise production of sounds S and Z (Reprinted from Neligan PC, Losee J, eds. Plastic Surgery. Vol. 3. 3rd ed. St. Louis: Elsevier; 2013:614–630.)
+<<p.81>>
+CHAPTER 7 Clefts and Orthognathic Surgery 67
+Transverse incision in
+Suture in soft palate uvula Posterior pharyngeal flap
+Posterior pharyngeal flap
+A
+B
+Fig. 7.17 (A and B) Posterior pharyngeal flap. (Reprinted from Neligan PC, Losee J, eds. Plastic Surgery. Vol. 3.
+3rd ed. Elsevier; 2013:614–630.)
+Soft palate
+Palatoglossal arch
+Palatopharyngeal arch
+Posterior adenoid pad
+Posterior pharynx
+Palatopharyngeus flaps Flaps interdigitated
+Fig. 7.18 Sphincter pharyngoplasty. (Reprinted from Neligan PC, Losee J, eds. Plastic Surgery. Vol. 3. 3rd ed.
+Elsevier; 2013:614–630.)
+<<p.82>>
+68 SECTION 1 Craniofacial, Head, and Neck
+•Subspinale-nasion-supramentale (ANB) angle
+ORTHOGNATHIC SURGERY
+• Provides information on the relationship of maxilla to man-
+1. Orthognathic surgery: surgical movement of the maxilla and man- dible in the anteroposterior plane dible to optimize facial harmony and occlusion • Normal ANB is 2 degrees (i.e., maxilla protrudes 2 degrees
+2. Orthognathic surgery should not be performed until skeletal maturity more anterior than mandible with respect to cranial base) is reached • Frankfurt horizontal plane: line from porion (midpoint of up-
+3. Patient selection and planning rely on history, physical exam, and per contour of external auditory canal) to orbitale (lowest point cephalometric analysis (Fig. 7.19) on inferior margin of bony orbit)
+• Sella-nasion-subspinale (SNA) angle • Ricketts’ esthetic plane
+• Provides information regarding the position of maxilla in • In a patient with normal proportions, a line extending from the anteroposterior plane the nasal tip toward the soft tissues of chin should touch
+• Normal SNA is 82 degrees (Caucasian) and 85 degrees lower lip, with upper lip 2 mm behind it (African-American) • If chin is retruded, it will be behind this line
+• If less than normal, maxilla is in abnormal posterior position 4. Occlusion with respect to cranial base and vice versa • Often described according to Angle’s classification
+• Sella-nasion-supramentale (SNB) angle • Class II malocclusion: ANB less than normal; retrognathic
+• Provides information regarding the position of mandible in mandible, increased overjet the anteroposterior plane • Class III malocclusion: SNA less than normal or ANB greater
+• Normal SNB is 80 degrees (Caucasian) and 81 degrees than normal; retruded maxilla or prognathic mandible, (African-American) negative overjet (Fig. 7.20)
+• If less than normal, mandible is in abnormal posterior position • Overbite: vertical overlap between upper and lower incisal edges with respect to cranial base and vice versa with the teeth in occlusion
+S N
+Or
+Pg
+Ar PNS
+MP
+Ba Ptm ANS
+A
+B OP
+Go
+Pog
+Me
+Gn
+Fig. 7.19 Cephalometric radiograph identifies skeletal landmarks used in determining lines and angles that reflect facial development. These measurements aid in determining the extent to which each jaw contributes to dentofacial deformity. A, “A point,” innermost point in depth of concavity of maxillary alveolar process;
+ANS, anterior nasal spine, most anterior point on maxilla; Ar, articulare; B, “B point,” innermost point on contour of mandible between incisor tooth and bony chin; Ba, basale, most inferior point of skull base; Gn, gnathion, center of inferior contour of chin; Go, gonion, most inferior and posterior point at the angle formed by ramus and body of mandible; Me, menton, most inferior point on mandibular symphysis; MP, mandibular plane, line connecting Go and Gn; N, nasion, anterior point of intersection between nasal and frontal bones;
+OP, occlusal plane; Or, orbitale, lowest point on inferior margin of orbit; PNS, posterior nasal spine, most posterior point on maxilla; Po, porion, uppermost lateral point on roof of external auditory meatus; Pog, po- gonion, most anterior point on contour of chin; Ptm, pterygomaxillary fissure; S, sella turcica, midpoint of sella turcica. (Reprinted from Neligan PC, Losee J, eds. Plastic Surgery. Vol. 3. 3rd ed. Elsevier; 2013:655–670.)
+<<p.83>>
+CHAPTER 7 Clefts and Orthognathic Surgery 69
+Class II Class I Class III
+Fig. 7.20 Angle’s classification may be used to describe the anterior-posterior relationship of maxillary and mandibular dental arches. In class I relationship, the mesial buccal cusp of upper first molar articulates in the buccal groove of mandibular molar. In class II relationship, the mesial buccal cusp of upper first molar articu- lates between mandibular first molar and second premolar. In class III relationship, the mesial buccal cusp of upper first molar articulates between the first and second mandibular molar teeth; mandible is said to be prognathic (more anterior) when compared with maxilla. (Reprinted from Neligan PC, ed. Plastic Surgery.
+3rd ed. Elsevier; 2013:354–372.)
+• Overjet: horizontal between the labial surface of upper incisor • In patients with history of cleft lip/palate, there is a concern that and lower incisor with the teeth in occlusion VPD will develop after advancement
+5. LeFort I osteotomy • If this concern is significant, then maxillary distraction is an
+• Developed to provide segmental movements of maxilla alternate method for maxillary advancement
+• Maxilla can be advanced, impacted, set back, or moved in multi- • Many advocate limiting movements to less than 1 cm to reduce ple planes with multipiece osteotomies (Fig. 7.21) risk of relapse, nonunion, and/or instability
+A B C
+D E
+Fig. 7.21 (A–E) LeFort I osteotomies demonstrating maxillary advancement, impaction, setback, and multipiece
+LeFort. (Reprinted from Neligan PC, Losee J, eds. Plastic Surgery. Vol. 3. 3rd ed. Elsevier; 2013:655–670.)
+<<p.84>>
+70 SECTION 1 Craniofacial, Head, and Neck
+• In situations requiring movements greater than 1 cm, dis- traction should be considered
+• In patients with narrow alveolar arches, perform palatal expan- sion before LeFort I osteotomies
+• LeFort I osteotomy with advancement and lengthening results in the following changes to facial appearance:
+• Increased midface projection, increased upper lip vermillion fullness, decreased upper lip height, decreased depth of na- solabial folds, increased tooth show, alar base widening, and nasal tip rotation with increased nasolabial angle
+• LeFort I osteotomy with impaction is the most common method for treating patients with “long face syndrome,” or vertical max- illary excess
+• Long face syndrome is characterized by increased vertical maxillary height, increased gingival show, mentalis strain, and lip incompetence
+• Impaction of maxilla can lead to decreased nasolabial angle, widened alar base, and anterior positioning of the chin
+• Take care to cauterize or clip the descending palatine arteries (branches of the ascending pharyngeal arteries) during the down- fracture of maxilla to prevent significant postoperative bleeding
+6. Bilateral sagittal split osteotomy
+• Developed to provide segmental movements of mandible
+• Mandible can be advanced, impacted, and/or rotated
+• Take care to avoid injury to the inferior alveolar nerve
+• Lower lip paresthesias are extremely common postoperatively, with most resolving over time (Fig. 7.22)
+7. “Double jaw” surgery
+• Movement of maxilla and mandible in one procedure may be necessary in select patients
+• In general, maxillary osteotomies are completed first; maxilla is placed into its new position and plated; and then the mandibular osteotomies are completed
+8. Genioplasty
+• Chin position can be evaluated by measuring the sella-nasion- pogonion (SNPg) angle or using Ricketts’ esthetic line
+• When manipulating mandible or maxilla, it may be necessary to adjust the chin position to account for unnecessary changes
+• Chin segment can be advanced, impacted, reduced, or angled inferiorly and fixed into place
+• Make transverse osteotomy at least 3 mm below mental foramen (located between first and second premolar) to avoid injury to mental nerve
+• Resuspend mentalis muscle during closure to prevent lower lip ptosis and/or “witch’s chin” deformity
+• Genioglossus muscle
+• Identified after downfracture and advancement of the mobile segment
+• Serves as important blood supply to the mobile segment
+• Advances tongue and contributes to relapse of the mobile segment due to posterior pull
+• Innervated by the hypoglossal nerve
+• Chin augmentation with prosthesis
+• Performed to address chin deficiency
+• Most commonly completed with insertion of silicone or porous polyethylene implants. Both can result in underlying bony resorption
+• Silicone prosthesis
+• Smooth surface that is flexible, allowing for easy Fig. 7.22 Mandibular sagittal split osteotomies demonstrating mandib- placement and removal ular advancement (middle) and setback (bottom). (Reprinted from
+• Due to smooth surface, implant is “held” in place Neligan PC, Losee J, eds. Plastic Surgery. Vol. 3. 3rd ed. Elsevier; 2013: through encapsulation secondary to traditional foreign 655–670.) body response
+<<p.85>>
+CHAPTER 7 Clefts and Orthognathic Surgery 71
+• More at risk for migration due to lack of tissue 7. Treacher Collins syndrome has a combination of Tessier 6, 7, and 8 ingrowth clefts
+• Porous polyethylene implant 8. Tessier 0–14 clefts occur in midline forehead and cranium and may
+• Rigid to resist soft-tissue deforming forces but flexible represent encephaloceles enough to allow placement
+• The pore size allows for fibrous tissue ingrowth to
+TEMPOROMANDIBULAR JOINT DISORDERS hold prosthesis in place and reduce the risk of migra- tion, but makes removal more difficult compared 1. The temporomandibular joint (TMJ) with silicone • Classified as a ginglymoarthrodial, or hinge and sliding, joint
+• The joint contains two compartments (upper and lower) which are separated by an articular disc
+CRANIOFACIAL CLEFTS • During the first 2 cm of jaw opening, the condyle rotates in the
+1. Rare deformities of the face and cranium that occur in many pat- lower compartment like a hinge. For further opening to occur, terns and degrees of severity the condyle translates forward with the articular disc through
+2. Classification system of cleft patterns established by Tessier (Fig. 7.23) the upper compartment
+3. Tessier 3 cleft involves alar base and medial canthus • The articular attachments contribute to the blood supply of the
+4. Tessier 4 cleft spares the nose and is often referred to as “oro-ocular” condylar neck and head
+5. Tessier 7 cleft is the most common craniofacial cleft and is fre- 2. Temporomandibular disorder quently associated with craniofacial microsomia first and second • Most commonly presents between 20 and 40 years of age branchial arch syndrome, Goldenhar syndrome, and Treacher Col- • Occurs more commonly in females than males lins syndrome • Generally not related to occlusal abnormalities, thus not likely
+• Treatment of Tessier 7 cleft involves a full-thickness incision to resolve with occlusal correction with meticulous layered closure involving reorientation and • Characterized by facial pain, TMJ clicking, and pain on palpation restoration of the orbicular oris muscle at commissure of the muscle of mastication
+6. Tessier 8 cleft is located at lateral canthus and is called the “equator 3. Bruxism of the Tessier craniofacial time zones.” It divides facial clefts from • Excessive teeth grinding or jaw clenching that occurs during cranial clefts sleep (nocturnal) or wakefulness (awake)
+• Common, affects up to 30% of the population, and is unrelated to normal oral function like eating or talking
+• Characterized by hypersensitive teeth (e.g., dental pain when drinking cold liquid caused by loss of dentin around the tooth pulp), aching muscles of mastication, headaches, tooth wear (e.g., flattening of the occlusal surface), damage to dental crowns and fillings, and hypertrophy of the muscles of mastica-
+14 13 10
+12
+11 tion (e.g., masseter)
+9
+• Treatment: generally conservative and includes dental treat- ment, dental guards and occlusal splints. Botox chemodenerva-
+8 tion of the masseter has also been used
+0 1 4. Articular disc subluxation
+2 7
+3 6 • Can occur after acute trauma, or bruxism
+4 7 • With chronic trauma, there is increased mobility of the articular
+5 disc resulting in subluxation
+A • Characterized by painful clicking with mouth opening and clos- ing; can progress to severe symptoms and inability to open the
+30 mouth
+14 13 12
+0 1 2 3
+• Diagnosis is best made with magnetic resonance imaging of
+11 10 TMJ
+9
+• Treatment is conservative
+8
+1
+4 7
+6
+5

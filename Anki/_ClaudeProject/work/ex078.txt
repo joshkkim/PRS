@@ -1,0 +1,153 @@
+# ch 78: 110 notes | tag !!PSU::Resources::Grabbs.Smith::Part.VIII::(078)_Functional_Anatomy_Upper_Extremity
+wWaLA6iAFu	A	-G---	i1	With the elbow flexed 90° and the forearm neutral or supinated, the {{c1::biceps tendon}} is the most proximal palpable landmark of the forearm.
+zBOArBONjw	A	-G-N-	i1	Radial to the biceps tendon, the {{c1::brachioradialis}} muscle courses distally to insert on the radial aspect of the distal radius.
+dy5Cc2sN62	A	-G---	i1	The flexor-pronator mass (FPM) enters the forearm from the {{c1::medial epicondyle}} of the humerus.
+6hlwxlJBzm	A	-G-NA	i2	The three volar-forearm wrist flexors, radial to ulnar, are the {{c1::FCR}}, {{c1::palmaris longus}}, and {{c1::FCU}}.
+				X: FCR: most prominent, radial PL: central, continues into the palmar fascia FCU: least obvious, ulnar border
+S75WE9ogw8	A	-G---	i1	FCR and PL are used as surface landmarks for infiltration of local anesthetic into the {{c1::carpal tunnel}} and to block the {{c1::median nerve}}.
+4HwCfP6kHs	A	-GJ--	i0	The {{c1::flexor carpi ulnaris}} tendon is the surface landmark for an ulnar nerve block at the wrist.
+ObAcPHGcMD	A	-GJ-A	i1	The average unilateral congenital absence rate of the palmaris longus (PL) is {{c1::15%}}, with a reported range of {{c2::4-40%}}.
+				X: [GRABB: unilateral absence 15% (4-40%); JANIS: absent 10-15%, unilateral 15%, bilateral 8%] expendable donor for tendon graft or transfer
+jOTNHqj8DT	A	-GJ--	i0	Volar hand skin is {{c1::glabrous}} skin with a {{c2::thicker}} dermis than nonglabrous skin, anchored by palmar fascia for protective but less pliable grasp.
+25YJGBy8OD	A	-G---	i1	The distal wrist crease marks the proximal edge of the {{c1::transverse carpal ligament}} and is a landmark for median nerve blocks and carpal tunnel access.
+bC5DjEOCi4	A	-G---	i1	The distal wrist crease overlies the midcarpal joint, corresponding to the {{c1::capitolunate}} articulation.
+O2v6RgCRet	A	-GJ--	i1	The distal pole of the {{c1::scaphoid}} lies just distal to the distal wrist crease, the focal point for the scaphoid shift test and percutaneous fixation.
+SuBQyh2WAX	A	-GJ--	i1	The ulnar artery and ulnar nerve course between the {{c1::pisiform}} and the {{c1::hook of the hamate}} at the wrist.
+OW2VJLyV9E	A	-G---	i1	The ulnar nerve divides into its {{c1::motor}} and {{c1::sensory}} components at the level of the pisiform and hook of the hamate.
+yAmH7dSAPB	A	-GJ--	i1	Kaplan cardinal line runs transversely from the hamate toward the {{c1::first web space}}.
+FXeyiSuLKs	A	-GJ-A	i1	Kaplan cardinal line lies within {{c1::15 mm}} of the superficial palmar arch and within {{c2::6 mm}} of the deep palmar arch.
+				X: [GRABB: within 15 mm of the superficial arch, 6 mm of the deep; JANIS: line approximates the superficial arch, deep arch 1 cm proximal]
+CbmTV6NAZr	A	-G---	i1	The distal palmar crease overlies the metacarpal necks and corresponds to the proximal edge of the {{c1::A1 pulley}}.
+KY6aIUwhOS	A	-G---	i1	The palmar digital crease overlies the midportion of the proximal phalanx and marks the midpoint of the {{c1::A2 pulley}}.
+r3B0t05GnP	A	-G---	i0	In the digits, volar glabrous skin meets dorsal nonglabrous skin at the {{c1::midlateral line}}.
+pBQINIdSBj	A	-G---	i1	The three key dorsal wrist landmarks are the {{c1::Lister tubercle}}, the {{c1::radial styloid}}, and the {{c1::ulnar styloid}}.
+Baxkysyjpc	A	-G--A	i2	The Lister tubercle borders the second and third extensor compartments and is the pulley for the {{c1::extensor pollicis longus}} tendon.
+3nUjqoX9nU	A	-G---	i1	Radial to the Lister tubercle is the {{c1::second}} extensor compartment, with the EPL of the {{c2::third}} compartment immediately ulnar.
+				X: second compartment: ECRL, ECRB
+ESRCyNOaeq	A	-G---	i1	The first extensor compartment, at the radial styloid, contains the {{c1::abductor pollicis longus}} and {{c1::extensor pollicis brevis}}.
+UV5yqrATou	A	-G---	i1	The borders of the anatomical snuffbox are the first extensor compartment tendons and the {{c1::EPL}} tendon.
+				X: first compartment: APL, EPB
+nN8DamBWxC	A	-G---	i1	The floor of the anatomical snuffbox contains the distal pole of the {{c1::scaphoid}}, the {{c1::trapezium}}, and the base of the {{c1::thumb metacarpal}}.
+4AK0QFH05a	A	-G---	i1	The thumb carpometacarpal (CMC) joint is accessed through a dorsal incision between the {{c1::EPL}} and {{c1::EPB}} tendons.
+o8M7nZO3BA	A	-G---	i1	The dorsal branch of the radial artery lies in the distal snuffbox at the {{c1::scaphotrapeziotrapezoidal}} joint, a common anastomosis site.
+DrRTvopBBb	A	-G---	i1	The extensor carpi ulnaris (ECU), the sixth compartment tendon, courses over the ulnar styloid and inserts on the base of the {{c1::fifth metacarpal}}.
+guVe0hcMAC	A	-G---	i1	The ulnar styloid is the origin of the superficial fibers of the {{c1::triangular fibrocartilage complex}}.
+M1fgcSBMAd	A	-GJ-A	i5	The TFCC comprises {{c1::seven}} soft-tissue structures of the ulnar wrist.
+				X: TFC proper (meniscus homologue); dorsal and volar radioulnar ligaments; three volar ulnocarpal ligaments (ulnolunate, ulnocapitate, ulnotriquetral); floor of the ECU tendon subsheath. The ulnocapitate ligament sits volar to the UL and UT ligaments.
+z55uhEvp3A	A	-G---	i0	The forearm interosseous membrane has a {{c1::distal membranous}}, a {{c1::middle ligamentous}}, and a {{c1::proximal membranous}} portion.
+TQAX7M1YCz	A	-G---	i0	The interosseous membrane transfers load between radius and ulna, supports {{c1::pronation and supination}}, and redistributes axial forces on the forearm.
+yXqBBTrycq	A	-GJ-A	i3	At the DRUJ, the {{c1::sigmoid notch}} of the radius articulates with the ulnar head, and the joint is stabilized by the {{c2::TFCC}}.
+atOGAlW8RQ	A	-G--A	i2	The {{c1::ulna}} is the stable bone of the forearm, and the radius rotates around it from the radial head to the ulnar fovea.
+EAKb0HcYR9	A	-G---	i0	The radius translates {{c1::dorsal::dorsal/volar}} to the ulna in pronation and {{c2::volar::dorsal/volar}} in supination.
+PZGms98Y5O	A	-G---	i1	Gilula lines comprise a smooth proximal {{c1::greater arc}} and the short {{c2::lesser arc}} separating the proximal and distal carpal rows.
+				X: three arcs: proximal and distal edges of the proximal row, proximal edge of the distal row
+jaK6bJGLVn	A	-G---	i1	Distortion of the Gilula lines suggests an abnormal carpal arrangement and likely {{c1::ligamentous injury}}.
+ZxXR1lnSqH	A	-GJN-	i1	Volar wrist stabilizers: the {{c1::radioscaphocapitate}}, {{c1::long radiolunate}}, and {{c1::short radiolunate}} ligaments and the ligament of {{c1::Testut}}.
+3qMPNIW2mB	A	-GJNA	i6	The primary dorsal wrist ligaments are the dorsal {{c1::radiocarpal (DRC)}} ligament and the dorsal {{c1::intercarpal (DIC)}} ligament.
+BCoyViEOdh	A	-GJ--	i0	During dorsal wrist surgery, avoid disrupting the dorsal capsular {{c1::scapholunate septum}}, whose disruption can cause carpal instability.
+				X: dorsal ligamentous attachments to the lunate, a critical stabilizer
+J8V81ChR7E	A	-GJ-A	i4	DISI results from disruption of the {{c1::scapholunate ligament}}, {{c1::DIC lunate insertion}}, {{c1::volar STT ligament}}, and {{c1::long radiolunate}}.
+				X: DISI: dorsal intercalated segment instability. STT: scaphotrapeziotrapezoidal.
+zCv8jyfCsV	A	-GJ-A	i7	VISI: disruption of the {{c1::DRC lunate insertion}}, {{c1::volar STT ligament}}, and {{c1::ulnar arcuate ligaments}}, often plus the {{c2::lunotriquetral}}.
+				X: VISI: volar intercalated segment instability.
+JJWeZJ2llv	A	-G-N-	i0	The fixed unit of the hand consists of the {{c1::index and middle finger metacarpals}} and the {{c1::distal carpal row}}.
+WB3MFqcrKO	A	-GJ--	i0	Moving ulnarly, the {{c1::ring and small finger}} metacarpals become increasingly mobile, allowing supination and flexion/extension for power grasp.
+L29VWXvhRD	A	-GJ--	i0	The saddle-shaped thumb CMC joint allows circumduction and {{c1::opposition}}, defined as flexion, radial deviation, and {{c2::pronation}}.
+o1uyOTo7Ab	A	-G---	i0	The bones of the thumb are pronated {{c1::90°}} relative to the plane of the hand, enabling pinch and grasp.
+ybSmHdpVhp	A	-G---	i0	The metacarpophalangeal (MCP) joints are {{c1::condyloid}} in shape, allowing rotation, flexion/extension, and abduction/adduction.
+OeNG6MjrDG	A	-GJ--	i0	MCP joints are stabilized by the deep transverse metacarpal ligaments, the {{c1::volar plate}}, and the {{c1::collateral ligaments}}.
+				X: MCP collateral ligaments are tightest in flexion; immobilize the MCP in flexion to prevent extension contracture.
+ExrhbA0NwZ	A	-GJ--	i0	The finger IP joints move only in {{c1::flexion and extension}}, stabilized by the capsule, volar plate, ligaments, and extensor mechanism.
+63McpAMKUH	A	-GJNA	i2	All of the extrinsic extensor muscles are innervated by the {{c1::radial nerve}}.
+v6oXKPfEHP	A	-G---	i1	The brachioradialis and ECRL originate from the {{c1::lateral supracondylar ridge}} of the humerus.
+l5mWTa69s2	A	-GJNA	i4	Extensor compartments: 1) {{c1::APL and EPB}}, 2) {{c1::ECRL and ECRB}}, 3) {{c1::EPL}}, 4) {{c1::EDC and EIP}}, 5) {{c1::EDM}}, 6) {{c1::ECU}}.
+				X: EDC, extensor digitorum communis; EIP, extensor indicis proprius; EDM, extensor digiti minimi.
+2FAC4VpzD0	A	-G---	i1	The extensor retinaculum prevents {{c1::bowstringing}} of the extensor tendons as the wrist is extended.
+3lrHmwZA5b	A	-G--A	i2	The EDC extends the index through small fingers from one muscle, while the {{c1::EIP}} and {{c1::EDM}} independently extend the index and small fingers.
+eJXsIUysdv	A	-GJ-A	i2	The EIP and EDM tendons usually lie {{c1::ulnar}} to their corresponding EDC slips.
+SKGLbOupL9	A	-GJ--	i1	The {{c1::juncturae tendineae}} interconnect the EDC tendons and can produce finger extension despite a proximal tendon disruption.
+ZLr4XE6tfK	A	-GJ--	i1	The thumb has three extrinsic extensors: the {{c1::APL}}, {{c1::EPB}}, and {{c1::EPL}}.
+Dy4ei0v8KM	A	-GJ-A	i2	The extensor central slip inserts over the {{c1::middle phalanx}}, while the lateral bands continue as the terminal ligament over the {{c2::DIP}} joint.
+jisefOYQcS	A	-GJ-A	i2	The intrinsics insert into the lateral bands {{c1::dorsal::dorsal/volar}} to the PIP axis, acting as primary {{c2::IP extensors}} and {{c2::MP flexors}}.
+				X: volar to the MCP axis, dorsal to the PIP axis
+0BB3m8fAeq	A	-G-NA	i2	The primary wrist flexors located outside the carpal tunnel are the {{c1::FCU}} and {{c1::FCR}}.
+qA1Gp4HsqP	A	-GJN-	i1	Nine flexor tendons pass through the carpal tunnel: four {{c1::FDS}}, four {{c1::FDP}}, and the {{c1::FPL}}.
+ajDBVqzCCk	A	-GJ--	i0	The main extrinsic flexor of the thumb IP joint is the {{c1::flexor pollicis longus}}.
+rBULxLTAoa	A	-GJ-A	i2	The median nerve innervates all the flexors except the {{c1::FCU}} and the {{c1::FDP to the ring and small fingers}}, which are ulnar-innervated.
+YexOeXN0Z9	A	-GJ-A	i0	The FDS to the small finger is absent in up to {{c1::50%}} of patients.
+2Gj1ujVeKE	A	-GJ-A	i3	The {{c1::Camper chiasm}} is the split in the FDS near its insertion that permits the FDP to pass superficially to reach the distal phalanx.
+gacBAAejC6	A	-G--A	i3	The flexor tendon sheath extends from the proximal edge of the {{c1::A1 pulley}} to the {{c2::DIP joint}} and provides nutrition and glide.
+72XS5RAnR6	A	-GJ-A	i1	Annular pulleys {{c1::A1 to A5}} are numbered proximal to distal, with three compressible {{c2::cruciate}} pulleys intervening from A2 to A5.
+				X: A2 and A4 most important against bowstringing odd annular pulleys arise from volar plates, even from periosteum thumb: A1, A2, and the oblique pulley (most important)
+UCmktuYhld	A	-GJ-A	i1	The interossei muscles produce finger {{c1::adduction and abduction}} and contribute to MP flexion and IP extension.
+				X: DAB/PAD: Dorsal ABduct, Palmar ADduct
+A17A1HR3fl	A	-GJ-A	i1	The interossei and the ring and small lumbricals are {{c1::ulnar}}-innervated, while the radial two lumbricals are {{c2::median}}-innervated.
+YW5pwFFzoA	A	-GJ--	i0	Thenar muscles are median-innervated except the transverse head of {{c1::adductor pollicis}} and deep head of {{c1::flexor pollicis brevis}}, which are ulnar.
+				T: Hand
+iBNlFUXGVQ	A	-G-N-	i0	The brachial artery divides into the {{c1::radial}} and {{c1::ulnar}} arteries at the elbow.
+ous8EVODa5	A	-G---	i0	A common interosseous artery is present in {{c1::84%}} of cases and divides into the {{c2::anterior and posterior}} interosseous arteries.
+YxBzVipxBE	A	-G---	i0	A superficial antebrachial artery and an embryologically persistent {{c1::median artery}} are encountered in {{c2::8%}} of the population.
+mI97b3Jr5M	A	-GJ--	i0	The superficial palmar arch is a continuation of the {{c1::ulnar}} artery, while the {{c2::radial}} artery continues as the deep palmar arch.
+KZdKAxmYN6	A	-G---	i0	A complete palmar arch is present in {{c1::80%}} of cases.
+				X: one vessel occluded: usually no critical ischemia
+1qZ0FrNy4A	A	-GJ--	i0	Common digital arteries arise from the {{c1::superficial palmar arch}} in 77% of cases.
+furQY3Ifni	A	-GJ--	i0	The princeps pollicis artery to the thumb arises from the {{c1::radial artery}} portion of the deep palmar arch.
+iYkyhTqIB7	A	-GJ--	i0	The basilic and cephalic veins begin as a dorsal hand venous network and are joined by the {{c1::median antebrachial}} vein at the antecubital fossa.
+OHtARkAAEv	A	-GJ--	i0	Because hand venous and lymphatic drainage runs volar to dorsal, palmar infections present with {{c1::dorsal}} erythema and swelling.
+W7vWENJ6j5	A	-G---	i0	Most hand lymph drains to the {{c1::axillary}} nodes, but the ulnar-sided fingers drain to the {{c2::cubital}} nodes.
+zkd4oZv2iP	A	-G---	i0	The very distal intrinsic muscles of the hand are innervated from the {{c1::C8/T1}} roots, and T1 also provides ulnar forearm sensation.
+LOKctoeRFr	A	-G---	i0	The {{c1::"babysitter"}} nerve transfer restores hand function by transferring the {{c2::anterior interosseous nerve}} to ulnar motor fascicles.
+9QlOH8ar7I	A	-GJN-	i0	The radial nerve innervates all the extensors in the arm and provides sensation to the {{c1::radial}} part of the dorsal hand.
+mh7MU887JV	A	-G---	i0	The elbow flexors are innervated by the {{c1::musculocutaneous}} nerve.
+RfbDcLHs7d	A	-GJ--	i0	The ulnar nerve innervates the FCU, the ring and small {{c1::FDPs}} and their lumbricals, and all intrinsics except the {{c2::thenar}} muscles.
+RK95gHyohZ	A	-GJ--	i0	In the forearm the median nerve lies between the {{c1::FDS}} above and the {{c1::FDP}} below, so after laceration the proximal stump adheres to the FDS.
+pKPAxoyQbM	A	-GJN-	i0	The median nerve provides sensory innervation to the thumb, index, middle, and the {{c1::radial half of the ring}} finger.
+uIAFBChFAB	A	-GJ--	i1	At the wrist the ulnar nerve gives a {{c1::dorsal sensory branch}}, then a {{c1::deep motor branch}} at the hook of hamate, and continues superficially.
+3y2iSHscQp	A	-G---	i0	Plain radiographs are used for suspected fracture, arthritis, or bony pathology, while {{c1::ultrasound}} is used for tendon and soft-tissue pathology.
+DBPb42W941	A	-G---	i0	The radiographic "rule of 2s" includes {{c1::two views minimum}}, the joint above and below, the injured and contralateral side, and before and after treatment.
+EnFzka4QRi	A	-G---	i0	A key principle of hand surgery is that incisions should be {{c1::longitudinal}}, to avoid injuring longitudinal nerves, vessels, and tendons.
+y0t2BIyDKi	A	-GJ--	i0	Incisions cross flexion creases {{c1::obliquely::obliquely/perpendicularly}} or at the margins, using a {{c2::Brunner zigzag}} incision to avoid contracture.
+				T: Hand
+MUJXBnV6jS	A	-G---	i0	Ulnar-innervated structures arise from roots {{c1::C7-T1}}, so C4-C5 pathology does not explain small finger numbness or weak finger abduction.
+				X: [GRABB question: C7-T1; GRABB text: distal intrinsics from C8/T1]
+				T: Hand
+FlVIwUyLB1	A	-G---	i0	Weak thumb opposition can persist with complete median nerve palsy because the {{c1::deep head of the flexor pollicis brevis}} is {{c2::ulnar}}-innervated.
+				T: Hand
+1GpWONpBJb	A	--J--	i0	The {{c1::Martin-Gruber}} anastomosis is a motor connection from the median to the ulnar nerve in the forearm, affecting 10-25% of the population.
+				X: A Martin-Gruber anastomosis can preserve ulnar hand motor function after a high ulnar nerve injury.
+Y2LV6WwF3P	A	--J--	i0	The {{c1::Riche-Cannieu}} anastomosis is a motor connection from the ulnar to the median nerve in the {{c2::hand}}.
+				X: A Riche-Cannieu anastomosis can preserve thenar motor function after a proximal median nerve injury.
+kB6UOJvOam	A	-GJ--	i1	Guyon canal is bounded by the pisiform ulnarly, hook of hamate radially, volar carpal ligament volarly, and {{c1::transverse carpal ligament}} dorsally.
+HZKRGeGcfC	A	-GJ--	i0	On hand sensory exam, static two-point discrimination should approach {{c1::6 mm}} and moving two-point discrimination about {{c2::3 mm}}.
+bOQT2ex3Lp	A	-GJ--	i0	Denervated glabrous skin will {{c1::not wrinkle::wrinkle/not wrinkle}} after immersion in water.
+				X: innervated skin wrinkles after about 5 minutes
+qH4w8BN7Vh	A	-GJ--	i0	A positive {{c1::Froment sign}}, thumb IP flexion by the FPL when pinching paper, indicates weakness of the ulnar-innervated {{c2::adductor pollicis}}.
+				T: Hand
+qIUmCoOKYY	A	-G--A	i1	At the elbow the median nerve lies {{c1::medial::medial/lateral}} to the brachial artery, which lies medial to the biceps tendon.
+				T: Hand
+wf3CevTa+G	A	----A	i1	The median nerve enters the forearm between the superficial and deep heads of the {{c1::pronator teres}}.
+				X: at the cubital fossa it passes under the lacertus fibrosus, anterior to the brachialis
+				T: Hand
+mckt2Mtp30	A	----A	i0	Within the median nerve at the wrist, the motor fibers lie {{c1::volar and radial}}.
+				T: Hand
+rWm7YSdJxf	A	----A	i0	Within the ulnar nerve at the wrist, the motor fibers lie {{c1::dorsal and ulnar}}.
+				T: Hand
+V2MY22QoCi	A	----A	i0	The {{c1::posterior}} cord of the brachial plexus gives the radial, axillary, subscapular, and thoracodorsal nerves.
+				X: lateral cord: musculocutaneous and median medial cord: median and ulnar
+				T: Hand
+KGnoLOWzNo	A	-G--A	i1	After musculocutaneous nerve injury the elbow can still be flexed in pronation by the {{c1::brachioradialis}}.
+				X: radial nerve innervated
+				T: Hand
+ebqZ6TVkiv	A	----A	i0	The median-innervated muscle that can be tested in isolation is the {{c1::abductor pollicis brevis}}.
+				T: Hand
+o+Kg1JmRJt	A	-G--A	i1	The landmark for a radial sensory nerve block at the wrist is the {{c1::radial styloid}}.
+				T: Hand
+/T2CxlmIqB	A	-G--A	i1	Carpal ossification begins with the capitate and hamate and ends with the {{c1::pisiform}}.
+				X: order: capitate and hamate, triquetrum, lunate, trapezium, trapezoid, scaphoid, pisiform
+				T: Hand
+4MGA+ocRM/	A	----A	i0	The thumb MCP joint and the finger interphalangeal joints are {{c1::hinge}} joints, whereas the finger MCP joints are condyloid.
+				X: thumb CMC: saddle joint
+				T: Hand
+PFl+JextL4	A	----A	i1	Flexor pulleys {{c1::A2 and A4}} attach to bone, whereas A1, A3, and A5 attach to the volar plates.
+				X: strength, strongest first: A2, A1, A4
+				T: Hand

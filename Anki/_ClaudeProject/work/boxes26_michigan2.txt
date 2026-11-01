@@ -1,0 +1,19 @@
+## michigan2 p280 size 379x604
+  img 39,40,347,230
+  txt 37,238,351,263: Figure 27-1. Major bones, fontanelles, and cranial sutures of the newborn skull as seen from (A) superior and (B) lateral views. (Modified from Sadler T. Langman’s Medical Embryology. 9th ed. Image Bank. Baltimore, MD: Lippincott Williams & Wilkins; 2003.)
+  txt 42,280,168,289: TABLE 27-1 Sinus development
+## michigan2 p283 size 379x604
+  img 37,44,336,235
+  txt 37,242,305,251: Figure 27-2. Distinguishing features of deformational and synostotic plagiocephaly.
+## michigan2 p284 size 379x604
+  img 58,43,181,202
+  img 193,43,318,203
+  img 58,209,181,368
+  img 196,209,318,368
+  img 196,378,317,532
+  img 58,417,183,532
+  txt 37,540,351,565: Figure 27-3. A: Apert syndrome. B: Crouzon’s syndrome. C: Treacher–Collins syndrome. D: Goldenhar–Gorlin’s syndrome (From Gold DH, Weingeist TA. Color Atlas of the Eye in Systemic Disease. Baltimore, MD: Lippincott Williams & Wilkins; 2001.)
+## michigan2 p287 size 379x604
+  img 67,43,306,264
+  txt 61,336,345,381: Fig. 27-3C) 1. Genetics a. Autosomal dominant b. TCOF1 mutation (chromosome 5) c. *Craniofacial features: Features are bilateral and symmetrical, Tessier
+  txt 31,271,213,280: Figure 27-4. Tessier classification of craniofacial clefts.

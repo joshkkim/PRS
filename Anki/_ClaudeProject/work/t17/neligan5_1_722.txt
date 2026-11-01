@@ -1,0 +1,148 @@
+Surgical considerations and management
+533
+2 cm above or below a “belt line” drawn through the umbi-
+licus usually drained to the axillary or groin nodes, respec-
+tively. Similarly, lesions located more than 2 cm on either side 
+of the midline drained to the lymph nodes on their respective 
+side. While lesions within the 4 cm central vertical and hor-
+izontal bands could drain to either or both sides, and either 
+or both axillary/ groin nodes. Modern lymphoscintigraphy 
+studies, however, have clearly demonstrated that there are 
+many variations in the lymphatic drainage of human skin, 
+and very few sites on the body actually have reliably predict-
+able drainage.114,115
+The original technique of lymphoscintigraphy has 
+evolved with the use of various radioisotopes and tracers of 
+various particle sizes over time. The ideal radiopharmaceu-
+tical for lymphoscintigraphy as a technique to locate and 
+mark sentinel lymph nodes prior to their surgical removal 
+would be rapidly cleared from the injection site, taken up 
+in high concentration in the ﬁrst lymph node that it enters 
+without onward passage to second-tier nodes, have a high 
+photon "ux of gamma rays to make detection efﬁcient, and 
+have a short half-life with minimum radiation emission. It 
+would also be painless on injection, easy to prepare, and 
+inexpensive. Technetium99m is a commonly used radioiso-
+tope because of the convenience of its ready availability 
+from a generator, its high photon "ux and low radiation 
+emission, and short half-life of 6 hours.116 It cannot be stated 
+dogmatically which is the best tracer for the purpose of 
+sentinel lymph node identiﬁcation. Tilmanocept has been 
+developed as an antibody-based tracer that speciﬁcally 
+binds to CD206 receptors in lymph nodes, compared to 
+the conventional sulfur colloids that are not receptor-spe-
+ciﬁc. Antimony sulﬁde colloid, nanocolloid, or tilmanocept 
+should be used in preference to sulfur colloid if available, 
+as it is doubtful that all sentinel lymph nodes will be iden-
+tiﬁed when using the latter agent.117
+Single photon emission computed tomography (SPECT)/
+CT is a new hybrid imaging technology that combines mul-
+tiplanar gamma camera images with conventional CT imag-
+ing.118 The anatomical CT information is superimposed onto 
+the excellent physiological resolution of the three-dimen-
+sional lymphoscintigraphy to reveal the precise anatomical 
+location of the sentinel lymph nodes (Fig. 30.10), greatly aid-
+ing their surgical removal, especially in the head and neck 
+and pelvis.119
+Identiﬁcation of the sentinel lymph nodes is achieved in 
+more than 99% of patients with the combined use of preop-
+erative radioactive colloid lymphoscintigraphy and intraop-
+erative blue dye in patients with melanoma (Fig. 30.11).120 
+Correct determination of the nodal basin status is achieved 
+in around 96% cases.120 The value of SLNB in melanoma was 
+Table 30.5 Prospective randomized trials addressing surgical excision margins for primary cutaneous melanoma
+Surgical 
+trials
+Breslow 
+thickness 
+(mm)
+Number of 
+randomized 
+patients  
+(N analyzed)
+Treatment 
+comparisons, 
+in cm  
+(N patients)
+Primary 
+site
+Outcome 
+time 
+points, 
+years 
+(average 
+follow-up)
+Risk ratios 
+(95%CIs) 
+(narrow: wide)
+References
+Thick melanoma
+UK Melanoma
+Study Group
+(UKMSG)a
+>2
+<1
+1.01–2
+2.01–4
+>4
+Missing
+900 (900)
+2
+99
+555
+242
+2
+1 vs. 3
+(453 vs. 447)
+Trunk, limbs
+5 and 10
+Local: 1.14
+(0.55, 2.37)
+In-transit/ regional: 
+1.41
+(0.54. 3.67)
+Nodal: 1.13
+(0.92, 1.39)
+Distant: 1.25
+(0.79, 1.98)
+Death: 1.04
+(0.92, 1.17)
+Thomas et al. 
+(2004)98
+Hayes et al. 
+(2016)99
+Swedish 
+Melanoma 
+Study Group II 
+(SMSGII)
+>2
+≤3
+>3–4
+>4
+Missing
+936 (936)
+460
+204
+270
+2
+2 vs. 4
+(465 vs. 471)
+Trunk, limbs
+5 and 10
+Local: 2.25
+(1.04, 4.89)
+In-transit/regional: 
+1.28
+(0.66, 2.49)
+Nodal: 0.89
+(0.70, 1.13)
+Distant: 0.71
+(0.48, 1.06)
+Death: 1.04
+(0.88, 1.22)
+Gillgren et al. 
+(2011)100
+aLocal and regional node recurrences were combined (this was not planned in the original trial protocol) and patients did not have regional node staging by SNB or ELND, so 
+the groups may not have been balanced.
+—cont’d
+ 

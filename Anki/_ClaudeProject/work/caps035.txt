@@ -1,0 +1,811 @@
+### grabb9:35:35.1 p1183 [612x792] imgs: 111,261,501,510
+   cap: (not found)
+### grabb9:35:35.2 p1184 [612x792] imgs: 111,385,501,558
+   cap: (not found)
+### grabb9:35:35.3 p1187 [612x792] imgs: 111,278,501,634
+   cap p1187 @111,644,501,683: FIGURE 35.3 Typical instruments and medications needed to perform closed nasal bone reduction.
+### grabb9:35:35.4 p1190 [612x792] imgs: 111,76,501,387
+   cap p1190 @111,397,407,414: FIGURE 35.4 Access incisions for the orbit.
+### grabb9:35:35.5 p1191 [612x792] imgs: 111,209,501,298
+   cap: (not found)
+### grabb9:35:35.6 p1194 [612x792] imgs: 111,76,501,662
+   cap p1194 @111,672,501,711: FIGURE 35.6 Craniofacial buttresses. Horizontal include supraorbital, infraorbital, zygomatic arch, and transverse
+### grabb9:35:35.7 p1195 [612x792] imgs: 111,233,501,322
+   cap: (not found)
+### grabb9:35:35.8 p1196 [612x792] imgs: 111,368,501,448
+   cap p1196 @111,458,501,542: FIGURE 35.8 Markowitz classification of NOE fracture, based upon degree of comminution and disruption of medial canthal tendon. (Printed with permission from Texas Children’s Hospital.)
+### grabb9:35:35.9 p1198 [612x792] imgs: 111,226,501,397
+   cap: (not found)
+### grabb9:35:35.11 p1204 [612x792] imgs: 111,140,501,498
+   cap p1204 @111,508,501,593: FIGURE 35.11 Parasymphyseal fracture. One option is superior tension band with monocortical fixation, and inferior border plate with bicortical fixation. (Printed with permission from Texas Children’s Hospital.)
+### grabb9:35:35.13 p1210 [612x792] imgs: 111,76,501,410
+   cap: (not found)
+### grabb9:35:35.14 p1214 [612x792] imgs: 111,76,501,199
+   cap: (not found)
+### grabb9:35:35.15 p1216 [612x792] imgs: 111,372,501,460
+   cap: (not found)
+### janis3:34:34.1 p466 [397x613] imgs: 271,416,332,500
+   cap p466 @219,531,362,575: Fig. 34.1 Split face image showing clinical landmarks on the right and corresponding anatomic foramina on the left. Clinically and anatomically, all these lie on the midpupillary line.
+### janis3:34:34.2 p467 [397x613] imgs: 132,59,169,147 105,87,133,145
+   cap p467 @215,82,363,144: Fig. 34.2 Transparent soft tissue image with underlying skeletal structure superimposed to demonstrate the relationships between clinical landmarks for blocks and anatomic foramina where cranial nerve (CN) exit to become more accessible.
+### janis3:34:34.3 p469 [397x613] imgs: 165,194,233,257 229,196,265,318 163,255,231,317
+   cap p469 @271,209,362,298: Fig. 34.3 Course of the temporal branch of the facial nerve above the zygoma. (From Seckel BR. Facial Danger Zones: Avoiding Nerve Injury in Facial Plastic Surgery, 2nd ed. St Louis: Quality Medical Publishing, 2010.)
+### janis3:34:34.4 p470 [397x613] imgs: 32,266,169,406
+   cap p470 @191,287,358,385: Fig. 34.4 The lacrimal system is made up of superior and inferior canaliculi that coalesce into the common canaliculus. This empties into the lacrimal sac, which drains into the nose through the lacrimal duct. The upper system is composed of the superior/inferior puncta through the common canaliculus, and the lower system consists of the lacrimal sac and duct. (From Marcus JR. Essentials of Craniomaxillofacial Trauma. St Louis: Quality Medical Publishing, 2012.)
+### janis3:34:34.5 p471 [397x613] imgs: 208,365,378,492
+   cap p471 @212,488,354,532: Fig. 34.5 Method for diagnosing an injury to Stensen’s duct. (From Marcus JR. Essentials of Craniomaxillofacial Trauma. St Louis: Quality Medical Publishing, 2012.)
+### janis3:35:35.1 p482 [397x613] imgs: 35,277,269,428
+   cap p482 @283,291,368,416: Fig. 35.1 The forces (measured in pounds) necessary to fracture the frontal sinus are two to three times greater than those needed to fracture the zygoma, maxilla, or mandible. (From Nahai F, Saltz R, eds. Endoscopic Plastic Surgery, 2nd ed. St Louis: Quality Medical Publishing, 2008.)
+### janis3:35:35.2 p484 [397x613] imgs: 
+   cap p484 @35,347,352,373: Fig. 35.2 Management algorithm for combined anterior and posterior table fracture. (Adapted from Rohrich RJ, Hollier LH. Management of frontal sinus fractures: changing concepts. Clin Plast Surg 1992; 19:219.)
+### janis3:35:35.3 p484 [397x613] imgs: 
+   cap p484 @252,413,361,475: Fig. 35.3 Management algorithm for anterior table fracture. (Adapted from Rohrich RJ, Hollier LH. Management of frontal sinus fractures: changing concepts. Clin Plast Surg 1992; 19:219.)
+### janis3:35:35.4 p485 [397x613] imgs: 254,142,364,244 285,233,401,340 212,236,325,340
+   cap p485 @218,340,361,429: Fig. 35.4 Classiﬁ cation of nasoorbital ethmoid (NOE) fractures. A, Type I; B, type II; C, type III. (Adapted from Markowitz BL, Manson PN, Sargent L, et al. Management of the medial canthal tendon in nasoethmoid orbital fractures: the importance of the central fragment in classiﬁ cation and treatment. Plast Reconstr Surg 1991; 87:843–853.)
+### janis3:35:35.5 p487 [397x613] imgs: 
+   cap p487 @30,508,364,534: Fig. 35.5 Nasal fracture algorithm delineating trauma classiﬁ cation and respective treatments. (Adapted from Rohrich RJ, Adams WP. Nasal fracture management: minimizing secondary deformities. Plast Reconstr Surg 2000; 106:266.)
+### janis3:35:35.6 p488 [397x613] imgs: 22,54,184,264 154,153,385,326 203,356,286,450 281,389,368,488
+   cap p488 @152,54,369,107: Fig. 35.6 Before a closed reduction is performed, an elevator is placed along the nose externally to measure the distance from the alar rim to the nasion or medial canthus. This is the maximum distance the elevator should be placed within the nasal cavity to prevent injury to the skull bone.
+### janis3:35:35.7 p488 [397x613] imgs: 22,54,184,264 154,153,385,326 203,356,286,450 281,389,368,488
+   cap p488 @35,298,185,315: Fig. 35.7 A Goldman elevator is used to reposition the septum in the midline.
+### janis3:35:35.8 p488 [397x613] imgs: 22,54,184,264 154,153,385,326 203,356,286,450 281,389,368,488
+   cap p488 @203,502,366,564: Fig. 35.8 Mechanism of injury from orbital blowout fractures. A, Hydraulic theory. B, Bone conduction theory. (Adapted from Waterhouse N, Lyne J, Urdang M, et al. An investigation into the mechanism of orbital blowout fractures. Br J Plast Surg 1999; 52:607–612.)
+### janis3:35:35.9 p490 [397x613] imgs: 101,80,271,208 35,196,198,345 167,196,367,346
+   cap p490 @35,351,367,404: Fig. 35.9 A, Transconjunctival approaches to the inferior orbit: 1, subciliary, 2, subtarsal, 3, infraorbital, and 4, extended subciliary. NOTE: The infraorbital approach is not recommended. B, Sagittal view of the level of the subciliary lower eyelid approach. C, Sagittal view of the level of the subtarsal lower eyelid approach. (A Adapted from AO North America. Review of surgical approaches to the cranial skeleton, 2010. Available at www. aona.org.)
+### janis3:35:35.10 p493 [397x613] imgs: 
+   cap p493 @30,294,338,320: Fig. 35.10 Treatment algorithm for zygomaticomaxillary complex (ZMC) fractures. (Adapted from Ellis E III, Kittidumkerng W. Analysis of treatment for isolated zygomaticomaxillary complex fractures. J Oral Maxillofac Surg 1996; 54:386–400.)
+### janis3:35:35.11 p494 [397x613] imgs: 65,48,262,193 262,48,328,193 73,424,169,479 214,425,311,479 138,428,166,464 103,467,152,507 73,479,169,506 214,479,311,506 254,480,312,533 254,480,314,536 105,506,169,534
+   cap p494 @35,200,367,262: Fig. 35.11 Reduction maneuvers for an isolated zygomatic arch fracture. A, The Gillies approach involves a 2-cm incision placed 2 ﬁ ngerbreadths above the helix and 2 ﬁ ngerbreadths anterior. A blunt elevator is placed beneath the deep layer of deep temporal fascia, superﬁ cial to the temporalis muscle allowing the tip of the elevator to pass behind the arch without risking injury to the frontal branch of the facial nerve. B, In the intraoral approach (Keen), a 1- to 2-cm incision is made laterally in the buccal sulcus. Subperiosteal elevation allows the elevator to be placed behind the arch.
+### janis3:35:35.12 p494 [397x613] imgs: 65,48,262,193 262,48,328,193 73,424,169,479 214,425,311,479 138,428,166,464 103,467,152,507 73,479,169,506 214,479,311,506 254,480,312,533 254,480,314,536 105,506,169,534
+   cap p494 @35,545,368,571: Fig. 35.12 A, Facial buttresses responsible for vertical support: Nasomaxillary, zygomatic, and pterygomaxillary. B, Anteroposterior buttresses: 1, frontal, 2, zygomatic, 3, maxillary, and 4, mandibular.
+### janis3:35:35.13 p495 [397x613] imgs: 35,274,357,392
+   cap p495 @30,403,364,465: Fig. 35.13 LeFort midfacial fractures. A, LeFort I fracture separating the inferior portion of the maxilla in horizontal fashion, extending from the piriform aperture of the nose to the pterygoid maxillary suture area. B, LeFort II fracture involving separation of the maxilla and nasal complex from the cranial base, zygomatic orbital rim area, and pterygoid maxillary suture area. C, LeFort III fracture (i.e., craniofacial separation) is complete separation of the midface at the level of the nasoorbital ethmoid (NOE) complex and zygomaticofrontal (ZF) suture area. It extends through the orbits bilaterally.
+### janis3:35:35.14 p498 [397x613] imgs: 91,127,150,155 259,196,318,231
+   cap p498 @35,301,366,390: Fig. 35.14 A, The ﬁ nal facial width is set by plating across the infraorbital rims, which moves the malar eminences centrally. The orbital rims are now stabilized circumferentially. The orbital ﬂ oors and walls can be repaired with bone grafts or alloplastic implants. The zygomaticofrontal (ZF) pivot wires can be exchanged for low- proﬁ le titanium plates if desired. B, The frontal and upper midface are completed, and the two lower subunits are joined with intermaxillary ﬁ xation (IMF). All that remains is plating along the LeFort I line to ﬁ nalize ﬁ xation. The condyles are seated, and the lower units are rotated up to reduce at the LeFort I line. The medial and lateral buttresses are pla
+### janis3:36:36.1 p505 [397x613] imgs: 51,240,206,354 204,271,359,376
+   cap p505 @32,398,361,406: Fig. 36.1 A, Anatomic regions of the mandible. B, Frequency of fractures in those regions.
+### janis3:36:36.2 p509 [397x613] imgs: 252,493,335,576
+   cap p509 @51,552,241,569: Fig. 36.2 Functional forces acting across the intact mandibular angle or body region.
+### janis3:36:36.3 p510 [397x613] imgs: 35,183,191,339
+   cap p510 @203,236,355,289: Fig. 36.3 Plating of an angle fracture with the Champy technique. The fracture is reduced, and a four-hole monocortical miniplate is placed along the external oblique ridge posteriorly with extension onto the buccal surface anteriorly.
+### janis3:36:36.4 p511 [397x613] imgs: 72,49,199,176 201,50,328,177 208,283,352,391 60,284,204,391 235,322,324,366 235,322,324,366
+   cap p511 @30,184,350,210: Fig. 36.4 A, Fractured mandibular angle. Arrows indicate functional forces that lead to tension superiorly and compression inferiorly. B, Application of a small plate inferiorly results in the formation of a gap superiorly.
+### janis3:36:36.5 p511 [397x613] imgs: 72,49,199,176 201,50,328,177 208,283,352,391 60,284,204,391 235,322,324,366 235,322,324,366
+   cap p511 @107,403,286,411: Fig. 36.5 A, B, Champy’s lines of osteosynthesis.
+### michigan2:28:28.1 p295 [379x604] imgs: 70,58,297,223
+   cap: (not found)
+### michigan2:28:28.2 p297 [379x604] imgs: 98,42,268,164
+   cap: (not found)
+### michigan2:28:28.3 p302 [379x604] imgs: 43,237,342,391
+   cap: (not found)
+### michigan2:28:28.4 p302 [379x604] imgs: 43,237,342,391
+   cap: (not found)
+### neligan5_3:V3-1:1.1 p54 [612x782] imgs: 99,59,520,701
+   cap p54 @45,710,559,729: Figure 1.1 The different anatomic regions involved in craniomaxillofacial fractures are shown here. Craniomaxillofacial fractures may involve these regions in isolation or combination.
+### neligan5_3:V3-1:1.2 p55 [612x782] imgs: 37,271,264,443 263,271,296,443
+   cap p55 @37,447,294,505: Figure 1.2 This edentulous 73-year-old patient sustained bilateral mandibular body fractures following a fall. The displacement of the anterior mandibular segment posteriorly resulted in airway embarrassment, necessitating urgent intubation. (Adapted from Avery LL, Susarla SM, Novelline RA. Multidetector and three- dimensional CT evaluation of the patient with maxillofacial injury. Radiol Clin North Am. 2011;49(1):183–203.)
+### neligan5_3:V3-1:1.3 p56 [612x782] imgs: 70,82,550,172 414,233,557,413 63,234,211,414 216,234,409,414
+   cap p56 @45,176,558,215: Figure 1.3 There are a number of methods for airway management in patients with craniomaxillofacial injuries. Oral intubation is useful in instances where intermaxillary ﬁxation may not be needed. In patients where intermaxillary ﬁxation is necessary or there is need to repair tongue or ﬂoor of mouth soft-tissue injuries, a nasal intubation is preferred. In patients where intermaxillary ﬁxation is necessary, but intranasal work also needs to be completed, oral intubation with the endotracheal tube routed in the retromolar space or a submental intubation can be used. Many patients with multisystem injuries may require a tracheostomy for prolonged ventilatory support.
+### neligan5_3:V3-1:1.4 p56 [612x782] imgs: 70,82,550,172 414,233,557,413 63,234,211,414 216,234,409,414
+   cap p56 @45,418,577,466: Figure 1.4 Extensive blood loss can be seen with craniomaxillofacial injuries. (A) Large scalp lacerations can result in signiﬁcant blood loss, due to the rich vascular supply via the temporal, supraorbital, and occipital arterial systems. (B) Patients with extensive midface injuries can have profound oronasal bleeding related to frank lacerations of arterial branches supplying the midface (e.g., descending palatine, internal maxillary arteries). This patient with Le Fort and bilateral naso-orbito-ethmoid fractures had oronasal hemorrhage that was managed with packing and intranasal Foley catheter placement for tamponade. (C) Intraoral injuries, such as tongue lacerations, can result in sign
+### neligan5_3:V3-1:1.5 p57 [612x782] imgs: 62,59,337,227 336,59,543,227 37,274,180,528 186,274,381,497 186,496,381,529
+   cap p57 @37,231,281,241: Figure 1.5 Ballistic injury with minimal skin loss, but signiﬁcant skeletal injury.
+### neligan5_3:V3-1:1.6 p57 [612x782] imgs: 62,59,337,227 336,59,543,227 37,274,180,528 186,274,381,497 186,496,381,529
+   cap p57 @394,424,562,529: Figure 1.6 Intraoral examination remains a critical component of the craniomaxillofacial assessment. (A) In this patient with a large cheek laceration, the parotid duct was cannulated intraorally using a 20-gauge angiocatheter. Palpation of the parotid gland expressed clear salivary ﬂow intraorally, consistent with an intact duct. (B) Wear patterns on the edges of the teeth may provide insights in to the baseline occlusion. (C) The presence of mammelons (curved ridges on the incisal edges) is suggestive of a premorbid anterior open bite, as seen in this orthognathic surgery patient.
+### neligan5_3:V3-1:1.7 p58 [612x782] imgs: 212,386,407,540 413,386,573,540 212,545,374,737 379,545,575,737
+   cap p58 @45,595,197,738: Figure 1.7 Careful examination of the globes is necessary when evaluating patients with facial injuries. (A) This child sustained a blunt force injury to the left orbit, resulting in entrapment of a portion of the inferior rectus and periorbital fat, with associated restriction of globe motion. (B) Subconjunctival/scleral hemorrhage is a common ﬁnding in patients with bony injuries affecting the orbital walls. (C) Hyphema, or blood in the anterior chamber of the eye, is an important ocular ﬁnding that mandates further assessment by Ophthalmology. High-grade hyphema may be a contraindication to early intervention for orbital fractures. (D) Globe rupture is not infrequently seen with high-ener
+### neligan5_3:V3-1:1.8 p59 [612x782] imgs: 37,59,267,268 266,59,398,407 37,267,267,476 266,406,398,580 37,475,267,580
+   cap p59 @410,429,568,582: Figure 1.8 Multiple modalities are available for radiographic assessment of the patient with facial injury. Plain ﬁlm images, such as the panoramic radiograph (A), may be useful for identifying mandibular fractures (arrows). Three-dimensional imaging modalities are useful for comprehensive visualization of both simple (B) and complex (C) craniomaxillofacial injuries. CT angiography can demonstrate the relationship between major vessels and the area of injury, including foreign bodies, such as this patient who sustained a penetrating injury (D). Formal angiography is a useful adjunct in patients with intractable hemorrhage after facial injury (E), such as this patient with pseudoaneurysm of t
+### neligan5_3:V3-1:1.9 p60 [612x782] imgs: 72,209,245,347 244,209,279,518 72,346,245,484 72,483,245,518
+   cap p60 @44,522,305,561: Figure 1.9 Various options for accessing the facial skeleton are shown here. The choice of any particular approach is predicated on a balance between affording appropriate exposure to the area of interest and avoiding unfavorable scarring or nerve injury.
+### neligan5_3:V3-1:1.10 p61 [612x782] imgs: 294,49,576,349 76,59,257,195 79,162,141,192 141,168,240,313 76,194,167,330 227,194,257,330 166,296,227,330 361,413,517,630
+   cap p61 @37,343,563,382: Figure 1.10 (A) The buttresses of the facial skeleton are areas where there is increased thickness of the bony skeleton. These areas act as “shock absorbers” to dissipate forces applied to the facial skeleton, decreasing the transmission to critical structures such as the globes, brain, and neck. (B) Rigid internal ﬁxation is typically placed across the buttresses, as the bone quality here is sufﬁcient, in most instances, to allow adequate screw purchase. When buttresses are disrupted, consideration should be given to reconstruction using autologous bone graft. (B, Modiﬁed from Kademani D, Tiwani P, eds. Atlas of Oral and Maxillofacial Surgery. Elsevier; 2015.)
+### neligan5_3:V3-1:1.11 p61 [612x782] imgs: 294,49,576,349 76,59,257,195 79,162,141,192 141,168,240,313 76,194,167,330 227,194,257,330 166,296,227,330 361,413,517,630
+   cap p61 @310,634,570,663: Figure 1.11 Positive “halo” test in a patient with skull base injury and cerebrospinal ﬂuid leak. The halo sign is due to the diffusion of CSF away from the blood, forming a “halo” around the blood.
+### neligan5_3:V3-1:1.12 p62 [612x782] imgs: 326,59,566,192 326,198,566,305
+   cap p62 @317,309,566,348: Figure 1.12 Pericranial ﬂaps (A) are useful for providing vascularized tissue for skull base reconstruction. An anteriorly based pericranial ﬂap (B) was used to line the anterior skull base in a patient with extensive frontal sinus injury, affording a vascularized layer between the nasal cavity and subfrontal space.
+### neligan5_3:V3-1:1.13 p63 [612x782] imgs: 62,59,303,260 302,59,543,260 62,260,543,294 40,348,292,470
+   cap p63 @37,298,564,318: Figure 1.13 This patient sustained an isolated fracture of the anterior table of the left frontal sinus, without obstruction of the nasofrontal outﬂow tract. Treatment consisted of open reduction and internal ﬁxation via a coronal approach. Pre- (top row) and post-reduction (bottom row) images are shown.
+### neligan5_3:V3-1:1.14 p63 [612x782] imgs: 62,59,303,260 302,59,543,260 62,260,543,294 40,348,292,470
+   cap p63 @37,475,297,570: Figure 1.14 (Top row) Obliteration of the frontal sinus should be considered when there is obstruction of the nasofrontal outﬂow tracts without associated posterior table injury or cerebrospinal ﬂuid leak. This entails removal of the frontal sinus lining and obliteration of the frontal sinus with bone graft (or other materials). (Bottom row) Cranialization of the frontal sinus should be considered where there is signiﬁcant injury to the posterior table and anterior cranial base, often with associated dural injury and cerebrospinal ﬂuid leak. The posterior table is removed, the sinus lining extirpated, and the anterior cranial base reconstructed with bone graft and rigid ﬁxation. In both situ
+### neligan5_3:V3-1:1.15 p64 [612x782] imgs: 48,59,300,287
+   cap p64 @45,292,298,350: Figure 1.15 The external orbital framework is comprised of the zygomatic, frontal, and maxillary bones. The internal orbital framework includes these three bones, as well as the sphenoid, ethmoid, palatine, and lacrimal bones. (Reprinted, with permission, from Avery LL, Susarla SM, Novelline RA. Multidetector and three- dimensional CT evaluation of the patient with maxillofacial injury. Radiol Clin North Am. 2011;49(1):183–203.)
+### neligan5_3:V3-1:1.16 p65 [612x782] imgs: 61,59,544,393
+   cap p65 @37,397,568,426: Figure 1.16 Different patterns of orbital injury. (A) Left orbital ﬂoor “blow-out” fracture with herniation of periorbital soft tissue in the left maxillary sinus (arrow). (B) Left orbital ﬂoor “trapdoor” fracture with entrapment of the inferior rectus muscle (arrow) below the seemingly intact orbital ﬂoor. (C) Left medial orbital wall fracture with herniation of medial orbital soft tissue into the ethmoid sinus. (D) Left orbital roof “blow-in” fracture resulting in decreased orbital volume.
+### neligan5_3:V3-1:1.17 p66 [612x782] imgs: 62,349,531,495 69,540,345,705 344,540,550,705
+   cap p66 @61,499,270,509: Figure 1.17 Different methods for reconstruction of the orbital ﬂoor.
+### neligan5_3:V3-1:1.18 p66 [612x782] imgs: 62,349,531,495 69,540,345,705 344,540,550,705
+   cap p66 @45,709,569,738: Figure 1.18 Computer-designed 3D anatomic implants for orbital reconstruction (A) are helpful for reconstituting orbital anatomy when multiple contiguous orbital walls are injured, such as in this patient with combined medial wall and ﬂoor fractures (B,C). (From Gordon CR, Susarla SM, Yaremchuk MJ. Quantitative assessment of medial orbit fracture repair using computer-designed anatomical plates. Plast Reconstr Surg. 2012;130(5):698e–705e.)
+### neligan5_3:V3-1:1.19 p68 [612x782] imgs: 233,58,763,252 218,59,749,253 -135,259,395,453 406,273,575,461
+   cap p68 @45,348,234,462: Figure 1.19 Nasal and septal fractures. Bony nasal injuries are often related to frontal forces (with or without lateral impact) that result in posterior displacement of the nasal complex. In the mildest form of injury (A), only the distal extent of the nasal bones are involved. More moderate injuries (B) include the entire nasal bones and dorsal septum. The most severe form of injury (C), results in comminution that extends beyond the nose into the frontal processes of the maxilla – consistent with a naso-orbito-ethmoid injury. With any nasal fracture of signiﬁcance, the septum “telescopes”, losing height, and the nasal bridge drops. (D) Displaced septal fractures can result in acute upper 
+### neligan5_3:V3-1:1.20 p69 [612x782] imgs: 67,60,536,225
+   cap p69 @36,230,551,249: Figure 1.20 Patterns of naso-orbito-ethmoid injury. Type I injuries involve a single piece with the medial canthal tendon attached. Type II injuries involve some degree of comminution to the segment, with the MCT attached to a large central fragment. Type III injuries are substantially comminuted, with avulsion of the MCT.
+### neligan5_3:V3-1:1.21 p70 [612x782] imgs: 395,40,578,276 206,47,389,281
+   cap: (not found)
+### neligan5_3:V3-1:1.22 p71 [612x782] imgs: 37,59,267,263 266,59,398,296 37,262,267,296 285,318,518,472 87,319,279,473 181,478,422,637
+   cap p71 @406,184,567,298: Figure 1.22 Traumatic hypertelorism. This patient sustained a high-energy blunt force injury to the midface. As a result, the right zygomaticomaxillary complex was signiﬁcantly laterally displaced. This displacement, combined with a type III right naso-orbito-ethmoid (NOE) fracture and type II left NOE fracture, resulted in telecanthus (intercanthal distance 55 mm) as well as hypertelorism (increased interorbital distance). Traumatic hypertelorism is rare; visual prognosis in these patients is poor in the affected orbit(s). This patient lost vision in the right eye as a result of the injury.
+### neligan5_3:V3-1:1.23 p71 [612x782] imgs: 37,59,267,263 266,59,398,296 37,262,267,296 285,318,518,472 87,319,279,473 181,478,422,637
+   cap p71 @37,641,569,680: Figure 1.23 Open reduction and internal ﬁxation of naso-orbito-ethmoid (NOE) fracture. (A) Preoperative presentation with bilateral NOE fractures with associated telecanthus. (B) Intra-operative exposure via medial upper eyelid (Lynch) and midlid incisions; maxillary gingivobuccal sulcus approach used for nasomaxillary buttress exposure (not shown). (C) Postoperative result, with improved nasal dorsal width and correction of telecanthus. (From Epstein S, Ettinger RE. Nasal and naso-orbito-ethmoid fractures. Semin Plast Surg. 2021;35(4):263–268.)
+### neligan5_3:V3-1:1.24 p73 [612x782] imgs: 37,59,239,266 239,59,374,369 37,265,239,369
+   cap p73 @383,284,569,370: Figure 1.24 Zygomaticomaxillary complex fracture. Fracture of the zygomaticomaxillary complex (ZMC) is a three-dimensional injury that affects the four articulations of the zygoma: the frontozygomatic suture (yellow arrow), the sphenozygomatic suture (red arrow), the zygomatic arch (green arrow), and the zygomaticomaxillary buttress (blue arrow). The most reliable indication of accurate reduction is alignment along the sphenzygomatic articulation (red arrow), which comprises the lateral orbital wall.
+### neligan5_3:V3-1:1.25 p74 [612x782] imgs: 208,59,361,180 366,60,575,180 208,185,361,300 367,185,575,299
+   cap p74 @45,148,192,301: Figure 1.25 A number of different approaches can be used to access the various sites of a zygomaticomaxillary complex (ZMC) fracture. (A) A supratarsal fold incision can afford adequate exposure of the frontozygomatic pillar and lateral orbital wall, allowing for assessment of reduction at both the fronto- and sphenozygomatic articulations. (B) Lower eyelid incisions (transconjunctival or transcutaneous) provide exposure of the infraorbital rim and orbital ﬂoor. (C) Maxillary gingivobuccal sulcus incisions allow the surgeon to visualize the zygomaticomaxillary buttress, infraorbital nerve, and infraorbital rim. (D) The coronal approach is useful in instances where the zygomatic arch requires
+### neligan5_3:V3-1:1.26 p75 [612x782] imgs: 62,59,268,268 268,59,474,268 474,59,543,268 37,318,234,533 233,318,398,605 37,533,234,677 233,605,398,677
+   cap p75 @37,272,554,301: Figure 1.26 Left zygomaticomaxillary complex (ZMC) fracture. Preoperatively (top), there is impaction of the left ZMC, with comminution of the arch and signiﬁcant displacement of the lateral orbital wall. Following open reduction via upper eyelid and maxillary intraoral approaches (bottom), there is improved alignment of all anatomic sites, with two-point ﬁxation utilized at the frontozygomatic and zygomaticomaxillary articulations. The zygomatic arch was reduced via the intraoral approach.
+### neligan5_3:V3-1:1.27 p75 [612x782] imgs: 62,59,268,268 268,59,474,268 474,59,543,268 37,318,234,533 233,318,398,605 37,533,234,677 233,605,398,677
+   cap p75 @406,601,566,678: Figure 1.27 Higher-energy injuries with associated comminution or signiﬁcant displacement may require more points of ﬁxation. Four-point ﬁxation was used in this patient with a displaced left zygomaticomaxillary complex (ZMC) fracture with signiﬁcant comminution at the zygomaticomaxillary buttress and zygomatic arch. (Top) Preoperative; (bottom) postoperative.
+### neligan5_3:V3-1:1.28 p77 [612x782] imgs: 58,59,297,245 301,60,544,244 302,250,546,433 58,251,297,435 212,480,389,580 393,480,544,579 61,481,207,580
+   cap p77 @37,440,554,459: Figure 1.28 Patterns of Le Fort injuries. (A) Bilateral Le Fort I fractures (red line). (B) Bilateral Le Fort I fracture with palatal split (red line). (C) Bilateral Le Fort II fracture (green line). (D) Bilateral Le Fort III (blue line), left Le Fort II (green line), and bilateral Le Fort I (red lines) fractures.
+### neligan5_3:V3-1:1.29 p77 [612x782] imgs: 58,59,297,245 301,60,544,244 302,250,546,433 58,251,297,435 212,480,389,580 393,480,544,579 61,481,207,580
+   cap p77 @38,584,556,614: Figure 1.29 Variable patterns of malocclusion seen in patients with Le Fort fractures. (A) Symmetric bilateral open bite related to impacted bilateral Le Fort I fracture. (B) Asymmetric bilateral open bite related to asymmetrically impacted bilateral Le Fort II fracture (impaction on the right greater than on the left). (C) Right-sided open bite related to bilateral Le Fort III fracture with impaction/displacement on the right and minimal displacement on the left.
+### neligan5_3:V3-1:1.30 p79 [612x782] imgs: 58,59,544,254
+   cap p79 @36,259,563,288: Figure 1.30 Various approaches to Le Fort fractures. Maxillary intraoral exposure (A) is useful for accessing the zygomaticomaxillary and nasomaxillary buttresses, as shown here for a Le Fort I (black line) fracture. The coronal exposure can be used for Le Fort II (B) and Le Fort III (C) fractures. Alternatively, periorbital approaches can be used to access the frontozygomatic (D), nasofrontal (E), and infraorbital rim (F) fractures.
+### neligan5_3:V3-1:1.31 p81 [612x782] imgs: 84,537,261,680 84,680,261,716
+   cap p81 @37,729,178,739: Figure 1.31 Various regions of the mandible.
+### neligan5_3:V3-1:1.32 p82 [612x782] imgs: 54,59,294,213
+   cap p82 @45,218,282,237: Figure 1.32 Gingival laceration and occlusal step-off in a patient with a right mandibular parasymphysis fracture.
+### neligan5_3:V3-1:1.33 p83 [612x782] imgs: 38,59,363,305 191,328,294,422 79,329,180,424 311,331,416,417 424,331,536,417
+   cap p83 @372,249,564,307: Figure 1.33 Contrecoup injury is common in patients with mandible fractures. Common patterns of bilateral mandibular fractures are shown here (A–D). (Modiﬁed from Avery LL, Susarla SM, Novelline RA. Multidetector and three-dimensional CT evaluation of the patient with maxillofacial injury. Radiol Clin North Am. 2011;49(1):183-203.)
+### neligan5_3:V3-1:1.34 p83 [612x782] imgs: 38,59,363,305 191,328,294,422 79,329,180,424 311,331,416,417 424,331,536,417
+   cap p83 @37,428,565,457: Figure 1.34 Favorability in mandibular fractures. When the orientation of the fracture line is favorable, muscle pull will act to reduce the fractured segments (A,C). When the orientation of the fracture is unfavorable, muscle pull will act to displace the fracture segments (B,D). (After Fry WK, Shepherd PR, McLeod AC, et al. The Dental Treatment of Maxillofacial Injuries. Oxford: Blackwell Scientiﬁc; 1942.)
+### neligan5_3:V3-1:1.35 p84 [612x782] imgs: 214,448,576,738
+   cap p84 @45,626,203,741: Figure 1.35 (A) Intraoral approach to right mandibular parasymphysis fracture. Rigid ﬁxation was achieved with a locking reconstruction plate. (B) Transcervical approach to comminuted mandibular fracture with placement of small plates for interfragmentary ﬁxation, and rigid ﬁxation using a locking reconstruction plate. (C) Champy technique for semi-rigid ﬁxation of left mandibular angle fracture. (D) Extraoral approach and placement of locking reconstruction plates for management of bilateral mandibular fractures in an edentulous patient with severe atrophy.
+### neligan5_3:V3-1:1.36 p85 [612x782] imgs: 63,282,543,715
+   cap p85 @38,720,567,740: Figure 1.36 Different methods of rigid ﬁxation for mandibular fractures. (After Ellis E 3rd. Rigid versus non-rigid ﬁxation. In Miloro M, Ghali GE, Larsen P, Waite P, eds. Oral and Maxillofacial Surgery. 3rd ed. Shelton, CT: People’s Medical Publishing House; 2012;373–386.)
+### neligan5_3:V3-1:1.37 p88 [612x782] imgs: 274,59,509,259 508,59,575,426 274,259,509,426
+   cap p88 @45,369,264,427: Figure 1.37 Panfacial fractures. A true panfacial injury involves the upper, middle, and lower portions of the face (top). Contemporary terminology applies panfacial fracture as a descriptor for injuries where two contiguous levels are involved, as seen here with an injury involving multiple midface fractures and a mandibular symphysis fracture (bottom).
+### neligan5_3:V3-1:1.38 p89 [612x782] imgs: 212,42,383,270 388,45,567,283 36,59,207,287 392,268,567,495 37,270,204,472 210,270,385,471
+   cap p89 @36,476,569,515: Figure 1.38 (A,B) Frontal photographs of a 34-year-old male following a self-inﬂicted gunshot wound injury to the face demonstrating severe midfacial and mandibular fractures. (C) Intra-operative photographs following open reduction and internal ﬁxation of mandibular fractures using a load-bearing mandibular plate and a monocortical miniplate ﬁxation via an extraoral approach. (D,E) Frontal 3D craniofacial computer tomography scan of the patient pre and post open reduction and internal ﬁxation of midfacial and mandibular fractures. (F) Postoperative photograph 1 year following surgery.
+### neligan5_3:V3-22:22.1 p883 [612x782] imgs: 323,560,570,641 323,646,569,706
+   cap p883 @317,710,577,740: Figure 22.1 (A) Frontal view and (B) side view of the growing craniofacial skeleton. Note the decreasing cranial-to-facial ratio and increasing facial prominence. (Reproduced from Mathes S, Hentz V. Plastic Surgery, 2nd edn. Philadelphia, PA: Elsevier; 2006.)
+### neligan5_3:V3-22:22.2 p884 [612x782] imgs: 39,341,294,480 65,525,233,703 233,525,401,703 401,525,536,739 65,703,401,739
+   cap p884 @37,489,283,518: Figure 22.2 Schematic of growing face, in proﬁle. Note decreased protection of face afforded by cranium and increasing prominence (and exposure to injury) of mandible.
+### neligan5_3:V3-22:22.4 p884 [612x782] imgs: 39,341,294,480 65,525,233,703 233,525,401,703 401,525,536,739 65,703,401,739
+   cap p884 @36,735,561,746: Figure 22.4 (A–C) Development of the maxillary sinuses. The maxillary sinus plays an important role in determining how traumatic force will be transmitted through the midface.
+### neligan5_3:V3-22:22.5 p885 [612x782] imgs: 57,262,307,482 57,479,307,699
+   cap p885 @46,701,305,740: Figure 22.5 Sagittal section of the orbit. (A) Orbital ﬂoor fracture with preserved orbital volume secondary to intact periorbita. (B) In contrast, the herniation of orbital contents secondary to disrupted periorbita in association with a ﬂoor fracture. It is the injury depicted in (B) that is required for enophthalmos or vertical orbital dystopia.
+### neligan5_3:V3-22:22.6 p886 [612x782] imgs: 55,54,212,234 225,54,381,234 394,54,550,234 55,233,212,270 225,233,381,270 394,233,550,270
+   cap p886 @37,275,566,295: Figure 22.6 These are the classic Le Fort fracture patterns described in adult craniofacial fractures: (A) Le Fort I; (B) Le Fort II; (C) Le Fort III. Children exhibit distinct fracture patterns, as described in the text and demonstrated in Figs. 22.7 and 22.8.
+### neligan5_3:V3-22:22.7 p887 [612x782] imgs: 50,60,570,591
+   cap p887 @45,606,357,616: Figure 22.7 Schematic examples of the oblique craniofacial fracture patterns encountered in children.
+### neligan5_3:V3-22:22.8 p888 [612x782] imgs: 49,60,556,258 62,296,271,607
+   cap p888 @37,262,554,282: Figure 22.8 Computed tomography (CT) scans in the axial plane demonstrate an oblique fracture at the level of the cranium (left) and cranial base (center). Right, the CT scan represents a sagittal reconstruction of the same patient, with the course of the oblique fracture outlined in red.
+### neligan5_3:V3-22:22.9 p888 [612x782] imgs: 49,60,556,258 62,296,271,607
+   cap p888 @37,611,295,650: Figure 22.9 Anatomical vocabulary pertaining to the mandibular condyle. The condylar head is green (except its articular surface, which is blue), the condylar neck is yellow, and the subcondylar region is orange. Vague terminology in reference to these structures often causes confusion in the clinic and in the literature.
+### neligan5_3:V3-22:22.10 p889 [612x782] imgs: 50,60,216,193 220,60,390,194 395,60,571,193 52,236,297,407 325,236,568,447 50,458,299,567
+   cap p889 @45,198,551,218: Figure 22.10 (A) Axial computed tomography scan demonstrating condylar head fractures. (B) Coronal view of a condylar neck fracture. (C) Serial coronal views of a subcondylar fracture. (Reproduced from Mathes S, Hentz V. Plastic Surgery, 2nd edn. Philadelphia, PA: Elsevier; 2006.)
+### neligan5_3:V3-22:22.11 p889 [612x782] imgs: 50,60,216,193 220,60,390,194 395,60,571,193 52,236,297,407 325,236,568,447 50,458,299,567
+   cap p889 @45,412,295,431: Figure 22.11 Coronal computed tomography scan demonstrating an orbital ﬂoor fracture with an entrapped inferior rectus muscle on the patient’s left side.
+### neligan5_3:V3-22:22.13 p889 [612x782] imgs: 50,60,216,193 220,60,390,194 395,60,571,193 52,236,297,407 325,236,568,447 50,458,299,567
+   cap p889 @317,451,574,490: Figure 22.13 Superior orbital ﬁssure (SOF) syndrome may well result from the injury demonstrated in this axial computed tomography scan, in which a left frontal– temporal–orbital fracture has collapsed the SOF. (Reproduced from Mathes S, Hentz V. Plastic Surgery, 2nd edn. Philadelphia, PA: Elsevier; 2006.)
+### neligan5_3:V3-22:22.12 p889 [612x782] imgs: 50,60,216,193 220,60,390,194 395,60,571,193 52,236,297,407 325,236,568,447 50,458,299,567
+   cap p889 @45,571,303,591: Figure 22.12 Patient with an entrapped left inferior rectus. He is being instructed to “look up”, but is unable to do so with his left eye due to the entrapped inferior rectus.
+### neligan5_3:V3-22:22.14 p890 [612x782] imgs: 46,59,286,301 349,59,523,247 346,469,528,558
+   cap p890 @37,306,294,345: Figure 22.14 Coronal computed tomography scan demonstrating a right frontal– temporal–orbital fracture. The lateral orbital wall is compressed medially, decreasing orbital volume and resulting in exophthalmos. (Reproduced from Mathes S, Hentz V. Plastic Surgery, 2nd edn. Philadelphia, PA: Elsevier; 2006.)
+### neligan5_3:V3-22:22.15 p890 [612x782] imgs: 46,59,286,301 349,59,523,247 346,469,528,558
+   cap p890 @308,408,564,447: Figure 22.15 (A,B) The skull increases in thickness with craniofacial development in a relationship reported by Pensler and McCarthy. (Redrawn from Pensler J, McCarthy JG. The calvarial donor site: an anatomic study in cadavers. Plast Reconstr Surg. 1985;75:648.)
+### neligan5_3:V3-22:22.16 p890 [612x782] imgs: 46,59,286,301 349,59,523,247 346,469,528,558
+   cap p890 @308,562,561,601: Figure 22.16 Endocranial surface of a calvarial bone ﬂap demonstrating transcranial migration of metallic hardware in a pediatric patient. (Reproduced from Guyuron B, Erikkson E, Persing J, et al. Plastic Surgery: Indications and Practice. Philadelphia, PA: Elsevier; 2008.)
+### neligan5_3:V3-22:22.17 p891 [612x782] imgs: 439,344,559,440 62,345,182,441 188,345,308,441 314,345,433,441 320,475,572,740 48,483,300,730
+   cap p891 @46,445,577,465: Figure 22.17 (A) Frontal bone fracture after a motor vehicle collision. The bone fragments are mapped out as shown in (B) before they are reconstructed with absorbable plates, as in (C). (D) The 6-month follow-up result. (Reproduced from Guyuron B, Erikkson E, Persing J, et al. Plastic Surgery: Indications and Practice. Philadelphia, PA: Elsevier; 2008.)
+### neligan5_3:V3-22:22.19 p891 [612x782] imgs: 439,344,559,440 62,345,182,441 188,345,308,441 314,345,433,441 320,475,572,740 48,483,300,730
+   cap p891 @45,725,574,745: Figure 22.19 The fracture shown in Fig. 22.18 has been reconstructed according to Figure 22.18 Fracture of frontal bone. the method depicted in Fig. 22.17.
+### neligan5_3:V3-22:22.18 p891 [612x782] imgs: 439,344,559,440 62,345,182,441 188,345,308,441 314,345,433,441 320,475,572,740 48,483,300,730
+   cap: (not found)
+### neligan5_3:V3-22:22.21 p893 [612x782] imgs: 55,60,294,359 320,60,573,181
+   cap p893 @317,186,575,215: Figure 22.21 Coronal computed tomography scan demonstrating orbital reconstruction with split calvarial grafts (the image on the right is a magniﬁed view of the area outlined in red in the image on the left).
+### neligan5_3:V3-22:22.20 p893 [612x782] imgs: 55,60,294,359 320,60,573,181
+   cap p893 @45,364,305,412: Figure 22.20 Galeal ﬂaps pedicled at the level of the brow have been raised to line the reconstructed anterior cranial base. A maneuver such as this is required to ensure that a barrier is in place to protect the intracranial contents from “the outside world”. (Reproduced from Guyuron B, Erikkson E, Persing J, et al. Plastic Surgery: Indications and Practice. Philadelphia, PA: Elsevier; 2008.)
+### neligan5_3:V3-22:22.22 p894 [612x782] imgs: 347,538,530,721
+   cap p894 @309,725,556,745: Figure 22.22 Coronal computed tomography scan demonstrating bilateral naso- orbito-ethmoid fractures with their requisite “central fragments”.
+### neligan5_3:V3-22:22.23 p896 [612x782] imgs: 52,206,275,476 42,507,289,705
+   cap p896 @37,475,288,495: Figure 22.23 Creative mandibulomaxillary ﬁxation strategies are often required in children.
+### neligan5_3:V3-22:22.24 p896 [612x782] imgs: 52,206,275,476 42,507,289,705
+   cap p896 @37,709,293,739: Figure 22.24 Drop piriform wires being placed for mandibulomaxillary ﬁxation in a pediatric patient. (Reproduced from Guyuron B, Erikkson E, Persing J, et al. Plastic Surgery: Indications and Practice. Philadelphia, PA: Elsevier; 2008.)
+### neligan5_3:V3-22:22.25 p898 [612x782] imgs: 51,59,299,224 305,59,553,224 179,231,424,394 46,422,286,626
+   cap p898 @37,398,543,418: Figure 22.25 (A–C) Custom IMF hooks allow for range of motion at the TMJ with rigid ﬁxation of parasymphyseal fracture in combined condylar and parasymphyseal fractures.
+### neligan5_3:V3-22:22.26 p898 [612x782] imgs: 51,59,299,224 305,59,553,224 179,231,424,394 46,422,286,626
+   cap p898 @37,630,297,669: Figure 22.26 Circumdental suture functions as a bridle wire in combination with an inferiorly placed monocortical adsorbable plate for a symphyseal fracture in a child. (Reproduced from Guyuron B, Erikkson E, Persing J, et al. Plastic Surgery: Indications and Practice. Philadelphia, PA: Elsevier; 2008.)
+### neligan5_3:V3-22:22.27 p899 [612x782] imgs: 83,60,266,265 55,315,295,522
+   cap p899 @45,270,305,299: Figure 22.27 Cephalogram of a patient 2 years after a left mandibular body fracture. The left mandibular ramus, angle, and body demonstrate decreased growth relative to the contralateral side.
+### review_prs:5:5.1 p54 [612x783] imgs: 117,60,294,324 313,60,489,324
+   cap p54 @111,329,497,359: Fig. 5.1 (A) Horizontal and (B) vertical facial buttresses. (Reprinted from Goldenberg DC, Alonso N, Ferreira MC. Chapter 48: Facial trauma. In: Guyuron B, Eriksson E, Persing JA, et al., eds. Plastic Surgery: Indications and Practice. Philadelphia Elsevier; 2009:619–644.)
+### review_prs:5:5.2 p55 [612x783] imgs: 354,569,535,697
+   cap p55 @48,610,302,650: Fig. 5.2 Frontal Sinus Fracture Treatment Algorithm. CSF, cerebrospinal ﬂuid; fx, fracture; NFOT, nasofrontal outﬂow tract; ORIF, open reduction and internal ﬁxation; o/w, otherwise. (Reprinted from Echo A, Troy JS, Hollier LH. Frontal sinus fractures. Semin Plast Surg. 2010;24(4):375–382.)
+### review_prs:5:5.3 p55 [612x783] imgs: 354,569,535,697
+   cap p55 @318,700,572,740: Fig. 5.3 Surgical Anatomy of the Orbits. (Reprinted from Goldenberg DC, Alonso N, Ferreira MC. Chapter 48: Facial trauma. In: Guyuron B, Eriksson E, Persing JA, et al., eds. Plastic Surgery: Indications and Prac- tice. 1st ed. Elsevier; 2009:619–644.)
+### review_prs:5:5.4 p57 [612x783] imgs: 54,83,121,184 140,83,208,184 227,83,294,184
+   cap p57 @48,188,302,238: Fig. 5.4 Classiﬁcation of Naso-Orbital Ethmoid Fractures According to Markowitz and Manson. (Reprinted from Goldenberg DC, Alonso N, Ferreira MC. Chapter 48: Facial trauma. In: Guyuron B, Eriksson E, Persing JA, et al., eds. Plastic Surgery: Indications and Practice. Philadelphia: Elsevier; 2009:619–644.)
+### review_prs:5:5.5 p58 [612x783] imgs: 298,57,566,236 315,227,566,409 315,397,560,579
+   cap p58 @312,575,566,605: Fig. 5.5 (A) Le Fort I fracture. (B) Le Fort II fracture. (C) Le Fort III frac- ture. (Reprinted from Fonseca RJ, Walker RV, Betts NJ et al., eds. Oral and Maxillofacial Trauma. 3rd ed. Elsevier; 2005: 645–646.)
+### review_prs:5:5.6 p59 [612x783] imgs: 94,60,271,203 94,202,271,239 42,563,232,735 218,563,408,735 395,563,586,735
+   cap p59 @48,249,302,279: Fig. 5.6 Classiﬁcation of Mandibular Fractures. (Reprinted from Ne- ligan PC, Buck DW. Core Procedures in Plastic Surgery. Philadelphia: Elsevier; 2013:91–109.)
+### review_prs:5:5.7 p59 [612x783] imgs: 94,60,271,203 94,202,271,239 42,563,232,735 218,563,408,735 395,563,586,735
+   cap p59 @117,720,503,740: Fig. 5.7 Classiﬁcation of Mandibular Fractures According to the Presence of Teeth. (Reprinted from Guyuron B, Eriksson E, Persing JA, et al., eds. Plastic Surgery: Indications and Practice. 1st ed. Elsevier; 2009:619–644.)
+### ellis3:1:1.1 p18 [709x1001] imgs: 195,67,514,533
+   cap p18 @45,540,648,570: FIGURE 1.1 Lines of minimal tension (relaxed skin tension lines) are conspicuous in the aged face. These lines or creases are good choices for incision placement because the scars resulting from the incision will be imperceptible.
+### ellis3:2:2.11 p36 [709x1001] imgs: 139,67,569,350
+   cap p36 @45,357,664,436: FIGURE 2.11 Placement of tarsorrhaphy suture. A: A 4-0 silk suture is passed through the skin of the upper eyelid and is directed through the gray line of the upper lid margin. Two methods can be used for placing the tarsorrhaphy suture through the lower eyelid. B: The suture is passed into and out of the gray line in a single pass without exiting the skin. The suture should be passed deep enough to get a good bite of the inferior tarsus to prevent it from being pulled out. C and D: An alternative method using a horizontal mattress suture in which the needle is passed from the superior portion of the lower eyelid (gray line) out of the skin, and back again. The final pass of the suture is th
+### ellis3:2:2.12 p37 [709x1001] imgs: 70,67,640,635
+   cap p37 @45,641,656,696: FIGURE 2.12 A: The tarsorrhaphy suture should not be tied tightly but should be left with some space between the knot and the skin of the upper eyelid because it may be necessary to open the palpebral fissure slightly during the surgery to examine the eye and/or to perform forced duction tests (B). C: A hemostat can be used to grasp the tarsorrhaphy suture to apply traction to the lower eyelid during incision and dissection.
+### ellis3:2:2.13 p38 [709x1001] imgs: 63,67,641,467 65,488,644,851
+   cap p38 @45,857,661,900: FIGURE 2.13 Subciliary incision being made. A: The incision is approximately 2 mm below the eyelashes and can be extended laterally as necessary (top dashed line). It is made through skin only. B: A Freer elevator or a cotton-tipped applicator stick can be used to lift the lower eyelashes to prevent them from being injured during the incision.
+### ellis3:2:2.14 p40 [709x1001] imgs: 67,67,642,501
+   cap p40 @45,508,640,537: FIGURE 2.14 A: Subcutaneous dissection of skin, leaving pretarsal portion of orbicularis muscle attached to the tarsus. B and C: Dissection 4 to 6 mm inferiorly in this plane is adequate.
+### ellis3:2:2.15 p41 [709x1001] imgs: 64,67,645,867
+   cap p41 @45,874,582,891: FIGURE 2.15 Sagittal plane through the orbit and globe demonstrating the subcutaneous dissection of the lid margin.
+### ellis3:2:2.16 p42 [709x1001] imgs: 64,331,646,529 67,586,641,794
+   cap p42 @45,536,635,552: FIGURE 2.16 A and B: Use of scissors to dissect through orbicularis oculi muscle over lateral orbital rim to identify periosteum.
+### ellis3:2:2.17 p42 [709x1001] imgs: 64,331,646,529 67,586,641,794
+   cap p42 @45,800,639,830: FIGURE 2.17 A and B: Dissection between orbicularis oculi muscle and orbital septum. The dissection should extend completely along the orbital rim and superiorly to the level of subcutaneous dissection.
+### ellis3:2:2.18 p43 [709x1001] imgs: 64,67,645,680
+   cap p43 @45,686,630,716: FIGURE 2.18 Sagittal plane through orbit showing the level and extent of dissection. Note the bridge of orbicularis oculi muscle remaining between the lid and skin–muscle flap.
+### ellis3:2:2.19 p44 [709x1001] imgs: 65,67,643,292
+   cap p44 @45,299,435,315: FIGURE 2.19 A and B: Incision through the bridge of the orbicularis oculi muscle.
+### ellis3:2:2.20 p45 [709x1001] imgs: 64,67,645,668
+   cap p45 @45,674,507,691: FIGURE 2.20 Sagittal plane through orbit showing incision of the bridge of orbicularis oculi muscle.
+### ellis3:2:2.21 p46 [709x1001] imgs: 64,127,645,571
+   cap p46 @45,578,661,621: FIGURE 2.21 A: Photograph showing retraction of the flap in preparation for periosteal incision. Note that the orbital septum is intact. B: Incision through periosteum along anterior maxilla, 3 to 4 mm inferior to infraorbital rim. Note that the pretarsal muscle is still remaining on the inferior tarsus and the orbital septum, which restricts the orbital fat from entering the field (C).
+### ellis3:2:2.22 p50 [709x1001] imgs: 64,194,645,644
+   cap p50 @45,57,658,111: FIGURE 2.22 A: Photograph showing elevation of periosteum over the top of the infraorbital rim. Frontal (B) and sagittal (C) illustrations showing subperiosteal dissection of anterior maxilla and orbital floor. Note that the periosteal elevator entering the orbit is placed almost vertically (D) as dissection proceeds behind the rim. In the anterior region, the floor of the orbit is at a lower level than the crest of the rim, necessitating dissection inferiorly just behind the crest of the rim.
+### ellis3:2:2.23 p50 [709x1001] imgs: 64,194,645,644
+   cap p50 @45,651,645,681: FIGURE 2.23 Anatomic dissection showing the position of the inferior oblique muscle (*). It should not be directly visualized if one stays in the subperiosteal plane because its origin will be stripped from the orbital floor along with the periosteum.
+### ellis3:2:2.24 p51 [709x1001] imgs: 64,67,645,278 64,410,645,776
+   cap p51 @45,284,663,326: FIGURE 2.24 A: Anatomic dissection showing incision through the contents of the inferior orbital fissure to facilitate orbital dissection. These tissues should first be cauterized with bipolar electrocoagulation to prevent bleeding when incised. B: Anatomic dissection showing increased exposure of the orbit after incision of contents of the inferior orbital fissure.
+### ellis3:2:2.25 p51 [709x1001] imgs: 64,67,645,278 64,410,645,776
+   cap p51 @45,783,373,800: FIGURE 2.25 Photograph showing the internal orbit after dissection.
+### ellis3:2:2.26 p52 [709x1001] imgs: 71,104,637,537 109,594,600,911
+   cap p52 @45,544,454,561: FIGURE 2.26 A and B: Closure of the periosteum with interrupted resorbable sutures.
+### ellis3:2:2.27 p52 [709x1001] imgs: 71,104,637,537 109,594,600,911
+   cap p52 @45,918,433,934: FIGURE 2.27 Photograph showing closure with running 6-0 nonresorbable suture.
+### ellis3:2:2.28 p53 [709x1001] imgs: 61,275,643,466 64,486,645,782
+   cap p53 @45,788,653,843: FIGURE 2.28 Lower-eyelid suspensory suture placed at completion of surgery. The suture is placed through the gray line of the lower eyelid, into the tarsus, and then exits the gray line at approximately 5 mm from the point where it entered (A). It is important to engage some of the tarsal plate to prevent the suture from being pulled out. It is taped to the forehead in the manner shown to provide firm suspension (B and C). The suspension suture does not engage the upper eyelid, leaving it free to permit examination of the eye (D).
+### ellis3:3:3.1 p68 [709x1001] imgs: 64,67,645,851
+   cap p68 @45,857,502,874: FIGURE 3.1 Sagittal section through orbit showing preseptal and retroseptal placement of incision.
+### ellis3:3:3.3 p71 [709x1001] imgs: 68,214,640,391
+   cap p71 @45,398,657,428: FIGURE 3.3 Photographs showing delivery of small amounts of local anesthetic with a vasoconstrictor, under the conjunctiva (A) and in the area of the lateral canthotomy (B).
+### ellis3:3:3.4 p72 [709x1001] imgs: 64,67,645,532
+   cap p72 @45,539,637,568: FIGURE 3.4 Placement of a corneal protector (shield). Two or three traction sutures placed through the lower eyelid assist in the placement of the shield and in subsequent surgery.
+### ellis3:3:3.5 p73 [709x1001] imgs: 64,67,645,270 66,500,643,738
+   cap p73 @45,277,458,294: FIGURE 3.5 Illustration (A) and photograph (B) of initial incision for lateral canthotomy.
+### ellis3:3:3.6 p73 [709x1001] imgs: 64,67,645,270 66,500,643,738
+   cap p73 @45,745,653,787: FIGURE 3.6 A: Anatomic dissection showing result after initial canthotomy illustrated in Figure 3.5. Note that the inferior limb of the lateral canthal tendon (*) is still attached to the lower tarsus, preventing mobilization. The lower eyelid is still tightly adapted to the eyeball (B).
+### ellis3:3:3.7 p74 [709x1001] imgs: 63,67,646,459 68,516,641,740
+   cap p74 @45,466,468,483: FIGURE 3.7 Illustration (A) and photograph (B) showing technique of inferior cantholysis.
+### ellis3:3:3.8 p74 [709x1001] imgs: 63,67,646,459 68,516,641,740
+   cap p74 @45,747,659,777: FIGURE 3.8 A: Anatomic dissection showing result after inferior cantholysis illustrated in Figure 3.7. Note that the inferior limb of the lateral canthal tendon (*) has been severed, allowing the lower eyelid great mobility (B).
+### ellis3:3:3.9 p75 [709x1001] imgs: 67,172,642,402
+   cap p75 @45,409,651,450: FIGURE 3.9 Illustration (A) and photograph (B) showing how the scissors are placed into the initial canthopexy incision to dissect in the subconjunctival plane. The dissection should be just below the tarsal plate and should extend no farther medially than the lacrimal punctum. Note how the traction sutures through the lower eyelid assist in this dissection.
+### ellis3:3:3.10 p76 [709x1001] imgs: 69,67,640,443
+   cap p76 @45,450,659,479: FIGURE 3.10 Illustration (A) and photograph (B) showing incision of the conjunctiva below the tarsal plate. C: Sagittal plane through the orbit and globe demonstrating the level and plane of incision. The conjunctiva and lower eyelid retractors are incised with scissors.
+### ellis3:3:3.11 p77 [709x1001] imgs: 64,67,645,517
+   cap p77 @45,524,584,540: FIGURE 3.11 The incised edge of the vestibular conjunctiva is dissected free so that a traction suture can be placed.
+### ellis3:3:3.12 p78 [709x1001] imgs: 67,67,642,387
+   cap p78 @45,394,663,461: FIGURE 3.12 A: Illustration showing incision through the periorbita. Small retractors are placed so that the lower eyelid is retracted to the level of the anterior surface of the infraorbital rim. A broad retractor is placed just posterior to the infraorbital rim, confining the orbital fat. The Jaeger Lid Plate (Jaeger Lid Plates—Anthony Products, Inc., Indianapolis, IN) is a clear plastic retractor (B) that works well for retracting the orbital contents because it is transparent. The incision is made through the periosteum just posterior to the infraorbital rim with either a scalpel or electrocautery (C).
+### ellis3:3:3.13 p79 [709x1001] imgs: 64,67,645,242 67,453,642,791
+   cap p79 @45,248,664,291: FIGURE 3.13 Photographs showing another method of incising the conjunctiva. With the lower eyelid retracted anteriorly, a fine-tipped electrocautery is used to incise the conjunctiva (A). (In this instance, a lateral canthotomy was not performed.) Once the conjunctiva is incised (B) (white arrows), the electrocautery is used to incise the lower eyelid retractors and periorbita (black arrow).
+### ellis3:3:3.14 p79 [709x1001] imgs: 64,67,645,242 67,453,642,791
+   cap p79 @45,798,663,840: FIGURE 3.14 Subperiosteal dissection of the orbital floor. Note the traction suture placed through the cut end of the conjunctiva (A), which assists in retracting the conjunctiva and maintains the corneal shield in place. B: Photograph showing use of periosteal elevator to strip the periosteum from the orbital floor. Note the clear retractor used to elevate the tissues.
+### ellis3:3:3.15 p84 [709x1001] imgs: 
+   cap p84 @45,57,663,138: FIGURE 3.15 A: Closure of transconjunctival incision and inferior canthopexy. The inferior canthopexy suture is placed (upper inset). B: A suture has been placed through the cut edge of the tarsal plate of the lower eyelid. C: Forceps are used to identify the superior portion of the lateral canthal tendon. D: The suture is placed through the superior canthal tendon. E: The suture is not tied but left lax. F: Closure of the conjunctiva and lower eyelid retractors G: Appearance after closure of the conjunctiva and just prior to tying the inferior canthopexy suture. H: Appearance after canthopexy tied. Note the normal appearance to the lateral aspect of the palpebral fissure. I: Separation of t
+### ellis3:3:3.16 p86 [709x1001] imgs: 67,694,642,898
+   cap p86 @45,905,648,935: FIGURE 3.16 Photographs showing the amount of exposure that can be attained from the extended transconjunctival approach. A: Exposure of the orbital floor. B: Exposure of the lateral wall of the orbit, as well as the frontozygomatic suture.
+### ellis3:3:3.19 p94 [709x1001] imgs: 64,663,644,849
+   cap p94 @45,856,647,910: FIGURE 3.19 Incision through the medial conjunctiva. A: Illustration showing the use of scissors to make the incision. Note the position of the caruncle and semilunar folds in relation to the incision, which is just lateral to the caruncle. B: Photograph showing incision that has been made with needle-point cautery. The forces are grasping and retracting the semilunar fold. The “*” is the position of the caruncle.
+### ellis3:3:3.20 p95 [709x1001] imgs: 65,374,644,555
+   cap p95 @45,562,661,604: FIGURE 3.20 Dissection deep to the conjunctiva. A: Photograph showing the use of scissors to spread into the conjunctival incision toward the medial orbital wall. The points of the scissors or a Freer elevator (B) can be used to palpate the posterior lacrimal crest to ensure that the dissection is posterior to it and to the Horner muscle.
+### ellis3:3:3.21 p96 [709x1001] imgs: 65,67,644,507
+   cap p96 @45,514,647,556: FIGURE 3.21 Periosteal incision. Illustration (A) and photograph (B) showing the use of scissors to open the periosteum along the medial orbital wall. C: Illustration from within the left orbit facing externally, showing the path of dissection. Note the periosteal incision is made posterior to the Horner muscle.
+### ellis3:3:3.22 p97 [709x1001] imgs: 65,67,644,515
+   cap p97 @45,521,643,552: FIGURE 3.22 Exposure of the medial wall of the orbit. A: Illustration demonstrating the path of dissection along the medial orbital wall. Illustration (B) and photograph (C) showing the medial wall exposed.
+### ellis3:3:3.23 p100 [709x1001] imgs: 73,67,636,814
+   cap p100 @45,821,662,888: FIGURE 3.23 Photographs showing the medial transconjunctival approach combined with a standard transconjunctival approach to the orbital floor. A: Lateral canthotomy, inferior cantholysis, and incision through the conjunctiva have been performed. Note that the lower eyelid can be retracted anteriorly to provide access to the medial aspect of the fornix. B: Undermining of conjunctiva medial to the globe. C: Incising the conjunctiva just lateral to the caruncle with scissors. D: Extending the conjunctival incision superiorly along the medial aspect of the orbit.
+### ellis3:3:3.24 p102 [709x1001] imgs: 64,67,645,839
+   cap p102 @45,845,600,862: FIGURE 3.24 Photographs showing the inferior oblique muscle (A, arrow). Scissors are shown incising this muscle (B).
+### ellis3:6:6.1 p109 [709x1001] imgs: 64,67,645,838
+   cap p109 @45,845,662,912: FIGURE 6.1 Layers of the scalp above the superior temporal line (top inset) and below the superior temporal line (right inset). Top inset: Skin, subcutaneous tissues, the musculoaponeurotic layer (galea in this illustration), the subgaleal layer of loose tissue, the periosteum (pericranium), and the skull bone. Right inset: Skin, subcutaneous tissues, the temporoparietal fascia (note temporal branch of VII nerve), the superficial layer of temporalis fascia, a superficial pad of fat, the deep layer of temporalis fascia, the temporalis muscle above, the buccal fat pad below, and skull.
+### ellis3:6:6.2 p111 [709x1001] imgs: 67,217,642,465
+   cap p111 @45,472,663,538: FIGURE 6.2 A: Anatomic dissection of the temporal region showing temporoparietal fascia (a), superficial layer of the temporalis fascia (b), superficial temporal fat pad (c), and temporalis muscle showing through an opening in the deep layer of the temporalis fascia (d). Between the temporoparietal fascia (a) and the superficial temporalis fascia (b) is the subgaleal layer, which is continuous with this same layer in the scalp. B: Anatomic dissection of the temporal region showing the temporoparietal fascia (lower forceps) and the subgaleal fascia (upper forceps). Skin and subcutaneous tissues have been removed.
+### ellis3:6:6.3 p113 [709x1001] imgs: 118,67,591,552
+   cap p113 @45,559,663,588: FIGURE 6.3 Anatomic dissection showing branches of the facial nerve. Note the relation of the temporal branch to the zygomatic arch (*). In this specimen, the branch crosses just anterior to the articular eminence of the temporomandibular joint.
+### ellis3:6:6.4 p114 [709x1001] imgs: 151,67,557,584
+   cap p114 @45,591,649,621: FIGURE 6.4 Branches of the facial nerve. The distance from the anterior concavity of the external auditory canal to the crossing of the zygomatic arch by the temporal branch varies from 8 to 35 mm.
+### ellis3:6:6.5 p115 [709x1001] imgs: 66,67,643,628
+   cap p115 @45,635,659,688: FIGURE 6.5 Anatomic dissection showing the position of the temporal branch of the facial nerve in relation to the temporoparietal fascia and zygomatic arch. The temporoparietal fascia is retracted inferiorly. The temporal branch of the facial nerve courses on its deep surface (or within the layer of fascia) anteriorly and superiorly (dashed lines), between the temporoparietal fascia and the point of fusion of the superficial layer of the temporalis fascia with the periosteum of the zygomatic arch.
+### ellis3:6:6.6 p117 [709x1001] imgs: 64,67,645,446
+   cap p117 @45,452,662,482: FIGURE 6.6 Medial orbital wall of the skull. Note the position of the anterior and posterior ethmoidal foramina. They are not located at the most superior portion of the orbit but at the level of the cribriform plate.
+### ellis3:7:7.1 p120 [709x1001] imgs: 64,225,645,575
+   cap p120 @45,581,639,611: FIGURE 7.1 Facial musculature of importance when performing the maxillary vestibular approach. Dashed line is the location of vestibular incision.
+### ellis3:7:7.2 p122 [709x1001] imgs: 163,67,546,284
+   cap p122 @45,290,649,320: FIGURE 7.2 Effects of the maxillary vestibular approach if simple closure is performed: the nasal tip loses projection, the alar bases widen, and the upper lip rolls inward.
+### ellis3:7:7.3 p123 [709x1001] imgs: 64,67,645,752
+   cap p123 @45,759,655,801: FIGURE 7.3 Axial section through the maxilla at the level of the tooth root apices showing the relation of the buccal fat pad (BFP) to the lateral maxilla. Note that the fat pad extends anteriorly to approximately the first molar. Also, posterior to the origin of the buccinator muscle on the maxilla, the buccal fat pad is just lateral to the periosteum.
+### ellis3:7:7.4 p125 [709x1001] imgs: 118,236,591,551
+   cap p125 @45,557,531,574: FIGURE 7.4 Photograph showing injection of local anesthesia with a vasoconstrictor into the submucosa.
+### ellis3:7:7.5 p126 [709x1001] imgs: 141,67,568,351 66,541,643,719
+   cap p126 @45,358,518,375: FIGURE 7.5 Photograph showing location of incision, 3 to 5 mm superior to the mucogingival junction.
+### ellis3:7:7.6 p126 [709x1001] imgs: 141,67,568,351 66,541,643,719
+   cap p126 @45,489,545,506: Fig. 7.6). The mucosa retracts during incision, exposing underlying tissues.
+   cap p126 @45,725,661,742: FIGURE 7.6 Illustration (A) and photograph (B) showing incision through the mucosa, submucosa, facial musculature, and periosteum.
+### ellis3:7:7.7 p127 [709x1001] imgs: 68,172,641,374
+   cap p127 @45,381,493,398: FIGURE 7.7 Illustration (A) and photograph (B) showing subperiosteal dissection of the maxilla.
+### ellis3:7:7.8 p128 [709x1001] imgs: 67,397,643,615
+   cap p128 @45,622,637,651: FIGURE 7.8 Illustration (A) and photograph (B) showing submucosal dissection of the nasal cavity. Note the tip of the periosteal elevator inside the piriform aperture.
+### ellis3:7:7.9 p129 [709x1001] imgs: 132,67,577,447
+   cap p129 @45,454,645,471: FIGURE 7.9 Photograph showing exposure of entire face of the left anterior maxilla. Note the position of the infraorbital nerve (*).
+### ellis3:7:7.10 p130 [709x1001] imgs: 68,127,640,474
+   cap p130 @45,481,662,523: FIGURE 7.10 Illustration (A) showing the effect of the alar cinch technique on the width of the alar base. After tying the suture, the alar width is reduced. Photographs before (B) and after (C) placement of alar cinch suture in a patient. Note the difference after placing the suture.
+### ellis3:7:7.11 p131 [709x1001] imgs: 130,67,580,572
+   cap p131 @45,578,501,595: FIGURE 7.11 Tip of the finger (or thumb) everts the lip and nasal base while the suture is passed.
+### ellis3:7:7.12 p132 [709x1001] imgs: 67,67,642,249 68,330,640,626
+   cap p132 @45,256,650,297: FIGURE 7.12 Illustration (A) and photograph (B) of V–Y closure of a lip incision. A skin hook is placed in the midline and a slowly resorbing suture is passed through mucosa, submucosa, and muscle on each side and tied. The “Y” portion of the closure is gathered for a length of approximately 1 cm. The lip will be noticeably everted and elevated after placing the suture.
+### ellis3:7:7.13 p132 [709x1001] imgs: 67,67,642,249 68,330,640,626
+   cap p132 @45,632,654,662: FIGURE 7.13 Frontal (A) and lateral (B) photographs showing the lip after V–Y closure of the vestibular incision. Notice the “pout” that was created by this technique.
+### ellis3:7:7.14 p133 [709x1001] imgs: 130,104,580,365
+   cap p133 @45,371,501,388: FIGURE 7.14 The remainder of the incision is closed so that the superior edge is pulled anteriorly.
+### ellis3:7:7.19 p140 [709x1001] imgs: 67,67,642,347
+   cap p140 @45,353,632,383: FIGURE 7.19 A: Photograph showing the use of scissors to assure that the transfixion incision is complete and connected to the intercartilaginous incisions. B: Photograph showing scissors used to ensure that the piriform rim incision is complete.
+### ellis3:7:7.22 p148 [709x1001] imgs: 
+   cap p148 @45,57,660,111: FIGURE 7.22 Anatomy of the upper lip. A: Cross-sectional illustration demonstrating how the orbicularis oris muscle fibers insert into the philtral ridges on each side of the lip. The dashed line is the location of the incision through the upper lip (see below). B: Anatomic dissection showing the levator labii superioris muscle (LLS) overlying the orbicularis oris muscle (OO). The infraorbital nerve (ION) is also shown.
+### ellis3:8:8.1 p159 [709x1001] imgs: 130,67,580,591
+   cap p159 @45,598,336,615: FIGURE 8.1 Anatomic dissection of mental nerve branches.
+### ellis3:8:8.2 p160 [709x1001] imgs: 64,194,645,616
+   cap p160 @45,623,652,652: FIGURE 8.2 Anatomic dissection of the mandibular body showing relation of facial vessels to bone. The only tissue between them is the periosteum.
+### ellis3:8:8.3 p161 [709x1001] imgs: 130,117,580,573
+   cap p161 @45,580,647,597: FIGURE 8.3 Anatomic dissection showing cross section of soft tissues of the chin. Note the direction of the mentalis muscle fibers.
+### ellis3:8:8.4 p163 [709x1001] imgs: 214,67,495,630
+   cap p163 @45,637,634,666: FIGURE 8.4 Relation between the buccal fat pad and the retromolar region. Note that the fat extends inferiorly to just above the occlusal plane. Incisions made through the buccinator muscle superior to the occlusal plane will cause entry into the fat pad.
+### ellis3:10:10.6 p174 [709x1001] imgs: 67,442,642,686
+   cap p174 @45,693,664,723: FIGURE 10.6 A: Illustration showing incision through platysma, superficial musculoaponeurotic system (SMAS), and parotid fascia into substance of gland. B: Photograph after incision into parotid gland demonstrating glandular tissue entered.
+### ellis3:10:10.7 p175 [709x1001] imgs: 65,67,643,266 136,385,573,792
+   cap p175 @45,272,640,302: FIGURE 10.7 A: Illustration and (B), photograph showing blunt dissection through the parotid gland, spreading the hemostat in the direction of the fibers of VII.
+### ellis3:10:10.11 p181 [709x1001] imgs: 65,423,644,862
+   cap p181 @45,57,654,123: FIGURE 10.11 A: Photograph showing exposure of the posterior border of the mandibular ramus after dissection through the parotid gland. Retractors on the medial and lateral surface of the ramus provide exposure of the pterygomasseteric sling, which is clearly shown here prior to incision. B: Illustration showing incision through the pterygomasseteric sling along the posterior border of the mandible. The inferior division of VII is being retracted superiorly in this example, but often is retracted inferiorly and exposure is between the buccal branches above and the marginal mandibular branch(es) below.
+### ellis3:10:10.19 p190 [709x1001] imgs: 61,67,643,407 204,427,505,793
+   cap p190 @45,800,653,855: FIGURE 10.19 Modified Blair incision. The preauricular and retromandibular approaches are connected by an incision hidden in the lobular crease of the ear. The anteroposterior position of the retromandibular portion of the approach may be customized. In this illustration (A), the incision parallels the sternocleidomastoid muscle and is more posterior than the retromandibular approach described previously. In these clinical photos (B and C), the incision combines components of the preauricular, retromandibular, and submandibular approaches.
+### ellis3:11:11.1 p193 [709x1001] imgs: 65,67,643,485
+   cap p193 @45,491,658,521: FIGURE 11.1 Anatomic dissection showing the relation of the great auricular nerve (*) to the sternocleidomastoid muscle (SCM) and ear.
+### ellis3:11:11.2 p194 [709x1001] imgs: 67,682,641,903
+   cap p194 @45,910,644,940: FIGURE 11.2 Photographs showing the location of the incision in a male patient. A: The incision can be extended forward into the hairline for better retraction. B: The incision extends to the posterior aspect of the ear before sweeping down the hairline.
+### ellis3:11:11.3 p195 [709x1001] imgs: 67,415,642,763
+   cap p195 @45,770,658,799: FIGURE 11.3 A: Illustration demonstrating incision through skin and subcutaneous tissue. B: Photograph of a female patient showing incision and dissection into the subcutaneous layer.
+### ellis3:11:11.4 p196 [709x1001] imgs: 67,67,643,335 64,571,644,824
+   cap p196 @45,341,602,358: FIGURE 11.4 Illustration (A) and photograph (B) showing undermining of the skin with Metzenbaum or facelift scissors.
+### ellis3:11:11.5 p196 [709x1001] imgs: 67,67,643,335 64,571,644,824
+   cap p196 @45,830,658,860: FIGURE 11.5 Illustration (A) and photograph (B) showing the extent of subcutaneous dissection necessary for exposing the posterior mandible. The skin should be completely freed so that it can be retracted below the angle of the mandible and to the premasseteric notch.
+### ellis3:11:11.6 p197 [709x1001] imgs: 67,67,642,379
+   cap p197 @45,386,654,427: FIGURE 11.6 Illustration (A) and photograph (B) showing the posterior mandible exposed through the rhytidectomy approach. A condylar neck fracture is being approached in this clinical photograph. The retractors are used to retract the masseter, parotid, and superior branches of cranial nerve VII.
+### ellis3:11:11.7 p198 [709x1001] imgs: 71,67,637,723
+   cap p198 @45,730,539,747: FIGURE 11.7 Illustration (A) and photographs (B–D) showing subcutaneous drain placement and closure.
+### ellis3:12:12.6 p208 [709x1001] imgs: 74,530,635,841
+   cap p208 @45,848,659,878: FIGURE 12.6 Photographs showing the method of marking skin incision. Digital pressure applied posteriorly on the skin will cause the skin to form a crease (A). This crease is marked for incision (B).
+### ellis3:12:12.7 p209 [709x1001] imgs: 190,306,520,632
+   cap p209 @45,639,435,656: FIGURE 12.7 Illustration showing initial incision made in the preauricular skin fold.
+### ellis3:12:12.8 p212 [709x1001] imgs: 
+   cap p212 @45,57,657,124: FIGURE 12.8 A: Illustration showing dissection superior to the zygomatic arch to the level of the superficial layer of the temporalis fascia using a periosteal elevator. The flap is dissected anteriorly at this depth. Dissection with scissors below the zygomatic arch is just anterior to (on the cartilage of) the external auditory meatus to the same depth. B: Photograph showing dissection along external auditory meatus with scissors. C: Photograph after dissection is complete. The superficial layer of the temporalis fascia is seen above the zygomatic arch (white).
+### ellis3:12:12.9 p214 [709x1001] imgs: 94,67,615,491
+   cap p214 @45,497,659,527: FIGURE 12.9 A: Illustration and (B) photograph showing oblique incision through the superficial layer of the temporalis fascia. Fat is visible deep to the fascia.
+### ellis3:12:12.10 p217 [709x1001] imgs: 228,67,481,449
+   cap p217 @45,455,652,497: FIGURE 12.10 Illustration (A) and photograph (B) showing the use of a periosteal elevator inserted beneath the superficial layer of the temporalis fascia to strip the periosteum off the lateral portion of the zygomatic arch. Blunt dissection inferiorly continues below the zygomatic arch just superficial to the capsule of the temporomandibular joint. C: Coronal section showing the layer of dissection.
+### ellis3:12:12.11 p219 [709x1001] imgs: 90,67,619,528
+   cap p219 @45,535,642,564: FIGURE 12.11 Illustration (A) and photograph (B) showing a vertical incision made through intervening tissues just in front of the external auditory meatus to the depth of the periosteal elevator.
+### ellis3:12:12.12 p220 [709x1001] imgs: 64,67,645,524
+   cap p220 @45,530,601,547: FIGURE 12.12 Photograph showing the capsule of the temporomandibular joint (TMJ) and the exposed zygomatic arch.
+### ellis3:12:12.13 p221 [709x1001] imgs: 122,67,587,518
+   cap p221 @45,524,573,541: FIGURE 12.13 Photograph showing the injection of local anesthetic with epinephrine into the superior joint space.
+### ellis3:12:12.14 p223 [709x1001] imgs: 86,67,623,614
+   cap p223 @45,621,656,663: FIGURE 12.14 After retraction of the tissues superficial to the temporomandibular joint (TMJ) capsule, scissors (A) or a scalpel (B) is used to enter the capsule. Initial point of entry is just below the zygomatic arch; the incision will continue parallel to the contour of the temporomandibular joint (TMJ) fossa. Inset: Coronal section showing dissection into the superior joint space.
+### ellis3:12:12.15 p224 [709x1001] imgs: 152,67,557,490
+   cap p224 @45,497,647,526: FIGURE 12.15 Photograph showing inner portion of superior joint space. The forceps is grasping the lateral portion of the articular disk (white).
+### ellis3:12:12.16 p225 [709x1001] imgs: 70,67,639,527
+   cap p225 @45,534,643,577: FIGURE 12.16 Incision through the lateral attachment of the temporomandibular joint disk, entering the inferior joint space. A: Illustration showing use of sharp scissors to incise the lateral attachment of the disk. B: Photograph showing a scalpel used for the same purpose. Inset: Coronal section showing dissection into the inferior joint space.
+### ellis3:12:12.17 p226 [709x1001] imgs: 166,67,544,460
+   cap p226 @45,467,663,496: FIGURE 12.17 Photograph after the lateral attachment of the temporomandibular joint (TMJ) disk has been incised. The articular disk (forceps) can now be lifted upward to expose the condylar surface.
+### ellis3:12:12.18 p227 [709x1001] imgs: 141,67,568,717
+   cap p227 @45,724,656,753: FIGURE 12.18 Closure of the inferior joint space using running suture between lateral disk attachments and the joint capsule. Inset: Coronal section showing suturing of articular disk.
+### ellis3:12:12.19 p228 [709x1001] imgs: 67,67,642,557
+   cap p228 @45,564,663,606: FIGURE 12.19 Illustration (A) and photograph (B) showing closure of the superior joint space using running suture between remnants of the temporomandibular joint (TMJ) capsule on the zygomatic arch and the TMJ capsule below. Inset: Coronal section showing suturing of articular disk and lateral capsule.
+### ellis3:12:12.20 p229 [709x1001] imgs: 107,67,601,449
+   cap p229 @45,455,463,472: FIGURE 12.20 Closure of the preauricular skin incision with running subcuticular suture.
+### ellis3:12:12.21 p230 [709x1001] imgs: 152,460,557,864
+   cap p230 @45,871,482,888: FIGURE 12.21 Preauricular incision with an oblique anterosuperior extension (hockey-stick).
+### ellis3:12:12.22 p231 [709x1001] imgs: 64,67,645,317 64,386,645,882
+   cap p231 @45,323,643,353: FIGURE 12.22 Preauricular incision with a retrotragal portion, hiding the scar within the ear. A: Incision outlined. B: Exposure of TMJ capsule.
+### ellis3:12:12.23 p231 [709x1001] imgs: 64,67,645,317 64,386,645,882
+   cap p231 @45,889,637,919: FIGURE 12.23 Retroauricular approach to the temporomandibular joint (TMJ). A: Initial curvilinear incision in the retroauricular crease. B: Transection of the external auditory meatus. C: Retraction of the external ear anteriorly, exposing the TMJ capsule.
+### ellis3:13:13.5 p242 [709x1001] imgs: 64,413,645,802
+   cap p242 @45,57,657,112: FIGURE 13.5 Photographs showing the injection of a vasoconstrictor to assist in hemostasis and develop a plane of dissection. (A) Submucosal injection of the nasal septum; (B), injection of the membranous septum and along the medial crus of the lower lateral cartilage; (C–E), injection along the location of the marginal incision; (F), injection of the nasal dome; (G), injection just superficial to the upper lateral cartilages and the nasal bones.
+### ellis3:13:13.6 p242 [709x1001] imgs: 64,413,645,802
+   cap p242 @45,809,662,839: FIGURE 13.6 A and B: Incisions for an external approach. M, marginal incision; TC, transcolumellar incision. Note how the marginal incision follows the caudal border of the lower lateral cartilage.
+### ellis3:13:13.7 p243 [709x1001] imgs: 68,104,640,818
+   cap p243 @45,824,649,879: FIGURE 13.7 Photograph showing the position of the marginal incision and transcolumellar incisions. A: Marginal incision marked with pen. Note that it follows the caudal border of the lower lateral cartilage. The arrow shows the height of the lateral crus of the lower lateral cartilage. The marginal incision continues medially and anteriorly before turning inferiorly (B, arrows). The transcolumellar incision can be made as a stair-step (C) or an inverted-V (D).
+### ellis3:13:13.8 p245 [709x1001] imgs: 67,67,642,683
+   cap p245 @45,689,663,744: FIGURE 13.8 Marginal incision. A: Illustration demonstrating the marginal incision being made. Note that the lower lateral cartilage is visible through the incision. B: Photograph showing marginal incision being made, beginning laterally and extending medially. Note how the skin hook retracts the alar rim superiorly while a finger presses the alar cartilage downward and outward. C: The marginal incision continues along the anterior border of the middle and medial crus of the lower lateral cartilage, just behind the columella.
+### ellis3:13:13.9 p246 [709x1001] imgs: 184,67,526,313 67,544,643,756
+   cap p246 @45,320,480,336: FIGURE 13.9 Photograph showing transcolumellar incision being made with a no. 11 scalpel.
+### ellis3:13:13.10 p246 [709x1001] imgs: 184,67,526,313 67,544,643,756
+   cap p246 @45,763,652,792: FIGURE 13.10 Illustration (A) and photograph (B) showing the use of scissors to dissect the columellar skin off the medial cruse in the subperichondrial plane.
+### ellis3:13:13.11 p247 [709x1001] imgs: 67,67,642,243
+   cap p247 @45,250,382,267: FIGURE 13.11 A and B: Photographs showing large columellar vein.
+### ellis3:13:13.12 p248 [709x1001] imgs: 62,67,643,310 68,330,640,548
+   cap p248 @45,555,662,610: FIGURE 13.12 Dissection of the lower lateral cartilages. A: Scissors inserted into marginal incision just superficial to the alar cartilage (subperichondrial plane). Note the caudal edge of the alar cartilage (arrows). B: Scissor dissection superficial to the alar cartilage can be continued to the opposite side. C: Scissor dissection medially over the top of the alar cartilage. D: Scissors placed superficially to alar cartilage, showing the last area where dissection must proceed (arrows) to completely free the skin of the nose from the alar cartilage.
+### ellis3:13:13.13 p249 [709x1001] imgs: 67,172,641,819
+   cap p249 @45,826,652,893: FIGURE 13.13 Continued dissection of the alar cartilages. A: Illustration showing scissor dissection of the nasal skin from the alar cartilages. B: Photograph showing initial elevation of the skin. Note that a subperichondrial dissection was performed on the patient’s right alar cartilage and a supraperichondrial dissection has been performed on the patient’s left (white arrows). Also note the connections between the septal cartilage and scroll area with the overlying skin (black arrows). Scissors are used to spread the remaining connections between the skin and cartilages (C) and then sever them (D). E: Subperichondrial dissection laterally toward piriform aperture.
+### ellis3:13:13.14 p250 [709x1001] imgs: 68,217,641,889
+   cap p250 @45,896,662,938: FIGURE 13.14 (A) Illustration and (B), photograph showing dissection of the nasal dorsum. Double-ball hook elevates the skin of the nose, double skin hook inserted in the undersurface of alar cartilages, retracting them inferiorly, while scissors are used to dissect dorsum in the subperichondrial plane. C: Scissors used to dissect in the subperiosteal plane over the nasal bones.
+### ellis3:13:13.15 p251 [709x1001] imgs: 64,67,644,866
+   cap p251 @45,872,570,889: FIGURE 13.15 A and B: Illustrations showing exposure of the external nose. C: Photograph showing the same.
+### ellis3:13:13.16 p254 [709x1001] imgs: 64,67,645,921
+   cap p254 @45,928,664,945: FIGURE 13.16 Exposure of the nasal septum. A: Double skin hooks used to separate the lower lateral cartilages. Note the interdomal
+### ellis3:13:13.17 p255 [709x1001] imgs: 139,494,569,780
+   cap p255 @45,787,315,804: FIGURE 13.17 Closure of the transcolumellar incision.
+### ellis3:13:13.18 p256 [709x1001] imgs: 132,67,577,678
+   cap p256 @45,685,656,727: FIGURE 13.18 A: Insertion of silicone splint lubricated with antibiotic ointment into the nares. Note that a nasal speculum is used to create a channel for simple insertion. B: Bilateral silicone splints have been placed. A silk suture on a straight needle is passed through one splint, the membranous septum, and the other splint. The suture is then passed back in the opposite direction and tied.
+### ellis3:13:13.19 p257 [709x1001] imgs: 67,117,643,881
+   cap p257 @45,888,661,931: FIGURE 13.19 Application of thermoplastic splint to external nose. A: The skin is prepared by the application of a “sticky” material such as benzoin. B: Paper tape is cut into elongated rhombus and applied to the nasal skin (C). D: Thermoplastic material cut to proper size. E: Softened thermoplastic dressing being adapted to the nose. F: Appearance after the dressing is set.
+### ellis3:14:14.7 p265 [709x1001] imgs: 130,67,578,719
+   cap p265 @45,726,657,756: FIGURE 14.7 A: Scissors are inserted into the marginal incision and to establish a subperichondrial plane. B: Scissor dissection of the lower lateral cartilage is complete.
+### optech3:P2-48:1 p1964 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-48:2 p1967 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-48:3 p1967 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-48:T1 p1970 [612x792] imgs: 104,72,540,545
+   cap: (not found)
+### optech3:P2-48:T2 p1972 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-48:4 p1976 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-49:1 p1979 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-49:2 p1982 [612x792] imgs: 104,72,540,315
+   cap: (not found)
+### optech3:P2-49:T1 p1984 [612x792] imgs: 160,72,449,289
+   cap: (not found)
+### optech3:P2-49:T2 p1986 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-50:T1 p1993 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-51:1 p1999 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-51:2 p2003 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-51:3 p2004 [612x792] imgs: 127,233,485,379
+   cap: (not found)
+### optech3:P2-51:4 p2006 [612x792] imgs: 134,161,475,421
+   cap: (not found)
+### optech3:P2-51:5 p2007 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-51:T1 p2008 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-51:T2 p2011 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-52:1 p2016 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-52:2 p2021 [612x792] imgs: 
+   cap p2022 @104,633,494,710: TECH FIG 2 • Anterior bullectomy. The J-curette (JC) is placed within the sinus lateralis (SL), the space immediately posterior to the ethmoid bulla (EB). The bulla is disarticulated from the lamina papyracea (LP)
+### optech3:P2-52:T1 p2024 [612x792] imgs: 104,143,540,352
+   cap: (not found)
+### optech3:P2-52:T2 p2024 [612x792] imgs: 104,143,540,352
+   cap: (not found)
+### optech3:P2-52:T3 p2026 [612x792] imgs: 192,126,416,383
+   cap: (not found)
+### optech3:P2-52:T4 p2028 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-52:T5 p2029 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-53:1 p2037 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-53:T1 p2042 [612x792] imgs: 104,72,540,418
+   cap: (not found)
+### optech3:P2-53:T2 p2044 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-53:T3 p2048 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-54:1 p2054 [612x792] imgs: 144,143,468,477
+   cap: (not found)
+### optech3:P2-54:2 p2056 [612x792] imgs: 101,162,540,614
+   cap: (not found)
+### optech3:P2-54:3 p2058 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-54:T1 p2061 [612x792] imgs: 104,72,540,310
+   cap: (not found)
+### optech3:P2-54:T2 p2063 [612x792] imgs: 101,400,540,590
+   cap: (not found)
+### optech3:P2-54:4 p2064 [612x792] imgs: 101,72,540,260
+   cap: (not found)
+### optech3:P2-54:5 p2066 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-55:1 p2070 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-55:T1 p2074 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-55:T2 p2075 [612x792] imgs: 138,72,471,341
+   cap: (not found)
+### optech3:P2-55:T3 p2077 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-55:T4 p2078 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-56:1 p2082 [612x792] imgs: 101,72,540,492
+   cap: (not found)
+### optech3:P2-56:2 p2084 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-56:3 p2088 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-56:T1 p2093 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-56:T2 p2097 [612x792] imgs: 101,72,540,418
+   cap: (not found)
+### optech3:P2-56:4 p2099 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-57:1 p2104 [612x792] imgs: 101,453,540,623
+   cap: (not found)
+### optech3:P2-57:2 p2107 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-57:T1 p2111 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-57:T2 p2116 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-58:1 p2122 [612x792] imgs: 192,72,420,324
+   cap: (not found)
+### optech3:P2-58:2 p2122 [612x792] imgs: 192,72,420,324
+   cap: (not found)
+### optech3:P2-58:3 p2124 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-58:4 p2125 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-58:T1 p2128 [612x792] imgs: 152,163,457,414
+   cap: (not found)
+### optech3:P2-58:T2 p2129 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-58:T3 p2130 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-59:1 p2134 [612x792] imgs: 104,534,540,710
+   cap p2135 @104,77,490,135: TECH FIG 1 • A. Application of topical anesthetic via pledgets. B. Pledgets with topical anesthetic in place (7–10 minutes).
+### optech3:P2-59:T1 p2137 [612x792] imgs: 104,162,540,372
+   cap: (not found)
+### optech3:P2-59:T2 p2138 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-59:T3 p2139 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-60:1 p2142 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-60:2 p2146 [612x792] imgs: 104,499,540,705
+   cap: (not found)
+### optech3:P2-60:T1 p2149 [612x792] imgs: 104,72,540,602
+   cap: (not found)
+### optech3:P2-60:T2 p2151 [612x792] imgs: 171,420,437,639
+   cap: (not found)
+### optech3:P2-60:T3 p2153 [612x792] imgs: 104,150,540,438
+   cap: (not found)
+### optech3:P2-60:T4 p2154 [612x792] imgs: 104,285,540,450
+   cap: (not found)
+### optech3:P2-60:T5 p2155 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-60:T6 p2156 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-61:1 p2161 [612x792] imgs: 239,168,374,330 101,399,540,541
+   cap: (not found)
+### optech3:P2-61:2 p2162 [612x792] imgs: 126,111,486,695
+   cap: (not found)
+### optech3:P2-61:3 p2163 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-61:4 p2163 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-61:5 p2165 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-61:6 p2166 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-61:T1 p2169 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-62:1 p2174 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-62:T1 p2178 [612x792] imgs: 148,72,460,389
+   cap: (not found)
+### optech3:P2-62:T2 p2180 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-63:1 p2185 [612x792] imgs: 101,72,540,281
+   cap: (not found)
+### optech3:P2-63:2 p2187 [612x792] imgs: 194,72,418,316
+   cap: (not found)
+### optech3:P2-63:3 p2189 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-63:T1 p2193 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-63:T2 p2195 [612x792] imgs: 184,390,425,674
+   cap: (not found)
+### optech3:P2-63:T3 p2196 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-63:T4 p2197 [612x792] imgs: 137,372,472,680
+   cap: (not found)
+### optech3:P2-63:T5 p2199 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-64:1 p2206 [612x792] imgs: 101,72,540,278
+   cap: (not found)
+### optech3:P2-64:2 p2206 [612x792] imgs: 101,72,540,278
+   cap: (not found)
+### optech3:P2-64:3 p2208 [612x792] imgs: 101,72,540,616
+   cap: (not found)
+### optech3:P2-64:4 p2210 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-64:T1 p2213 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-65:1 p2218 [612x792] imgs: 168,72,444,343
+   cap: (not found)
+### optech3:P2-65:2 p2219 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-65:3 p2220 [612x792] imgs: 104,525,540,689
+   cap: (not found)
+### optech3:P2-65:T1 p2222 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-65:T2 p2223 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-66:1 p2228 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-66:T1 p2232 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-66:T2 p2233 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-67:1 p2239 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-67:T1 p2244 [612x792] imgs: 101,276,540,557
+   cap: (not found)
+### optech3:P2-67:T2 p2245 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-67:T3 p2246 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-68:1 p2252 [612x792] imgs: 
+   cap p2253 @104,400,501,458: TECH FIG 1 • A. Arch bar relationship to the teeth and gingiva. B. First step in application of arch bars. C. Completed application of arch bars.
+### optech3:P2-68:T1 p2255 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-68:T2 p2257 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-69:1 p2262 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-69:2 p2263 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-69:T1 p2267 [612x792] imgs: 135,318,474,687
+   cap: (not found)
+### optech3:P2-69:T2 p2269 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-69:T3 p2272 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-69:T4 p2274 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-69:T5 p2275 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-69:T6 p2278 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-70:1 p2282 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-70:2 p2283 [612x792] imgs: 101,72,540,452
+   cap: (not found)
+### optech3:P2-70:3 p2285 [612x792] imgs: 101,72,540,437
+   cap: (not found)
+### optech3:P2-70:4 p2287 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-70:5 p2290 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-70:T1 p2293 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-70:T2 p2294 [612x792] imgs: 173,72,436,370
+   cap: (not found)
+### optech3:P2-70:T3 p2296 [612x792] imgs: 194,143,414,441
+   cap: (not found)
+### optech3:P2-70:T4 p2298 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-70:6 p2299 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-71:1 p2304 [612x792] imgs: 104,72,540,351
+   cap p2304 @104,361,502,594: TECH FIG 1 • A. Hemostats have been used to bluntly dissect under the platysma. With the hemostats in place, the platysma is divided sharply. B. The marginal mandibular branch of the facial nerve is superficial to the facial artery and vein. C. After dissection through the superficial layer of the deep cervical fascia, the facial artery and vain are ligated and retracted superiorly. Then sharp dissection is performed on the pterygomasseteric sling. D. Subperiosteal dissection on the lateral surface of the body and ramus of the mandible and superiorly to the coronoid process.
+### optech3:P2-71:T1 p2306 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-71:T2 p2307 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-72:1 p2312 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-72:T1 p2316 [612x792] imgs: 104,72,540,208 162,413,446,575
+   cap: (not found)
+### optech3:P2-72:T2 p2318 [612x792] imgs: 104,72,540,609
+   cap: (not found)
+### optech3:P2-72:T3 p2318 [612x792] imgs: 104,72,540,609
+   cap: (not found)
+### optech3:P2-72:T4 p2321 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-73:1 p2328 [612x792] imgs: 173,212,440,596
+   cap: (not found)
+### optech3:P2-73:2 p2330 [612x792] imgs: 101,72,540,309 181,474,431,718
+   cap: (not found)
+### optech3:P2-73:3 p2331 [612x792] imgs: 101,291,540,631
+   cap: (not found)
+### optech3:P2-73:4 p2332 [612x792] imgs: 198,228,415,472
+   cap: (not found)
+### optech3:P2-73:5 p2333 [612x792] imgs: 101,72,540,242
+   cap: (not found)
+### optech3:P2-73:6 p2333 [612x792] imgs: 101,72,540,242
+   cap: (not found)
+### optech3:P2-73:7 p2334 [612x792] imgs: 104,437,540,652
+   cap: (not found)
+### optech3:P2-73:8 p2335 [612x792] imgs: 104,72,540,342
+   cap: (not found)
+### optech3:P2-73:T1 p2337 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-73:9 p2343 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-74:1 p2349 [612x792] imgs: 101,72,540,580
+   cap: (not found)
+### optech3:P2-74:2 p2351 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-74:3 p2352 [612x792] imgs: 104,72,540,495
+   cap: (not found)
+### optech3:P2-74:T1 p2354 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-74:T2 p2357 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-74:T3 p2358 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-75:1 p2362 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-75:2 p2363 [612x792] imgs: 101,235,540,691
+   cap: (not found)
+### optech3:P2-75:3 p2365 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-75:4 p2366 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-75:T1 p2371 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-75:T2 p2372 [612x792] imgs: 104,72,540,485
+   cap: (not found)
+### optech3:P2-75:T3 p2374 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-75:5 p2378 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-76:T1 p2385 [612x792] imgs: 104,252,540,462
+   cap: (not found)
+### optech3:P2-76:T2 p2387 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-76:T3 p2387 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-76:T4 p2389 [612x792] imgs: 
+   cap: (not found)
+### optech3:P2-76:T5 p2390 [612x792] imgs: 104,163,540,500
+   cap: (not found)
+### optech3:P2-76:T6 p2392 [612x792] imgs: 
+   cap: (not found)
+### optech3:P3-02:1 p2423 [612x792] imgs: 
+   cap: (not found)
+### optech3:P3-02:T1 p2428 [612x792] imgs: 
+   cap: (not found)
+### optech3:P3-02:T2 p2429 [612x792] imgs: 
+   cap: (not found)
+### optech3:P3-14:1 p2602 [612x792] imgs: 132,109,476,207
+   cap p2602 @104,217,499,294: TECH FIG 1 • A. Placement of arch bars on the mandible and maxilla. Note apical and opposite orientation of the lugs. B. Placement of bands on arch bars completing MMF.
+### optech3:P3-14:2 p2603 [612x792] imgs: 101,379,540,513
+   cap: (not found)
+### optech3:P3-14:T1 p2604 [612x792] imgs: 
+   cap: (not found)
+### optech3:P3-14:3 p2605 [612x792] imgs: 
+   cap: (not found)
+### optech3:P8-71:1 p7274 [612x792] imgs: 101,72,540,415
+   cap: (not found)
+### optech3:P8-71:2 p7276 [612x792] imgs: 
+   cap: (not found)
+### optech3:P8-71:4 p7280 [612x792] imgs: 
+   cap: (not found)
+### optech3:P8-71:T1 p7286 [612x792] imgs: 104,271,540,430
+   cap: (not found)
+### optech3:P8-71:T2 p7287 [612x792] imgs: 104,501,540,660
+   cap: (not found)
+### optech3:P8-71:T3 p7288 [612x792] imgs: 
+   cap: (not found)
+### optech3:P8-71:T4 p7289 [612x792] imgs: 206,199,403,361
+   cap: (not found)
+### optech3:P8-71:T5 p7291 [612x792] imgs: 122,72,486,289
+   cap: (not found)
+### optech3:P8-71:T6 p7292 [612x792] imgs: 
+   cap: (not found)
+### optech3:P8-71:T7 p7293 [612x792] imgs: 194,317,418,480
+   cap: (not found)
+### optech3:P8-71:5 p7295 [612x792] imgs: 
+   cap: (not found)

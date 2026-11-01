@@ -1,0 +1,48 @@
+{
+ "new": {
+  "U25lSXRWLS": {
+   "add": {
+    "a": "The flexor pollicis longus tendon courses through the vicinity of the scaphoid. Scaphoid fracture malunion or scaphoid arthritic spurs can result in ruptures to the flexor pollicis longus tendon. [ASPS in-service rationale]<br>Review of PRS Figure 20.3. The anatomy of the flexor muscles: superficial to deep.<br><img src=\"ReviewPRS_ch020_fig20.3.png\" style=\"width: 450px;\">"
+   },
+   "tags": [
+    "!!PSU::Board.Recall::Hand",
+    "!!PSU::Resources::Review.of.PRS::(020)_Tendon_Injuries_and_Reconstruction"
+   ]
+  },
+  "tFkJqSQ83n": {
+   "add": {
+    "a": "The intrinsic tightness test (i.e. Bunnell test) requires one to assess passive PIP joint flexion with the MCP joint extended. This is compared with passive PIP joint flexion with the MCP joint in flexion which assesses for extrinsic tightness. [ASPS in-service rationale]<br>Intrinsic tightness test (Bunnell). Maneuver: The PIP joint is more easily flexed when the MCP joint is flexed than when it is extended (0° extended position) if tightness of the interosseous muscles is present (Fig. 2.2). The test can be performed using radial and ulnar deviation of the finger to distinguish between tightness of the radial and ulnar lateral bands. [Neligan V6 Ch. 2]<br>Neligan V6 Figure 2.2. Intrinsic tightness test. If there is a tightness of the interosseous muscles, the PIP joint can be more easily flexed when the MCP joint is held flexed than when the MCP joint is extended. (A) The MCP joint is extended. (B) The MCP joint is flexed.<br><img src=\"Neligan_V6_chV6-2_fig2.2.png\" style=\"width: 450px;\"><br>Neligan V6 Figure 1.43. (A,B) Testing for tightness or shortening of the interosseous muscles as a cause of passive extension contracture of the interphalangeal joint. The metacarpophalangeal joint is passively extended and the interphalangeal joints passively extend. If the cause of extensor tightness at the interphalangeal joint is a result of long extensor adhesions to the metacarpal, the interphalangeal joints will passively extend on passive flexion of the metacarpophalangeal joint.<br><img src=\"Neligan_V6_chV6-1_fig1.43.png\" style=\"width: 450px;\">"
+   },
+   "tags": [
+    "!!PSU::Board.Recall::Hand"
+   ]
+  },
+  "wKMp/+kvSw": {
+   "add": {
+    "a": "Review of PRS Figure 20.10. The extensor mechanism of the fingers. Black arrows indicate pull of long extensor tendon; red arrows indicate pull of interosseous and lumbrical muscles; dots indicate axis of rotation of joints.<br><img src=\"ReviewPRS_ch020_fig20.10.png\" style=\"width: 450px;\">"
+   },
+   "tags": [
+    "!!PSU::Resources::Review.of.PRS::(020)_Tendon_Injuries_and_Reconstruction"
+   ]
+  }
+ },
+ "upd": {
+  "lHyTpr057Y": {
+   "add": {
+    "m": "Patients often rupture extensor tendons due to synovial invasion of the tendon or to attrition from a subluxed ulnar head [Michigan Ch. 42]",
+    "j": "Tendon rupture associated with rheumatoid arthritis: Tendon rubbing over bone damaged by chronic synovitis attenuates and ruptures [Janis Ch. 82]",
+    "a": "Review of PRS Figure 20.8. The anatomy of the extensor muscles: superficial to deep.<br><img src=\"ReviewPRS_ch020_fig20.8.png\" style=\"width: 450px;\">"
+   },
+   "tags": [
+    "!!PSU::Resources::Michigan.Manuel::(042)_Nerve_Injuries_Compression_Syndromes_Tendon_Transfers",
+    "!!PSU::Resources::Review.of.PRS::(020)_Tendon_Injuries_and_Reconstruction"
+   ],
+   "tags_rm": []
+  },
+  "KtDlhLcJm7": {
+   "add": {},
+   "tags": [],
+   "tags_rm": []
+  }
+ }
+}

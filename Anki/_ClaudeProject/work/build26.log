@@ -1,0 +1,6 @@
+figures: {'scope': ['grabb 26', 'janis 26', 'michigan 27', 'neligan V3-25.1', 'neligan V3-25.2', 'neligan V3-25.3', 'neligan V3-25.4', 'review_prs 6', 'optech P2-01', 'optech P2-02', 'optech P2-03', 'optech P2-04', 'optech P2-05', 'optech P2-06', 'optech P2-07', 'optech P2-08', 'optech P2-09', 'optech P2-15'], 'figures': 181, 'on_card': 114, 'omitted': 67, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 26', 'janis 26', 'michigan 27', 'neligan V3-25.1', 'neligan V3-25.2', 'neligan V3-25.3', 'neligan V3-25.4', 'review_prs 6', 'optech P2-01', 'optech P2-02', 'optech P2-03', 'optech P2-04', 'optech P2-05', 'optech P2-06', 'optech P2-07', 'optech P2-08', 'optech P2-09', 'optech P2-15'], 'tables': 11, 'on_card': 9, 'omitted': 2, 'open': 0}
+ch026: NEW 45 (stem median 106, max 129) | UPDATED 69 (text-changed 1) | FAILS 0 | WARN 0
+
+
+test import: {'new': 0, 'updated': 114, 'duplicate': 0, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 167320 KB

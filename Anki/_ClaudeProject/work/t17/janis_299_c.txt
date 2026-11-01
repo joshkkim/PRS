@@ -1,0 +1,57 @@
+267
+Chapter 20 ■ Basal Cell Carcinoma, Squamous Cell Carcinoma
+ 
+■American Joint Committee on Cancer (AJCC) introduced revised tumor-node-
+metastasis (TNM) melanoma staging system in 201034 (Tables 20.3 and 20.4)
+• Tumor thickness (Breslow thickness) replaces level of invasion (Clark’s level) as 
+the most important prognostic variable of primary tumor invasion that best 
+predicts survival
+• Ulceration of the primary tumor (microscopic histopathologic ulceration) 
+upstages the disease to the next highest T substage
+• Mitotic rate of ≥1 per mm2 is independently associated with worse disease-
+speciﬁ c survival, especially in tumors ≤1 mm thick
+• Number of metastatic lymph nodes replaces the size of lymph nodes in the N 
+stage
+• Lymphatic mapping data (lymphoscintigraphy) and micrometastatic local 
+regional disease within lymph nodes are incorporated in clinical and 
+pathologic staging
+• Subcategorization of stage IV metastatic disease is based on anatomic site of 
+the metastasis and elevated serum lactate dehydrogenase (LDH)
+Fig. 20.2 Levels of tumor 
+invasion according to the Clark 
+microstaging criteria. (Adapted 
+from McGovern VJ, Mihm MC Jr, 
+Bailly C, et al. The classiﬁ cation 
+of malignant melanoma and 
+its histologic reporting. Cancer 
+32:1446, 1973.)
+Papillary
+dermis
+Reticular
+dermis
+Subcutaneous
+fat
+Epidermis
+I
+II
+III
+IV
+V
+Table 20.3 AJCC TNM Melanoma Staging Classiﬁ cation, 2010
+Tumor Classiﬁ cation
+Depth of Invasion
+TX
+Primary tumor cannot be assessed
+Tis
+Melanoma in situ <1.0 mm
+T1
+T2
+1.01–2.0 mm
+T3
+2.01–4.0 mm
+T4
+>4.0 mm
+AJCC, American Joint Committee on Cancer; TNM, tumor-node-metastasis.
+NOTE: a and b subcategories of T: a, without ulceration and mitosis 1/mm2; b, with ulceration or mitosis 
+>1/mm2.
+(Continued)

@@ -1,0 +1,6 @@
+figures: {'scope': ['grabb 22', 'grabb 23', 'janis 29', 'janis 30', 'janis 31', 'michigan 25', 'michigan 26', 'review_prs 7', 'prs_essentials 10', 'neligan V3-19.1', 'neligan V3-19.2', 'neligan V3-19.3', 'neligan V3-19.4', 'neligan V3-20', 'neligan V3-21.1', 'neligan V3-21.2', 'neligan V3-21.3', 'neligan V3-21.4', 'neligan V3-21.5', 'neligan V3-21.6', 'neligan V3-21.7', 'neligan V3-21.8', 'neligan V3-21.9', 'neligan V3-21.10'], 'figures': 328, 'on_card': 194, 'omitted': 134, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 22', 'grabb 23', 'janis 29', 'janis 30', 'janis 31', 'michigan 25', 'michigan 26', 'review_prs 7', 'prs_essentials 10', 'neligan V3-19.1', 'neligan V3-19.2', 'neligan V3-19.3', 'neligan V3-19.4', 'neligan V3-20', 'neligan V3-21.1', 'neligan V3-21.2', 'neligan V3-21.3', 'neligan V3-21.4', 'neligan V3-21.5', 'neligan V3-21.6', 'neligan V3-21.7', 'neligan V3-21.8', 'neligan V3-21.9', 'neligan V3-21.10'], 'tables': 15, 'on_card': 11, 'omitted': 4, 'open': 0}
+ch022: NEW 163 (stem median 100, max 155) | UPDATED 47 (text-changed 0) | FAILS 0 | WARN 0
+
+
+test import: {'new': 101, 'updated': 109, 'duplicate': 0, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 151324 KB

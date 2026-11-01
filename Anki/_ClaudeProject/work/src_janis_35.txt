@@ -1,0 +1,766 @@
+### Janis ch. 35: Facial Skeletal Trauma (PDF pp.476-503, janis3)
+<<p.476>>
+35. Facial Skeletal Trauma
+Scott J. Farber, Adam H. Hamawy
+GENERAL
+■ Trauma is the number one cause of death in individuals <40 years of age
+■ A review of the Maryland Shock Trauma Registry (1986–1994) reported that 11% of trauma patients (2964 of 25,758) sustained maxillofacial fractures requiring subspecialty intervention. The American College of Surgeons National Trauma
+Database reports an incidence of facial injury of around 25%; however, this includes facial injuries other than fractures1,2
+■ Variables aﬀecting type and severity of injury
+• Severity of injury is a function of energy delivered. Kinetic energy: K = 1/2 mv2
+• Area of strike: Speciﬁc anatomic location that receives energy
+• Resistant force: Resultant movement of head
+• Angulation of strike: More severe injury with perpendicular delivery of energy than with tangential delivery
+EPIDEMIOLOGY
+ASSAULT
+■ Interpersonal violence is an increasing cause of facial fractures
+■ Males 18–25 years old are typically attacked by unknown assailants
+■ Females are typically attacked by known assailants
+■ Incidence ranking: Nasal ≥ mandible > zygoma > midface
+MOTOR VEHICLE COLLISION
+■ Males 18–25 years old
+■ Associated with more severe trauma
+■ Frequently involves midface structures (nose, zygoma, maxilla)
+■ Overall reduction in number of injuries by >30% as a result of modernized auto safety systems such as seatbelts, air bags, and improved engineering
+FALLS
+■ Bimodal age group
+• Toddlers
+• Elderly
+■ Hands-out fall: Fractures of zygoma and lateral face
+■ No-hands fall: Fractures of central face and dentoalveolar structures
+COMBAT
+■ Maxillofacial involvement in 26% of all battle injuries3
+• Percentage of maxillofacial combat injuries is increasing compared to wars in the previous century because of modern protective armor
+444
+<<p.477>>
+■ The blast mechanism of midface fractures sustained in the battleﬁeld has a high complication rate with associated multiple open fractures, complex lacerations, and associated injuries.4 Modern high-velocity weapon injuries of head and neck are frequently fatal
+SPORTS
+■ Relatively low incidence because of mouth guards and protective headgear
+CLINICAL SIGNIFICANCE
+■ Facial skeleton provides anterior protection for the cranium
+■ Facial appearance is highly valued by most cultures
+■ Maxillofacial region is associated with a number of important functions of daily life: Seeing, smelling, eating, breathing, and talking
+■ Maxillofacial injuries may occur as isolated injuries or as part of polytrauma5 (Table 35.1)
+Table 35.1 Prevalence of Concomitant Injuries in Patients with Panfacial Fracture
+Injury Type Prevalence (%)
+Intracranial injury/hemorrhage 18
+Abdominal organ injury 16
+Pneumothorax 13
+Pulmonary contusion 13
+Cervical spine fracture 13
+Rib/sternum fracture 11
+Lower extremity fracture 11
+Upper extremity fracture 11
+Pelvic fracture 8
+Noncervical spine fracture 8 (Adapted from Follmar KE, DeBruijn M, Baccarani A, et al. Concomitant injuries in patients with panfacial fractures. J Trauma 2007; 63:831–835.)
+■ In general, maxillofacial injuries are a low priority in the management of polytrauma patients but are addressed in the Advance Trauma Life Support (ATLS) tertiary survey
+• Signiﬁcant hemorrhage can occur; however, it is rarely the source of hypovolemic shock
+• Exceptions that can lead to life-threatening or irreversible injury:
+▶ Life-threatening hemorrhage
+▶ Loss of airway
+▶ Cervical spine injury
+▶ Neurologic injury
+LONG-TERM PHYSICAL IMPAIRMENT
+■ A direct relationship has been demonstrated between severity of injury and work disability in patients with complex facial fractures2
+• These patients reported higher incidence of somatic complaints than general trauma patients
+<<p.478>>
+• Residual cranial nerve deﬁcits, facial numbness, persistent facial pain, headaches, and sinus problems were unrelated to severity of injury
+PATIENT EVALUATION
+DETAILED HISTORY (Table 35.2)
+■ Method of injury: Include mechanism and speciﬁcs for severity of injury (e.g., assault with weapon delivers more force than ﬁsts alone)
+■ Location of injury
+■ Time of injury: Length of time from injury to presentation
+■ Loss of consciousness
+■ Subjective complaints
+• Double vision
+• Loss of vision
+• Hearing loss
+• Otorrhea or rhinorrhea
+• Malocclusion
+■ Inquire about environmental considerations that may aﬀect management:
+Chemical, agricultural, or farm injuries
+■ Preexisting conditions
+• Many patients who present to the emergency room (ER) for facial trauma have been there before
+Table 35.2 Subjective Complaints Suggestive of Craniomaxillofacial Injury
+Complaint Suggestive of
+Diplopia Orbital fracture
+Numbness of the cheek/maxillary teeth Zygomaticomaxillary fracture (infraorbital nerve)
+Numbness of the chin Mandible fracture (mental nerve)
+Malocclusion Mandible or maxillary fracture
+Visual change/blindness Orbital fracture, globe injury
+Loss of hearing or otorrhea Temporal bone fracture
+Rhinorrhea Cribriform fracture, frontal sinus fracture
+Trismus Mandible or zygomatic arch fracture
+TIP: Preexisting enophthalmos or malocclusion can mislead and result in signiﬁcant waste of resources if appropriate inquiries are not made.
+■ Identify potentially devastating injuries
+• Loss of airway
+▶ It may result from massive edema or loss of anterior support of the tongue, resulting in obstruction at the level of the hypopharynx
+▶ Bleeding may cause signiﬁcant airway visualization challenges and increase risk of aspiration
+▶ Severe injuries to the midface and mandible can result in structural distortion and subsequent airway obstruction
+♦ Patients usually refuse to lie down in an attempt to maintain airway patency
+♦ Airway obstruction can also be caused by dislodged aspirated teeth
+<<p.479>>
+TIP: Be wary of loss of airway in patients with multiple fractures of the anterior mandible.
+▶ Four indications for tracheotomy6
+1. Acute airway obstruction and failed endotracheal intubation
+2. Expected prolonged mechanical ventilation
+3. Multiple facial fractures associated with basilar skull injuries
+4. Destruction of nasal anatomy associated with facial fractures
+• Life-threatening hemorrhage
+▶ Internal maxillary artery most common source associated with facial fractures
+▶ Management
+♦ Posterior nasal and oropharyngeal packing after securing airway
+♦ Immediate reduction of fractures
+♦ Consideration of angiography and selective embolization for stable patients or ligation of external carotid for hemodynamically unstable patients
+• Cervical spine injury
+▶ 15–20% of all cervical spine injuries are associated with facial bone fractures. Conversely, 1–4% of all facial injuries are associated with cervical spine injury7
+▶ Most important: Diagnosis of cervical spine injury is delayed in 10–25% of patients when associated with facial injury
+CAUTION: Spinal precautions should be used with every patient.
+• Neurologic injury
+▶ Estimated 1.6 million brain injuries annually in the United States
+▶ 60,000 deaths; 70,000–90,000 cases of permanent neurologic disability8
+▶ 13–75 times greater risk of death from neurologic injury with any middle or upper facial fracture compared with isolated mandibular fracture7
+▶ Risk for intracranial injury
+♦ Presence of skull fracture implies transmission of a large force
+♦ Incidence of intracranial injury, with loss of consciousness, is
+1.3–17.2%9
+♦ Incidence increases with a Glasgow Coma Score (GCS) of <15 and longer unconsciousness
+♦ Closed head injury (CHI) occurs in 17.5% of patients with facial fractures10
+♦ Midfacial fractures are more often associated with CHI than mandible fractures9
+♦ Patterns of facial fractures tend to be more severe in patients with
+CHI10,32,33
+▶ Classiﬁcation of neurologic injury
+♦ Primary injury is the initial injury and the cause of presentation
+♦ Secondary injury is a result of damage to neurons because of systemic physiologic responses to the initial injury o Hypotension and hypoxia are the major causes of secondary injury
+<<p.480>>
+PHYSICAL EXAMINATION
+Examination of the maxillofacial complex is a detailed process that requires an organized approach to prevent omission of key elements. Before beginning, patients should be cleansed of all dried blood and dirt that may obscure underlying injury.
+INSPECTION
+■ Thoroughly assess all areas of the head and neck for contusions, lacerations, edema, hematomas, asymmetries, or obvious deformities
+■ Inspect pupils for symmetry and reaction to light; inspect the external auditory canal for lacerations and tympanic membrane for rupture, hemotympanum, or otorrhea. This information should help guide the physical examination
+PALPATION
+■ Begin in the frontal region
+• Palpate the frontal process, orbital rims, nasal bones, and zygomas
+TIP: Bimanual, bilateral palpation helps identify side-to-side diﬀerences that may indicate fractures.
+• Note any step-oﬀs, crepitus, or gross deformity
+■ Palpate in the region of lacerations or contusion for underlying fracture
+■ Proceed intraorally and run ﬁngers along the zygomaticomaxillary (ZM) buttresses, noting step-oﬀs, ecchymosis, or lacerations
+• Note gingival lacerations and determine whether all teeth are present and nonmobile
+■ Place the nondominant hand on the nasal dorsum and, using the dominant hand, grasp the anterior maxilla (dentition) and assess for mobility
+■ Grasp the mandible bimanually and assess for mobility along its length
+■ Note ecchymosis on the ﬂoor of mouth
+■ Assess occlusion
+■ Palpate cervical spine and note tenderness or step-oﬀs
+EVALUATE CRANIAL NERVES II–XII
+NOTE: Determine whether paresthesias or functional deﬁcits are present.
+DIAGNOSTIC IMAGING
+■ For diagnostic purposes, patients with abnormal ﬁndings during physical examination should have computed tomography (CT) of the maxillofacial complex in both axial and coronal planes
+■ CT is the benchmark for middle and upper facial fractures11
+■ Plain ﬁlms are not necessary for evaluation of midfacial fractures (unlike mandibular fractures) when CT is available
+■ Reconstructed coronal images are typically not of acceptable quality and should only be tolerated when patient positioning for coronal imaging is precluded by cervical spine precautions
+<<p.481>>
+■ Two-dimensional CT is more accurate in assessing orbital ﬂoor and medial orbital wall fractures. Three-dimensional CT is better for evaluating complex LeFort and palatal fractures. Ideally both are used for assessment and planning12
+TIMING OF OPERATIVE INTERVENTION
+■ Prevention or minimization of secondary injury is of primary importance13
+■ Initial management of head-injured patients should be similar to that for polytrauma patients without head injury, focusing on control of hemorrhage and restoration of perfusion
+■ Maintenance of cerebral perfusion pressure (CPP) at >70 mm Hg is required during the preoperative, perioperative, and postoperative periods
+■ Brain injury increases with inadequate resuscitation and with operative procedures that allow hypotension or low CPP
+■ Treatment protocol is based on each patient’s clinical assessment and treatment needs
+FIXATION MATERIALS
+■ Basic understanding of bone healing demonstrates necessity for adequate ﬁxation
+• Early techniques relied on wire ﬁxation and “bone carpentry” with interdigitating cuts
+• Plate ﬁxation provides rigid stability and eﬀectively bridges deﬁcits without signiﬁcant loss of structural strength
+■ Metallic plates
+• Titanium and titanium alloys provide strength to allow stability for healing and are easily contoured in the operating room to allow adequate coaptation of bone fragments
+▶ They are not subject to ﬁbrous encapsulations and are resistant to corrosion
+▶ Titanium is the predominant metallic material used in craniofacial systems
+• Vitallium is more diﬃcult to contour and shape
+▶ Used often in mandibular ﬁxation
+▶ Alloy of cobalt, chromium, and molybdenum
+• Stainless steel plates have been used historically
+■ Bioabsorbable plates
+• Lack the strength of metallic materials
+• Increased size of plates and screws and higher proﬁle than metallic implants to compensate for strength discrepancy
+• Polymers are radiolucent and do not interfere with diagnostic imaging
+• Bioabsorbable polymers include polyglycolic acid, poly-L-lactic acid (PLLA) polyglyconate and polyglycolic/poly-L-lactic acid, and poly-L-lactide/co-D,L-lactide
+• Properties, including strength and resorption time, vary between materials
+• Bioabsorbable polymers are primarily used in pediatric craniofacial ﬁxation to prevent impact on skull growth and internal migration of permanent implants, which can occur with metallic implants
+■ Screws
+• Drilling should be performed carefully at low speeds (<1000 rpm) and with irrigation to minimize thermal injury to surrounding bone
+• Screw ﬁxation is accomplished by tapping a predrilled hole or using self-tapping screws
+<<p.482>>
+• Self-drilling screws
+▶ Opposing vertical cutting blades at the tip
+▶ More time eﬃcient and use less instruments
+▶ Recommended in thin bones of the midface
+• Self-tapping screws
+▶ Most common type of screw
+▶ Tapering shaft with a continuous thread from tip to head
+▶ Require pilot hole drilled to begin
+FRONTAL SINUS FRACTURES
+■ The frontal bone requires the greatest force of any facial bone to fracture; it can withstand 800–1600 pounds of force14 (Fig. 35.1)
+■ The sinus is contained within the frontal bone and drains beneath the middle meatus into the nasal cavity through the nasofrontal ducts
+■ The sinus is not present at birth; development begins at about the age of 2 years and reaches adult size at about the age of 12 years
+■ The sinus is not identiﬁable radiographically until about the age of 8 years.
+Indications for treatment are cosmesis, obstruction of normal sinus drainage, and signiﬁcant posterior table injury with dural/brain injury
+800-1600 pounds of force (lbf) Fig. 35.1 The forces (measured in pounds)
+A B necessary to fracture the frontal sinus are two to three times greater than those needed to fracture the zygoma, maxilla, or mandible. (From
+200-650
+150-300 Nahai F, Saltz R, eds. lbf lbf 200-400 lbf
+Endoscopic Plastic
+Surgery, 2nd ed. St
+Louis: Quality Medical
+300-750 lbf Publishing, 2008.)
+550-900 lbf
+CLINICAL PRESENTATION
+■ Upper face edema and ecchymosis
+■ Palpable deformity of frontal bone
+■ Laceration of forehead
+■ Paresthesias of supraorbital or supratrochlear nerves
+■ Cerebrospinal ﬂuid (CSF) rhinorrhea
+• Occurs with dural laceration in region of cribriform plate or adjacent to posterior table fractures
+• Diagnostic laboratory conﬁrmation with β-transferrin test
+• Ring test for bedside evaluation
+■ Globe displacement (forward and inferiorly)
+• May occur when orbital roof is involved
+<<p.483>>
+IMAGING
+■ CT scans are required
+■ Evaluate for:
+• Involvement of anterior and/or posterior tables
+• Degree of posterior table displacement or comminution
+• Pneumocephalus
+• Level of injury relative to superior orbital rim
+• Associated injuries
+■ Nasofrontal outﬂow tract (NFOT) can be evaluated by high-resolution CT15
+MANAGEMENT
+■ Treatment is based on:
+• Contour deformity secondary to displacement of anterior table
+• Presence of CSF leakage
+• Likelihood of nasofrontal outﬂow tract obstruction discerned from careful CT evaluation
+• Degree of displacement or comminution of posterior table
+■ Surgical access is provided through a coronal incision or existing lacerations
+■ The coronal ﬂap should be elevated in the subgaleal plane to allow easy and atraumatic elevation of a pericranial ﬂap, when needed
+■ Open reduction with internal ﬁxation (ORIF) of anterior table
+• Reserved for isolated anterior table fractures without involvement of nasofrontal duct
+• Used when there is no associated CSF leakage
+• Fixation provided with low-proﬁle miniplates
+■ Sinus obliteration
+• Indicated for fractures of anterior table combined with involvement of nasofrontal ducts
+• Used when posterior table displacement is minimal and no CSF leakage
+• Sinus mucosa completely removed with rotary burrs, and obstructed ducts obliterated by grafts
+• Obliteration performed with fat grafts, pericranial ﬂap, spontaneous osteogenesis, or bone grafts
+▶ There is no consensus on which material is better; however, vascularized tissue is preferable
+TIP: Methylene blue can be placed in the sinus before burring to ensure complete removal of the mucosa.
+TIP: It is not advisable to obliterate the sinus with bone cement because of complications from infection.
+■ Cranialization
+• Indicated for fractures of anterior table combined with involvement of CSF leakage, signiﬁcant displacement, or comminution of posterior table
+• Procedure performed in conjunction with neurosurgery
+<<p.484>>
+• Posterior table removed, remaining mucosa removed, ducts obliterated, and nasal cavity isolated from cranial cavity by interposition of pericranial ﬂap along ﬂoor of anterior cranial fossa
+• Anterior table reconstructed as for posterior table
+• Algorithm for management presented in Figs. 35.2 and 35.316
+Combined Anterior/Posterior Table Fracture
+Displaced posterior wall
+No (< 1 table width) Yes (> 1 table width)
+CSF leak CSF leak
+No Yes No Yes
+Nasofrontal
+No operative Allow 4-7 days 1. Reduction/ duct involved intervention for resolution. stabilization of
+If persistent, anterior wall consider No Yes 2. Cranialization cranialization
+1. Reduction/ 1. Reduction/ stabilization of stabilization of anterior wall anterior wall
+2. Sinus preservation 2. Sinus obliteration with spontaneous osteogenesis with or without bone graft
+Fig. 35.2 Management algorithm for combined anterior and posterior table fracture. (Adapted from Rohrich RJ, Hollier LH. Management of frontal sinus fractures: changing concepts. Clin Plast Surg 1992; 19:219.)
+Anterior Table Fracture
+Fig. 35.3 Management
+Displaced algorithm for anterior table fracture. (Adapted from
+Rohrich RJ, Hollier LH.
+No Yes Management of frontal sinus fractures: changing concepts.
+Clin Plast Surg 1992; 19:219.)
+Nasofrontal duct
+No operative involved intervention
+No Yes
+Reduction/stabilization Reduction/stabilization with and then sinus obliteration sinus preservation with spontaneous osteogenesis with or without bone graft
+<<p.485>>
+PEDIATRIC CONSIDERATIONS
+■ None; frontal sinus not developed in children
+NASOORBITAL ETHMOID (NOE) FRACTURES
+■ Fractures of the NOE complex represent the most problematic fractures to repair and probably result in the most noticeable postinjury change in facial appearance
+■ Fractures in this region alter the soft tissue–bony relationships of the nasal dorsum, nasoorbital valley, and medial canthus A
+■ By deﬁnition, these fractures involve the nasal and ethmoid bones of the medial orbit
+■ Markowitz classiﬁcation is based on the central fragment, which bears the medial canthal tendon17,18 (Fig. 35.4)
+• Type I: A single, noncomminuted, central fragment without medial B C canthal tendon disruption
+• Type II: Comminuted central fragment without medial canthal tendon disruption
+• Type III: Severely comminuted central fragment with disruption of the medial canthal tendon
+■ Surgical access is provided through a coronal approach, a local incision (Lynch), or existing lacerations Fig. 35.4 Classiﬁcation of nasoorbital ethmoid (NOE) fractures. A, Type I;
+B, type II; C, type III. (Adapted from
+CLINICAL PRESENTATION Markowitz BL, Manson PN, Sargent
+■ Telecanthus: Sometimes not present in L, et al. Management of the medial monobloc type I fracture canthal tendon in nasoethmoid orbital
+■ Loss of dorsal nasal projection fractures: the importance of the
+■ Periorbital edema or ecchymosis central fragment in classiﬁcation and treatment. Plast Reconstr Surg 1991;
+■ Step-oﬀs at orbital rims
+87:843–853.)
+■ Subconjunctival hemorrhage
+IMAGING
+■ CT is diagnostic
+■ Axial and coronal images are required for complete evaluation, and three- dimensional CT can be very helpful
+■ Assess for comminution in region of medial canthi, degree of orbital involvement, degree of posterior nasal displacement, and possible frontal sinus involvement
+TREATMENT
+Treatment is directed at reconstituting the intercanthal relationship, nasal projection, and internal orbital structures17,19
+■ Wide exposure is provided through coronal ﬂap
+■ Bony structures are reduced and stabilized with low-proﬁle miniplates
+<<p.486>>
+■ Cranial bone grafts are harvested to reconstruct nasal projection
+■ Canthal tendons are reconstructed with transnasal wiring
+■ Minimal hardware should be placed in nasoorbital valley to reduce bulk
+■ Soft tissues of nasoorbital valley should be redraped with bolsters or thermoplastic nasal splints
+• If this is not done, the region thickens, creating an uncorrectable deformity
+PEDIATRIC CONSIDERATIONS
+■ Nasal reconstruction is aimed at reduction and stabilization
+■ Dorsal nasal bone grafts should be reserved for severe injuries and older children
+■ Resorbable ﬁxation systems are used when feasible
+■ The septum is a major growth center of the face, and parents should be counseled about potential growth disturbances
+NASAL FRACTURES
+■ Nasal fractures are the most common fractures of facial bones
+■ They often occur in isolation or as part of a complex fracture pattern
+TIP: During examination, determine whether an NOE component is present.
+■ Post-traumatic deformity of the nose is common after treatment and reported in up to 50% of patients
+• Can be minimized by accurate diagnosis and reduced during a thorough external and internal nasal examination
+■ Septal fractures are frequently undiagnosed and untreated, resulting in late deformity
+CAUTION: It is essential to identify septal hematomas and provide timely drainage to prevent late destruction of the septum.
+CLINICAL PRESENTATION
+■ Nasal deformity
+■ Nasal edema
+■ Laceration
+■ Epistaxis
+■ Crepitus
+■ Tenderness
+■ Septal deviation
+■ Septal hematoma
+IMAGING
+■ Nasal fractures can be usually diagnosed clinically at the initial setting or once edema resolves
+■ CT for isolated injuries is unnecessary and is a poor use of resources
+■ Standard radiographs are of limited value
+<<p.487>>
+TREATMENT16 (Figs. 35.5–35.7)
+■ Anatomic reduction of nasal bones and septum is needed to prevent late deformity
+■ Algorithm for management is presented in Fig. 35.520
+Nasal Trauma Algorithm
+History: Physical examination, including nasal endoscopy
+Assess fracture classification
+Type I – Simple unilateral Type V – Nasoorbital ethmoid
+Type II – Simple bilateral
+Type III – Comminuted Type IV – Complex a. Unilateral (nasal bone and b. Bilateral septal disruption) c. Frontal
+Type IVa – Type IVb –
+Associated septal Associated open hematoma nasal laceration
+Drain/pack septal Irrigation/wound hematoma closure
+Significant edema 3 mm axial/coronal CT
+No Yes Early open reduction
+Elevation/ice
+Internal fixation
+Reassess 3 to 5 days
+Nasoorbital ethmoid/ after severe nasal nasal fracture reduction swelling subsides
+Fracture reduction
+– Anesthesia (intravenous sedation versus general)
+– Meticulous septal examination with or without endoscope
+– Closed reduction nasal fracture – Reduce septal fractures/dislocations
+Type IV fractures – Consider limited inferior septal
+Type I, II, III, fractures reconstruction/resection for irreducible inferior septal fractures
+Antibiotics/steroids/external and intranasal splints
+Fig. 35.5 Nasal fracture algorithm delineating trauma classiﬁcation and respective treatments. (Adapted from Rohrich RJ, Adams WP. Nasal fracture management: minimizing secondary deformities. Plast Reconstr Surg 2000; 106:266.)
+<<p.488>>
+Fig. 35.6 Before a closed reduction is performed, an elevator is placed along the nose externally to measure the distance from the alar rim to the nasion or medial canthus. This is the maximum distance the elevator should be placed within the nasal cavity to prevent injury to the skull bone.
+Septum
+Fig. 35.7 A Goldman elevator is used to reposition the septum in the midline.
+ORBITAL FRACTURES21 (Fig. 35.8)
+■ Fractures of the bony orbit may occur alone or as part of complex facial A fractures
+■ The bony orbit consists of seven individual bones that vary B signiﬁcantly in thickness
+■ The thinnest region is along the medial wall (lamina papyracea of the ethmoid bone)
+■ Isolated fractures may occur (without associated fracture of orbital rim) in the ﬂoor and medial wall
+• These are postulated to occur either from increased pressure that develops within the orbit (from Fig. 35.8 Mechanism of injury from orbital posterior displacement of orbital blowout fractures. A, Hydraulic theory. B, tissues) or when deformation Bone conduction theory. (Adapted from of the orbital bones occurs from Waterhouse N, Lyne J, Urdang M, et al. An a blow, resulting in fractures of investigation into the mechanism of orbital blowout fractures. Br J Plast Surg 1999; thin portions of the ﬂoor without 52:607–612.) fracture of the orbital rim21
+<<p.489>>
+■ Without treatment, dystopia (vertical globe malposition) or enophthalmos (posterior malposition) occurs
+• Dystopia results from the loss of bony support maintaining globe position
+• Enophthalmos results from two factors
+1. Fractures of the orbit increase intraorbital volume and disrupt the ﬁne ligamentous system within the periorbita
+2. When healing occurs, periorbital soft tissue assumes a spherical shape that has a smaller volume than its previous conical shape
+TIP: In other words, a smaller volume in a larger orbit results in enophthalmos.
+CLINICAL PRESENTATION
+■ Periorbital edema or ecchymosis
+■ Step-oﬀs at orbital rims
+■ Subconjunctival hemorrhage: Disruption of periosteum that may occur with or without orbital fracture
+■ Limited eye excursions
+• True entrapment is rare in adults and usually is a result of edema
+• In children entrapment of recti must be treated promptly or ruled out
+■ Enophthalmos or exophthalmos
+■ Diplopia
+■ Infraorbital nerve paresthesia
+IMAGING
+■ CT is diagnostic
+■ Axial and coronal images are required for complete evaluation
+■ Assess for location and size of defect
+■ Soft tissue images identify herniation of orbital contents and possible entrapment
+■ Change in shape/morphology of the inferior rectus from ﬂat to a more round shape can indicate change in orbital volume31
+TREATMENT
+■ The goal of treatment is to restore orbital contours and volume
+■ A decision to operate should be based on size of defect and presence of enophthalmos or diplopia
+• All patients should be observed during the 2 weeks after injury to assess development or resolution of symptoms (enophthalmos or diplopia) as edema resolves
+• A decision to operate should be made during this interval because cicatricial healing will compromise the ability to restore premorbid orbital position later
+TIP: In general, defects smaller than 1 cm do not require operative treatment unless enophthalmos or diplopia persists at 2 weeks.
+<<p.490>>
+■ Large defects should be treated regardless of symptoms because enophthalmos is likely to occur18,22 (Fig. 35.9)
+A
+1
+4
+2
+3
+B C
+Subciliary incision (stepped)
+Subtarsal
+Subciliary incision incision (nonstepped)
+Fig. 35.9 A, Transconjunctival approaches to the inferior orbit: 1, subciliary, 2, subtarsal,
+3, infraorbital, and 4, extended subciliary. NOTE: The infraorbital approach is not recommended. B, Sagittal view of the level of the subciliary lower eyelid approach. C,
+Sagittal view of the level of the subtarsal lower eyelid approach. (A Adapted from AO North
+America. Review of surgical approaches to the cranial skeleton, 2010. Available at www. aona.org.)
+SURGICAL APPROACHES
+■ Surgical access to the orbital ﬂoor is provided through subtarsal, transconjunctival (with or without canthotomy), subciliary, or transcaruncular incisions
+■ Subciliary incisions associated with highest incidence of complications23
+• Ectropion in up to 14% of cases
+• Most successfully managed with conservative therapy
+■ Transconjuctival approach associated with lowest complication rate (4.4%)
+• Most common complication is entropion in up to 1.5%
+• Transcaruncular extension of the transconjunctival approach allows access to the medial wall, above the level of the canthus
+<<p.491>>
+■ Subtarsal incisions allow direct access to orbital ﬂoor while theoretically preserving innervation of the pretarsal orbicularis oculi
+• Complication rate of up to 9.7%
+• Hypertrophic or visible scarring rate of up to 3.4%
+■ A coronal incision is an alternative approach that allows wide access to the medial orbital wall
+IMPLANT MATERIALS
+■ Many materials are available for reconstruction of the orbital walls24
+• Alloplastic resorbable implants are ideal for pediatric or small defects (<3 cm)
+▶ Autogenous bone
+▶ Poly-L-lactide
+▶ Poly-D-lactide
+▶ Trimethylene carbonate
+▶ Polyglycolide
+• Alloplastic nonresorbable implants
+▶ Titanium mesh
+▶ Polyethylene (Mylar)
+▶ Porous polyethylene (Medpor; Porex Surgical, Newnan, GA)
+▶ Nylon sheets (SupraFoil; S. Jackson, Inc., Alexandria, VA)
+▶ Composite titanium/porous polyethylene
+PEDIATRIC CONSIDERATIONS
+■ Pediatric bone is more likely to deform and recoil after fracture and may result in muscle entrapment
+• This represents a relatively emergent situation because true entrapment leads to ischemia and necrosis of the muscle, with further movement dysfunction
+• 62% of patients with true entrapment present with pain from eye movement or nausea and vomiting
+■ Use resorbable ﬁxation systems when feasible
+ZYGOMATICOMAXILLARY COMPLEX (ZMC) FRACTURES
+■ The zygoma has four articulations
+• Frontal
+• Maxillary
+• Sphenoid
+• Temporal
+■ ZMC fractures usually disrupt most of these relationships, leading to malposition of the zygoma in the anteroposterior, vertical, and horizontal dimensions
+■ To accurately reduce these fractures, at least three of four articulations must be assessed intraoperatively
+■ ZMC fractures should be classiﬁed as low-energy or high-energy, based on the comminution at each articulation
+• High-energy fractures demonstrate comminution at each articulation; therefore, they require surgical exposure of each to ensure accurate reduction
+• Low-energy fractures are noncomminuted and generally do not require surgical exposure as aggressive as for high-energy fractures
+<<p.492>>
+■ ZMC fractures, when treated appropriately, do not leave deformities, and complications of lower eyelid incisions may be the only telltale sign of treatment
+• Exposure of the orbital ﬂoor should be planned for reconstruction rather than exploration25
+CLINICAL PRESENTATION
+■ Malar ﬂattening
+■ Step-oﬀs at orbital rims, zygomatic arch, ZM buttress
+■ Enophthalmos or dystopia
+■ Infraorbital paresthesia
+■ Trismus
+■ Downward-sloping palpebral ﬁssure
+IMAGING
+■ CT is diagnostic
+■ Axial and coronal images are required for complete evaluation
+■ Assess for:
+• Degree of comminution (high or low energy)
+• Medial or lateral rotation of zygoma
+• Anteroposterior projection of zygoma
+• Position of lateral orbital wall
+• Need for reconstruction of orbital ﬂoor
+TREATMENT
+Treatment usually requires open reduction and stabilization with internal ﬁxation.
+Occasionally, minimally displaced injuries may be stable after initial reduction and do not need ﬁxation.
+■ Low-energy injuries26
+• These injuries are usually exposed intraorally at the ZM buttress and using an upper blepharoplasty incision
+• The upper eyelid incision allows visualization of the zygomaticofrontal (ZF) and zygomaticosphenoid (ZS) articulations
+• The ZS articulation is the most important to assess for reduction
+• Initial stabilization of the ZF with a malleable miniplate sets the vertical height and allows continued manipulation of the segment in anteroposterior and horizontal dimensions
+• Perform ZM articulation ﬁxation
+• Additional ﬁxation may be placed along the ZS articulation
+• Lower eyelid incisions and exposure of the ﬂoor are not needed to assess reduction with exposure of ZF, ZM, and ZS articulations and should be reserved for reconstruction of the ﬂoor, when indicated
+■ High-energy injuries
+• Require wide exposure through coronal ﬂap to include exposure of the temporal articulation
+• More frequently require reconstruction of the orbital ﬂoor
+• After wide exposure, resuspension of malar soft tissues critical to prevent malar ptosis and soft tissue deformity
+■ An algorithm for management is shown in Fig. 35.1026
+<<p.493>>
+ZMC Fixation Without Need for Internal Orbit Reconstruction
+Reduce fixation (Carroll-Girard screw)
+Reduced and stable Unsure of reduction
+STOP and/or unstable
+Transoral open reduction Reduced but unstable
+Reduced and stable
+STOP
+Bone plate ZM buttress
+Unsure of reduction
+Reduced and stable
+STOP
+Open reduction lateral orbit Open reduction lateral orbit and wire/plate
+ZF area
+Reduced Unsure of reduction
+Bone plate ZM buttress Open infraorbital rim Reduced and stable
+Reduced and wire/plate ZF and/or zygomatic arch STOP area PRN
+STOP Bone plate arch and/or infraorbital rim PRN
+STOP
+Fig. 35.10 Treatment algorithm for zygomaticomaxillary complex (ZMC) fractures. (Adapted from Ellis E III, Kittidumkerng W. Analysis of treatment for isolated zygomaticomaxillary complex fractures. J Oral Maxillofac Surg 1996; 54:386–400.)
+PEDIATRIC CONSIDERATIONS
+CAUTION: Permanent dentition development is at risk when ﬁxation screws are placed at the ZM buttress.
+■ Resorbable ﬁxation systems are used when feasible
+ZYGOMATIC ARCH FRACTURES
+Fractures of the zygomatic arch are almost a purely aesthetic concern, except in rare instances when the fracture segment impedes mandibular excursion by interfering with the coronoid process.
+CLINICAL PRESENTATION
+■ Palpable deformity
+■ Contour deformity
+■ Trismus
+TREATMENT
+■ Uncomplicated fractures can be elevated using Gillies approach through a temporal incision18 (Fig. 35.11)
+■ Severely comminuted zygomatic arch fractures may require bone grafting or mandibular adaption plates to restore aesthetic contour27
+■ Stabilization is generally unnecessary
+<<p.494>>
+A B
+Fig. 35.11 Reduction maneuvers for an isolated zygomatic arch fracture. A, The
+Gillies approach involves a 2-cm incision placed 2 ﬁngerbreadths above the helix and 2
+ﬁngerbreadths anterior. A blunt elevator is placed beneath the deep layer of deep temporal fascia, superﬁcial to the temporalis muscle allowing the tip of the elevator to pass behind the arch without risking injury to the frontal branch of the facial nerve. B, In the intraoral approach (Keen), a 1- to 2-cm incision is made laterally in the buccal sulcus. Subperiosteal elevation allows the elevator to be placed behind the arch.
+MAXILLARY FRACTURES
+■ The maxilla constitutes most of the midface skeleton
+■ It contains the maxillary sinus and dentition
+■ Three major buttresses provide strength (Fig. 35.12)
+1. Nasomaxillary
+2. Zygomatic
+3. Pterygomaxillary
+TIP: These regions also provide the best quality bone for rigid ﬁxation.
+A B
+1
+2
+Nasomaxillary 3
+Zygomatic
+Pterygomaxillary 4
+Fig. 35.12 A, Facial buttresses responsible for vertical support: Nasomaxillary, zygomatic, and pterygomaxillary. B, Anteroposterior buttresses: 1, frontal, 2, zygomatic, 3, maxillary, and 4, mandibular.
+<<p.495>>
+CLASSIFICATION
+■ Dentoalveolar
+• Involves teeth and supporting osseous structure
+■ LeFort I (Fig. 35.13, A)
+• Separates tooth-bearing maxilla from midface
+• Extends from piriform aperture posteriorly through the nasal septum, lateral nasal walls, anterior maxillary wall, through the maxillary tuberosity or pterygoid plates
+• Upper jaw clinically mobile
+■ LeFort II (Fig. 35.13, B)
+• Pyramidal fracture
+• Extends through frontonasal junction along medial orbital wall, usually passing through inferior orbital rim at the ZM suture; continues posteriorly through tuberosity or pterygoid plates
+• Upper jaw and nasal bones clinically mobile as solitary unit
+■ LeFort III (Fig. 35.13, C)
+• Craniofacial disjunction
+• Extends through frontonasal junction along medial orbital wall and inferior orbital ﬁssure and outside lateral orbital wall
+A B C
+Fig. 35.13 LeFort midfacial fractures. A, LeFort I fracture separating the inferior portion of the maxilla in horizontal fashion, extending from the piriform aperture of the nose to the pterygoid maxillary suture area. B, LeFort II fracture involving separation of the maxilla and nasal complex from the cranial base, zygomatic orbital rim area, and pterygoid maxillary suture area. C, LeFort III fracture (i.e., craniofacial separation) is complete separation of the midface at the level of the nasoorbital ethmoid (NOE) complex and zygomaticofrontal (ZF) suture area. It extends through the orbits bilaterally.
+• Fractures through pterygoid plates at high level
+• Clinically, simultaneous mobility at maxilla and nasofrontal and ZF regions
+TIP: This system provides a good description of injury. However, these injuries usually result in multiple fracture patterns and rarely occur in isolation, making the system clinically less useful.
+<<p.496>>
+CLINICAL PRESENTATION
+■ Facial edema
+■ Periorbital ecchymosis
+■ Epistaxis
+■ Malocclusion: Anterior open bite secondary to posteroinferior displacement of maxilla
+■ Tenderness during palpation at buttresses
+■ Crepitus
+■ Mobility of maxilla
+■ Palpable step-oﬀs
+IMAGING
+■ CT is diagnostic
+■ Axial and coronal images are required for complete evaluation
+■ Assess:
+• Degree of comminution
+• Presence of sagittal fracture component
+• Fracture through pterygomaxillary junction
+• Level(s) of injury
+TREATMENT
+■ Treatment for isolated maxillary fractures is directed at restoring normal premorbid occlusion
+■ Patients with dentoalveolar fractures require stabilization of the dentoalveolar segment with an arch bar for 4–6 weeks
+■ During the ensuing weeks, referral to a dentist is appropriate for endodontic evaluation of avulsed teeth in the segment
+■ Patients with LeFort-type fractures require open reduction and rigid
+ﬁxation
+■ Closed reduction and maxillomandibular ﬁxation (MMF) are not appropriate because they lead to facial lengthening by downward forces transmitted by the mandible
+■ Arch bars should be applied to both dental arches and the fractures exposed using a maxillary circumvestibular incision from ﬁrst molar to ﬁrst molar
+■ The maxillary segment is mobilized with Rowe disimpaction forceps or similar instruments
+■ Once adequate mobility is present to allow passive reduction of the fracture, the segment is manually reduced and the jaws are placed into MMF
+TIP: Placing the jaws into MMF without providing passive reduction of the maxillary segment unseats mandibular condyles from their fossa and results in malocclusion when MMF is released and condyles return to their natural position.
+<<p.497>>
+■ Occasionally there is a nonreducible maxillary fracture (i.e., unable to obtain premorbid occlusion)
+• This may require a LeFort I level osteotomy to correct the deformity at the time of fracture repair
+• Fixation of fractures is provided by 1.5–2.0 mm miniplates on stable bone, usually at the region of the piriform (nasomaxillary buttress) or ZM buttress
+PEDIATRIC CONSIDERATIONS
+■ Treatment considerations are the same as for adults but may be technically more diﬃcult
+• Arch bars are diﬃcult to place in pediatric patients because of mixed dentition, missing teeth, and unfavorable dental anatomy of the primary teeth
+• Diﬃculty in placing ﬁxation systems is encountered because of developing tooth buds
+■ Panoramic radiographs should be obtained to locate developing permanent dentition
+PANFACIAL FRACTURES
+Panfacial fractures are fractures of the upper and midfacial skeleton associated with fractures of the mandible (see Chapter 36). This represents a particularly diﬃcult clinical situation because there is no stable reference from which to begin reduction of fractures.
+TIP: In general, treatment should proceed systematically from top to bottom, bottom to top, and back to front.
+■ Anatomic reconstruction of the mandible should be performed initially to provide a stable base from which to reconstruct the midface
+• If bilateral condyle fractures are present, at least one intact condyle should be reconstructed to provide appropriate vertical height relationships for the midface
+■ Anteroposterior reconstruction of the zygomas should be reestablished to provide accurate facial projection
+■ Reconstruction then proceeds inferiorly from the stable frontal process to the level of the maxilla
+■ Fixation across the LeFort I level is the last area to be stabilized
+■ Because of the severity of these injuries, some degree of malreduction will inevitably occur
+■ By reestablishing the major determinants of facial form early (mandibular base, vertical height, anteroposterior projection), subtle malreductions may be tolerated at the LeFort I level above the dentition18 (Fig. 35.14)
+<<p.498>>
+A
+Orbital floor repairs Zygomatico- if needed frontal suture (implant plated shown) (1.0 to 1.2 mm)
+Remaining B
+Infraorbital fractures in the rim plated
+LeFort I line (1.0 to needing
+1.2 mm) stabilization
+Lateral buttresses plated (1.5 to
+Nasal fractures 1.7 mm) reduced and splinted
+Septum reduced and splinted
+Medial IMF released buttresses plated for occlusion (1.5 to 1.7 mm) at completion
+Fig. 35.14 A, The ﬁnal facial width is set by plating across the infraorbital rims, which moves the malar eminences centrally. The orbital rims are now stabilized circumferentially. The orbital ﬂoors and walls can be repaired with bone grafts or alloplastic implants. The zygomaticofrontal (ZF) pivot wires can be exchanged for low- proﬁle titanium plates if desired. B, The frontal and upper midface are completed, and the two lower subunits are joined with intermaxillary ﬁxation (IMF). All that remains is plating along the LeFort I line to ﬁnalize ﬁxation. The condyles are seated, and the lower units are rotated up to reduce at the LeFort I line. The medial and lateral buttresses are plated. The IMF is released, occlusion is checked, and wire or elastic IMF is reapplied. Nasal and septal fractures are reduced and splinted.
+ASSOCIATED CONDITIONS
+TEMPORAL BONE TRAUMA
+■ Signs
+• Otorrhea
+• Facial palsy
+• Hemotympanum
+• Battle’s sign: Bruising over mastoid process that appears 24–48 hours after injury
+■ Fracture patterns
+• Longitudinal
+▶ Accounts for 70–80% of temporal bone fractures
+▶ Bilateral in 8–29% of patients
+▶ Facial nerve injury in 15% of patients
+• Transverse
+▶ Hearing loss in 50% of patients34
+<<p.499>>
+■ Complications
+• Facial nerve paresis
+▶ Paresis occurs in 10–50% of temporal bone fractures, most commonly with transverse type
+▶ Management
+♦ Surgery is not indicated for incomplete palsy
+♦ Immediate paresis does not usually resolve and is an indication for exploration
+♦ Delayed paresis generally has a good prognosis, and exploration is indicated when electrical evidence indicates nerve degeneration
+• Hearing loss
+▶ Tos28 studied 248 temporal bone fractures
+♦ 26 (10%) were transverse, with 100% having total hearing loss
+♦ 222 (90%) were longitudinal, with 67% having hearing loss
+♦ Patients with sensorineural hearing loss did not improve
+♦ Patients with conductive hearing loss (CHL) eventually improved, except when ossicular chain disruption was present
+▶ CHL present for longer than 2 months suggests ossicular chain disruption and requires exploration
+• Vestibular dysfunction
+▶ Nystagmus suggests vestibular injury
+▶ Peripheral vestibular nystagmus occurs with vertigo
+▶ Spontaneous nystagmus in head-neutral position is pathologic
+▶ Fast component beats away from injured ear
+▶ Finding horizontal nystagmus that is greater with eyes closed suggests peripheral injury
+▶ Management is supportive; prognosis is generally good, with most recovering in 6 months
+• CSF leakage
+▶ CSF otorrhea occurs in 25% of temporal bone fractures
+▶ Onset generally occurs within 24 hours
+▶ Most close spontaneously in 24 hours
+OPHTHALMIC CONSEQUENCES
+■ Ocular injuries are reported to be as high as 90% after orbital trauma.2,35,36
+■ Only two ocular emergencies require treatment within minutes
+1. Chemical burns
+2. Central retinal artery occlusion
+■ Anterior segment trauma
+• Corneal abrasion
+▶ Cornea reepithelializes in 1 day under a patch
+▶ Use of steroids or topical anesthetic is contraindicated
+• Iridodialysis: Avulsion from the iris root
+• Traumatic mydriasis
+▶ Pupillary sphincter rupture produces a widely, permanently dilated pupil
+▶ The pupil does not react to direct or consensual stimuli
+• Hyphema
+▶ Blood in the anterior chamber is most readily visible with a handheld light
+▶ Document visual acuity and height of hyphema
+<<p.500>>
+▶ 3–30% of patients will re-bleed in 3–5 days, making prognosis worse
+▶ Complications include corneal pigment staining, anterior synechia, and glaucoma
+▶ Management focuses on prevention of re-bleed: Elevate head of bed, encourage bed rest, and give atropine drops to decrease iris movement
+■ Posterior segment trauma
+• Vitreous hemorrhage: Vision returns with resolution
+• Scleral rupture
+▶ 18% associated with orbital fracture
+▶ Repair indicated to prevent hypotonia or ﬁbrous ingrowth
+▶ Retinal detachment
+▶ Optic nerve avulsion
+■ Sympathetic ophthalmia
+• Bilateral granulomatous inﬂammation of uvea that usually occurs as complication of penetrating trauma or intraocular surgery
+• Pathogenesis unknown but thought that privileged intraocular antigens, exposed to regional lymph nodes after injury, stimulate cell-mediated response against eye
+• Exact incidence unknown, but estimated at 0.19% with trauma
+• Nontraumatized eye inﬂamed within 1 year of injury, 65% within 2 months,
+80% within 3 months
+• Prevention: Enucleation of severely traumatized, sightless eye within 2 weeks of injury
+• Treatment diﬃcult: If there is inﬂammation in sympathizing eye, outcome generally not improved by enucleation of traumatized eye
+■ Traumatic optic neuropathy (TON)29
+TON is a traumatic loss of vision without external or initial ophthalmoscopic evidence of injury to the eye or its nerve.
+• Etiologic factors
+▶ Direct injury to globe
+▶ Retinal vascular occlusion
+▶ Orbital compartment syndrome
+▶ Injury to proximal neural structures
+• TON may occur without any fracture because of deceleration forces acting within the ﬁxed intracanalicular portion of optic nerve
+• The only objective ﬁnding is the presence of a relative aﬀerent pupillary defect
+• Optic atrophy will appear weeks later
+• Improvement in visual acuity may occur in 30–50% of patients
+• Treatment includes:
+▶ Observation
+▶ High-dose steroids37
+▶ Surgical decompression38,39
+■ Superior orbital ﬁssure syndrome (SOFS)
+• Incidence is about 1 out of 130 patients with LeFort II, III, or zygomaticoorbital fractures
+• Diagnosis is by clinical presentation
+• Components
+▶ Oculomotor nerve
+♦ Trochlear nerve
+♦ Abducens nerve
+<<p.501>>
+Trigeminal nerve (lacrimal, frontal, nasociliary branches)
+♦
+Ophthalmic vein
+♦
+▶ Signs
+♦ Ipsilateral ptosis of upper eyelid
+♦ Proptosis
+♦ Ophthalmoplegia
+♦ Anesthesia in distribution of V1
+♦ Dilation and ﬁxation of ipsilateral pupil
+▶ Treatment
+♦ Operative reduction of fractures results in improvement or resolution
+♦ Recovery time is reported as 4.8–23 weeks30
+♦ Role of steroids is unclear
+■ Orbital apex syndrome
+• Syndrome presents similar to SOFS, but also with loss of vision because of optic nerve involvement at the orbital apex
+■ Traumatic carotid-cavernous sinus ﬁstula
+• Fracture results in laceration or tear in arterial wall, allowing blood to shunt from the internal carotid artery to the cavernous sinus. Signs and symptoms may develop several days after the initial injury
+• Signs
+▶ Proptosis
+▶ Ocular bruit
+▶ Marked injection and chemosis of aﬀected eye
+▶ Ophthalmoplegia of CNs III, IV, or VI
+▶ Dilated ophthalmic vein on CT of orbit
+• Diagnosis is provided by angiography
+• Prognosis is generally good and not life threatening
+▶ Fistula may close spontaneously, commonly after angiography
+▶ Ischemic events may occur secondary to steal phenomena or embolism
+• Treatment includes surgical ligation of carotid artery or interventional placement of coils to obliterate the ﬁstula
+KEY POINTS
+☑ Many patients presenting to the ER have been there before; remember to identify preexisting conditions.
+☑ Before examination, patients should be cleaned of all dried blood and dirt that may obscure underlying injuries.
+☑ Reconstructed coronal imaging should be accepted only when formal coronal CT scans are precluded by cerebrospinal injury.

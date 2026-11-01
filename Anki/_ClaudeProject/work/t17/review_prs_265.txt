@@ -1,0 +1,160 @@
+251
+CHAPTER 25 Malignant Skin Conditions
+TABLE 25.1 Melanoma TNM Classiﬁcation
+Tumor (T)  
+Classiﬁcation 
+Tumor Thickness  
+(Breslow Depth)
+Mitotic Rate/ 
+Ulceration Status
+Tis
+In situ
+None
+T1
+!1.0 mm or less
+a: Mitosis " 1/mm2, no ulceration
+b: Mitosis # 1/mm2, or ulceration
+T2
+1.01–2.0 mm
+a: No ulceration
+b: Ulceration
+T3
+2.01–4.0 mm
+a: No ulceration
+b: Ulceration
+T4
+$4.0 mm
+a: No ulceration
+b: Ulceration
+Nodal (N)  
+Classiﬁcation
+Number of  
+Metastatic Nodes
+Nodal Metastatic Mass
+N1
+1
+a: Micrometastasis
+b: Macrometastasis
+N2
+2–3
+a: Micrometastasis
+b: Macrometastasis
+c: In-transit metastases/satellite 
+lesions without metastatic 
+nodes
+N3
+#4
+Matted nodes, in-transit  
+metastases/satellite lesions 
+with metastatic nodes
+Metastases (M) 
+Classiﬁcation
+Site of Metastases
+Serum LDH Level
+M0
+None
+Normal
+M1a
+Skin, subcutaneous,  
+distant lymph nodes
+Normal
+M1b
+Lung
+Normal
+M1c
+All other visceral sites,  
+distant metastasis
+Normal, elevated
+LDH, lactase dehydrogenase.
+(Adapted from How Is Melanoma Skin Cancer Staged? © 2015 American 
+Cancer Society, Inc. All rights reserved. http://www.cancer.org.)
+TABLE 25.2 Melanoma Staging
+Stage
+T
+N
+M
+0
+Tis
+N0
+M0
+IA
+T1a
+N0
+M0
+IB
+T1b or T2a
+N0
+M0
+IIA
+T2b or T3a
+N0
+M0
+IIB
+T3b or T4a
+N0
+M0
+IIC
+T4b
+N0
+M0
+IIIA
+T1a-T4a
+N1a or N2a
+M0
+IIIB
+T1b-T4b
+T1a-T4a
+T1a-T4a
+N1a or N2a
+N1b or N2b
+N2c
+M0
+M0
+M0
+IIIC
+T1b-T4b
+T1b-T4b
+Any T
+N1b or N2b
+N2c
+N3
+M0
+M0
+M0
+IV
+Any T
+Any N
+M1 (a, b, or c)
+(Adapted from How Is Melanoma Skin Cancer Staged? © 2015 American 
+Cancer Society, Inc. All rights reserved. http://www.cancer.org.)
+BOX 25.1 Staging Evaluation: Tests 
+Recommended for Determination of 
+Prescence and Extent of Tumor Spread
+Primary tumor (no clinical evidence of other involvement)
+Physical examination
+Chest radiography
+Liver function tests
+Lymphoscintigraphy to detect sites of sentinel nodes (if primary tumor 
+# 1-mm thick)
+Local and regional disease (in-transit lesions or nodal involvement)
+Physical examination
+Liver function tests
+Computed tomography (CT) scans
+Chest and abdomen (to examine lungs and liver)
+Pelvis, if tumor involves lower extremities
+Neck, if tumor involves the head and neck
+Lymphoscintigraphy to detect sites of sentinel nodes
+Additional scans as indicated by clinical signs or symptoms
+Distant organ metastases
+Physical examination
+Liver function tests and serum lactase dehydrogenase level
+CT scans, as indicated above
+Magnetic resonance imaging scans if required to detect extent of soft- 
+tissue invasion
+Positron emission tomography scans to detect extent of tumor involvement 
+of vital organs (lung, liver, brain)
+(Reprinted from Ariyan S, Berger A. Chapter 31: Melanoma. In:  
+Neligan PC, ed. Plastic Surgery Vol 1. 3rd ed. Elsevier, United States; 
+2013:743–785.)
+Fig. 25.2  Animal-skin nevus. (Reprinted from Neligan PC, ed. Plastic 
+Surgery Vol 1. 3rd ed. Elsevier; 2013:707–742.)

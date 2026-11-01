@@ -1,0 +1,262 @@
+### Janis ch. 77: Phalangeal Dislocations (PDF pp.1120-1128, janis3)
+<<p.1120>>
+77. Phalangeal Dislocations
+Casey T. Kraft
+FINGER METACARPOPHALANGEAL JOINT
+ANATOMY
+■ Anatomic “box” is formed around metacarpophalangeal (MCP) joint that prevents dislocation
+■ Volar plate, deep transverse metacarpal ligament, accessory collateral ligaments,
+ﬂexor tendons, and extensor tendons all contribute to stability of MCP joint (Fig. 77.1)
+■ “Cam eﬀect” allows for translation of rotary motion into linear motion
+• Flexion at MCP joint tightens collateral ligaments compared to extension
+• MCP joint has increased lateral stability in ﬂexion compared to extension
+• Allows for abduction/adduction when in extension, but not in ﬂexion
+Deep transverse metacarpal ligament
+Extensor digitorum tendon
+Dorsal
+Proximal phalanx
+Metacarpal head
+Accessory collateral ligament
+Volar plate Volar plate
+Metacarpal
+Volar
+Deep transverse
+Flexor digitorum metacarpal ligament superficialis and profundus tendons
+Fig. 77.1 The deep transverse metacarpal ligaments span in a transverse direction and link the ligament box complex of each metacarpophalangeal joint. They provide increased stability and lateral support to the volar plate. (Adapted from Eaton RG, Littler JW. Joint injuries and their sequelae. Clin Plast Surg 1976; 3:85–98.)
+DORSAL SUBLUXATIONS
+■ Relatively rare dislocation
+■ Most often seen in index or small ﬁnger
+■ Mechanism of injury is usually forced hyperextension of the digit (e.g., falling onto outstretched hand)
+■ Divided into simple versus complex subluxation depending on whether closed reduction is possible
+1088
+<<p.1121>>
+■ Simple
+• Volar plate sits over metacarpal head
+• Closed reduction performed by ﬂexing wrist to relax ﬂexor tendons
+• Volar pressure on proximal phalanx slides proximal phalanx over metacarpal head into position
+• Encourage early range of motion
+TIP: Traction or hyperextension of a simple subluxation can pull volar plate into joint, converting a simple subluxation into a complex one
+■ Complex
+• Presents with MCP joint in slight extension, ﬂexion is impossible
+▶ Radiographs show widening of the joint space, consistent with volar plate impingement
+• Closed reduction is not possible with complex subluxations
+• Volar plate must be divided surgically to allow reduction1
+▶ After release, joint is immobilized in 30 degrees of ﬂexion for 2 weeks, then active motion with 10-degree dorsal extension blocking splint
+▶ Full activity allowed after 12 weeks
+• Complex subluxation can rarely cause closure of metacarpal physis in children2
+• Repeated attempts at closed reduction, late reduction, or traumatic reduction may result in arthritis of the joint. Rarely can result in metacarpal head osteonecrosis3
+VOLAR DISLOCATION
+■ Volar subluxation of the MCP joint is extremely rare
+■ Majority can be managed with closed reduction under local anesthesia
+■ If closed reduction fails, open reduction is required
+ISOLATED COLLATERAL LIGAMENT RUPTURE
+■ Ligament injury is classiﬁed into three grades:
+• Grade 1: Pain without laxity
+• Grade 2: Laxity with passive stress testing that stops at 60 degrees of ﬂexion
+• Grade 3: Ligament avulsion with no endpoint of laxity
+▶Grades 1 and 2 can be treated with splinting
+▶Grade 3 requires repair4
+■ Isolated ulnar collateral ligament (UCL) rupture is extremely rare
+■ Isolated radial collateral ligament (RCL) rupture is more common
+• Caused by forced ulnar deviation in a ﬂexed MCP joint
+• Will have tenderness to palpation at either ligament origin or insertion5
+• Usually delayed presentation for “jammed ﬁnger”
+• Presents with pain on passive ﬂexion, instability with ulnar deviation, and radial-sided tenderness
+■ Treat Grade 1 and 2 injuries with immobilization in 30 degrees of ﬂexion for 3 weeks
+• Reassess joint stability at 3 weeks, continue immobilization longer if necessary but healing is evident
+• If no improvement after 6 weeks, proceed with surgical repair
+<<p.1122>>
+■ Grade 3 injuries should be surgically repaired
+■ If a patient presents with chronic RCL injury, surgical repair is favored over conservative management5
+THUMB METACARPOPHALANGEAL JOINT
+ANATOMY
+■ Primary motion arc of the thumb MCP joint is ﬂexion/extension
+• Secondary motion arcs: Abduction/adduction, pronation/supination
+■ Thumb MCP joint has wide variety of possible motion, resulting in little intrinsic stability
+■ Thumb MCP joint depends on network of joint capsule, ligaments, and tendon insertions for support
+■ Proper collateral ligaments: Lateral support, originate from lateral condyles of metacarpal and insert on volar proximal phalanx
+• Proper collateral ligaments are tight in ﬂexion, loose in extension
+■ Accessory collateral ligaments: Originate from volar metacarpal head, insert onto volar plate and sesamoids
+• Accessory collateral ligaments are tight in extension, loose in ﬂexion
+■ Volar plate: Provides volar support to joint along with thenar intrinsic muscle insertions
+ACUTE ULNAR COLLATERAL LIGAMENT INJURY (SKIER’S THUMB)
+■ Common injury resulting from sudden, forced radial deviation
+■ 10 times more common than RCL injuries6
+■ More commonly injured at insertion site than at origin
+■ Avulsion fractures
+• Avulsion fractures can occur with UCL injury at the insertion of the ligament
+• Fracture is often small and does not involve articular surface
+• Most simple avulsion fractures can be treated with case immobilization, although some argue open reduction and internal ﬁxation (ORIF) is necessary7
+• Fractures involving >10% of articular surface and >2 mm of displacement require ﬁxation
+■ Stener lesion
+• First described in 1962, Stener lesions occur with complete UCL rupture8
+• Adductor aponeurosis becomes interposed between distal UCL and base of proximal phalanx
+▶ Interposition cannot occur with only partial UCL injuries
+• UCL cannot heal with adductor aponeurosis interposition, requires surgical repair
+■ Treatment
+• Acute partial ruptures can be treated with 4 weeks of cast immobilization, followed by 2 weeks of splint immobilization with active motion exercised
+▶ Casting/splinting should immobilize MCP joint only, with IP joint free
+• Complete tears require surgical intervention for repair
+▶ Stener lesions are diﬃcult to diagnose clinically
+<<p.1123>>
+▶ Can reinsert UCL using bone anchor or pull-out suture
+▶ Mid-UCL tears can be repaired directly
+▶ Thumb MCP joint immobilization for 4 weeks postoperatively, then 2 to 4 weeks of splinting with active motion exercises
+CHRONIC UCL INJURY (GAMEKEEPER’S THUMB)
+■ Term “Gamekeeper’s thumb” comes from the description of Scottish gamekeepers using their thumbs to fracture rabbit necks, resulting in chronic repetitive injury over time9
+■ Caused by untreated acute tears, unrecognized Stener lesion, or progressive UCL attenuation
+■ Patients present with chronic instability and weakness, particularly with forceful pinching movements such as unscrewing a jar lid
+■ Obtain radiographs to evaluate for degenerative changes. No need to deﬁnitively identify if Stener lesion is present
+■ Almost all patients require operative repair or reconstruction of the UCL
+• Sometimes UCL can be mobilized from scar tissue and directly repaired
+• If not able to be repaired, must be reconstructed with a free tendon graft
+• Osteoarthritis of the MCP joint precludes reconstruction. Arthrodesis is most reliable option
+• Immobilize in thumb spica cast for 4 weeks after reconstruction, then 5 weeks in a protective splint
+RCL INJURY
+■ Less common than UCL injuries, but treated similarly
+■ Injury caused by forced adduction or torsion on a ﬂexed MCP joint
+■ Abductor aponeurosis is broader than adductor aponeurosis, making tendon interposition (Stener-type lesions) nearly impossible10
+■ Treatment
+• Partial tears can be treated with immobilization similar to UCL injuries
+• Complete tears generally have better results with early surgical repair11
+• Chronic instability most likely requires reconstruction with free tendon grafting
+• Arthrodesis is preferred when arthritic changes are also present
+• Postoperative management is similar to UCL injuries
+THUMB MCP DISLOCATIONS
+■ Dorsal dislocations are much more common than volar dislocations
+■ Mechanism of injury is hyperextension with rupture of volar plate and at least partial tears of the collateral ligaments
+■ Most dislocations can be easily treated with closed reduction
+■ If closed reduction is impossible, likely due to interposition of the volar plate, a sesamoid bone, or the ﬂexor pollicis longus (FPL) tendon
+• Avoid traction during closed reduction; this may convert dislocation to an irreversible one
+• Irreducible dislocations require open reduction
+■ Treat similar to acute UCL or RCL injuries after reduction
+<<p.1124>>
+PROXIMAL INTERPHALANGEAL JOINT
+ANATOMY
+■ Joint stability provided by a ligament
+“box” complex (Fig. 77.2) of the volar plate and collateral ligaments
+■ Two planes of this complex must be disrupted for dislocation to occur
+■ Volar plate
+• Provides volar stability to joint
+• Suspended by collateral ligaments Proper
+• Allows for full ﬂexion of the joint collateral while preventing hyperextension ligament
+• Stabilizes against lateral deviation Volar plate Accessory collateral ligament when collateral ligaments fail
+■ Collateral ligaments
+• Provides lateral stability to joint Fig. 77.2 The ligament box complex
+• Proper collateral ligament inserts provides joint stability to the proximal into volar base of middle phalanx interphalangeal joint.
+• Accessory collateral ligament inserts into volar plate
+DORSAL DISLOCATIONS (INCLUDE TYPES)
+■ Occurs after proximal interphalangeal (PIP) joint hyperextension with longitudinal compression (e.g., ball striking a ﬁngertip)
+■ Frequently occurs with small avulsion fracture from base of middle phalanx
+■ Classiﬁed into three types based on degree of subluxation
+• Type 1: Hyperextension—still has partial articulation of joint intact
+• Type 2: Dorsal dislocation (“Bayonet” position)—complete dorsal dislocation without joint articulation
+• Type 3: Fracture dislocation—middle phalanx avulsion fracture with volar plate
+▶ Stable Type 3: <40% of articular surface, stable after reduction
+▶ Unstable Type 3: >40% of articular surface, unstable in all positions after reduction or requires signiﬁcant ﬂexion for stability
+■ Treatment of Type 1
+• Closed reduction with local anesthesia
+• Reduces with volar force in ﬂexion
+• If joint is stable, buddy tape with immediate motion
+• If unstable, extension blocking splint at 10 degrees of ﬂexion greater than when instability occurs, and gradually progresses to normal extension
+■ Treatment of Type 2
+• Closed reduction with local anesthesia
+• Extension stress and proximal pressure to push middle phalanx over joint under local anesthesia
+• Longitudinal traction can trap volar plate and make dislocation irreducible
+▶ Irreducible dislocations require open reduction in the operating room
+■ Treatment of stable Type 3
+• Can generally be treated conservatively within 3 weeks of dorsal blocking splint and range of motion exercises
+• Check passive and active range of motion before splinting
+<<p.1125>>
+• Ensure that fracture fragment does not become trapped and inhibit motion
+■ Treatment of unstable Type 3
+• Extension block splinting
+▶ Closed treatment and splinting can be performed in certain situations12
+▶ Requires no articular incongruity, lateral stability, and stability with less than 30 degrees of extension blocking
+• Dynamic skeletal traction
+▶ Use Kirschner wires and rubber bands as external ﬁxator
+▶ Useful for comminuted fractures or fractures through the base of the middle phalanx
+▶ Can be combined with other reconstructive procedures
+▶ Less practical with concomitant injury to adjacent digits
+• Open reduction and internal ﬁxation
+▶ Most useful with single, large, volar fracture fragment
+▶ Hold fracture fragment in place using lag screws
+▶ Can lead to decreased ﬂexion, extensor lag, and cold intolerance13
+• Volar plate arthroplasty
+▶ Useful when fracture dislocation is not amenable to other techniques
+▶ Most successful with less than 40% articular surface involvement
+▶ Involves readvancement and ﬁxation of volar plate after reduction, taking care to avoid injury to lateral bands
+▶ Pin in 20 to 30 degrees ﬂexion for 3 weeks postoperatively, then dorsal extension blocking splint and progressive return to activity with buddy taping
+▶ Complications include re-displacement, angulation, ﬂexion contracture, and joint stiﬀness
+• Hemi-hamate arthroplasty
+▶ First described by Hastings A et al in 199914 (Fig. 77.3)
+▶ Useful for unstable dorsal
+Lateral PIP dislocations that are heavily comminuted and involve Ring Small
+MC MC
+>50% of articular surface
+▶ Can also be used as a
+B C salvage procedure after A A
+B C other reconstructive Trough methods Hamate
+▶ Graft is harvested from distal hamate between
+Dorsal CMC Volar PIP fourth and ﬁfth CMC articulations
+▶ The graft is rotated 180 Fig. 77.3 Illustration of the hemi-hamate arthroplasty, showing placement of the degrees in two planes and bone graft within the PIP joint. (CMC,
+ﬁxated with lag screws carpometacarpal; MC, metacarpophalangeal;
+▶ Splint in 10 to 20 degrees PIP, proximal interphalangeal.) of ﬂexion postoperatively; start active and passive motion exercised on postoperative days 2 to 4
+▶ Technically challenging procedure, but patients have little long-term functional impairment15
+<<p.1126>>
+CHRONIC PIP SUBLUXATION
+■ Results from untreated or undertreated hyperextension injuries
+■ Can cause swan neck deformity
+■ Lateral bands may snap into and out of hyperextended position, causing pain
+■ Diﬀerentiate volar plate injury from extensor mechanism imbalance by testing distal interphalangeal (DIP) extension with PIP held in extension
+■ If DIP is able to extend, injury is to volar plate
+■ If DIP cannot extend, injury is to extensor mechanism
+■ Repair can be performed with direct repair, volar plate tenodesis (using slips of
+ﬂexor digitorum superﬁcialis), or lateral band tenodesis
+■ Treat postoperatively with progressive extension block splinting
+L ATERAL DISLOCATIONS
+■ Result from rupture of one collateral ligament and partial avulsion of volar plate
+■ >20 degrees of deformity on stress testing indicated complete collateral ligament rupture and injury to a secondary stabilizer
+■ Treat with closed reduction and buddy taping with early range of motion
+■ Irreducible dislocations require operative intervention
+• Frequently caused by lateral band interposition
+VOLAR DISLOCATIONS
+■ Rarely occur
+■ May volarly subluxate only, include fracture component, or rotate on one intact collateral ligament
+■ Pure volar subluxation
+• Indicates central slip injury
+• If irreducible, likely secondary to interposition of central slip or other structure
+• Test central slip integrity after reduction
+▶ If any question of extensor mechanism integrity, splint in full extension
+■ Volar rotary subluxation
+• May attempt closed reduction with traction and gentle rotary motion
+• Open reduction required if closed reduction fails
+• Extension splinting for 6 weeks if any question of extensor mechanism integrity
+■ Volar fracture dislocation
+• Rare injury
+• Most often managed in operating room
+• Open reduction and lag screw ﬁxation is preferred
+DISTAL INTERPHALANGEAL JOINT/THUMB
+INTERPHALANGEAL JOINT
+DISLOCATIONS
+■ Anatomy is analogous to that of PIP joint
+■ Dislocations are much less frequent than PIP joint
+■ More often dorsal or lateral dislocations, and more often associated with an open wound
+• Most can be treated with closed reduction under local anesthesia
+• Open wounds require sterile irrigation and debridement
+<<p.1127>>
+■ After reduction, place in dorsal splint with slight ﬂexion for 2 to 3 weeks
+■ Irreducible dislocations are likely due to volar plate rupture and becoming trapped within joint
+• Irreducible fractures require reduction in the operating room to remove the block
+FRACTURE DISLOCATIONS
+■ Dislocation may sometimes include volar fracture fragment
+■ Closed reduction for fracture dislocations that do not involve ﬂexor digitorum profundus (FDP) or FPL tendons
+■ If FDP or FPL tendon is involved, must be reattached surgically
+■ Unstable fractures or those >40% of articular surface may require volar plate arthroplasty
+KEY POINTS
+☑ Phalangeal joints are stabilized by ligaments forming an anatomic “box.”
+☑ Stener lesions are caused by interposition of the adductor aponeurosis after an ulnar collateral ligament (UCL) injury.
+☑ Skier’s thumb is an acute UCL injury; Gamekeeper’s thumb is a chronic UCL injury.
+☑ Have a high suspicion for concomitant fractures with phalangeal dislocation as it changes management of the injury.
+☑ Unstable Type 3 proximal interphalangeal dorsal dislocations generally require surgery; multiple diﬀerent operations exist depending on the injury.
+☑ Distal interphalangeal joint dislocations are rarer, frequently associated with open injuries.

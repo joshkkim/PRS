@@ -1,0 +1,90 @@
+import sys, os; sys.path.insert(0, os.path.expanduser("~/mnt/Anki/_ClaudeProject/scripts")); import upd
+SOURCES = ["Gap-check of the existing 305-note set against the ISE Flaps deck (2010-2024, 72 questions) and the Hoppe in-service review: Flaps"]
+I = " [ASPS in-service rationale]"
+XT = {}
+BR = "!!PSU::Board.Recall::Flaps"; NF = "!!PSU::Needs.Figure::Flaps"
+J45 = upd.tag("janis", 45); J78 = upd.tag("janis", 78); J90 = upd.tag("janis", 90); J39 = upd.tag("janis", 39)
+IMG = lambda cap, f: cap + '<br><img src="' + f + '.png" style="width: 450px;">'
+
+NEW = [
+dict(t="Compared with the radial forearm flap, the main advantage of the superficial circumflex iliac perforator flap is its {{c1::donor site}}.",
+     x="closes primarily in a hidden groin scar<br>harder to raise, with a smaller and shorter pedicle",
+     a="The main advantage of the superficial circumflex iliac perforator-based (SCIP) flap over the radial forearm flap (RFF) is the improved donor site outcome. The SCIP flap can be primarily closed in most cases, whereas most RFF donor sites need a split skin graft to get closure. The SCIP flap is a more difficult flap to raise compared with the RFF, and also has a smaller diameter and length of pedicle."+I, tags=[BR]),
+dict(t="In a jumping man five-flap plasty, the central flap reaches its final position by {{c1::Y to V advancement}}.",
+     x="lateral limbs at 60 degrees to the central limb<br>used at the medial canthus, web spaces and axilla",
+     a="In the jumping man or five flap plasty, the central flap is advanced through a Y to V method where the tip of the V is advanced into an incision made in the opposing tissue. Traditionally, the lateral limbs are designed with 60-degree angles to the central limb and the opposing limbs are designed more obtusely to prevent ischemia at the base."+I, tags=[BR]),
+dict(t="During scalp flap advancement, the layer that must be released is the {{c1::galeal aponeurosis}}.",
+     x="provides most of the resistance to advancement<br>scored in parallel at 1 cm intervals",
+     a="During a scalp advancement flap, release of the galeal aponeurosis is important, as this layer provides the majority of resistance to scalp advancement. Often scoring of the galea is performed in parallel 1-cm intervals to provide adequate release."+I, j=IMG("Figure 39.1. Layers of the scalp and cranium.", "Janis_ch39_fig39.1"), xt=dict(j=J39), tags=[BR]),
+dict(t="The lateral arm flap pedicle emerges between the {{c1::brachialis}} anteriorly and the {{c1::lateral head of the triceps}} posteriorly.",
+     x="a 12 by 6 cm flap still allows primary donor site closure",
+     a="The dominant pedicle is the posterior radial collateral artery. This vessel originates from the radial collateral artery which is a branch of the brachial artery in the upper arm and emerges between the brachialis muscle anteriorly and the lateral head of the triceps posteriorly to supply the skin and soft tissue of the lateral arm.<br>For most adult patients, a 12 x 6-cm flap can be harvested and still allow for primary donor site closure."+I, j=IMG("Figure 90.2. Reverse lateral arm flap (forearm flap) and lateral arm flap.", "Janis_ch90_fig90.2"), xt=dict(j=J90), tags=[BR]),
+dict(t="Anterolateral thigh flap perforators are {{c1::musculocutaneous}} through the vastus lateralis in the majority of cases.",
+     x="a cuff of vastus lateralis taken with the perforators maximizes perfusion",
+     a="Although classically thought of as providing septocutaneous perforators between the rectus femoris and the vastus lateralis muscle, increased familiarity with this flap and critical anatomical evaluation have shown that its perforators are primarily musculocutaneous through the vastus lateralis in the majority of cases. Once musculocutaneous perforators are found, it may be safer to harvest a cuff of vastus lateralis muscle with the perforators to maximize perfusion."+I, tags=[BR]),
+dict(t="The fibula flap skin paddle is supplied by {{c1::septocutaneous}} perforators of the peroneal artery through the {{c2::posterior intermuscular septum}}.",
+     x="peroneal septocutaneous perforators supply 95.8% of skin paddles",
+     a="The blood supply for the fibula flap skin paddle used for reconstruction arises from septocutaneous perforators from the peroneal artery that traverse the posterior intermuscular septum.<br>While a majority (95.8%) of the skin paddles receive their blood supply from the peroneal septocutaneous perforators, a few receive vascular contribution from both peroneal and posterior tibial systems."+I, j=IMG("Soft tissue availability is very good; vascularized skin islands based on peroneal artery perforators. [Janis Ch. 45]<br>Figure 45.1. Free fibula flap.", "Janis_ch45_fig45.1"), xt=dict(j=J45), tags=[BR]),
+dict(t="The fibula free flap provides up to {{c1::25 cm}} of bone.",
+     x="donor morbidity: weak great toe flexion, claw toe, weakened dorsiflexion",
+     a="The fibula free flap is commonly used for mandibular reconstruction because of the availability of up to 25 cm of bone. Common motor morbidity includes impaired flexor hallucis longus (FHL) function. As a result of loss of the FHL and decreased opposition to the long toe flexors, claw toe deformity and weakened dorsiflexion are also common."+I, j=IMG("Pedicle length: 6-10 cm. Average useable bone length: 24.4 cm (men), 22.6 cm (women). [Janis Ch. 45]<br>Figure 45.1. Free fibula flap.", "Janis_ch45_fig45.1"), xt=dict(j=J45), tags=[BR]),
+dict(t="The iliac crest osteocutaneous flap is based on the {{c1::deep circumflex iliac}} artery.",
+     x="arises from the external iliac artery<br>ascending branch: carries a portion of internal oblique muscle",
+     a="The deep circumflex iliac artery arises from the external iliac artery and is the blood supply to the iliac crest osteocutaneous flap. A portion of the internal oblique muscle, based on the ascending branch of the deep circumflex iliac artery, can also be included with this flap."+I, j=IMG("Free iliac crest bone flap. Blood supply: Deep circumflex iliac artery (DCIA). Pedicle length: 5-7 cm. Usable bone length: 14-16 cm. [Janis Ch. 45]<br>Figure 45.2. Free iliac crest bone flap.", "Janis_ch45_fig45.2"), xt=dict(j=J45), tags=[BR]),
+dict(t="An abnormal {{c1::Allen test}} is a major contraindication to the radial forearm flap.",
+     x="sign of insufficient ulnar artery flow to the hand",
+     a="The osteocutaneous radial forearm free flap (OCRFFF) is based on the radial artery, one of the major sources of blood to the hand. An abnormal Allen test is a sign of insufficient ulnar artery blood flow and would be a major contraindication to utilizing this flap."+I, tags=[BR]),
+dict(t="No more than {{c1::one-third to one-half}} of the radius thickness is harvested with an osteocutaneous radial forearm flap.",
+     x="avoids iatrogenic radius fracture<br>up to 10 cm or more of bone length",
+     a="Many authors have reported safely harvesting up to 10 cm or more of bone length. The thickness of the bone is also a limitation and it is recommended that no more than one-third to one-half of the bone thickness be harvested to avoid an iatrogenic radial fracture, even when the remaining bone is prophylactically plated and/or bone grafted."+I, tags=[BR]),
+dict(t="The groin flap is based on the {{c1::superficial circumflex iliac}} artery.",
+     x="axis parallel to and 3 cm below the inguinal ligament<br>maximum reliable width 10 cm",
+     a="The superficial circumflex iliac artery (SCIA) is the dominant pedicle for free or pedicled, fasciocutaneous groin flaps. The long axis of the flap is centered over a line parallel and 3 cm inferior to the inguinal ligament, with a maximum reliable width of 10 cm."+I, tags=[BR, NF]),
+dict(t="The temporoparietal fascia flap is supplied by the {{c1::superficial temporal}} artery.",
+     x="thin fascial flap for gliding surfaces over denuded tendons or exposed joints",
+     a="The temporoparietal fascial flap is supplied by the superficial temporal artery. This flap is particularly useful in reconstruction of gliding surfaces with denuded tendons or exposed joints."+I, tags=[BR, NF]),
+dict(t="A dog ear at the pivot point of a scalp rotation flap is managed by {{c1::observation}}.",
+     x="most resolve over time<br>excision raises the length-to-width ratio and compromises flap blood supply",
+     a="The most appropriate next step in management is observation. The temptation to excise should be resisted, as most of these dog ears resolve over time. Excision would only increase the length-to-width ratio and compromise blood supply to the flap."+I, tags=[BR]),
+dict(t="Flap thrombosis in a patient recently given heparin warrants a {{c1::platelet count}} to look for heparin-induced thrombocytopenia.",
+     x="occurs in up to 3-5% of patients on heparin<br>about 20% of those have thrombotic events",
+     a="The most appropriate test is a platelet count to determine the possibility of heparin-induced thrombocytopenia (HIT) with thrombosis. This immune-mediated complication can occur in up to 3 to 5% of patients on heparin therapy. Approximately 20% of patients with HIT will have thrombotic events with potentially devastating consequences: 30% mortality and 30% limb loss."+I, tags=[BR]),
+dict(t="Heparin-induced thrombocytopenia is presumed with a {{c1::30%}} fall in platelet count plus any thrombosis in a patient receiving heparin.",
+     a="A 30% decrease in baseline platelet count combined with any form of thrombosis in a patient receiving heparin should be considered heparin-induced thrombocytopenia and thrombosis until proven otherwise."+I, tags=[BR]),
+dict(t="Heparin-induced thrombocytopenia is caused by IgG antibodies against complexes of heparin and {{c1::platelet factor 4}}.",
+     a="The pathogenesis of HIT involves the formation of multimolecular complexes between heparin and platelet factor 4. In some patients, immunoglobulin G-class antibodies are generated against the heparin: platelet factor 4 complexes. This results in potent platelet activation, platelet aggregation, and a marked increase in thrombin generation."+I, tags=[BR]),
+dict(t="The essential step in treating heparin-induced thrombocytopenia is {{c1::stopping all heparin}}, including line flushes.",
+     x="then an alternative anticoagulant such as argatroban until platelets return to baseline",
+     a="The most essential element in the treatment of heparin-induced thrombocytopenia and thrombosis remains discontinuation of all heparin, including heparin line flushes, subcutaneous heparin, and heparin-coated indwelling catheters. Starting alternative anticoagulant therapy (eg, danaparoid sodium, lepirudin, or argatroban) as soon as there is a strong clinical suspicion of HIT is advocated. This should be continued until platelet levels have returned to baseline."+I, tags=[BR]),
+dict(t="In sickle cell disease, flap perfusion is compromised by {{c1::sludging}} within the vessel lumen.",
+     a="Abnormally elevated rheologic factors associated with hematologic disorders such as sickle cell disease can seriously compromise perfusion. This usually happens in the form of sludging within the vessel lumen, causing flap compromise."+I, tags=[BR]),
+dict(t="W-plasty and geometric broken line closure are best indicated for scars that {{c1::cross the relaxed skin tension lines}}.",
+     x="also over convex or concave surfaces<br>disadvantage: healthy tissue is removed on both sides of the scar",
+     a="The W-plasty and geometric broken line closure (GBLC) techniques are commonly used for scar revisions and are best indicated for scars that cross the relaxed skin tension lines (RSTL) to redirect portions of the scar. Because of the flexibility these scars have, they are also indicated over convex or concave surfaces. The main disadvantage of the W-plasty and GBLC procedures is the need to remove a significant amount of healthy tissue on either side of the scar to be revised."+I, tags=[BR]),
+dict(t="A W-plasty is a regular pattern of interdigitating triangular {{c1::advancement}} flaps.",
+     a="The W-plasty was first described by Borges in 1953. The repair involves a regular pattern of interdigitating triangular advancement flaps. This repair allows for the scar to have an accordion-like effect secondary to the broken line configuration."+I, tags=[BR]),
+dict(t="A dorsal thumb defect with exposed tendon lacking paratenon is covered with a {{c1::first dorsal metacarpal artery}} flap.",
+     x="exposed tendon without paratenon: classic contraindication to skin grafting<br>donor site is back grafted",
+     a="The residual defect includes exposed extensor tendon without paratenon. In the scenario described, a first dorsal metacarpal artery pedicled skin flap is used to reconstruct the thumb defect with the need for back grafting of the donor site. Skin grafting, whether split- or full-thickness, is not a reliable option in this patient because of the exposed tendon without paratenon. It is important to note that this is a classic contraindication to skin grafting."+I, j=IMG("First dorsal metacarpal artery flap (kite flap): commonly used for reconstruction of soft-tissue defects of the thumb. Pedicled island flap based on the first dorsal metacarpal artery, a branch from the dorsal carpal branch of the radial artery. [Janis Ch. 78]<br>Figure 78.11. First dorsal metacarpal artery flap.", "Janis_ch78_fig78.11"), xt=dict(j=J78), tags=[BR]),
+dict(t="The main advantage of an arterialized venous flap is that no {{c1::major artery}} is sacrificed at the donor site.",
+     x="thin fasciocutaneous flap for hand defects",
+     a="Arterialized venous free flaps are thin fasciocutaneous flaps that are useful in reconstructing defects of the hand. The main advantage of an arterialized venous flap is the ease of harvesting a thin flap without the need to sacrifice a major artery at the donor site."+I, tags=[BR]),
+]
+
+UPD = {
+ "uy8u$ZYQrm": dict(add=dict(a="A 30-degree angle is equal to a 25% increase in length, a 45-degree angle is equal to a 50% increase in length, a 75-degree angle is equal to a 100% increase in length, and a 90-degree angle is equal to a 120% increase in length."+I), tags_add=[BR]),
+ "JSzad>DTw5": dict(add=dict(a="The most commonly used angle is 60 degrees, giving a 75% increase in length. To prevent undue tension, angles greater than 60 degrees should be avoided."+I), tags_add=[BR]),
+ "n1tLtXevzN": dict(add=dict(a="A central limb of the Z-plasty is drawn parallel to the line of maximal tension, and subsequent limbs are drawn anywhere from 30 to 90 degrees from this. Wider angles give greater scar elongation at the expense of greater transverse tension."+I), tags_add=[BR]),
+ "NPo+TlvVqL": dict(add=dict(a="The sartorius muscle classically has a type IV Mathes-Nahai vascular anatomy, which may limit its arc of rotation. For this reason, it is important to preserve as many segmental pedicles as possible when transferring this flap."+I), tags_add=[BR]),
+ "4yyHHIbPsq": dict(add=dict(a="A prelaminated flap is an axial flap that is modified with the addition of various grafts (e.g., skin, mucosa, cartilage, bone), re-creating the missing tissues at the donor site prior to flap transfer."+I), tags_add=[BR]),
+ "kTD1rRtU/Y": dict(add=dict(a="The rectus abdominis muscle is a Mathes and Nahai classification Type III muscle."+I), tags_add=[BR]),
+ "PR5EiSXmWy": dict(add=dict(a="The latissimus dorsi muscle is a Mathes-Nahai Type V flap, with the main blood supply from the thoracodorsal artery and vein, and secondary segmental pedicles from the posterior intercostal and lumbar perforators."+I), tags_add=[BR]),
+}
+UPD["yKeZ7U71kl"] = dict(add=dict(j=IMG("Reverse lateral arm flap. Blood supply: Radial recurrent artery when based distally. [Janis Ch. 90]<br>Figure 90.2. Reverse lateral arm flap (forearm flap) and lateral arm flap.", "Janis_ch90_fig90.2")), tags_add=[J90])
+DUP_OK = []
+NOTES = [
+ "Gap-check only: the chapter already had 305 notes from Grabb, Janis and Michigan. All 72 questions in the in-service Flaps deck were checked against the whole collection; 22 facts were missing and were added, and seven existing notes received their in-service rationale.",
+ "Most named-flap anatomy in the Flaps deck (trapezius, gracilis, medial plantar, reverse sural, medial femoral condyle, posterior interosseous, omentum, propeller) was already carded under chapters 7, 108 and 110 and was left alone.",
+ "In-service figures for anterolateral thigh flap size differ from the existing cards (8 by 25 cm with primary closure, flaps to 35 by 25 cm described); both are already on separate cards and were not changed.",
+ "Four Janis figures were cropped for the new flap-anatomy cards (free fibula 45.1, iliac crest 45.2, first dorsal metacarpal artery flap 78.11, lateral arm 90.2); the scalp-layers figure already in the collection went on the galea card. The groin flap and temporoparietal fascia cards have no figure in Grabb, Janis or Michigan and are tagged Needs.Figure::Flaps.",
+]

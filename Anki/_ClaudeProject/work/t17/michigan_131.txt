@@ -1,0 +1,70 @@
+1 1 6 
+ Michigan Manual of Plastic Surgery
+TABLE 13-4 
+AJCC Melanoma Staging System (1998)
+TNM DEFINITIONS
+Primary Tumor
+Tx
+Unknown, cannot be assessed
+T0
+No evidence of primary tumor
+Tis
+Melanoma in situ (AJMH, Clark II)
+T1
+<0.75 mm (Clark II)
+T2
+0.76–1.50 mm (Clark III)
+T3
+1.51–4 mm (Clark IV)
+T4
+>4 mm or satellitosis within 2 cm of primary (Clark V)
+Regional Lymph Node Involvement
+NX
+Unknown, cannot be assessed
+N0
+Negative
+N1
+Metastasis 3 cm or less in greatest dimension in any regional lymph  
+ node(s)
+N2
+Metastasis >3 cm in greatest dimension in any regional lymph node(s)  
+ and/or in-transit metastasis
+Distant Metastasis
+MX
+Unknown, cannot be assessed
+M0
+No distinct metastasis
+M1
+Distant metastasis
+STAGING
+Stage 0
+Tis, N0, M0
+Stage I
+T1, N0, M0
+T2, N0, M0
+Stage II
+T3, N0, M0
+Stage III
+T4, N0, M0
+Any T, N1, M0
+Any T, N2, M0
+Stage IV
+Any T, Any N, M1
+TABLE 13-5 
+Recommended Surgical Margins for Melanoma Excision
+Melanoma thickness (mm)
+Margin (cm)
+In situ
+0.5
+<1
+1
+1–4
+2
+>4
+2–3 (controversial)
+ e. In the operating room, a lymphangiography dye (lymphazurin or methylene 
+blue) can be injected intradermally at the periphery of the primary tumor 
+site prior to excision of the primary tumor.
+ i. Mark edges of the lesion before injection to avoid obscuring them with 
+the dye and take care with the dye because spills are difficult to manage.
+(c) 2015 Wolters Kluwer. All Rights Reserved.

@@ -1,0 +1,23 @@
+{
+ "grabb9":      {"pdf": "Grabb Smith 9e.pdf", "title": "Grabb and Smith's Plastic Surgery", "ed": "9th", "cite": "Grabb", "toc": "grabb_toc.json"},
+ "greens8":     {"pdf": "Greens 8e.pdf", "title": "Green's Operative Hand Surgery", "ed": "8th", "cite": "Green's", "toc": "greens_toc.json"},
+ "janis3":      {"pdf": "Janis Essentials 3e.pdf", "title": "Essentials of Plastic Surgery (Janis)", "ed": "3rd", "cite": "Janis", "toc": "janis_toc.json"},
+ "neligan5_1":  {"pdf": "Neligan Volume 5e.1.pdf", "title": "Plastic Surgery (Neligan), Vol 1: Principles", "ed": "5th", "cite": "Neligan V1", "toc": "neligan_toc.json"},
+ "neligan5_2":  {"pdf": "Neligan Volume 5e.2.pdf", "title": "Plastic Surgery (Neligan), Vol 2", "ed": "5th", "cite": "Neligan V2", "toc": "neligan_toc.json"},
+ "neligan5_3":  {"pdf": "Neligan Volume 5e.3.pdf", "title": "Plastic Surgery (Neligan), Vol 3", "ed": "5th", "cite": "Neligan V3", "toc": "neligan_toc.json"},
+ "neligan5_4":  {"pdf": "Neligan Volume 5e.4.pdf", "title": "Plastic Surgery (Neligan), Vol 4", "ed": "5th", "cite": "Neligan V4", "toc": "neligan_toc.json"},
+ "neligan5_5":  {"pdf": "Neligan Volume 5e.5.pdf", "title": "Plastic Surgery (Neligan), Vol 5", "ed": "5th", "cite": "Neligan V5", "toc": "neligan_toc.json"},
+ "neligan5_6":  {"pdf": "Neligan Volume 5e.6.pdf", "title": "Plastic Surgery (Neligan), Vol 6", "ed": "5th", "cite": "Neligan V6", "toc": "neligan_toc.json"},
+ "flaps2":      {"pdf": "Flaps and Reconstructive Surgery 2e.pdf", "title": "Flaps and Reconstructive Surgery (Wei & Mardini)", "ed": "2nd", "cite": "Flaps", "toc": "flaps_recon_toc.json"},
+ "optech3":     {"pdf": "Operative Technique 3e.pdf", "title": "Operative Techniques in Plastic Surgery (Chung)", "ed": "3rd", "cite": "Op Tech", "toc": "operative_technique_toc.json"},
+ "netter7":     {"pdf": "Netter's Anatomy 7e.pdf", "title": "Netter Atlas of Human Anatomy", "ed": "7th", "cite": "Netter 7e", "toc": "netter7_toc.json"},
+ "smartphrases":{"pdf": "Ι Repository/SmartPhrases.pdf", "title": "Service SmartPhrases / dot phrases", "ed": "", "cite": "SmartPhrases", "toc": null},
+ "michigan2":   {"pdf": "Ι Repository/Michigan Manual 2e.pdf", "title": "Michigan Manual of Plastic Surgery", "ed": "2nd", "cite": "Michigan", "toc": "michigan_manual_toc.json"},
+ "dallas4":     {"pdf": "Ι Repository/Dallas Rhinoplasty 4e.pdf", "title": "Dallas Rhinoplasty", "ed": "4th", "cite": "Dallas", "toc": "dallas_rhinoplasty_toc.json"},
+ "ellis3":      {"pdf": "Ι Repository/Surgical Approaches to the Facial Skeleton by Ellis, Edward  3rd Ed..pdf", "title": "Surgical Approaches to the Facial Skeleton (Ellis)", "ed": "3rd", "cite": "Ellis", "toc": "ellis_facial_skeleton_toc.json"},
+ "primus":      {"pdf": "Ι Repository/Primus Manus Hand and Upper Extremity.pdf", "title": "Primus Manus", "ed": "", "cite": "Primus Manus", "toc": "primus_manus_toc.json"},
+ "prs_essentials":{"pdf": "Ι Repository/PRS.Essentials.pdf", "title": "PRS Essentials", "ed": "", "cite": "PRS Essentials", "toc": "prs_essentials_toc.json"},
+ "review_prs":  {"pdf": "Ι Repository/Review.of.PRS.pdf", "title": "Review of Plastic Surgery", "ed": "", "cite": "Review of PRS", "toc": "review_of_prs_toc.json"},
+ "grabb8":      {"pdf": "Ι Repository/Grabb Smith 8e.pdf", "title": "Grabb and Smith's Plastic Surgery", "ed": "8th", "cite": "Grabb 8e", "toc": "grabb_smith_8th_toc.json"},
+ "netter8":     {"pdf": "Ι Repository/Netter's Anatomy 8e.pdf", "title": "Netter Atlas of Human Anatomy", "ed": "8th", "cite": "Netter 8e", "toc": "netter8_toc.json"}
+}

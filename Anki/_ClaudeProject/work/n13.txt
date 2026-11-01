@@ -1,0 +1,1230 @@
+### Neligan V4 ch. V4-13: Abdominal wall reconstruction  (PDF pp.493-514, neligan5_4)
+<<p.493>>
+                             SECTION II • Trunk, Perineum, and Transgender
+
+
+
+
+                                          13
+Abdominal wall reconstruction
+Gregory A. Dumanian
+
+
+
+
+         Access video and video lecture content for this chapter online at Elsevier eBooks+
+
+
+
+
+                                                                                      ii. Incisional hernia
+Introduction                                                                              a. Need for mesh
+                                                                                          b. Types of mesh
+The abdominal wall is an important “organ”. It serves to pro-                              c. Mesh coatings, mesh placement, and
+tect the viscera and provides an important functional role                                    fibrovascular ingrowth
+with maintaining a pressurized core under which the lower                                 d. Optimal hernia closure (see Algorithm 13.1)
+extremities achieve locomotion and over which the thorax,
+                                                                                          e. Surgical technique for clean open midline
+upper extremities, and head are supported. Loss of continuity
+                                                                                              incisional hernia repair
+of the abdominal wall is an important issue, with hernia repair
+                                                                                           f. Surgical technique for clean midline
+affecting hundreds of thousands of individuals and costing
+                                                                                              incisional hernia repair under tension
+billions of dollars in direct and indirect costs. Despite the great
+interest and numerous conferences dedicated to abdominal                                  g. Surgical technique for clean-contaminated,
+wall closures,1 between 11% and 23% of laparotomy closures                                    contaminated, and dirty midline hernias
+develop an incisional hernia and up to 40% hernia rates are                               h. Flank (non-midline) hernias
+documented in “high-risk” individuals such as the morbidly                                 i. Abdominal wall soft-tissue management,
+obese or abdominal aortic aneurysm patients.2 The rate of                                     wounds (see Algorithm 13.2)
+incisional hernia is greatly influenced by whether the hernia                   Plastic surgeons are uniquely situated to contribute to the
+is detected radiographically (ultrasound, computed tomog-                    care of these patients, based on our knowledge of anatomy,
+raphy) or clinically with a need for repeat surgery. Clinical                implants, and soft-tissue manipulation. In this chapter, we
+rates of operative incisional hernia repair within 5 years after             will present practical management strategies for the treatment
+laparotomy are in the 3.8% range using large databases.3 As                  of common abdominal wall conditions. In the course of learn-
+this remains an unsolved problem and the need is great, it                   ing about these individual conditions, we hope to provide an
+behooves plastic surgeons to contribute to the knowledge and                 understanding and working knowledge of the necessary ele-
+care of these patients.                                                      ments for successful abdominal wall reconstruction (AWR).
+   Successful mastery of the field requires an understanding
+and working knowledge of:
+   Abdominal wall anatomy and physiology                                      Abdominal wall anatomy and physiology
+   Abdominal wall blood supply
+   Nerve supply and innervation of muscles                                   The abdominal wall anteriorly comprises eight muscles that
+   Muscle function                                                           envelop and protect the abdominal wall viscera. The paired
+   Abdominal wall tissue apposition                                          rectus muscles originate at the symphysis pubis and insert
+                                                                             onto the xyphoid. While the embryology of the lateral three
+    1.   Midline laparotomy closure                                          muscles from somites is developmentally clear, the rectus
+          i. Sutures, suture pull-through, meshes                            muscles develop as condensations of somites. The embryol-
+         ii. Optimal midline closure                                         ogy of the rectus muscle is complex and leads to the pediat-
+    2.   Abdominal wall defect repair                                        ric conditions of gastroschisis, omphalocele, and prune belly
+          i. Umbilical and epigastric hernia                                 syndrome.4 There are three tendinous inscriptions per rectus
+
+
+
+
+                        
+<<p.494>>
+                                                                                                                       Abdominal wall anatomy and physiology                                     389
+
+
+
+  Algorithm 13.1
+
+                                                                                                                                                               Delay, weight loss
+                                                          Suture plication                                                                                        Preop botox
+                                                        Mesh abdominoplasty                       Rectus diastasis?            Much tension                    Perforator sparing
+                                                              MILOS                                                                                           anterior components
+                                                                                                                                                              Posterior components
+
+                                                                 Severe                                                   CDC 1
+                                                            rectus diastasis?
+             Suture
+          Mesh suture                                                                                                                           Acceptable tension          Still much tension
+                                                          Umbilical, epigastric
+       Preperitoneal patch
+          Onlay patch
+                                                             Mild/moderate
+                                                            Rectus diastasis
+          Mesh suture                                                                                                                               Retrorectus              Delayed closure
+         Synthetic mesh                          Non-Midline             Hernia              Midline                                                Onlay mesh                 Mesh suture
+       Bioprosthetic mesh                                                                                                                      Intraperitoneal mesh           Bridging mesh
+                                                          Much tension
+
+
+                                                                                                                                                No serosal injuries            Yes serosal
+                                                   Skin graft                                                                                    Good omentum?                   injuries
+                                            Skin closure over bowel                CDC 2,3             CDC 4
+
+                                               Acceptable tension
+                                                                                                                                                Prosthetic mesh
+                                                                                                                                                                            Bioprosthetic mesh
+                                                                                                                                                Absorbable mesh
+                                        Prosthetic retrorectus or onlay
+                                                                                                      Delayed closure
+                                 Absorbable retrorectus or retrorectus, or onlay
+                                                                                                   Fascial closure with skin
+                                  Bioprosthetic intraperitoneal, retrorectus, or
+                                                                                                           left open
+                                           onlay mesh, mesh suture
+
+
+
+Optimal hernia closure.
+
+
+
+  Algorithm 13.2
+
+                                                                                                                                               Debride, contain viscera
+                                                                                                                                                     Polyglactin
+                                                                                                                                                       IV bag
+                                         Drain in office or OR              Fluid collection?
+                                                                                                                                              Subatmospheric dressing
+
+                                                                                                                      Yes
+                                      Bowel present in                  Chronic draining sinus                                                      No
+                                                                                                               could eviscerate
+                                        hernia sac
+                                         nearby?
+                                                                                                                                                                  Frozen?
+                                                                 Yes, explore in OR
+                               No,                                                                                               Potential to
+                                                                                                       Wound
+                           explore in                                                                                            eviscerate?
+                                                               Small, not bothersome                                                                                  Yes
+                          office or OR
+                                                                 Granulate closed
+
+                          STSG                                                                                            No chance to
+                                                            Large               No                 Succus?
+                    Mobilize skin over                                                                                     eviscerate
+                         wound
+
+                                                                                                               Yes                     Chronic? Proximal diversion
+                                                                                                                                       or create ostomy with STSG
+
+                                                                                                                                   Acute?
+
+
+
+Abdominal wall soft-tissue management.
+
+
+
+
+                             
+<<p.495>>
+390               SECTION II         CHAPTER 13 • Abdominal wall reconstruction
+
+
+muscle, and these fibrous bands exist at the level of the umbi-          abdominis achieves flexion of the trunk, while ipsilateral exter-
+licus, at the level of the xyphoid process, and one inscrip-             nal oblique and contralateral internal oblique contracture causes
+tion midway between the two. The term “abdominal wall                    the trunk to twist. The transversus abdominis has a broad origin
+six-pack” should be an eight-pack, as the rectus muscles are             including the lower six costal cartilages, the thoracolumbar fas-
+noted to be each divided into four segments in muscular thin             cia, the iliac crest, and the lateral third of the inguinal ligament.
+patients. These inscriptions are thought to prevent bowstring-           With its insertion via a broad aponeurosis to the linea alba, it
+ing of the muscle with contraction (much like the pulleys of             serves to increase abdominal pressure and support the abdom-
+the finger flexor tendon sheath), as well as aiding in forward           inal viscera. Releases or incisions of either the external oblique
+flexion of the vertebral column.                                         muscle or the transversus abdominis muscle are common for
+   Between the rectus muscles is the linea alba. This “white             complex AWR and will be discussed later in this chapter.
+line” is a midline fibrous structure formed by the median                    The abdomen is best thought of as a closed cylinder exposed
+fusion of the layers of the rectus sheath. Regarded as the “cen-         to repeated bouts of elevated pressure. The bony pelvis is the
+tral tendon” of the abdominal wall, it joins the left and right          bottom of the cylinder, and the retroperitoneum represents a
+hemi-abdomens to maintain appropriate sarcomere length                   firm and unyielding back wall of the cylinder. The diaphragm is
+for the eight abdominal wall muscles thereby optimizing                  a piston causing repeated bouts of elevated pressure within the
+function.5 In nulliparous women, the linea alba is approxi-              abdomen. With each cough, Valsalva maneuver, and increase in
+mately 1.1 cm wide at the level of the third vertebral body and          core pressure, the viscera are compressed. As the bowel, omen-
+increases to over 2 cm wide after childbirth (Fig. 13.1). In men,        tum, and pre-peritoneal fat are mobile, these tissues naturally
+the rectus muscles are separated by the linea alba from the              are pushed centrifugally toward areas of lower pressure. The
+xyphoid down to approximately 2–3 cm below the umbilicus                 lateral and anterior abdominal wall provide static and active
+where the muscles join. Significant rectus diastasis can occur           centripetal force to contain the tissues. The static force is pro-
+with linea alba width of 8–10 cm in both men and women.                  vided by unyielding fascia, while the active force is provided
+   The semilunar lines exist between the lateral three abdomi-           by muscle contraction that acts to stiffen the abdominal wall.
+nal wall muscles and the rectus muscles. These fascial conden-           Hernias develop when the static and active centripetal forces
+sations extend from the ninth rib cartilage towards the pubic            of the abdominal wall are no longer sufficient to contain the
+tubercle. The location and prominence of the semilunar lines             viscera. As the counterpressure outside the abdominal wall is
+are interpreted as a sign of female abdominal wall beauty, as            low, hernias tend to enlarge over time. In the worst cases, there
+along with the linea alba these lines outline the rectus muscles.        develops a loss-of-domain, as the intra-abdominal cavity loses
+   The lateral three abdominal wall muscles allow twisting and           its compliance and is no longer able to accept back the hernia
+forward flexion of the torso. The fibers of the external oblique         contents. The importance of the pressurized cylinder concept
+and internal oblique muscles are oriented at almost 90 degrees           of the abdominal wall can be illustrated with the closure of the
+to each other – conceptually akin to the bias-ply tire on automo-        abdomen after free flap breast reconstruction. Tightening of the
+biles. Bilateral external oblique contraction along with the rectus      lower abdomen raises intra-abdominal pressure that results in
+                                                                         an epigastric bulging with decreased aesthetics.
+                                                                             Laplace’s law is important to understand when thinking
+                                                                         about AWR. The pressure inside an inflated elastic container
+                                                                         with a curved surface is inversely proportional to the radius.
+                                                                         Continuing with the concept that the abdomen is a pressur-
+                                                                         ized cylinder, the radius of the cylinder decreases from the epi-
+                                                                         gastrium to the hypogastrium. By Laplace’s law, there is less
+                                                                         tension on the abdominal wall near the symphysis pubis than
+                                                                         adjacent to the xyphoid. This may in part explain the near 0%
+                                                                         hernia risk for Pfannenstiel incisions after Cesarean section,6 as
+                                                                         opposed to the difficulties seen with suture repairs of epigastric
+                                                                         defects associated with rectus diastasis. Another example of the
+                                                                         importance of Laplace’s law for the abdomen is at the time of
+                                                                         extubation after laparotomy. The junior surgery resident “holds
+                                                                         down” the incision so that forceful coughing will not increase
+                                                                         the radius of the abdominal wall closure. By Laplace’s law, the
+                                                                         increased radius raises the tension on the abdominal wall clo-
+                                                                         sure leading potentially to an abrupt dehiscence.
+
+
+                                                                         Blood supply to the abdominal skin
+                                                                         and musculature
+                                                                         The blood supply to the abdominal wall comes from the deep
+                                                                         inferior epigastric artery and the superior epigastric artery.
+Figure 13.1 Linea alba seen both above and below umbilicus in a female   The rectus muscles receive contributions from a third set of
+undergoing an abdominoplasty for rectus diastasis.                       vessels that accompany the intercostal nerves. The lateral
+
+
+
+                            
+<<p.496>>
+                                                                                        Abdominal wall muscle function           391
+
+
+three abdominal muscles have a dual arterial system, being          genitofemoral). The branches from T7 to T12 are mixed motor
+fed via segmental intercostal and lumbar perforators as well        and sensory, while the L1 branches are pure sensory. The
+as the ascending branch of the deep circumflex iliac artery.7       sensory component of the thoracoabdominal nerves travel
+    The abdominal skin blood supply has been intensely stud-        through the rectus muscle and rectus fascia to innervate the
+ied as this tissue is used for breast reconstruction. The lower     anterior skin. “ACNES syndrome” is a compression neurop-
+abdominal skin is supplied via perforators of the deep infe-        athy of the anterior sensory nerve branches as they emerge
+rior epigastric artery and the superficial epigastric artery that   through the abdominal wall.9 Segmental sensory branches
+branch off the external iliac and common femoral arteries,          arise from the thoracoabdominal and subcostal nerves at the
+respectively. A third supply to the lower abdominal skin is         mid-axillary line to innervate the posterolateral and anterolat-
+from the intercostal artery system and from a perforator from       eral abdominal wall.
+the deep circumflex iliac artery that emerges through the              Incisions that parallel the dermatomes spare the majority
+external oblique just posterolateral to the anterior superior       of the thoracoabdominal nerves, while abdominal incisions
+iliac spine. The redundant blood supply allows for wide skin        that are either transverse or even perpendicular to the der-
+undermining common with AWR. In the upper abdomen,                  matomes (such as a Kocher incision) will cut multiple thora-
+the skin is supplied by the superficial epigastric artery and       coabdominal nerves and cause a zone of denervation medial
+segmental intercostals. Relative occlusion of the deep inferior     and inferior to the incision. The hallmark of abdominal wall
+epigastric artery from pressure created by the uterus in preg-      denervation is a loss of thickness of the rectus abdominis mus-
+nancy serves to “delay” the lower abdominal skin and open           cle when compared to the contralateral rectus muscle by CT
+communicating choke vessels. This episodic flap delay with          scan. True abdominal wall denervation can occur after full-
+pregnancy will later facilitate successful wide skin undermin-      thickness abdominal wall excisions for tumors. Spine pathol-
+ing for abdominoplasty.                                             ogy and “front/back” spine surgery can cause damage to the
+    A working knowledge of the abdominal blood flow is crit-        intercostal nerves. These true denervations can be compared
+ical to successful AWR. As will be described, surgical proce-       to so-called “denervation bulges”, where a flank incision
+dures that utilize either an anterior or posterior component        parallel to the dermatome line can result in a hernia of the
+release require maintenance of skin perforators to avoid tissue     internal oblique and transverse abdominis muscle, but with
+necrosis. The anterior component release was regarded as an         an intact external oblique.10 This condition is discussed in the
+operation with high surgical site occurrence (SSO) rates due to     section on non-midline hernias.
+the wide undermining required to release the external oblique
+muscle and fascia from the midline. As will be discussed,
+perforator preservation techniques maintain skin blood flow         Abdominal wall muscle function
+while still permitting the surgeon to perform the necessary
+releases.8                                                          Abdominal incisional hernias occur after a sutured laparot-
+    Maintenance of the deep inferior epigastric artery branch       omy closure where the tissues do not remain apposed. With
+that supplies the umbilical stalk and posterior sheath may          the muscle no longer held out at length from failure at the
+encourage the rapid incorporation of a retrorectus mesh and         linea alba closure site, all eight abdominal muscles are short-
+preserve umbilical stalk viability. A prior surgical procedure      ened and no longer at their physiologic appropriate length
+(such as a large mesh overlay) may have interrupted the pri-        where sarcomere function is optimal. The Starling curve is
+mary perforators supplying the skin, and so any subsequent          critical in understanding abdominal wall muscle physiology
+operation with a new incision could jeopardize the second-          at this point. A shortening of abdominal muscle length from
+ary blood flow. A Cesarian section, an ostomy, or even an           an incisional hernia causes a weakening of the muscle due
+inguinal hernia repair may interrupt the deep inferior epigas-      to sarcomere overlap and an inability to generate a maximal
+tric artery blood flow, and its patency needs to be confirmed       force. A loss of muscle function and strength from sarcomere
+before performance of a vertical rectus abdominis flap using        overlap is one reason for a loss of abdominal core pressure
+a CT angiogram (CTA). Successful AWR requires the solution          with incisional hernia formation. In animal models, the inter-
+of two related but independent problems – how to manage             nal oblique is noted to become shortened, stiff, and atrophic.11
+the abdominal wall, and how to manage the skin. The latter          Not only is muscle function not optimized, but there is also
+requires a knowledge of past procedures, and occasionally           a change in energy consumption with large hernias. With
+a CTA or indocyanine green intraoperative angiography to            abdominal wall contraction, rather than an isometric contrac-
+ensure adequate skin healing.                                       tion where force is generated but the muscle does not change
+                                                                    length, a large hernia allows isotonic contraction whereby the
+                                                                    muscle shortens but tone is not increased due to the viscera
+                                                                    emerging into the hernia sac. The energy consumption for iso-
+Nerve supply and innervation                                        tonic contraction is much greater than that for isometric con-
+of the muscles                                                      traction due to the visible movement of the viscera and work
+                                                                    being performed.
+The nerve supply to the abdominal wall and skin should                 There are two types of hernia repairs, and they lead to differ-
+be rather straightforward but instead has been shrouded in          ent outcomes for long-term muscle function. Primary repairs
+mystery in part due to difficult-to-remember nomenclature.          of defects theoretically restore abdominal muscle length back
+Segmental nerves that emerge from T7 to L1 to supply the            to baseline, thereby optimizing the Starling curve and muscle
+abdominal wall and skin are the thoracoabdominal nerves             function. The patching of defects with spanning (or bridging)
+T7 to T11, the subcostal nerve (T12), and the three sensory         mesh is termed a “tension-free repair”, and while this tech-
+branches that arise from L1 (iliohypogastric, ilioinguinal, and     nique converts isometric contraction to isotonic contraction
+
+
+                    
+<<p.497>>
+392           SECTION II     CHAPTER 13 • Abdominal wall reconstruction
+
+
+with a successful repair, it does not restore muscle length,        will be greater than the sum of the physical construct and bio-
+thereby leaving the muscle permanently weakened from its            logic healing. Risk factors for hernia formation include wound
+pre-hernia state. Perhaps leaving the muscle a bit weak helps       contamination, elevated BMI, surgical site infection (SSI),
+spanning meshes to remain intact by not pulling on the repair       preoperative chemotherapy, and increasing age.19 However,
+site as strongly. While animal data has supported the use of        as these risk factors (other than smoking) are difficult if not
+spanning meshes over primary repairs,12 human outcomes of           impossible to modify, current strategies have focused on the
+decreased hernia recurrence rates with direct tissue repairs        distribution of forces and lowering of tension at the STI with
+that are supported by a mesh have decreased the frequency of        either altered sewing techniques, mesh, and muscle releases
+“tension-free” closure procedures.                                  (as will be described) to decrease the likelihood of suture
+                                                                    pull-through.
+                                                                       The material of the suture, be it absorbable, slowly absorb-
+                                                                    able, or permanent, has not shown differences in the hernia
+Tissue apposition                                                   occurrence rate.20 This is comprehensible as hernias occur as
+                                                                    an early event after closure before an absorbable suture has
+Midline laparotomy closure                                          lost its tensile strength. What is critical is the tension applied
+                                                                    onto the tissues by the suture at the STI. All sutures currently
+                                                                    on the market used for laparotomy closure are circular in
+Tissue interaction with sutures                                     cross-section with diameters in the range of 350–700 microns
+Sutures are implants designed to approximate soft tissues as        (for 2-0 to number 2 sutures).21 Therefore, the forces at the STI
+well as to ligate blood vessels.13 These implants are passed        are similar, and the material of the suture may not matter.
+through tissues with a mechanically attached needle that is         New suture designs that may better distribute forces at the
+later discarded. Tension is maintained on the tissues with a        STI are in development to address the issue of suture pull-
+surgeon-created self-holding knot. The key to abdominal wall        through and to potentially decrease the rate of incisional her-
+surgery is the quality and amount of tension applied by the         nia formation.22
+surgeon during the step of compressing the tissues. Too little
+tension, and the edges of the tissues gap and dehisce, allow-
+ing underlying structures and viscera to escape their contain-
+                                                                    Optimal midline closure technique
+ment. Too much tension, and the tissue held within the suture       A classic level one study demonstrated improved outcomes
+loops strangulates and becomes scar.                                including decreased SSI and incisional hernia incidence when
+   When the overall tension on the suture is greater than the       laparotomies were closed using a suture with 5–8 mm bites and
+strength at the suture/tissue interface (STI), the suture pulls     5–8 mm travels, as compared to the standard teaching of 1 cm
+through the tissue leading to a failure of tissue apposition.       bites and 1 cm travels.23 The “small bite” closures had double
+Experimental evidence that breaking strength is lowest sev-         the number of gripping points to hold the tissue in apposition
+eral days after repair14,15 is attributed to inflammation, poly-    in comparison to large bites, causing the force at the STI to be
+morphonuclear leukocytes, and metalloproteinases. Before            halved. This is analogous to the research and improved out-
+any significant biologic healing has occurred, abrupt suture        comes of human finger tendon repairs using multiple suture
+pull-through leads to a dehiscence. Over time, as there is          strands across the repair site to distribute forces and reduce pull-
+some healing that occurs, suture pull-through within the first      through. The study using “small bites” and a high 4:1 suture
+30 days after laparotomy leads to “gap formation” between           length to wound length ratio has been replicated many times
+the medial borders of the rectus muscle. In a classic study,        and shown to decrease incisional hernia rates by 50%.24 However,
+17 of 18 patients with gapping more than 12 mm at day 30            these concepts have yet to become the standard of care.25 A com-
+after laparotomy developed an incisional hernia, while only         mon reason for not following this level 1 data is the questioned
+5% of patients with less than 12 mm of gapping did so.16 Late       applicability of the study patients with BMI equal or less than 27
+incisional hernia formation occurs because even with optimal        to a more generalized population undergoing laparotomy.
+conditions and an optimal host, a midline laparotomy inci-             Tension on the suture is of extreme importance and should
+sion closed only with sutures regains 70% of its initial strength   compress the tissues but not cause ischemic strangulation.
+approximately 6–9 months after repair.17 The scar in the area       The optimal approximation force is difficult to obtain as it is
+of gap formation remodels and thins over time, leading to a         challenging to judge the tension applied on to a suture, even
+late incisional hernia. The die is cast at the time of laparotomy   for experts.26 With running closures of the abdominal wall,
+closure, with events in the first 30 days being predictive of       placement of the 5th, 6th and 7th stitches no longer influences
+the future. Laparotomy closure is an imperfect surgical event       the force experienced at the second throw. In a continuous
+whereby the surgeon relies on a 3000-year-old design of a sur-      suture, the tension thread in the filament remains constant
+gical suture to join and bind tissues by creating scar. Unlike      only three loops away from the pulled loose end of the suture.
+bone, scar is not as strong as the tissue it replaced.              Therefore, for a single incision, there can coexist areas of ele-
+   The concept of suture pull-through is of paramount impor-        vated and depressed tension that influence the quality of the
+tance to the field of AWR. It is a physical characteristic of the   closure and subsequent wound healing.27 In animal models,
+surgical construct of tissue apposition with sutures and/or         5-hydroxyproline correlates to scar strength and is an impor-
+mesh. In the past, surgeons have concentrated on the biol-          tant component of collagen. The 5-hydroxyproline is greater
+ogy of wound healing and the slow uptick of wound strength          around the suture than in the inter-stitch zone, implying that
+in order to stratify who is at risk for suture pull-through.18      compression is indeed important to incite biologic strength.28
+A slow increase in biologic strength of the laparotomy closure      Minimally wounded tissue edges and low suture tension is
+increases the chances that the forces on the abdominal wall         associated with lower burst strength than the approximation
+
+
+                      
+<<p.498>>
+                                                                                                    Midline hernia repair         393
+
+
+of gently wounded tissue edges with appropriately tied               recurrence rates, the wound complication rate increases using
+sutures. Tissues approximated by tightly tied sutures also           these planar foreign bodies. Recurrences are more common
+have measurably less perfusion and decreased burst strength,         with suture repairs, while seromas and infections are higher
+implying that the suture tension curve is parabolic with an          when meshes are employed.38 Tissue repairs of umbilical her-
+ideal approximation force somewhere between too loose and            nias using sutures occur due to pull-through.
+strangulated.29                                                         While current guidelines suggest that mesh is beneficial,39
+   The suture material chosen is typically a slowly absorbing        umbilical and epigastric hernias present certain technical
+monofilament such as polydioxanone. The reason for this              challenges for the placement of a planar mesh. Often, the fas-
+choice is not from an SSI or incisional hernia rate, but rather      cia must be opened to physically accommodate the insertion
+because there are statistically fewer chronic draining sinuses       of the mesh deep to the defect. In addition, many surgeons
+with slowly absorbing as opposed to permanent sutures.20             wish to mobilize the preperitoneal tissues so that the mesh
+   As the incisional hernia rate with suture closure of the mid-     is not in contact with bowel, and this mobilization of fat is
+line abdomen remains stubbornly high, primary mesh aug-              mostly safely done under direct vision requiring an enlarge-
+mentation (PMA) of the closure has been rigorously tested            ment of the fascial opening. Finally, transfascial sutures are
+in randomized clinical trials.30 Placement of mesh in either         employed to hold the mesh flat and tight against the abdom-
+the retrorectus position or as an onlay was demonstrated to          inal wall. These transfascial sutures require the mobilization
+reduce the incisional hernia rate almost in half, but not at the     of soft tissues for the knot to rest against the abdominal wall.
+expense of increased complications.31 Seromas were the only          Wound healing issues after open surgery led to the develop-
+surgical site occurrence found to be statistically elevated in       ment of minimally invasive techniques for placement of mesh
+the overlay group. PMA has not yet become the standard of            with wide overlap of the hernia defect. While shown to be
+care, especially for contaminated procedures, for unclear rea-       efficacious,40 laparoscopic intraperitoneal onlay mesh (IPOM)
+sons. There could be a rationale among abdominal surgeons            procedures are not without their own risk of bowel perfora-
+to avoid any type of early wound complication and to accept a        tion, adhesion formation when the mesh is adjacent to bowel,
+later incisional hernia. There also could be hesitation to use the   and cost for additional equipment set-up.
+technique from consideration of a potential intra-abdominal             The optimal method of repair of umbilical and epigastric
+complication leading to a requirement of mesh removal and            hernias at the time of abdominoplasty is an unresolved issue.41
+a future inability to access the previously dissected tissue         Small defects can be treated at the time of rectus diastasis
+planes.32                                                            repair. After abdominal skin flap elevation and disinsertion of
+   Optimization of the patient prior to surgery may be one of        the umbilical stalk from this flap, a careful opening of the her-
+the best means to increase the odds of a successful laparot-         nia sac is performed with an incision paralleling the length of
+omy and incisional hernia closure. Termed “prehabilitation”,         the umbilical stalk. After excision of preperitoneal fat, a single
+patients are enrolled in prescribed respiratory and exercise         suture taking a small bite can be used to close the defect. The
+interventions prior to surgery, and these interventions have         majority of the stalk remains still connected to the abdominal
+been shown to decrease overall morbidity and pulmonary               wall. A standard rectus diastasis plication above and below
+complications for patients undergoing laparotomy33 and high-         the umbilical repair is performed to offload and imbricate the
+risk hernia repairs.34 When possible, weight loss and preop-         repair. This has the highest chance of maintaining umbilical
+erative botulinum toxin35 placed under ultrasound guidance           stalk viability while decreasing the chance of enlargement
+can decrease the tension at the STI to influence suture pull-        of the umbilical defect. This technique has a low to moder-
+through and incisional hernia formation.                             ate chance of necrosis of the umbilical stalk. When the stalk
+                                                                     does not appear viable, it can be excised and recreated using
+                                                                     locally created skin flaps.42 Epigastric hernias do not have the
+                                                                     confounding issues of aesthetics and viability of a tissue stalk.
+Midline hernia repair                                                They can be repaired primarily, and the suture plication of the
+                                                                     rectus diastasis then reinforces the closure.
+Umbilical and epigastric hernia repair                                  Larger umbilical and epigastric defects can be treated
+                                                                     using a laparoscopic IPOM approach at the time of abdomi-
+Repair of umbilical and epigastric hernias is a “minor” yet          noplasty.43 However, the idea that the intra-abdominal mesh
+common surgical procedure. Proponents of simple suture               is placed and then the rectus diastasis plicated over the mesh
+repair, open repair with meshes, open repair with prefabri-          could theoretically cause a wrinkle or fold in the mesh that
+cated mesh patches, laparoscopic repair, and even robotic            could become problematic over time. An alternative is to
+repair exist. Common to these procedures is a desire to achieve      “float” the umbilicus at the time of hernia repair by transec-
+a lasting fascial closure with a minimum of pain, postopera-         tion of the base of the stalk for exposure of the hernia defect
+tive surgical site occurrences, readmissions, and recurrences.       for either a suture plication or a mesh repair. This technique
+   Studies demonstrate that the recurrence rate for an open          achieves less of a correction of the skin and subcutaneous
+sutured repair of a small umbilical or epigastric hernia less        tissues so that the umbilicus is not unnaturally lowered. The
+than 2 cm wide is 5.6% within 21 months after the index proce-       “endoscopic assisted mini- or less-open sublay” (EMILOS)
+dure. In comparison, a mesh repair for a similarly sized small       technique has been successfully used to repair umbilical/
+umbilical hernia led to a 2.2% reoperation rate.36 A smaller but     epigastric hernias along with rectus diastasis by placement of
+more heterogenous study that reviewed 266 sutured umbilical          a retrorectus mesh in large patient series.44 However, signif-
+hernia repairs found a 7.5% recurrence rate, while 126 mesh          icant tightening of the abdominal muscles and skin excision
+repairs recurred 5.6% of the time, with over 50 months of fol-       is not a standard part of this minimally invasive procedure.
+low-up for each group.37 While mesh seems to reduce hernia           Finally, a “mesh abdominoplasty” has been described that
+
+
+                    
+<<p.499>>
+394           SECTION II      CHAPTER 13 • Abdominal wall reconstruction
+
+
+repairs small hernias, repairs the rectus diastasis that leads to    (BioA Tissue Reinforcement, W. L. Gore), and a co-polymer
+these defects, and tightens the abdominal contour with a well-       combination of polyglycolide:polylactide:polytrimethylene
+fixed retrorectus mesh.45                                            carbonate (TIGR Matrix, Novus Scientific).51 As these slowly
+                                                                     absorbable meshes eventually disappear, they should not
+Midline incisional hernia repair                                     become associated with the long-term issues of extrusion and
+                                                                     fistula formation seen with permanent meshes. However,
+                                                                     when the foreign body is absorbed, the foreign body reac-
+The need for mesh                                                    tion similarly is thought to disappear,48,52 and so the strength
+Many options exist for the repair of midline incisional her-         of the repair should peak at 70% of the original abdominal
+nias, especially in the elective situation with good overlying       wall strength. The length of time required for the mesh to
+skin and in clean surgical fields. Sutures alone are insufficient    remain present to achieve a lasting closure is not established.
+for the repair of midline incisional hernias with level one evi-     Long-term studies are necessary to examine whether these
+dence in a randomized clinical trial of a 42% hernia rate for        absorbables encourage the native tissues to remain strong and
+sutures as opposed to 24% for spanning mesh for hernias up           durable in the prevention of recurrent hernia.
+to 6 cm in width at 3 years.46 In the same study, additional             Like slowly absorbable synthetic meshes, biologic meshes
+follow-up at 10 years documented a 63% recurrence rate for           were developed for hernia repair surgery to decrease surgi-
+sutures, while bridging mesh failed 32% for those patients.47        cal complications, especially in contaminated fields. Initially
+Meshes are necessary for the repair of midline incisional her-       touted as the first step in the tissue engineering of a new
+nias because sutures alone are not sufficient to distribute the      abdominal wall, biologic meshes no longer are regarded as
+high-tension internal forces of the abdominal wall and to not        able to permanently bridge an abdominal wall defect. Made
+suffer pull-through. Other surgical disciplines such as ortho-       from porcine, bovine, or human tissues, biologic meshes are
+pedics perform high-tension internal closures and yet avoid          the most expensive abdominal wall support device. Porosity
+the use of meshes. However, orthopedics can use splints and          in the implant allows fibrovascular incorporation that renders
+casts to protect the new repairs until biologic healing takes        the mesh perhaps more forgiving in a contaminated field.53
+place. No such splints or casts (other than potentially bot-         When “off-the-shelf” bioprosthetic meshes are not available,
+ulinum toxin) are possible to alleviate the tension after an         fascia lata can be harvested from the outer thigh of the patient.
+abdominal wall closure.                                              These grafts have good durability for abdominal wall closures
+                                                                     (and perhaps even better than xenografts) but are limited in
+                                                                     size to approximately 10 × 18 cm and can experience suture
+Mesh types                                                           pull-through from the longitudinal orientation of the collagen
+Meshes are implants used for the repair of hernias and other         fibers. Morbidity of harvest including seromas of the donor
+tissue defects that require the addition of a reinforcing material   site and the need for long-term drains are another reason
+for tissue support. Meshes are made from multiple different          deterring routine use.54
+permanent, absorbable, and biologic sources to provide vari-
+ous types of properties after implantation. The most common
+surgical mesh is made from polypropylene, a material that            Mesh coatings, mesh placement,
+is thought to be biocompatible due to its construction from
+repeated carbon and hydrogen atoms.48 Other porous per-
+                                                                     and fibrovascular ingrowth
+manent meshes are constructed from polyester filaments or            The total strength of a hernia repair with mesh is the strength
+polyvinylidene fluoride (PVDF). Implant porosity is thought          of the construct (mesh plus sutures), added to the strength
+to influence and modulate the foreign body reaction (FBR),49         of biologic healing. As mentioned previously, fibrovascular
+with pore size greater than 1 mm being an important number           incorporation of the mesh filaments serves to augment the
+to limit bridging scar and soft-tissue contracture of meshes.50      total construct strength by locking the mesh into place. The
+An alternate strategy to the use of large pores to decrease the      scar formation encouraged by the FBR is potentially a double-
+FBR is the use of smooth meshes with essentially zero poros-         edged sword if it causes unwanted fibrosis of the bowel. The
+ity such as expanded polytetrafluoroethylene (e-PTFE). A             IPOM procedure lines the peritoneal surface of the abdomi-
+problem with these microporous meshes is the wrinkling and           nal wall with mesh using minimally invasive techniques of
+encapsulation (as opposed to incorporation) that occurs as a         laparoscopy or robot surgery. The mesh is held in place with
+response to implantation. These microporous meshes must              “tackers” that are fixed through the mesh into the abdomi-
+be completely removed when they become infected, limiting            nal wall. While the abdominal wall side of the mesh needs
+their current usefulness in AWR.                                     to create scar, the side of the mesh touching bowel needs be
+   Meshes add strength to the repair, either by the sutures          coated or otherwise non-fibrogenic so that bowel adhesions
+that fix them into place, or by their large size where friction      do not clinically occur. Composite bilaminar meshes were cre-
+between the mesh and the tissue bed where they are placed            ated for this purpose, as were coated meshes with a barrier
+serves to prevent movement. Soon after implantation, the             found only on one side. IPOM procedures are relatively pain-
+mesh filaments become micro-encapsulated by scar, adding to          free and with low infection rates due to the reduced need to
+the overall strength. Meshes therefore are scar scaffolds that       manipulate and suture soft tissues. Long term, IPOM repairs
+guide the body’s natural tendency to surround and wall-off           may not be as durable as other mesh repairs due to the mesh
+foreign materials. Bioabsorbable meshes are structures that          only incorporating well on one side. Alternatives to intraper-
+slowly degrade over time and transfer the load to native tis-        itoneal placement are meshes that are sutured or glued to the
+sues. Bioabsorbable meshes include poly-4-hydroxybutyrate            anterior rectus fascia as onlay meshes underneath the subcu-
+(Phasix, BD), a co-polymer of glycolide:trimethylene carbonate       taneous tissues. These onlay meshes do not require special
+
+
+                       
+<<p.500>>
+                                                                                                                Midline hernia repair                   395
+
+
+coatings and have minimal to no risk of bowel adhesions. As
+discussed with primary mesh augmentation (PMA) for lapa-
+rotomy closures, onlay meshes have the requirement for wide
+soft-tissue elevation for placement and are therefore prone to
+seromas and other wound healing issues. The most favored
+mesh position is in the retrorectus space. The posterior fascia
+and rectus muscles sandwich the mesh, encouraging a rapid
+fibrovascular incorporation perhaps not present for the other
+two mesh locations. Standard uncoated meshes do well in this
+space, and in fact the use of a barrier coated mesh is associated
+with increased complications.55
+
+Optimal hernia closure with mesh (Algorithm 13.1)
+Minimally invasive and robotic procedures were developed
+in order to minimize soft-tissue complications associated
+with incisional hernia repair. However, as these two surgical
+approaches employ large sheets of mesh to effect a repair, the
+plastic surgery open procedures that can deal with deficits
+or excesses of skin and that employ fewer resources (such as
+video towers and robots) will remain relevant and important
+for patient care.
+   Indications for repair of incisional hernia include pain,
+bowel obstruction, and increasing size. Large hernias are
+associated with a loss of core strength and increased abdom-
+inal muscle work. Some patients complain of bowel issues             Figure 13.2 Patient with an open abdominal wound after elective hernia repair
+                                                                     using the transverse abdominis release and an absorbable mesh placed from mid-
+and constipation that were not present before the hernia was         axillary line to mid-axillary line using minimally invasive techniques. After multiple
+noticed. The mere presence of an incisional hernia is not an         procedures, the mesh became infected and was removed leaving this wound.
+absolute indication for surgery – the risks and benefits to the
+patient need to be weighed and compared. The optimal repair
+is one that dramatically benefits the patient’s quality of life,
+but with a minimum of risk.
+   Elective hernia repairs can be performed with low complica-
+tion rates both immediately after surgery and in the long term.
+Primary outcomes when analyzing hernia papers include the
+hernia recurrence rate and surgical site occurrence (SSO).
+Secondary outcomes include infection, pain, and aesthetics.
+Avoidance of bowel issues including adhesions and entero-
+cutaneous fistula is important. A final issue that is difficult to
+characterize is the ability to salvage a complication should it
+occur and provide a means for a later abdominal wall recon-
+struction (Figs. 13.2 & 13.3). The hernia repairs with the best
+outcomes close the abdominal defect primarily and support
+the closure in some way with a mesh. Bridging repairs where
+an element of the abdominal wall does not cover the mesh and
+the repair depends on the strength of the mesh attachment to
+the abdominal wall have higher complication and recurrence
+rates.56
+   An assessment needs to be made preoperatively on whether
+to fix just the defect, or to reconstruct the entire laparotomy
+incision and associated rectus diastasis. “Spot” repairs typi-
+cally utilize intra-abdominal or preperitoneal meshes that are
+inserted much like an umbilical hernia repair with four corner
+transfascial sutures and a closing of the defect over the mesh.
+Once a laparotomy incision develops a noticeable hernia, the         Figure 13.3 The same patient as in Fig. 13.2 after wound closure with a split-
+entire closure becomes circumspect and should be recon-              thickness skin graft. Scar now exists widely across the abdominal wall. It is unlikely
+structed, especially if rectus diastasis is present. Incisional      that he will be able to undergo a secondary hernia repair.
+hernias commonly occur due to laparotomy incisions made
+through the thinned fascia of rectus diastasis (Fig. 13.4).          mesh ends at the inferior or superior aspect of the repair. In
+Retrorectus meshes are not used for “spot” repairs, because          general, the longer repairs better distribute forces and are
+there is always a weak area at the transition point where the        associated with lower recurrence rates than “spot” repairs.
+
+
+
+                    
+<<p.501>>
+396                 SECTION II           CHAPTER 13 • Abdominal wall reconstruction
+
+
+
+
+                                                                                       Figure 13.5 Midline excision and skin flap elevation demonstrating incisional
+                                                                                       hernia and significant rectus diastasis.
+
+
+
+
+Figure 13.4 Incisional hernia that occurred at the extraction site for a robot
+prostatectomy. The abdominal wall incision was made in the center of a zone of
+rectus diastasis. In this patient, the entire midline abdominal wall will need to be
+reconstructed.
+
+
+Surgical technique for clean open midline
+incisional hernia repair
+A preoperative CT scan is extremely helpful because it can
+identify the width of the hernia defect, rectus diastasis, and
+any unexpected lateral hernias not appreciated on physical
+examination. In the operating room, the skin incision is typi-
+cally made where the midline tissues are softest and most pli-
+able. That is typically over the hernia itself, though it may also
+be above or below the hernia in unscarred tissues. The hernia
+sac is entered permitting the complete dissection of bowel and                         Figure 13.6 The retrorectus space is developed for the length of the abdominal
+omentum off the posterior aspect of the sac and the abdomi-                            wall, and the posterior sheath is closed to exclude bowel from the mesh.
+nal wall. For patients without bowel issues, the procedure can
+remain in two dimensions along the abdominal wall and does
+not require a three-dimensional procedure to lyse bowel adhe-
+sions or to examine the abdominal viscera.
+   After protecting the viscera, soft tissues are elevated off the
+linea alba and rectus muscle to clear 4 cm wide region of ante-
+rior rectus fascia (Fig. 13.5). The retrorectus space is opened
+from the xyphoid down to several centimeters below the
+umbilicus where the rectus muscles naturally join (Fig. 13.1).
+Intercostal nerves are identified and protected, as are the blood
+vessels from the deep inferior epigastric artery that travel to
+the umbilicus and posterior sheath. After suture closure of the
+posterior sheath (Fig. 13.6), a 7.5 cm wide uncoated macropo-
+rous polypropylene mesh (Fig. 13.7) is inset flat and tight tak-
+ing bites 4 cm from the medial border of the rectus muscle. A
+tongue of mesh is placed into the space of Retzius but not inset
+to avoid injury and/or compression of the deep inferior epi-
+gastric artery. The sutures are snapped long, and then tied after                      Figure 13.7 A 7.5 cm narrow well-fixed mesh is in the process of being sutured in
+all are placed (Fig. 13.8). This maneuver facilitates the spacing                      place. The sutures are placed and snapped long for later tying.
+
+
+
+
+                               
+<<p.502>>
+                                                                                                                              Midline hernia repair                  397
+
+
+
+
+Figure 13.8 The mesh is now secured with transfascial sutures into the retrorectus
+space.
+
+
+of suture bites and allows the identification and avoidance of                       Figure 13.9 Lateral incision at inferior aspect of rib cage made to perform anterior
+                                                                                     components release with perforator preservation. The medial most fibers of the
+intercostal nerves. Tying the sutures after they are all placed                      external oblique muscle are visible.
+helps to avoid tissue tearing while strong tension is applied
+to close the defect. The medial border of the rectus muscles is
+closed over the mesh to create a direct supported (as opposed                        domain”.59 The patient and their family is encouraged to per-
+to bridging) repair. The hernia sac and excess midline tissue is                     form their own stretching exercises by having the patient lie
+excised to decrease the potential space for a seroma, to remove                      supine and to have the hernia manually pushed back into the
+scar, to excise tissue with decreased vascularity, and to decrease                   abdomen.
+the need for quilting sutures between the skin and the abdom-                           In the operating room, two very different procedures are
+inal wall. The skin is closed over drains that remain until pro-                     performed to improve compliance and to restore the lost
+ducing less than 30 cc each. A deep drain in the retrorectus                         domain. The anterior components release is a surgical procedure
+space is not typically necessary with this narrow mesh tech-                         performed at the time of hernia repair whereby the exter-
+nique. Postoperative care focuses on pain management, bowel                          nal oblique muscle and fascia is divided. While the original
+rest until there is a return of bowel function, early ambulation,                    description of the procedure also detailed releases of the pos-
+and deep vein thrombosis prophylaxis. With these maneuvers,                          terior rectus fascia and even the internal oblique muscle,60 a
+the hernia recurrence rate is zero with 2-year follow-up and the                     release of just the external oblique muscle and fascia is not
+SSO/SSI rate is 8%57 (Video 13.1 ).                                                  associated with the development of lateral hernias. In order
+                                                                                     to avoid troublesome postoperative complications from ele-
+                                                                                     vation of large skin flaps to access the insertion of the exter-
+Surgical technique for clean midline incisional                                      nal oblique muscle and fascia into the anterior rectus fascia,
+                                                                                     perforator preserving techniques were developed.61 Through a
+hernia repair under tension                                                          6-cm transverse incision located at the inferior aspect of the
+Compliant abdominal walls exist after significant weight                             rib cage, dissection down to the semilunar line is performed
+loss, multiple pregnancies, peritoneal dialysis, and treated                         typically through unscarred and relatively thin adipose tissue
+ascites. Stiff abdominal walls exist after sepsis, lateral surgi-                    (Fig. 13.9). Blunt elevation with a Deaver 1-inch retractor
+cal incisions/scar, longstanding hernias, and radiation. The                         exposes the semilunar line (Fig. 13.10). The external oblique
+compliant abdominal wall can be tightened with sutures, as                           muscle and fascia is divided from far above the rib cage to just
+is commonly done with abdominoplasty. In comparison, stiff                           inferior to the level of the anterior superior iliac spine with
+abdominal wall muscles resist movement and are prone to                              this incision. A complete release to the symphysis pubis can
+pull-through and surgical failure when repaired under exces-                         be achieved via dissection creating a suprapubic soft-tissue
+sive tension. Preoperative and intraoperative maneuvers                              tunnel. By cutting the external oblique and bluntly mobiliz-
+must be employed for stiff abdominal walls where the trans-                          ing the internal oblique muscle, the lateral abdominal wall
+verse separation of the medial border of the rectus muscle is                        gains compliance and tension on the rectus complex allows
+over 6–8 cm. Preoperatively, patients are encouraged to lose                         it to come to the midline (Figs. 13.11 & 13.12). The trans-
+weight. Onabotulinumtoxin A (Botox, AbbVie, Lake Bluff, IL)                          verse incision heals well, as the medial movement of skin
+150 units a side can be injected by interventional radiology.58                      to achieve the hernia repair naturally closes these incisions
+Pneumoperitoneum can be established to reverse the “loss of                          (Figs. 13.13–13.15). Postoperatively, the increased abdominal
+
+
+                          
+<<p.503>>
+398                SECTION II          CHAPTER 13 • Abdominal wall reconstruction
+
+
+
+
+                                                                                       Figure 13.13 Oblique view of a patient with a wide midline incisional hernia.
+
+
+
+
+Figure 13.10 A narrow Deaver retractor with blunt retraction exposes the entire
+semilunar line for release of the external oblique muscle and fascia.
+
+
+
+
+                                                                                       Figure 13.14 CT scan of Fig. 13.13 showing 12.7 cm of separation of medial
+                                                                                       borders of rectus muscles.
+Figure 13.11 Massive hernia with visible skin-grafted bowel and diverting colostomy.
+
+
+
+
+                                                                                       Figure 13.15 One-year postoperative oblique view after retrorectus mesh repair
+Figure 13.12 Repaired hernia with restoration of lost domain. Note the healing of      and perforator sparing anterior components release through lateral incisions. Note
+the transverse incisions used for perforator sparing anterior components release.      excellent healing of transverse incision.
+
+
+                             
+<<p.504>>
+                                                                                                             Midline hernia repair        399
+
+
+wall compliance limits elevation in abdominal pressure to                     incision and skin flap elevation permit access to the lateral
+decrease the chance of compartment syndrome. After the                        aspect of the mesh for placement of transfascial sutures to pull
+anterior component release, the midline is closed using a nar-                the oblique muscles back towards the midline and decrease the
+row well-fixed retrorectus mesh as described above for clean                  width of the stretched rectus muscles, thereby decreasing
+cases. In contaminated cases where a permanent prosthetic                     the distance between the semilunar lines and tightening the
+planar mesh is often avoided, the midline is closed using                     lower abdomen.
+either an absorbable mesh, bioprosthetic mesh, or a mesh                         The anterior components release and the posterior TAR
+suture as will be described.                                                  release are both effective at improving abdominal wall com-
+   Wide skin flap elevations for performance of an anterior                   pliance and treatment of complex AWR, but the procedures
+components release without perforator preservation can lead                   do so in very different ways. The anterior release, especially
+to devastating complications of total skin loss, especially                   with perforator preservation/lateral incisions, is quick and
+when there has been loss of lumbar intercostal vessels after                  can be performed in as little as 10–15 minutes. The posterior
+an aortic aneurysm repair (Fig. 13.16). In comparison, the                    component release takes longer, requires dissection of nerves,
+posterior components release, also known as the transversus                   and is technically more challenging so as not to create a lateral
+abdominis release (TAR), does not require the elevation of                    hernia.63 The anterior release mobilizes skin towards the mid-
+skin flaps and can be performed using minimally invasive or                   line better than the posterior release, and so midline scar can
+robotic approaches.62 It has become the procedure of choice                   be excised in the former but not the latter. The posterior com-
+for many hernia surgeons. Posterior component releases                        ponent release creates a rounded abdomen in cross-section,
+increase abdominal wall compliance by development of the                      while maintenance of the semilunar line leaves the anterior
+retrorectus space, and then continuing a dissection laterally                 release abdominal wall more natural in appearance. The big-
+across the semilunar line to disinsert the transversus abdom-                 gest issue is abdominal wall weakening with the TAR release
+inis muscle. This surgery can be thought of as a peripheral                   at the semilunar lines that requires placement of a large sheet
+nerve dissection. Lateral to the semilunar line, the intercos-                of polypropylene mesh even 1200 cm2 in size.64 In compari-
+tal nerves travel between the transversus abdominis and the                   son, the anterior release does not destabilize the semilunar
+internal oblique muscles. As the nerve approaches the mid-                    lines and the midline tissues can be closed with sutures and
+line, there is a complex fascial condensation, and the nerves                 without a mesh if necessary. Typically for clean cases, anterior
+are identified as they emerge through the posterior rectus fas-               releases are still closed using a 7.5 cm wide retrorectus mesh.
+cia. A dissection that connects the multiple intercostal nerves               For a 30 cm long abdomen, this calculates to 225 cm2 of mesh.
+as they emerge through this fascial layer serves to release the               Considering weakening of the abdominal wall that then
+transversus abdominis muscle, allowing the placement of a                     requires a reinforcing mesh, it does make sense that medial
+large mesh from mid-axillary line to mid-axillary line. The                   movement of the rectus muscles is greater with the posterior
+friction between the tissue planes and the large mesh allow                   release than the anterior release.65 Despite the requirement
+it to be placed with minimal fixation, thereby decreasing                     for a large mesh, the TAR release is shown to have acceptable
+postoperative pain. Posterior releases are especially useful                  patient-reported outcomes without a difference compared
+for bulges that occur after abdominally based free flap breast                to retrorectus mesh patients without the posterior release.66
+reconstruction (Figs. 13.17 & 13.18). Rather than an unfixed                  However, the preference between anterior and posterior com-
+mesh as is typically done for TAR repairs, the prior transverse               ponent releases is debated, with different groups choosing
+                                                                              one over the other procedure.67
+
+
+                                                                              Surgical technique for clean-contaminated,
+                                                                              contaminated, and dirty midline hernias
+                                                                              Of all the aspects of complex AWR, the topic of how best to
+                                                                              close an incisional hernia in a potentially contaminated field is
+                                                                              the most controversial. Laparotomies are closed with sutures
+                                                                              as there is no need for soft-tissue elevation and no bridges are
+                                                                              burned for a subsequent procedure. In comparison, the closure
+                                                                              of a clean-contaminated, contaminated, or dirty incisional her-
+                                                                              nia (Centers for Disease Control and Prevention [CDC] grades
+                                                                              2, 3, and 4) is under tension and has undermined skin flaps
+                                                                              that need to heal despite the presence of bacteria. The surgeon
+                                                                              needs to close the abdomen and contain the viscera to prevent
+                                                                              evisceration with a low postoperative complication rate and
+                                                                              a low long-term hernia recurrence rate. If mesh is used and
+                                                                              there is a bowel complication or deep infection necessitating
+                                                                              mesh removal, the surgeon needs to have a plan to salvage the
+                                                                              situation. Figures 13.2 and 13.3 illustrate a patient who had a
+                                                                              contaminated incisional hernia and then developed a postop-
+                                                                              erative deep space infection after a TAR release that employed
+Figure 13.16 Patient with full-thickness abdominal skin loss after anterior   a large prosthetic mesh at the time of his index procedure. His
+components release without perforator preservation.                           mesh was removed, and the abdominal viscera underwent a
+
+
+                           
+<<p.505>>
+400                SECTION II          CHAPTER 13 • Abdominal wall reconstruction
+
+
+
+
+Figure 13.17 Lower abdominal painful bulge after bilateral DIEP flap tissue harvest.
+
+
+
+
+Figure 13.18 Postoperative view one year after reconstruction using posterior component release.
+
+
+delayed skin graft for closure. His abdominal wall is stiff, non-                           cases are typically not elective surgeries with pre-existing
+compliant, and with thick scar between tissue planes. There is                              hernia defects, but rather complicated bowel surgeries
+no obvious way to achieve an abdominal wall reconstruction                                  that result in visceral swelling and an inability to close
+in the future.                                                                              the abdominal wall. Temporary abdominal closures
+a. Open management techniques: Abdominal wall skin and                                      should be easy to apply, not cause significant tissue
+     muscle defects that are left open for reasons of tension                               damage when in place, and be easy to remove. Materials
+     or sepsis are termed “open abdomens”.68,69 Additional                                  used to contain the viscera and prevent evisceration
+     reasons to leave the abdominal wall open include                                       include the skin, absorbable meshes such as polyglactin,
+     planned second looks, trauma with an unclear zone of                                   and even the smooth surface of an intravenous fluid
+     injury, and abdominal compartment syndrome. These                                      bag. Sub atmospheric pressure dressings have become
+
+
+
+                             
+<<p.506>>
+                                                                                                    Midline hernia repair        401
+
+
+     more common to help with the removal of fluid. An                    bioprosthetic mesh in grade 2–4 defects. While the use
+     early decision needs to be made whether the wound is                 of bioprosthetic mesh has decreased in many centers
+     eventually closeable or not. Serial closure with sutures             due to concerns of increased SSO and cost, long-term
+     after the resolution of sepsis and edema is the most                 hernia rates when used to support a contaminated
+     common approach for the damage control abdomen.                      fascial closure are reported from a low of 8.3% at 5
+     Patching the abdominal wall defect closed with a                     years76 to 48% at 42 months77 by different centers. One
+     bioprosthetic mesh and closure of the skin on top is                 advantage of bioprosthetic mesh is that it can be placed
+     feasible in many instances but results in high rates of              against bowel and does not require the opening of the
+     abdominal wall hernia.70,71 Placement of a bioprosthetic             retrorectus space for positioning.
+     bridging mesh and expecting a later incisional hernia           e.   Retrorectus or overlay absorbable synthetic mesh with or
+     does not open any additional tissue planes and burns                 without an anterior or posterior component release: Like the
+     no bridges for a later reconstruction. For this indication,          use of a bioprosthetic mesh, the use of an absorbable
+     bioprosthetic meshes continue to have a role to play in              synthetic mesh can support the repair site to decrease
+     AWR.                                                                 hernia occurrence but will disappear over time to avoid
+b.   Suture closure with or without an anterior component release:        the creation of additional problems. The Cobra study
+     Of all the treatments, a suture closure with or without a            was a longitudinal prospective trial on the use of BioA –
+     components release requires the least opening of tissue              a synthetic mesh that is absorbed in 6–7 months.78
+     planes, maintains the best tissue vascularity (especially            In this study, the mesh was predominantly used in
+     when perforator preservation is performed), and                      contaminated cases (as opposed to clean-contaminated)
+     achieves the dual goal of closing the abdominal wall and             and placed in the retrorectus space. The majority of
+     closing the skin. The abdominal skin expanded by the                 patients had a posterior release, but some had an
+     hernia sac is made redundant by midline approximation                anterior release. The hernia rate was 17%, and the SSI
+     of the rectus muscles and can be resected on its medial              rate was 18%. Postoperative infections were associated
+     border. Unsupported suture closures of abdominal                     with increased hernia rates. Phasix as a material lasts
+     defects even despite anterior component release have                 longer with slower degradation that takes years to
+     recurrence rates of 23% at 14 months.72                              occur.79 Pooled studies demonstrate an SSI rate of 15.2%
+c.   Retrorectus permanent mesh with or without an anterior or            and a hernia recurrence rate of 6.1% when used in a
+     posterior component release: The safe and effective use of           contaminated field, though even in this pooled analysis
+     large sheets of mesh at the time of laparotomy closure               from the literature there were only 33 patients.80 Studies
+     in clean-contaminated, contaminated, and even dirty                  are ongoing to determine if hernias will become
+     wounds has recently been published in a large series.73              manifest after the mesh is reabsorbed, 12–18 months
+     In 402 patients when a permanent mesh was used, 52%                  after placement. The appropriate time to assess for
+     of the patients were clean-contaminated (CDC 2), 42%                 hernia recurrences is 1–2 years after mesh absorption –
+     were contaminated (CDC 3), and 6% were infected                      and for Phasix this would be a 3- to 4-year follow-up
+     (CDC 4). The surgical site infection rate was 14.2%                  period.
+     for these permanent mesh patients. Only five of the             f.   Mesh suture closure of defect with or without an
+     permanent mesh patients had their mesh removed (just                 anterior component release: A new method of tissue
+     over 1% of cases), and the long-term incisional hernia               approximation was created to limit suture pull-through
+     rate was 15.2%. The problem with this technique is the               while at the same time to achieve some elements of
+     poor salvage potential for those patients who require                mesh support of the repair site. Mesh is used as a
+     their mesh to be removed, and the difficulty in hernia               suture for tissue approximation.81 The mesh is threaded
+     re-repair for the 15.2% of patients who have already                 through the tissues and tied to itself to maintain tension
+     had placement of a retrorectus mesh. The findings of                 (Figs. 13.19–13.23). Tissue dissection is minimized,
+     the above paper were supported by a recent systematic                and no new tissue planes are opened so that tissue
+     review that compared the outcomes of contaminated                    vascularity is maximized. The small filaments of the
+     incisional hernia repair with permanent mesh and                     mesh undergo standard microencapsulation by the
+     absorbable mesh. SSO, SSI, unplanned operation, and                  tissues, and so the mesh acts as a scar scaffold to
+     hernia occurrence all had more favorable outcomes with               support the repair. If an infection of the implant were to
+     permanent as opposed to absorbable meshes.74                         occur, the knot remains immediately under the incision,
+d.   Retrorectus or overlay bioprosthetic mesh with or without            facilitating an office removal. Acceptable SSO of 27%
+     an anterior or posterior component release: The idea of use          and a hernia rate of 6% at 11.8 months were reported for
+     of a bioprosthetic mesh was promoted in an influential               contaminated midline defects.82
+     position paper by the Ventral Hernia Working Group
+     (VHWG) on the treatment of incisional hernias in
+     high-risk patients.75 VHWG grade 2 hernias were in              Flank hernias
+     patients with comorbidities such as smoking, while
+     VHWG grade 3 hernias were in CDC 2 and 3 situations             Flank hernias are regarded as surgical challenges due to their
+     with bacteria present. VHWG grade 4 hernias were                relatively rarity, suture tearing through soft muscle, need for
+     contaminated and clinically infected cases. The paper           bone fixation, and complex anatomy.83 Both open and mini-
+     suggested that there were potential advantages such             mally invasive techniques have been described,84 using either
+     as resistance to bacterial colonization for use of a            large permanent prosthetic or bioprosthetic materials for
+
+
+
+                     
+<<p.507>>
+402               SECTION II         CHAPTER 13 • Abdominal wall reconstruction
+
+
+
+
+Figure 13.19 38-year-old male with 9-month history of infected umbilical hernia
+mesh. The polypropylene mesh has just been excised.                               Figure 13.21 The mesh suture has been tied.
+
+
+
+
+Figure 13.20 Strips of mesh used as a mesh suture are used to reapproximate the   Figure 13.22 Incision closure using “pumpkin-teeth” flap design for creation of a
+medial borders of the rectus muscle.                                              neo-umbilicus90 (Video 13.2 ).
+
+
+closure.85 While many believe that denervation of the mus-                        that a primary repair with strips of mesh used as a suture can
+culature occurs leading to these defects, a close inspection of                   directly repair these defects without large preperitoneal dis-
+CT scans demonstrates that flank hernias are often hernias of                     sections (Figs. 13.24–13.28). When necessary, the mesh strips
+the internal oblique and transversus abdominis muscles, with                      can be directly fixed to the iliac crest through drill holes (as
+an intact external oblique.86 This is especially true when the                    opposed to bone anchors) when the lateral abdominal wall
+incision parallels the dermatome lines. Recent literature exists                  musculature is disrupted from its origin.87
+
+
+
+                            
+<<p.508>>
+                                                                                                                                  Midline hernia repair                    403
+
+
+
+
+                                                                                       Figure 13.25 Lateral abdominal wall defect exposed. There is good abdominal wall
+                                                                                       above and below the defect, and so drill holes through the iliac crest are not necessary.
+Figure 13.23 Final appearance at 6 months after surgery
+
+
+
+
+                                                                                       Figure 13.26 Strips of mesh used as a mesh suture are placed across the defect
+
+
+
+
+Figure 13.24 Lateral flank hernia after motor vehicle accident. The patient required
+a left colostomy and spine stabilization due to the accident.
+
+
+Abdominal wall soft-tissue management
+(Algorithm 13.2)
+A prime contributor to the development of an incisional her-
+nia after laparotomy is the development of a postoperative
+wound infection. Infections delay the normal progression of
+wound healing and limit the uptick of biologic strength to the
+repair. Persistent forces at the suture/tissue interface cause pull-
+through, gap formation, and eventually an incisional hernia.
+   The first step in complex AWR is to close all wounds
+when possible. Wound closure allows the tissues to soften                              Figure 13.27 Mesh strips are tied down to achieve tissue approximation.
+
+
+                           
+<<p.509>>
+404               SECTION II          CHAPTER 13 • Abdominal wall reconstruction
+
+
+
+
+Figure 13.28 Preoperative image (left) and postoperative image (right) taken two years after the procedure.
+
+
+
+and become more pliable, allowing dissection without inad-
+vertent bowel injury (Video 13.1 ). AWR can then occur in
+a clean CDC grade 1 field, thereby decreasing the chances
+of an infection. Occasionally, wounds are so small that they
+can be simply excised at the time of AWR, and at other times
+such as for infected prosthetic mesh the wound cannot be
+treated without a full laparotomy. With these types of excep-
+tions to the rule, it is generally preferable to close wounds
+before complex AWR.
+    Established abdominal wall wounds are treated carefully
+so as not to create an enterocutaneous fistula. Foreign bodies
+and chronic draining sinuses are removed after a CT scan con-
+firms the location of bowel (Fig. 13.29). Chronically exposed
+and infected mesh is excised with preoperative preparation
+for a bowel excision. Chronic abdominal wall wounds are
+carefully debrided and closed with skin grafts (see Fig. 13.2 &
+13.3).88 Wound excision and closure with mobilized skin flaps
+is tempting, but risks development of an enterocutaneous fis-
+tula and/or a larger abdominal wound if the procedure fails.
+Wounds around enterocutaneous fistulas are skin grafted so
+that they can be fitted with an ostomy appliance (Figs. 13.30 &
+13.31). When vascularized soft tissue is required in the lower
+abdomen and lateral skin cannot be mobilized, pedicled
+anterolateral thigh (ALT) flaps with fascia lata can be brought
+to the abdomen (Fig. 13.32). Typically, the rectus femoris
+branch from the profunda is ligated to permit passage of the                             Figure 13.29 Chronic draining sinus due to a permanent suture treated in the office
+                                                                                         with exploration and removal.
+ALT flap medial to the rectus muscle for improved reach.89
+Deficits that require full-thickness reconstruction of epigastric
+skin are the most difficult to remedy, requiring preoperative
+tissue expansion (Figs. 13.33–13.36) that will be used to cover                          Conclusion
+spanning prosthetic mesh. Free flap reconstruction is difficult
+due to a lack of donor vessels and, other than rectus myocuta-                           These pages describe a style of AWR that focuses on anatomy,
+neous flaps based on the superior epigastric vessels, there are                          tissue perfusion, and the distribution of forces by multiple
+no simple pedicle flaps that reach this area.                                            means to reduce the chance for tissue tearing and pull-through.
+
+
+                             
+<<p.510>>
+                                                                                                                         Midline hernia repair                   405
+
+
+
+
+Figure 13.30 Patient with fascial dehiscence and enterocutaneous fistula that
+developed after laparotomy for a bowel obstruction.
+                                                                                Figure 13.32 Pedicled anterolateral thigh flap for full-thickness left lower quadrant
+                                                                                defect. Image taken one year after placement of the flap.
+
+
+
+
+                                                                                Figure 13.33 Complex abdominal wall defect with diverting ostomy and full-
+Figure 13.31 Temporary closure of the wound with a skin graft, to convert the   thickness tissue loss after liver transplant. The open abdominal wound received a
+complex wound into a shape that will be fitted with an ostomy appliance.        skin graft for closure previously.
+
+
+
+
+                          
+<<p.511>>
+406               SECTION II          CHAPTER 13 • Abdominal wall reconstruction
+
+
+
+
+Figure 13.34 Tissue expanders now in place over rib cage to provide full-thickness   Figure 13.36 Five-year result of reconstruction.
+skin coverage of a bridging mesh.
+
+
+
+
+Figure 13.35 Abdominal defect closed with suture closure and bridging mesh.
+
+
+
+        Access the reference list online at              Elsevier eBooks+
+
+
+
+
+                             
+<<p.512>>
+                                                                                                                          References         406.e1
+
+
+
+References                                                                   23. Millbourn D, Cengiz Y, Israelsson LA. Effect of stitch length on
+                                                                                 wound complications after closure of midline incisions: a
+                                                                                 randomized controlled trial. Arch Surg. 2009;144(11):1056–1059.
+ 1. Harris HW, Hope WH, Adrales G, et al. Contemporary concepts in
+    hernia prevention: selected proceedings from the 2017 International      24. Deerenberg EB, Harlaar JJ, Steyerberg EW, et al. Small bites versus
+    Symposium on Prevention of Incisional Hernias. Surgery. 2018;                large bites for closure of abdominal midline incisions (STITCH): a
+    164(2):319–326.                                                              double-blind, multicentre, randomised controlled trial. Lancet. 2015;
+                                                                                 386(10000):1254–1260.
+ 2. Jairam AP, López-Cano M, Garcia-Alamino JM, et al. Prevention of
+    incisional hernia after midline laparotomy with prophylactic mesh        25. Albertsmeier M, Hofmann A, Baumann P, et al. Effects of the
+    reinforcement: a meta-analysis and trial sequential analysis. BJS            short-stitch technique for midline abdominal closure: short-term
+    Open. 2020;4(3):357–368.                                                     results from the randomised-controlled ESTOIH trial. Hernia.
+                                                                                 2022;26(1):87–95.
+ 3. Basta MN, Kozak GM, Broach RB, et al. Can we predict incisional
+    hernia? Development of a surgery-specific decision-support               26. Hoer J, Wetter O, Klinge U, Junge K, Schumpelick V. Can surgeons
+    interface. Ann Surg. 2019;270(3):544–553.                                    control suture tension? Results of a study with a newly designed
+                                                                                 device. Hernia. 2002;6(S1):27–28.
+ 4. Vermeij-Keers C, Hartwig NG, van der Werff JF. Embryonic
+    development of the ventral body wall and its congenital                  27. Horeman T, Meijer EJ, Harlaar JJ, Lange JF, van den Dobbelsteen JJ,
+    malformations. Semin Pediatr Surg. 1996;5(2):82–89.                          Dankelman J. Force sensing in surgical sutures. PLoS One. 2013;
+                                                                                 8(12):e84466.
+ 5. Perez JE, Schmidt MA, Narvaez A, et al. Evolving concepts in
+    ventral hernia repair and physical therapy: prehabilitation,             28. Miro D, Julià MV, Sitges-Serra A. Wound breaking strength and
+    rehabilitation, and analogies to tendon reconstruction. Hernia.              healing after suturing noninjured tissues. J Am Coll Surg. 1995;
+    2021;25(4):1–13.                                                             180(6):659–665.
+ 6. Luijendijk RW, Jeekel J, Storm RK, et al. The low transverse             29. Höer J, Töns C, Schachtrupp A, et al. Quantitative evaluation of
+    Pfannenstiel incision and the prevalence of incisional hernia and            abdominal wall perfusion after different types of laparotomy
+    nerve entrapment. Ann Surg. 1997;225(4):365–369.                             closure using laser-fluorescence videography. Hernia. 2002;6(1):
+                                                                                 11–16.
+ 7. Ramasastry SS, Tucker JB, Swartz WM, Hurwitz DJ. The internal
+    oblique muscle flap: an anatomic and clinical study. Plast Reconstr      30. Jairam AP, Timmermans L, Eker HH, et al. Prevention of incisional
+    Surg. 1984;73(5):721–733.                                                    hernia with prophylactic onlay and sublay mesh reinforcement
+                                                                                 versus primary suture only in midline laparotomies (PRIMA):
+ 8. Saulis AS, Dumanian GA. Periumbilical rectus abdominis
+                                                                                 2-year follow-up of a multicentre, double-blind, randomised
+    perforator preservation significantly reduces superficial wound
+                                                                                 controlled trial PRIMA Trialist Group. Lancet. 2017;390(10094):
+    complications in “separation of parts” hernia repairs. Plast Reconstr
+                                                                                 567–576.
+    Surg. 2002;109(7):2275–2280. discussion 2281–2282.
+                                                                             31. Van den Dop LM, Sneiders D, Kleinrensink GJ, Jeekel HJ, Lange JF,
+ 9. Stoehr JR, Chappell AG, Dumanian GA. Kiteboarding induced
+                                                                                 Timmermans L. Infectious complication in relation to the
+    abdominal wall pain: intercostal neuroma versus anterior
+                                                                                 prophylactic mesh position: the PRIMA Trial revisited. J Am Coll
+    cutaneous nerve entrapment (ACNES). Plast Reconstr Surg Glob
+                                                                                 Surg. 2021;232(5):738–745.
+    Open. 2021;9(3):e3487.
+                                                                             32. Depuydt M, Allaeys M, de Carvalho LA, Vanlander A, Berrevoet F.
+10. Purnell CA, Park E, Turin SY, Dumanian GA. Postoperative flank
+                                                                                 Prophylactic mesh after midline laparotomy: evidence is out there,
+    defects, hernias, and bulges: a reliable method for repair. Plast
+                                                                                 but why do surgeons hesitate? World J Surg. 2021;45(5):1349–1361.
+    Reconstr Surg. 2016;137(3):994–1001.
+                                                                             33. Hughes MJ, Hackney RJ, Lamb PJ, Wigmore SJ, Christopher Deans
+11. DuBay DA, Choi W, Urbanchek MG, et al. Incisional herniation
+                                                                                 DA, Skipworth RJE. Prehabilitation before major abdominal
+    induces decreased abdominal wall compliance via oblique muscle
+                                                                                 surgery: a systematic review and meta-analysis. World J Surg.
+    atrophy and fibrosis. Ann Surg. 2007;245(1):140–146.
+                                                                                 2019;43(7):1661–1668.
+12. Culbertson EJ, Xing L, Wen Y, Franz MG. Reversibility of
+                                                                             34. Liang MK, Bernardi K, Holihan JL, et al. Modifying risks in ventral
+    abdominal wall atrophy and fibrosis after primary or mesh
+                                                                                 hernia patients with prehabilitation: a randomized controlled trial.
+    herniorrhaphy. Ann Surg. 2013;257(1):142–149.
+                                                                                 Ann Surg. 2018;268(4):674–680.
+13. Mioton LM, Dumanian GA. Theoretic and evidence-based
+                                                                             35. Lien SC, Hu Y, Wollstein A, Franz MG, Patel SP, Kuzon Jr WM,
+    laparotomy closure with sutures and meshes. Plast Reconstr Surg.
+                                                                                 Urbanchek MG. Contraction of abdominal wall muscles influences
+    2018;142(3 Suppl):117S–124S.
+                                                                                 size and occurrence of incisional hernia. Surgery. 2015;158(1):
+14. Mason ML, Allen HS. The rate of healing of tendons: an                       278–288.
+    experimental study of tensile strength. Ann Surg. 1941;113(3):
+                                                                             36. Christoffersen MW, Helgstrand F, Rosenberg J, Kehlet H, Bisgaard
+    424–459.
+                                                                                 T. Lower reoperation rate for recurrence after mesh versus sutured
+15. Högström H, Haglund U. Postoperative decrease in suture holding              elective repair in small umbilical and epigastric hernias. A
+    capacity in laparotomy wounds and anastomoses. Acta Chir Scand.              nationwide register study. World J Surg. 2013;37:2548–2552.
+    1985;151(6):533–535.
+                                                                             37. Nguyen MT, Berger RL, Hicks SC, et al. Comparison of outcomes
+16. Pollock AV, Evans M. Early prediction of late incisional hernias. Br J       of synthetic mesh vs suture repair of elective primary ventral
+    Surg. 1989;76(9):953–954.                                                    herniorrhaphy: a systematic review and meta-analysis. JAMA Surg.
+17. Hollinsky C, Sandberg S. Measurement of the tensile strength of              2014;149(5):415–421.
+    the ventral abdominal wall in comparison with scar tissue. Clin          38. Holihan JL, Hannon C, Goodenough C, et al. Ventral hernia repair:
+    Biomech (Bristol, Avon). 2007;22(1):88–92.                                   a meta-analysis of randomized controlled trials. Surg Infect
+18. Franz MG. The biology of hernia formation. Surg Clin North Am.               (Larchmt). 2017;18:647–658.
+    2008;88(1):1–15. vii.                                                    39. Henriksen NA, Montgomery A, Kaufmann R, et al. European and
+19. Itatsu K, Yokoyama Y, Sugawara G, et al. Incidence of and risk               Americas Hernia Societies (EHS and AHS). Guidelines for treatment
+    factors for incisional hernia after abdominal surgery. Br J Surg.            of umbilical and epigastric hernias from the European Hernia Society
+    2014;101(11):1439–1447.                                                      and Americas Hernia Society. Br J Surg. 2020;107(3):171–190.
+20. Patel SV, Paskar DD, Nelson RL, Vedula SS, Steele SR. Closure            40. Christoffersen MW, Westen M, Rosenberg J, Helgstrand F, Bisgaard
+    methods for laparotomy incisions for preventing incisional hernias           T. Closure of the fascial defect during laparoscopic umbilical hernia
+    and other wound complications. Cochrane Database Syst Rev. 2017;             repair: a randomized clinical trial. Br J Surg. 2020;107(3):200–208.
+    11(11).                                                                  41. Person H, Mojallal A, Braye F, Shipkov H. Techniques of
+21. Pharmacopeia Online. Absorbable surgical suture. Available at: http://       concomitant abdominoplasty and umbilical hernia repair: a review.
+    www.uspbpep.com/usp29/v29240/usp29nf24s0_m80190.html.                        Aesthet Surg J. 2021;41(7):NP831–NP839.
+22. Scheiber CJ, Kurapaty SS, Goldman SM, Dearth CL, Liacouras PC,           42. Purnell CA, Turin SY, Dumanian GA. Umbilicus reconstruction
+    Souza JM. Suturable mesh better resists early laparotomy failure in          with bilateral square “pumpkin-teeth” advancement flaps. Plast
+    a cyclic ball-burst model. Hernia. 2020;24:559–565.                          Reconstr Surg. 2018;141(1):186–189.
+
+                       
+<<p.513>>
+406.e2          SECTION II       CHAPTER 13 • Abdominal wall reconstruction
+
+
+43. van Schalkwyk CP, Dusseldorp JR, Liang DG, Keshava A, Gilmore           64. Etemad SA, Huang LC, Phillips S, et al. Advantages of a fixation-
+    AJ, Merten S. Concomitant abdominoplasty and laparoscopic                   free technique for open retromuscular ventral hernia repair. Plast
+    umbilical hernia repair. Aesthet Surg J. 2018;38(12):NP196–NP204.           Reconstr Surg. 2020;146(4):883–890.
+44. Reinpold W, Schröder M, Berger C, Stoltenberg W, Köckerling F.          65. Majumder A, Martin-Del-Campo LA, Miller HJ, Podolsky D,
+    MILOS and EMILOS repair of primary umbilical and epigastric                 Soltanian H, Novitsky YW. Evaluation of anterior versus posterior
+    hernias. Hernia. 2019;23(5):935–944.                                        component separation for hernia repair in a cadaveric model. Surg
+45. Dumanian GA, Moradian S. Mesh abdominoplasty for rectus                     Endosc. 2020;34(6):2682–2689.
+    diastasis in women and men. Hernia. 2021;25(4):863–870.                 66. Christopher AN, Fowler C, Patel V, et al. Bilateral transversus
+46. Luijendijk RW, Hop WC, van den Tol MP, et al. A comparison of               abdominis release: complex hernia repair without sacrificing
+    suture repair with mesh repair for incisional hernia. N Engl J Med.         quality of life. Am J Surg. 2022;223(2):250–256.
+    2000;343(6):392–398.                                                    67. Elhage SA, Marturano MN, Prasad T, et al. Impact of perforator
+47. Burger JW, Luijendijk RW, Hop WC, Halm JA, Verdaasdonk EG,                  sparing on anterior component separation outcomes in open
+    Jeekel J. Long-term follow-up of a randomized controlled trial of           abdominal wall reconstruction. Surg Endosc. 2021;35(8):4624–4631.
+    suture versus mesh repair of incisional hernia. Ann Surg. 2004;         68. Coccolini F, Roberts D, Ansaloni L, et al. The open abdomen in
+    240(4):578–583. discussion 583–585.                                         trauma and non-trauma patients: WSES guidelines. World J Emerg
+48. Baylón K, Rodríguez-Camarillo P, Elías-Zúñiga A, Díaz-Elizondo              Surg. 2018;13:7.
+    JA, Gilkerson R, Lozano K. Past, present and future of surgical         69. Mericli AF. Management of the open abdomen. Semin Plast Surg.
+    meshes: a review. Membranes (Basel). 2017;7(3):47.                          2018;32(3):127–132.
+49. Jordan SW, Fligor JE, Janes LE, Dumanian GA. Implant porosity           70. Bochicchio GV, De Castro GP, Bochicchio KM, Weeks J, Rodriguez
+    and the foreign body response. Plast Reconstr Surg. 2018;141(1):            E, Scalea TM. Comparison study of acellular dermal matrices in
+    103e–112e.                                                                  complicated hernia surgery. J Am Coll Surg. 2013;217(4):606–613.
+50. Orenstein SB, Saberski ER, Kreutzer DL, Novitsky YW. Comparative        71. Booth JH, Garvey PB, Baumann DP, et al. Primary fascial closure
+    analysis of histopathologic effects of synthetic meshes based on            with mesh reinforcement is superior to bridged mesh repair for
+    material, weight, and pore size in mice. J Surg Res. 2012;176(2):           abdominal wall reconstruction. J Am Coll Surg. 2013;217(6):999–1009.
+    423–429.                                                                72. Ko JH, Wang EC, Salvay DM, Paul BC, Dumanian GA. Abdominal
+51. Petro CC, Rosen MJ. A current review of long-acting resorbable              wall reconstruction: lessons learned from 200 “components
+    meshes in abdominal wall reconstruction. Plast Reconstr Surg.               separation” procedures. Arch Surg. 2009;144(11):1047–1055.
+    2018;142(3 Suppl):84S–91S.                                              73. Warren J, Desai SS, Boswell ND, et al. Safety and efficacy of
+52. Thomson HG. The fate of the pseudosheath pocket around silicone             synthetic mesh for ventral hernia repair in a contaminated field.
+    implants. Plast Reconstr Surg. 1973;51(6):667–671.                          J Am Coll Surg. 2020;230(4):405–413.
+53. Serrano-Aroca Á, Pous-Serrano S. Prosthetic meshes for hernia           74. Morris MP, Mellia JA, Christopher AN, et al. Ventral hernia repair
+    repair: state of art, classification, biomaterials, antimicrobial           with synthetic mesh in a contaminated field: a systematic review
+    approaches, and fabrication methods. J Biomed Mater Res A.                  and meta-analysis. Hernia. 2021;25(4):1035–1050.
+    2021;109(12):2695–2719.                                                 75. Ventral Hernia Working Group Breuing K, Butler CE, et al. Incisional
+54. Disa JJ, Goldberg NH, Carlton JM, Robertson BC, Slezak S.                   ventral hernias: review of the literature and recommendations
+    Restoring abdominal wall integrity in contaminated tissue-deficient         regarding the grading and technique of repair. Surgery. 2010;148(3):
+    wounds using autologous fascia grafts. Plast Reconstr Surg. 1998;           544–558.
+    101(4):979–986.                                                         76. Garvey PB, Giordano SA, Baumann DP, Liu J, Butler CE. Long-term
+55. Thomas JD, Fafaj A, Zolin SJ, et al. Non-coated versus coated mesh          outcomes after abdominal wall reconstruction with acellular dermal
+    for retrorectus ventral hernia repair: a propensity score-matched           matrix. J Am Coll Surg. 2017;224(3):341–350.
+    analysis of the Americas Hernia Society Quality Collaborative           77. Kaufmann R, Isemer FE, Strey CW, Jeekel J, Lange JF, Woeste G.
+    (AHSQC). Hernia. 2021;25(3):665–672.                                        Non-cross-linked biological mesh in complex abdominal wall
+56. Booth JH, Garvey PB, Baumann DP, et al. Primary fascial closure             hernia: a cohort study. Langenbecks Arch Surg. 2020;405(3):345–352.
+    with mesh reinforcement is superior to bridged mesh repair for          78. Rosen MJ, Bauer JJ, Harmaty M, et al. Multicenter, prospective,
+    abdominal wall reconstruction. J Am Coll Surg. 2013;217(6):                 longitudinal study of the recurrence, surgical site infection, and
+    999–1009.                                                                   quality of life after contaminated ventral hernia repair using
+57. Lanier ST, Fligor JE, Miller KR, Dumanian GA. Reliable complex              biosynthetic absorbable mesh: the COBRA study. Ann Surg.
+    abdominal wall hernia repairs with a narrow, well-fixed retrorectus         2017;265(1):205–211.
+    polypropylene mesh: a review of over 100 consecutive cases.             79. Christopher AN, Morris MP, Patel V, et al. An evaluation of clinical
+    Surgery. 2016;160(6):1508–1516.                                             and quality of life outcomes after ventral hernia repair with
+58. Deerenberg EB, Elhage SA, Raible RJ, et al. Image-guided                    poly-4-hydroxybutyrate mesh. Hernia. 2021;25(3):717–726.
+    botulinum toxin injection in the lateral abdominal wall prior to        80. Mellia JA, Othman S, Naga HI, et al. Outcomes of poly-4-
+    abdominal wall reconstruction surgery: review of techniques and             hydroxybutyrate mesh in ventral hernia repair: a systematic review
+    results. Skeletal Radiol. 2021;50(1):1–7.                                   and pooled analysis. Plast Reconstr Surg Glob Open. 2020;8(12):e3158.
+59. Moreno IG. Preoperative pneumoperitoneum in surgery for large           81. Dumanian GA, Tulaimat A, Dumanian ZP. Experimental study of
+    hernias and abdominal eventrations. Dia Med. 1947;73:84–187.                the characteristics of a novel mesh suture. Br J Surg. 2015;102(10):
+60. Ramirez OM, Ruas E, Dellon AL. “Components separation”                      1285–1292.
+    method for closure of abdominal-wall defects: an anatomic and           82. Dumanian GA, Lanier ST, Souza JM, et al. Mesh sutured repairs of
+    clinical study. Plast Reconstr Surg. 1990;86(3):519–526.                    contaminated incisional hernias. Am J Surg. 2018;216(2):267–273.
+61. Saulis AS, Dumanian GA. Periumbilical rectus abdominis                  83. Cavalli M, Aiolfi A, Morlacchi A, et al. An extraperitoneal approach
+    perforator preservation significantly reduces superficial wound             for complex flank, iliac, and lumbar hernia. Hernia. 2021;25(2):
+    complications in “separation of parts” hernia repairs. Plast Reconstr       535–544.
+    Surg. 2002;109(7):2275–2280. discussion 2281–2282.
+                                                                            84. Beffa LR, Margiotta AL, Carbonell AM. Flank and lumbar hernia
+62. Jones CM, Winder JS, Potochny JD, Pauli EM. Posterior component             repair. Surg Clin North Am. 2018;98(3):593–605.
+    separation with transversus abdominis release. Plast Reconstr Surg.
+                                                                            85. Kapur SK, Butler CE. Lateral abdominal wall reconstruction. Semin
+    2016;137(2):636–646.
+                                                                                Plast Surg. 2018;32(3):141–146.
+63. Zolin SJ, Fafaj A, Krpata DM. Transversus abdominis release (TAR):
+                                                                            86. Purnell CA, Park E, Turin SY, Dumanian GA. Postoperative flank
+    what are the real indications and where is the limit? Hernia. 2020;
+                                                                                defects, hernias, and bulges: a reliable method for repair. Plast
+    24(2):333–340.
+                                                                                Reconstr Surg. 2016;137(3):994–1001.
+
+
+
+
+                         
+<<p.514>>
+                                                                                                                         References          406.e3
+
+
+87. Kearney AM, Dumanian GA. Simplified repair of traumatic iliac              reconstruction: how far can it reach? J Plast Reconstr Aesthet Surg.
+    crest flank hernias with mesh strips. Plast Reconstr Surg Glob Open.       2015;68(10):1417–1424.
+    2020;8(7):e2970.                                                       90. Purnell CA, Turin SY, Dumanian GA. Umbilicus reconstruction
+88. Cheesborough JE, Park E, Souza JM, Dumanian GA. Staged                     with bilateral square “pumpkin-teeth” advancement flaps. Plast
+    management of the open abdomen and enteroatmospheric fistulae              Reconstr Surg. 2018;141(1):186–189.
+    using split-thickness skin grafts. Am J Surg. 2014;207(4):504–511.
+89. Tamai M, Nagasao T, Miki T, Hamamoto Y, Kogure T, Tanaka Y.
+    Rotation arc of pedicled anterolateral thigh flap for abdominal wall
+
+
+
+
+                       

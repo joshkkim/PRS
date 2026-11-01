@@ -1,0 +1,5 @@
+figures: {'scope': ['grabb 22', 'grabb 23', 'janis 29', 'janis 30', 'janis 31', 'michigan 25', 'michigan 26', 'review_prs 7', 'prs_essentials 10'], 'figures': 78, 'on_card': 78, 'omitted': 0, 'open': 0, 'existing_without_image': 6}
+tables: {'scope': ['grabb 22', 'grabb 23', 'janis 29', 'janis 30', 'janis 31', 'michigan 25', 'michigan 26', 'review_prs 7', 'prs_essentials 10'], 'tables': 10, 'on_card': 9, 'omitted': 1, 'open': 0}
+ch022: NEW 154 (stem median 99, max 154) | UPDATED 46 (text-changed 0) | FAILS 0 | WARN 1
+
+FIG 6 existing chapter notes still have no image (rerun: attach one or tag Needs.Figure): NR3qodiqny rCKonbFwCy 7cOzWP2+2z y2RhE+rDFJ DJSla0fgMa b8lr0wRJ7c

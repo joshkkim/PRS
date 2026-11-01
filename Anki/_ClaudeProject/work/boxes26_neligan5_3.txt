@@ -1,0 +1,352 @@
+## neligan5_3 p961 size 612x782
+  img 37,59,400,575
+  txt 409,539,563,578: Figure 25.1.1 Image from Vesalius’s De Humani Corporis Fabrica Libri Septem (published in 1543) demonstrating cranial dysmorphology caused by craniosynostosis.
+## neligan5_3 p962 size 612x782
+  img 100,59,520,321
+  txt 45,329,562,368: Figure 25.1.2 Virchow’s law of skull growth across sutures. Cranial sutures allow for expansion and growth at right angles to the suture. When fusion occurs, growth is restricted in a direction perpendicular to the fused suture and compensatory expansion occurs across the patent sutures. This results in predictable deformation of the skull in cases of single suture synostosis creating standard patterns. Multiple suture synostosis and syndromic craniosynostosis may be more difﬁcult to predict and require CT imaging for diagnosis.
+## neligan5_3 p963 size 612x782
+  img 90,59,295,257
+  img 299,59,513,257
+  img 90,262,295,488
+  img 299,262,513,488
+  txt 37,493,526,504: Figure 25.1.3 (A,B) Images of the earliest known case of left lambdoid craniosynostosis from the Middle Pleistocene era dated to a minimum age of 530,000 years.
+## neligan5_3 p964 size 612x782
+  img 46,58,231,231
+  img 235,58,441,231
+  img 46,235,231,463
+  img 235,235,441,463
+  img 98,475,518,734
+  txt 452,397,577,465: Figure 25.1.3 cont’d (From Gracia A, Martínez-Lage JF, Arsuaga JL, Martínez I, Lorenzo C, Pérez-Espejo MA. The earliest evidence of true lambdoid craniosynostosis: the case of "Benjamina", a Homo heidelbergensis child. Childs Nerv Syst. 2010;26:723–727.)
+  txt 45,740,573,760: Figure 25.1.4 Embryology of the craniofacial skeleton. Endochondral bone makes up most of the cranial base. Membranous bone forms the cranial vault. (From Kademani D, Tiwana P. Atlas of Oral & Maxillofacial Surgery. Elsevier, 2015.)
+## neligan5_3 p965 size 612x782
+  img 46,59,286,241
+  img 74,301,530,608
+  txt 36,613,215,623: Figure 25.1.6 Anatomy of the infant craniofacial skeleton.
+  txt 37,249,295,278: Figure 25.1.5 Embryology of the craniofacial skeleton with contributions from neural crest cells (yellow) and paraxial mesoderm (blue). (From Singh V. Textbook of Clinical Embryology, 3rd edition. Elsevier, 2022.)
+## neligan5_3 p966 size 612x782
+  img 70,59,551,266
+  txt 45,283,573,350: Figure 25.1.7 Four sutural arches of the neonatal skull composed of major and minor sutures: sagittal, coronal, lambdoid and squamous. Sagittal (orange) arch includes the sagittal, metopic, frontonasal (Fn), and frontoethmoidal (Fe) sutures. Coronal (red) arch includes the coronal, frontosphenoidal (Fs), sphenoparietal (Spa), sphenosquamous (Ss), and sphenopetrosal (Spe) sutures. The terminal suture of the anterior branch of the coronal arch (ethmoidosphenoidal) is not shown. The squamosal arch (yellow) includes the parietosquamous (“squamosal”) (Sq) and parietomastoid (Pm) sutures. The lambdo
+  txt 49,396,319,406: Table 25.1.1 Normal timing of fusion of calvarial sutures/synchondroses
+## neligan5_3 p967 size 612x782
+  img 78,59,525,396
+  txt 36,400,234,410: Figure 25.1.8 Anatomy of the deep venous sinuses of the brain.
+## neligan5_3 p969 size 612x782
+  img 122,59,482,384
+  txt 37,389,568,446: Figure 25.1.9 Craniosynostosis gene network. The diagram shows known and predicted interactions among candidate genes implicated in the etiopathogenesis of craniosynostosis. The lines connecting nodes represent the most relevant and best characterized types of protein–protein association within the networking genes, according to the following color codes: green = activation, red = inhibition, blue = binding, violet = catalysis, pink = post-translation modiﬁcation, black = reaction, yellow = transcriptional regulation. Grey lines symbolize predicted links based on literature search. Thicker lin
+## neligan5_3 p971 size 612x782
+  img 62,59,542,357
+  txt 37,362,565,420: Figure 25.1.10 FGF signaling network. A typical FGFR gene encodes a tyrosine kinase (TK) receptor. This receptor has an extracellular ligand-binding site comprised of immunoglobulin-like domains (IgI, IgII, and IgIII), transmembrane region and divided intracellular tyrosine kinase domains, TK1 and TK2. The signaling pathway mainly operates through at least three distinct pathways. Initiation of RAS/MAPK pathways starts with formation of FRS2 complex and regulates cell proliferation and differentiation. The PI3K/AKT pathway controls cell survival and fate determination after getting initiated b
+## neligan5_3 p972 size 612x782
+  img 70,59,550,398
+  txt 45,402,575,422: Figure 25.1.11 Cranial suture complex demonstrating the balance of pro-osteogenic and anti-osteogenic mediators to maintain patency. Indian Hedgehog (IHH) is expressed by calvarial osteoblasts and disruption of IHH signaling impairs osteoblastogenesis whereas overexpression of IHH may lead to suture fusion and calvarial ossiﬁcation.
+## neligan5_3 p974 size 612x782
+  img 94,60,237,200
+  img 241,60,381,200
+  img 385,60,527,200
+  img 94,204,250,358
+  img 254,204,395,358
+  img 399,204,527,358
+  img 94,362,387,527
+  img 391,362,527,527
+  img 94,531,220,678
+  img 225,531,360,678
+  img 364,531,527,678
+  txt 45,685,574,752: Figure 25.1.12 Indicators of elevated ICP. CT scans show areas of mild bone thinning (A) and endocranial scalloping (B); more severe widespread thumbprinting (C) or copper-beaten skull with indentations of the endocranial surface (Lückenschädel skull) (D); small compressed tight ventricles with loss of ﬂuid in the subarachnoid space (E); severe hydrocephalus (F); fundoscopic view showing active papilledema on the right with moderate disc elevation, indistinct margins and mild blurring of the blood vessels. (G) Image on the left is resolved papilledema – the margin is now distinct with no blurr
+## neligan5_3 p975 size 612x782
+  img 54,60,166,205
+  img 171,60,312,205
+  img 317,60,437,205
+  img 442,60,550,205
+  img 54,209,166,321
+  img 171,209,294,321
+  img 299,209,396,321
+  img 401,209,550,321
+  img 57,370,203,558
+  img 208,370,349,558
+  img 354,370,547,558
+  txt 37,325,561,355: Figure 25.1.13 Venous anomalies are commonly seen in syndromic craniosynostosis. Hypoplasia of the transverse sinus may be unilateral (A), or bilateral (B); absence of right transverse sinus (C), presence of emissary veins (D) and jugular foramen stenosis (E). A posterior skull defect (F) is associated with out-pouching of the sagittal sinus with several emissary veins seen on MR venogram (G) and during surgery (H).
+  txt 37,562,568,591: Figure 25.1.14 3D CT scan showing an innocuous foramen in the midline of a 14-year-old boy with Crouzon syndrome (A). Axial views demonstrating large dilated subcutaneous veins (B). MR venogram shows an extensive subcutaneous network of veins emanating from a large emissary vein connected to the sagittal sinus (C). Disruption of these venous channels during surgery could be associated with acute intracranial hypertension and mortality.
+## neligan5_3 p980 size 612x782
+  img 63,402,203,583
+  img 208,402,417,582
+  img 422,402,558,583
+  img 63,587,187,714
+  img 192,587,340,714
+  img 345,587,454,714
+  img 458,587,558,714
+  txt 45,719,571,739: Figure 25.1.15 An infant with sagittal synostosis. (A–C) Clinical images show forehead bossing with bitemporal narrowing, elongation of the head, and transverse narrowing with a prominent occiput and mid-vault saddling. (D–G) CT features the fused sagittal suture with scaphocephalic shape.
+## neligan5_3 p981 size 612x782
+  img 57,60,195,243
+  img 199,60,382,243
+  img 387,60,547,243
+  img 57,247,225,415
+  img 230,247,391,415
+  img 396,247,547,415
+  txt 37,420,557,449: Figure 25.1.16 Metopic synostosis in an infant male. (A–F) Midline forehead ridging is associated with bitemporal narrowing and hypotelorism. The skull has a triangular shape. CT images demonstrate fusion of the metopic suture with trapezoidal conﬁguration to the orbits and bony hypotelorism. There is an indentation on the endocranial surface with invagination of the sagittal sinus (“Omega sign”) (F).
+## neligan5_3 p982 size 612x782
+  img 48,59,300,388
+  txt 45,393,293,422: Figure 25.1.17 Physiologic ridging of the metopic suture in an infant with no associated features to suggest true metopic synostosis. This is usually a transient ﬁnding.
+## neligan5_3 p983 size 612x782
+  img 57,59,217,252
+  img 222,59,387,252
+  img 391,59,547,252
+  img 57,257,210,423
+  img 215,257,370,423
+  img 374,257,547,423
+  img 216,428,369,593
+  txt 37,598,555,627: Figure 25.1.18 (A–G) Left unicoronal synostosis in an infant. The nasal bridge points to the side of the affected suture. The ipsilateral eye is larger and rounder. Forehead ﬂattening and an ipsilateral temporal bulge are present. Compensatory bulging is seen on the contralateral forehead. CT images show fusion of the coronal suture with signiﬁcant asymmetry of the entire cranial base. The lateral orbital wall is posteriorly angled on the side of the synostosed suture compared with the opposite side (G).
+## neligan5_3 p984 size 612x782
+  img 95,59,232,214
+  img 237,59,386,214
+  img 391,59,525,214
+  img 90,243,206,401
+  img 211,243,347,401
+  img 352,243,531,401
+  img 90,405,235,553
+  img 239,405,382,553
+  img 386,405,531,553
+  img 145,557,303,704
+  img 307,557,463,704
+  txt 45,218,507,228: Figure 25.1.19 Harlequin-eye ﬁnding due to elevation of the sphenoid wing in the orbital roof. Normal (left), unicoronal (middle), and bicoronal (right).
+  txt 45,710,569,739: Figure 25.1.20 Bilateral coronal synostosis is usually associated with a syndrome but can occur in an isolated manner. (A–C) Retrusion of the bony supraorbital rim behind the anterior projection of the globe is an indicator of bicoronal synostosis. Examination for midface retrusion and extremity anomalies may help with the diagnosis. (D–H) CT demonstrates turribrachycephaly with fused coronal sutures and foreshortened anterior cranial base.
+## neligan5_3 p985 size 612x782
+  img 57,59,221,252
+  img 225,59,375,252
+  img 379,59,547,252
+  img 57,256,222,420
+  img 227,256,388,420
+  img 392,256,547,420
+  img 211,425,359,590
+  txt 37,594,556,623: Figure 25.1.21 (A–G) Lambdoid synostosis in an infant. Classically the appearance of a “wind-swept” head away from the site of the synostosis is an indicator. The head is trapezoidal in shape and there is a mastoid bulge next to the fused suture. Canting of the skull base on posterior view is a good way to distinguish from deformational plagiocephaly (B,E).
+## neligan5_3 p986 size 612x782
+  img 100,59,520,408
+  txt 45,413,576,451: Figure 25.1.22 Differentiation of deformational plagiocephaly from lambdoid synostosis. The skull has a parallelogram shape with anterior positioning of the ear and forehead on the ﬂattened side in deformational plagiocephaly with a ﬂat skull base and equal ear position when viewed from behind. Lambdoid synostosis has a trapezoidal head shape and the ears may be at the same position when viewed from above. The skull base is canted down towards the side of the synostosed lambdoid suture and there is an associated mastoid bulge with bulging of the parietal region on the opposite side.
+## neligan5_3 p988 size 612x782
+  img 66,59,201,220
+  img 206,59,358,220
+  img 363,59,556,220
+  img 66,224,211,397
+  img 216,224,395,397
+  img 400,224,556,397
+  txt 46,402,496,412: Figure 25.1.23 (A–F) A young boy with severe cranial vault asymmetry due to a combination of sagittal and left coronal multiple suture synostosis.
+## neligan5_3 p989 size 612x782
+  img 57,59,203,246
+  img 207,59,371,246
+  img 376,59,547,246
+  img 57,251,210,409
+  img 215,251,366,409
+  img 371,251,547,409
+  img 223,413,381,570
+  txt 37,574,555,594: Figure 25.1.24 Fusion of the sagittal and lambdoid sutures is known as Mercedes-Benz synostosis. This child has a degree of anterior turricephaly, mild brachycephaly, decreased posterior skull height, and an occipital indentation just inferior to the lambda (A,B). (C–G) CT scans show fusion of the paired lambdoid and sagittal sutures (E).
+## neligan5_3 p990 size 612x782
+  img 65,59,213,245
+  img 217,59,374,245
+  img 379,59,556,245
+  img 65,250,222,418
+  img 227,250,385,418
+  img 390,250,556,418
+  img 227,423,385,592
+  txt 45,597,577,626: Figure 25.1.25 (A,B) A newborn boy with tri-lobar Kleeblattschädel skull deformity due to multiple-suture synostosis characterized by frontal bossing and bilateral temporal bulges. This infant has Pfeiffer type II syndrome. (C–G) CT images show multiple-suture involvement with severe Lückenschädel skull pattern of cranial defects due to incipient increased ICP.
+## neligan5_3 p991 size 612x782
+  img 58,59,199,215
+  img 204,59,422,215
+  img 426,59,546,215
+  img 58,220,231,408
+  img 235,220,399,408
+  img 404,220,546,408
+  img 222,413,372,596
+  txt 37,601,555,621: Figure 25.1.26 Fusion of the left frontosphenoidal suture in an infant (A,B). Ipsilateral forehead ﬂattening and periorbital asymmetry is noted but often with minimal nasal deviation seen in true unicoronal synostosis. (C–G) CT images show substantial asymmetry.
+## neligan5_3 p992 size 612x782
+  img 71,235,214,415
+  img 219,235,365,415
+  img 370,235,542,415
+  img 71,420,230,573
+  img 235,420,378,573
+  img 382,420,542,573
+  img 235,577,378,721
+  txt 49,61,337,71: Table 25.1.4 Differentiating features of common syndromic craniosynostosis
+  txt 45,727,568,757: Figure 25.1.27 (A–G) This infant girl presents with bicoronal synostosis and turribrachycephaly and was determined to have the p.P250R variant in FGFR3 using molecular DNA analysis conﬁrming Muenke syndrome. This is phenotypically heterogeneous and cannot be established on the basis of morphometry alone. Affected individuals may have uni- or bilateral coronal synostosis, sensorineural hearing loss, brachydactyly, thick straight hair, and developmental delay.
+## neligan5_3 p993 size 612x782
+  img 50,59,201,231
+  img 206,59,344,231
+  img 349,59,554,231
+  img 50,235,213,383
+  img 218,235,397,383
+  img 401,235,554,383
+  img 137,388,300,551
+  img 305,388,477,552
+  txt 37,557,553,586: Figure 25.1.28 (A–H) Saethre–Chotzen syndrome in a young girl is characterized by the presence of ptosis, ear anomalies, and simple syndactyly (D) in the presence of craniosynostosis. This patient has bilateral coronal synostosis with turribrachycephaly. Characteristic anomaly of the ear in patients with Saethre–Chotzen syndrome is a prominent transverse crus (C).
+## neligan5_3 p994 size 612x782
+  img 65,59,224,271
+  img 229,59,385,271
+  img 390,59,556,271
+  img 65,276,213,474
+  img 218,276,371,474
+  img 376,276,556,474
+  img 122,478,293,649
+  img 298,478,487,649
+  txt 45,654,566,683: Figure 25.1.29 (A–E) Apert syndrome with a biconcave shape with a small beak nose, exorbitism due to shallow orbits, downslanting palpebral ﬁssures due to the high position of the medial canthal ligaments, and hypertelorism. Examination of the extremities shows a complex acrocephalosyndactyly of the hands and feet. CT demonstrates bicoronal synostosis (F,G) with a characteristic conﬂuence of the anterior and posterior fontanelles extending down the frontal region (H).
+## neligan5_3 p995 size 612x782
+  img 57,59,200,235
+  img 205,59,367,235
+  img 372,60,547,235
+  img 57,239,220,406
+  img 225,239,386,406
+  img 390,239,547,406
+  img 147,411,296,573
+  img 301,411,452,573
+  txt 37,577,566,606: Figure 25.1.30 Crouzon syndrome in a 3-year-old boy characterized by exorbitism and midface retrusion (A,B). Patients with Crouzon syndrome may undergo late-onset pansynostosis as demonstrated by the CT scans at age 1 month of age (C–E) and age 3 years (F,G). Scalloping of the endocranial surface is noted (H). This patient was noted to have papilledema and elevated ICP.
+## neligan5_3 p996 size 612x782
+  img 70,59,193,220
+  img 197,59,323,220
+  img 328,59,551,220
+  img 70,225,310,385
+  img 314,225,551,385
+  img 70,389,230,549
+  img 234,389,394,549
+  img 399,389,551,549
+  img 235,553,394,725
+  txt 45,732,568,751: Figure 25.1.31 Pfeiffer syndrome can be phenotypically difﬁcult to distinguish from Crouzon syndrome. This 3-year-old girl has exorbitism and midface retrusion (A,B) but anomalies of the thumbs (C) and great toes (D,E) consistent with Pfeiffer syndrome. CT scan shows pansynostosis and midface retrusion (F–I).
+## neligan5_3 p997 size 612x782
+  img 57,59,224,248
+  img 228,59,379,248
+  img 384,59,547,248
+  img 134,253,280,416
+  img 285,253,465,416
+  txt 37,420,564,440: Figure 25.1.32 (A–E) Craniofrontonasal dysplasia in a 10-month-old girl with right coronal synostosis and hypertelorism. This is a rare X-linked craniosynostosis syndrome caused by loss-of-function mutations in EFNB1 with a variable phenotypic expression.
+## neligan5_3 p1004 size 612x782
+  img 44,181,558,366
+  img 44,373,559,513
+  img 44,518,558,706
+  txt 37,712,563,751: Figure 25.2.1 Spring-mediated cranioplasty. 3.5-month-old male presenting with characteristic scaphocephaly consistent with sagittal craniosynostosis (top). Through two ~4-cm incisions near bregma and lambda, the synostotic suture is removed, two (or three) cranial springs are placed, and the removed bone morselized and replaced across the suturectomy site. Lifting of the parietal plates across the coronal and lambdoid sutures conﬁrms appropriate spring expansion during the early postoperative period (middle). 6-months postoperatively, the patient demonstrates a normocephalic head shape.
+## neligan5_3 p1006 size 612x782
+  img 310,296,568,384
+  img 361,387,517,476
+  img 310,479,568,573
+  img 361,576,517,670
+  txt 309,674,562,750: Figure 25.2.2 Bifrontal orbital advancement and remodeling in severe trigonocephaly. 5-month-old male presenting with imaging conﬁrmed metopic craniosynostosis with sutural ridging, upsloping superior orbital rims, orbital narrowing, and interorbital narrowing (panel 1). On bird’s eye view, he demonstrates severe trigonocephaly with hypotelorism (panel 2). He underwent BFOAR at 9 months with a reinforced, interpositional bone graft to the central bandeau to expand the outer orbital distance to ~90 mm in an overcorrected position (panel 3). Several years later, he demonstrates a more normalized
+## neligan5_3 p1008 size 612x782
+  img 37,60,296,369
+  txt 37,373,297,450: Figure 25.2.3 Anterior two-thirds bandeau elevation in unicoronal craniosynostosis. Preoperative examination and CT imaging of a female infant with left Harlequin deformity consistent with unicoronal craniosynostosis (panels 1 and 2). Postoperative CT imaging reveals sequelae of bilateral frontoparietal reshaping with anterior two-thirds bandeau. Note correction of contralateral frontal bossing, leveling of the ipsilateral vertically oriented orbit, and overcorrection of the ipsilateral temporal tenon (panel 3). Several years later, the patient demonstrates mild phenotypic relapse despite init
+## neligan5_3 p1009 size 612x782
+  img 331,60,544,683
+  txt 318,687,565,755: Figure 25.2.4 Distraction osteogenesis in unilateral coronal craniosynostosis. 4-month-old female demonstrating classic physical exam and imaging ﬁndings consistent with right coronal craniosynostosis (panels 1 and 2). Skull radiograph obtained at the end of the activation phase illustrates a slightly overcorrected ipsilateral fronto-orbital segment with an anterior and inferior vector of distraction (panel 3). Several years postoperatively, the patient demonstrates a lasting improvement in her presenting anterior asymmetry (panels 4 and 5).
+## neligan5_3 p1010 size 612x782
+  img 91,60,241,150
+  img 38,155,294,245
+  img 39,251,293,341
+  img 96,347,246,436
+  txt 37,439,293,516: Figure 25.2.5 Bifrontal orbital advancement and remodeling in bicoronal craniosynostosis. Preoperative evaluation of a female infant demonstrating brachyturricephaly and effacement of the nasofrontal angle consistent with bicoronal craniosynostosis (panels 1 and 2). Postoperative CT imaging demonstrates anterior advancement of the bifrontal ﬂaps, following the anterior translation of the bandeau to recreate the nasofrontal angle and provide superior orbit support (panel 3). Postoperatively, she demonstrates improvement in her brachycephalic proportions and nasofrontal contour (panel 4).
+## neligan5_3 p1011 size 612x782
+  img 236,59,392,150
+  img 110,153,515,244
+  img 246,248,400,340
+  txt 45,344,572,374: Figure 25.2.6 Switch cranioplasty for unilateral lambdoid craniosynostosis. Preoperative evaluation of a female infant with ULS demonstrates ipsilateral mastoid bossing, and skull base cant. Interestingly, the ipsilateral ear displacement was noted to be posterior, but not inferior (top, middle). Several years later, the patient demonstrates a more rounded and fuller ipsilateral occiput (bottom).
+## neligan5_3 p1017 size 612x782
+  img 94,59,527,402
+  txt 45,406,576,445: Figure 25.2.7 Virtually planning complex cranial vault expansion. Preoperative three-dimensional CT imaging depicts an unusual, delayed presentation of left coronal craniosynostosis largely sparing the orbital region (top left). Simulated postoperative CT imaging illustrates anterior and posterior vault outfracturing with tongue-and-groove middle vault expansion based on the contralateral cranial contour (bottom left). A custom cutting guide outlines the planned osteotomy pattern required to achieve a symmetric expansion (right).
+## neligan5_3 p1019 size 612x782
+  img 140,58,244,190
+  img 250,58,355,189
+  img 361,58,468,190
+  img 138,196,470,315
+  img 104,320,505,443
+  img 139,449,470,569
+  img 143,575,245,705
+  img 250,575,355,705
+  img 360,575,466,705
+  txt 45,709,570,748: Figure 25.2.8 Contouring cranioplasty for aesthetic correction. Preoperative examination reveals asymmetric forehead contour irregularities and bitemporal narrowing in a patient who underwent prior fronto-orbital advancement during infancy (panels 1 and 2). Intraoperative preparation for carbonated calcium phosphate bone cement application reveals areas of partial-thickness, frontal bone contour irregularities circled with methylene blue. Note application of a thin, minimally layered paste in the context of meticulous hemostasis and lack of hardware within the operative ﬁeld (panel 3). Followi
+## neligan5_3 p1026 size 612x782
+  img 305,59,498,256
+  img 106,60,299,256
+  img 106,261,299,452
+  img 305,261,511,452
+  img 205,458,398,645
+  txt 37,649,565,745: Figure 25.3.1 Representative CT scan reformats of patients with syndromic synostosis. (A) Crouzon syndrome, 18 months old, with multiple suture synostosis and early signs of midface hypoplasia. Although appearing normocephalic, the vertex bulging indicates pansynostosis and cephalocranial disproportion. This patient was scheduled for fronto-orbital advancement (FOA) with mid-vault expansion for the ﬁrst surgery since posterior cranial volumes were unaffected. (B) Saethre–Chotzen, 11 months old, with bilateral coronal and metopic synostosis. There is a mild volcano sign at the anterior fontanel
+## neligan5_3 p1027 size 612x782
+  img 118,60,314,295
+  img 320,60,503,298
+  img 112,348,303,612
+  img 309,348,508,612
+  txt 45,300,574,329: Figure 25.3.2 Clinical presentation of syndromic synostosis can vary from isolated bilateral coronal synostosis seen in Muenke craniosynostosis (A) to the pan-synostosis with severe cephalocranial disproportion seen in association with Pfeiffer syndrome (B). The broad spectrum requires a surgical approach tailored to each case as described in Fig. 25.3.21. (From Fearon JA. Syndromic synostosis. In: Neligan PC, ed. Plastic Surgery .4th ed. Elsevier; 2018.)
+  txt 45,617,573,656: Figure 25.3.3 CT scan with colorized airway cast of a patient with Apert syndrome prior to midface advancement. The primary level of obstruction was at the nasopharyngeal junction and was treated with a LF2ZR distraction. Although the midface hypoplasia was the most severe deformity, many Apert and Pfeiffer patients also have unrecognized mandibular hypoplasia that restricts the airway at the base of the tongue. With the ability to fully correct midface deﬁciency with techniques such as distraction osteogenesis, most patients undergo traditional double jaw surgery at maturity that includes a l
+## neligan5_3 p1028 size 612x782
+  img 89,59,292,275
+  img 298,59,514,275
+  img 318,346,558,601
+  txt 37,280,565,328: Figure 25.3.4 Patients with severe presentation of syndromic synostosis such as in Apert and Pfeiffer syndromes can have enlarged venous drainage to compensate for cephalocranial disproportion. (A) Enlarged compensatory transcranial drainage visualized on CT angiogram in a patient with Pfeiffer syndrome. Care should be taken to preserve these vessels whenever possible during cranial surgery since they provide compensatory drainage for the brain. (B) An engorged right transverse sinus that had been encased in endocranial bone required careful dissection during the osteotomy for posterior crania
+  txt 309,606,569,673: Figure 25.3.5 Axial CT scan just above the level of the skull base in a patient with Pfeiffer syndrome prior to posterior vault expansion surgery. The severe cephalocranial disproportion has created “thumb printing” on the endocranial surface of the skull. In addition, there is a large midline keel of endocranial bone with an encased transcranial vein. These low-lying keels are common in severe phenotypes of syndromic synostosis and require careful dissection, or in some case avoidance, in performing low transverse osteotomies.
+## neligan5_3 p1030 size 612x782
+  img 95,60,299,261
+  img 305,60,509,261
+  img 37,307,203,547
+  img 209,307,385,547
+  txt 37,266,553,286: Figure 25.3.6 MRI scan of a patient with Crouzon syndrome and a Chiari malformation (arrow) before at age 5 months (A) and after at age 9 months (B) posterior cranial vault expansion. Note the resolution of the Chiari malformation after the increased posterior vault volume.
+  txt 393,472,565,548: Figure 25.3.7 Posterior skull view of a 5-month-old patient with Apert syndrome before (A) and after (B) osteotomy for posterior vault distraction osteogenesis and placement of subperiosteal univector distraction devices. A simultaneous decompression of the posterior foramen magnum and skull base was performed due to radiographic evidence of bone compression in this region.
+## neligan5_3 p1031 size 612x782
+  img 54,155,294,415
+  img 71,528,107,611
+  img 72,528,279,609
+  img 279,528,487,609
+  img 486,528,556,609
+  img 521,528,556,611
+  img 106,583,521,611
+  img 60,632,564,706
+  txt 45,420,300,497: Figure 25.3.8 Newborn with a severe Pfeiffer phenotype with early cephalocranial disproportion. If left untreated it will result in progressive loss of calvarial bone through compensatory over expansion of patent minor sutures, such as the squamosal and fronto-zygomatic, as well as pressure erosion and thinning of the neonatal bone from the growing brain. Note the compensating large open anterior fontanelle and expanded squamosal sutures with temporal thinning in contrast to the thickened unyielding band of bone extending from the pterion and encircling the occiput.
+  txt 45,710,574,740: Figure 25.3.9 Treatment progression of patient shown in Fig. 25.3.8 illustrating the concept of “surﬁng the bone pressure wave”. Each staged treatment in the ﬁrst year of life resets cephalocranial proportion, often by increasing cranial defect area, which then allows normal dural osteogenesis and a subsequent decrease in defect area over time. This particular progression follows sequence no. 5 in the waterfall staged treatment approach in Fig. 25.3.21.
+## neligan5_3 p1032 size 612x782
+  img 86,59,299,272
+  img 305,59,518,272
+  img 86,278,299,491
+  img 305,278,518,491
+  txt 37,496,562,534: Figure 25.3.10 (A) Intraoperative image and (B) postoperative CT scan of a Pfeiffer patient who underwent urgent strip craniectomy at 7 days old to treat severe cephalocranial disproportion. The thickened bands of bone extending supero-posteriorly from the pterion were excised. (C) The patient also had severe exophthalmos with scleral herniation due to the shallow orbits and increased intracranial pressure. (D) Temporary tarsorrhaphies over rubber tubing were able to be performed only after the strip craniectomy had released the intracranial pressure.
+## neligan5_3 p1033 size 612x782
+  img 45,59,333,232
+  txt 343,187,574,235: Figure 25.3.11 For syndromic patients with severe cephalocranial disproportion we prefer a posterior expansion for the ﬁrst stage. This provides almost double the intracranial volume as a similar frontal expansion, and allows the deﬁnitive frontal surgery, whether fronto-orbital or monobloc, to be performed at a later age when the results are more stable.
+## neligan5_3 p1034 size 612x782
+  img 46,401,286,658
+  txt 37,663,296,740: Figure 25.3.12 Lateral head radiograph of a patient with Apert syndrome at the end of the activation phase of posterior cranial vault distraction expansion. The posterior osteotomy has been placed as low as possible, with the superior osteotomy at the vertex. The vector is parallel to Frankfort horizontal to maximize volume per millimeter of activation. Two parallel distraction devices were initially placed just above the squamosal sutures, but when they were activated intraoperatively there was less expansion at the vertex. A third parallel device was therefore placed just off the midline of 
+## neligan5_3 p1036 size 612x782
+  img 92,59,297,263
+  img 303,59,512,263
+  img 197,269,406,478
+  txt 37,483,567,512: Figure 25.3.13 Three-dimensional CT scan images of the skull base of a patient with Crouzon syndrome (A) before, (B) immediately after, and (C) 2 years after fronto-orbital advancement. To achieve adequate expansion at 2 years the bandeau was overcorrected with a sliding osteotomy at the midline, and stabilized with orbital struts, lateral orbital C-shaped osteotomies, and temporal tenons.
+## neligan5_3 p1037 size 612x782
+  img 91,59,307,291
+  img 313,59,529,291
+  img 44,339,374,639
+  txt 383,555,576,642: Figure 25.3.15 Skull base images of a patient with Crouzon syndrome at (left) 6 months old and (right) 4 years old. Delayed ossiﬁcation of the anterior skull base creates an area of strong dural adhesion and invagination that can increase the risk of cerebrospinal ﬂuid leak during the subfrontal dissection required for early monobloc prior to 3 years of age. This patient instead had required a fronto-orbital advancement at 2 years of age allowing the osteotomy to be placed above the area of adherence.
+  txt 45,295,539,315: Figure 25.3.14 (A) CT scan image of a 15-year-old female patient with untreated Crouzon syndrome with brachycephaly, a vertex volcano sign of cephalo-cranial disproportion, and midface retrusion. (B) After a monobloc fronto-facial distraction advancement, the deformities have been corrected.
+## neligan5_3 p1039 size 612x782
+  img 91,59,307,276
+  img 313,60,529,276
+  txt 45,281,569,300: Figure 25.3.16 Proﬁle views of a 9-year-old patient (A) before and (B) after Le Fort III midface distraction advancement. The en bloc movement of the maxilla and zygomas was appropriate for this condition since their degree of retrusion was equal. The surgery essentially advanced a normal facial structure that was in an abnormal position.
+## neligan5_3 p1040 size 612x782
+  img 95,59,299,293
+  img 305,59,509,293
+  img 210,299,392,526
+  txt 37,531,562,560: Figure 25.3.17 (A) CT scan image of a patient with Apert syndrome with (B) simulated en bloc movement of a Le Fort III segment, and (C) simulated differential movement of the maxilla (inferior and anterior) and the zygomas (superior and slightly anterior). The simulated segmental movement corrects the vertical and sagittal disproportion characteristic of Apert and Pfeiffer syndromes, essentially transforming an abnormal face into both a normal proportion and position.
+## neligan5_3 p1041 size 612x782
+  img 54,142,294,370
+  img 70,434,307,554
+  img 314,434,550,554
+  img 195,561,432,676
+  txt 45,374,295,413: Figure 25.3.18 Artistic rendition of the Le Fort II distraction advancement with simultaneous zygoma repositioning (LF2ZR) using an external midface device and titanium plate ﬁxation. A custom PEEK implant is also shown to correct residual contour anomalies. See text for details.
+  txt 45,681,574,739: Figure 25.3.19 Intraoral images of a patient with Crouzon syndrome who previously underwent Le Fort III midface advancement. (A) At skeletal maturity, the patient had an end-stage skeletal and occlusal discrepancy characterized by bimaxillary hypoplasia, maxillary constriction, arch length discrepancy and tendency towards an anterior open bite. (B) She underwent pre-surgical orthodontic treatment to decompensate the malocclusion. This included extraction of permanent ﬁrst bicuspids in each quadrant, transverse development of the constricted maxillary arch, maxillary and mandibular arch coordin
+## neligan5_3 p1042 size 612x782
+  img 86,59,518,652
+  txt 37,657,569,676: Figure 25.3.20 Virtual surgical plans of a Le Fort I and bilateral sagittal split osteotomy (BSSO) procedure for the patient in Fig. 25.3.19. (Top) Planned osteotomies; (middle) intermediate positioning of Le Fort I segment; (bottom) ﬁnal occlusion after BSSO. (Courtesy of Srinivas Susarla, DDS MD.)
+## neligan5_3 p1052 size 612x782
+  img 86,433,518,674
+  txt 37,691,567,749: Figure 25.4.1 BMP signaling pathway in craniosynostosis. BMP receptors are stimulated by BMP ligands, inducing phosphorylation of receptor-SMADs (R-SMAD). Phosphorylated R-SMADs are either shuttled into the nucleus by means of SMAD4 to act in conjunction with transcription factors to induce transcription of genes that promote osteoblast differentiation and bone formation, or sequestered by an inhibitory SMAD. The combination of increased expression of BMP2 and loss of signaling inhibitor SMAD6 is thought to underlie the pathogenesis of craniosynostosis in a fraction of cases. BMP, Bone morphog
+## neligan5_3 p1055 size 612x782
+  img 64,60,556,459
+  txt 45,464,565,512: Figure 25.4.2 Jacobian mapping. Comparison of average maps between sagittal NSC (sNSC) and controls (left) reveals no pronounced or localized differences in brain morphology (localized brain volume contraction or expansion) between sNSC adolescents and controls at P <0.01, but two areas of brain expansion extending anteroposteriorly in the right temporal (Brodmann areas 41, 39, 22, and 19) and left frontoparietal (Brodmann areas 6, 4, 3, 2, and 1) regions at P <0.05 (right). Red/yellow indicate areas of brain volume expansion, with yellow being more intense than red, and gray indicates no diff
+## neligan5_3 p1056 size 612x782
+  img 85,60,518,301
+  img 73,376,529,660
+  txt 36,305,568,335: Figure 25.4.3 Diffusion tensor imaging. Map of mean diffusivity in children with sagittal NSC compared to controls (P <0.05). Green represents major white matter tracts; red represents differences in mean diffusivity. (Reproduced with permission from Beckett JS, Brooks ED, Lacadie C et al. Altered brain connectivity in sagittal craniosynostosis. J Neurosurg. 2014;13(6):690–698.
+  txt 36,664,564,722: Figure 25.4.4 Functional mapping in sagittal craniosynostosis. Map showing the network connections for isolated sagittal craniosynostosis patients. The nine networks shown here are: sensorimotor network (SM), auditory/language network (AN), medial occipital network (V1), occipital pole network (V2), lateral visual/parietal network (V3), default mode network (DMN), salience network (SA), and two lateralized frontoparietal networks (FPNs). Warmer colors (orange to yellow) represent greater connectivity to the seed in comparison to the rest of the brain (P <0.05). Blue colors represent decreased 
+## neligan5_3 p1058 size 612x782
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 307,293,562,360: Figure 25.4.5 Event-related potential waveforms. Aggregate ERP waveforms from craniosynostosis and non-affected controls are shown. ERPs are derived from electroencephalogram recordings, and detect passive neural activity in response to stimuli. (Reproduced with permission from Hashim PW, Brooks ED, Persing JA et al. Direct brain recordings reveal impaired neural function in infants with single-suture craniosynostosis: a future modality for guiding management? J Craniofac Surg. 2015;26(1):60–63).

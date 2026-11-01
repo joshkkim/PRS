@@ -1,0 +1,157 @@
+### Janis ch. 18: Scars and Scar Management (PDF pp.270-277, janis3)
+<<p.270>>
+18. Scars and Scar Management
+Ibrahim Khansa, Jeﬀrey E. Janis
+ETIOLOGY
+■ Surgery
+■ Trauma
+■ Burn
+■ Autoimmune disease
+PATHOPHYSIOLOGY
+■ Fetal wound healing
+• During ﬁrst and second trimester of gestation, fetal wounds heal by regeneration, not scarring
+• New skin is histologically identical to uninjured skin
+• Minimal inﬂammation
+• High concentration of TGF-β3
+• Low concentration of TGF-β1 and TGF-β2
+■ Adult wound healing
+• High concentration TGF-β1 and TGF-β2, low concentration of TGF-β3
+• TGF-β1 and TGF-β2 increase scar formation, TGF-β3 decreases scar formation1
+■ Hypertrophic scar2
+• Common on knees, ankles, areas of high tension
+• Well-organized collagen ﬁbers, with myoﬁbroblasts
+■ Keloid
+• Common in chest, earlobes, upper arms
+• Disorganized, hypocellular, thick collagen ﬁbers; no myoﬁbroblasts
+TIP: Hypertrophic scars stay within the conﬁnes of the wound. Keloids extend beyond the borders of the wound.
+SCAR ASSESSMENT
+■ Vancouver Scar Scale (VSS)3
+• Clinician’s assessment of scar pigmentation, pliability, vascularity, and height (Table 18.1)
+■ Patient and Observer Scar Assessment Scale (POSAS)4
+• Clinician’s assessment of scar appearance and pliability, as well as patient’s assessment of scar appearance, pliability, pruritus, and pain (Table 18.2)
+238
+<<p.271>>
+Table 18.1 Vancouver Scar Scale
+Scar Characteristic Score
+Vascularity Normal 0
+Punk 1
+Red 2
+Purple 3
+Pigmentation Normal 0
+Hypopigmentation 1
+Hyperpigmentation 2
+Pliability Normal 0
+Supple 1
+Yielding 2
+Firm 3
+Ropes 4
+Contracture 5
+Height Flat 0
+<2 mm 1
+2–5 mm 2
+>5 mm 3
+Total Score 13
+Table 18.2 The Patient and Observer Scar Assessment Scale
+POSAS Patient Scale Score
+Has the scar been painful the 1–10 (1 = not at all, 10 = very much) past few weeks?
+Has the scar been itching the 1–10 (1 = not at all, 10 = very much) past few weeks?
+Is the scar color diﬀerent 1–10 (1 = not at all, 10 = very much) from the color of your normal skin at present?
+Is the stiﬀness of the scar 1–10 (1 = not at all, 10 = very much) diﬀerent from your normal skin at present?
+Is the thickness of the scar 1–10 (1 = not at all, 10 = very much) diﬀerent from your normal skin at present?
+Is the scar more irregular 1–10 (1 = not at all, 10 = very much) than your normal skin at present?
+What is your overall opinion 1–10 (1 = like normal skin, 10 = very of the scar compared to diﬀerent) normal skin
+POSAS Observer Scale Categories
+Vascularity 1–10 (1 = like normal skin, 10 = worst Pale, Pink, Red, Purple, scar imaginable) Mix
+Pigmentation 1–10 (1 = like normal skin, 10 = worst Hypo, Hyper, Mix scar imaginable) (Continued)
+<<p.272>>
+Table 18.2 The Patient and Observer Scar Assessment Scale—cont’d
+POSAS Patient Scale Score
+Thickness 1–10 (1 = like normal skin, 10 = worst Thicker, Thinner scar imaginable)
+Relief 1–10 (1 = like normal skin, 10 = worst More, Less, Mix scar imaginable)
+Pliability 1–10 (1 = like normal skin, 10 = worst Supple, Stiﬀ, Mix scar imaginable)
+Surface area 1–10 (1 = like normal skin, 10 = worst Expansion, scar imaginable) Contraction, Mix
+Overall opinion 1–10 (1 = like normal skin, 10 = worst scar imaginable)
+POSAS, Patient and Observer Scar Assessment Scale. (Data from Draaijers LJ, Tempelman FR, Botman YA, et al. The patient and observer scar assessment scale: a reliable and feasible tool for scar evaluation. Plast Reconstr Surg 2004;113:1960–1965.)
+SCAR IMPROVEMENT
+■ Topical products and dressings
+• Onion extract (Quercetin)
+▶ Main active ingredient in Mederma (Merz Pharmaceuticals, Raleigh, NC)
+▶ Inhibits ﬁbroblast proliferation, inhibits histamine, upregulates matrix metalloproteinase-1, improves collagen organization5–7
+▶ Evidence on clinical eﬀectiveness in hypertrophic scar prevention and scar improvement is mixed8–11
+• Vitamin E
+♦ Causes mild inhibition of collagen synthesis12
+♦ Most studies show no eﬃcacy in scar improvement13–16
+• Silicone
+▶ Medical form used for scars is polydimethylsiloxane
+▶ Can be a sheet or a gel
+▶ Start application 1 to 2 weeks after surgery, and continue for at least 3 months
+▶ Possible mechanisms of action:
+♦ Scar hydration and occlusion leading to decreased ﬁbroblast activity
+♦ Scar warming leading to increased collagenase activity
+♦ Application of a static negative charge leading to tissue polarization
+▶ Proven to decrease the formation of hypertrophic scar after surgery17–21
+▶ Proven to improve established hypertrophic scars24
+• Pressure garments
+▶ Used to reduce scar hypertrophy after burns25
+▶ Also used to reduce keloid recurrence, mostly on earlobes26
+▶ Requires 24-hour compliance by the patient
+■ Injectable products
+• Corticosteroids
+▶ Inactivate TGF-β1, leading to collagenase activation27
+▶ Eﬀective for treatment of hypertrophic scars and keloids
+▶ Can lead to depigmentation in dark-skinned patients
+<<p.273>>
+• 5-Fluorouracil
+▶ Inhibits ﬁbroblast proliferation27
+▶ Eﬀective in the treatment of hypertrophic scars and keloids27,28
+▶ Can lead to skin ulceration and pain
+• Bleomycin
+▶ Causes DNA damage, leading to ﬁbroblast apoptosis29,30
+▶ Excessively high doses can lead to skin and pulmonary ﬁbrosis29
+TIP: Bleomycin is a good option for hypertrophic scars and keloids in dark patients at risk for depigmentation with steroids.31
+• Anti-TGF-β1 antibodies
+Eﬀective in animal models1
+▶
+Not shown to be eﬀective in humans32
+▶
+• Human recombinant TGF-β3
+▶ Eﬀective in animal models1
+▶ Not shown to be eﬀective in humans33
+• Fat grafting
+▶ Fat grafts have volumetric eﬀect on depressed scars, but also induce neoangiogenesis, likely through adipose-derived stem cells (ADSCs)34,35
+▶ Fat grafts and ADSCs have been shown to improve scar pliability, including in radiated ﬁelds36–38
+■ Light devices
+• Pulsed dye laser (PDL)
+▶ Most likely mechanism is scar hypoxia due to destruction of small blood vessels; scar hypoxia leads to decreased ﬁbroblast activity39
+▶ Studies on the use of PDL early after surgery have shown mixed results in the prevention of hypertrophic scars40–44
+▶ PDL has been shown to be eﬀective in the treatment of established hypertrophic scars45–47
+♦ Most eﬀective in hypertrophic scars that are less than 1 year old48
+• CO2 laser and Er:YAG laser
+▶ Ablative properties of both lasers can be used to thin hypertrophic scars and improve their pliability
+▶ Also induce collagen remodeling49,50
+• Intense pulsed light
+▶ Eﬀective at treating scar dyschromia51
+■ Scar massage
+• Mechanism: Cyclical pressure causing ﬁbroblast apoptosis52
+• Eﬀective at decreasing risk of scar hypertrophy,53 and at improving preexisting hypertrophic scars54
+TIP: Aggressive scar massage several times a day by the patient starting 2 weeks postoperatively is very eﬀective at improving scar pliability and appearance.
+■ Sun protection
+• Ultraviolet exposure of immature scars leads to hyperpigmentation55
+• Scar should be physically protected from the sun with clothing. Sunscreen should be used starting 2 to 3 weeks postoperatively for 18 months56
+<<p.274>>
+■ Technique
+• Techniques to decrease tension on the closure result in fewer hypertrophic scars57
+• Wound edge eversion results in ﬂatter, ﬁner scars than planar closure58,59
+KELOID TREATMENT
+■ Surgical excision alone has high recurrence rate (50–80%)60
+■ Surgical excision with steroid injection has intermediate recurrence rate (40–50%)
+■ Surgical excision with postoperative radiation therapy has the lowest recurrence rate (10–30%)
+• Typical radiation protocol: Three fractions starting on postoperative day 2, with total dose of 15 to 30 Gy61
+KEY POINTS
+☑ Fetal wounds heal by regeneration, not scarring. Fetal wounds have high concentrations of TGF-β3, and low concentrations of TGF-β1 and TGF-β2.
+☑ Unlike keloids, hypertrophic scars contain well-organized collagen ﬁbers and myoﬁbroblasts.
+☑ Among topical treatments, only silicone, sunscreen, and pressure have evidence for eﬀectiveness. The evidence for onion extract is weak. There is no evidence for vitamin E.
+☑ Among injectable products, corticosteroids, bleomycin, and 5-FU have evidence for eﬀectiveness. Fat grafting has also been shown to improve scar compliance.
+☑ Among light treatments, PDL is eﬀective at treating immature hypertrophic scars, but does not prevent scar hypertrophy in fresh scars. Ablative lasers are useful for thick scars. Intense pulsed light (IPL) helps decrease dyschromia.
+☑ Other eﬀective modalities include scar massage, decreasing closing tension, and skin edge eversion during surgery.
+☑ Keloids have a high recurrence rate after excision. This is decreased by adding steroid injection and postoperative radiation therapy.

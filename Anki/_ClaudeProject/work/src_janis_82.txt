@@ -1,0 +1,346 @@
+### Janis ch. 82: Tendon Transfers (PDF pp.1185-1194, janis3)
+<<p.1185>>
+82. Tendon Transfers
+Bishr Hijazi, Purushottam A. Nagarkar
+GENERAL PRINCIPLES1–3
+Box 82.1 FOREARM AND HAND MUSCLE ABBREVIATIONS
+ADM: Adductor digiti minimi EDM: Extensor digiti minimi FDS: Flexor digitorum
+APB: Adductor pollicis brevis EDQ: Extensor digiti quinti superﬁcialis
+APL: Adductor pollicis longus EIP: Extensor indicis proprius FPB: Flexor pollicis brevis
+BR: Brachioradialis EPB: Extensor pollicis brevis FPL: Flexor pollicis longus
+ECRB: Extensor carpi radialis EPL: Extensor pollicis longus ODM: Opponens digiti brevis OP: Opponens pollicis minimi
+FCR: Flexor carpi radialis FCU: Flexor carpi ulnaris ECRB: Extensor carpi
+ECRL: Extensor carpi radialis FDM: Flexor digiti minimi radialis brevis longus FDP: Flexor digitorum PL: Palmaris longus
+ECU: Extensor carpi ulnaris profundus PQ: Pronator quadratus
+EDC: Extensor digitorum PT: Pronator teres communis
+BASIC CONCEPT (Box 82.1)
+■ Partially or completely detach the insertion of a functioning tendon–muscle unit and reattach it to a nonfunctioning unit
+■ Restore lost function and not just motion
+■ Supple joints
+• Range of motion after transfer will not be greater than the passive range of motion (ROM) before surgery
+• Joints must be supple enough to provide adequate function at their passive
+ROM
+■ Stable soft tissue
+• Transferred tendon must be surrounded by healthy, noninﬂamed, stable soft tissue to prevent adhesions a poor result
+■ Appropriate donor tendon
+• Expendable:
+▶ Transferred tendon should have adequate backups so that no critical function is lost (e.g., use only one of the three wrist extensors or one of the two wrist ﬂexors)
+1153
+<<p.1186>>
+• One function:
+▶ Each transferred tendon should restore only one function
+▶ Attempting to carry out multiple movements with a transferred tendon causes decreased strength and movement
+• Adequate excursion4 (Table 82.1):
+Table 82.1 Relative Excursion Potential of Muscle-Tendon Units4
+Muscle-tendon units Relative excursion
+PQ 1.0
+PT 1.6
+FPL, EPL, FCU 1.9
+EDQ, EDC, PL, ECU, FCR, ECRB, EIP 2.2
+FDP, FDS 2.8
+ECRL 3.3
+BR 5.2
+Abbreviations: BR, brachioradialis; ECRB, extensor carpi radialis brevis; ECRL, extensor carpi radialis longus; ECU, extensor carpi ulnaris; EDC, extensor digiti communis; EDQ, extensor digiti quinti; EIP, extensor indicis proprius; EPL, extensor pollicis longus; FCR, ﬂexor carpi radialis; FCU, ﬂexor carpi ulnaris; FDP, ﬂexor digitorum profundus; FDS, ﬂexor digitorum superﬁcialis; FPL, ﬂexor pollicis longus;
+PL, palmaris longus; PQ, pronator quadratus; PT, pronator teres. (Data from Lieber RL, Jacobson MD, Fazeli BM, et al. Architecture of selected muscles of the arm and forearm: anatomy and implications for tendon transfer. J Hand Surg Am 1992; 17:787–798, Copyright, with permission from Elsevier.)
+▶ Transferred tendon should have excursion similar to the excursion being replaced
+▶ More excursion is possible with dissection of fascia
+▶ Wrist tenodesis increases excursion by 2.5 cm
+TIP: Use the 3–5–7 rule as a practical guide, based on the insertion of the various hand tendons.
+▶ Wrist level (e.g., wrist extensors, ﬂexors): 3.3 cm long
+▶ Metacarpophalangeal (MCP) joint level (e.g., ﬁnger extensors): 5.0 cm long
+▶ Fingertips (e.g., FDP, FDS): 7.0 cm long
+• Adequate power5 (Table 82.2):
+▶ Transferred muscle-tendon should have similar power to the unit being replaced
+• Appropriate vector:
+▶ Transferred tendon vector of action should mimic vector of the original tendon, or surgically rerouted to achieve the desired vector
+• Synergy:
+▶ Two tendon groups tend to act together
+♦ Supination, wrist ﬂexion, ﬁnger extension, and adduction
+♦ Pronation, wrist extension, ﬁnger ﬂexion, and abduction
+▶ Ideally tendons within a synergistic group transferred to each other
+▶ Easier to retrain muscles within a group
+<<p.1187>>
+Table 82.2 Relative Force Potential of Muscle-Tendon Units
+Muscle-tendon units Relative excursion
+EDQ, EIP, PL 1.0
+EDC, EPL 1.5
+ECRL, BR 2.2
+FDP, FPL, PQ, FCR 3.1
+ECRB, ECU, FDS 4.0
+FCU 5.3
+PT 6.4
+Abbreviations: BR, brachioradialis; ECRB, extensor carpi radialis brevis; ECRL, extensor carpi radialis longus; ECU, extensor carpi ulnaris; EDC, extensor digiti communis; EDQ, extensor digiti quinti; EIP, extensor indicis proprius; EPL, extensor pollicis longus; FCR, ﬂexor carpi radialis; FCU, ﬂexor carpi ulnaris; FDP, ﬂexor digitorum profundus; FDS, ﬂexor digitorum superﬁcialis; FPL, ﬂexor pollicis longus;
+PL, palmaris longus; PQ, pronator quadratus; PT, pronator teres. (Data from Sammer DM, Chung KC. Tendon transfers: Part I. Principles of transfer and transfers for radial nerve palsy. Plast Reconstr Surg 2009; 123:169e–177e.)
+ALTERNATIVES5
+■ Correct the root cause
+• Nerve injuries: Primary nerve repair, nerve graft, or nerve transfer
+Theoretical advantages in rehabilitation
+▶
+No adhesions to tendon junctions
+♦
+♦ Power, amplitude, and direction of pull all correct
+▶ Technically very demanding
+• Tendon injuries: Primary tendon repair, tendon graft
+▶ Primary repair is preferred when ends of injured tendon are suitable
+▶ No task reeducation is required
+▶ Muscles used are already correct in power, amplitude, and direction of pull
+• Combined or muscle belly injuries: Free functional muscle transfer
+■ External static or dynamic splinting
+• Static: Immobilize the joint(s) involved in a static, but functional position
+• Dynamic: Splint with devices (such as springs or rubber bands) that simulate function of the injured tendon and counteract opposing native forces dynamically
+■ Internal “splinting”
+• Arthrodesis: Fuse the joint to provide functional joint position, similar to static splinting
+▶ May provide adequate stability for desired function
+▶ Typically reduces number of muscle and tendon motors needed
+• Tenodesis: Fix the tendon origin to bone to provide functional joint position and tension, similar to dynamic splinting
+▶ Consider this when prognosis for tendon transfer is poor
+▶ Providing a ﬁxed origin for a tendon may position a joint for acceptable movement
+<<p.1188>>
+INDICATIONS
+■ Nerve injury: Most common indication
+• If repair or grafting is technically not possible (e.g., root avulsion) or if attempted repair or grafting has failed
+• If reinnervation will take so long that motor endplate ﬁbrosis will occur (proximal nerve injuries)
+• If presentation is delayed and motor endplate ﬁbrosis has occurred
+■ Tendon injury:
+• If tendon repair or grafting is not possible, due to scarring or adhesions of the proximal tendon, or if attempts at repair/grafting have already failed
+■ Combined tendon and nerve injury, or unrepairable muscle belly injury
+■ Spasticity:
+• If imbalance in forces across a joint (caused, e.g., by cerebral palsy) causes a contracture, balance can be restored by tendon transfer
+• Generally requires augmentation of wrist or digits extensors
+▶ FCU to ECRB
+▶ ECU to ECRB
+▶ FCU to EDC
+▶ BR to ECRB
+NOTE: Tendon transfers are less predictable for cerebral palsy patients.
+■ Medical disease2
+• Tendon rupture associated with rheumatoid arthritis:
+▶ Tendon rubbing over bone damaged by chronic synovitis attenuates and ruptures
+• Poliomyelitis:
+▶ Muscles often regain function, particularly those aﬀected early
+▶ Delay tendon transfers until no recovery of weakness is documented for at least 6 months
+• Leprosy (Hansen’s disease)
+▶ Most common deﬁcits requiring tendon transfer are clawing, loss of opposition, and key pinch
+▶ Disease must be under control before surgery
+CONTRAINDICATIONS
+■ Joint contractures or stiﬀ joints (until corrected and passive ROM restored)
+■ Ongoing inﬂammation in the wound bed
+■ No appropriate donor tendon available
+■ Lack of speciﬁc functional deﬁcit (i.e., lost motion does not result in a speciﬁc deﬁcit, or patient does not have speciﬁc task diﬃculties)
+■ Lack of patient motivation or reliability (results are dependent on postoperative therapy and retraining)
+■ Ongoing systemic disease: Must ﬁrst control root cause medically (e.g., rheumatoid arthritis in cases of tendon rupture)
+■ Athetoid movement:
+• Involuntary movement that varies from spastic to ﬂaccid
+• Tendon transfers typically too unpredictable to be useful
+■ Advanced age (relative contraindication) makes retraining more diﬃcult
+<<p.1189>>
+PREOPERATIVE EVALUATION
+■ History:
+•Timing and type of injury
+•Prior surgeries or therapies attempted
+•Speciﬁc functional deﬁcit
+•Status of systemic disease
+■ Physical examination:
+• Determine level and severity of nerve and tendon injuries with detailed neuromuscular examination
+• Assess ROM of relevant joints
+• Assess scar maturity
+• Assess donor options (e.g., presence of palmaris longus)
+■ Psychosocial evaluation for patient motivation and reliability
+TREATMENT
+TIMING
+■ Immediate
+• Done when prognosis for nerve recovery poor:
+Destruction of large portion of muscle
+▶
+Proximal destruction of nerve or large segmental loss
+▶
+Advanced age
+▶
+• For temporary function while waiting for nerve repair:
+▶ PT to ECRB transfer (e.g., after radial nerve palsy)
+▶ Serves as “internal splint”
+♦ Obviates need for external splint
+♦ Supplements extension once recovery begins
+■ Delayed
+• Perform after expected recovery period of injured nerve:
+▶ Measure distance from point of injury to muscle in millimeters
+▶ Distance in millimeters plus 30 provides the number of days in the expected recovery period
+• Perform only after the following requirements have been met:
+▶ Skeletal stability
+▶ Supple soft-tissue coverage
+▶ Joint mobility conﬁrmed
+▶ Adequate (i.e., at least protective) sensation
+▶ Correction of any contractures
+■ Options for speciﬁc functional deﬁcits
+MEDIAN NERVE DISTRIBUTION2,6,7
+■ Thumb opposition: Combination of thumb abduction, ﬂexion, pronation
+• Caused by median nerve injury at any level, or C8–T1 roots
+• Donor tendons:
+▶ All options involve inserting donor tendon into the APB insertion (dorsoradial aspect of thumb metacarpal head)
+▶ EIP:
+♦ Tunnel subcutaneously around ulnar side of hand, across palm at level of pisiform
+♦ Radial innervation, so generally available
+<<p.1190>>
+▶FDS ring ﬁnger:
+Loop around FCU as pulley
+♦
+♦ Unavailable in high median nerve injury
+▶ Palmaris longus (Camitz):
+♦ PL + palmar fascia passed under APB origin as pulley
+♦ No loss of function, but weak motor action
+▶ Abductor digiti minimi (Huber):
+♦ Insertion detached, turned over 180 degrees
+♦ Ulnar innervations, good power match, provides thenar bulk
+♦ Provides minimal abduction (mostly ﬂexion and pronation)
+▶ ECRL, ECU, EDQ
+♦ Routing similar to EIP, but may need tendon graft for length
+■ Thumb ﬂexion: FPL
+• Caused by high median nerve injury, or C8–T1 roots
+• Also, most common rupture in rheumatoid arthritis (attrition over the scaphoid)
+• Also as complications of distal radius volar plating (attrition over the distal edge or protruded screw head)
+• Delayed presentation of FPL rupture when the proximal end is unsuitable for grafting, due to signiﬁcant adhesions
+• Donors weaved to distal FPL tendon
+• Donor tendons:
+▶ BR, ECRL, or FDS to ring ﬁnger; most commonly BR is used
+♦ Usually available: Radial and ulnar nerve innervations (if alternate innervation is needed)
+♦ Minimal donor-site deﬁcit
+♦ End-to-side transfer if native function expected to recover
+♦ FDS commonly used for ruptures associated with rheumatoid arthritis
+■ DIP joint ﬂexion: Index FDP
+• Caused by high median nerve injury, or C8–T1 roots
+• Donors weaved to distal FDP tendon
+• Donor tendons
+▶ BR, ECRL, FDS to ring ﬁnger; most commonly ECRL is used
+♦ Usually available: Radial and ulnar nerve innervations
+♦ Minimal donor-site deﬁcit
+♦ End-to-side transfer if native function expected to recover
+ULNAR NERVE DISTRIBUTION6–8
+■ Thumb adduction (key pinch): Adductor pollicis and ﬁrst dorsal interosseous
+• Caused by ulnar nerve injury at any level, or C8–T1 roots
+• Donors inserted into ulnar base of thumb proximal phalanx
+• Donor tendons:
+▶ ECRB (Smith), BR (Boyes)
+♦ Passed between index ﬁnger/middle ﬁnger metacarpals into palm, around index ﬁnger metacarpal as pulley
+♦ Will need tendon graft to provide length
+♦ Good power match, minimal donor-site deﬁcit
+▶ FDS long/ring ﬁnger (Littler)
+♦ Retrieved in the palm, passed deep to ﬂexor tendons
+♦ FDS ring ﬁnger not available if high ulnar nerve injury (because FDP ring
+ﬁnger will be injured)
+♦ Weak power and poor vector of pull
+<<p.1191>>
+■ Ring, small ﬁnger DIP joint ﬂexion: Ring, small FDP
+• Caused by high ulnar nerve injury, or C8–T1 roots
+• Reconstruct by suturing these two tendons to the adjacent long ﬁnger FDP tendon
+• Reconstruction will make clawing worse
+■ Clawing: Ring, small MCP joint ﬂexors (lumbricals, interossei)
+• Caused by ulnar nerve injury at any level, or C8–T1 roots
+• Lack of MCP joint ﬂexors causes imbalance of forces with resultant MCP joint hyperextension and PIP and DIP joint ﬂexion
+• Reconstruction depends on whether PIP joint capsule and extensor mechanism are normal (i.e., positive Bouvier’s test) or abnormal
+• Donors passed along the path of the lumbrical, volar to the transverse metacarpal ligament, and then to a choice of insertion
+Lateral band: Most anatomically accurate, ideal if Bouvier’s test is negative,
+▶ but may add too much power to the extensor mechanism
+■ To perform the Bouvier’s test, block the MCP joints of the ﬁngers from hyperextending, and attempt active extension of the IP joints
+• In a positive test, the IP joints can extend, implying that the extensor mechanism is intact
+• In a negative test, the IP joints are unable to extend
+▶ Proximal phalanx: No power added to the extensor mechanism
+▶ Loop around A1 or A2 pulley and suture to itself
+• Donor tendons:
+▶ Long ﬁnger FDS: Modiﬁed Stiles-Bunnell procedure
+♦ Divide tendon distally, split it into four slips to reconstruct each lumbrical
+♦ Weakens grip and can cause PIP joint hyperextension because PIP joint
+ﬂexor has been removed
+▶ FCR, ECRL, ECRB, BR
+♦ Tendon graft weaved into donor, split into four slips to reconstruct each lumbrical
+♦ Improves grip strength, less chance of developing PIP joint hyperextension
+R ADIAL NERVE DISTRIBUTION (Box 82.2)5
+■ Wrist extension: ECRL, ECRB, ECU
+•ECRL lost with high radial nerve palsy, or C6–C7 roots
+•ECRB, ECU lost with radial nerve palsy at any level, or C6–C7 roots
+•ECRL, ECU generally not reconstructed
+•Donor tendons:
+▶ Pronator teres to ECRB
+♦ Divide PT at insertion, route subcutaneously, superﬁcial to the BR
+♦ End to side into ECRB if radial nerve recovery expected
+♦ End to end into divided ECRB if recovery not expected
+■ Finger MCP joint extension: EDC
+• Caused by radial nerve palsy at any level, or C7 root
+• May also rupture in rheumatoid arthritis
+▶ Attrition over ulnar head
+▶ Often starts with small ﬁnger, followed by digits from ulnar to radial as intact tendons shift ulnarly
+▶ Perform dorsal tenosynovectomy, with or without distal ulnar excision
+▶ Address MCP joint with arthroplasty ﬁrst if joints are diseased
+▶ For one or two tendons, can suture to adjacent tendon
+<<p.1192>>
+• EDC tendons divided at myotendinous junction and woven into donor
+• Donor tendons:
+FCU ▶
+Route around ulnar border of wrist subcutaneously
+♦
+♦ Disadvantage: Loss of ulnar deviation with ﬂexion
+▶ FCR
+♦ Route around radial border of wrist subcutaneously
+▶ FDS of long ﬁnger
+♦ Used in cases of multiple tendon rupture in rheumatoid arthritis
+♦ Divide between A1 and A2 pulleys
+♦ Route around the wrist, or through interosseous membrane
+■ Thumb extension and abduction: EPL, EPB, APL
+• Caused by radial nerve palsy at any level, or C7–C8 roots
+• EPL rupture also common in rheumatoid arthritis, and with distal radius fractures
+• Donor tendons:
+▶ Palmaris longus to EPL
+♦ Divide PL distally, EPL at myotendinous junction
+♦ Transpose EPL radial to Lister’s tubercle and direct volarly
+♦ PL absent bilaterally in 9%, unilaterally in 16% of patients
+▶ FDS ring to EPL
+♦ Divide between A1 and A2 pulleys
+♦ Route around wrist or through interosseous membrane
+▶ FCR to EPB and APL
+♦ Provides independent radial abduction
+▶ EIP to EPL
+♦ Used in EPL rupture associated with rheumatoid arthritis, and distal radius fractures arthritic eﬀect on the EPL tendon
+♦ Also important to remove any bony spicules causing attrition, or protruding orthopedic hardware
+Box 82.2 RADIAL NERVE PALSY TENDON TRANSFER COMBINATIONS
+• Brand: FCR to EDC, PT to ECRB, PL to EPL
+• FCU transfer: FCU to EDC, PT to ECRB, PL to EPL
+• Boyes: Middle FDS to EDC, ring FDS to EIP and EPL, FCR to APL and EPB
+• Merle d’Aubigné: FCU to EPL and EDC, PT to ECRB, PL to APL and EPB
+POSTOPERATIVE CARE
+■ In operating room: Bulky splint to keep the transferred tendon at a no-tension length
+■ 1–2 weeks: Check incisions and change splint. Check at 1 week if needed
+■ 4 weeks: Start gentle active ROM of involved joints, place thermoplastic splint
+■ 6 weeks: Muscle retraining, activation of transferred muscle-tendon unit
+■ 8 weeks: Strengthening exercises, wean splint
+■ 12 weeks: Full activity
+<<p.1193>>
+COMPLICATIONS
+■ Tendon adhesions:
+• Usually if tendon passes through inﬂamed tissue bed
+• Management with aggressive hand therapy
+• Tenolysis once inﬂammation resolved
+■ Transfer rupture:
+• Excessive tension or inadequate immobilization
+• Immediate operative repair
+■ Transfer weakness:
+• Poor power match/injured/atrophied donor muscle, inadequate tension, inadequate moment arm length
+• Operative repair: Reset tension or move insertion farther from joint axis of rotation to lengthen moment arm
+OUTCOMES
+■ Outcome data are limited with few large comparative studies, but overall outcomes tend to be excellent or good in 80 to 90% of cases
+■ Median nerve:
+• 89% of hands undergoing FDS opponensplasty had excellent or good results (156 consecutive opponensplasties)9
+• EIP transfer was found to be slightly superior to FDS transfer (89% excellent or good results vs. 85% for FDS) in another study of 166 consecutive opponensplasties10
+■ Ulnar nerve:
+• Brand evaluated 150 hands that underwent the FDS transfer to clawing, and found that 73% had good or excellent hand opening, but 30% had some loss of complete hand closure as a result11
+• Similarly, Brand’s evaluation of 246 hands that underwent anticlawing transfers using ECRL or ECRB tendons found good or excellent overall results in
+71% of these. Only 2% had “poor” results12
+■ Radial nerve:
+• Long-term evaluation of patients who underwent the Brand and modiﬁed
+Boyes transfers for radial nerve palsies found that 87% had good results13,14
+• Merle d’Aubigné transfer had 95% satisfaction rate in a long-term case series15
+KEY POINTS
+☑ Tendon transfers are used when lost function cannot be restored by correcting the root cause (e.g., irreparable nerve palsies, or tendon injuries).
+☑ The most common indication is nerve injury.
+☑ Before tendon transfer, four requirements must be met: (1) supple joints, (2) stable soft tissue, (3) availability of appropriate donor tendon, and (4) control of any underlying medical disease.
+☑ Donor tendon should match the power, excursion, and vector of the recipient; be expendable; and restore a single function.
+☑ Multiple techniques and donor options are available for each functional goal.
+Appropriate donor choice and correct tension determine the functional result.
+<<p.1194>>

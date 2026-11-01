@@ -1,0 +1,1293 @@
+### Neligan V6 ch. V6-1: Anatomy and biomechanics of the hand (PDF pp.52-101, neligan5_6)
+<<p.52>>
+SECTION I • Principles of Hand Surgery
+1
+Anatomy and biomechanics of the hand
+James Chang, Anais Legrand, Francisco J. Valero-Cuevas, Vincent R. Hentz, and Robert A. Chase
+Access video and video lecture content for this chapter online at Elsevier eBooks+
+SYNOPSIS in his excellent work The Principles of Anatomy as Seen in the
+Hand.3 Allen B. Kanavel (1925) published his monograph
+ The hand is an incredibly designed structure with complex anatomy Infections of the Hand, which reported detailed analysis of the and precise biomechanics. The hand must be able to produce adequate spaces and synovial sheaths.4 Surgery of the Hand by Sterling force to allow performance of activities of daily living. Furthermore, it Bunnell (1944) became an indispensable reference during must ensure coordination of the fingers for precise prehension and fine World War II.5 Emanuel B. Kaplan (1953) produced the nicely motor tasks. illustrated, detailed volume Functional and Surgical Anatomy of
+ In order to achieve an optimal functional and aesthetic outcome in the Hand.6 Detailed studies of the integration of the intrinsic patients requiring hand surgery, it is thus essential to fully understand and extrinsic muscles operating the polyarticular digits may the detailed bone, muscle–tendon, aponeurotic, vascular, nerve, and be found in the work of Landsmeer,7–10 Kaplan,11 Eyler and lymphatic components. Markee,12 Stack,13 Tubiana and Valentin,14 and others. More
+ Additional challenges arise from the range of possible movements of recently, newer flaps intrinsic to the hand and upper extremity various articular surfaces, assisted by muscle action and ligamentous have been developed from more detailed investigation into support. vascular anatomy.15,16 Lastly, Berger,17 Viegas et al.,18 and others
+ In this chapter, we present the various elements that compose the hand have expanded our knowledge of the ligamentous anatomy as well as explanations of the biomechanical principles. These are of the wrist. updated according to the latest literature. Additionally, clinical examples As a functional puppet, the hand responds to human will be used to illustrate anatomic principles. desires; its motor performance is initiated by the contralateral cerebral cortex. The conscious demands relayed to the hand and forearm from the central nervous controlling mechanism are sent as movement commands. At subconscious levels,
+Introduction such a movement command is broken down, regrouped, coor- dinated, and sent on as a signal for fixation, graded contrac-
+During the Renaissance, Vesalius corrected early misconcep- tion, or relaxation of a specific muscular unit. The degree of tions and brought gross anatomy into proper focus. Since that contraction or relaxation is then modified by relayed evidence time, many investigators have embellished the basic struc- that the motion created is that desired by the person. The tural studies with functional, physiologic, and philosophical modifying factors arrive centrally from a multiplicity of sen- observations. The forearm and hand have been prominently sory sources such as the eye, peripheral sensory end organs, included in those observations. Sir Charles Bell (1834),1 in his and muscle or joint sensory endings. thought-provoking volume The Hand – Its Mechanism and Vital The surgeon planning reconstructive surgery on the upper
+Endowments as Evincing Design, presented a concept of hand extremity must be aware not only of the complex anatomy anatomy that places it in proper context with the position of the hand and arm, but also of the physiologic interplay of humans in the animal kingdom. Duchenne (1867) carried of balanced muscular functions under the influence of com- out detailed analysis of muscular function by isolated elec- plex central nervous coordination. The maintenance of phys- trical stimulation, described in his classic volume Physiologie iologic viability by the central and peripheral circulatory des Mouvements.2 Frederick Wood-Jones (1920) probed more and lymphatic systems must also concern the reconstructive extensively into comparative anatomy and anthropology surgeon.
+
+<<p.53>>
+2 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+This chapter addresses the fundamentals of hand and stabilizing fixation to the palmar fascia, and its position on the upper extremity anatomy and highlights clinical pearls, new concave side of the hand are the bases for such contractures. anatomic descriptions that may aid surgery of the hand, and Littler outlined the specific sites in the palm where a longi- the fundamentals of biomechanics relevant to the hand sur- tudinal scar would impede extension.20 For example, in each geon. Illustrations and dissection videos are included for the digit, the geometry has been worked out by noting each joint reader to review important anatomic concepts. axis and the kissing surfaces of the palmar skin in full flexion.
+These diamond-shaped skin surfaces should not be shortened and rendered inelastic by longitudinal scars if limitation of
+Skin, subcutaneous tissue, and fascia extension is to be avoided (Fig. 1.2).
+The palmar fascia consists of resistant fibrous tissue
+There is great disparity in the character of the skin and arranged in longitudinal, transverse, oblique, and vertical soft-tissue envelope covering the dorsum of the hand and fibers (Fig. 1.3). The longitudinal fibers concentrate at the that covering the palm. Dorsal skin is thin and pliable, proximal origin of the palmar fascia at the wrist, taking origin anchored to the deep investing fascia by loose, areolar tissue. from the palmaris longus when it is present (in about 80–85%
+These characteristics, coupled with the fact that the major of individuals). The fascia at this level is separable from the venous and lymphatic drainage in the hand courses dorsally, underlying flexor retinaculum/carpal ligament, being iden- serve to explain why hand edema is first evident dorsally. tified by the longitudinal orientation of its fibers in contrast
+The prominent, visible veins in the subcutaneous tissue make to the transverse fibers of the retinaculum. The palmar fascia it the standard site in which to evaluate venous filling and fibers fan out from this origin, concentrating in flat bundles limb venous pressure on physical examination. The same to each of the digits. Generally, the fibers spread at the base characteristics make the dorsum of the hand vulnerable to of each digit and send minor fibers to the skin and the bulk skin avulsion injuries. of fibers distal into the fingers, where they attach to tissues
+Palmar skin, in contrast, is characterized by a thick dermal making up the fibrous flexor sheath of the digits. There are layer and a heavily cornified epithelial surface. The skin is attachments of the fascia to the volar plate and intermetacar- not as pliable as dorsal skin, and it is held tightly to the thick pal ligaments at each side of the flexor tendon sheath at the fibrous palmar fascia by diffusely distributed vertical fibers level of the metacarpal heads. between the fascia and dermis. Stability of palmar skin is Transverse fibers are concentrated in the midpalm and the critical to hand function. At the same time, if scar fixation or webspaces. The midpalmar transverse fibers, although inti- loss of elasticity occurs in palmar skin, contractures and func- mately associated with the longitudinal bundles, lie deep to tional loss result. The skin of the palm is laden with a high them and are inseparable from the vertical fibers that concen- concentration of specialized sensory end organs and sweat trate into septa between the longitudinally oriented structures glands. The surgeon must understand the relationship of the passing to the fingers. This system of palmar transverse fibers palmar skin creases and the underlying joints in order to plan makes up what Skoog (in 1967) called the transverse palmar precise placement of skin incisions for exposure of joints and ligament.21 In fact, the transverse fibers form the roof of tunnels their related structures (Box 1.1 & Fig. 1.1). at this point that act as pulleys for the flexor tendons proximal
+Examination of hand skin during normal ranges of motion to the level of the digital pulleys. Biomechanical evaluation of in various planes is important in planning incisions or geo- metrically rearranging lacerations that might result in dis- abling scar contractures. Most loss of elasticity and some longitudinal shortening are compensated for adequately by mobility and elasticity of the uninjured dorsal skin. On the palmar aspect, however, scar shortening and inelasticity of the skin may result in contracture. The nature of palmar skin, its
+BOX 1.1 Clinical pearl: Kaplan’s cardinal line
+Hand anatomist Emanuel Kaplan described specific surface lines that would aid surgeons in locating key structures in the palm of the hand. The cardinal line has often been misquoted; therefore we refer to Kaplan’s classic hand text, Functional and Surgical Anatomy of Hook of hamate the Hand.19 Kaplan’s cardinal line is drawn from the apex of the first A webspace to the distal edge of the pisiform bone (see Fig. 1.1). Two B Kaplan’s cardinal line longitudinal lines are drawn from the ulnar aspect of the middle finger and the ulnar aspect of the ring finger. These will cross the cardinal Pisiform line. The intersection of the cardinal line and the longitudinal line from the ulnar side of the middle finger corresponds to the motor branch of the median nerve. The intersection of the cardinal line and the lon- gitudinal line from the ulnar side of the ring finger corresponds to the hook of the hamate. The motor branch of the ulnar nerve is found on the cardinal line, equidistant between the hamate and pisiform. See Figure 1.1 Kaplan’s cardinal line, along with lines from the ulnar aspect of the middle
+Kaplan’s original text for additional surface markings. finger and the ulnar aspect of the ring finger. Point A corresponds with the motor branch of the median nerve and point B with the motor branch of the ulnar nerve.
+
+<<p.54>>
+Skin, subcutaneous tissue, and fascia 3 b d c a
+A
+B
+Figure 1.2 (A,B) Schematic representation of the joint axes. The longitudinal dimensions in the midpalmar and mid-dorsal aspect of the digits change maximally. The midaxial line through the three joint axes does not change in length with flexion and extension. Palmar incisions placed longitudinally produce contracture if they pass across the palmar diamonds delineated by lines joining the joint axes (after Littler). Transverse incisions avoid the occurrence of flexion scar contractures. The same principle applies at the wrist. (Redrawn after Chase RA. Atlas of Hand Surgery, vol 1. Philadelphia: WB Saunders, 1973.)
+
+<<p.55>>
+4 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Palmaris longus tendon Palmar branch of ulnar nerve
+Branch of superficial Pisiform radial nerve to skin of lateral thenar area Deep palmar branch of ulnar artery and deep branch of ulnar nerve
+Palmar carpal ligament (thickening of deep Superficial branch of ulnar nerve antebrachial fascia continuous with Ulnar artery extensor retinaculum)
+Palmaris brevis muscle
+Palmar branch of median nerve Hypothenar muscles
+Thenar muscles Palmar aponeurosis
+Recurrent (motor) branch of median nerve to thenar muscles
+Palmaris brevis
+Minute fasciculi muscle (reflected) attach palmar aponeurosis to dermis
+Palmar digital nerves from superficial branch of ulnar nerve to 5th and
+Anterior (palmar) views medial half of
+4th fingers
+Palmar aponeurosis
+Transverse fasciculi
+Palmar digital arteries and nerves
+Superficial transverse metacarpal ligaments
+Figure 1.3 Superficial dissection of the palm, showing orientation of the palmar fascia. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights
+Reserved.)
+
+<<p.56>>
+Bones and joints 5
+Vertical fibers
+Bones and joints
+Hand elements
+The ability of the hand to resist and create powerful gross action, combined with its capacity to perform intricate fine movements in multiple planes, reflects the masterful con- struction of its supporting architecture. Reducing the hand to its supporting skeleton and its restraining ligaments reveals the architectural basis for its varied function. A study of the
+Figure 1.4 The palmar fascia with its longitudinal, transverse, and vertical range of joint motions in the hand and forearm with all motor fibers. The longitudinal fibers take origin in the palmaris longus (when present). elements removed discloses the full range and limitations that
+Transverse fibers are concentrated in the distal palm supporting the web skin the skeleton imposes on hand function. and in the midpalm as the transverse palmar ligament. Vertical fibers extend superficially as multiple, tiny tethering strands to stabilize the thick palmar skin. The hand skeleton is divisible into four elements:
+The deep vertical components concentrate in septa between the longitudinally The fixed unit of the hand, consisting of the second and third oriented structures in the fingers. (Redrawn after McCarthy JG. Plastic Surgery. metacarpals and the distal carpal row.
+Philadelphia: WB Saunders, 1990.)
+The thumb and its metacarpal with a wide range of motion at the carpometacarpal joint. Five intrinsic muscles and four extrinsic muscles are specifically influential on thumb positioning and activity. the palmar aponeurosis pulley has demonstrated that isolated
+The index digit with independence of action within the sectioning did not change the work of flexor tendons or load range of motion allowed by its joints and ligaments. Three efficiency.22 Nevertheless, this pulley has been implicated as intrinsic and four extrinsic muscles allow such digital contributing to the etiology of trigger finger.23 independence.
+Longitudinal fibers pass toward the palmar surface of
+The third, fourth, and fifth digits with the fourth and fifth the thumb, but these fibers are generally less numerous metacarpals. This unit functions as a stabilizing vise to and sometimes difficult to identify. The thumb fibers blend grasp objects for manipulation by the thumb and index into the deep fascia overlying the thenar muscles. The ulnar finger, or in concert with the other hand units in powerful extreme palmar fascia blends with the hypothenar fascia. The grasp (Fig. 1.7). proximal one-third of this border is the attachment site of the palmaris brevis muscle. Laterally, the muscle attaches to The distal row of carpal bones forms a solid architectural the hypothenar skin and hypothenar fascia. arch with the capitate bone as the keystone. The articulations
+The vertical fibers of the palmar fascia, which lie super- of the distal carpals with one another, the intercarpal liga- ficially to the tough triangular membrane made up by the ments, and the important transverse carpal ligament (flexor longitudinal and transverse fibers, consist of abundant ver- retinaculum) maintain a strong, fixed transverse carpal arch. tical fibers to the palm dermis (Fig. 1.4). Deep to the palmar Projecting distally from the central third of this arch are the fascia, the vertical fibers coalesce into septa, or the “perforat- fixed central metacarpals, the second and third. Littler called ing fibers of Legueu and Juvara”,24 forming compartments this the “fixed unit of the hand”. It forms a fixed transverse for flexor tendons to each digit and separate compartments arch of carpal bones and a fixed longitudinal arch created by for the neurovascular bundles together with the lumbrical the anatomic convexity of the metacarpals. As a stable foun- muscles. There are eight such compartments which extend dation, this unit creates a supporting base for the three other proximally to about the midpalm. Proximal to this, there is mobile units. This central beam moves as a unit at the wrist a common central compartment.25 The marginal septa extend under the influence of the prime wrist extensors (the extensor more proximally than the seven intermediate septa closing carpi radialis longus and brevis) and the prime wrist flexor, the central compartment laterally and medially. The major the flexor carpi radialis. These major wrist movers insert on septum between the index flexor tendons and the neurovas- the second and third metacarpals. Thus, the fixed central unit cular and lumbrical space to the third interspace attaches to is positioned for activity of the adaptive elements of the hand the third metacarpal, dividing the thenar or adductor space around it. from the midpalmar space. Knowledge of these vertical com- The distal row of carpal bones constitutes a fixed trans- partments aids dissection and identification of structures in verse arch. At the level of the metacarpal heads, the trans- operations such as trigger-finger release, sympathectomy, and verse arch of the hand becomes mobile, which is possible
+Dupuytren’s fasciectomy (Fig. 1.5). because the first metacarpal moves through a wide range
+In the fingers, two important bands of fascia are named of motion at the saddle-like carpometacarpal joint. The
+Grayson’s ligaments and Cleland’s ligaments. Grayson’s lig- loose capsular ligaments and the shallow saddle articula- aments are volar to the neurovascular bundles and are quite tion between the first metacarpal and the trapezium allow flimsy. The much stouter Cleland’s ligaments are dorsal to circumduction of the mobile first metacarpal. Its range of the neurovascular bundles. These two fascial sheets help motion is checked by these capsular ligaments, including contain and protect the ulnar and radial digital arteries and the volar beak ligament, and by its attachment to the fixed nerves (Fig. 1.6). hand axis through the adductor pollicis, the first dorsal
+
+<<p.57>>
+6 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Pronator quadratus muscle
+Flexor carpi radialis tendon
+Tendinous sheath of flexor pollicis longus (radial bursa) Common flexor sheath (ulnar bursa)
+Flexor retinaculum (transverse carpal ligament) (reflected )
+Flexor digitorum profundus tendons
+Tendinous sheath of flexor pollicis longus (radial bursa)
+Fascia of adductor pollicis muscle Flexor digitorum superficialis tendons
+Thenar space Common flexor sheath (deep to flexor tendon (ulnar bursa) (opened) and 1st lumbrical muscle)
+Lumbrical muscles in fascial sheaths (Synovial) tendon sheath of finger
+Midpalmar space
+Lumbrical muscles in fascial sheaths (deep to flexor tendons (cut and reflected ) and lumbrical muscles)
+Fibrous and synovial (tendon)
+Annular and cruciform parts sheaths of finger (opened) (pulleys) of fibrous sheath over synovial sheath of finger
+Flexor digitorum superficialis tendon
+Flexor digitorum profundus tendon
+Septa forming canals
+Midpalmar space
+Profundus and superficialis flexor tendons to 3rd digit
+Septum between midpalmar and thenar spaces
+Palmar aponeurosis
+Thenar space
+Common palmar digital artery and nerve Flexor pollicis longus tendon in tendon
+Lumbrical muscle sheath (radial bursa) in its fascial sheath
+Extensor pollicis
+Flexor tendons to 5th longus tendon digit in common flexor sheath (ulnar bursa)
+Adductor pollicis muscle
+Hypothenar muscles
+Palmar interosseous fascia
+Dorsal interosseous fascia
+Dorsal subaponeurotic space Palmar interosseous muscles
+Dorsal fascia of hand Dorsal interosseous muscles
+Dorsal subcutaneous space Extensor tendons
+Figure 1.5 These deep palmar and midpalmar axial views of the hand reinforce the concept of distinct anatomic compartments separated by fascia. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.58>>
+Bones and joints 7 interosseous, and the fascia and skin of the first webspace.
+The mobile fourth and fifth metacarpal heads move dorsally and palmarly in relation to the central hand axis by limited mobility at the carpometacarpal joints. These metacarpal heads are tethered to the central metacarpals by the inter- metacarpal ligaments. The latter unite adjacent metacarpo-
+Cleland’s ligament phalangeal volar plates, which are an intimate part of the joint capsules.
+Grayson’s When the head of the first metacarpal is palmar-abducted ligament by thenar muscles innervated by the median nerve, and the fourth and fifth metacarpals are palmar-abducted by the hypothenar muscles innervated by the ulnar nerve, a volar,
+Lateral digital sheet concave, transverse metacarpal arch is created, approximat-
+Neurovascular bundle ing a semicircle. The mobile metacarpal heads are pulled dorsally by extrinsic extensor tendons when the thenar
+Natatory ligament and hypothenar muscles relax. It is obvious that a flaccid paralysis of the intrinsic muscles of the hand in median and
+Pretendinous band Spiral band ulnar nerve palsy will produce a flattened or even reversed transverse metacarpal arch. The active production of a
+Common digital semicircular transverse arch by the thenar and hypothenar artery Transverse fibers of muscles creates the proper circumferential arrangement of palmar aponeurosis the metacarpophalangeal joints for convergence of the fin- gers in flexion. In this position the fingers, flexing at the metacarpophalangeal joints only, converge, forming with
+Figure 1.6 The components of the digital fascia that help to anchor the axial plane the thumb a cone, the apex of which lies over the anatomic skin are Grayson’s ligaments palmar to the neurovascular bundles and Cleland’s center of the hand (Fig. 1.8). A vertical line dropped from ligaments dorsal to the bundles. (Redrawn after McCarthy JG. Plastic Surgery.
+Philadelphia: WB Saunders, 1990.) the apex of the cone to the center of its base will strike the
+Figure 1.7 Exploded view of the functional elements of the hand: (1) the thumb and its metacarpal with a wide range of motion at the carpometacarpal joint; (2) the index digit with independence of action in several planes; (3) the third, fourth, and fifth digits with the fourth and fifth metacarpals; and (4) the fixed unit consisting of the carpals with the fixed Figure 1.8 When the adaptive arch is semicircular, the fingers converge in a cone transverse carpal arch and the second and third metacarpals forming a fixed longitudinal over the anatomic center of the hand – the long-finger metacarpophalangeal joint. arch. (Redrawn after McCarthy JG. Plastic Surgery. Philadelphia: WB Saunders, 1990.) (From McCarthy JG. Plastic Surgery. Philadelphia: WB Saunders, 1990.)
+
+<<p.59>>
+8 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand third metacarpophalangeal joint. This point at the apex of of the normal radiocarpal configuration in one or both planes. the transverse metacarpal arch is the anatomic center of the A loss of the normal dorsal-to-palmar tilt of the articular sur- hand. With the fingers fully abducted, the tips form radii of face will result in a change in the biomechanical properties of equal length from the anatomic center of the hand. The same the wrist joint, which may lead to degenerative arthritis. radius projected proximally falls at the wrist joint. The relationship of the length of the radius to the length
+The most important single motor operating the central hand of the ulna is fairly constant in individuals and is termed beam at the wrist level is the extensor carpi radialis brevis, ulnar variance. The distal ulna will complete the curve of which works against gravity, positioning the pronated hand the articular surface of the radius. If the end of the ulna falls into extension. In the absence of any other motors it pulls the short of this curvature, the condition is termed ulnar neg- central third metacarpal into extension, making it the apex of ative variance. If the ulna extends distal to this imaginary the passively created transverse metacarpal arch. extension, the condition is termed ulnar positive variance.
+Either condition may lead to wrist problems. Ulnar negative
+The wrist variance is associated with a higher incidence of Kienböck’s disease, avascular necrosis of the lunate. Ulnar positive vari-
+The wrist joint is the site for major postural change between ance greater than 2–3 mm is associated with ulnar impaction the arm beam and the working hand end piece (Fig. 1.9). It has (Fig. 1.11). a multiarticulated architecture that creates a potentially wide Gilula and others have described several anatomic features range of motion in flexion, extension, radial deviation, ulnar that denote normal extracarpal and intracarpal architecture.26 deviation, and circumduction. The distal radioulnar joint A line that follows the proximal articular contours of the prox- allows pronation and supination of the hand as the radius imal row of carpal bones circumscribes a smooth arc, termed rotates around the head of the ulna. The proximal row of car- the greater arc (Fig. 1.12). A disruption in the smooth appear- pal bones (scaphoid, lunate, triquetrum, pisiform) articulates ance of this arc is one of the signs of carpal abnormality, such with the distal radius and ulna, providing the ability to flex as abnormal rotation of one of the bones of the proximal car- and extend the hand and perform radial and ulnar deviation. pal row, as would be seen with disruption of the scapholunate
+The distal carpal row (trapezium, trapezoid, capitate, and ligament. Similarly, the joint line between the proximal and hamate), along with the second and third metacarpals, forms distal row of carpal bones circumscribes another smooth arc, the “fixed unit” of the hand. termed the lesser arc. The presence of abnormalities in either
+The radiocarpal joint includes the carpal bones and the dis- of these arcs may be an indication of carpal pathology, either tal radius (Fig. 1.10). The principal articulation of the carpus acute or chronic. is with the distal surface of the radius. The articular surface The scaphoid and lunate bones of the proximal carpal row of the radius slopes in several planes. In the radial-to-ulnar form the convex articular counterparts of the concave distal plane, the radius exhibits an average slope of 22°. In the radius for the major wrist articulation. In fact, the articular dorsal-to-palmar plane, the articular surface of the radius surface of the radius is divided into scaphoid and lunate fos- slopes 12° with the dorsal surface more distal than the palmar sae (Box 1.2). The triquetrum articulates with the lunate in the surface. Fractures of the distal radius frequently result in a loss proximal row, and with the hamate across the midcarpal joint.
+Anterior (palmar) view Posterior (dorsal) view
+Radius
+Ulna
+Dorsal tubercle
+Ulnar styloid
+Radius Ulna of radius process
+Radial styloid process Ulnar styloid process Scaphoid
+Lunate
+Scaphoid Lunate Radial styloid
+Pisiform process
+Tubercle of scaphoid Triquetrum
+Trapezium
+Trapezium Pisiform Triquetrum
+Tubercle of Hamate Hamate Trapezoid trapezium
+Hook of hamate
+Capitate
+Trapezoid Capitate
+5 5 1
+1
+2 3 4 4 3 2
+Metacarpal bones Metacarpal bones
+Figure 1.9 Palmar and dorsal views of the bones of the wrist. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.60>>
+Bones and joints 9
+Right radius and ulna Olecranon Right radius and in supination: anterior view Trochlear notch ulna in pronation: anterior view
+Coronoid process
+Head
+Radial notch of ulna
+Ulnar tuberosity Oblique cord
+Neck
+Oblique cord Ulnar tuberosity
+Radial tuberosity
+Radius Ulna Radius Ulna
+Anterior surface Anterior surface Lateral surface
+Posterior border
+Anterior border
+Anterior border Posterior surface
+Interosseous membrane
+Interosseous border
+Interosseous border
+Interosseous membrane
+Dorsal tubercle
+Groove for extensor pollicis longus muscle
+Groove for extensor carpi radialis longus
+Groove for extensor and brevis muscles digitorum and extensor indicis muscles
+Area for extensor pollicis brevis and
+Styloid process abductor pollicis of ulna longus muscles
+Styloid process
+Styloid process
+Radius Ulna
+Ulnar notch of radius
+Styloid Coronal section of process radius demonstrates
+Styloid process how thickness of cortical bone of shaft diminishes to thin layer over
+Area for scaphoid bone Area for lunate bone cancellous bone at distal end
+Carpal articular suface
+Figure 1.10 Relationship of the radius and ulna at the proximal and distal radioulnar joints. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights
+Reserved.)
+
+<<p.61>>
+10 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+The pisiform is essentially a floating bone, unimportant for carpal stability.
+All four of the bones in the distal carpal row present artic- ular surfaces for junction with the metacarpals. The distal carpal row forms a solid architectural arch with the central capitate as the keystone. The nature of the articulations of the distal carpals with one another, and of the carpal ligament (flexor retinaculum), is such that they make up a strong and fixed transverse carpal arch (Box 1.3 & Fig. 1.13).
+BOX 1.3 Clinical pearl: Checking for malrotation
+The tubercle of the scaphoid is found at the distal flexion crease of the wrist joint, lateral to the tendon of the flexor carpi radialis. It is an important skeletal landmark in evaluating digital malrotations.
+Normally, each finger points to the scaphoid tubercle when individ- ually flexed. A finger that points away from the tubercle may do so because of destructive flattening of the carpal arch. More commonly, it may result from malrotation following a metacarpal or phalangeal fracture (Fig. 1.13).
+Figure 1.11 X-ray of ulnar positive variance: this patient has ulnar-sided wrist pain due to ulnar impaction syndrome.
+Figure 1.12 Gilula’s lines showing the greater arc and lesser arc of the carpal bones. (Reproduced from Hentz VR, Chase RA. Hand Surgery: A Clinical Atlas.
+Philadelphia: WB Saunders, 2001.) Scaphoid
+BOX 1.2 Clinical pearl: Blood supply to the scaphoid
+Investigations by Gelberman and Menon have described two main vessel systems that perfuse the scaphoid via ligamentous attach- ments.27 The superficial palmar branch of the radial artery contributes a volar blood supply that feeds the distal scaphoid. The dorsal carpal branch of the radial artery contributes a dorsal blood supply that also primarily feeds the distal scaphoid. Therefore, the proximal scaphoid is poorly vascularized and is susceptible to nonunion after proximal Figure 1.13 Each finger in correct alignment points to the tubercle of the scaphoid pole fracture. when flexed individually. (Redrawn after Chase RA. Atlas of Hand Surgery, vol. 1.
+Philadelphia: WB Saunders, 1973.)
+
+<<p.62>>
+Bones and joints 11
+The complex motions of the wrist are a product of the col- instability because the normal restraints on synchronous lected movements of the carpal bones in various planes and motion are removed. degrees of rotation relative to one another. The motion of any one carpal bone is a consequence of several factors. The Joint motion first factor is the contour of the bone and the arrangements of its articular surfaces. The second is the degree of freedom The bony anatomy of the hand is presented in Fig. 1.14. afforded by intrinsic ligaments, which are ligaments origi- Normal metacarpophalangeal joint motion in the fingers nating from one carpal bone and inserting on another carpal ranges from 0 to 90°. Lateral activity in the metacarpopha- bone, and by extrinsic ligaments, which are ligaments aris- langeal joints is limited by the rein-like collateral ligaments. ing from the radius or ulna and attaching to a carpal bone These ligaments are loose and redundant when the meta- or bones. This complex set of ligaments and the shape of the carpophalangeal joints are in extension, allowing maximal intercarpal and radiocarpal articulations control movement medial and lateral deviation. As the metacarpophalangeal because no muscles arise or insert on any of the carpal bones joint is flexed, the cam effect of the eccentrically placed liga- except for the pisiform. This unique adaptation of nature ments and the epicondylar bowing of the collateral ligaments avoids the need for a thickly muscled wrist and hand unit. result in tightening and strict limitation of lateral mobility
+It permits great flexibility in positioning the hand in space (Fig. 1.15). The fingers that have been fixed in extension without the need for sets of muscle agonists and antagonists during a period of healing have had the stage set for collat- to control the several degrees of freedom of movement. eral ligament shrinkage and locking of the metacarpophalan-
+The proximal row of carpal bones is anchored to the geal joints in hyperextension. radius by a series of stout palmar ligaments arising primar- The proximal interphalangeal joint can be pushed to 110° ily from the radius and by an additional set of stout liga- of flexion, but extension usually cannot be carried beyond ments arising from the ulna and the palmar portion of the 5° of hyperextension because of the ligamentous volar plate, triangular fibrocartilage complex (TFCC). The TFCC sepa- which is an inseparable part of the joint capsule. The medial rates the distal end of the ulna from the ulnar-sided carpal and lateral collateral ligaments are a part of the capsule. bones and serves to suspend the distal ulna to the radius at They are radially fixed in a manner that allows no medial the distal radioulnar joint. These primary extrinsic palmar or lateral deviation of the joint in any position. The shape ligaments take the form of an inverted “V” with its apex of the articular joint surface also strongly contributes to this pointed distally. stability in lateral motion.
+The three most predominant nerves innervating the The distal interphalangeal joints of the fingers can be
+TFCC are the dorsal cutaneous branch of the ulnar nerve pushed into about 90° of flexion before they are limited by the (100%), the medial antebrachial cutaneous nerve (91%), and dorsal joint capsule and extensor mechanism. The distal inter- the volar branch of the ulnar nerve (73%). Other nerves play phalangeal joints extend to 30° of hyperextension. There is no a minor role in the innervation of the triangular fibrocarti- lateral mobility in these joints with the collateral ligaments lage complex: the anterior interosseous nerve, the posterior intact. The collateral ligaments of the distal interphalangeal interosseous nerve, and the palmar branch of the median joints are simply thickened medial and lateral portions of the nerve.28 joint capsule.
+Dorsally, the extrinsic radiocarpal ligament complex is thinner and is primarily a condensation of capsular tissues, except for two stout structures, the dorsal intercarpal ligament Biomechanical concept joining the distal pole of the scaphoid and the triquetrum, and the dorsal radiocarpal ligament. According to work by Joint motion
+Viegas, these two dorsal ligaments form a unique lateral “V” Brand and Hollister, in their textbook Clinical Mechanics of configuration that allows variation in length by changing the the Hand, discuss how joints move.32 An axis of rotation of a angle of the “V” while maintaining a stabilizing force on the joint refers to a line fixed to the proximal bone about which the scaphoid during wrist range of motion.29 motion of the distal bone appears to be a pure rotation. For
+The intrinsic ligaments are broad, stout structures that the simple (hinge type) interphalangeal joints of the fingers, the link one carpal bone to another, either within the proximal motion occurs only in flexion and extension; the axis of rotation or distal row, or linking one carpal row to the other. The two is perpendicular to the sagittal plane and is located in the distal most significant intrinsic ligaments are the scapholunate head of the phalanx proximal to the joint. A related concept ligament and the lunotriquetral ligament. The scapholu- is that of the degrees of freedom of a joint. The degrees of nate ligament anchors the scaphoid to the lunate to allow freedom of a joint are the minimum number of axes of rotation these two carpal bones to move in synchrony. Berger has that can be used to describe completely the motion of the subdivided this U-shaped structure into three regions: dor- bone distal to the joint. The wrist as a whole, for example, has sal, proximal, and palmar.30 The dorsal region is thick and two degrees of freedom (flexion–extension and radial–ulnar controls scapholunate stability. The proximal portion, com- deviation), represented by two nearly perpendicular axes of posed mainly of fibrocartilage, and the palmar region, with rotation.33 The kinematics of more complex joints such as the thin and obliquely oriented fibers, are less important for thumb carpometacarpal joint34 or the intercarpal joints35 is stability.31 The lunotriquetral ligament is also composed of still the subject of research and thought to have at least two dorsal, proximal, and palmar portions. There is less motion degrees of freedom with nonintersecting, nonperpendicular between these two carpal bones. Disruption of either the axes of rotation. scapholunate or lunotriquetral ligaments may lead to wrist
+
+<<p.63>>
+12 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Scaphoid Lunate and
+Carpal Tubercle Triquetrum bones
+Trapezium Pisiform Carpal and bones
+Capitate
+Tubercle
+Hamate and
+Trapezoid Hook
+1
+Sesamoid Base bones 2 Shafts Metacarpal bones
+3 4 5 Head Right hand: anterior (palmar) view
+Base
+Shafts Proximal phalanges
+Head
+Base
+Shafts Middle phalanges
+Head
+Base
+Shafts Distal
+Tuberosity phalanges
+Head
+Lunate Carpal
+Scaphoid bones
+Capitate
+Trapezoid
+Trapezium
+Carpal bones Triquetrum
+Hamate
+1
+Base 5 4 3 2
+Metacarpal bones Shafts
+Head
+Base
+Proximal phalanges Shafts
+Right hand: Head posterior (dorsal) view
+Base
+Middle phalanges Shafts
+Head
+Base
+Distal Shafts phalanges Tuberosity
+Head
+Figure 1.14 Bony anatomy of the wrist and hand. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.64>>
+Bones and joints 13
+Hyperextension BOX 1.4 Clinical pearl: Checkrein ligaments
+Checkrein ligaments are, in fact, abnormal structures that are found only after fibrosis of the proximal interphalangeal joint occurs.37 The volar lateral ridges of the proximal phalanx are
+Maximum termed “assembly lines” and represent a coalition of the flexor mobility sheath and Cleland’s and Grayson’s ligaments. Normally, there
+45° Position of rest is no connection between the volar plate and these assem- bly lines. However, in the proximal interphalangeal joint with a flexion contracture, fibrosis has occurred and stout checkrein
+“ligaments” have formed from the volar plate that prevent full joint extension.
+Flexion is no second line of defense. The collateral ligaments of the interphalangeal joints, therefore, cannot be sacrificed without creating a lateral instability that is curable only by fusion of the interphalangeal joints.
+Palmar or volar plates are found in the metacarpopha-
+Minimum mobility langeal and interphalangeal joints where they reinforce the joint capsules, enhance joint stability, and limit hyperexten- sion. The plates of the metacarpophalangeal and interpha- langeal joints are structurally and functionally similar. The volar plates of the metacarpophalangeal joints are the sites
+Figure 1.15 The true collateral ligaments of the metacarpophalangeal joint are of insertion of the intermetacarpal ligaments, which limit loose in extension but tight in flexion of the joint as a result of the cam effect of the separation or fanning of the metacarpal heads. The volar metacarpal head in relationship to the proximal phalanx. This accounts for the lack of plate is fixed to that portion of the capsule that originates lateral mobility of the joint when it is flexed. (Redrawn after Chase RA. Atlas of Hand from the proximal phalanx, and therefore the plate moves
+Surgery, vol. 1. Philadelphia: WB Saunders, 1973.) with the proximal phalanx in flexion and extension. Dorsal to this ligament on each side of the metacarpal heads are sagittal bands that connect the volar plates to the tendon of
+In each finger, there is no difference between the radii of the extensor digitorum and to the extensor expansion. The curvature of the ulnar and radial condyles of the middle pha- volar plates to the proximal and distal interphalangeal joints lanx head. Conversely, the radius of curvature of the distal are also stout structures that may become scarred in cases of phalanx ulnar groove is significantly greater than that of the fracture-dislocation and may ultimately lead to joint flexion radial groove. This asymmetry between the distal phalanx contractures (Box 1.4). grooves and the middle phalanx results in a translational component during the flexion of the distal interphalangeal The thumb joint that may contribute to degenerative changes and devel- opment of arthritis.36 The thumb occupies the extreme radial position in the trans-
+The proximal and distal interphalangeal joints are hinge verse arch of the hand. The column of bones making up the joints: lateral motion is limited in all phases of flexion and thumb architectural base comprises the two phalanges, the extension by radially oriented collateral ligaments, which metacarpal, and the trapezium. Its formula differs from that are tight at any angle. The metacarpophalangeal joints, in of the remaining digits by virtue of its two named phalanges contrast, allow motion through several axes. The capsule, rather than three. From a functional point of view, however, including the collateral ligaments and volar plate, is quite the thumb metacarpal can be compared to a proximal pha- lax, allowing medial and lateral deviation, flexion, extension, lanx and the trapezium to a grossly foreshortened metacar- and thereby circumduction and a small degree of distraction. pal. This suggests that the thumb is a digit recessed by a
+In the absence of other sources of stabilization, upon cutting short metacarpal (the trapezium) with the proximal phalanx of the collateral ligaments the metacarpophalangeal joint loosely syndactylized to the second metacarpal. There is no becomes a flail, unstable mechanism. Nature, fortunately, has clear evidence to support this point of view phylogenetically, created another source of lateral stability – the interosseous but it seems sensible in understanding the gross anatomy of muscles. By virtue of the selective variable pull, the interossei the thumb’s architecture. Like the finger metacarpophalan- normally influence lateral motion in the metacarpophalan- geal joints, the thumb’s metacarpotrapezial (also known as geal joint to the extent allowed by the unyielding collateral the carpometacarpal) joint has the greatest degree of free- ligaments. If the collateral ligaments are sacrificed, the inter- dom of any in the digital rays. The metacarpotrapezial joint ossei remain the sole source of lateral stability. When there is is a synovial joint separated and distinct from the general intrinsic (ulnar) paralysis, if the collateral ligaments are sacri- intercarpal joints of the wrist. The trapezium itself articu- ficed, all lateral stability is lost and disastrous ulnar deviation lates with the trapezoid and scaphoid with ligamentous occurs. At the interphalangeal joints lateral stability is again restraints that sharply limit trapezial motion in relationship dependent on the collateral ligaments, but at this level there to the carpus (Fig. 1.16).
+
+<<p.65>>
+14 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Index finger second and third metacarpals. The base of the first metacarpal has a quadrilateral articular surface that is a complementary
+DP match to the articular surface of the trapezium. Its concavity
+Hinge is slightly exaggerated on the ulnar volar side by a protrusion or “beak” for insertion of the important anterior oblique car-
+MP Thumb pometacarpal ligament, commonly referred to as the “volar beak” ligament. As in some other joints in the body (e.g., the
+Hinge DP shoulder), stability and close coaptation of the joint surfaces between the trapezium and the first metacarpal are depen- dent on the presence of operational muscles and tendons. As noted above, there is a lot of slack in the joint capsule, allow-
+PP
+PP ing a wide range of motion, including joint distraction of up to 3 mm.42
+Wide ROM An important stabilizing capsular ligament for the first carpometacarpal joint is the anterior oblique carpometa- carpal ligament or volar beak ligament referred to above. It extends like the leg of a person seated in the trapezial sad-
+MC MC dle extending from the “beak” of the first metacarpal to the anterior crest of the trapezium and adjacent intercarpal liga- ments. It retains the fragment of bone fractured free from the base of the metacarpal as the metacarpal displaces radially
+Limited ROM Trapezium in Bennett’s fracture. In advanced metacarpotrapezial joint arthritis it weakens and attenuates, as also does the interme-
+Scaphoid tacarpal ligament, allowing radial subluxation of the meta- carpotrapezial joint.43
+The ligament at the radial border of the joint is like a radial
+Capitate collateral ligament and is referred to as the dorsoradial or anteroexternal ligament. Thus, the radial side of the joint sup-
+Figure 1.16 The osteoarticular column of the thumb as compared with that of a finger. The trapezium in this comparison is the equivalent of a foreshortened port is the right anteroexternal ligament, which inserts close metacarpal, and the metacarpotrapezial joint of the fingers. MC, Metacarpal; PP, to but beneath the insertion of the abductor pollicis longus proximal phalanx; DP, distal phalanx; ROM, range of motion. (Redrawn after Chase on the radial base of the first metacarpal. It forms part of the
+RA. Anatomy of the thumb. In: Strickland J (ed.), The Thumb. Edinburgh: Churchill joint capsule and then attaches to the anterior crest of the
+Livingstone, 1989.) trapezium. Dorsally, one sees the posterior oblique ligament crossing the dorsal joint capsule from the radially positioned posteroexternal tubercle of the trapezium to attach to the
+The uniquely wide range of thumb motion as compared ulnar base of the first metacarpal. with that of the remaining digits is attributable largely to the There is a stout intermetacarpal ligament between the base joint between the base of the first metacarpal and the trape- of the first metacarpal and the adjacent base of the second zium. In simplest terms, it is described as a biconcave double metacarpal, and good evidence that this ligament together saddle joint with a permissively loose capsule. That combina- with the anterior oblique ligament is a key to prevention of tion allows movements best described as flexion, extension, radial subluxation of the metacarpotrapezial joint, as seen in adduction, and abduction through infinite combinations that arthroses of the joint.44 Function and range of motion within result in circumduction. The thumb rotates as a cone with its the limits imposed by these ligaments are influenced by the apex at a point where the axes of flexion–extension and abduc- extrinsic and intrinsic muscles of the thumb and the exter- tion–adduction cross within the carpometacarpal joint.38–40 nal forces applied to the thumb. Bettinger and Berger have
+The first carpometacarpal joint is best described as a updated this ligamentous anatomy to include 16 different double saddle where one saddle sits atop another, allowing ligaments that are thought to stabilize the trapezium and tra- three degrees of motion: (1) flexion–extension; (2) abduction– peziometacarpal joint.45 adduction; and (3) medial rotation–lateral rotation.41 As the The first metacarpophalangeal joint differs from other thumb rocks along the central ridge of the trapezial saddle in metacarpophalangeal joints in several respects in both ana- abduction and adduction, the metacarpal saddle’s extensions tomic make-up and function. Generally, the first metacarpo- over the trapezial saddle engage the trapezial saddle’s medial phalangeal joint range of motion in flexion and extension, or lateral condylar parts along the central axis. The axis line is as well as abduction and adduction, is less than that in the curved in such a way that when the metacarpal is adducted, finger metacarpophalangeal joints. The metacarpal and prox- it locks into medial rotation, and when it is abducted, it locks imal phalanx are more stout in order to accommodate to into lateral rotation. This accounts for the sweep of the thumb greater forces normally borne by the thumb in pinching and in adduction to abduction along the transverse arch of the grasping. The head of the first metacarpal is different because metacarpal heads. This mandatory rotation into medial rota- the radial articular prominence is larger than the ulnar. The tion on adduction helps to position the thumb for pulp-to-pulp articular surface of the proximal phalanx is fashioned recip- opposition of the thumb to the fingers. In neutral position the rocally to match. The collateral ligaments are similar to those axis of the trapezium, represented by its central ridge, sits at of finger metacarpophalangeal joints. The metacarpopha- about 60° from a line through the heads of the central stable langeal portion is taut in flexion and looser in extension. In
+
+<<p.66>>
+Bones and joints 15
+Superior ulnar collateral artery Triceps brachii muscle (anastomoses distally with posterior ulnar recurrent artery)
+Brachioradialis muscle
+Ulnar nerve
+Extensor carpi radialis longus muscle
+Medial epicondyle of humerus
+Common extensor tendon
+Olecranon of ulna
+Extensor carpi radialis brevis muscle
+Anconeus muscle
+Extensor digitorum muscle
+Flexor carpi ulnaris muscle
+Extensor carpi ulnaris muscle Extensor digiti minimi muscle
+Abductor pollicis longus muscle
+Extensor pollicis brevis muscle
+Extensor pollicis longus tendon
+Extensor carpi radialis brevis tendon
+Extensor retinaculum Extensor carpi radialis longus tendon (compartments numbered)
+Superficial branch of radial nerve
+Dorsal branch of ulnar nerve
+1
+4 3 2 Abductor pollicis longus tendon
+6 5
+Extensor carpi ulnaris tendon Extensor pollicis brevis tendon
+Extensor digiti minimi tendon Extensor pollicis longus tendon
+Extensor digitorum tendons
+Extensor indicis tendon
+Anatomical snuffbox
+5th metacarpal bone
+Figure 1.17 The anatomy of the extensor muscles: superficial to deep. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.) extension, the portion of the fanlike collateral ligaments to when it is in extension. In supination, the joint locks into a the palmar plate is taut; thus, adduction and abduction are stable position for secure grasping. limited in both extension and flexion.46 Some pronation but The sturdy fibrocartilaginous volar plate of the metacarpo- no supination is allowed at the metacarpophalangeal joint phalangeal joint extends from the palmar base of the proximal
+
+<<p.67>>
+16 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Superior ulnar collateral Middle collateral branch of
+Branches of deep brachial artery
+Inferior ulnar collateral brachial artery (posterior branch)
+Medial intermuscular septum Lateral intermuscular septum
+Ulnar nerve Brachioradialis muscle
+Posterior ulnar recurrent artery Extensor carpi radialis longus muscle
+Medial epicondyle of humerus Lateral epicondyle of humerus
+Triceps brachii tendon (cut ) Common extensor tendon (partially cut )
+Olecranon of ulna Extensor carpi radialis brevis muscle
+Anconeus muscle Supinator muscle
+Flexor carpi ulnaris muscle Posterior interosseous nerve
+Recurrent interosseous artery Pronator teres muscle (slip of insertion)
+Posterior interosseous artery Radius
+Ulna Posterior interosseous nerve
+Extensor pollicis longus muscle Abductor pollicis longus muscle
+Extensor indicis muscle
+Extensor pollicis brevis muscle
+Anterior interosseous artery (termination)
+Extensor carpi radialis brevis tendon
+Extensor carpi radialis longus tendon
+Extensor carpi ulnaris tendon (cut )
+Radial artery
+Extensor digiti minimi tendon (cut ) 1
+2
+Extensor digitorum tendons (cut ) 3
+6 5 4 1st metacarpal bone
+Extensor retinaculum 2nd metacarpal bone (compartments numbered)
+1st dorsal interosseous muscle
+5th metacarpal bone
+Figure 1.18 The anatomy of the extensor muscles: superficial to deep. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.) phalanx to the neck of the metacarpal. It regularly incorpo- The nature of the condyle of the proximal phalanx of the rates two sesamoid bones, one medial and one lateral to the interphalangeal joint to the thumb is such that, upon flexion of flexor pollicis longus. the joint, pronation of the distal phalanx occurs.
+
+<<p.68>>
+Bones and joints 17
+Note: Anconeus muscle not shown Medial epicondyle
+Medial because it is extensor of elbow epicondyle
+Olecranon
+Lateral epicondyle
+Extensors of wrist Common extensor
+Olecranon Extensor carpi tendon radialis longus
+Extensor carpi
+Lateral radialis brevis epicondyle
+Extensor carpi ulnaris Extensor digitorum
+Common and extensor extensor digiti minimi tendon (cut away)
+Ulna
+Interosseous membrane
+Extensors of digits (except thumb)
+Radius
+Extensor digitorum
+Extensor digiti minimi Ulna
+Extensor indicis
+Extensors of thumb
+Abductor pollicis longus
+Extensor pollicis brevis
+Extensor pollicis longus
+Extensor digitorum and extensor digiti
+Extensor minimi tendons (cut) indicis tendon
+Right forearm: posterior (dorsal) views
+A B
+Figure 1.19 (A,B) The anatomy of the extensor muscles: superficial to deep. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.69>>
+18 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand serve to extend the wrist. The extensor digitorum communis,
+Muscles and tendons extensor indicis proprius, and the extensor digiti minimi are finger extensors. Three extrinsic extensors assist in thumb
+Extrinsic extensors (Video 1.1 ) motion: abductor pollicis longus, extensor pollicis brevis, and extensor pollicis longus.
+Extensor muscles lie on the dorsum of the forearm and hand The extensor retinaculum prevents bowstringing of ten- and are innervated by the radial nerve (Figs. 1.17–1.19). The dons across the wrist (Fig. 1.20). Six extensor compartments brachioradialis is a flexor of the elbow joint but is included exist (see Video 1.1 and Fig. 1.21): (1) abductor pollicis lon- with the extensor muscles because it is supplied by the radial gus and extensor pollicis brevis; (2) extensor carpi radialis nerve. The brachioradialis and the extensor carpi radialis longus and extensor carpi radialis brevis; (3) extensor pollicis longus originate from the lateral supracondylar ridge of the longus; (4) extensor digitorum communis and extensor indi- humerus. The four superficial extensors (extensor carpi radia- cis proprius; (5) extensor digiti minimi; and (6) extensor carpi lis brevis, extensor digitorum communis, extensor digiti min- ulnaris. imi, and extensor carpi ulnaris) originate from the common Extension of the phalanges of the fingers and thumb is extensor tendon which is attached to the supracondylar ridge dependent both on long extensors at the metacarpophalan- and the lateral epicondyle. geal joints and on an interplay between the long extensors
+The extensors can be divided by function. The extensor and intrinsic muscles at the interphalangeal joints. The exten- carpi radialis longus and brevis, and the extensor carpi ulnaris sor digitorum is a series of tendons with a common muscle belly that enters into the central extensor of each of the fin- gers. There are intertendinous bridges between these sepa-
+Biomechanical concept rate tendons over the dorsum of the hand. Independent long extensor power is supplied to the index finger through the
+Muscle structure extensor indicis and to the little finger through the extensor
+Muscles are composed of tissue that can actively contract digiti minimi. In each case the independent extensor lies on under the influence of the brain and spinal cord to produce the ulnar side of the long extensor tendon to these two fingers hand and finger motion and forces by pulling on bones via ten- from the extensor digitorum (Fig. 1.22). dons.47,48 Muscle tissue is composed of parallel arrangements Each of the three extrinsic muscles to the thumb on its of muscle fibers that can actively shorten and passively resist extensor surface inserts on one of the thumb bones. The stretching, but cannot actively lengthen. The muscles of the hand anchor to bone at either end, typically by a short tendon at their origin (proximal end) and a long tendon at their insertion Biomechanical concept (distal end). Muscle fibers run along the length of the muscle attaching to tendon at either end. The aponeurosis is the transi- The extensor mechanism of the fingers (Fig. 1.23) tional region where the contractile fibers of the muscle inter- The extensor tendons are attached by dorsal expansions digitate with the collagen fibers that form the tendon. Tendons or dorsal hoods (see Video 1.2 ). These expansions are are stout parallel bundles of collagen fibers that often cross divided into three structures. (1) Lateral bands pass on either multiple joints of the hand before inserting into bone. Some side of the proximal phalanx and extend all the way to the tendons of the hand are atypical as they bifurcate or combine distal phalanx. The lumbrical and dorsal and palmar inter- before inserting into bone to form the extensor mechanism (or ossei muscles contribute to the lateral bands. (2) A single extensor hood) of the fingers. The lumbrical muscle is atypical central slip passes down the middle of the finger, ending at as it both originates from and inserts on to tendon (the flexor the base of the middle phalanx. (3) The retinacular ligament profundus tendon and the extensor mechanism, respectively) runs obliquely along the middle phalanx, and connects the and has no direct bony attachment. fibrous digital sheath on the volar side of the phalanges to
+Striated muscle fibers are themselves parallel assemblies of the extensor expansion. similarly long cells with multiple nuclei containing sarcomeres, The extensor hood of the fingers is an example of tendons the fundamental contractile unit of muscle tissue. At the bifurcating and recombining in an intricate network that biochemical level, sarcomeres are interdigitated filaments of results in complex muscle actions. For example, extensor f-actin and myosin proteins. Muscle activation and contraction muscles can extend the proximal interphalangeal joints, occur when a neural command causes the release of calcium and intrinsic muscles can simultaneously flex the metacar- ions inside the muscle cell to cause the free end of the myosin pophalangeal joint and extend the interphalangeal joints.49 filaments to “ratchet” past the f-actin filaments to increase the The effect of each muscle at each joint, however, may overlap between them by metabolizing adenosine triphosphate, depend on finger posture and the distribution of tendon an important source of energy fueling cellular processes. The tension. Detailed cadaver studies have shown that, although maximal force a muscle can produce is proportional to the the change in length of the different components of the number of parallel muscle fibers that compose it (physiological extensor hood is relatively small,50,51 their spatial orientation cross-sectional area), and the angle the fibers make with the line varies considerably from one finger configuration to another, of action of the tendons (pennation angle). Mammalian muscle and it has been suggested that the extensor mechanism may tissue is considered to produce a maximal stress of around act as a floating net to amplify tendon forces52,53 or to coor-
+35 N/cm2, which is a remarkable ratio of force per unit weight dinate joint motion.54,55 However, the anatomy of the insertion that is difficult to match artificially. In addition, the connective of the extrinsic and intrinsic muscles is quite complex and tissue that holds together the muscle fibers grants muscle shows variations in the geometry of muscle bellies and inser- tissue passive viscoelastic properties. tion tendons.56,57
+
+<<p.70>>
+Muscles and tendons 19
+Posterior (dorsal) view
+Extensor carpi ulnaris – Compartment 6
+Extensor digiti minimi – Compartment 5
+Extensor digitorum
+Compartment 4
+Extensor indicis
+Extensor pollicis longus – Compartment 3
+Extensor carpi radialis brevis
+Compartment 2
+Extensor carpi radialis longus
+Plane of cross section Abductor pollicis longus
+Compartment 1 shown below Extensor pollicis brevis
+Extensor retinaculum
+Radial artery in anatomical snuffbox
+Abductor digiti minimi muscle
+Dorsal interosseous muscles
+Intertendinous connections
+Transverse fibers of extensor expansions (hoods)
+Cross section of most distal portion of forearm
+Extensor retinaculum
+Extensor pollicis longus – Compartment 3
+Extensor digitorum and
+Compartment 4 extensor indicis Extensor carpi radialis brevis
+Compartment 2
+Extensor Extensor carpi
+Compartment 5 digiti minimi radialis longus
+5 3 2
+4
+6 Extensor
+Extensor 1 pollicis brevis
+Compartment 6 carpi Compartment 1 ulnaris Abductor pollicis longus
+Ulna Radius
+Figure 1.20 The extensor retinaculum and extensor compartments. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.71>>
+20 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand interosseous artery (Fig. 1.25). The supinator originates
+Extensor carpi radialis longus from the lateral epicondyle of the humerus and inserts on
+Extensor pollicis longus the proximal third of the radius. It is innervated by the
+Extensor carpi radialis brevis deep branch of the radial nerve and is a primary supinator,
+Extensor pollicis brevis assisted by the biceps brachii.
+Abductor pollicis longus
+Extrinsic flexors (Video 1.3 )
+Flexion of the phalanges into the palm is a complicated motion representing the sum of actions of the long flexors (profundus
+Extensor digiti minimi and superficialis) and long extensors (extensor digitorum,
+Extensor digitorum extensor digiti minimi, and extensor indicis), modified and
+Extensor carpi ulnaris Intertendinous connection enhanced by the intrinsic muscles (interossei and lumbricals) (Figs. 1.26–1.31). The long flexors to the fingers are responsible
+Figure 1.21 The extensor compartments. (Upper limb cadaver dissection, Stanford for flexion of the interphalangeal joints and are supplements
+University Division of Plastic Surgery. © 2015 James Chang, Anais Legrand. All
+Rights Reserved.) to active flexion of the metacarpophalangeal joints and the wrist joint.58
+Biomechanical concept
+Extensor indicis
+Muscle force production
+Muscles can produce force in different ways.59 Concentric contractions occur when muscle fibers can shorten to induce tendon stretch, tendon excursion, and/or joint motion.
+Eccentric contractions occur when tendon forces over- power the passive and active force the muscle can produce and the muscle fibers lengthen during muscle activation.
+Extensor digitorum Isometric contractions occur when the muscle is not allowed
+Extensor digiti minimi to shorten (calling this state of the muscle a “contraction”, when in reality it remains the same length, is a historical
+Figure 1.22 Anatomic relations of the extensor digitorum, extensor indicis, and artifact). The structural and biochemical properties of the extensor digiti minimi muscles. (Upper limb cadaver dissection, Stanford University sarcomere make the exact magnitude of muscle force for
+Division of Plastic Surgery. © 2015 James Chang, Anais Legrand. All Rights a given level of neural excitation a function of length of the
+Reserved.) fibers, velocity at which fibers shorten or lengthen, and its previous activation history. The force–length relationship of muscle (sometimes called the Blix curve) indicates that there is an optimal length of the fiber at which maximal force abductor pollicis longus inserts on the metacarpal where it can be produced, and it drops at longer or shorter fiber primarily radially abducts the metacarpal, but since it bridges lengths (Fig. 1.32). Thus, the length at which the muscle is the wrist it secondarily radially deviates the wrist. The exten- placed in reconstructive surgeries or tendon transfers can sor pollicis brevis inserts on the proximal phalanx, so that greatly influence the force the muscle can produce postop- it primarily acts as an extensor of the metacarpophalangeal eratively. The force–velocity relationship of muscle indicates joint but acts at the other joints with the abductor pollicis lon- that muscle force drops greatly from its isometric level when gus. The extensor pollicis longus inserts on the distal phalanx muscle fibers shorten rapidly during concentric contractions, and is the primary extensor of the interphalangeal joint. It and rises to a plateau almost double its isometric level when secondarily acts to extend and dorsally abduct the other two muscle fibers lengthen rapidly during eccentric contractions thumb joints. (Fig. 1.33).
+Pronators and supinators
+The pronator teres originates from the common flexor origin The flexors are located on the volar side of the forearm and inserts at the midportion of the radius (Fig. 1.24). It is and wrist and are innervated by the median nerve, except the innervated by the median nerve and is a primary forearm flexor carpi ulnaris, and the flexor digitorum profundus to pronator and a weak forearm flexor. The pronator quadra- the ring and small fingers, which are innervated by the ulnar tus is a short wide muscle that spans transversely across the nerve (see Figs. 1.26–1.31). The flexor carpi radialis, flexor distal radius and ulna. It is also innervated by the median carpi ulnaris, and palmaris longus provide wrist flexion. The nerve and is a forearm pronator. At the upper border of digital flexors (flexor digitorum superficialis, flexor digitorum the pronator quadratus muscle, the anterior interosseous profundus, and flexor pollicis longus) pass through the carpal artery pierces the interosseous membrane and reaches the tunnel to provide dual flexion to the fingers and single flexion back of the forearm, where it anastomoses with the dorsal to the thumb (see Video 1.3 ).
+
+<<p.72>>
+Muscles and tendons 21
+Insertion of central band of extensor Extensor Long extensor Interosseous muscles tendon to base of middle phalanx expansion tendon
+Slips of long (hood) extensor tendon
+Triangular aponeurosis to lateral bands
+Posterior Metacarpal bone (dorsal) view
+Insertion on extensor tendon Interosseous to base of distal phalanx tendon slip
+Lateral bands to lateral band
+Part of interosseous tendon passes to base of proximal
+Lumbrical muscle phalanx and joint capsule
+Lateral band Extensor expansion (hood)
+Insertion of extensor tendon to base of middle phalanx Long extensor tendon
+Central band
+Insertion of extensor tendon to base of distal phalanx Metacarpal bone
+Finger in extension: lateral view
+Collateral Flexor digitorum
+Vinculum Vincula profundus tendon Interosseous muscles ligaments breve longa
+Flexor digitorum Lumbrical muscle superficialis tendon
+Collateral ligament
+Insertion of small deep slip of extensor tendon to proximal phalanx and joint capsule Extensor tendon
+Attachment of interosseous muscle to base of proximal phalanx and joint capsule
+Palmar ligament (plate) Interosseous muscles
+Insertion of lumbrical muscle to extensor tendon Flexor digitorum Lumbrical muscle superficialis tendon (cut)
+Collateral ligaments
+Note: Black arrows indicate
+Finger in flexion: Flexor digitorum pull of long extensor tendon; lateral view profundus tendon (cut) red arrows indicate pull of interosseous and
+Palmar ligament (plate) lumbrical muscles; dots indicate axis of rotation of joints
+Figure 1.23 The extensor mechanism of the fingers. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.73>>
+22 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Right forearm: anterior view
+Supinated position Pronated position
+Lateral epicondyle Medial epicondyle Medial epicondyle
+Lateral epicondyle
+Supinator
+Pronator teres
+Ulna
+Radius
+Ulna
+Radius
+Pronator quadratus
+Figure 1.24 The forearm pronators and supinators. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+The flexor digitorum superficialis tendon lies palmar profundus to insert on the middle phalanx. The flexor digi- (superficial) to the profundus tendon in the palm.60 It flat- torum profundus perforates the flexor digitorum superficia- tens, then splits at the level of the proximal phalanx, and its lis to run superficially along the length of the proximal and two tails surround the profundus, decussating behind the middle phalanges to insert at the base of the distal phalanx.
+
+<<p.74>>
+Muscles and tendons 23 occasioned by injury or by tendon graft replacement of the
+Anterior interosseous artery Pronator quadratus profundus only, results not infrequently in flexion of the distal interphalangeal joint with recurvatum deformity at the prox- imal interphalangeal joint. This can be corrected by fusion of the distal interphalangeal joint, making the profundus a functional superficialis, or by tenodesis or capsulodesis of the proximal interphalangeal joint in mild flexion. It is wise to keep in mind the innumerable functional circumstances that can be created by selective interplay of multiple motor forces exerted through a series of interdependent joints.63
+Biomechanical concept
+Figure 1.25 Anatomic relations between the pronator quadratus muscle and the anterior interosseous artery. (Upper limb cadaver dissection, Stanford University The shape of hand muscles
+Division of Plastic Surgery. © 2015 James Chang, Anais Legrand. All Rights
+Reserved.) Many muscles of the hand depart from the simple fusiform (fish-like) shape seen in most textbooks. Many are flat, while others have multiple bellies. The interosseous muscles, for example, are bipennate. That is, a central common tendon is
+The superficialis and profundus flexors contribute most of pulled on by fibers originating in different bones. The opposite the force for digital flexion. The flexor digitorum profundus arrangement is also found in muscles like the flexor superficialis of the index finger is unique in that it has an independent of the fingers, which originate in a short belly that leads to a muscle belly. The flexor pollicis longus inserts at the distal tendon that inserts in a second larger belly that then subdivides phalanx of the thumb (Box 1.5). into four branches, each with a superficialis tendon to each fin-
+In the finger and distal palm, the flexor tendons pass ger. While it is possible to find muscle fibers that fire only when through a fitted fibrous flexor sheath that has thickened areas. one finger is being flexed,61,62 the degree to which force produc-
+The tendons at this level are surrounded by synovial sheaths. tion in each belly is independent of the others is still unknown.
+The flexor pollicis longus is the interphalangeal flexor of the Moreover, most extrinsic flexor and extensor muscles have ten- thumb equivalent to the finger profundi. The flexor digitorum dons that are connected by thin strands of collagen at the level profundus is the only muscle that flexes the distal interphalan- of the metacarpals that prevent independent motions of the geal joint. Testing for profundus function requires observation fingers (try to extend the ring finger with all other fingers flexed). of active flexion of the distal interphalangeal joint. Selected Other muscles such as the adductor pollicis have a fan-shaped flexion of one or more of the metacarpophalangeal joints, or origin where the resultant force at the insertion tendon depends either the proximal or distal interphalangeal joint, depends on on the distribution of force among muscle fibers. Whether or not stabilizing fixation of the remainder by flexor–extensor inter- muscle fibers fire in synchrony to produce a consistent resultant play. Elimination of any single motor element reduces the selec- force, or if the fibers can be subdivided in functional regions to tive adaptability of a finger. produce different resultant forces, is still unknown.
+As noted above, a muscle may positively influence any joint between its site of origin and its insertion. The flexor digitorum profundus muscle originates in the forearm, and its tendon therefore bridges the wrist joint, the metacarpo- Biomechanical concept phalangeal joint, the proximal interphalangeal joint, and the distal interphalangeal joint before it inserts on the distal Moment arms phalanx. It may flex any of these joints, depending on the The moment arm of a tendon about an axis of rotation of a joint dynamic fixation of the others. Fixation of the distal interpha- is defined as the shortest distance between the axis of rotation langeal joint converts the profundus tendon into a functional and the tendon as it crosses the joint (Fig. 1.34). This distance superficialis tendon by recessing its prime site of action to can vary with joint angle because of the suspension system of the proximal interphalangeal joint. By combined fixation of pulleys guiding flexor tendons, and/or the curved but not circu- any of the joints, the profundus tendon may primarily flex lar contour of the joint surfaces guiding extensor tendons.63 The any selected one. greater the moment arm, the greater the excursion of a tendon
+It is intriguing to realize that under certain conditions the (and change in length of a muscle) that accompanies a given flexor profundus may accentuate extension of the proximal angle of rotation of the joint. Similarly, the moment of force interphalangeal joint. The profundus pulling primarily at (rotational action) of a tendon force about an axis of rotation the distal interphalangeal joint may flex it acutely. In flexing increases with the magnitude of the moment arm of the tendon. the distal interphalangeal joint, the insertion of the extensor These relationships between moment arm and tendon excur- mechanism is advanced distally. This advancement, com- sion/force assume hinge-type joints without sliding actions, bined with either a contraction or fixation of the lateral bands, which holds well for most finger joints. Note that a tendon that results in extension of the proximal interphalangeal joint. crosses a joint with multiple degrees of freedom (such as the
+This effect is easily aborted by the intact flexor superficia- thumb carpometacarpal joint) will have simultaneous and differ- lis, whose prime flexion function is exerted on the proximal ent actions about each axis of rotation. interphalangeal joint. Absence of the superficialis, whether
+
+<<p.75>>
+24 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Biceps brachii muscle Medial antebrachial cutaneous nerve
+Ulnar nerve
+Brachial artery and median nerve
+Triceps brachii muscle
+Lateral antebrachial cutaneous nerve (terminal musculocutaneous nerve)
+Medial intermuscular septum
+Brachialis muscle Ulnar artery
+Biceps brachii tendon Medial epicondyle of humerus
+Common flexor tendon
+Radial artery
+Pronator teres muscle
+Bicipital aponeurosis
+Flexor carpi radialis muscle
+Brachioradialis muscle
+Palmaris longus Superficial
+Extensor carpi muscle flexor radialis longus muscle muscles
+Flexor carpi ulnaris muscle
+Extensor carpi radialis brevis muscle
+Flexor digitorum superficialis muscle
+Flexor pollicis longus muscle and tendon
+Palmaris longus tendon
+Radial artery
+Dorsal branch of ulnar nerve
+Median nerve Ulnar artery and nerve
+Palmar carpal ligament (continuous with extensor retinaculum)
+Pisiform
+Thenar muscles Palmar branch of median nerve
+Hypothenar muscles
+Palmar aponeurosis
+Figure 1.26 The anatomy of the flexor muscles, from superficial to deep. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+The gross anatomic configuration and function of the nutrition, and blood supply has influenced the management extrinsic digital flexor tendons have been known since anti- of problems involving these important flexor tendons. The quity. The great growth in our knowledge and understand- long flexor tendons cross multiple joints. The tendon–muscle ing of functional biomechanics, muscle physiology, tendon unit has an effect on each joint it crosses, which is altered
+
+<<p.76>>
+Muscles and tendons 25
+Three pulleys housing the flexor pollicis longus within the thumb are usually present. The proximal annular pulley
+Ulnar nerve is at the level of the metacarpophalangeal joint arising from
+Ulnar artery Flexor carpi ulnaris the volar plate and base of the proximal phalanx. The distal annular pulley is located over the volar plate of the inter- phalangeal joint. Between the two is a single oblique pulley that originates proximally on the ulnar side of the middle phalanx, where it also gains fibers from the adductor pol- licis before it extends to the middle one-third of the radial palmar surface of the middle phalanx. The oblique pulley
+Palmaris longus Radial artery must be preserved in order to prevent bowstringing of the
+Brachioradialis flexor pollicis longus tendon.
+Flexor digitorum superficialis Flexor carpi radialis Four or five discrete annular pulleys and three cruciate bands are ordinarily present in the fingers (Fig. 1.36). The
+Figure 1.27 The anatomy of flexor muscles in relation to surrounding neurovascular most proximal pulley (A1) begins 0.5 cm proximal to the elements. (Upper limb cadaver dissection, Stanford University Division of Plastic
+Surgery. © 2015 James Chang, Anais Legrand. All Rights Reserved.) metacarpophalangeal joint. It is anchored to the volar plate and the proximal phalanx. Just distal to it is the second annular band (A2), which is the largest pulley, extending to nearly the proximal one-half of the proximal phalanx. The by the positioning of the other joints in the linkage system. first cruciform band (C1) lies distal to A2 and well proximal
+Thus, the influence of the long flexor tendon on one joint in to the proximal interphalangeal joint. The third annular pul- the system is augmented by the function of its antagonists ley (A3) lies over the proximal interphalangeal joint arising at each of the other joints it crosses. For example, a digital from its volar plate. The second cruciate ligament (C2) is flexor tendon aids in flexing the wrist, but its flexion capa- at the base of the middle phalanx. The fourth annular pul- bility within the digit at the metacarpophalangeal joints and ley (A4) lies over the middle one-third of the middle pha- interphalangeal joints is increased by wrist extension using lanx, and just distal to it is the third cruciate (C3). Often it is wrist extensors, which in fact are antagonists to the digital possible to identify thickening of the sheath over the distal flexors at the wrist. This is the simplified definition of syn- interphalangeal joint, which, when present, is designated ergistic function – finger flexion augmented by wrist exten- the fifth annular pulley (A5). The A2 and A4 pulleys insert sion, and vice versa. directly into bone over the proximal and middle phalanges,
+Synergistic and antagonistic groups of muscles in hand respectively. In contrast, A1, A3, and A5 are narrower, more function must be considered when functional substitution by flexible, and insert mostly into the volar plate; additionally, tendon transfers is contemplated. Obviously, certain groups with the cruciate pulleys, they permit compression with- of muscles have developed functional synergism, which out impingement and expansion during finger flexion and makes readjustment natural when one group is transferred extension, respectively. to take on the function of the other. Examples of such natural The pulleys are strategically placed to maintain the rela- synergism are the united functions of the wrist flexors and tionship of the flexor tendons to the axis of each finger joint, digital flexors or the wrist extensors and digital flexors. thus preventing the bowstring effect. The A2 and A4 pulleys
+In its course from forearm to fingers, the digital profundus are crucial to prevent bowstringing. The gaps between pul- flexor crosses the palmar aspect of the wrist joint, the meta- leys allow unrestrained flexion and extension of the joints by carpophalangeal joint, and the interphalangeal joints. The folding and pleating of the thin sheath between pulleys. relationship of the tendon to the joint axes is maintained by The synovial sheaths are closed sacs around the tendons retinacular structures, or pulleys. This prevents the bowstring composed of a visceral layer on the tendon surface and effect, which would allow the tendon to move away from the a parietal layer on the fibrous sheath surface. The thumb joint axis, changing the moment arm and therefore the force synovial sheath is continuous from the wrist to the distal exerted at that joint by the flexor tendon. The finely balanced extreme of the flexor pollicis longus. The digital synovial relationship between the flexor muscle–tendon unit at each sheaths for the index, long, and ring fingers usually start joint in the series may be disrupted by such a change. Such at the level of the distal palmar crease and extend to the alterations can be compensated for, to some extent, by graded, distal interphalangeal joints. Often the little-finger sheath proportional changes in the controlled power of antagonists, extends more proximally to communicate with a common but the physiologic balance may be interfered with. sheath around the finger flexors and then across the wrist to the distal forearm, where tendons pass through the carpal
+The retinacular system tunnel.
+During embryonic development, synovial sacs form where
+The large, restraining pulley at the wrist, which serves all the flexor tendons are subject to restraint by retinacula. The the long digital flexors, is the transverse carpal ligament tendon invaginates into the sac, creating a two-layered, closed (Fig. 1.35). It bridges the volar surface of the carpals from the synovial membrane around the tendon. The tendon carries pisiform and hook of the hamate medially to the scaphoid its segmental nutrient vessels, and thus with invagination tubercle and trapezium laterally. It confines the nine extrin- a mesentery-like mesotenon is formed. As time passes, and sic flexor tendons and the median nerve within the carpal where the tendon has great excursion in relationship to adja- tunnel, and prevents bowstringing of the flexor tendons at cent bone, the mesentery refines itself to tiny, flexible bands, the wrist. or vincula. At the sites of insertion, where differential motion
+
+<<p.77>>
+26 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Median antebrachial vein Flexor digitorum superficialis muscle (radial head)
+Pronator teres muscle
+Anterior branch of medial
+Radial artery and superficial branch of radial nerve antebrachial cutaneous nerve
+Flexor pollicis longus muscle
+Radius
+Interosseous membrane
+Brachioradialis muscle
+Flexor carpi radialis muscle
+Cephalic vein and lateral antebrachial cutaneous nerve (from musculocutaneous Ulnar artery and median nerve nerve) Palmaris longus muscle
+Supinator muscle
+Flexor digitorum superficialis
+Deep branch of radial nerve muscle (humeroulnar head)
+Extensor carpi radialis longus muscle Common interosseous artery
+Ulnar nerve
+Extensor carpi radialis brevis muscle
+Flexor carpi ulnaris muscle
+Extensor digitorum muscle
+Basilic vein
+Extensor digiti minimi muscle Flexor digitorum profundus muscle
+Extensor carpi ulnaris muscle Ulna and antebrachial fascia
+Flexor carpi radialis muscle Anconeus muscle
+Posterior antebrachial cutaneous
+Brachioradialis muscle nerve (from radial nerve)
+Radial artery and superficial Palmaris longus muscle branch of radial nerve
+Flexor digitorum superficialis muscle
+Flexor pollicis longus muscle Median nerve
+Extensor carpi radialis Ulnar artery and nerve longus muscle and tendon
+Flexor carpi ulnaris muscle
+Radius Anterior interosseous artery and nerve (from median nerve)
+Extensor carpi radialis brevis muscle and tendon Flexor digitorum profundus muscle
+Abductor pollicis longus muscle Ulna and antebrachial fascia
+Interosseous membrane and
+Extensor digitorum muscle extensor pollicis longus muscle
+Extensor digiti minimi muscle Posterior interosseous artery and nerve (continuation of deep branch of radial nerve)
+Extensor carpi ulnaris muscle
+Palmaris longus tendon
+Flexor carpi radialis tendon
+Median nerve
+Radial artery Flexor digitorum superficialis muscle and tendons
+Brachioradialis tendon Flexor carpi ulnaris muscle and tendon
+Abductor pollicis longus tendon Ulnar artery and nerve
+Dorsal branch of ulnar nerve
+Superficial branch of radial nerve
+Flexor digitorum profundus muscle and tendons
+Extensor pollicis brevis tendon
+Antebrachial fascia
+Extensor carpi radialis Ulna longus tendon
+Extensor carpi ulnaris tendon
+Extensor carpi radialis brevis tendon
+Pronator quadratus muscle and interosseous membrane
+Flexor pollicis longus muscle Extensor indicis muscle and tendon
+Extensor pollicis longus tendon Extensor digiti minimi tendon
+Radius Extensor digitorum tendons (common tendon to digits 4 and 5 at this level)
+Figure 1.28 The anatomy of the flexor muscles, from superficial to deep. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.78>>
+Muscles and tendons 27
+Note: Brachioradialis muscle not shown because it is flexor of elbow
+Medial epicondyle
+Lateral epicondyle
+Common flexor tendon
+Flexor carpi radialis
+Palmaris longus
+Flexor carpi ulnaris
+Radius
+Ulna
+Pisiform
+Hook of hamate
+Palmar aponeurosis (cut)
+Right forearm: anterior (palmar) view
+Figure 1.29 The anatomy of the flexor muscles, from superficial to deep. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.79>>
+28 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Biceps brachii muscle Ulnar nerve
+Median nerve
+Brachialis muscle
+Brachial artery
+Lateral antebrachial cutaneous nerve (cut ) (from musculocutaneous nerve)
+Medial intermuscular septum
+Pronator teres muscle (humeral head)
+Radial nerve (cut and reflected )
+Deep branch
+Superficial branch Medial epicondyle
+Flexor carpi radialis and palmaris
+Biceps brachii tendon longus tendons (cut )
+Anterior ulnar recurrent artery
+Radial recurrent artery
+Flexor digitorum superficialis muscle (humeroulnar head)
+Radial artery
+Ulnar artery
+Supinator muscle
+Common interosseous artery
+Pronator teres muscle (ulnar head) (cut )
+Brachioradialis muscle
+Anterior interosseous artery
+Pronator teres muscle (cut )
+Flexor carpi ulnaris muscle
+Flexor digitorum superficialis Flexor digitorum superficialis muscle muscle (radial head)
+Ulnar artery
+Flexor pollicis longus muscle Ulnar nerve and dorsal branch
+Median nerve
+Palmar carpal ligament (continuous with extensor Palmar branches of median and ulnar nerves (cut ) retinaculum) with palmaris longus tendon (cut and reflected )
+Pisiform
+Flexor carpi radialis Deep palmar branch of ulnar artery tendon (cut ) and deep branch of ulnar nerve
+Superficial branch of ulnar nerve
+Superficial palmar branch of radial artery Flexor retinaculum (transverse carpal ligament)
+Figure 1.30 The anatomy of the flexor muscles, from superficial to deep. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.80>>
+Muscles and tendons 29
+Medial epicondyle Medial epicondyle
+Lateral epicondyle Lateral epicondyle
+Common flexor tendon
+Coronoid process
+Coronoid process
+Interosseous membrane
+Interosseous membrane
+Radius
+Radius
+Flexor digitorum superficialis
+Flexor digitorum profundus
+Flexor pollicis longus
+Radius Radius Ulna
+Ulna
+Flexor digitorum superficialis tendons (cut away)
+Right forearm: anterior (palmar) views
+Figure 1.31 The anatomy of the flexor muscles, from superficial to deep. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.81>>
+30 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand between the bone and tendon is least, the mesenteric con- figuration persists, as it does for flexor tendons in the hand BOX 1.5 Clinical pearl: Independent and common flexor muscles outside the confining tunnels. The vincula brevia form the The flexor profundi to the third, fourth, and fifth fingers work from residual mesotenon at the sites of insertion of the profundus a common muscle belly. Acting in unison, they fit the architectural concept of this unit as a stable vise for grasping objects. The independent function of the index profundus frees the index finger for use with the thumb to manipulate an object grasped by the vise-like ulnar unit. Independence of action is well developed in the (for a given activation level)
+Maximal isometric force superficialis muscles and the intrinsic muscles.
+Fmax
+0.5 Fmax and superficialis tendons on the phalanges (Fig. 1.37). The vincula longa are the flexible, vessel-carrying bands to each tendon in the area where the complete mesotenon has disap-
+0 peared (Fig. 1.38).
+0.5 Resting length Resting length 1.5 Resting length Because the cell population of tendons is sparse, metabolic
+Muscle fiber length (normalized to resting fiber length) demand is low and cells can survive with minimal nutritional support. The longitudinal blood supply to a tendon comes
+Figure 1.32 The Blix curve. The maximal force is plotted on the vertical axis, and from its musculotendinous junction and its insertion site into the muscle fiber length is plotted on the horizontal axis. There is an optimal length of bone. The segmental blood supply derives from the meso- the fiber at which maximal force can be produced, and this drops at longer or shorter fiber lengths. tenon where a mesotenon exists and from the vincula within the digital sheaths. It is now clear that synovial fluid within the sheath supplies nutrition to the tendon much as synovial
+Lengthening Shortening fluid in a joint supports cartilage. This fact has altered think- ing about the necessity for adhesion formation to ensure cell
+Percent maximal isometric force
+180% survival within a lacerated tendon stripped of blood supply or within tendon grafts.
+On the basis of the anatomy of the flexor tendons and the associated synovial and fibrous sheaths, the area traversed
+100% by the tendons is divided into clinically important zones (Fig. 1.39).
+Zone 1 is the area traversed by the flexor digitorum profundus distal to the insertion of the flexor digitorum
+-0.8 0.0 0.8 superficialis on the middle phalanx.
+Relative shortening velocity
+Zone 2 extends from the proximal end of zone 1 to the (resting lengths/sec) proximal end of the digital fibrous sheath.
+Zone 3 is the area traversed by the flexor tendons in the
+Figure 1.33 The force–velocity curve. The percentage of maximal isometric force is plotted on the vertical axis, and the relative shortening velocity is plotted on the palm and is free of fibrous pulleys. It extends, therefore, horizontal axis. Therefore, muscle force drops from its isometric level when muscle fibers from the proximal end of the finger pulley system (Al) shorten rapidly during concentric contractions and rises to a plateau almost double its to the distal end of the wrist retinaculum, the transverse isometric level when muscle fibers lengthen rapidly during eccentric contractions. carpal ligament.
+Joint axis Phalanx
+Joint
+Pulley angle
+Moment arm x
+Moment Joint axis n ala arm
+Ph
+Pulley
+Tendon
+Moment arm
+Tendon
+Moment arm
+Moment arm
+Figure 1.34 The moment arm is defined as the shortest distance between the axis of rotation and the tendon as it crosses the joint.
+
+<<p.82>>
+Muscles and tendons 31 to as the ulnar bursa. Each index, long, and ring finger has a flexor synovial sheath from the point of insertion of the pro- fundus tendon to the level of the distal palmar crease in the palm. The deep space beneath the flexor tendons is divided into two compartments by the heavy vertical septum from the palmar fascia to the third metacarpal. Ulnar to the septum is the midpalmar space, and radial to it lies the thenar space.
+Thumb pulleys The thenar space straddles the adductor pollicis muscle like two legs extending between the adductor and deep flexors on the palmar side, and between the adductor and the first
+Annular dorsal interosseous on the dorsal side. Infection starting in the
+Oblique digital synovial sheaths may extend proximally to the deep
+Annular palmar spaces.
+Intrinsic muscles (see Video 1.2 )
+A B Intrinsic muscles arise and insert within the hand (Figs. 1.40 &
+1.41). They can be divided into four groups. The thenar mus-
+Finger pulleys cles are a group of four muscles consisting of the abductor pollicis brevis, flexor pollicis brevis, opponens pollicis brevis, and the adductor pollicis brevis. The abductor pollicis brevis, opponens pollicis brevis, and superficial head of flexor polli- cis brevis are median-innervated whereas the adductor pol- licis brevis and the deep head of the flexor pollicis brevis are
+A1 A2 C1 A3 C2 A4 C3 A5 ulnar-innervated.
+The hypothenar muscles are all innervated by the ulnar nerve. These four muscles include the palmaris brevis, abduc- tor digiti minimi, flexor digiti minimi brevis, and opponens digiti minimi.
+C Lumbricals originate from flexor digitorum profundus
+A1 tendons and insert on the radial aspect of the extensor
+A2 mechanisms, distal to the metacarpophalangeal joint. They
+A3 contribute to the flexion of metacarpophalangeal joints and
+C1 the extension of the interphalangeal joints (Video 1.4 ).
+C2 A4
+C3 The index and middle-finger lumbricals are innervated by
+A5 the median nerve, whereas the ring and small-finger lum- bricals are innervated by the ulnar nerve. The tiny lumbri-
+D Transverse carpal cal muscles harmonize function between the lateral band ligament interphalangeal extensor mechanism and the flexor digi-
+Figure 1.35 (A–D) The flexor tendon pulley system for fingers and thumb. torum profundus. They have a moving site of origin from (Redrawn after Chase RA. Atlas of Hand Surgery, vol. II. Philadelphia: WB Saunders, the profundus tendon. As the flexor profundus contracts, the
+1984.) lumbrical origin moves proximally. At the same time, the lumbrical insertion moves distally as the extensor is advanced by interphalangeal flexion. The separation of its
+Zone 4 is the carpal tunnel. It extends from the distal to insertion and origin makes the lumbrical more effective in the proximal borders of the transverse carpal ligament. flexing the metacarpophalangeal joint. Conversely, with
+Zone 5 extends from the proximal border of the transverse a change in balance of power, the lumbrical tends to pull carpal ligament to the musculotendinous junctions of the the profundus distally as it shortens the lateral bands. This flexor tendon (Box 1.6). combination of profundus relaxation and lateral band pull results in extension at the interphalangeal joints. Despite the
+A knowledge of the classical anatomy of the synovial fact that lumbricals have the smallest cross-sectional area in sheaths and potential anatomic spaces in the hand is essential the upper extremity, they have the greatest number of muscle for proper diagnosis and treatment of serious hand infections. spindles, which are responsible for gathering proprioceptive
+The flexor tendons are shrouded in synovial sheaths, partic- input. They play an important role in the sensory feedback ularly where there is flexion mobility in the longitudinal arch of the distal interphalangeal, proximal interphalangeal, and of each ray and at the wrist. The synovial sheath of the flexor metacarpophalangeal joints of the fingers. Specifically, the pollicis longus generally extends from the flexor insertion to lumbrical muscles may be important for forming a precision a point proximal to the wrist flexor retinaculum. The same is pinch comprised by the first three digits.64 true of the synovial sheath around the little-finger flexors, but All interossei are ulnar-innervated. There are three volar as the little-finger sheath approaches the proximal palm just muscles and four dorsal muscles. The interossei originate distal to the carpal tunnel, it expands to encompass the flexors from the metacarpals and form the lateral bands with the of the ring, long, and index fingers. At this point it is referred lumbricals. The interosseous muscles function as ulnar and
+
+<<p.83>>
+32 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Usual arrangement Common variation
+Tendinous sheath of flexor pollicis longus (radial bursa)
+Intermediate bursa
+Common flexor sheath (communication (ulnar bursa) between common flexor sheath [ulnar
+Thenar space bursa] and tendinous sheath of flexor pollicis longus [radial bursa])
+Midpalmar space
+Lumbrical muscles (in fascial sheaths) (Synovial) tendon sheaths of fingers
+Lumbrical muscles: schema
+Flexor digitorum profundus tendons
+1st and 2nd lumbrical muscles 3rd and 4th lumbrical muscles (unipennate) (bipennate)
+Camper chiasm Flexor digitorum superficialis tendons (cut)
+Note: Flexor digitorum superficialis and profundus tendons encased in synovial sheaths are bound to phalanges by fibrous digital sheaths made up of alternating strong annular (A) and weaker cruciform (C) parts (pulleys).
+A1 C1 A2 C2 A3 C3 A4 C4 A5
+Tendons of flexor digitorum superficialis and profundus muscles
+Palmar ligaments (plates) (Synovial) tendon sheath
+Figure 1.36 Orientation of the flexor tendon sheaths, flexor tendons, and pulleys. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.84>>
+Muscles and tendons 33
+Superficial palmar arch Flexor digitorum profundus
+Flexor digitorum superficialis
+Vinculum breve
+Zones
+Superficialis insert
+I
+Proximal A3
+Distal
+Distal A2
+Middle II
+Proximal A1 Proximal
+Figure 1.37 Flexor digitorum superficialis and profundus; lateral view of the hand. (Upper limb cadaver dissection, Stanford University Division of Plastic Surgery.
+© 2015 James Chang, Anais Legrand. All Rights Reserved.)
+III
+Transverse carpal ligament IV
+V
+FDP tendon Carpal tunnel
+Vincula brevia
+Figure 1.39 Flexor tendon zones are classified for their relevance to flexor tendon
+Vinculum longus injuries. (Redrawn after Chase RA. Atlas of Hand Surgery, vol. II. Philadelphia: WB profundus Saunders, 1984.)
+Vinculum longus superficialis BOX 1.6 Clinical pearl: Examination of extrinsic flexors
+The function of the flexor digitorum profundus can be confined by active flexion of the distal interphalangeal joint. It is the only flexor of
+FDS tendon this joint. Since a muscle–tendon unit affects every joint between its origin and insertion, the flexor digitorum profundus may also flex the proximal interphalangeal joint. This makes the diagnosis of superfi- cialis nonfunction more difficult. Each superficialis flexor has its own muscle belly, and each acts independently of the others. The profun- dus flexors are not as independent, since there is a common muscle
+Mesotenon for the long, ring, and little finger profundus tendons, and a variable degree of interconnection between these and the index finger pro-
+Figure 1.38 The common configuration of the vincula. FDP, Flexor digitorum fundus. The diagnosis of disruption of flexor digitorum superficialis profundus; FDS, flexor digitorum superficialis. (Redrawn after Chase RA. Atlas of function is confirmed by checkreining the profundus by holding the
+Hand Surgery, vol. II. Philadelphia: WB Saunders, 1984.) other fingers in extension while the patient actively attempts to flex the finger whose superficialis is being tested. Flexion of the finger at the proximal interphalangeal joint while the distal interphalangeal joint remains loosely extended confirms the functional integrity of radial deviators of the fingers as well as flexors of the meta- the flexor digitorum superficialis. carpophalangeal joints and extensors of the interphalangeal joints. The dorsal interossei act as abductors from the axis of the hand, which falls in the middle of the long finger. The long finger moves both radially and ulnarly under the influ- With the hand axis or fixed unit in position, the metacarpal ence of the second and third dorsal interossei. The abduc- arch is adjusted primarily by the thenar and the hypothenar tor digiti minimi is the dorsal interosseous equivalent of the muscle groups. The median nerve generally innervates all the little finger. The palmar interossei adduct the fingers to the thenar muscles on the radial side of the flexor pollicis longus. hand axis. These two and one-half muscles (the abductor pollicis brevis,
+The pull of all the interossei palmar to the axis of the meta- opponens pollicis, and superficial head of the flexor pollicis carpophalangeal joints and dorsal to the interphalangeal joint brevis) are positioning muscles that act to bring the first meta- axis acts to flex the metacarpophalangeal joints and extend carpal into palmar abduction, thus increasing the concavity the interphalangeal joints. The position assumed is called the of the transverse metacarpal arch. This in turn prepares the
+“intrinsic plus” posture (Figs. 1.42 & 1.43; Box 1.7). thumb for proper pulp-to-pulp opposition with the fingers.
+
+<<p.85>>
+34 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Radial artery and venae comitantes Ulnar artery with venae comitantes and ulnar nerve
+Flexor carpi radialis tendon Flexor carpi ulnaris tendon
+Tendinous sheath of Common flexor sheath (ulnar bursa) containing flexor pollicis longus superficialis and profundus flexor tendons (radial bursa)
+Pisiform
+Median nerve
+Deep palmar branch of ulnar artery and deep
+Palmaris longus tendon and branch of ulnar nerve palmar carpal ligament
+Superficial branch of ulnar nerve
+Transverse carpal ligament (flexor Palmar digital nerves to 5th finger and retinaculum) medial half of 4th finger
+Thenar muscles Median nerve
+Proper palmar Common flexor sheath (ulnar bursa) digital nerves of thumb Superficial palmar arterial and venous arches (Synovial) 2nd, 3rd, and 4th lumbrical muscles (in fascial sheaths) tendinous sheath of flexor (Synovial) flexor tendon sheaths of fingers pollicis longus (radial bursa)
+Probe in 1st lumbrical fascial sheath Superficial palmar branch of radial
+Common palmar artery and recurrent digital artery branch of median nerve to thenar
+Proper palmar muscles digital arteries
+Septa from palmar aponeurosis forming canals
+Ulnar artery and nerve
+Palmar aponeurosis (reflected) Common palmar digital branches of median nerve (cut)
+Anterior (palmar) views
+Hypothenar muscles
+Proper palmar digital nerves of thumb Common flexor sheath (ulnar
+Fascia over adductor pollicis muscle bursa)
+5th finger
+1st dorsal interosseous muscle (synovial) tendinous sheath
+Probe in dorsal extension of thenar space deep to adductor pollicis muscle Probe in midpalmar space
+Thenar space (deep to flexor tendons and 1st lumbrical muscle) Midpalmar space (deep to flexor
+Septum separating thenar from midpalmar space tendons and lumbrical muscles)
+Common palmar digital artery
+Insertion of flexor digitorum
+Proper palmar digital arteries and nerves superficialis tendon
+Annular and cruciform parts of fibrous sheath Insertion of flexor digitorum over (synovial) flexor tendon sheaths profundus tendon
+Figure 1.40 Superficial and deep intrinsic muscles in the hand. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.86>>
+Muscles and tendons 35
+Radial artery and palmar carpal branch Pronator quadratus muscle
+Radius Ulnar nerve
+Superficial palmar branch of radial artery Ulnar artery and palmar carpal branch
+Flexor carpi ulnaris tendon
+Flexor retinaculum (transverse carpal ligament) (reflected ) Palmar carpal arterial arch
+Opponens pollicis muscle Pisiform
+Branches of median nerve Median nerve to thenar muscles and to 1st Abductor digiti minimi muscle (cut) and 2nd lumbrical muscles
+Deep palmar branch of ulnar artery
+Abductor pollicis and deep branch of ulnar nerve brevis muscle (cut )
+Flexor digiti minimi brevis muscle (cut)
+Flexor pollicis brevis muscle Opponens digiti minimi muscle
+Deep palmar (arterial) arch
+Adductor pollicis muscle Palmar metacarpal arteries
+1st dorsal Common palmar digital arteries interosseous muscle
+Deep transverse metacarpal ligaments
+Branches from deep branch of ulnar nerve to 3rd and 4th lumbrical muscles and to all interosseous muscles Ulna
+Anterior (palmar) view Radius
+Lumbrical muscles (reflected )
+Palmar interosseous muscles (unipennate)
+Deep transverse
+Ulna metacarpal ligaments
+Radius
+1 2 3
+Radial artery
+Abductor digiti Abductor pollicis minimi muscle brevis muscle
+Dorsal interosseous Anterior muscles (bipennate) (palmar) view Tendinous slips
+4 3 1 to extensor
+2 expansions (hoods)
+Posterior (dorsal) view
+Note: Arrows indicate action of muscles.
+Figure 1.41 Superficial and deep intrinsic muscles in the hand. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.87>>
+36 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+BOX 1.7 Clinical pearl: Examination of intrinsic muscles
+Examination of the hand for finger intrinsic function requires little more than an understanding of the anatomy described above and its related function. Function of the interossei may be assessed by asking the patient to adduct and abduct the fingers from the hand axis in the middle of the long finger. The ability to flex the metacarpo- phalangeal joints with the interphalangeal joints extended (“intrinsic plus” posture) confirms interosseous function. Paralysis is reflected by clawing of the fingers with hyperextension of the metacarpopha- langeal joints and flexion of the interphalangeal joints on attempts actively to extend the fingers (“intrinsic minus”).
+Lumbrical function is best reflected by having the patient fully flex the finger (extrinsic flexor function), then move the finger smoothly into extension at the interphalangeal joints while holding active flexion at the metacarpophalangeal joint.
+Tightness or contracture of the interossei results in inabil- ity actively or passively to flex the interphalangeal joints while the metacarpophalangeal joint is extended. Inability to flex the interphalangeal joints may be a result of fixation of the extrinsic extensor tendons proximal to the metacarpophalangeal joint.
+Testing to differentiate these two possible etiologies is done by passively extending, then passively flexing, the metacarpophalan- geal joint while assessing the degree of passive extension of the interphalangeal joints. If the interphalangeal joints passively extend when the metacarpophalangeal joint is extended, the interosseous muscle and tendon are short. If, by contrast, the interphalangeal joints extend when the metacarpophalangeal joint is passively flexed, the extrinsic extensor is adherent proximal to the metacar- pophalangeal joint (Fig. 1.43).
+Figure 1.42 All interossei act as prime flexors of the metacarpophalangeal joints since they pass palmar to the joint axis. Extensions into the lateral bands result in extension of the interphalangeal joints. (Redrawn after Chase RA. Atlas of Hand
+Surgery, vol. 1. Philadelphia: WB Saunders, 1973.)
+Adhesion
+A B
+Fibrosed
+Figure 1.43 (A,B) Testing for tightness or shortening of the interosseous muscles as a cause of passive extension contracture of the interphalangeal joint. The metacarpophalangeal joint is passively extended and the interphalangeal joints passively extend. If the cause of extensor tightness at the interphalangeal joint is a result of long extensor adhesions to the metacarpal, the interphalangeal joints will passively extend on passive flexion of the metacarpophalangeal joint. (Redrawn after Chase RA. Atlas of Hand Surgery, vol. II. Philadelphia:
+WB Saunders, 1984.)
+
+<<p.88>>
+Blood supply 37 artery is palpable just medial to the biceps tendon at the level
+BOX 1.8 Clinical pearl: Dynamics of hand function of the elbow. The brachial artery branches into the radial
+The central backbone of the hand is positioned in extension by and ulnar arteries at the bicipital aponeurosis of the elbow the very important extensor carpi radialis brevis and longus. (Fig. 1.44). Supplementary arteries in the forearm include
+Flexion is affected by the flexor carpi radialis. All three muscles the anterior interosseous artery, the posterior interosseous insert on the central two metacarpals (the second and third). artery, and the median artery.
+These key motors are responsible for positioning the hand axis in The radial artery continues distally in the forearm between preparation for operation of the adaptive hand elements around the brachioradialis and flexor carpi radialis muscles. At the it. There are numerous other modifying motors to adjust the hand axis in the exact position desired, such as the flexor carpi ulnaris wrist, the radial artery is located near the styloid process of and extensor carpi ulnaris, which produce ulnar deviation. The the radius, and then travels dorsally, crossing the “anatomic fixed unit of the hand is extended from the radius at the radiocar- snuffbox” deep to the tendons of the abductor pollicis pal joint. The entire complex is a beam attached to the ulna by longus, extensor pollicis brevis, and extensor pollicis longus the distal radioulnar joint, the interosseous membrane, and the (Fig. 1.45). In the hand, it penetrates between the first and proximal radioulnar articulation. Rotation around the fixed ulna second metacarpal bones, through an arcade in the first in supination and pronation is largely under the influence of the median-innervated pronator teres and pronator quadratus and dorsal interosseous muscle, to enter the palm and form the the radial-innervated supinator. The biceps and brachioradialis deep palmar arch. A superficial branch of the radial artery augment supination. arises at the level of the distal radius before the artery enters the “snuffbox” and courses over or through the abductor pollicis brevis to contribute to the superficial palmar arch.
+This branch contributes blood supply to the skin over the
+The thumb is steadied in position by contraction of the thenar area and underlying intrinsic muscles of the thumb. antagonist muscles to the abductors and the thumb adduc- The ulnar artery is the other major branch of the brachial tor. Both the adductors and the abductors support flexion of artery. Soon after the takeoff of the ulnar artery, the com- the metacarpophalangeal joint to prevent recurvatum at this mon interosseous artery originates and itself branches into joint on pinching, which may occur with paralysis of either or the anterior and posterior interosseous arteries. The ulnar both (Froment’s sign). With graded relaxation of the abduc- artery continues in the forearm under the flexor carpi ulnaris tors, the adductor will dominate and pull the thumb against muscle. At the wrist, it lies radial to the pisiform and ulnar the side of the hand. to the hook of the hamate and travels into the hand through
+The carpometacarpal joint is a saddle joint with a lax Guyon’s canal, deep to the palmaris brevis and the hypoth- capsule. This allows a wide range of circumduction motion enar fascia. Here it divides into a deep palmar branch and a and even a small degree of distraction of the joint on trac- superficial palmar branch. The superficial branch becomes tion. Stability of the thumb root is heavily dependent on the the dominant contributor to the superficial palmar arch. muscles affecting it. The radial-innervated extensor pollicis The superficial arch crosses the palm at the level of the fully longus and brevis and abductor pollicis longus secure the abducted thumb. The deep branch contributes to the deep metacarpal dorsally. Opposing this to achieve stability are palmar arch. two groups of intrinsic muscles that, together with the exten- In general, the blood supply of the hand is conveniently sor and dorsal abductor, triangulate the metacarpal. These divided into palmar vessels, which are subdivided into two intrinsic groups are the median-innervated palmar a superficial and a deep layer, and a single dorsal layer abductors (the abductor pollicis brevis, opponens pollicis, (Fig. 1.46).65 For example, the superficial vascular arch and its and superficial head of the flexor pollicis brevis) and the branches constitute the superficial group, the deep arch and ulnar-innervated adductors (the adductor pollicis, first dor- the palmar metacarpal branches make up the deep layer, and sal interosseus, and deep head of the flexor pollicis brevis). the dorsal arch with its dorsal metacarpal branches forms the
+When there is paralysis of any of the three major motor nerves, dorsal distribution (Box 1.9). thumb stability is compromised. In median nerve palsy, the The superficial palmar arch gives rise to three common positioning muscles of the thenar eminence are lost, resulting in digital arteries and multiple branches to intrinsic muscles inability to oppose the thumb for pulp-to-pulp opposition with and skin. The deep vascular arch lies at the proximal ends of other digits. Ulnar nerve palsy results in adduction weakness the metacarpals deep to all the flexor tendons. It arises chiefly and imbalance of the structures influencing the metacarpopha- from the radial artery and becomes an arch by anastomosis langeal joint. Radial nerve palsy destroys extension and dorsal with the deep branch of the ulnar artery. The deep arch is the abduction function, with resultant adduction contracture that major source of blood supply to the thumb and to the radial becomes fixed after an extended period of unopposed adduc- side of the index finger. This blood supply comes from the tion. The ulnar nerve innervates the hypothenar muscle group, first of the four palmar metacarpal arteries. The first meta- which serves further to develop the concavity of the transverse carpal artery is the prime source of blood supply to the radial metacarpal arch (Box 1.8). and ulnar proper digital arteries of the thumb and the radial proper digital artery of the index finger. These digital arter- ies generally receive collateral branches from the superficial
+Blood supply palmar arch as well. After giving its branch to the index fin- ger, the first metacarpal artery becomes the primary source of
+The vascular inflow to the upper arm and hand is a continu- blood supply to the thumb and is frequently called the prin- ation of the axillary artery to the brachial artery. The brachial ceps pollicis (Box 1.10).
+
+<<p.89>>
+38 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Anterior view
+Deltoid muscle
+Coracobrachialis muscle
+Short head (cut )
+Biceps brachii muscle Intercostobrachial nerve
+Long head (cut )
+Medial brachial
+Musculocutaneous nerve cutaneous nerve
+Brachialis muscle Radial nerve
+Biceps brachii muscle (cut ) and tendon
+Ulnar nerve
+Lateral antebrachial cutaneous nerve (from musculocutaneous nerve) Medial antebrachial cutaneous nerve
+Deep branch
+Radial nerve Median nerve
+Superficial branch
+Brachial artery
+Supinator muscle
+Bicipital aponeurosis
+Brachioradialis muscle
+Radial artery Humeral head (cut)
+Pronator teres muscle
+Ulnar head
+Pronator teres muscle (partially cut )
+Median nerve Flexor carpi radialis muscle (cut)
+Flexor pollicis longus muscle Humeroulnar head Flexor digitorum
+Radial head superficialis muscle (cut)
+Flexor carpi radialis tendon (cut )
+Flexor digitorum profundus muscle
+Flexor retinaculum (transverse carpal Flexor carpi ulnaris muscle ligament)
+Superficial branch Ulnar artery and nerve of radial nerve
+Dorsal branch of ulnar nerve
+Recurrent (motor) branch of median nerve to Flexor digitorum superficialis tendons (cut) thenar muscles
+Deep palmar branch of ulnar artery and deep branch of ulnar nerve
+Superficial branch of ulnar nerve
+Superficial palmar arch (cut)
+Common palmar Common palmar digital branch of ulnar nerve digital branches of median nerve
+Communicating branch of median nerve with ulnar nerve
+Proper palmar Proper palmar digital branches of ulnar nerve digitial branches of median nerve
+Figure 1.44 Upper arm vascular anatomy and surrounding structures. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.90>>
+Peripheral nerves 39 peripheral nerve. Blood vessels are found on the epineurial
+Extensor pollicis brevis surface and in the internal supporting structure of the nerve.
+Superficial branch of radial nerve The internal topography is plexus-like, as described in detail
+Abductor pollicis longus in the classic monograph by Sunderland.70
+The radial nerve arises from the posterior cord of the bra- chial plexus (C6–8). As the nerve passes the distal humerus, muscular branches innervate the brachioradialis and exten- sor carpi radialis longus muscles (Fig. 1.48). The radial nerve divides into terminal deep and superficial branches at the proximal forearm (Fig. 1.49). The deep posterior interosse-
+Extensor pollicis longus ous nerve supplies the supinator as well as muscles in all the extensor compartments: extensor carpi radialis brevis, exten- sor digitorum communis, extensor digiti minimi, extensor
+Figure 1.45 The anatomic snuffbox. The superficial branch of the radial nerve can carpi ulnaris, extensor indicis proprius, extensor pollicis be palpated by stroking along the extensor pollicis longus. (Upper limb cadaver longus, extensor pollicis brevis, and abductor pollicus lon- dissection, Stanford University Division of Plastic Surgery. © 2015 James Chang, gus muscles. Finally, the deep posterior interosseous nerve
+Anais Legrand. All Rights Reserved.) terminates to supply carpal joint sensation.
+The dorsal or superficial branch of the radial nerve courses through the forearm in relationship to the brachioradialis muscle on the radial side of the arm. The superficial branch of the radial nerve crosses the “anatomic snuffbox” between
+The dorsal arteries originate proximally from the poste- the extensor pollicis brevis and the extensor pollicis longus rior interosseous artery and a dorsal perforating branch of in the loose subcutaneous tissue. Here it exchanges fibers the anterior interosseous artery. These arteries are joined by with terminal branches of the lateral antebrachial cuta- branches from the radial and ulnar arteries to form a dorsal neous nerve. The area the superficial branch of the radial carpal arch. Dorsal metacarpal arteries arise from this arch nerve supplies is the skin of the dorsum of the hand over and extend distally to the margins of the fingers.66–70 These the radial two-thirds, the dorsum of the thumb, and the dorsal arteries are joined by a varying number of vessels per- index, long, and half of the ring finger proximal to the distal forating from the deep palmar metacarpal arteries. In fact, interphalangeal joint. the dominant supply to the dorsal metacarpal arteries may The median nerve arises from the lateral and medial come from these perforators. Dorsal arteries to the thumb cords of brachial plexus (C5–T1) (Fig. 1.50). In the forearm, come from branches of the radial artery before it plunges muscular branches supply the pronator teres, flexor carpi through the first dorsal interosseous arcade. Thus, the dorsal radialis, palmaris longus, and flexor digitorum superificia- arterial blood supply of the thumb is similar to that of the lis muscles. The anterior interosseous branch of the median fingers (Box 1.11). nerve innervates the flexor pollicis longus, flexor digito-
+Veins generally follow the arterial pattern in the deep sys- rum profundus (index and middle finger), and pronator tem as venae comitantes. An abundant superficial system quadratus muscles, and provides wrist sensation. Proximal of venous drainage also exists (Fig. 1.47). Ultimately, these to the wrist and running between the flexor carpi radialis superficial veins contribute to the cephalic and basilic veins of and palmaris longus tendons, the palmar cutaneous branch the upper extremities. Lymphatic drainage terminates in the provides lateral palmar sensation (Fig. 1.51). As the median axillary, supraclavicular, and subclavicular nodes. nerve passes through the carpal tunnel, the recurrent motor branch innervates the thenar muscles (abductor pollicis bre- vis, opponens pollicis, and flexor pollicis brevis (superficial
+Peripheral nerves head). Sensory branches supply digital nerves to the thumb, index, and middle fingers, as well as the radial aspect of the
+The peripheral nerves to the upper extremity have anatomic ring finger (Video 1.5 ). relationships of great importance to the surgeon. For exam- Lastly, the ulnar nerve enters the upper extremity as ple, one needs to know the anatomic availability for nerve a branch of the medial cord of the brachial plexus (C8–T1) block and sites where nerves are subject to compression or (Fig. 1.52). Muscular branches innervate the flexor carpi injury. Sites of particular susceptibility to injury coincide ulnaris and flexor digitorum profundus muscles to the ring quite accurately with the sites chosen for anesthesia. and small fingers. The palmar cutaneous branch of the ulnar
+With the ability to perform fascicular and group fascicular nerve provides sensation to the hypothenar eminence and repair of nerves in addition to epineurial repair, it is import- medial portion of the palm. The dorsal branch of the ulnar ant for surgeons to understand the generic internal structure nerve courses around the ulnar aspect of the forearm in its of peripheral nerves. The epineurium is the tubular fibrous distal one-fourth after branching from the main trunk at a support structure surrounding the entire nerve; it also courses variable site in the distal one-third of the forearm. It passes between the fascicles. Subdivisions consisting of multiple from its position deep to the flexor carpi ulnaris out through fascicles within the nerve are covered by epineurium. Each the dorsal fascia to become subcutaneous (Fig. 1.53). This sen- fascicle is covered by perineurium. Within each fascicle are sory nerve branches to innervate the ulnar portion of the dor- separate axons, some myelinated and some unmyelinated. sum of the hand, the dorsum of the little finger, and at least
+Motor, sensory, and sympathetic fibers are present within each part of the dorsum of the ring finger. In contrast, the main
+
+<<p.91>>
+40 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Radial artery Ulnar artery and nerve
+Median nerve and palmar branch Palmar carpal ligament (continuous with extensor retinaculum)
+Superficial palmar branch of radial artery Flexor retinaculum (transverse carpal ligament)
+Abductor pollicis brevis muscle (cut )
+Deep palmar branch of ulnar artery and deep branch of ulnar nerve
+Opponens pollicis muscle
+Superficial branch of ulnar nerve
+Flexor pollicis brevis muscle
+Common flexor sheath
+Recurrent (motor) branch of (ulnar bursa) median nerve to thenar muscles
+Superficial palmar (arterial) arch
+Proper digital nerves
+Common palmar digital nerves and arteries to thumb and arteries
+Adductor pollicis muscle Communicating branch of median nerve with ulnar nerve
+Branches of median nerve to Proper palmar digital nerves
+1st and 2nd lumbrical muscles and arteries
+Flexor tendons, synovial and fibrous sheaths
+Branches of proper palmar digital nerves and arteries to dorsum of middle and distal phalanges
+Ulnar artery and nerve
+Radial artery Palmar carpal branches of radial and ulnar arteries
+Median nerve Pisiform
+Superficial palmar branch of radial artery Deep palmar branch of ulnar artery and deep
+Deep palmar (arterial) arch and branch of ulnar nerve deep branch of ulnar nerve
+Branches to hypothenar
+Princeps pollicis artery muscles
+Proper digital arteries Superficial branch of and nerves of thumb ulnar nerve
+Hook of hamate
+Distal limit of superficial palmar arch Deep palmar branch of ulnar nerve to 3rd and
+4th lumbrical, all
+Radialis indicis artery interosseous, adductor pollicis, and deep head
+Palmar metacarpal arteries of flexor pollicis brevis muscles
+Common palmar digital arteries
+Communicating branch
+Proper palmar digital arteries of median nerve with ulnar nerve
+Proper palmar digital nerves from median nerve Proper palmar digital nerves from ulnar nerve
+Figure 1.46 Hand vascular anatomy and surrounding structures. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.92>>
+Conclusion 41
+BOX 1.9 Clinical pearl: The Allen’s test BOX 1.11 Clinical pearl: Dorsal metacarpal artery flaps
+This test may be used to assess the competence of the major arterial The dorsal arterial circulation of the hand is the source of multiple contributors to blood supply in the hand and the functional efficiency intrinsic hand flaps. The radial artery and the dorsal carpal arch give of the vascular arches in the hand. Palpate the radial and ulnar off the first and second metacarpal arteries which run in the interme- pulses at the wrist and prepare to compress these arteries. Have tacarpal spaces between the thumb and index finger, and the index the patient make a very tight fist. Compress the arteries and ask the finger and middle finger, respectively. The third metacarpal artery is patient to extend the digits. The hand will be blanched white. Release much smaller and is less reliable for flap transfer. Although multiple pressure on one of the arteries and observe the return of a red flush uses and variations have been described, the simplest method to on the hand. Normally, the flush is immediate and progresses across catalogue these flaps is by artery and by direction of flow. Therefore, the whole hand without delay. This confirms the patency of the artery both the first and second dorsal metacarpal arteries may be used and the competence of circulatory collaterals through the vascular in an anterograde or retrograde fashion. arches. The test may be performed to confirm the competence of The first dorsal metacarpal artery (FDMA) has been found to orig- each of the two major arteries before surgery or to check their com- inate from the dorsal radial artery, just distal to the extensor pollicis petence after repair, thrombectomy, manipulation, or injury. longus tendon. In a series of 30 hand dissections, 90% of hands had
+The Allen’s test principle may be used in clinically assessing superficial or fascial FDMAs, 40% of hands had a deep intramuscular the competence of the two proper digital arteries in the fingers. branch, and 30% had both vessels present.67 The external diameter
+It may be done by observing return of color after compression of averaged 1.0–1.5 mm at the largest part. This vessel can be used both arteries and release of one to the digit. Compress one artery, to harvest a pedicled island flap of skin from the dorsum of the then the other, and then both to note the individual proper artery index proximal phalanx innervated by a branch of the radial sensory contribution to cutaneous blood supply. The technique may be nerve.68 In the anterograde fashion, this flap may reach about the useful when one is planning an island pedicle flap from a donor dorsum of the radial two-thirds of the hand, and even to a portion finger whose digital artery may have been damaged by an injury of the volar hand. The reach of the FDMA flap can be extended proximal to the finger. distally if designed in a retrograde fashion.69
+The second dorsal metacarpal artery (SDMA) was found in
+29 of 30 (97%) hands dissected. The origin of this vessel varied, including from the dorsal carpal arch, radial artery, FDMA, and
+BOX 1.10 Clinical pearl: The relative size of digital vessels the posterior interosseus artery. Once the SDMA reached the index finger extensor tendons, the vessel passed deep to the
+Although two digital arteries (radial and ulnar) usually perfuse each tendons and within the fascia of the second dorsal interosse- finger, there are differences in the diameter of the radial versus ous muscle. The SDMA branched and became superficial at the ulnar digital arteries.66 In the thumb, the ulnar digital artery is usually level of the metacarpophalangeal joints. The pedicle, being more much larger. The index finger is similarly ulnar-dominant whereas central than the FDMA, can nearly reach the entire dorsum of the the small finger is radial-dominant. The arteries to the middle and hand and can also be extended in a retrograde fashion, to reach ring fingers do not have appreciable size differences between radial the level of the proximal interphalangeal joints of the index and and ulnar sides. This anatomic variation may be important in finding middle fingers.70 adequate vessels for microanastomosis during replantation or revascularization. sensory branch forms the ulnar digital nerve to the small the deep head of the flexor pollicis brevis, and the two finger and the common digital nerve which divides into the ulnar lumbricals. Classically, all the intrinsic muscles on small-finger radial digital nerve and the ring-finger ulnar dig- the radial side of the flexor pollicis longus are median ital nerve. The deep motor branch of the ulnar nerve passes nerve-innervated (the abductor pollicis brevis, opponens, through the pisohamate and opponens tunnel in company and superficial head of the flexor pollicis brevis). All other with the deep branch of the ulnar artery. It courses with the intrinsic muscles in the hand receive their innervation from deep vascular arch across the depths of the palm, giving off the ulnar nerve. The two tiny radial lumbricals (median motor branches to the four hypothenar muscles (abductor nerve innervated) are the only exceptions to this axiom digiti minimi, opponens digiti minimi, flexor digiti minimi (Boxes 1.12 & 1.13). brevis, and palmaris brevis), all the interossei, the two ulnar lumbricals, and the thumb intrinsics ulnar to the flexor polli- cis longus – the adductor pollicis brevis and the flexor pollicis brevis (deep head). Conclusion
+Essentially, the flexor pollicis longus divides the hand into a median and ulnar-innervated portion from the motor In the human hand, the complicated motor balance at each joint standpoint. The ulnar nerve is far less important from the resulting from contraction, fixation, or relaxation of opposing standpoint of hand sensation but is very important for muscle groups is worthless in the absence of the precisely fit- its motor innervation of all the hypothenar muscles and ted elements in the skeletal architecture. The skeletal frame- interossei. In addition, it innervates the thumb adductor, work with its restraining ligaments is beautifully designed but
+
+<<p.93>>
+42 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Anterior (palmar) view Posterior (dorsal) view
+Cephalic vein
+Basilic vein
+Posterior antebrachial cutaneous nerve Anterior branch (from radial nerve) and
+Posterior branch
+Lateral antebrachial of medial antebrachial Posterior cutaneous nerve antebrachial (from musculo- cutaneous nerve cutaneous cutaneous nerve) Posterior nerve (from branch radial nerve)
+Accessory Median of medial cephalic vein basilic vein antebrachial cutaneous Accessory nerve cephalic
+Median Bicipital vein cephalic vein aponeurosis
+Cephalic vein Basilic vein Posterior branch of lateral
+Perforating antebrachial
+Median veins cutaneous antebrachial vein nerve (from
+Note: In 70% of cases, musculocu- a median cubital taneous nerve) vein (tributary to basilic vein) replaces median cephalic Cephalic vein and median basilic Basilic vein veins
+Extensor
+Superficial branch retinaculum of radial nerve
+Palmar branch of ulnar nerve
+Palmar branch Dorsal branch Superficial branch of median nerve Dorsal branch of ulnar nerve of radial nerve of ulnar nerve
+Intercapitular veins
+Palmar carpal Dorsal Dorsal ligament metacarpal venous (continuous veins network with extensor retinaculum)
+Intercapitular
+Palmar veins aponeurosis
+Superficial transverse metacarpal ligament
+Proper palmar digital nerves Dorsal digital nerves and veins and palmar digital veins
+Figure 1.47 The superficial and deep venous drainage system of the hand and arm. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights
+Reserved.)
+
+<<p.94>>
+Conclusion 43
+Dorsal scapular nerve (C5) Posterior view
+Supraspinatus muscle
+Suprascapular nerve (C5, 6)
+Levator scapulae muscle (supplied Deltoid muscle also by branches from C3 and C4)
+Teres minor muscle
+Axillary nerve (C5, 6)
+Rhomboid Superior lateral brachial minor muscle cutaneous nerve
+Radial nerve (C5, 6, 7 , 8, T1)
+Inconstant contribution
+Rhomboid major muscle
+Inferior lateral brachial cutaneous nerve
+Posterior antebrachial cutaneous nerve
+Infraspinatus muscle
+Teres major muscle
+Lateral intermuscular septum
+Lower subscapular nerve (C5, 6)
+Posterior brachial cutaneous nerve (branch of radial nerve in axilla) Brachialis muscle (lateral part; remainder of muscle supplied by musculo-
+Long head cutaneous nerve)
+Triceps brachii muscle Lateral head
+Medial head
+Brachioradialis muscle
+Triceps brachii tendon
+Medial epicondyle Extensor carpi radialis longus muscle
+Olecranon
+Extensor carpi
+Anconeus muscle radialis brevis muscle
+Extensor digitorum muscle
+Extensor carpi ulnaris muscle
+Figure 1.48 The proximal radial nerve wraps posteriorly around the humerus and then proceeds in a dorsal–radial direction distally. (Reprinted with permission from www. netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.95>>
+44 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Radial nerve (C5, 6, 7, 8, T1) Inconstant contribution
+Superficial (terminal) branch
+Deep (terminal) branch Posterior view
+Lateral epicondyle
+Anconeus muscle
+Brachioradialis muscle
+Extensor carpi radialis longus muscle
+Supinator muscle
+Extensor carpi radialis brevis muscle
+Extensor carpi ulnaris muscle Extensor-supinator group of muscles
+Extensor digitorum muscle and extensor digiti minimi muscle
+Extensor indicis muscle
+Extensor pollicis longus muscle
+Abductor pollicis longus muscle
+Extensor pollicis brevis muscle
+Posterior interosseous nerve (continuation of deep branch of radial nerve distal to supinator muscle)
+Superficial branch of radial nerve
+Superior lateral
+From axillary nerve brachial cutaneous nerve
+Inferior lateral brachial cutaneous nerve
+Posterior brachial cutaneous nerve
+From radial nerve
+Posterior antebrachial cutaneous nerve
+Superficial branch of radial nerve and dorsal digital branches
+Dorsal digital nerves
+Cutaneous innervation from radial and axillary nerves
+Figure 1.49 The radial nerve in the forearm innervates the extensor muscles and then lends sensibility to the radial dorsal aspect of the hand. (Reprinted with permission from www.netterimages.com © Elsevier Inc. All Rights Reserved.)
+
+<<p.96>>
+Conclusion 45
+Anterior view Note: Only muscles innervated by median nerve shown
+Musculocutaneous nerve
+Median nerve (C5, 6, 7, 8, T1)
+Medial Cords of
+Inconstant contribution
+Posterior brachial
+Lateral plexus
+Pronator teres muscle (humeral head)
+Medial brachial cutaneous nerve
+Articular branch
+Medial antebrachial cutaneous nerve
+Flexor carpi radialis muscle
+Axillary nerve
+Palmaris longus muscle
+Radial nerve
+Pronator teres muscle (ulnar head)
+Ulnar nerve
+Flexor digitorum superficialis muscle (turned up)
+Flexor digitorum profundus muscle (lateral part supplied by median
+[anterior interosseous] nerve; medial part supplied by ulnar nerve)
+Anterior interosseous nerve
+Flexor pollicis longus muscle
+Pronator quadratus muscle
+Palmar branch of median nerve Cutaneous innervation
+Abductor pollicis brevis
+Opponens pollicis
+Thenar Superficial head of muscles flexor pollicis brevis (deep head supplied by ulnar nerve) Palmar view
+Communicating branch of median nerve with
+1st and 2nd ulnar nerve lumbrical muscles
+Common palmar digital nerves
+Proper palmar digital nerves
+Dorsal branches to dorsum of middle and distal phalanges
+Posterior (dorsal) view
+Figure 1.50 The median nerve classically lends sensibility to the palmar aspect and the distal dorsum of the thumb, index, long, and radial half of the ring fingers. Intrinsic muscles radial to the flexor pollicis longus and the two radial lumbricals receive motor innervation from the median nerve. (Reprinted with permission from www.netterimages. com © Elsevier Inc. All Rights Reserved.)
+
+<<p.97>>
+46 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+Figure 1.51 The palmar cutaneous branch of the median nerve travels superficial
+Median nerve to the flexor retinaculum of the hand while the remaining portion of the median nerve
+Flexor digitorum superficialis Palmar cutaneous Flexor retinaculum (cut) travels deep. (Upper limb cadaver dissection, Stanford University Division of Clinical branch
+Anatomy. © 2015 James Chang, Anais Legrand. All Rights Reserved.)
+BOX 1.12 Clinical pearl: Median and ulnar nerve lacerations
+The ulnar and median nerves are frequently injured just proximal to the wrist. The nerves are quite superficial and it is a region where injuries to all structures are frequent. Median palsy alone results in anesthesia over the important exploring and manipulating digits (the thumb, index, and long fingers, and part of the ring finger) on the palmar surface. The median positioning muscles of the thumb become paralyzed, resulting in an inability to position the thumb for pulp-to-pulp opposition with other digits. In addition, the two radial lumbricals are paralyzed, but this may be barely per- ceptible functionally. There is a constant midvolar blood vessel on the median nerve that helps in its identity and in achieving very accurate axial rotation to perfect end-to-end opposition.
+The ulnar nerve divides into a deep motor branch and a superficial sensory branch just beyond the pisiform. Occasionally, stab wounds of the hand result in transection of the motor branch with no sensory loss. A guide to proper fascicular orientation in the ulnar nerve is the fact that one can identify that portion destined to be the deep or superficial branches well above the wrist.
+BOX 1.13 Clinical pearl: Crowded areas with unyielding boundaries
+Flexion and extension motions in the hand occur at two levels, the wrist and the finger joints. Flexion at these joints would surely create volar bow- stringing at the long flexor tendons unless it were prevented by fixed retinacular conduits at these points. At the wrist the flexor retinaculum is the fixed roof of the carpal tunnel. The fibrous flexor sheath in the digits forms a fitted pulley system with condensed thickening in the areas of greatest fulcrum responsibility. At the wrist and in the digital fibrosynovial sheaths, anatomic structures create full occupancy. Any addition, whether it be more structures, postinjury or inflammatory swelling of the contents, or inflammatory tightening of the sheath, sets the stage for an inflammatory reaction and adhesion formation.
+At the wrist, the median nerve passes beneath the flexor retinaculum and the transverse carpal ligament as the most superficial structure in this crowded space. It is subject to compression injury when swelling occurs within the carpal tunnel.
+Just proximal to the wrist, the ulnar nerve passes from beneath the flexor carpi ulnaris along the radial side of the easily palpable pisiform. At this point the nerve enters a fibromusculofascial space that is tubular in configuration, crossing the entire length of the carpus. This is Guyon’s tunnel, which is quite separate from the carpal tunnel, through which the median nerve and longitudinal structures to the digits pass. Guyon’s tunnel starts at a hiatus formed by the distal edge of the volar carpal ligament superficially and the proximal edge of the transverse carpal ligament deeply. The pisiform forms the ulnar side of the tunnel, and fibers from the volar carpal ligament that plunge down to join the underlying transverse carpal ligament form the radial wall. There is no fibrous roof on the proximal part of the tunnel until the pisohamate arcade fibers are encountered distally. The roof of the tunnel, therefore, consists of a thick layer of fascia continuous with the hypothenar fascia and generally a part of the pal- maris brevis muscle. Through this rather soft hiatus, the superficial branch of the ulnar artery and the arterial branches to the palmaris brevis and overlying skin pass, together with the superficial branches of the ulnar nerve. Within Guyon’s tunnel the ulnar nerve lies ulnar to the artery, and the division of the ulnar nerve into its deep motor branch and two superficial branches is evident. After the superficial branches of the artery and nerve emerge through the roof of the tunnel, the deep artery and deep branch of the ulnar nerve enter the pisohamate tunnel beneath the pisohamate arcade. Although the tunnel of Guyon is devoid of a thick, fibrous roof, it is nonetheless covered by palmaris brevis fascia, creating an unyielding space, and its contents are therefore subject to compression from a variety of causes. Repeated trauma, as when one uses the heel of the hand to pound objects, may result in swelling of the tissues and resultant hypertrophy and fibrosis or hemorrhage in the tunnel, which may squeeze the nerve or artery, or both. Ganglia, tumors, or displaced bone may cause compression in the ulnar tunnel, just as occurs with the median nerve in the carpal tunnel.
+
+<<p.98>>
+Conclusion 47
+Ulnar Nerve
+Anterior view Note: Only muscles innervated by ulnar nerve shown
+Ulnar nerve (C7, 8, T1) (no branches above elbow)
+Inconstant contribution
+Medial epicondyle
+Articular branch (behind condyle)
+Cutaneous innervation
+Flexor digitorum profundus muscle (medial part only; lateral part supplied by anterior interosseous branch of median nerve)
+Palmar view
+Flexor carpi ulnaris muscle (drawn aside)
+Dorsal branch of ulnar nerve
+Posterior (dorsal) view
+Palmar branch
+Flexor pollicis brevis muscle (deep head only; superficial Superficial branch head and other thenar muscles supplied by median nerve) Deep branch
+Palmaris brevis
+Adductor pollicis muscle
+Abductor digiti minimi
+Hypothenar muscles
+Flexor digiti minimi brevis
+Opponens digiti minimi
+Common palmar digital nerve
+Communicating branch of median nerve with ulnar nerve
+Palmar and dorsal interosseous muscles
+3rd and 4th lumbrical muscles (turned down)
+Proper palmar digital nerves (dorsal digital nerves are from dorsal branch)
+Dorsal branches to dorsum of middle and distal phalanges
+Figure 1.52 The ulnar nerve classically gives sensory innervation to the little finger and the ulnar half of the ring finger. All hypothenar muscles, all interossei, the two ulnar lumbricals, the adductor pollicis, and the ulnar half of the flexor pollicis brevis are usually innervated by the ulnar nerve. (Reprinted with permission from www.netterimages. com © Elsevier Inc. All Rights Reserved.)
+
+<<p.99>>
+48 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand is useless without proper dynamic motor tension. The ana-
+Extensor retinaculum tomic presence of both architecture and functioning muscles is only serviceable when there is integrity of the central ner- vous control mechanisms. As a unified interrelated melding of these elements emerges, hand function becomes the marvel- ous adaptable fact that it is in humans. Its function is modified and further refined by sensory integrity. Sensation is protective and influential on central motor function. Moreover, special sensation as it resides in the hand makes the hand a special
+Flexor carpi ulnaris Dorsal branch of ulnar nerve sense organ with which human beings explore their environ- ment. From a practical standpoint, surgeons need repeatedly
+Figure 1.53 The dorsal branch of the ulnar nerve. (Upper limb cadaver dissection, to remind themselves of the anatomic basis for diagnosis and
+Stanford University Division of Plastic Surgery. © 2015 James Chang, Anais Legrand. management of surgical problems in the hand.
+All Rights Reserved.)
+Access the reference list online at Elsevier eBooks+
+
+<<p.100>>
+References 48.e1.e
+27. Gelberman RH, Menon J. The vascularity of the scaphoid bone.
+References J Hand Surg. 1980;5:508–513. The authors perform dye injection studies to determine the vascular anatomy to the scaphoid. The relative decreased
+1. Bell C. The Hand – Its Mechanism and Vital Endowments as Evincing blood flow to the proximal pole has implications for poor healing of
+Design. London: William Pickering; 1834. This treatise by Sir Charles scaphoid fractures in this region.
+Bell is a literary classic that should be read by any student of hand surgery and anatomy. 28. LaPorte DM, Shar Hashemi S, Lee Dellon A. Sensory innervation of the triangular fibrocartilage complex: a cadaveric study. J Hand Surg
+2. Duchenne G.B. Physiologie des mouvements. Trans. Kaplan, EB. Am. 2014;39:1122–1124.
+Philadelphia: J. B. Lippincott; 1959 (Paris: Baillière, 1867).
+29. Viegas SF. The dorsal ligaments of the wrist. Hand Clin. 2001;17:65–75.
+3. Wood-Jones F. The Principles of Anatomy as Seen in the Hand.
+Philadelphia: Blakiston, Son; 1920. 30. Berger RA. The gross and histologic anatomy of the scapholun ate interosseous ligament. J Hand Surg. 1996;21:170–178.
+4. Kanavel AB. Infections of the Hand. Philadelphia: Lea and Febiger;
+1925. 31. Berger RA, Imeada T, Berglund L, et al. Constraint and material properties of the subregions of the scapholunate and interosseous
+5. Bunnell S. Surgery of the Hand. Philadelphia: J. B. Lippincott; 1944. ligament. J Hand Surg. 1999;24:953–962.
+This is the first edition of the first modern textbook in hand surgery, written by Sterling Bunnell, widely regarded as the father of American 32. Brand P, Hollister A. Clinical Mechanics of the Hand. St. Louis: hand surgery. Mosby-Year Book; 1999.
+6. Kaplan EB. Functional and Surgical Anatomy of the Hand. 33. Youm Y, McMurtry RY, Flatt AE, et al. Kinematics of the wrist – I.
+Philadelphia: J. B. Lippincott; 1953. An experimental study of radial-ulnar deviation and flexion- extension. J Bone Joint Surg. 1978;60A:423–431.
+7. Landsmeer JM. Anatomy of the dorsal aponeurosis of the human finger and its functional significance. Anat Rec. 1949;104:31–44. 34. Hollister A, Giurintano DJ, Buford WL, et al. The axes of rotation of the thumb interphalangeal and metacarpophalangeal joints. Clin
+8. Landsmeer JM. Anatomical and functional investigations on the Orthop Relat Res. 1995;320:188–193. articulation of the human fingers. Acta Anat. 1955;25:1–69.
+35. Wolfe SW, Neu C, Crisco JJ. In vivo scaphoid, lunate, and capitate
+9. Landsmeer JM. A report on the coordination of the interphalangeal kinematics in flexion and in extension. J Hand Surg Am. 2000;25: joints of the human finger and its disturbances. Acta Morphol Neerl 860–869.
+Scand. 1958;2:59–84.
+36. Graham KS, Goitz RK, Kaufmann RA. Curvatures of the DIP joints
+10. Landsmeer JM. The coordination of finger joint motions. J Bone of the hand. Hand (NY). 2014;9:522–528.
+Joint Surg. 1963;45A:1654–1662.
+37. Watson HK, Light TR, Johnson TR. Checkrein resection for flexion
+11. Kaplan EB. The participation of the metacarpophalangeal joint of the contracture of the middle joint. J Hand Surg. 1979;4:67–71. thumb in the act of opposition. Bull Hosp Joint Dis. 1966;27:39–45.
+38. Eaton RG, Littler JW. A study of the basal joint of the thumb. J Bone
+12. Eyler DL, Markee JE. The anatomy of the intrinsic musculature of Joint Surg. 1969;51A:661–668. the fingers. J Bone Joint Surg. 1954;36A:1–9.
+39. Dahhan P, Fischer L, Alliey Y. The trapeziometacarpal articulation.
+13. Stack HG. A study of muscle function in the fingers. Ann R Coll Anat Clin. 1980;2:43–56.
+Surg Engl. 1963;33:307–322.
+40. Cooney WP, An KN, Daube JR, et al. Electromyographic analysis of
+14. Tubiana R, Valentin P. L’extension des doigts. Rev Chir Orthop. the thumb: a study of isometric forces in pinch and grasp. J Hand
+1963;49:543. Surg. 1985;10A:202–210.
+15. Zancolli EA, Angrigiani C. Posterior interosseous island forearm 41. Kuczynski K. The thumb and the saddle. Hand. 1975;7:120–122. flap. J Hand Surg. 1988;13B:130–135.
+42. Kuczynski K. Carpometacarpal joint of the human thumb. J Anat.
+16. Earley MJ, Milner RH. Dorsal metacarpal flaps. Br J Plast Surg. 1974;118:119–126.
+1987;40:333–341.
+43. Tubiana R. The Hand. Vol. II. Philadelphia: W. B. Saunders; 1985.
+17. Berger RA. The gross and histologic anatomy of the scapholunate interosseous ligament. J Hand Surg. 1996;21:170–178. In this journal 44. Pagalidis T, Kuczynski K, Lamb DW. Ligamentous stability of the article, Dr. Berger clearly describes the unique anatomy of the scapholunate base of the thumb. Hand. 1981;13:29–36. interosseous ligament. He discusses clinical implications of the anatomy for 45. Bettinger PC, Berger RA. Functional ligamentous anatomy of the injury patterns and repair/reconstruction. trapezium and trapeziometacarpal joint (gross and arthroscopic).
+18. Viegas SF, Yamaguchi S, Boyd NL, et al. The dorsal ligaments of the Hand Clin. 2001;17:151–168. wrist: anatomy, mechanical properties, and function. J Hand Surg. 46. Aubriot JH. The metacarpophalangeal joint of the thumb. In:
+1999;24:456–468. Tubiana R, ed. The Hand. Philadelphia: W. B. Saunders; 1981:184.
+19. Kaplan EB. Functional and Surgical Anatomy of the Hand. 47. Lieber RL. Skeletal Muscle Structure and Function: Implications for
+Philadelphia: J. B. Lippincott; 1953. Rehabilitation and Sports Medicine. Baltimore: Williams and Wilkins;
+20. Littler JW. Hand, wrist, and forearm incisions. In: Littler JW, 1992.
+Cramer LM, Smith JW, eds. Symposium on Reconstructive Hand 48. Enoka RM. Neuromechanics of Human Movement. Champaign, IL:
+Surgery. St. Louis: C.V. Mosby; 1974. Human Kinetics; 2001.
+21. Skoog T. The transverse elements of the palmar aponeurosis in 49. Garcia-Elias M, An KN, Berglund L, et al. Extensor mechanism of
+Dupuytren’s contracture. Scand J Plast Reconstr Surg. 1967;1:51–63. the fingers: I. A quantitative geometric study. J Hand Surg Am.
+22. Phillips C, Mass D. Mechanical analysis of the palmar aponeurosis 1991;16:1130–1140. pulley in human cadavers. J Hand Surg Am. 1996;21:240–244. 50. Hurlbut PT, Adams BD. Analysis of finger extensor mechanism
+23. Sherman PJ, Lane LB. The palmar aponeurosis pulley as a cause of strains. J Hand Surg Am. 1995;20:832–840. trigger finger. A report of two cases. J Bone Joint Surg Am. 1996;78: 51. Garcia-Elias M, An KN, Berglund L, et al. Extensor mechanism of
+1753–1754. the fingers: II. Tensile properties of components. J Hand Surg Am.
+24. Legueu F, Juvara E. Des aponèvroses de la paume de la main. Bull 1991;16:1130–1140.
+Mem Soc Anat Paris. 1892;67:383. In this original manuscript, Legueu 52. Valero-Cuevas FJ, Zajac FE, Burgar CG. Large index-fingertip forces and Juvara perform anatomic dissections to outline the palmar aponeurosis are produced by subject-independent patterns of muscle excitation. of the hand. The vertical fibers that bear the authors' names are described. J Biomech. 1998;31:693–703.
+These vertical fibers separate the neurovascular and flexor tendon 53. Sancho-Bru JL, Perez-Gonzalez A, Vergara-Monedero M, et al. compartments within the palm. 3-D dynamic model of human finger for studying free movements.
+25. Bojsen-Moller F, Schmidt L. The palmar aponeurosis and the central J Biomech. 2001;34:1491–1500. spaces of the hand. J Anat. 1974;117:55–68. 54. Leijnse JN, Bonte JE, Landsmeer JM, et al. Biomechanics of the
+26. Gilula LA. Carpal injuries: analytic approach and case exercises. finger with anatomical restrictions – the significance for the
+Am J Radiol. 1979;133:503–517. exercising hand of the musician. J Biomech. 1992;25:1253–1264.
+
+<<p.101>>
+48.e2 SECTION I CHAPTER 1 • Anatomy and biomechanics of the hand
+55. Leijnse JN, Snijders CJ, Bonte JE, et al. The hand of the musician: 62. Stack HG. A study of muscle function in the fingers. Ann R Coll kinematics of the bidigital finger system with anatomical Surg Engl. 1963;33:307–322. restrictions. J Biomech. 1993;26:1169–1179. 63. Tubiana R, ed. The Hand. Philadelphia: Saunders; 1981.
+56. Ikebuchi Y, Murakami T, Ohtsuka A. The interosseous and 64. Wang K, McGlinn EP, Chung KC. A biomechanical and lumbrical muscles in the human hand, with special reference to evolutionary perspective on the function of the lumbrical muscle. the insertions of the interosseous muscles. Acta Med Okayama. J Hand Surg Am. 2014;39:149–155.
+1988;42:327–334.
+65. McFadden JA, Gordon L. Arterial repair at the digital and palmar
+57. Zancolli E, Cozzi EP. Atlas of Surgical Anatomy of the Hand. New level. In: Blair WF, ed. Techniques in Hand Surgery. Baltimore:
+York: Churchill Livingstone; 1992. Williams and Wilkins; 1996:398–406.
+58. Chase RA. Surgical anatomy of the hand. Surg Clin North Am. 66. Earley MJ, Milner RH. Dorsal metacarpal flaps. Br J Plast Surg. 1987;
+1964;44:1349. 40:333–341.
+59. Zajac FE. How musculotendon architecture and joint geometry 67. Small JO, Brennan MD. The first dorsal metacarpal artery affect the capacity of muscles to move and exert force on objects: neurovascular island flap. J Hand Surg. 1987;13B:136–145. a review with application to arm and forearm tendon transfer
+68. Maruyama Y. The reverse dorsal metacarpal flap. Br J Plast Surg. design. J Hand Surg Am. 1992;17:799–804.
+1990;43:24–27.
+60. Agee J, McCarroll HR, Hollister AM. The anatomy of the flexor
+69. Hao J, Liu X, Ge B, et al. The second dorsal metacarpal flap with digitorum superficialis relevant to tendon transfers. J Hand Surg Br. vascular pedicle composed of the second dorsal metacarpal artery
+1991;16B:68–69. and the dorsal carpal branch of radial artery. Plast Reconstr Surg.
+61. Burgar CG, Valero-Cuevas FJ, Hentz VR. Fine-wire 1993;92:501–506. electromyographic recording during force generation. Application
+70. Sunderland S. Nerves and Nerve Injuries. 2nd ed. New York: to index finger kinesiologic studies. Am J Phys Med Rehabil.
+Churchill Livingstone; 1978.
+1997;76:494–501.
+

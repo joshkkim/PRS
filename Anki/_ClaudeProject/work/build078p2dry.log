@@ -1,0 +1,5 @@
+figures: {'scope': ['grabb 78', 'janis 70', 'janis 71', 'michigan 38', 'neligan V6-1', 'neligan V6-2', 'neligan V6-3'], 'figures': 165, 'on_card': 162, 'omitted': 3, 'open': 0, 'existing_without_image': 2}
+tables: {'scope': ['grabb 78', 'janis 70', 'janis 71', 'michigan 38', 'neligan V6-1', 'neligan V6-2', 'neligan V6-3'], 'tables': 15, 'on_card': 15, 'omitted': 0, 'open': 0}
+ch078: NEW 139 (stem median 100, max 145) | UPDATED 134 (text-changed 0) | FAILS 0 | WARN 1
+
+FIG 2 existing chapter notes still have no image (rerun: attach one or tag Needs.Figure): BCoyViEOdh W7vWENJ6j5

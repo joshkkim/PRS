@@ -1,0 +1,259 @@
+### Op Tech ch. P4-34: Lymphedema Microsurgery for Breast Cancer Related Upper Limb Lymphedema (PDF pp.3644-3667, optech3)
+<<p.3644>>
+Section IX: Lyphedema
+Lymphedema Microsurgery
+34 for Breast Cancer–Related
+CHAPTER
+Upper Limb Lymphedema
+Ming-Huei Cheng and Jung-Ju Huang
+DEFINITION
+■ Lymphedema can be inherited or a complication after lymph node dissection.
+Breast cancer–related lymphedema (BCRL) is a potential complication after axillary lymph node dissection, particularly in patients who have or will receive adjuvant radiation.
+■ With the subcutaneous accumulation of lymphatic fluids, the typical early sign of lymphedema is swelling of the affected limb. Occasionally, patients may present with pain as the first symptom of lymphedema.
+■ Definitive diagnosis can be confirmed by lymphoscintigraphy.
+ANATOMY
+■ There are approximately 600 to 700 lymph nodes located in a human body, and the axilla is one of the most concentrated areas.
+■ Axillary lymph node dissection (ALND), as a procedure for breast cancer staging and treatment, often results in lymphedema of the upper extremity of the affected site, which is exacerbated by radiation therapy.1,2
+PATHOGENESIS
+■ The lymphatic system maintains fluid homeostasis, absorbs dietary fat, and facilitates the host immune response. Once disturbed, fluid homeostasis is blocked and subsequent disease is initiated.
+<<p.3645>>
+■ Unbalanced fluid homeostasis can cause protein-rich fluid to leak into the interstitial tissue, resulting in swelling, local tissue inflammation, adipose deposition, and fibrosis.
+■ A compromised local immune defense makes a patient more susceptible to infection, and repeated cellulitis is one of the common features of lymphedema.
+■ Although breast surgeons have reduced the frequency of axillary dissection through the use of sentinel lymph node biopsy (SLNB), upper extremity lymphedema can still occur after SLNB or ALND.
+NATURAL HISTORY
+■ BCRL is the major factor that compromises a breast cancer patient’s quality of life after treatment.1
+■ The presentation time and symptoms of lymphedema are highly variable among patients.
+■ Risk factors that contribute to the severity of lymphedema other than radiotherapy include infection and obesity.
+■ The incidence of BCRL ranges from 12% to 49%.1,2
+■ As it differs from most traditional treatments that involve excision or other destructive procedures, microsurgical treatment for lymphedema aims to drain the accumulated fluid from the affected extremity.
+■ Lymphaticovenous anastomosis (LVA) is the first microsurgery procedure to treat lymphedema.
+■ However, this approach has not been popular until recent years, as more accurate diagnostic tools to identify lymphatic vessels have become available, such as indocyanine green (ICG) lymphography. 3
+■ Another microsurgical treatment is vascularized lymph node transfer, which was first developed in an animal study in the 1990s.
+■ The idea of transferring healthy, unaffected lymph nodes from other donor sites to the affected extremities provides another approach for microsurgical lymphatic fluid drainage once the lymphatic vessels are destroyed and LVA is not possible.
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ Patients with BCRL may experience discomfort, swelling, and recurrent cellulitis of the affected extremity.
+■ The first sign of lymphedema is often swelling.
+<<p.3646>>
+■ Occasionally, they present with intractable pain for an unknown reason or with repeated cellulitis.
+■ The resultant problems may become both a physical and psychosocial problem.
+■ Physical examinations of a lymphedema-affected extremity often reveal nonpitting swelling and thickening of the skin (which can be peau d’orange skin or even woody in more advanced stage).
+■ It is not uncommon to find skin erosion or ulceration or signs of infection on the skin.
+■ Occasionally, brachial plexus dysfunction can occur.
+■ With long-term involvement, the skin of the affected extremity can present elephantiasis nostra verrucosa, which appears hyperkeratotic with cobblestonelike skin and some papillomatous plaques.
+■ Clear or light yellow fluid can ooze from the skin.
+■ The tissue may become malodorous in the setting of poor hygiene.
+IMAGING
+■ Accurate diagnosis and grading of lymphedema help to identify suitable treatments.
+■ Measurement of the limb circumference and calculation of the difference between the normal and diseased extremity often appears to be the first, easy diagnostic tool.
+■ The level for measurement by the authors includes 10 cm above and below the elbow. The circumference difference can then be calculated accordingly (FIG 1).
+■ Lymphoscintigraphy remains the standard diagnosis for lymphedema.
+■ With the injection of a tracer molecule with technetium-99m into the dermis of a distal hand, the traveling of Tc-99 can be traced. Information regarding the clearance of the injection tracer, obstruction status (such as total or partial obstruction), and possible obstruction level/presentation of dermal backflow can be provided.
+■ With a similar injection technique, ICG (indocyanine) dye is intradermally injected into the distal hand (often the 2nd and 4th web spaces).
+■ With an infrared light source and diagnostic devices, such as PDE (Hamamatsu Photonics, Hamamatsu City, Japan), SPY (Novadaq
+Mississauga, Canada), and infrared detector–incorporated microscopy, the traveling course of the ICG dye (mainly inside the lymphatic vessels) can be
+<<p.3647>> identified. ICG lymphography provides a dynamic and panoramic view of the lymphatic drainage with time. It is a powerful tool for both lymphedema diagnosis and intraoperative planning for lymphatic surgery.
+■ The main drawback is that the detection of the ICG is limited to approximately 1 cm underneath the skin.
+DIFFERENTIAL DIAGNOSIS
+■ Diseases other than lymphedema can present with swelling of extremities, such as mechanical obstruction and venous thromboembolism.
+■ Ultrasonography to assess the status of venous drainage is recommended.
+NONOPERATIVE MANAGEMENT
+■ Nonoperative management strategies include manual massage, complex decongestive physiotherapy (CDP), and compression garments.
+FIG 1 • Measurement of volume differentiation of circumference before (A) and after (B) lymphedema surgery. To do this, the circumferences of the upper arm and forearm are first measured at the level of 10 cm above and below the elbow.
+SURGICAL MANAGEMENT
+■ Microsurgical treatment for BCRL includes LVA, vascularized lymph node transfer (VLNT), and the combination of microsurgical breast reconstruction and lymph node transfer using an abdominal flap with superficial groin lymph node transfer.
+<<p.3648>>
+■ A “Barcelona cocktail” is a combination of microsurgical breast reconstruction with superficial groin lymph node transfer to the axilla and
+LVA in the forearm, which aims to complete surgical treatment at one stage.
+■ Early interventions provide better recovery because the pathological progress of adipose deposition and fibrosis can be better prevented. This is especially true when LVA is considered.
+■ Microsurgical treatments may not achieve the same degree of volume reduction as liposuction; instead, they gradually stop the disease progression by effectively draining lymphatic fluid into the venous system.
+■ Patients with fibrosis may still benefit from surgery with adjuvant procedures, such as liposuction and/or partial soft tissue resection.
+■ The selection of treatment is based on the severity of lymphatic obstruction and clinical symptoms (FIG 2).
+Lymphaticovenous Anastomosis
+■ Technological advancements in diagnosis and mapping have allowed LVA to become a popular procedure for lymphedema treatment in early-grade cases with promising results.
+■ Different surgeons have different preferences for performing LVA, including the method (end-to-end, end-to-side, and side-to-end), locations, and numbers of LVAs that have to be done.
+■ Supramicrosurgery, including anastomosis of vessels as small as 0.8 mm or less to small subdermal veins, has been recommended.4 To prevent postoperative venous reflux, a suitable recipient vein should present with minimal backflow after it is cut. Strong backflow from the subdermal veins may result in venous blood backflowing into the lymphatics. This results in a limited chance for lymphedema recovery, ecchymosis, and discomfort.
+Vascularized Lymph Node Transfer
+■ VLNT can be effective in patients with different stages of lymphedema, including advanced stage.5,6
+■ There are two different theories supporting its mechanism for lymphatic drainage.
+■ One is based on lymphangiogenesis and spontaneous lymphatic connection.7
+■ The other is based on the inherent lymphaticovenous connection inside the flap.8
+<<p.3649>>
+■ Cheng and colleagues demonstrated in animal studies and intraoperative images evidence to support their theory of this mechanism.9 By injection of
+ICG dye into the subcutaneous tissue of lymph node containing flaps, ICG is eventually drained via the flap donor vein.
+■ Conversely, drainage is absent when the dye is injected into non–lymph node- containing flap.9 They have demonstrated that the inherent lymphaticovenous connection is the main mechanism for lymphatic drainage. Combined with
+“catchment effect” and “gravity” effect, VLNT placed in the distal recipient site would offer the most benefit for lymphatic drainage.
+FIG 2 • Algorithm for surgical approaches of breast cancer–related lymphedema (BCRL).
+Preoperative Planning
+■ Cheng and colleagues developed a disease grading system that includes both clinical symptoms and diagnostic results from lymphoscintigraphy6 (Table 1).
+<<p.3650>>
+Based on the staging system, patients are graded from 0 to IV according to the lymphedema severity.
+■ By combing preoperative symptoms and diagnostic findings, mainly lymphoscintigraphy and ICG lymphography, an algorithm has been developed to more accurately assign the patients to appropriate treatment (see FIG 2).
+■ If the lymphatic obstruction is partial and functional lymphatic vessels can still be identified in ICG lymphography, LVA can be considered a good surgical option.
+■ However, if the lymphatic obstruction is complete and functional lymphatics are not identifiable, VLNT is the best surgical option.
+■ Patients who have stage III or IV lymphedema usually require additional procedures other than microsurgical treatment to optimize the results.
+■ Patients showing a linear pattern of lymphatic vessels with ICG lymphography can be selected for LVA with predictably good outcomes.
+■ The preoperative use of duplex ultrasonography aids in the selection of the optimal flap for VLNT.8 Additionally, duplex ultrasonography can be useful in determining recipient vessels for VLNT.8
+■ More detailed preoperative examinations, such as computer tomography (CT) scan or magnetic resonance imaging (MRI), can be helpful to further differentiate the disease pathology and identify the donor and recipient vessel quality.
+Positioning
+■ Patients are in the supine position for both LVA and VLNT.
+■ Hyperextension of the neck is required if submental lymph node flaps or transverse cervical lymph nodes are selected as donor sites.
+Approach
+■ For LVA, surgical approach includes one to several 3-cm incisions, depending on preoperative ICG lymphography.
+■ Surgical approach for VLNT includes flap harvest and recipient site preparation. There are many donor flaps for VLNT depending on preoperative evaluation and the surgeon’s preference. Advance selection of appropriate recipient site is equally important (proximal vs distal on the extremity).
+■ Some surgeons place the VLNT into the axilla where a previous axillary scar exists. The scar will need to be fully released during VLNT. However, we
+<<p.3651>> prefer to place the lymph node flap in a more distal recipient site.
+■ A distally transferred lymph node flap may function better than proximally transferred lymph node flaps. One possible explanation could be that with disease progression, gravity draws the fluid to a more dependent site.
+■ In contrast to the need for a compression garment after surgery in patients receiving lymph node transfer to the axilla, the authors do not recommend a compression garment for patients with a distally transferred lymph node flap.
+We believe that omitting a compression garment is also an important part of enhancing the quality of life after lymphedema treatment.
+■ To balance the appearance and postoperative effectiveness of the surgery, the flap may be placed more proximal to the elbow, depending on the severity of lymphedema and area with the most fluid accumulation.
+■ Table 2 lists commonly used lymph node–carrying flaps and the pros and cons for each flap.
+■ The submental lymph node flap has a constant donor-site vascular anatomy and greater number of lymph nodes. As it was first introduced as a skin flap,
+Cheng and colleagues modified the submental flap harvest to include lymph nodes at neck levels Ia and Ib and transferred it to a distal recipient site for treatment of lower extremity lymphedema.
+■ Compared to the groin lymph node flap, the submental flap has a longer vascular pedicle with a larger vessel size for microsurgical anastomosis and lymphatic drainage. The flap thickness is less than that of the groin flap, making it a better choice in terms of postoperative appearance of the recipient site when distal transfer is selected.
+■ The disadvantage of this flap is the potential injury to the marginal mandibular branch during flap dissection. To prevent this, meticulous dissection of the nerve off the facial vessels is required with the assistance of an operative microscope. Additionally, the platysma muscle may be completely or partially sacrificed, resulting in pseudoparalysis of the marginal mandibular nerve. For prevention, the authors recommend partial platysma preservation during flap harvesting.
+■ Unlike most of the available lymph node flaps with a cutaneous flap, the omentum flap is within the abdomen, and its harvest requires abdominal surgery.
+■ An endoscopic approach has been well developed for omentum lymph node flap harvesting, with reduced donor-site morbidity and improved appearance.
+<<p.3652>>
+Table 1 Cheng’s Grading and Related Management for Lymphedema
+Circumferential
+Grade Symptoms difference (%) Lymphoscintigraphy Management
+0 Reversible <9 Partial occlusion CDP
+I Mild 10–19 Partial occlusion LVA, liposuction,
+CDP
+II Moderate 20–29 Total occlusion VLNT, LVA
+III Severe 30–39 Total occlusion VLNT + additional procedure
+IV Very >40 Total occlusion Charles severe procedures and VLNT
+Circumferential difference: circumference of the affected limb subtracted from the circumference of the healthy limb and divided by the circumference of the healthy limb, which is measured at
+10 cm above and below the elbow. CDP, complex decongestive physiotherapy; LVA, lymphaticovenous anastomosis; VLNT, vascularized lymph node transfer.
+From Patel KM, Lin CY, Cheng MH. A prospective evaluation of lymphedema-specific quality-of- life outcomes following vascularized lymph node transfer. Ann Surg Oncol. 2015;22(7):2424-
+2430.
+Table 2 Comparisons of Various Donor Sites of Lymph Node–Carrying Flaps
+Cutaneous Lymph Node Flaps
+Lateral Omentum
+Submental Groin Supraclavicular thoracic flap
+Number of +++ +++ + ++ +++ lymph node
+Artery/vein +++ ++ + +++ ++ size
+Pedicle length +++ ++ ++ +++ +
+Reliability of ++++ +++ + ++ N/A skin paddle
+Ease of +++ ++ ++ + +++ harvest
+Donor-site +++ +++ ++ +++ +++ scar
+<<p.3653>>
+Advantages Thin flap Reliable Thin flap Lengthy Rich in with pedicle pedicle lymph concealed Concealed nodes donor scar, donor scar reliable pedicle
+Disadvantages Risk of Thick flap Damage Injury of Risk of marginal Short thoracic duct sentinel pancreatitis mandibular pedicle when the left lymph node and nerve side is of upper internal injury selected, chest extremity, bleeding, wall numbness sacrificing small size the of vein thoracodorsal nerve
+++++, great; +++, good; ++, fair; +, poor.
+■ The vascularized omentum flap contains numerous small lymph nodes and is currently our second-line lymph node flap. Its vascular pedicle is as small as 2 to 3 mm in diameter, but it is short and thin walled for microvascular anastomosis. Most of the lymph nodes can be found along the great curvature; therefore, the flap can be elevated with only the tissues around the pedicle, and most of them can be preserved in situ.
+■ Compared with the cutaneous lymph node flaps, the omentum flap lacks a skin paddle for replacing skin defects or flap monitoring after transfer.
+■ Care should be taken to avoid compressing the pedicle vein at wound closure.
+TECHNIQUES
+■ Lymphaticovenous Anastomosis
+■ Before surgery, patients were treated with ICG lymphography to confirm the presence of functional lymphatic vessels.
+■ Functional lymphatic vessels presenting as a linear pattern in ICG lymphography are then selected and marked as the target for LVA. After ICG mapping, the linear lymphatic vessels are marked, and an incision can be
+<<p.3654>> transversely planned for 3 to 4 cm in length (TECH FIG 1A).
+■ After incision, another distal subdermal injection with blue dye is then performed, and lymphatic vessels can be identified accordingly under a microscope.
+■ A submental vein is then selected from the surrounding area. A good subdermal recipient vein for LVA should present with less venous backflow to prevent retrograde venous flow into the lymphatic vessels.
+■ Anastomosis can be performed with end-to-end, end-to-side, or side-to-end anastomosis, depending on the preference of the surgeon. The lymphatic vessels are usually small in caliber (0.5–0.8-mm diameter) (TECH FIG 1B).
+<<p.3655>>
+TECH FIG 1 • A. Before performing LVA, lymphatic vessels are detected by ICG lymphangiography, and the lymphatic vessels are marked. B. A lymphatic vessel sized 0.5 mm is identified. C. The lymphatic vessel is dissected. D. The technique of doing side-to- end LVA with a 6-0 nylon as stent inside the lymphatic vessel. E. Side-to-end LVA was performed. F. With the same view under ICG evaluation mode, ICG can be identified inside the lymphatic vessels, and the
+<<p.3656>> recipient vein confirmed the patency of the anastomosis.
+■ To see the lumen clearly and promote better visualization and anastomosis, an intravascular stent can be placed using 6-0 nylon suture under a microscope with 40× magnification (TECH FIG 1C).
+■ Multiple different techniques and methods of anastomosis have been used, such as T-shaped anastomosis, diamond-shaped anastomosis, octopus-shaped anastomosis, and ladder-shaped anastomosis. Many of these techniques were designed to simultaneously use a limited recipient vein for anastomosis with several lymphatic vessels.
+■ The authors recommended a side-to-end anastomosis to allow drainage of most of the lymphatic fluids from the same lymphatic vessel (TECH FIG
+1D–F). Further large-scale series evaluating the outcomes of LVA are necessary.
+■ Vascularized Lymph Node Transfer
+Donor Site
+■ A lymph node flap can be selected among different donor sites. In general, the authors prefer subcutaneous lymph nodes over omentum lymph nodes.
+■ Subcutaneous lymph node flaps with a skin paddle are important for both flap monitoring and extra skin for tension-free wound closure. However, if the omentum lymph node flap is selected, a skin graft on the top of the flap should be considered instead of burying the flap inside the subcutaneous pocket to avoid compression of the pedicle vein.
+■ In the example case, at the donor site, the midline of the neck and facial artery and vein are identified and marked (TECH FIG 2A).
+■ An incision is first made along the upper border of the flap and facial artery, and the facial vein and marginal mandibular branch of facial nerve are identified and carefully dissected out (TECH FIG 2B,C).
+■ The pedicle of the flap is then divided (TECH FIG 2D) and the donor site closed (TECH FIG 2E).
+<<p.3657>>
+TECH FIG 2 • Example case of free submental lymph node flap transfer to treat upper limb lymphedema. A.
+Before surgery, the midline of the neck and facial artery and vein were identified and marked. B. Incision was first made along the upper border of the flap and facial artery; facial vein and marginal mandibular branch of facial nerve were identified and carefully dissected out. C. Flap dissection was completed. Red arrow showed the donor artery of the flap. D. The pedicle of the flap was divided. Red arrow, artery; blue
+<<p.3658>> arrow, vein; yellow arrow, lymph nodes. E. The donor site was closed primarily.
+Recipient Site
+■ Recipient site selection is based on the severity of lymphedema.
+■ The authors recommended transfer of the lymph node flap to the wrist in advanced lymphedema. ICG lymphography with the lymphatic drainage pattern can be a good reference for recipient site selection. The flap should be placed distally if severe dermal backflow is present.
+■ To use the wrist as the recipient site, the dorsal branch of radial artery in the snuffbox is often selected as a recipient artery, and the cephalic vein is often selected as a recipient vein.
+■ A lazy S incision is transversely made along the dorsal crease of the wrist (TECH FIG 3A).
+■ Subcutaneous dissection is then carried out. The fibrotic tissue should be removed to create a pocket with adequate space for a lymph node flap inset and adequate space to compensate for swelling of the lymph node flap after absorbing the lymphatic fluid inside the flap.
+■ The recipient vessels should be well prepared with removal of all the fibrotic adventitia to prevent restriction of blood flow from the fibrotic tissues.
+■ Microvascular anastomosis is performed first, following with tension-free flap inset and wound closure (TECH FIG 3B,C).
+■ The flap often becomes engorged after it is transferred to lymphedema recipient site because of transit of fluid into the lymph node in the first 7 days following the operation.
+■ Adequate pocket size for inset of the flap skin paddle will allow for tension- free wound closure, and avoidance of pedicle vein compression is critical for achieving an optimal result.
+<<p.3659>>
+TECH FIG 3 • A. A lazy S incision was made along the wrist to identify the recipient vessels. B. The flap was transferred to the recipient site and anastomosis was accomplished. C. Flap inset.
+PEARLS AND PITFALLS
+Imaging ■ Definitive diagnosis of lymphedema can be achieved using lymphoscintigraphy.
+■ ICG lymphography can be a good diagnostic and surgical guided tool. The results of ICG lymphography are used to separate the patients into LVA or VLNT groups. For LVA, it can provide good intraoperative lymphatic mapping.
+LYMPHATICOVENOUS ANASTOMOSIS
+Technique ■ Do surgery only on patients presenting linear pattern of ICG lymphography.
+■ Selection of a small subdermal vein without venous reflux as a
+<<p.3660>> recipient vein
+■ Side-to-end anastomosis is recommended
+■ Intravascular stent of lymphatic vessel using 6-0 nylon to prevent back wall suture
+■ Tension-free wound closure to prevent compression
+Postoperative ■ Restriction of ambulation for 3 days care ■ Compression garment is not recommended.
+VASCULARIZED LYMPH NODE TRANSFER
+Technique ■ Recipient site selection should be based on the lymphatic obstruction; in general, distal transfer presents better results.
+■ Subcutaneous lymph node flap is recommended to include its skin paddle for tension-free wound closure and flap monitoring.
+■ Be sure to release all the fibrosis and create a subcutaneous pocket that is larger than enough for flap inset.
+■ Release and adventitiectomy are important while preparing the recipient vessels.
+■ Tension-free flap inset and wound closure are important.
+■ Never hesitate to use therapeutic dose of anticoagulants.
+Postoperative ■ Intensive monitoring of the flap care ■ Avoid ambulation for 7 days.
+■ Prophylactic antibiotics for 7 days
+POSTOPERATIVE CARE
+Lymphaticovenous Anastomosis
+■ After surgery, it is recommended that patients rest with limited ambulation for the first 3 days.
+■ Parenteral prophylactic antibiotics are given for 3 days.
+■ Movement is gradually increased after the first postoperative day.
+■ Compression garments are not required after surgery.
+Vascularized Lymph Node Transfer
+■ After surgery, patients are admitted to microsurgical intensive care unit for postoperative monitoring of the flap.
+■ Flaps are monitored using pencil Doppler detection of both artery and vein every 2 hours.
+<<p.3661>>
+■ Postoperative prophylactic antibiotics are given for 1 week.
+■ The use of anticoagulants depends on intraoperative findings. The authors found that there is a high tendency of thrombosis formation in lymphedema surgery. Therefore, the use of therapeutic dose of anticoagulation is not uncommon.
+■ Patients are allowed to walk freely and move the upper extremity 1 week after surgery.
+■ Compression garments are not required after surgery.
+OUTCOMES
+Lymphaticovenous Anastomosis (FIG 3)
+■ The largest series of LVA for upper extremity lymphedema was reported by
+Chang and colleagues with significant improvement after LVA in 96% of patients.
+■ Constant improvement of volume reduction was observed from 33% 3 months after surgery to 42% after 1 year.10
+■ A better volume reduction after LVA was reported for earlier lymphedema stage for upper extremity lymphedema.
+■ The most important consideration in performing LVA is that it is difficult to ensure a 100% patency rate after surgery.
+■ Patency has been reported as low as 0% patency 3 weeks after surgery by
+Puckett11 to 93% after 7 years of follow-up by Campisi et al.12
+Vascularized Lymph Node Transfer (FIGS 4 to 6)
+■ In patients with advanced stage lymphedema, it has been reported that VLNT has better results than does LVA.5
+■ A reduction rate of 39% was with 18 months of follow-up using distal vascularized lymph node transfer.
+■ With an average follow-up of 29 months, Brucker and colleague reported that
+84% of the patients reported improvement of their lymphedema symptoms after vascularized lymph node transfer.13
+■ Although distal transfer of the flap often results in an unsightly skin paddle in the beginning, revision surgery after the development of symptoms can significantly improve the appearance.
+■ It is not uncommon for patients to require some other additional procedure to achieve better volume reduction and appearance after microsurgical
+<<p.3662>> approaches. These procedures often include liposuction, wedge resection of part of the proximal soft tissue, or debulking of the transferred skin flap.
+Quality of Life After Lymphedema Microsurgery
+■ VLNT helps to improve the patient-reported outcomes as soon as after the 1st week of surgery.
+■ By using health-related quality of life (HRQoL) merits, Patel and colleagues prospectively evaluated patients undergoing vascularized lymph node transfer for upper or lower extremity lymphedema and reported improvement regarding the domains of function, body appearance, symptom, and mood in proportion to the improvement of limb circumference.6
+FIG 3 • A. This 60-year-old woman shown in TECH FIG 1 underwent mastectomy and chemotherapy for left breast cancer and experienced BCRL. B. At 12-month follow-up after LVA, she had reduction rates of 5% and
+20% at the above-elbow level and below-elbow level, respectively, in her left arm.
+<<p.3663>>
+FIG 4 • This 56-year-old woman with left breast cancer is pictured in TECH FIGS 2 and 3. She received skin- sparing mastectomy and tissue expander reconstruction followed by chemotherapy for breast cancer. A. Left upper arm nonpitting edema presented 6 months after surgery. B. At 30 months of follow-up, she presented with reduction rates in her left arm lymphedema of 35% and 20% at the above-elbow level and the below-elbow level, respectively. C–E. Her donor-site scar was well concealed, and there were no donor-site morbidities.
+<<p.3664>>
+FIG 5 • This 79-year-old woman had a history of right breast cancer after modified radical mastectomy, radiotherapy, and chemotherapy. She started to experience right upper arm swelling 6 months after breast cancer treatment. She received vascularized groin lymph node flap transfer 14 months after the first presentation of lymphedema. A. Preoperative appearance of the upper extremities. B. Vascularized groin lymph node flap of 10 × 5 cm was designed on her left groin area. C. Vascularized groin lymph node flap was harvested based on the medial artery (red arrow) and vein (blue arrow). D. At 24-month follow-up, she had reduction rates of 30% and 35% in the upper arm and forearm, respectively.
+<<p.3665>>
+■ The improvement in the HRQoL appeared as soon as the first month, and the improvement was continued and sustained during the 1 year of follow-up.
+■ Gratzon evaluated the psychosocial outcome of vascularized lymph node transfer using the LYMQoL prospectively and revealed early steady improvements with respect to the function, appearance, mood, and symptoms.14
+■ Using Upper Limb Lymphedema Questionnaire 27, Brucker and colleagues evaluated the quality of life after simultaneous breast reconstruction and vascularized lymph node transfer with inspiring results.
+■ With an average follow-up of 29 months, 84% of the patients reported improvement of their lymphedema symptoms.13
+FIG 6 • This 52-year-old woman had a history of right breast cancer, stage II, after modified radical mastectomy, chemotherapy, and radiotherapy and lung metastasis after wedge resection of the tumor. She presented with right upper arm lymphedema 1 year after surgery and received vascularized submental lymph node flap transfer 4 years after her first presentation of lymphedema. A. Preoperative appearance of bilateral upper extremities. B.
+Vascularized submental lymph node flap of 8.5 × 2.5 cm
+<<p.3666>> was designed. C. Vascularized submental lymph node flap was harvested based on submental artery (red arrow) and facial vein (blue arrow). Lymph nodes were visualized during surgery (yellow arrow). D. At 18- month follow-up, she had reduction rates of 35% and
+42% at the above-elbow level and below-elbow level, respectively.
+■ Although the different groups continue to have different preferences for recipient and donor-site selection, vascularized lymph node transfer seems to work by different designs and combinations of breast reconstruction with an abdominal flap.
+COMPLICATIONS
+■ Complications of LVA include obstruction of the anastomosis and venous reflux into the lymphatics. To prevent this, the recipient vein should be a small subdermal vein with limited backflow.
+■ Common complications of vascularized lymph node transfer include early thrombosis of the vein, partial or total loss of the skin paddle, and infection.
+■ To ensure a safe flap transfer, inclusion of skin paddle for intensive monitoring is recommended.
+■ It seems that there is a higher incidence of thrombus formation in vascularized lymph node transfer. To minimize this risk, therapeutic dose anticoagulation is occasionally required.

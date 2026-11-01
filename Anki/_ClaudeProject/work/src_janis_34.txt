@@ -1,0 +1,354 @@
+### Janis ch. 34: Facial Soft Tissue Trauma (PDF pp.462-475, janis3)
+<<p.462>>
+Traumatic Injuries
+34. Facial Soft Tissue Trauma
+Victoria L. Aimé, Raman C. Mahabir, James B. Collins
+DEMOGRAPHICS
+■ No gender diﬀerence1,2
+■ Mean age of injury is 30 years1,2
+GENERAL
+■ The face has ﬁve primary functions considered in soft tissue trauma:
+1. Protect the central nervous system
+2. House specialized sensory organs (olfaction, gustation, vision, balance, hearing, and touch)
+3. Initiate digestion
+4. Facilitate respiration
+5. Express emotion
+ETIOLOGIC FACTORS
+■ Injuries most commonly result from falls, motor vehicle collisions, assault, wild and domestic animal attacks, machinery, self-inﬂiction, and recreational activities1–3
+CLASSIFICATION
+■ Abrasion: Scraped area of skin due to tangential shear force
+• Typically, partial thickness
+• Risk traumatic tattoo due to embedded debris
+■ Laceration: Cut or tear that may be complicated by jagged margins
+■ Avulsion: Tearing resulting in an area of skin lifted oﬀ the underlying tissue base
+■ Crush: Damage caused by compression of tissue, particularly over a bony surface
+• Often results in greater tissue injury (which may take time to demarcate) and carries a higher risk of infection if not adequately debrided
+■ Puncture: Deep, penetrating wound with small point of entry
+• Particularly prone to infection
+■ Miscellaneous
+• Gunshot wound (GSW)
+▶ Substantial soft tissue injury may warrant early intubation
+▶ Degree of soft tissue injury is proportional to the energy of the ballistic; however, the extent of deep injury may not be readily apparent from the entry wound4,5
+430
+<<p.463>>
+• Bite
+▶ Associated with polymicrobial infections
+♦ Elkenella corrodens and Streptococcus viridans in human bites6
+♦ Pasteurella canis in canine bites7
+♦ Pasteurella multicoda in feline bites7
+TIP: Animal bites are usually by pets known to the patient. Dog bites typically cause lacerations, avulsions, and crush injuries, whereas cat bites usually cause deep puncture wounds. Dog bites most commonly occur in young children and often result in injury to the face, head, and neck.8
+INITIAL EVALUATION
+Mandatory evaluation consistent with Advanced Trauma Life Support (ATLS) guidelines takes precedence in the order of evaluation.
+■ Patients with a signiﬁcant mechanism of injury may have associated critical injuries (e.g., intracranial hemorrhage and cervical spine fractures)9
+■ Once stabilized, thorough assessment is essential to fully diagnose the extent of injury and provide appropriate treatment. Particular attention should be given to the mechanism of injury and quality of the wound
+■ Careful attention is given to soft tissue injuries near specialized facial structures:
+• Lacrimal apparatus
+• External auditory meatus
+• Facial nerve
+• Parotid duct
+TIP: Infusion of local anesthetic for patient comfort may aid examination.
+However, motor and sensory innervation should be evaluated before anesthetic is administered for accurate neurologic examination.
+■ Inquire about tetanus vaccine status
+• Older adults are at high risk due to low prevalence of immunity in this age group (>70 years)10
+MANAGEMENT
+■ Wounds should be closed as soon as the patient is stabilized
+• Infection risk increases the longer a wound is open11
+• The rich vascularity of the head and neck increases resistance to infection12–14
+• Desiccation is prevented with saline-moistened gauze before closure
+■ Wounds with gross contamination and foreign bodies must be debrided and receive appropriate prophylaxis
+■ Administer local or regional anesthesia for patient comfort
+■ Anatomic realignment is critical to minimize deformity
+BLEEDING
+■ The vascularity of the region can lead to signiﬁcant blood loss from lacerations
+• However, facial bleeding is an unusual cause of hypovolemic shock
+• Consider other critical injuries for shock
+<<p.464>>
+■ Hemorrhage can usually be controlled with direct pressure
+CAUTION: Avoid blind clamping to prevent iatrogenic injury to specialized structures.
+• Use suction, packing, and irrigation to identify bleeding vessels
+TIP: Epinephrine may improve visibility through vasoconstriction.
+IRRIGATION AND DEBRIDEMENT
+■ Copious irrigation and removal of foreign bodies from wounds are essential before closure to reduce the risk of infection
+• Use a large syringe or puncture the top of a saline bottle to provide gentle pressure irrigation to remove debris. A surgical scrub brush may also be used to gently debride wounds
+• Saline or diluted betadine is an acceptable irrigation
+• Debris that is not removed from the dermis can result in permanent (traumatic) tattooing
+■ All devitalized tissue is removed with sharp debridement
+• Conserve specialized tissue whenever possible (e.g., nose, periorbital region, lips, ears, and hair-bearing skin)
+• Sharply excising small areas with either jagged edges or thin wound margins/ edges before closure may improve scarring
+TIP: The vascularity of the face allows surprisingly small pieces of tissue to survive.
+REPAIR
+■ General
+• Avoid local ﬂaps in the acute setting, in particular in wounds with crush components, until the extent of the devitalized tissue is known
+• Layered closure is preferred to relieve tension but may increase the risk of subsequent infection in a dirty wound
+• Consider resorbable sutures in speciﬁc situations where patient follow-up for suture removal is a concern
+TIP: Select sutures small enough to minimize the risk of tissue damage and suture marks, but strong enough to avoid wound dehiscence. Often 5–0 and 6–0 sutures ﬁt these criteria for the face and eyelid, respectively.
+■ Abrasions
+• Partial-thickness loss
+▶ Antibiotic ointment while wounds are open if contaminated or dirty
+▶ Lotion (moisturizer) or petroleum-based ointment as wounds epithelialize or for clean (e.g., surgically created) wounds
+CAUTION: Contact dermatitis may develop with use of neomycin and bacitracin. Rare cases of anaphylaxis are also reported.15
+<<p.465>>
+• Full-thickness loss
+Dressing changes until wound is stable
+▶
+Closure with local ﬂaps or skin graft
+▶
+♦ Optimal graft donor sites should be pigment and thickness matched to the recipient site as best as possible (i.e., postauricular and supraclavicular skin)
+■ Lacerations/avulsions
+• Ensure obliteration of dead space
+• Layered closure should approximate skin, muscle, and fascia without tension whenever possible
+• Place sutures carefully to prevent strangulation of tissues (“approximate, don’t strangulate”)
+TIP: Consider the use of surgical drains to prophylactically address dead space and/or aid in drainage of ﬂuid collections. Although rarely used in the face, they can be useful in the scalp and ear.
+TIP: Penrose drains allow passive drainage. Active drainage requires negative pressure or suction.
+TIP: If small gauge drains are unavailable, drains may be fashioned from
+21-gauge butterﬂy catheters and red-top tubes. Small perforations are made in the distal end of the tubing (<50% of the diameter of the tube to prevent the catheter breaking in vivo). The needle is inserted into the red-top tube using its negative pressure for suction. Tubes are changed every 2–3 hours or when half full.
+TIP: Healing by secondary intention is useful only for small defects in depressed areas of the face (i.e., alar/cheek groove). Compared with other reconstructive options, secondary intention will generally result in an inferior ﬁnal appearance.
+■ Bite wounds
+• These may be loosely closed primarily after aggressive irrigation and debridement14
+▶ Repair of bites in infants and children usually requires general anesthesia and is best performed in the operating room
+• Extended-spectrum beta-lactam (amoxicillin/clavulanate) or ﬂuoroquinolone antibiotics are appropriate for commonly associated organisms6
+MEDICATIONS
+■ Prophylactic antibiotics may provide beneﬁt in grossly contaminated wounds, immunocompromised patients, open fractures, wounds contaminated with oral secretion, and with delayed wound closure16
+■ Tetanus
+• Risk factors include time since injury (>6 hours), depth of injury (>1 cm), mechanism of injury (crush, burn, GSW, puncture), presence of devitalized tissue, and contamination (grass, soil, saliva, retained foreign body)
+• Tetanus toxoid should be given following mammalian bites17
+<<p.466>>
+Table 34.1 Tetanus Recommendations10,18
+Not Tetanus Prone (Clean, Tetanus Prone
+Minor Wounds) (All Other Wounds)
+History of Immunization Td or TDap† TIG‡ Td or TDap† TIG‡
+Unknown or incomplete Yes No Yes Yes
+Complete + booster >10 years ago Yes No Yes Yes
+Complete + booster >5 years ago No No Yes No
+Complete + booster <5 years ago No No No No
+Notes: *Complete immunization consists of ≥3 doses. If <3 doses received, immunization is considered incomplete.
+†Tetanus and diphtheria toxoid (Td) 0.5 mL intramuscular (IM).
+‡Recommended tetanus immune globulin (TIG) dosage is 250 units IM in adults and children ≥7 years of age. Children <7 years should receive 4 units/kg IM. (Data from Centers for Disease Control and Prevention (CDC). Deferral of routine booster doses of tetanus and diphtheria toxoids for adolescents and adults. MMWR Morb Mortal Wkly Rep 50:418–427,
+2001; and Update on adult immunization. Recommendations of the Immunization Practices Advisory
+Committee (ACIP). MMWR Recomm Rep 1991; 40:1–94.)
+• See Table 34.1 for recommendations
+■ Rabies
+• Healthy dogs, cats, or ferrets should be observed for 10 days. Defer prophylaxis unless the animal develops signs of rabies18
+• If the animal cannot be observed, contact local public health oﬃcials for recommendations speciﬁc to the area18
+• Rabies immunoglobulin and vaccination is recommended for suspected rabid dog, cat, or ferret bites and for any skunk, raccoon, fox, or bat bites18
+NERVE BLOCKS19,20
+Also see Chapter 37 for oropharyngeal nerve blocks.
+■ Allows larger area of anesthesia with fewer needle sticks and less volume of anesthetic
+■ Sensation to the face and neck is provided by the three divisions of the ﬁfth cranial Midpupillary line nerve (CN V) and C2–C4 cervical roots Supraorbital foramen that form the superﬁcial cervical plexus
+• Terminal branches of all CN V1–V3 may Superior
+Infraorbital foramen be accessed superﬁcially as they exit gingivolabial sulcus foramina of the bony face whereas
+Inferior
+CN V2–V3 can be targeted more gingivolabial Mental sulcus foramen proximally via deeper access as they exit the cranium (Figs. 34.1 and 34.2)
+■ Supraorbital/Supratrochlear/
+Infratrochlear Nerve Block
+• Targets branches of the ophthalmic Fig. 34.1 Split face image showing division of the trigeminal nerve clinical landmarks on the right and (CN V1) corresponding anatomic foramina on the left. Clinically and anatomically, all
+1. Supraorbital nerve as it exits the these lie on the midpupillary line. supraorbital notch
+<<p.467>>
+Supratrochlear nerve
+Supraorbital nerve
+Lacrimal nerve
+Temporal branch
+Fig. 34.2 Transparent soft tissue image with underlying skeletal
+Infratrochlear nerve structure superimposed to demonstrate
+Nasal nerve the relationships between clinical
+Infraorbital nerve landmarks for blocks and anatomic
+Malar branch foramina where cranial nerve (CN) exit
+Auriculo-temporal nerve to become more accessible.
+Buccal nerve
+Mental nerve
+2. Supratrochlear nerve as it emerges from the orbit between the pulley of the superior oblique muscle and the supraorbital foramen
+3. Infratrochlear nerve as it exits the orbit medial to the pulley of the superior oblique muscle
+• Inject from lateral to medial along the supraorbital rim to target each branch in sequence. Palpate the supraorbital notch at the midpupillary line along the supraorbital rim and inject with the needle directed medially. Next, inject at the medial margin of the eyebrow along the supraorbital rim. Lastly, inject just superior to the medial canthus at the nasal bone
+▶ Provides anesthesia to the anterior forehead and scalp from the temporal fusion line to the midline and posteriorly to the lambdoid suture, medial half of the upper eyelid, ipsilateral nasal root, and sidewall
+■ Infraorbital Block
+• Targets the infraorbital nerve as it exits the infraorbital foramen
+• Located 4–7 mm below the orbital rim along a line tangent to the medial limbus of the iris
+• Transcutaneous approach from the junction of the nasolabial fold with the lateral alar rim aiming toward the foramen
+▶ Provides anesthesia to the lower eyelid, lateral nares, cheek, and upper lip
+■ Dorsal Nasal Block
+• Targets the anterior ethmoidal branch of the nasociliary nerve as it emerges from the caudal end of the nasal bone
+• Inject the lateral nasal side wall at the junction of the nasal bones with the upper lateral cartilages approximately 6–10 mm from midline
+▶ Provides anesthesia to the cartilaginous portion of the nasal septum, lateral wall of the nasal cavity and nasal tip
+■ Mental Nerve Block
+• Targets the mental nerve as it exits the mental foramen below the second bicuspid
+• Inject submucosally in the buccal sulcus at the base of the second bicuspid (premolar). If anesthesia to the chin is desired, reorient needle 1 cm anterior the sulcus and inject anterior and distal to the lower mandibular border
+▶ Provides anesthesia to the ipsilateral lower lip laterally to the labiomental fold. Anesthesia to the chin is provided with the additional step noted above
+HINT: The supraorbital, infraorbital, and mental foramina are situated along the midpupillary line with the patient gazing straight ahead.
+<<p.468>>
+■ Zygomatic Nerve Block
+• Targets terminal branches of the maxillary trigeminal nerve (CN V2):
+1. Zygomaticotemporal nerve as it exits a foramen on the posterior aspect of the lateral orbital rim at approximately the level of the lateral canthus (although vertical position may vary up to 1 cm) to course along the anterior temporal fossa21
+2. Zygomaticofacial nerve as it exits a foramen in the zygoma several millimeters posterolateral to the junction of the lateral and inferior orbital rims
+• Can block the zygomaticotemporal nerve by using a 30-gauge, 1-inch needle oriented at a 45-degree angle from the anterior temporal hairline angled toward the depression just lateral to the lateral orbital rim. The needle should be deep to the deep temporal fascia and just above the level of the temporal bone
+• Inject onto the zygoma approximately one ﬁngerbreadth lateral to the junction of the lateral and inferior orbital rims to block the zygomaticofacial nerve
+• Provides anesthesia to the anterior temporal scalp superior to the zygomatic arch and lateral to the lateral orbital rim in a fan-shaped distribution (via the zygomaticotemporal nerve)
+• Targeting the zygomaticofacial nerve provides anesthesia to an abutting area below in the shape of an inverted isosceles triangle covering the lateral cheek prominence and ending at the crux of the anterior mandibular ramus and superior mandibular body
+■ Ear Field Block
+• The upper two-thirds of the anterior external ear is supplied by the auriculotemporal nerve and the lesser occipital nerve
+• The lower anterior one-third is innervated by the great auricular nerve
+• The posterior surface of the ear is innervated by the lesser occipital nerve and the great auricular nerve
+• The auricular branch of the vagus nerve (CN X) supplies the concha, external auditory meatus, and inferior tympanic membrane
+• The external ear has multiple sources of sensory innervation and is best anesthetized with a ﬁeld block technique
+Skin Preparation22
+■ Exercise caution when choosing antiseptic agent
+■ Chlorhexidine-gluconate (Hibiclens) is bactericidal but should be avoided on the face as it is toxic to the cornea, middle ear, and in open wounds
+■ Povidone-Iodine (10%) is virucidal and bactericidal. It is potentially toxic to tissue and should be diluted 10:1 if used as an irrigant
+• It is nontoxic to the eyes but is painful in open wounds
+■ Hydrogen peroxide is weakly bactericidal, toxic to tissue, and best used to remove coagulated blood
+Choice of Suture
+■ Approximate fascia, muscle, and dermis with long-acting absorbable suture
+■ Use nonabsorbable suture in the skin
+■ Short-acting absorbable suture should be used on superﬁcial mucosa
+■ Staples should only be used on the scalp
+<<p.469>>
+SPECIAL ANATOMIC CONSIDERATIONS
+SCALP
+■ Associated with subgaleal undermining and avulsion injuries
+■ Layered closure
+• Galea is approximated with interrupted absorbable suture
+• Skin is approximated with absorbable monoﬁlament suture or staples
+TIP: Staples may cause less alopecia on the scalp than other forms of closure.23,24
+Cautery (especially near hair follicles) should be used with caution for similar reasons.
+FOREHEAD Temporal branch
+■ Lacerations may injure of facial nerve the temporal (frontal) Frontal branch Fig. 34.3 Course of the branch of the facial of superficial temporal branch of the nerve or the frontalis temporal artery facial nerve above the
+2 zygoma. (From Seckel muscle directly, causing Zygomatic brow ptosis25 (Fig. 34.3) arch BR. Facial Danger Zones:
+■ Layered closure
+Avoiding Nerve Injury in Facial Plastic Surgery,
+• Frontalis is repaired 2nd ed. St Louis: Quality with interrupted Medical Publishing, absorbable suture 2010.)
+• Skin is closed with interrupted nonabsorbable monoﬁlament suture
+TIP: Scars in the forehead often heal without a signiﬁcant deformity even when lacerations are oriented in opposition to the relaxed skin tension lines.
+EYEBROW
+■ Relatively unique structure that is diﬃcult to replace
+• Preserve with minimal debridement
+• Meticulous attention to realignment of brow, as even small step-oﬀs are noticeable
+■ Layered closure
+• Dermis is repaired with interrupted absorbable suture
+• Skin is closed with interrupted nonabsorbable monoﬁlament suture
+EYELID
+■ Evaluation is required for injury to the septum and levator because levator disruption may result in ptosis if not repaired
+■ Similarly, disruption of the medial canthal ligament can lead to telecanthus
+■ Check for corneal abrasion with ﬂuorescein drops and a black light
+■ Consider an ophthalmology consult if injury to the globe or retina is suspected
+■ Avoid placing suture adjacent to the cornea to prevent abrasions
+<<p.470>>
+■ Evert palpebral borders to prevent notching
+■ Perform layered closure for lacerations through the eyelid margin
+• Use nonabsorbable monoﬁlament sutures to repair the tarsus and skin
+TIP: Select a nonabsorbable suture with minimal inﬂammatory reaction, and place the knots close to the gray line to prevent corneal irritation and contact.
+L ACRIMAL APPARATUS26 (Fig. 34.4)
+■ Tears drain into puncta of the medial upper and lower eyelids
+• Injury is associated with medial eyelid lacerations (most commonly lower eyelid)
+• If concerned, cannulate puncta with lacrimal probe to identify laceration
+■ Treatment includes:
+• Direct repair over lacrimal stent (e.g., Crawford tubes), maintained in place for
+4 weeks
+• Dacryocystorhinostomy may be necessary if cannulation is impossible and injury results in problematic epiphora
+Superior canaliculus
+Lacrimal
+Superior and sac inferior puncta Fig. 34.4 The lacrimal system is made up of
+Inferior canaliculus superior and inferior canaliculi that coalesce
+Lacrimal into the common canaliculus. This empties duct into the lacrimal sac, which drains into the nose through the lacrimal duct. The upper system is composed of the superior/inferior
+Valve of puncta through the common canaliculus,
+Hasner and the lower system consists of the lacrimal sac and duct. (From Marcus JR. Essentials of
+Craniomaxillofacial Trauma. St Louis: Quality
+Medical Publishing, 2012.)
+CHEEK
+■ Be cautious to avoid causing an ectropion with repair of cheek defects. Priority in the orientation of the closure should be given to minimize distraction of the lower eyelid
+■ The parotid duct and facial nerve are susceptible to injury with any deep or penetrating trauma to the cheek (discussed below)
+EAR
+■ Cartilaginous injury
+• Debride cartilage stripped of perichondrium
+• Nonstructural injuries to the cartilage do not need to be repaired and may be excised if nonviable
+■ Circumferential external auditory canal lacerations
+• Stent to prevent stenosis
+<<p.471>>
+■ Hematomas
+• These result in permanent, thickened ﬁbrosis (cauliﬂower ear deformity)
+• Drain and bolster skin ﬂaps and consider through-and-through sutures
+■ Layered closure with eversion to prevent notching of the ear folds
+• Skin and cartilage can be repaired with nonabsorbable monoﬁlament sutures
+TIP: Hematomas may be drained through a cartilaginous window when a laceration or incision presents itself on the opposite side of the ear.
+NOSE
+■ Evaluate and repair the three lamellae of the nose
+• Skin and soft tissue: Absorbable suture in the deep dermis, and nonabsorbable in the skin
+• Cartilaginous framework: Monoﬁlament nonabsorbable suture
+▶ Use nasal conformers to stent the alae, if involved
+• Mucosa: Absorbable suture
+■ Septal hematomas
+• Intranasal examination is necessary for identiﬁcation (often requires headlight and nasal speculum)
+• Treatment involves incising mucosa and packing the nose to prevent re-accumulation
+SALIVARY GLANDS
+■ May result in sialocele or cutaneous ﬁstula if not treated
+■ Parotid gland
+• Injury to the parotid gland is rare (0.21% of facial trauma patients)
+• Parotid duct courses along a line drawn between the tragus and the midportion of the upper lip and empties into the oropharnyx opposite the second maxillary molar27 (Fig. 34.5)
+▶ Deep injuries along this line or
+Second posterior to the masseter are molar at increased risk of injury to the parotid duct or gland itself, Stenson’s respectively27 duct
+• Evaluate by stenting Stensen’s duct intraorally with a 24-gauge angiocatheter or lacrimal probe27
+▶ Extravasation of saline after infusion indicates an injury27
+▶ Distal parotid duct lacerations are repaired with Fig. 34.5 Method for diagnosing an microsurgical techniques over a injury to Stensen’s duct. (From Marcus
+JR. Essentials of Craniomaxillofacial
+Silastic stent
+Trauma. St Louis: Quality Medical
+♦ Stenting for 2 weeks allows
+Publishing, 2012.) re-epithelization of the duct
+▶ Proximal parotid duct lacerations or severe injuries where the ducts cannot be identiﬁed or brought together without signiﬁcant tension are ligated with eventual gland atrophy
+<<p.472>>
+■ Submandibular gland
+• Injury to the submandibular gland is extremely rare as the gland is protected by the mandible27
+• Injury to the gland itself is indication for gland removal
+• Lacerations of the duct should be marsupialized to the ﬂoor of the mouth
+• Injury to marginal mandibular nerve may also be present given its proximity to the submandibular gland
+LIP
+■ Laceration repair
+• Precisely align the vermilion border
+▶ Greater than 1 mm of discrepancy is noticeable at conversational distance.28
+▶ Mark landmarks before inﬁltration with local anesthetic
+• Perform three-layered closure (skin, orbicularis oris, mucosa)
+▶ Skin and dry vermilion are repaired with nonabsorbable suture
+▶ Mucosa and orbicularis oris are repaired with absorbable suture
+TONGUE
+■ Small lacerations are often allowed to heal by secondary intention
+■ Deep wounds require repair in a layered manner
+■ Partial amputations may be allowed to remucosalize if edges are unable to be reapproximated
+TEETH
+■ Fractured or avulsed teeth should be accounted for at the time of initial evaluation as they may be aspirated, swallowed, or embedded in soft tissue
+■ Avulsed teeth should be reimplanted as soon as possible provided that the patient is able to protect the airway and is nonaltered
+• Ideally, reimplantation is performed by a dentist, oral maxillofacial surgeon, or similar specialist within 2 hours of avulsion
+■ Remove avulsed teeth or loose fragments promptly in patients who are unable to protect their airway (i.e., intubated) or are altered (i.e., intoxicated, neurologically injured, etc.)
+NERVES
+■ Assess nerve function before anesthetic is administered (facial and trigeminal nerves)
+■ Facial nerve lacerations
+• Nerve stimulators may be used for up to 72 hours after injury
+▶ After 72 hours the distal nerve end may not stimulate
+• Repair with microsurgical technique
+▶ Injuries medial to the lateral canthus or oral commissure may be more diﬃcult to repair as the nerves get progressively smaller
+POSTOPERATIVE CARE
+■ Routine wound care is required to prevent desiccation
+• Apply antibiotic ointment to wounds until epithelialized, then apply lotion
+■ Sutures removed at:
+• 3–7 days for the face and neck
+• 2–3 weeks for the scalp
+<<p.473>>
+TIP: Remove sutures at the earliest time to prevent skin reaction and permanent scarring.
+■ Dressings
+• Tubular elastic (burn) netting is useful for securing dressings to the face, scalp, and neck
+COMPLICATIONS/OUTCOMES
+■ Hypertrophic scarring
+■ Hyper-/hypopigmentation
+• Associated with sun exposure of up to 1 year after injury
+• Requires sun avoidance, including protective clothing and sunscreen
+■ Scar contracture resulting in deformation of normal anatomy and possibly functional deﬁcits
+■ Alopecia
+• May be associated with excessive use of cautery and traumatic tissue handling29
+KEY POINTS
+☑ Careful hemostasis is required, with attention to blood loss from vascularity of the face.
+☑ Perform adequate irrigation and debridement.
+☑ Debride conservatively particularly in specialized areas of the face.
+☑ It may be possible to primarily close bite wounds to the face after aggressive irrigation and debridement.
+☑ Avoid local ﬂaps in acute settings.
+☑ Evaluate ears and nasal septum for hematoma.
+☑ Meticulous approximation of anatomic structures is critical, with particular attention to the vermilion border.
+☑ All structures are closed in layers with obliteration of dead space.
+☑ The parotid duct needs to be evaluated.
+☑ Facial nerve lacerations should be repaired within 72 hours of injury.

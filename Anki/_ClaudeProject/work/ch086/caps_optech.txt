@@ -1,0 +1,49 @@
+optech3:P6-05:1 p4292 ?? Type of distal phalanx fractures. A. Bony mallet
+optech3:P6-05:T1 p4296 ?? A. Oblique radiograph demonstrating
+optech3:P6-05:T2 p4297 ?? A. After a K-wire is placed just proximal
+optech3:P6-05:T3 p4299 ?? Preoperative AP (A) and lateral (B)
+optech3:P6-06:1 p4305 ?? Extra-articular proximal phalanx shaft fractures
+optech3:P6-06:T1 p4309 ?? AP (A) and lateral (B) radiographs
+optech3:P6-06:T2 p4310 ?? AP (A), oblique (B), and lateral (C)
+optech3:P6-06:T3 p4312 ?? AP (A) and lateral (B) radiographs
+optech3:P6-06:T4 p4314 ?? AP (A) and lateral (B) radiographs
+optech3:P6-07:T1 p4322 ?? A. The Jahss technique. The
+optech3:P6-07:T2 p4325 ?? A. Dorsal skin incision and exposure of
+optech3:P6-07:T3 p4327 ?? A. A radiolucent tool is used to locate the
+optech3:P6-07:T4 p4329 ?? A. A longitudinal incision is made over
+optech3:P6-07:T5 p4333 ?? A,B. AP and lateral radiographs
+optech3:P6-08:1 p4339 ?? Dorsal ligaments of the carpometacarpal joints.
+optech3:P6-08:2 p4341 ?? PA (A), oblique (B), and lateral (C) radiographs
+optech3:P6-08:T1 p4343 ?? A. Photograph of the same injury in FIG 2
+optech3:P6-08:T2 p4345 ?? A. Fracture of the dorsal lip of the
+optech3:P6-09:1 p4350 ?? The anatomy of the ulnar collateral ligament of
+optech3:P6-09:2 p4351 ?? A Stener lesion occurs when the stump of the
+optech3:P6-09:T1 p4355 ?? A. Planned incision for treatment of
+optech3:P6-09:T2 p4357 ?? A. The proximal phalanx insertion site is
+optech3:P6-09:T3 p4358 ?? A. Planned curvilinear incision for ulnar
+optech3:P6-09:T4 p4359 ?? A. The palmaris longus tendon is
+optech3:P6-09:T5 p4361 ?? A. The bone tunnels are planned to
+optech3:P6-09:T6 p4363 ?? A. The guide wire is placed at the
+optech3:P6-10:1 p4368 ?? PA radiographs demonstrating a Bennett
+optech3:P6-10:2 p4369 ?? Anatomy of the thumb carpometacarpal joint
+optech3:P6-10:3 p4370 ?? The deforming forces in thumb metacarpal base
+optech3:P6-10:4 p4371 ?? The Gedda classification for Bennett fractures.
+optech3:P6-10:T1 p4374 ?? A. Illustration demonstrating the
+optech3:P6-10:T2 p4376 ?? A,B. Preoperative PA and lateral
+optech3:P6-10:T3 p4377 ?? A,B. PA and lateral radiographs
+optech3:P6-11:1 p4381 ?? Anatomy of proximal interphalangeal (PIP) joint.
+optech3:P6-11:2 p4382 ?? A. Illustration of volar plate avulsion with dorsal
+optech3:P6-11:3 p4383 ?? Fracture stability. Fractures with 50% articular
+optech3:P6-11:4 p4385 ?? A–C. Radiographs of the left ring finger
+optech3:P6-11:5 p4386 ?? Skin markings to access the volar aspect of the
+optech3:P6-11:T1 p4387 ?? A. The distal margin of A2 and the
+optech3:P6-11:T2 p4389 ?? A. Preparation of the middle phalanx
+optech3:P6-11:T3 p4391 ?? A. Lateral aspect of the joint
+optech3:P6-12:1 p4397 ?? Anatomy of the proximal interphalangeal (PIP)
+optech3:P6-12:2 p4398 ?? The distal portion of the hamate bone of the
+optech3:P6-12:3 p4400 ?? A. Lateral radiograph of a middle finger
+optech3:P6-12:4 p4401 ?? A. Lateral radiograph demonstrating a patient
+optech3:P6-12:T1 p4404 ?? Shotgun exposure of the PIP joint of the
+optech3:P6-12:T2 p4406 ?? A. Illustration of the lateral PIP joint
+optech3:P6-12:T3 p4408 ?? A. The donor site between the base of
+optech3:P6-12:T4 p4410 ?? A. Provisional fixation of the

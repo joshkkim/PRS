@@ -1,0 +1,207 @@
+### Op Tech ch. P6-09: Reconstruction of Acute and Chronic Ulnar Collateral Ligament Injuries of the Thumb (PDF pp.4349-4366, optech3)
+<<p.4349>>
+Reconstruction of Acute and
+Chronic Ulnar Collateral
+9 Ligament Injuries of the
+CHAPTER
+Thumb
+John R. Fowler and Robert A. Kaufmann
+DEFINITION
+■ An acute tear of the ulnar collateral ligament (UCL) is defined as an injury that is less than 12 weeks. Acute tears can often be repaired.
+■ A chronic tear is an injury that is older than 12 weeks. Chronically injured
+UCLs are often in need of reconstruction.
+■ The ligament integrity at the time of surgery is the primary determinant of whether a repair or a reconstruction may be performed. Chronic tears, especially in younger patients, can often still be repaired with excellent results.
+Acutely injured UCLs, particularly Stener lesions, may not be amenable to a repair and might benefit from a reconstruction effort.
+ANATOMY
+■ The thumb UCL has proper and accessory components.
+■ The proper UCL is tight in 20 to 30 degrees of flexion.
+■ The origin is from the metacarpal with the center of insertion 4.2 mm from the dorsum of the metacarpal and 5.3 mm proximal to the articular surface (FIG 1).
+■ The insertion is on the proximal phalanx with a center of insertion 2.8 mm from the volar surface and 3.4 mm distal to the articular surface.1
+■ The accessory collateral ligament is tight in full extension.
+■ The accessory collateral ligament is volar to the proper and has an origin on the metacarpal and inserts into the volar plate and proximal phalanx base.
+<<p.4350>>
+FIG 1 • The anatomy of the ulnar collateral ligament of the thumb metacarpophalangeal (MCP) joint. A. In extension, the accessory collateral ligament is taut. B.
+In flexion, the proper collateral ligament is taut.
+■ The adductor pollicis longus inserts through its aponeurosis into the extensor hood over the metacarpophalangeal (MCP) joint.
+■ The dorsal capsule of the MCP joint acts as a secondary stabilizer in flexion.2
+■ The extensor pollicis longus, extensor pollicis brevis, and flexor pollicis longus provide dynamic joint stability.
+PATHOGENESIS
+■ A forceful valgus stress to the thumb results in disruption of the UCL.
+■ The ligament may tear and yet not retract substantially from its insertion into the proximal phalanx.
+■ A “Stener lesion” is created when the stump of a completely ruptured UCL retracts proximally and then the adductor aponeurosis becomes interposed between the UCL and its insertion on the proximal phalanx3 (FIG 2).
+■ Chronic repetitive valgus stress may result in UCL laxity. Antecedent trauma is likely the sentinel event that caused ligament damage, whose healing was interrupted through chronic reaggravation leading to laxity of the UCL
+<<p.4351>> complex.
+FIG 2 • A Stener lesion occurs when the stump of the ulnar collateral ligament (arrow) retracts and the adductor aponeurosis (*) becomes interposed between the ligament and its insertion on the proximal phalanx.
+NATURAL HISTORY
+■ Acute tears of the UCL that do not heal with conservative treatment typically progress to chronic instability.
+■ Chronic instability results in weakness, pain, and degenerative changes that accompany joint laxity.
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ Patients with acute injuries typically report a valgus load to the thumb. This may occur during athletic activities, from a fall or from a ski pole or strap.
+■ The mechanism of injury and chronicity of the injury should be documented.
+■ Physical examination
+■ Inspection: Evaluate for swelling, ecchymosis, alignment.
+■ Palpation: Palpate the insertion and origin sites of the RCL and UCL
+• Palpation of fullness over the metacarpal head may indicate the presence of a Stener lesion.
+■ Provocative testing
+• Test the accessory collateral in full MCP extension.
+<<p.4352>>
+• Test the proper collateral in 20 to 30 degrees of flexion at the MCP joint: 30 degrees of deviation or more than 15 degrees compared to the contralateral side is diagnostic for a UCL tear.
+• Compare to the contralateral thumb.
+• Gross instability with the joint held in MCP extension heralds disruption of both the accessory and proper collateral ligaments and may obviate the need for MRI imaging.
+IMAGING
+■ AP and lateral radiographs of the thumb should be obtained to determine if there is an avulsion fracture of the UCL and to rule out dislocation and/or concomitant fractures of the phalanx or metacarpal. Always review radiographs prior to provocative ligament stress testing to ensure that a nondisplaced avulsion fracture is not displaced through the examination effort.
+■ Stress radiographs of the thumb may be diagnostic for UCL tear.
+■ Advanced imaging including ultrasound or MRI may confirm the presence of a complete rupture of the UCL and/or Stener lesion.
+■ Ultrasound has an accuracy of approximately 80% for detecting a complete tear of the thumb UCL.4
+■ MRI has a sensitivity and specificity approaching 100% for complete tears.5
+DIFFERENTIAL DIAGNOSIS
+■ Metacarpal or proximal phalanx fracture
+■ Contusion
+■ Ligament strain/sprain
+■ MCP dislocation
+■ MCP arthritis
+NONOPERATIVE MANAGEMENT
+■ Indications for nonoperative treatment include incomplete or partial tears as well as nondisplaced avulsion fractures.
+■ Understanding when the injury occurred is important as acute injuries are better suited for nonoperative management.
+■ Nonoperative treatment consists of immobilizing the thumb MCP joint. A forearm-based thumb spica cast is effective regardless of patient compliance and is recommended, for a minimum of 6 weeks for an avulsion fracture and 8 weeks for a soft tissue injury.
+<<p.4353>>
+■ Patients can elect nonoperative treatment for complete tears; however, healing may be less reliable.
+■ Landsman et al. reported that 85% of patients with an acute complete rupture of the thumb UCL and who were treated in a cast for 3 months reported no signs of pain or instability.6
+SURGICAL MANAGEMENT
+■ Indications
+■ Instability greater than 30 degrees with the thumb in 20 to 30 degrees of flexion represents injury to the proper collateral ligament.
+■ Instability greater than 30 degrees with the thumb in extension represents injury to both the proper and the accessory collateral ligament.
+■ Instability that is 15 degrees greater than the contralateral side
+■ Palpation of a Stener lesion (retracted UCL ligament residing proximal to the adductor aponeurosis)
+■ A bony avulsion with significant displacement that results in laxity to stress testing
+■ Lack of a firm endpoint on examination
+Preoperative Planning
+■ The surgeon should be prepared and comfortable to both repair or reconstruct the UCL.
+■ Despite an acute tear, a midsubstance rupture may require reconstruction.
+■ Some reported acute injuries actually represent a reaggravation of prior trauma making the UCL untenable for successful reattachment.
+■ Suture anchors and a drill should be available.
+■ Presence of the palmaris longus tendon should be established.
+Positioning
+■ The patient is placed in the supine position with the arm on a radiolucent table.
+■ The surgeon typically sits in the axilla to allow the best visualization of the ulnar aspect of the thumb.
+Approach
+■ The UCL is approached through either a straight or a curvilinear dorsal-ulnar incision.
+■ If a nonstraight incision is chosen, then the distal aspect should follow a gentle
+<<p.4354>> volar path to facilitate access to the insertion of the UCL on the proximal phalanx.
+TECHNIQUES
+■ Acute Repair of the Ulnar Collateral Ligament7
+Exposure
+■ The incision is centered over the MCP joint (TECH FIG 1A).
+■ Careful blunt dissection is carried out down to the extensor mechanism/adductor aponeurosis. The dorsal sensory nerves are identified and gently retracted (TECH FIG 1B).
+■ The adductor aponeurosis may be incised just off of the extensor pollicis longus or be removed as much as 5 mm. Preserving the distal portion of the adductor aponeurosis as it merges with the extensor pollicis longus facilitates later closure. Leaving the confluence of the adductor aponeurosis and the extensor pollicis longus intact allows for these structures to be closed in a distal to proximal manner essentially “pulling the zipper” in a retrograde manner (TECH FIG 1C).
+■ The aponeurosis is carefully dissected off of the underlying capsule. In chronic injuries, this step becomes more challenging but is often made easier if the adductor aponeurosis is identified in a location slightly more distal than the joint itself and dissected away from the capsule/UCL ligament complex.
+■ The capsule is then incised and the injured UCL identified (TECH FIG 1D).
+In most cases, the UCL is ruptured/avulsed from the proximal phalanx.
+■ The articular cartilage is inspected for degenerative changes, which, when present, represent a contraindication to UCL repair/reconstruction (TECH
+FIG 1E).
+Suture Placement and Closure
+■ The proximal phalanx insertion site is debrided to ensure bleeding bone, and a suture anchor is placed at the center of the insertion site (TECH FIG
+2A,B).
+■ The stump of the UCL tendon is trimmed back to healthy-appearing tissue
+<<p.4355>> and sutured to the bone using the sutures from the anchor. Additional 3.0
+Vicryl sutures are placed between the UCL ligament and the periosteum/capsule that is just distal to the site of ligament insertion. One or two of these sutures can augment the biomechanical integrity of the repair (TECH FIG 2C,D).
+■ The adductor aponeurosis is closed using nonabsorbable suture in a retrograde manner (TECH FIG 2E).
+■ The skin is closed using 4-0 nylon sutures.
+TECH FIG 1 • A. Planned incision for treatment of ulnar collateral ligament injuries. The curvilinear nature allows access to the insertion of the proper collateral ligament, which is along the volar edge of the proximal phalanx. B. The skin is incised and blunt dissection carried out down to the extensor mechanism. Sensory nerve branches may be crossing the incision in this location and must be identified and protected. C. The adductor aponeurosis is incised 5 mm from the extensor pollicis longus, leaving a cuff for later repair. D. The stump of the ulnar collateral
+<<p.4356>> ligament is identified (arrow). Most tears/avulsions occur off the proximal phalanx, but the surgeon must ensure that there is not a midsubstance or proximal rupture. E. The joint is inspected for signs of degenerative changes. Degenerative changes are a contraindication to repair and/or reconstruction.
+<<p.4357>>
+TECH FIG 2 • A. The proximal phalanx insertion site is debrided, and the drill is used to create the hole for the suture anchor. B. The suture anchor is placed. C.
+The sutures are passed through the proper ulnar collateral ligament and tied to restore the insertion footprint. D. The ulnar collateral ligament is repaired.
+E. Closure of the adductor aponeurosis is performed using absorbable sutures. Care is taken to not suture to the extensor pollicis longus, but rather to the cuff of tissue adjacent to the tendon.
+<<p.4358>>
+■ Reconstruction of Chronic Tear Using Palmaris
+Autograft (Tunnel Technique)
+Exposure
+■ The same incision is made for a repair or a reconstruction effort (TECH FIG
+3A).
+■ Careful blunt dissection is carried out down to the extensor mechanism/adductor aponeurosis. Dorsal sensory nerves are identified and retracted (TECH FIG 3B).
+■ The adductor aponeurosis is incised just as it would be for a repair and carefully dissected off of the underlying capsule (TECH FIG 3C).
+■ The capsule is then incised and the unrepairable remnant of the ulnar collateral ligament is identified and excised (TECH FIG 3D).
+■ The articular cartilage is inspected for the presence of degenerative change.
+Significant damage is a contraindication to UCL repair/reconstruction.
+TECH FIG 3 • A. Planned curvilinear incision for ulnar collateral ligament reconstruction. B. Blunt dissection
+<<p.4359>> is carried out down to the level of the extensor mechanism and adductor aponeurosis. Care is taken to identify and protect sensory nerves. C. The adductor aponeurosis is incised and carefully elevated off the underlying capsule. A 5-mm cuff of tissue adjacent to the extensor tendons is left for later repair.
+D. In the case of a chronic collateral ligament tear, there is usually very little tendon identified. The origin (white arrow) and insertion (black arrow) of the proper ulnar collateral ligament are identified and debrided.
+Palmaris Tendon Harvest
+■ A 1-cm longitudinal or transverse incision is made over the distal wrist crease (TECH FIG 4A).
+■ The palmaris longus is isolated and a Ragnell retractor placed under the tendon.
+■ Traction is placed on the palmaris longus and its course traced proximally.
+■ A longitudinal or transverse incision is made 10 cm proximal to the wrist crease.
+■ The palmaris longus is isolated here and transected. Blunt dissection is used to free connections between the underlying tissue.
+■ The palmaris is pulled through the distal wound and transected distally (TECH FIG 4B).
+TECH FIG 4 • A. The palmaris longus tendon is palpated and skin incisions planned. B. The palmaris
+<<p.4360>> is identified distally and divided. It is then pulled out of the wound proximally and divided to obtain maximum length.
+■ The palmaris longus should be trimmed to no smaller than 2 to 3 mm in width.
+Creating Bone Tunnels and Inserting the Tendon Graft
+■ A 2.0-mm drill bit is used to make a hole at the insertion of the proper collateral ligament on the proximal phalanx (TECH FIG 5A).
+■ Recognize that the insertion is about 3 mm dorsal from the volar-most edge of the proximal phalanx and about 3 mm distal from the joint line.
+■ Leaving a generous bone bridge, a second hole is made dorsal to the first hole.
+■ Proximally, a single hole is made (using the same 2.0-mm drill bit) at the isometric point on the metacarpal head (at the origin of the proper collateral ligament).
+■ Two additional holes are made more proximal and dorsal to the hole at the proper collateral origin.
+■ A curette may be used to both gently enlarge and connect the holes to allow for easier passage of the graft.
+■ A 4-0 nylon suture or Hewson suture passer is used to shuttle the palmaris autograft through the bone tunnels. The 4-0 nylon needle is secured by the needle driver at its tip and a loop created through which the graft is passed.
+The same technique can be used to efficiently pass the graft through all of the drill holes (TECH FIG 5B).
+■ The palmaris is first passed through the tunnels in the proximal phalanx.
+■ Both limbs are then passed through the isometric tunnel on the metacarpal head.
+■ One limb is then passed through its respective tunnel on the dorsum of the metacarpal.
+■ The MCP joint is reduced and the tendon limbs tightened. The limbs are sutured to each other using a nonabsorbable 3-0 suture.
+■ The adductor aponeurosis is closed using absorbable suture (TECH FIG
+5C).
+■ The skin is closed using 4-0 nylon horizontal mattress sutures.
+<<p.4361>>
+TECH FIG 5 • A. The bone tunnels are planned to reconstruct the proper collateral ligament. A 2.0-mm drill bit is used to make a hold at the insertion site of the proper collateral ligament. The insertion is approximately 3 mm distal to the articular surface and
+3 mm dorsal to the volar edge of the proximal phalanx.
+A second hole is placed in line with the first hole but 5 mm dorsal. The same 2.0-mm drill is used to make a tunnel at the isometric point on the metacarpal head and then two additional tunnels proximal and dorsal to allow passage of the autograft. B. The construct after passage of the graft through the tunnels. The proximal phalanx is to the left and metacarpal to the right. C.
+The aponeurosis is closed using absorbable sutures.
+■ Reconstruction of Chronic Tear Using Palmaris
+Autograft (Anchor Technique)
+<<p.4362>>
+■ The aforementioned surgical approach is followed, but instead of using bone tunnels, two anchors are employed.
+■ A K-wire is placed into the center of the UCL origin on the metacarpal head (TECH FIG 6A).
+■ A 3.5-mm cannulated drill hole is placed over the K-wire to enlarge the hole.
+■ An Arthrex DX SwiveLock 3.5 mm × 8.5 mm forked tip anchor is used. The palmaris graft is placed over the fork, and the anchor is then seated into the bone. An Arthrex FiberTape suture can be incorporated with the repair for added strength (TECH FIG 6B,C).
+■ A K-wire is placed into the center of the UCL insertion on the proximal phalanx base. The center of the insertion is approximately 4 mm from the dorsum of the metacarpal and 5 mm proximal to the articular surface (TECH
+FIG 6D).
+■ A 3.5-mm cannulated drill hole is placed over the K-wire to enlarge the hole.
+■ The palmaris autograft is then placed over the forked tip on a second Arthrex
+DX SwiveLock anchor (TECH FIG 6E).
+■ It is important to leave a little bit of slack as the ligament will tighten as the anchor is seated into the bone.
+■ Prior to tightening the screw anchor, check stability and range of motion of the MCP joint.
+■ Once satisfied with the tension in the graft, range of motion, and stability, tighten the anchor.
+■ The free ends of the autograft are excised (TECH FIG 6F).
+■ The adductor aponeurosis is closed using nonabsorbable suture.
+■ The skin is closed in the usual manner.
+<<p.4363>>
+TECH FIG 6 • A. The guide wire is placed at the isometric point on the metacarpal head. B. The anchor is used to secure the graft and additional suture into the metacarpal head. C. After the graft and suture has been secured. D. The guide wire is placed into the insertion site on the proximal phalanx. E. The suture
+<<p.4364>> anchor is again used to secure the graft and suture down into the proximal phalanx. F. The construct after the extra tendon and suture has been removed.
+PEARLS AND PITFALLS
+Dorsal sensory ■ Carefully dissect and gently retract the dorsal sensory nerves. nerve
+Graft tension ■ When repairing or reconstructing the UCL with bone tunnels, ligament tension may be maximized without overtightening the
+MCP joint as time-dependent soft tissue properties allow for dissipation of undue graft tension. Thumb stiffness is avoided as long as the MCP joint is flexed 30 degrees while being immobilized in the postoperative setting.
+Adductor ■ Leave the distal confluence of adductor aponeurosis with aponeurosis extensor pollicis longus tendon intact so that precise closure may be accomplished. Careful “teasing away” of aponeurosis from UCL/scar/capsule is important to ensure that the adductor aponeurosis maintains its biomechanical integrity when securely reattached to the extensor pollicis longus tendon.
+Degenerative ■ Degenerative changes are a contraindication to UCL repair changes and/or reconstruction. A fusion should be performed.
+Placement of ■ Remember that the insertion of the proper UCL is volar, only 3 anchors/tunnels mm dorsal to the volar edge of the proximal phalanx. on proximal Restoration of both proper and accessory collateral ligaments is phalanx ensured when bone tunnels are placed.
+Postoperative Care
+■ A well-molded plaster thumb spica cast is placed. Care is taken to avoid any valgus force imparted to the MCP joint.
+■ The MCP joint is best held in 30 degrees of flexion status post repair or reconstruction effort. Due to “cam” appearance of metacarpal head, the ligament is tighter in flexion and may become unable to stretch out in patients
+<<p.4365>> who are immobilized and then heal in full extension.
+■ At the 2-week visit, the wound is inspected and patient placed in either a removable thermoplast splint or a short-arm thumb spica cast for an additional
+4 weeks.
+■ Thumb IP joint and finger motion is encouraged.
+OUTCOMES
+■ Operative treatment results in good to excellent results in over 90% of patients.
+■ Glickel et al. reported on 26 patients who underwent thumb UCL reconstruction using free tendon graft at an average of 3.9 years’ follow-up.
+■ The authors reported excellent results in 20 patients, good results in 4 patients, and fair results in 2 patients.
+■ The operative thumb averaged a 10% increase in laxity compared to the nonoperative thumb and yet retained 80% of its arc of motion.
+■ Mild or intermittent pain with heavy use was reported in 8/26 thumbs; the remainder reported no pain.
+COMPLICATIONS
+■ Thumb stiffness particularly when the MCP joint was immobilized in full extension.
+■ Persistent instability, which is more likely in a repair rather than a reconstruction effort.
+■ Injury to the radial sensory nerve during exposure and/or retraction.
+■ Fracture of the metacarpal and/or proximal phalanx when creating bone tunnels or during anchor placement.
+■ Degenerative changes of the MCP joint over time.

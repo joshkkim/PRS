@@ -1,0 +1,405 @@
+### Janis ch. 75: Distal Radius Fractures (PDF pp.1084-1099, janis3)
+<<p.1084>>
+75. Distal Radius Fractures
+Wendy Lynne Czerwinski, Stacy Wong
+DEMOGRAPHICS AND PATHOPHYSIOLOGY
+■ Most common fracture presenting to emergency departments (one-sixth of all fractures) and the most common long bone to fracture1
+■ 3% of all upper extremity injuries
+• Incidence: >640,000 annually, and appears to be increasing worldwide
+• Women above the age of 65 years most commonly aﬀected
+■ Fall onto outstretched hand (“FOOSH”) from standing height is the most common mechanism
+■ Bimodal distribution:
+• Physiologically young, typically active males sustain high-energy injuries (usually sports related)
+• Physiologically older, most commonly inactive females have low-energy fragility fractures (usually osteoporotic fractures, 90% extra-articular)
+ANATOMY AND KINEMATICS2 (Fig. 75.1)
+■ Extra-articular
+• Metaphyseal ﬂare begins 2 cm proximal to radiocarpal joint
+• Dorsally concave, housing the dorsal extensor compartments
+• Dorsal cortex is thin and easily comminuted
+• Volarly convex, thicker cortical bone
+• Distal margin both volarly and dorsally is the insertion site of extrinsic ligaments
+• The only tendon to insert onto the distal radius is the brachioradialis
+23° 12 mm
+12°
+Ulnar variance
+90° 90° 90° +2 to -2 mm
+Sigmoid notch/
+DRUJ
+Lateral view PA view PA view
+Volar tilt Radial Inclination Radial Height
+Fig. 75.1 Normal anatomic parameters of the distal radius. (Adapted from Smith DW,
+Brou KE, Henry MH. Early active rehabilitation for operatively stabilized distal radius fractures. J Hand Ther 2004; 17:43–49.)
+1052
+<<p.1085>>
+• Distal radius described as having three columns3:
+▶Radial (lateral) column:
+Includes the radial styloid and scaphoid facet of the radius
+♦
+♦ Restoration of this column reestablishes both length and alignment of the articular surface in the frontal and sagittal planes
+▶ Intermediate column:
+♦ Includes the lunate facet and is the primary load-bearing column
+♦ Examples include the “die punch” fragment, impacted articular fragments, and the volar ulnar corner fragment
+♦ Fractures disrupt the sigmoid notch of the radius and the radioulnar joint
+▶ Medial column:
+♦ The rotational column of the wrist and includes the distal ulna, triangular ﬁbrocartilage complex (TFCC), and the radioulnar ligaments
+♦ Instability of this column must be addressed to restore normal rotation of the forearm
+■ Intra-articular (Fig. 75.2)4
+• Distally made up of the triangular scaphoid and circular lunate facets, separated by an articular ridge often involved in fracture pattern
+• Sigmoid notch ulnarly, articulating with the ulnar head
+• TFCC acts as a stabilizer of the distal radioulnar (DRU) joint
+• Arises from ulnar aspect of lunate fossa and inserts at the base of ulnar styloid (fovea)
+• Volar and dorsal extrinsic ligaments support carpus and regulate motion
+• Volar ligaments are stouter and more deﬁned than dorsal ligaments
+• Radius bears 82% of the axial load when the wrist is in neutral ulnar variance5
+Triangular
+Articular fibrocartilage
+Lunate ridge facet Scaphoid disc
+Sigmoid facet notch/ DRUJ Radioulnar ligaments
+Ulnar styloid
+Radial
+Ulnar styloid styloid
+Fovea Vascular foramina
+Volar tubercle
+Fig. 75.2 Intra-articular anatomy of distal radius and ulna. (Adapted from Spinner EB.
+Kaplan’s Functional and Surgical Anatomy of the Hand, 3rd ed. Philadelphia: Lippincott
+Williams & Wilkins, 1984.)
+NOMENCLATURE (Fig. 75.3)
+■ Colles’ fracture: Distal radius fracture with dorsal comminution, angulation, displacement, and radial shortening
+■ Smith’s fracture: Known as reverse Colles’ fracture because it contains a volarly displaced distal fracture fragment
+<<p.1086>>
+Dorsal fracture
+Volar Dorsal
+C
+Colles’ fracture C
+L
+L
+Volar fracture
+Smith’s fracture
+Barton’s fracture Die punch/lunate load fracture
+Fig. 75.3 Types of fractures. (Adapted from Berger RA, Weiss APC. Hand Surgery.
+Philadelphia: Lippincott Williams & Wilkins, 2004.)
+■ Barton’s fracture: Unstable, displaced articular fracture subluxation of the distal radius with displacement of the carpus and articular fracture fragment. May be dorsal or volar
+■ Die punch or lunate load fracture: Depression fracture within the dorsal aspect of the lunate fossa
+■ Chauﬀeur’s fracture: Intra-articular shear fracture with displacement of the carpus and avulsion of the attached radial styloid. Often with concomitant injuries to the intercarpal and extrinsic radiocarpal ligaments
+CLASSIFICATIONS
+■ Numerous classiﬁcation systems have been developed to aid in diagnosing and treating distal radius fractures (albeit with little success in achieving that goal)
+■ Interobserver agreement is moderate for Mayo6 (Fig. 75.4) and fair for Frykman7 (Fig. 75.5), Melone, and AO classiﬁcations
+Type I Type II Type III Type IV
+Radioscaphoid joint Radiolunate joint Radioscapholunate joint
+Extraarticular Intrarticular
+Fig. 75.4 Mayo classiﬁcation. (Adapted from Wolfe S, Hotchkiss RN, Pederson W, Kozin S.
+Green’s Operative Hand Surgery, 6th ed. Philadelphia: Saunders-Elsevier, 2010.)
+<<p.1087>>
+Type I Type II Type III Type IV
+Type V Type VI Type VII Type VIII
+Fig. 75.5 Frykman classiﬁcation.
+■ Mayo: Classiﬁcation is intuitive: It broadly groups fractures into extra-articular and intra-articular
+• From there, the groups follow classic anatomic fracture patterns through the radiocarpal joint involving either the scaphoid fossa, the lunate fossa, or both
+■ Frykman: Relies on radiocarpal and radioulnar joint involvement with the presence or absence of an ulnar styloid fracture to categorize injuries (Table 75.1)8
+■ Melone: Categorizes distal radius fractures based on the involved parts (diaphyseal shaft, radial styloid, dorsal medial facet, and volar medial facet)
+• The importance of the radiolunate articulation is emphasized, which by deﬁnition applies to only articular fractures
+• A ﬁfth group represents severely comminuted fractures9
+Table 75.1 Frykman Classiﬁcation of Radius Fractures
+Ulnar styloid fracture No Yes
+Extra-articular I II
+Intra-articular, involving radiocarpal joint III IV
+Intra-articular, involving radioulnar joint V VI
+Intra-articular, involving radiocarpal + VII VIII radioulnar joints
+■ AO (Association for the Study of Internal Fixation): Fractures are organized into three groups (A, B, and C) based on fracture severity. Each group is subdivided into nine divisions based on the extent of articular involvement, metaphyseal fragmentation, and orientation of the articular fracture lines10
+• Type A: Extra-articular fractures
+• Type B: Partial articular fractures
+• Type C: Complete articular fractures
+<<p.1088>>
+■ Jupiter and Fernandez11:
+• Type I: Extra-articular fractures
+• Type II: Shearing or partial articular fractures
+• Type III: Compression articular fractures
+• Type IV: Radiocarpal fracture dislocations
+• Type V: Complex, high-energy fractures
+■ Often it can be more useful to classify logically, as it pertains to treatment modality: The Good, the Bad, and the Ugly classiﬁcation (Table 75.2)
+Table 75.2 Simpliﬁed Clinical Classiﬁcation and Management Plan for Distal Radius
+Fractures
+Good Extra-articular Noncomminuted CR and cast; CRPP; ORIF
+Bad Intra-articular 2–4 part; little ORIF; usually volar comminution; reducible
+Ugly Intra-articular Multiple fragments; ORIF; volar/dorsal or both; comminuted; displaced usually requires bone graft or with loss of height substitute
+CR, closed reduction; CRPP, closed reduction and percutaneous pinning; ORIF, open reduction and internal ﬁxation.
+EVALUATION
+HISTORY AND PHYSICAL EXAMINATION
+■ Pertinent history should include the patient’s age, hand dominance, occupation, the mechanism and time of injury, prior trauma/surgeries of the aﬀected part, smoking status, and general medical condition (see Chapter 71)
+■ Key physical examination ﬁndings:
+• Thorough assessment of neurovascular function (speciﬁcally median nerve)
+• Evaluation for concomitant injuries of the wrist, forearm, and elbow
+• Tenderness to palpation of the carpus or instability of the intercarpal ligaments
+• Evaluation of the DRU joint
+▶ Point tenderness over the ulnar styloid may suggest a fracture
+▶ A positive fovea sign is sensitive and speciﬁc for a TFCC injury
+♦ Tenderness between the ulnar styloid and ﬂexor carpi ulnaris tendon, between the volar surface of the ulnar head and the pisiform
+▶ Instability of the DRU joint through the radius–ulna translation suggests
+DRU joint instability
+COMMONLY ASSOCIATED INJURIES
+■ Carpal tunnel syndrome: Reported incidence of 8%12
+■ Scapholunate ligament: Most common; occurs in 6.7% of extra-articular fractures, although incidence is 21.5% with intra-articular fractures13
+■ Compartment syndrome: Rare, reported incidence of 1%
+■ TFCC injury and DRU joint instability
+• Found in large percentage (40–85%) of unstable distal radius fractures
+• When an ulnar styloid fracture is present, the reported incidence is as high as
+50%, most commonly with fractures at the base of the styloid
+<<p.1089>>
+RADIOGRAPHIC IMAGING
+R ADIOGRAPHY
+■ Main diagnostic test
+■ Standard ﬁlms:
+• Posteroanterior (PA)
+• Lateral
+• Modiﬁed lateral (10–30 degrees cephalic): Helps assess the articular surface and is particularly useful intraoperatively (i.e., to conﬁrm that the joint space is free of hardware); obtained by taking a lateral view with the distal forearm elevated oﬀ of horizontal
+• Traction view: Aids in assessing degree of fracture comminution and articular component of the fracture
+■ Radiographs of joints above and below the injury site are obtained to rule out concomitant injuries
+TIP: The integrity of a lateral radiograph can be assessed by referencing the relative position of the pisiform to the distal pole of the scaphoid. In a “true” lateral, they will overlap 50%.
+RADIOGRAPHIC MEASUREMENTS AND PARAMETERS
+■ Articular step-oﬀ: The most important determinant of outcome
+• An articular step-oﬀ as minimal as 1 mm can lead to pain and stiﬀness14,15
+NOTE: Radiographic degenerative joint disease (DJD) does not necessarily correlate with functional status.
+■ Radial height: Measured on PA radiograph as the distance between a line drawn perpendicular to the shaft of the radius (passing through the sigmoid notch at the distal tip of the ulna articulation) and another line that intersects the tip of the radial styloid
+• Normal = 11 to 12 mm
+• Loss of radial height results from comminution and impaction of fracture fragments into the metaphysis
+• Ulnar variance changes of 3 mm can lead to acquired positive ulnar variance, ulnar impaction syndrome, and joint instability
+NOTE: Clinical interpretation of this measurement necessitates comparison with the noninjured wrist.
+■ Volar tilt: Measured on lateral radiograph as the angle between the distal radial articular surface and a line drawn perpendicular to the shaft of the radius
+• Normal = 11 degrees (range: 2–20 degrees)
+• Chronic cases can lead to ulnar midcarpal instability
+TIP: Generally, the goal of treatment is to place the wrist in at least “neutral” (i.e., zero-degree angulation) position or better.
+<<p.1090>>
+■ Radial inclination: Measured on PA radiograph as the angle between a line drawn from the tip of the radial styloid to the ulnar corner of the distal end of the radius and a line drawn perpendicular to the shaft of the radius
+• Normal = 19 to 29 degrees, with average of 24 degrees
+• Loss of radial inclination will translate into increased load across the lunate
+NOTE: With fracture reduction, acceptable inclination should be >10 to 15 degrees.
+■ Teardrop angle: Measured on lateral radiograph as the angle between a line drawn parallel to the subchondral bone along the volar rim of the lunate facet to a line drawn parallel to the central axis of the radial shaft
+• Normal = 70 degrees
+• Often reduced in extra-articular, dorsally displaced fractures and articular fractures secondary to axial loads
+• Strong indicator of articular incongruity within the lunate facet
+■ AP distance: Measured on lateral radiograph as the distance between the apices of the dorsal and volar rims
+• Normal = 19.1 mm, slight gender disparity exists (men = 17.8 mm, women =
+19.1 mm)16
+• Indicates discontinuity between the volar and dorsal rims when elevated
+TIP: Rule of 11s. These radiographic ﬁndings can be remembered as factors of
+11: Volar tilt, 11 degrees; radial length, 11 mm; radial inclination, 22 degrees.
+TREATMENT (Fig. 75.6)
+NONOPERATIVE
+■ Principles of Intervention: ARMS
+• Articular congruity: Reduce wear and degenerative changes
+• Radial alignment and length: Restore kinematics of carpus and radioulnar joint
+• Motion: Digits, wrist, and forearm to optimize functional return
+• Stability: Preserve length and alignment during healing
+■ Closed reduction and casting
+• All patients with closed, nondisplaced extra-articular fractures, regardless of age or activity level
+• At least one attempt at closed reduction should be made on all displaced extra- articular fractures
+• Follow-up is required for subsequent displacement. Splint/cast changes will likely be needed
+• Serial radiographs
+• Only in elderly, inactive patients can 20 degrees dorsal angulation and 5 mm of shortening be accepted
+TIP: Late attrition rupture of the extensor pollicis longus (EPL) can occur with this treatment.
+<<p.1091>>
+Distal radius fracture
+Nondisplaced Displaced
+Cast/splint Closed reduction
+Follow-up in 1 week Stable/acceptable reduction
+Follow-up in 1 week
+Stable
+Follow-up in 1 week Stable
+Stable Immobilize for 6 weeks
+Unstable
+Immobilize for 6 weeks Rehabilitation
+Rehabilitation
+Intraar ticular Extraar ticular
+Die punch Articular shear Osteoporotic Not osteoporotic
+Active with > 1mm
+Volar/dorsal plating Active displacement
+Volar/dorsal plating
+Fragment-specific fixation Percutaneous pinning
+External fixation +
+_ pinning Inactive External fixation +
+_ pinning
+_+ Bone graft Plate fixation *
+_+ Arthroscopy
+>5mm shortening <5mm shortening
+>200 dorsal angulation <200 dorsal angulation
+Cast/splint
+Infirm/not surgical candidate Cast/splint
+Volar plating
+Dorsal plating
+External fixation +
+_ pinning
+Fragment-specific fixation
++_ Bone graft
+Assess DRU joint
+Stable
+Unstable
+Rehabilitation
+Splint in supination
+Pin DRU joint
+Evaluate/repair TFCC
+Rehabilition
+Fig. 75.6 Treatment algorithm for distal radius fracture. (DRU joint, distal radioulnar joint; TFCC, triangular ﬁbrocartilage complex.) (Adapted from Trumble TE, Budoﬀ JE. Hand
+Surgery Update IV. Chicago: American Society for the Surgery of the Hand, 2007.)
+<<p.1092>>
+• Closed reduction technique:
+▶ Carpal tunnel symptoms should be investigated, before and after reduction
+▶ Anesthesia achieved with hematoma block by inﬁltrating 10 mL 1% lidocaine into the fracture plane
+TIP: Look for “ﬂash back” of blood to conﬁrm correct location. Then inﬁltrate using repetitive “serial” steps in which several milliliters of anesthetic are expelled, followed by gentle aspiration of the hematoma/lidocaine mix.
+▶ Extremity is placed under traction to distract soft tissues and unlock fracture fragments. Consider the use of ﬁnger traps (5–10 pounds for 10–15 minutes)
+▶ With aid of assistant (who places countertraction above the elbow): The fracture is recreated by hyperextending the distal fracture fragment, which is immediately distracted distally to clear the proximal radial shaft, and then ﬂexed to restore anatomic reduction
+▶ A sugar-tong plaster splint is placed (to allow swelling) using “three-point molding” to help maintain fracture reduction
+▶ Post-reduction radiographs are essential
+• Adequate fracture reduction warrants a trial of closed therapy
+▶ Weekly follow-up visits during the initial 3 weeks after injury
+▶ Repeat radiographs are necessary to discover fractures that have fallen out of reduction so that they may be managed judiciously with operative
+ﬁxation
+• Criteria of Lafontaine et al17: Fractures with 3 gravity factors are associated with loss of position regardless of cast immobilization
+▶ Initial dorsal angulation > 20 degrees
+▶ Dorsal comminution
+▶ Radiocarpal intra-articular involvement
+▶ Associated ulna fracture
+▶ Age > 60 years
+OPERATIVE
+■ Surgical indications18
+1. Radial shortening >3 mm
+2. Dorsal tilt >10 degrees
+3. Intra-articular displacement or step-oﬀ >2 mm
+■ Percutaneous pinning
+• Best used as a supplement to closed reduction
+• Includes both extrafocal and interfocal techniques
+• Kapandji (interfocal) technique: Pins are inserted into the fracture site and used to pry distal fragment into optimal position. Pins are then driven from proximal to distal through the fracture site, providing relative stability
+• Indicated for extra-articular distal radius fractures with good bone stock
+• New technique using threaded variable-length cannulated pins may improve bony purchase
+■ External ﬁxation (Fig. 75.7)
+• May be used alone, or more commonly in conjunction with another method
+• Use has decreased over the last decade
+<<p.1093>>
+• Bridging (most common) or nonbridging:
+Conventional bridging ﬁxation
+▶ relies on ligamentotaxis to apply traction19
+▶ Nonbridging external ﬁxation obviates this, but requires at least 1 cm of intact volar cortex for pin purchase
+▶ Indications include20:
+♦ Temporizing polytrauma patients
+♦ Transferring patients to a higher level of care
+♦ Initial treatment of severe open fractures with extensive soft-tissue loss Fig. 75.7 External ﬁxation device used for
+▶ Complications common: Pin the management of distal radius fractures.
+Percutaneous pins were also used to tract infection, superﬁcial radial stabilize a radial styloid fracture. nerve injury (complex regional pain syndrome), unsightly scars, radiocarpal stiﬀness
+■ Internal ﬁxation options21
+• May also be assisted by arthroscopy
+• Articular congruity is paramount
+• Dorsal approach and plating:
+▶ Original plating systems were dorsal
+▶ However, complications (extensor tendon irritation and rupture) led to lower-proﬁle plates and the now-popular use of volar plating techniques
+▶ Indication: Isolated or combined dorsal articular shearing injuries that cannot be controlled using a volar plate
+• Volar approach and plating have become utilitarian in modern treatment (Fig. 75.8):
+▶ Allows improved early functional outcomes resulting from direct visualization of fracture, improved stability of ﬁxation construct, reduced periods of postoperative immobilization, and faster returns of function
+Fig. 75.8 Fractures stabilized with volar plates in two patients.
+<<p.1094>>
+Surgical approach:
+▶
+Access the deep volar compartment in the interval between the ﬂexor
+♦ carpi radialis and radial artery
+♦ Pronator quadratus can be elevated oﬀ the radius in an L-shaped manner or a pronator-sparing technique
+♦ Limit deep distal dissection to avoid disruption of the volar radiocarpal ligaments, which can result in inadvertent destabilization of the radiocarpal joint
+▶ Volar plate conﬁgurations consist of “proximal ﬁt” to the watershed line of the volar cortex and “distal ﬁt” to the watershed line. The more proximal the ﬁt, the less likely for tendon irritation22; however, more distal placement may be necessary based on the fracture pattern
+• Other surgical approaches include extended ﬂexor carpi radialis approach, volar-ulnar approach, and radial column approach23
+• Two general designs of plating mechanisms24:
+▶ Buttress plates: Designed to help reduce intra-articular fractures because of their antiglide eﬀect
+▶ Spanning plates: Span metaphyseal comminution; rely on direct reduction of the fracture fragments, which they then can only help maintain. Two subdivisions:
+♦ Conventional plate design: Stability of the construct relies on screw purchase of the far cortex
+○ Disadvantages include potential collapse of the far cortex if already comminuted and reliance on anatomic contouring of the plate to the fracture
+♦ Locking plate design: Achieves stability via transmission of axial forces to the screw–plate interface, sparing the need for screw purchase into the far cortex
+○ Advantages include preserved periosteal blood supply of the proximal bony cortex
+• Fragment-speciﬁc ﬁxation
+▶ Small plates designed to withstand forces of immediate wrist motion.
+Implants may include pin plates, tension band wiring, and hook plates23
+▶ Stabilize the radial column, volar lunate facet, and dorsal ulnar corner and reconstruct the articular surface
+▶ For complex articular fracture patterns
+▶ Limited use because of high incidence of radial sensory neuropathy and lengthy time to apply traction plates
+▶ Good results but technically demanding
+■ Intermedullary nail25
+• Extra-articular fractures with adequate metaphyseal bone stock, minimal comminution, and adequate closed reduction
+• Less volar soft-tissue disruption, but only applicable in a small subset of fractures
+• Complications include high rate of nerve irritation and DRU joint screw penetration
+■ Bone grafting or substitute
+• Filling of metaphyseal defects after reduction to length
+• Autologous is still the benchmark; however, bone substitutes becoming more common because of ease and lack of further defect or secondary donor site
+<<p.1095>>
+• Most common: Demineralized bone matrix, cadaveric cancellous bone chips, hydroxyapatite, and injectable bone cement
+Some substitutes even confer strength to the repair, especially in
+▶ osteoporotic bone
+• Use in acute treatment is controversial, with a recent literature review concluding that grafting may improve radiographic alignment or short-term outcome, but no overall inﬂuence on ﬁnal result was seen26
+▶ The American Academy of Orthopaedic Surgeons’ distal radius guidelines were “unable to recommend for or against the use of supplemental bone grafts or substitutes when using locking plates”27
+▶ Some limit its use for corrective osteotomy cases and distal radius fractures that are treated between 3 and 6 weeks after injury, as well as other extenuating circumstances which compromise the healing environment
+■ Management of the TFCC: After ﬁxation, stability of DRU joint should be assessed with the piano key test intraoperatively, which is performed as follows:
+• The forearm is in neutral position while radioulnar joint undergoes dorsal-volar shucking
+• Alternatively, the radius or ulna can be manually displaced in both dorsal and volar directions, while the other is stabilized
+• Diagnosis of a complete peripheral tear of the TFCC has a sensitivity of 0.59, speciﬁcity of 0.96, and positive predictive value of 0.9128
+• Stability on examination (negative test result): Treat with placement of a routine volar resting splint29
+• Instability of DRU joint on examination (positive test result) indicates disruption to the TFCC (Fig. 75.9)
+▶ If instability occurs in only certain positions of forearm rotation, treatment involves placement of a sugar-tong splint and/or radioulnar pinning
+Fig. 75.9 Clinical assessment of the distal with forearm in 60 degrees of radioulnar joint. supination for 6 weeks
+▶ Management of gross instability elicited in all positions, however, is based on the presence of a large ulnar styloid fracture:
+♦ If absent, direct repair of the TFCC acutely is warranted
+♦ If present, proceed with open reduction and internal ﬁxation (ORIF) of the styloid fragment and reassess the DRU joint. Continued instability warrants direct repair of TFCC as above
+■ Speciﬁc concerns30
+• Pediatric fractures:
+▶ Management guidelines diﬀer substantially, because fracture plating is highly avoided and ﬁxation is dependent on pinning
+<<p.1096>>
+▶ Many can be treated with casting alone, and have low rates of complications due to bony remodeling into appropriate anatomic orientation
+• Elderly patients:
+▶ Radiographic malunion has little eﬀect on functional outcomes. Thus, general consensus is for less aggressive treatment, because much higher degrees of displacement may be tolerated
+▶ However, elderly patients are increasingly more active. Actual, physiologic, and perceived age must be considered and management tailored to the patient. Volar plating has become more commonly used in elderly patients
+▶ If nonoperative management with immobilization is chosen, avoidance of
+ﬁnger stiﬀness is key
+ROUTINE POSTOPERATIVE CARE
+■ Immediate
+• Postoperative splint: Long-arm or sugar-tong to prevent forearm rotation
+• Digital range of motion (ROM) exercises
+■ Early
+• First follow-up: 7 to 14 days, evaluate incisions and sutures. Check reduction on radiograph
+• Convert to removable splint if favorable ﬁxation, reliable patient, and fracture pattern
+• Begin forearm rotation and gentle, active wrist motion exercises
+• If unfavorable (highly comminuted, microfragment ﬁxation): Continue in short- or long-arm cast. Consider therapy at 4 to 6 weeks
+• Evaluate with radiographs at 6 weeks
+■ Chronic
+• Occupational therapy may be beneﬁcial formally for up to 3 months
+• Therapy can progress ROM, strengthening for up to 1 year
+• Least deforming tendon forces on fracture are thought to occur with forearm in supination
+COMPLICATIONS
+■ Early
+• Overlooked associated injury
+▶ Ligamentous (most common), ulnar styloid fracture, or carpal fractures
+• Loss of reduction, with or without hardware failure
+• Infection or wound healing problem
+• Iatrogenic injury to nerve, vessel, tendon
+• Median/ulnar neuropathy, iatrogenic or postoperative carpal tunnel syndrome (CTS) (consider concomitant release in high-energy injuries or massive edema)
+• Compartment syndrome (consider concomitant fasciotomies in high-energy injuries or massive edema)
+■ Late
+• Malunion or nonunion
+• CTS
+• Chronic regional pain syndrome: Less common than previously thought (<3% at
+12 weeks)
+<<p.1097>>
+• Hypertrophic scarring
+• EPL or other tendon ruptures
+• Joint stiﬀness, tendon adhesions
+• Arthritis
+OUTCOMES
+■ Restoring volar cortical continuity may be the best predictor of ﬁnal carpal alignment at union31
+■ Percutaneous pinning versus volar locking plate ORIF
+• Volar locking plate group fared better in both functional outcome and postoperative radiographic assessment32
+■ Locking versus nonlocking volar plate ﬁxation
+• Locking plates seem to provide beneﬁts regarding surgical technique and comfort, improvement in implant anchorage (especially in osteoporotic bone), and reduced need for additional bone grafting33
+■ Wrist pain after volar locking plates
+• Volar locking plates maintained reduction; however, incidence of wrist pain was signiﬁcant. It was typically more often radial (45 vs. 25). Logistic regression showed female sex and intra-articular fracture correlated signiﬁcantly with radial-sided wrist pain34
+■ Closed reduction and plaster cast ﬁxation (CRPCF) versus external ﬁxation in patients 65 and older
+• Fractures were AO type A or C, dorsally displaced without articular step-oﬀ or gap. Though not statistically signiﬁcant, complications were more frequent in
+CRPCF group. All achieved union35
+KEY POINTS
+☑ Fractures of the distal radius are common with a bimodal distribution.
+☑ High-quality radiographic assessment is instrumental both during the evaluation at the time of injury and at follow-up treatment.
+☑ Thorough physical examination with speciﬁc attention to median nerve symptoms is paramount.
+☑ Attempts at closed reduction/casting may obviate the need for operative intervention but warrant close follow-up.
+☑ Advances in plate design, speciﬁcally volar plates with locking screws, allow maintenance of articular reduction while stabilizing comminution at the far cortex.
+☑ Assess and address a concomitant triangular ﬁbrocartilage complex injury.

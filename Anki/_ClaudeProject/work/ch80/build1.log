@@ -1,0 +1,7 @@
+# note: no numbered figures indexed for michigan 52
+figures: {'scope': ['grabb 80', 'janis 95', 'michigan 48', 'michigan 52', 'neligan V6-15', 'greens 2', 'greens 52', 'review_prs 22', 'optech P6-04', 'netter 451', 'netter 453'], 'figures': 88, 'on_card': 81, 'omitted': 7, 'open': 0, 'existing_without_image': 37}
+tables: {'scope': ['grabb 80', 'janis 95', 'michigan 48', 'michigan 52', 'neligan V6-15', 'greens 2', 'greens 52', 'review_prs 22', 'optech P6-04'], 'tables': 9, 'on_card': 9, 'omitted': 0, 'open': 0}
+ch080: NEW 52 (stem median 101, max 133) | UPDATED 164 (text-changed 66) | FAILS 0 | WARN 1
+
+FIG 37 existing chapter notes still have no image (rerun: attach one or tag Needs.Figure): BFZKnxy0dV h1dOvOsi8q K4jWytcoBv 0ywgEnPDuC b+LirtDLEL GjoHk3j7b5 8JJ/lgDZVC QDn4LYohpb +mzsqM0Amu rSXz8MUvKw Qsery3t4Ha 61aEXRtVbI 52FbbcALJG TVSylzPkZG 4aFvaEtaW1 5p7cuELBS1 V/ts+sJdCc wIxv/sdI2U XWV7c0ZzRY qGLzIB7B1T sycROs+eOE 5rAR6nW1xK Dc8fyXNc75 tLB6bs0Hkk s8LrBtiy3s vDDN8hIc7C cdjvTnlFNE Jy7Znqmju5 i4s5RN0XMA 7bz38xJF2m l3M6bVf3e1 +zVEElgVq0 Hx0OnIsRt1 iVIcHN87Z3 TWy0upqxUt sPAC0pJ9OJ 8wl5/aGmjO
+test import: {'new': 37, 'updated': 179, 'duplicate': 0, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 77076 KB

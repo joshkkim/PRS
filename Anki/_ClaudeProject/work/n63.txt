@@ -1,0 +1,588 @@
+### Neligan V6 ch. V6-3: Diagnostic imaging of the hand and wrist (PDF pp.124-152, neligan5_6)
+<<p.124>>
+SECTION I • Principles of Hand Surgery
+3
+Diagnostic imaging of the hand and wrist
+Alphonsus K.S. Chong, Janice Liao, and David M.K. Tan
+Access video content for this chapter online at Elsevier eBooks+
+In many clinical situations, an appropriately chosen and
+SYNOPSIS well-taken set of radiographs may be all the diagnostic imaging required.
+ Radiographs form the cornerstone of diagnostic imaging of the hand and wrist, and are usually the first imaging modalities performed follow-
+The key to obtaining the most information from a ing clinical evaluation. radiograph is to understand which radiographs are appropriate for each clinical situation, and how to obtain
+ The keys to obtaining the most information from radiographs are ordering the correct radiographs for the situation, and ensuring the good-quality radiographs for evaluation. radiograph is appropriately taken. Advanced imaging modalities may then be ordered to
+ A systematic and careful examination of the radiograph is necessary to provide additional information for decision-making. glean the often subtle findings in the hand and wrist. This chapter will equip the reader with practical
+ Clinical evaluation with plain radiographs often provides sufficient infor- information about the different imaging modalities mation for clinical decision-making. available for the hand and wrist.
+ Computed tomography (CT) scans, ultrasound, magnetic resonance It will start from the foundation of radiographs, covering imaging (MRI), and other advanced imaging modalities can supplement the appropriate views, how they are taken, and how best information from plain radiographs in selected situations. On occasion, to evaluate them. Following which, the advanced imaging they may be the primary imaging study performed. techniques will be described in turn, emphasizing their
+ These advanced imaging modalities allow today’s clinician to visualize applications in the hand and wrist. disorders that would previously have required open surgery or biopsy.
+Access the Historical Perspective section online at
+Elsevier eBooks+
+Introduction
+A proper and directed history-taking followed by a careful examination of both hands and wrists forms the Radiography foundation of making a clinical differential diagnosis in
+Radiography is the cornerstone in diagnostic imaging of hand conditions. the hand and wrist. It should be the first imaging modality
+Appropriate investigations are then ordered to help for the diagnosis of most hand and wrist disorders.3 The confirm the clinical diagnosis. plain radiograph is inexpensive in relation to other imaging
+Diagnostic imaging modalities are often the first-line modalities, technically easy to perform, and widely avail- investigations ordered, as many clinical conditions in the able. The correct radiograph taken in an appropriate man- hand and wrist can be seen visually. ner provides much imaging information to the attending
+Technological advances in many advanced imaging clinician. In many hand and wrist conditions, radiography modalities like ultrasound, computed tomography (CT), may also be the only imaging modality required for defini- and magnetic resonance imaging (MRI), have led to them tive diagnosis and assessment. being applied for use in the hand and wrist. This increases clinician choices for diagnostic imaging of a suspected clinical condition.
+Evaluation of the hand
+The radiograph, despite its simplicity and age, still forms The three basic radiographs to evaluate the hand are: postero- the foundation of imaging of hand and wrist conditions. anterior (PA), oblique, and true lateral views. The radiographs
+
+<<p.125>>
+Historical perspective 70.e1
+CT, MRI, and ultrasound are advanced imaging technologies
+Historical perspective that have become widely adopted for musculoskeletal imag- ing, including the hand and wrist. Improvements in hardware
+The origins of diagnostic radiology are of particular signifi- technology, software, and imaging protocols have resulted in cance to hand surgery. The first radiograph of human anatomy improved imaging of bone, joints, and soft tissue. These tech- after the discovery of X-rays by Wilhelm Conrad Roentgen nologies have enabled detailed visualization and assessment of was that of his wife’s hand in 1895. The medical community the musculoskeletal system and its disorders in a noninvasive was quick to see the potential applications of this technology, manner. Prior to these technologies, many of these disorders and radiographs were rapidly adopted for clinical use. As a would have required open surgery or biopsy for diagnosis. result, Roentgen is considered the father of diagnostic radiol- Improvements in imaging modalities and technology are ogy, and his discovery led him to win the first Nobel Prize in only part of the equation for the advances made in muscu-
+Physics in 1901. loskeletal imaging. Equally important has been the parallel
+Plain X-ray radiographs are still the first-line imaging development of musculoskeletal radiology as a distinct sub- modality for the diagnosis of most hand and wrist disor- specialty.1,2 The dedication of musculoskeletal radiologists has ders. Plain film radiography has progressed from a tedious been instrumental in developing their field, and subspecialty process using an acetate-based film to one that applies dig- training of future musculoskeletal radiologists. These radiolo- ital technology. In newer facilities, widespread adoption of gists can better appreciate the often subtle findings on imaging, digital technology has led to radiographs that are not printed leading to improved diagnosis. This has translated to earlier on film, but viewed on the computer screen. Beyond technol- and more effective clinical care and improved outcomes. ogy, the development of special views through positioning of Musculoskeletal radiology continues to progress at a rapid the patient or machine, and stress application, has enabled pace as both a clinical specialty and in technological advances. improvements in imaging of specific disorders. The develop- Building on its strong foundations, musculoskeletal imaging ment of water-soluble contrast dyes allowed the use of X-rays will continue to be a crucial pillar in the diagnosis and assess- to perform arthrography. ment of hand and wrist disorders.
+
+<<p.126>>
+Radiography 71 should be performed in a standardized fashion to allow proper In hand radiographs, begin by assessing the overall align- evaluation (Figs. 3.1 & 3.2). Specialized views are required to ment of the metacarpals and phalanges. The individual assess specific areas not well seen in the above views. The PA bones should then be evaluated in terms of cortical shape hand view provides a useful overview of the skeletal structure and integrity, as well as bony quality. Fractures are usually of the hand. Fractures, osseous tumors, and even soft-tissue easy to detect, although a careful review is necessary in masses (Fig. 3.3) can be seen on this view. The oblique view of the case of undisplaced or minimally displaced fractures. the hand is useful to assess the metacarpals, as a true lateral Osseous tumors are identified by an area of different lucency view of the hand will lead to an overlapping of the second to in the bone. There may be changes in the outline of the bone. fifth metacarpals. In the common boxer’s or fifth metacarpal Enchondromas are common benign bony tumors in the neck fracture, this view allows an assessment of the amount of hand. They can result in pathological fractures, so an assess- angulation of the fracture. ment of the bone for such pathology should be done, partic- ularly if the trauma resulting in the injury is trivial (Fig. 3.4).
+Incident beam of X-ray perpendicular Osteomyelitis typically occurs in the hand following open to the X-ray cassette injuries (Fig. 3.5).
+The joints should then be assessed, starting from the
+Beam direction and central position: carpometacarpal joints (CMCJs) and working distally. The
+A Wrist PA – centered over capitate
+B Hand PA – centered over 3rd metacarpal
+CMCJs may be dislocated following injury. These injuries are midshaft uncommon but are difficult to diagnose. In a normal hand
+X-ray the second to fifth CMCJs should be clearly visible
+Shoulder abducted 90º on the PA view (Fig. 3.6).4 The loss of these features in the second to fifth CMCJs is usually due to a fracture disloca-
+Elbow flexed 90º tion of one or more of the CMCJs. However, an improperly performed hand radiograph can also give this impression.
+Fisher et al. described a systematic approach to evaluating the PA view of the hand for dislocations of the fourth and fifth CMCJs.4 In subluxation of the fifth CMCJ, the base of the fifth metacarpal is usually offset ulnarly compared to the hamate (Fig. 3.7). Several views have been suggested to con- firm this diagnosis. The true lateral of the hand provides a useful way to assess the CMCJ for any signs of dislocation and oblique views may also be helpful5,6; if the diagnosis is
+Figure 3.1 The posteroanterior (PA) radiograph of the hand and wrist is taken in the position shown. For the hand radiograph, the beam is centered over the midshaft of the third metacarpal. For the wrist radiograph, it is centered over the capitate.
+Incident beam of X-ray perpendicular to the X-ray cassette and centered over the third metacarpophalangeal joint
+Thumb and index fingertip brought close; Forearm resting on table and hand lies in 45º of pronation pronated, radius, and third metacarpal collinear
+Figure 3.2 The oblique hand radiograph is taken with the hand positioned as shown. Figure 3.3 This female patient presented with a soft-tissue mass over the ulnar side
+This position provides a good non-overlapping view of the metacarpals. The view is of the middle finger. The radiograph shows the outline of the soft-tissue mass with not adequate for assessment of the digits; separate lateral views of the digits should scalloping of the ulnar border of the middle phalanx. Histology of the mass showed be performed if necessary. this to be a pigmented villonodular synovitis.
+
+<<p.127>>
+72 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist
+Figure 3.4 This nurse presented with pain at the base of her right ring finger after transferring a patient from his bed to a chair. The radiograph shows a partial articular Figure 3.6 In a normal hand radiograph, the second to fifth carpometacarpal joints fracture of the base of the proximal phalanx of the right ring finger. The area of should be well visualized, as shown. The articular surfaces should be profiled without lucency just at the fracture site and minor trauma were suspicious for a pathological overlap, parallel to each other, and have distinct cortical rims. fracture. still uncertain, a CT scan of the hand including the CMCJs will confirm the diagnosis.7 The more distal joints are then evaluated, from the metacarpophalangeal joints to the prox- imal interphalangeal joints and distal interphalangeal joints.
+A normal joint should be completely congruent with a visi- ble joint space.
+Osteoarthritis commonly affects the interphalangeal joints and thumb CMCJs. It is often demonstrable on radiographs by narrowing of the joint space, subchondral sclerosis, osteo- phytes, and deformity (Fig. 3.8).
+Special views in the hand (Box 3.1)
+A true lateral radiograph of the finger is needed to complete an assessment of the digit. Hand radiographs alone are insuf- ficient for assessment. This is because the oblique view of the hand does not provide an adequate lateral profile of the digit and interphalangeal joint spaces to supplement the PA view. With only a PA view, subtle fractures, fracture displace- ment, or joint subluxation of the fingers may not be apparent.
+Metacarpal head fractures may also be difficult to assess and the Brewerton view8 will give additional information to the standard hand radiographs.
+To assess the thumb, specialized views are also neces- sary as the thumb lies in an oblique plane relative to the
+Figure 3.5 This elderly man presented with increasing pain and redness in the finger. The radiograph shows a destructive lesion of the distal phalanx and head of other digits in the usual hand radiograph. A true PA and the middle phalanx. This is consistent with osteomyelitis. A differential diagnosis lateral view of the thumb is obtained to allow proper radio- would be that of a malignant bone tumor. These are much rarer, and usually due to graphic assessment of the thumb. One common condition metastatic disease in terminally ill patients. in the thumb for which radiographs are performed is that
+
+<<p.128>>
+Radiography 73
+Figure 3.7 This radiograph shows a dislocation of the fifth carpometacarpal joint. Note the ulnar offset of the fifth metacarpal with loss of the normal articular space.
+BOX 3.1 Special hand and thumb views
+Brewerton view
+Purpose: To obtain tangential views of the metacarpal heads – for evaluation of metacarpal head fractures and erosive changes in rheumatoid arthritis
+Positioning: With the palm facing up, the MCPJs are flexed 65° with the posterior aspect of the fingers in contact with the cassette, and beam angled at 15° from the ulnar side of the hand
+Betts/Gedda view
+Purpose: To obtain a true lateral view of the TMCJ, and see the trape- zium in profile
+Positioning: Palm of the hand must be placed flat on the cassette with the hand and forearm pronated, with the beam is then directed
+5–10° distal to proximal
+Robert's view
+Purpose: To obtain a true AP view of the TMCJ
+Positioning: The hand and forearm is hyperpronated such that the dorsum of the thumb lies on the cassette, with the beam angled 15° from the vertical
+Betts view will allow all four articulations of the trapezium to be visible without overlap (Fig. 3.10).
+Figure 3.8 Osteoarthritis of the distal interphalangeal joints of middle and ring fingers. The ulnar collateral ligament of the thumb metacarpopha-
+There is loss of joint space, and osteophytes are clearly seen on this lateral view. langeal joint is commonly injured in forceful thumb abduc- tion. Less commonly the radial collateral ligament may also of basal joint or trapeziometacarpal joint (TMCJ) arthritis be injured. Lateral stress application during the posteroante- (Fig. 3.9). This condition is graded radiologically using the rior thumb radiograph can be helpful to assess if the ligament
+Eaton classification.9 The irregular saddle shape of the tra- injuries are complete or partial. Ultrasonography and MRI are pezium makes visualization of the bone difficult, and the alternatives to assess this injury.10,11
+
+<<p.129>>
+74 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist
+Figure 3.9 The trapeziometacarpal joint shows narrowing of the joint space with osteophytes and joint subluxation.
+Pediatric hand radiographs methodical assessment of the bones, joints, and overall align- ment of the wrist is necessary.
+Evaluation of the pediatric hand, especially after injury, is often Obtaining proper views for wrist radiographs (see Fig. 3.1; more difficult than in adults. All carpal bones and epiphyses in Fig. 3.13; see Fig. 3.18) requires careful positioning which may the hand lack ossification in the newborn. The ossification cen- be difficult to achieve in patients with pain or limitations in ters then appear in a well-recognized sequence,12 as detailed in motion of the affected upper limb (Box 3.2).
+Table 3.1. The staggered ossification of the various carpal bones The wrist radiograph is first evaluated by checking the (Fig. 3.11) and the presence of the growth plate may confuse the overall alignment of the bones of the wrist, starting with the examiner as to whether a fracture is present or not. distal radius and ulna, progressing to the carpal bones and
+A misdiagnosis rate of 8% for pediatric hand fractures metacarpal bases. Gilula described three smooth arcs made by was found in one study.13 There are several reasons for this. the articular surfaces of the proximal and distal carpal row
+Clinical evaluation in children is more difficult, the more so bones in a normal wrist PA radiograph (Fig. 3.14).17 A loss of the younger the child. It may not be possible to localize the site the normal contour usually indicates a disruption in the nor- of the problem clearly, e.g., the site of injury following trauma. mal arrangement of these carpal bones. A common cause of
+Proper standardized views may also be difficult to obtain. this is a perilunate dislocation (Fig. 3.15). Lunotriquetral (LT)
+Other reasons for misdiagnosis include missing additional dissociation is another cause of the loss of the normal Gilula’s fractures and using an X-ray that was obscured by dress- lines. Care must be taken when interpreting these findings in ings.13 When the clinical suspicion remains high and the films an asymptomatic patient as radial or ulnar deviation of the obtained are inadequate, the radiograph should be repeated, wrist can introduce a break in the arcs.3,18 either the same day or at another time when the patient is The overall relationship between the different bones can more cooperative. Similar views taken of the opposite unin- also be assessed using two common parameters: the carpal jured limb are also helpful for evaluation. height ratio and ulnar variance. These provide a quantitative
+Growth plate-related injuries are common in children. assessment of the structural integrity of the carpal rows, and
+These injuries can be classified according to the system the relationship of the distal radius and ulna articular sur- described by Salter and Harris (Fig. 3.12).14 The Salter–Harris faces, respectively. type II fracture injury is the most common type of growth The carpal height ratio (Fig. 3.16)19,20 gives a measure of the plate injury seen in the hand. distance between the distal articular surface of the radius to the proximal articular surface of the third metacarpal base. A
+Wrist evaluation loss of this distance is seen in collapse of a carpal bone, for example Kienbock’s disease (avascular necrosis [AVN] of the
+A properly performed set of orthogonal wrist radiographs lunate) or in malrotation of the carpal bones, for example in forms the basis of an effective evaluation of the wrist.15,16 rheumatoid arthritis or scapholunate (SL) dissociation. A ratio
+This is especially important when indices are being measured. is used instead of actual dimensions to correct for variability
+The wrist has numerous asymmetrically arranged bones, so a in carpal bone sizes.
+
+<<p.130>>
+Radiography 75
+Table 3.1 Appearance of ossification centers and fusion of epiphyses in children
+Females Males
+Appearance of capitate and hamate 3 months 3 months
+Appearance of distal radius 10 months 1 year 3 ossification center months
+Appearance of phalanges and 10 months 14 months metacarpal ossification center to 2 years to 3 years
+Fusion of phalangeal and metacarpal 13–15 years 14–16 years epiphyses
+Fusion of distal radius and ulna 15–17 years 17–19 years epiphyses
+A
+Commonest order of ossification:
+1 Capitate
+2 Hamate
+3 Triquetrum 7
+2 1 6
+4 Lunate
+5 Scaphoid 3 5
+6 Trapezium 8
+4
+7 Trapezoid
+8 Pisiform
+Figure 3.11 Commonest order of ossification: capitate, hamate, triquetrum, lunate, scaphoid, trapezium, trapezoid, and pisiform. Note the position of the growth plates
+B on the proximal ends of the phalanges and first metacarpal. In the remaining ulnar four metacarpals, the growth plate is on the distal end of the bone.
+Figure 3.10 (A) Hand radiograph showing a trapezium fracture. (B) The Bett’s view demonstrates the trapezial fracture and the step in the articular surface clearly.
+A proper PA and lateral radiograph of the wrist (Fig. 3.18; see Fig. 3.13) is the first necessary imaging for the evalua-
+The ulnar variance provides a measure of the height differ- tion of a suspected distal radioulnar joint (DRUJ) instability. ence between distal radius and ulnar articular surfaces. There Radiographic findings associated with this injury include wid- are several ways to measure the ulnar variance.21,22 We pre- ening of the DRUJ, a fracture of the ulnar styloid base, or a dis- fer the technique of the perpendiculars (Fig. 3.17). It is easy placed fracture from the ulnar fovea. On the lateral view, there to perform and has been shown to have higher intra- and is loss of the normal radioulnar overlap. A comparison radio- interobserver reliability.23,24 graph of the contralateral normal wrist is helpful if the findings
+
+<<p.131>>
+76 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist are unclear. The application of volar or dorsal-directed stress is on the usual wrist views as loss of the normal relationships also helpful in cases of suspected DRUJ instability (Fig. 3.19). between the carpal bones. In SL instability, this is typically
+Scaphoid fractures are the commonest carpal fracture. The seen as a dorsal intercalated segmental instability deformity shape of the scaphoid bone does not lend itself well to evalu- (Fig. 3.22) with an increase in the SL angle, and dorsal tilt in ation by just two orthogonal views, so a “scaphoid series” of the radiolunate angles (Fig. 3.23). However, in milder forms of
+X-rays is usually done (Fig. 3.20 and Box 3.3).
+Fractures of the hook of the hamate are uncommon but dis- abling. A carpal tunnel view is helpful to diagnose this injury BOX 3.2 Assessing quality of wrist radiographs (Fig. 3.21), although a CT scan can also provide the definitive There are criteria for acceptable wrist views. The posteranterior (PA) diagnosis. view is assessed using the position of the ulnar styloid and extensor
+Injuries to the wrist ligaments, for example the SL ligament, carpi ulnaris tendon groove.15 The lateral view is assessed using the can lead to carpal instability. In severe cases, this can be seen radioulnar overlap and scaphopisocapitate relationships.16
+A B C
+Most common
+3
+2
+1
+D E
+Crush injury of growth plate
+Figure 3.14 In a normal posteroanterior wrist radiograph, three smooth curved non-overlapping lines can be drawn on the proximal and distal cortical surfaces of
+Figure 3.12 (A–E) The Salter–Harris classification of epiphyseal plate injuries. the proximal carpal bones (lines 1 and 2) and proximal surface of the distal carpal (Redrawn after Salter RB, Harris R. Injuries involving the epiphyseal plate. J Bone row (line 3). A disruption or step-off indicates a loss of the normal carpal bone
+Joint Surg Am. 1963;45:587–621.) relationships.
+Figure 3.13 Normal wrist radiograph. (A) In the posteroanterior view, note the lateral position of the ulnar styloid and position of the extensor carpi ulnaris groove. It lies radial to the straight line that passes tangential to the radial edge of the ulnar styloid at the fovea.
+A B This indicates a good posteroanterior view. (B) On the lateral view, there is good radioulnar overlap.
+
+<<p.132>>
+Radiography 77
+2 Perpendicular to 3 Level of ulna axis through volar distal cortical rim ulnar sclerotic rim Ulnar variance line of distal radius
+1 Longitudinal axis of radius
+Figure 3.17 Ulnar variance is measured on a true neutral posteroanterior view of the wrist. First (1) a line along the longitudinal axis of the radius is drawn. Next (2) a line perpendicular to this line through the volar ulnar sclerotic rim of the distal radius is drawn. Finally (3) a line parallel to this second line at the level of the distal cortical rim of the ulna is drawn. The distance between these two parallel lines is the ulnar variance.
+Beam direction
+Figure 3.15 This radiograph shows a perilunate fracture dislocation with disruption of the normal smooth carpal arcs. There are associated radioulnar shaft fractures.
+Elbow flexed 90º X-ray cassette Wrist neutral – Radius, wrist and
+L1 no palmar or 3rd metacarpal dorsiflexion collinear
+Figure 3.18 A true lateral view of wrist is taken in the position shown.
+L2 rL1
+Wrist evaluation in distal radius fractures
+Distal radius fractures are the commonest fractures encoun-
+CR tered in the emergency room.25 Loss of the normal distal radius indices (Figs. 3.26 & 3.27) due to fracture displacement can affect final outcome. Unstable and displaced fractures
+Figure 3.16 (1) Carpal height ratio = carpal height (L2)/third metacarpal length are commonly treated with plates and screws. Screws placed (L1). Normal is 0.54 ± 0.03. (2) Revised carpal height ratio = carpal height (L2)/ subchondrally offer the greatest rigidity in fixation. However, heights of capitate (rL1). (3) Capitate–radius index (CR). This is the shortest line conventional wrist views do not allow accurate assessment of between two eccentric arches of the carpal rows. The line is moved until the shortest screw position, especially when a distal fracture line compels distance is measured. Mean CR index 0.999 ± 0.034. Values less than 0.92 are the surgeon to place the screws in close proximity to the radio- abnormal. carpal joint. This is because standard views do not compen- sate for the normal anatomic tilt of the radius. Radiographs instability, application of loads and/or positioning of the wrist angled 22° lateral and 11° posteroanterior (Fig. 3.28) enable are necessary to bring out these dynamic changes in carpal rela- tangential X-ray exposure to the articular surface and facil- tionships. The clenched-fist PA series of the wrist is one tech- itate this assessment after fixation. With increasing using of nique used to diagnose dynamic carpal instability (Fig. 3.24). volar plates for treatment of distal radius fractures, extensor
+Ulnar abutment syndrome is a common cause of ulnar- tendon rupture from screw protrusion dorsally is a concern. sided wrist pain. The use of a clenched-fist pronated view of Detection of dorsal screw protrusion from a lateral X-ray the wrist enhances the ulnar variance and may demonstrate has a sensitivity of only 56%,26 and on average, protrusion the abutment (Fig. 3.25).24 of the radial-most screw can only be detected at a minimum
+
+<<p.133>>
+78 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist
+Ultrasound uses the acoustic properties of generated sound waves to form images.32 An ultrasound transducer generates the sound waves in pulses. When the transducer is applied over the surface of the part to be examined, the sound waves pass through tissues. At the junction of two tissues, an acous- tic interface occurs. When the sound waves meet an acoustic interface, some of the sound wave energy is reflected, while the rest continues to be transmitted deeper. The greater the differences in material properties of the adjacent tissues, the more energy is reflected. The reflected sound wave is received in the transducer. This is then converted to an electrical sig- nal for processing. The greater the sound reflected, the larger the amplitude of the reflected wave, and consequently, the brighter the image. The primary mode used in hand surgery is the B-mode where two dimensional images are created by simultaneous scanning the area of interest with a linear array of transducers. This provides a cross-sectional image with the horizonal and vertical directions corresponding to the real distances in tissue and the grayscale corresponding to the echo strength.
+Masses
+In assessment of masses, ultrasound is most useful for dif- ferentiating ganglia from other solid masses in the wrist.
+To detect the presence and nature of blood vessels within a mass such as a vascular malformation, the Doppler mode is
+Figure 3.19 Stress view: true lateral of the wrist. Notice the loss of radioulnar overlap due to the dorsal subluxation of the distal radioulnar joint. The pisiform lies used. The Doppler effect occurs when there is relative motion between the volar aspect of the scaphoid and capitate, so the view is accurate. between the sound’s source (blood flow) and the receiver.
+When blood flow moves toward a receiver, a higher-pitch sound is produced. When blood flows away from the receiver, of 6.5 mm of protrusion.27 Special X-ray views can be done to a lower-pitch sound is produced. Color Doppler produces a improve detection of screw protrusion (Box 3.4 and Fig. 3.29). color-coded map to superimpose onto a B-mode image. As
+The availability of fluoroscopy in many clinics and operat- ganglions are the most common wrist and hand mass, the use ing rooms allows the dynamic assessment of many hand and of ultrasound is more informative than plain radiographs and wrist conditions. Smaller, lower cost, and lower radiation28 sufficient imaging assessment, unless atypical features (het- mini C-arms have also lowered the barrier to acquiring such erogeneity, solid lesions) are found. In the latter case, MRI facilities. The clinician can operate the C-arm to obtain the best should be performed.33 view and view changes in the relationships of the bones “live” with motion, loading, or application of stress. Fluoroscopy is Injuries and degenerative conditions helpful for assessing carpal instability, including SL injuries29 (Video 3.1 ) and midcarpal instability (Video 3.2 ), guiding Ultrasound is helpful for various tendon, pulley, and ligament percutaneous insertion of implants, and assessing the position injuries and for degenerative conditions such as trigger finger of implants.30 and DeQuervain’s tenosynovitis.34 For example, trigger finger is usually easily diagnosed by clinical examination. However, in certain situations, e.g., grade 1 trigger or triggering in atyp- ical patients (e.g., young patients or where a mass effect is sus-
+Ultrasonography pected), ultrasound can both diagnose the trigger and reveal any underlying cause.35 In trigger finger, ultrasound has also been
+Introduction used to guide steroid injection and percutaneous release.36,37
+Carpal ligament injuries and triangular fibrocartilage
+Ultrasound is widely used in hand surgery. The ultra-high fre- (TFCC) tears can be assessed using ultrasonography.38 For quency probes and smaller probe sizes allow higher-quality TFCC tears, ultrasonography has been shown to have good images of the hand and wrist (Video 3.3 ).31 Ultrasound’s correlation with MRI.39 safety, portability, and relatively low cost have supported The Stener lesion is an important surgical indication in the wider adoption.32 acute ulnar collateral ligament injury of the thumb metacarpo-
+Beyond its accessibility and lack of radiation exposure, phalangeal joint. Ultrasound has been shown to be excellent at one additional advantage of ultrasound over other forms of differentiating Stener lesions from non-displaced UCL tears.40 advanced imaging, like CT scanning or MRI, is that it allows One major advantage of musculoskeletal ultrasound is the dynamic and real-time assessment. The addition of Doppler ability to do real-time and dynamic assessments. An area in the imaging enhances the information provided by the ultra- hand and wrist where this is particularly useful is in the assess- sound study.31 ment of tendons. For example, flexor tendon bowstringing due
+
+<<p.134>>
+Ultrasonography 79
+Figure 3.20 Scaphoid series to assess for a scaphoid fracture. Notice the fracture is best seen in the scaphoid view on the lower left corner of the series. carpal tunnel syndrome, with changes in the echogenicity of
+BOX 3.3 Scaphoid series the nerve. The most consistent finding across the studies is
+The scaphoid view of the wrist addresses the normal foreshortening the increase of the cross-sectional area of the median nerve of the scaphoid seen on the conventional posteroanterior (PA) wrist at the level of the pisiform bone.41 Although nerve conduc- radiograph. The view is taken with the wrist ulnarly deviated and the tion studies have been shown to have greater diagnostic sen-
+X-ray tube angled 20–30°. Several other views are helpful for assess- sitivity than ultrasound, the high positive predictive value of ment of the scaphoid: a pronated oblique view (to view the distal third ultrasound makes it suitable as a screening test.42 Ultrasound and tubercle of the scaphoid better), a supinated view (to assess the is also useful for clinical assessment if other causes of carpal dorsoradial ridge of scaphoid and pisiotriquetral articulation), and a lateral view to help assess a humpback deformity. tunnel syndrome are suspected (e.g., mass lesions in the car- pal tunnel or tenosynovitis).
+Disadvantages to pulley rupture can be dynamically demonstrated on ultra- sound by the patient. Tendinopathies, partial and complete ten- Ultrasound has its disadvantages (Table 3.2). It only allows a don tears, or lacerations can also be demonstrated (Fig. 3.30). small field of view, so is best used for a focused examination of a small area. Differentiation of different soft-tissue tumors
+Compressive neuropathies of the hand and wrist, apart from ganglia, is also inadequate.43
+However, with ganglion being the most common cause of
+Ultrasonography of the carpal tunnel may be helpful to assess tumors in the hand, ultrasound would be an ideal first-line compressive neuropathies. The median nerve is enlarged in investigation.
+
+<<p.135>>
+80 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist
+L C
+S
+R
+P
+HH A B C D
+Tz
+Dorsal tilt
+A Normal 30–80º Normal is ±15º of >15º DISI
+E F G
+Scapholunate angle Capitolunate angle Radiolunate angle
+Figure 3.23 Carpal indices. Axes are drawn based on the true lateral wrist radiograph. (A) The scaphoid (S) is represented by a tangential line that connects the two palmar convexities of the bone. (B) The lunate (L) axis is perpendicular to a line
+B that joins the two distal horns of the bone. (C) The capitate (C) axis is determined by the center of the two proximal and distal articular surfaces. (D) The axis of the
+Figure 3.21 (A) Carpal tunnel view of the wrist demonstrating several structures: radius (R) is obtained by tracing perpendicular lines to its distal third and connecting trapezium (Tz), pisiform (P), and hook of hamate (HH). A fracture across the hook of the center of these lines. (E) Normal scapholunate angles. (F) Normal capitolunate the hamate is indicated by the black arrow. The trapezial ridge (indicated by white angles. (G) Normal radiolunate angles. DISI, dorsal intercalated segmental instability. arrow) is an unusual site for fractures that is best seen on this projection. (B) Same patient with carpal tunnel view of the same wrist following open reduction and screw fixation. Notice that the fracture line is no longer visible.
+A B
+Figure 3.22 DISI is the acronym for dorsal intercalated segmental instability. The term “intercalated segment” refers to the proximal carpal row bones. (A) This row has no direct musculotendinous insertions, hence it is “intercalated”. “Dorsal” refers to the dorsiflexion of the lunate seen in the radiograph. A scapholunate dissociation is the commonest cause of a DISI deformity, and will show an increased scapholunate angle as above. (B) On the posteroanterior view, the scaphoid will appear flexed and foreshortened with a positive cortical ring sign as seen.
+
+<<p.136>>
+Ultrasonography 81
+A B
+Figure 3.24 These radiographs show a patient with dynamic scapholunate instability. The scapholunate interval is normal on an unloaded wrist (A), but widens on clenching the fist (B).
+A B
+Figure 3.25 This patient presented with signs and symptoms of ulnar carpal abutment. The positive ulnar variance (A) is increased with the pronated clenched-fist view (B).
+
+<<p.137>>
+82 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist
+Incident beam of X-ray perpendicular
+B
+A to the X-ray cassette and centered
+C over the wrist joint
+PA wrist PA wrist Lateral wrist
+A: Radial height. Normal = 11–12mm, Range = 8–18mm
+B: Radial inclination. Normal = 22–23º, Range = 13–30º
+C: Volar tilt. Normal = 11–12º, Range = 0–28º
+X-ray cassette Firm soft radiolucent support
+Figure 3.26 Normal distal radius indices. PA, Posteroanterior. inclining elbow at 22º to horizontal
+Figure 3.28 Position of the limb and direction of X-ray beam for an anatomical tilt lateral view of the distal radius. This view is very helpful for assessing screw position when applying plates and screws close to the articular surface in distal radius fractures.
+Figure 3.27 Distal radius fracture with loss of the normal radial height, inclination, and volar tilt.
+The problem of anisotropy can lead to reduced echoge- reduce intra- and inter-rater variation45 and incorporation of nicity when tendons are being imaged. Anisotropy is a phe- intelligent systems to aid diagnosis.46 nomenon where the echogenicity of the tendon changes when the incidence of the sound beam changes. This can lead to Ultrasound at the bedside the operator mistaking anisotropy for pathology like tendon degeneration. A careful complete assessment of suspected Clinician-operated ultrasound assessment is gaining trac- tendon lesions will detect this phenomenon.44 tion.32 Point-of-care ultrasound is more accessible than ever,
+Although ultrasound is operator-dependent, this deficiency with the availability of highly portable, high-resolution, and can be mitigated by having well-defined scanning protocols to affordable ultrasound machines. Current portable ultrasound
+
+<<p.138>>
+Ultrasonography 83 devices come in a range of sizes, budgets, and features that will
+BOX 3.4 Additional views for assessment of dorsal screw penetration fit different practices, and are effective in trained persons.47 At from distal radius the most compact end, the device consists of just a probe that
+Supinated can integrate with a smartphone or tablet, making it truly a stethoscope replacement. A key limiting factor in wider adop-
+This view aligns the X-ray beam to the radial side of the dorsal cortex, allowing easier detection of prominent screws in the first and second tion of ultrasound at consults is clinician competency in ultra- dorsal compartment. sound use. A short training exposure has been shown to be sufficient to teach specific competencies,48 but for a wider skill
+Pronated repertoire, comprehensive training and supervised practice is
+This view aligns the X-ray beam to the dorsal-ulnar corner of the distal necessary. The availability of simulators and online training radius and allow easier detection of prominent screws in the fourth courses lowers the bar for individuals interested in acquiring extensor compartment. these skills.
+Dorsal horizon view
+This view is done with the wrist hyperflexed and the X-ray beam aimed along the longitudinal axis of the radius.
+A
+B
+Figure 3.29 (A) Standard PA and lateral wrist X-rays showing a distal radius
+C fracture post-fixation. (B) Supination and pronation views showing dorsal screw penetration. (C) Dorsal horizon view showing dorsal screw penetration.
+
+<<p.139>>
+84 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist
+Table 3.2 Advantages and disadvantages of ultrasound
+Advantages Disadvantages
+• No ionizing radiation • Very limited field of view
+• Allows real-time and dynamic • Limited penetration assessment by operator • Highly operator-
+• Not affected by metallic implants dependent
+• Able to guide procedures • Limited usefulness for
+• Relatively cheap to acquire and assessment of soft- operate tissue masses
+Table 3.3 Advantages and disadvantages of computed tomography (CT)
+Advantages Disadvantages
+• Quick scanning with modern machines • Inferior to magnetic
+A • Capacity to image in any anatomic resonance imaging plane (multiplanar imaging) and three- for imaging of soft dimensional reconstruction tissue
+• Excellent for assessing complex or • Requires expose to poorly visualized fractures in the hand ionizing radiation and wrist • Prone to artifacts
+• CT angiography can be performed at from patient the same sitting to assess the vascular movement and tree implants
+Fractures and dislocations
+CT is useful in evaluation of the hand and wrist for bony and joint injuries that are not well visualized or assessed using radiographs. Examples of these include scaphoid fractures,
+CMC joint injuries (see discussion in radiography section, above), and other articular fractures (Fig. 3.31).
+Scaphoid fractures are often difficult to detect on plain radiology after an acute injury. A repeat radiograph several weeks later or other radiological investigations like CT scan,
+MRI, and bone scans are often employed to detect an occult scaphoid fracture.49 In one study, multidetector CT was shown
+B to be as effective as MRI in the detection of such occult frac-
+Figure 3.30 This patient presented with difficulty in finger flexion after an injury. tures.50 In the management of scaphoid fractures, CT scan is
+Ultrasonography showed a partial tear of flexor tendon at the level of the head of useful in evaluating fracture union,51 as plain radiography middle phalanx, more obvious on flexion against resistance (dark area, arrowed on has been shown to have poor interobserver agreement for longitudinal section (B) and between calipers on transverse section (A)). (Courtesy assessing scaphoid union.52 CT scans along the long axis of of Dr. Ian Tsou, Singapore.) the scaphoid53 improve the ability to evaluate the scaphoid for fractures, and assess for any displacement or humpback deformity.54 CT scan is also useful for the evaluation of other carpal fractures.55
+Wrist radiographs provide a first evaluation of the distal
+Computed tomography radius fractures. In an acute fracture, patient positioning is hindered by pain, and suboptimal radiographs are common.
+CT is a key advanced imaging modality for the assessment Radiography can over- and underestimate the articular step- of hand and wrist disorders, particularly those affecting the off in 30% of intra-articular fractures.56 CT scans of the wrist bones and joints. Advances in CT scanning technology have can improve assessment, which has an impact on clinical deci- resulted in shorter scanning times, and allow manipulation sion-making (Fig. 3.32). CT scanning and three-dimensional and reformatting of the CT data for image reconstruction in reconstruction are also helpful in complex fractures of the dis- multiple planes and the development of three-dimensional tal radius and ulna to help in surgical planning. In distal radius images. The advantages and disadvantages of CT are shown malunion, CT is recommended to assess the deformity57 and in Table 3.3. as a basis for computer-assisted surgical techniques.58,59
+
+<<p.140>>
+Magnetic resonance imaging 85
+A
+Figure 3.32 Coronal computed tomography (CT) image of distal radius fracture.
+Extension into the radiocarpal joint is seen here but not on the plain radiograph. CT is helpful for the assessment of intra-articular distal radius fractures with respect to articular involvement and incongruity, fragment number, and fragment orientation.
+B
+Figure 3.31 This displaced fracture of the radial condyle of the proximal phalanx (small finger) is well visualized on the computed tomography (A) and (B), but obscured on plain radiograph. There is a concomitant fracture of phalanx base, seen in (B).
+CT is also helpful in suspected DRUJ instability. A proper
+Figure 3.33 Axial computed tomography cut of distal radioulnar joint in neutral lateral view of the wrist is the key initial imaging. There are position shows dorsal subluxation of the left joint (right image). This can be several pitfalls associated with this. Proper positioning of the quantified by the use of indices. wrist for a proper lateral wrist radiograph or stress views may not be possible because of pain or other factors. The instability may be subtle, manifesting only in certain wrist techniques can be used to limit these artifacts, but often at the positions or under load. Bilateral axial cut CT scans of the cost of resolution at the site of interest.66 wrists in the neutral, pronated, and supinated position pro- The usefulness of CT is often enhanced when coupled with vide critical information to allow better evaluation of these volume-rendering techniques. These allow clearer imaging of injuries (Fig. 3.33). For CT evaluation of DRUJ instability, dif- subtle fractures and complex injuries. They are also helpful in ferent radiographic parameters have been described.60–63 Our the evaluation of suspected infections or neoplastic disease. institution uses the subluxation ratio method described by After operative fixation of fractures, volume rendering can
+Park and Kim.64 improve the quality of imaging by eliminating streak arti- facts.67 Using intravenous contrast, CT angiography can be
+Other applications of CT performed (see section on vascular imaging techniques for the upper extremity, below).
+CT is also helpful for the evaluation of bony tumors in the hand.
+CT can help characterize the bony tumor and assess for bony destruction. In these situations, MRI is often complementary. Magnetic resonance imaging
+Fine-cut CTs are the modality of choice for osteoid osteoma.65
+There are limitations to the use of CT. Soft-tissue resolution MRI of the hand and wrist has come to the forefront in the is limited, so it is less useful than MRI for imaging soft-tissue last decade. It is the preferred modality for imaging soft tis- disorders. Artifacts from various sources, including patient sue, particularly those associated with trauma and neoplas- movement and metal implants, hinder evaluation. Software tic conditions. Larger and more powerful magnets, improved
+
+<<p.141>>
+86 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist
+Table 3.4 Advantages and disadvantages of magnetic Table 3.5 Signal intensities of tissues on T1- and T2-weighted resonance imaging (MRI) magnetic resonance images
+Advantages Disadvantages Signal T1- Signal T2-
+Tissue weighted image weighted image
+• Capacity to image in any • The high cost of anatomic plane (multiplanar equipment Fluid (free water) Low High imaging) • Image artifacts Fluid (proteinaceous) Intermediate High
+• High soft-tissue contrast with from motion and
+Fat High High indication of tissue composition ferromagnetic objects
+• No ionizing radiation • Inferior to computed Muscle Intermediate Intermediate
+• Acquisition of three-dimensional tomography for imaging Cartilage Intermediate High volume data using gradient echo of cortical bone
+Cortical bone Low Low sequences • Contraindicated in
+• Non-invasive imaging of blood patients with cardiac Bone marrow (yellow) High Intermediate vessels and other structures pacemakers, aneurysm Bone marrow (red) Low Intermediate without the use of contrast (e.g., clips, metallic foreign
+MR arthrography) body, claustrophobia
+T1 and T2 relaxation times. Hence it typically shows low signal intensity on T1-weighted images and high signal intensity on gradient strength and speed, dedicated coils providing favor- T2-weighted images. Water that is not free is usually bound to able signal-to-noise ratios, and the capability of support- proteins which inhibit motion. This preferentially shortens the ing small fields of view enable visualization of pathology in T1 relaxation time more than the T2 relaxation time, hence the exquisite anatomic detail. The advantages and disadvantages T1 signal is usually of intermediate to high intensity. Examples of MRI are shown in Table 3.4. of proteinaceous fluid include abscesses, synovial fluid, and purulent collections.
+MRI basics
+Clinical applications of MRI
+MRI employs magnetic fields and radiowaves rather than ion- izing radiation. The magnetic field is generated by an electro- MRI for soft-tissue masses magnetic coil with field strengths ranging from 1.5 to 3.0 Tesla (T) (15,000–30,000 gauss). Gradient (secondary) magnets fine- MRI is the preferred modality for imaging soft-tissue masses tune and focus the MRI on specific areas of interest. MRI coils in the hand and wrist. The majority of soft-tissue masses in send and receive radiofrequency pulses that are used to create the hand and wrist are benign.68 MRI characteristics of the images. In general, the smaller the coil and the more centrally common tumors are well described in literature and refer- located an anatomic structure is within the coil, the sharper ences.69–71 MRI, with its multiplanar imaging capability, tissue the image and the higher the signal-to-noise ratio. characterization of lesions, and ability to define relationship
+MR differentiates tissues such as fat, muscle, bone, blood, and of lesions to surrounding tissue and vessels (including tumor water on the basis of their innate magnetic characteristics and invasion), allows one in many circumstances to arrive at a the varying tissue concentration of hydrogen ions (protons). specific diagnosis.
+Each proton spins like a top, around an axis. In the absence of a magnetic field, their axes are randomly oriented and produce no net magnetic effect. In the MRI scanner, the magnetic field
+Ganglion cysts generated causes the axes of rotation of the protons to align Ganglia show low to intermediate signals on T1-weighted themselves with the longitudinal axes of the magnet. Gradient images and high signals on T2-weighted images. They may magnets change the alignment of the rotating protons whilst be uniloculated or multiloculated and contain proteinaceous radiofrequency pulses from the coils excite the protons to a synovial fluid. This accounts for its isointense or slightly higher energy level. Cessation of radiofrequency stimulation hypointense signal on T1-weighted images compared to mus- induces a tiny current within the surrounding coil which can cle (Fig. 3.34). Demonstration of a stalk can usually reveal be detected and amplified to give a signal. The time taken for its site of origin. Hemorrhage into a ganglion cyst can result a proton to become magnetized is known as the T1 relaxation in high signal intensity on T1-weighted images. A ganglion time and the time taken for the proton to be demagnetized is shows no enhancement on administration of intravenous known as the T2 relaxation time. The amount of energy released gadolinium; however, its capsule and septa will usually show by a tissue is directly proportional to its concentration of pro- enhancement. Ganglion cysts occurring in “classic” locations tons. It is also the varying concentration of protons between such as the dorsum of the wrist can usually be diagnosed clin- different tissues that allows them to be magnetized and demag- ically and do not require MRI. However, MRI is especially netized differentially. This is the basis of differentiating the soft useful to locate occult ganglion cysts too small to palpate. tissues. The relevant signals of different tissues on T1- and T2- weighted images are shown in Table 3.5.
+Water can be categorized into free water and bound water.
+Giant cell tumors of the tendon sheath (GCTTS)
+Free water is found mostly in extracellular fluid whilst bound Synonymous with focal pigmented villonodular synovitis, these water is mostly in intracellular fluid. Free water has long benign tumors of synovial origin typically occur in the digits
+
+<<p.142>>
+Magnetic resonance imaging 87
+A B
+Figure 3.34 This patient presented with a firm mass in the left thenar eminence that was difficult to characterize clinically. Radiographs were normal. (A) Magnetic resonance imaging shows a mass with typical high signal intensity during the T2-weighted sequence. (B) A sagittal fat suppression short tau inversion recovery sequence shows the stalk of the ganglion connecting to the sheath of the flexor carpi radialis (indicative arrow) with the scaphoid (S) in close relation.
+A B
+Figure 3.35 This man presented with a firm painless enlarging mass over the dorsum of the left hand. Magnetic resonance imaging shows a low signal intensity mass over the third carpometacarpal junction, seen on (A) sagittal T1-weighted sequence and (B) axial T2-weighted sequence. over the volar aspect, and arise from the tendon sheath, joint Uniform enhancement is seen following administration of capsule, fascia, or ligaments. They contain multinucleated giant intravenous gadolinium contrast (Fig. 3.35). cells and have intra- and extracellular hemosiderin deposition.
+On MRI, GCTTS appear as solid masses, hypointense on both T1- and T2-weighted images. The low signal is due to the paramag-
+Lipomas netic effect of hemosiderin deposition. On T1-and T2-weighted Lipomas are less common in the hand and wrist than in other images, these masses appear isointense with skeletal muscle. parts of the body. In the hand, they usually occur over the
+
+<<p.143>>
+88 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist palmar aspect, either in the thenar or hypothenar eminence or in the mid-palmar space. They show the same homogeneous high signal intensity as fat on T1-weighted images and super- ficial lipomata can appear inconspicuous. They show low sig- nals on short tau inversion recovery (STIR) and T2-weighted sequences. The presence of distinct nodules or solid compo- nents may suggest a liposarcoma.
+Hemangiomas
+Hemangiomas are benign tumors classified into capillary, cavernous, and venous types. T1-weighted signal intensity varies from low, to high, depending on the amount of fat con- tained. On T2-weighted sequences, they tend to be lobulated with well-defined borders and very high signal intensity from pooled blood. A lace-like pattern of enhancement may be seen on T1-weighted images due to fibrofatty elements. Signal voids may be present on all MR sequences as a consequence of phleboliths within the hemangiomas. The heterogeneous nature of hemangiomas thus makes preoperative diagnosis by MRI less certain.68
+Enchondromas
+Figure 3.36 This patient presented with persistent dorsoradial-sided wrist pain after
+Enchondromas are the most common benign tumors of a fall. He had initially been seen by a general practitioner and diagnosed as having a bone that are found in the hand. Problems associated with sprain. Magnetic resonance imaging coronal fast spin echo proton density sequences enchondromas are pathological fractures and the rare occur- with fat suppression showed two areas (white arrows) of high signal intensity in the rence of malignant transformation. Radiography demon- scaphoid proximal pole and waist (associated with fracture). The signal enhancement strates a lytic expansile lesion with a clear zone of transition in the proximal pole is due to an injury of the scapholunate ligament, noting a normal ligamentous structure of the lunotriquetral ligament (black arrow). and speckled calcifications. Cortical thinning is present and may be associated with a pathological fracture. On MRI, they appear as high-signal-intensity lobulated tumors on is made in the setting of a positive history of preceding trauma fat suppression (FS) STIR and T2-weighted sequences. They and positive MRI findings, as described above. show low to intermediate signal intensity on T1-weighted sequences.
+Ligamentous injuries of the hand and wrist
+Suspected ligamentous injures of the hand and wrist are prob-
+MRI for wrist and hand trauma ably the most common indication for ordering an MRI. SL and
+This application of MRI has become more widespread in the LT ligament tears as well as tears of interphalangeal or meta- last two decades, in particular for ligamentous injuries. A fur- carpophalangeal joint ligaments are frequent clinical prob- ther advantage of MRI is its superior imaging of bone marrow lems. Another large group of wrist conditions – ulnar-sided and vascularity of bone with a wide range of applications, wrist pain, including but not limited to tears of the TFCC, including diagnosing AVN, marrow edema, and inflamma- ulnocarpal abutment, DRUJ, and tendinitis – is considered tion, as well as infection. separately in the next section.
+An intact ligament is shown as a homogeneous black sig- nal or band on a proton density-weighted GRE sequence or a
+Occult scaphoid and carpal fractures T1-weighted spin echo sequence on coronal slices. An abnor-
+MRI is the most sensitive and specific imaging modality for mal ligament shows increased signal intensity on T2-weighted occult scaphoid fractures, although its cost may be greater or sequences or STIR sequences, segmental defect, increased equitable compared to the classic diagnostic algorithm.72,73 An length, thickening, thinning, and nonvisualization.74 MR area of a linear band of low signal intensity on T1-weighted arthrography can be performed with saline or dilute gado- sequences, coupled with an area of high signal intensity on FS linium injected into the joint, enhancing the detection of liga-
+T2-weighted sequences or STIR sequences, has the highest com- ments and TFCC perforations. bined sensitivity and specificity. Cortical fracture lines are best seen on a STIR or gradient echo (GRE) sequence. Use of MRI for Thumb ulnar collateral ligament injuries diagnosis of radiographically occult fractures is not limited to A poorly treated complete tear of the ulnar collateral ligament the scaphoid, but includes other carpal bone fractures which are of the thumb metacarpophalangeal joint can lead to painful difficult to image on radiography.18 The added value of using and chronic instability. MRI is valuable in assessing for com-
+MRI for detection of occult carpal bone fractures is that it also plete ligamentous disruption, a diagnosis that may be diffi- demonstrates ligament injuries which can clinically mimic car- cult to make in early or acute presentations (Fig. 3.37). Such pal fractures (Fig. 3.36). Bone bruising, a term synonymous with imaging helps exclude a Stener lesion, where the adductor bone contusion, exhibits exactly the same MRI findings as occult aponeurosis becomes interposed between the two ends of the fractures do with the exception of a cortical break. This diagnosis ruptured ligament, preventing ligament healing.
+
+<<p.144>>
+Magnetic resonance imaging 89 commonest cause of carpal instability. Early recognition of
+SL instability allows treatment and prevention of late arthri- tis. Features which support a tear of the SL ligament include widening of the SL interval, fluid signal traversing the SL or
+LT ligaments on the fat-suppressed fast spin echo (FSE) T1- weighted sequence, or STIR sequence (Fig. 3.38). Proton den- sity sequences as well as T2-weighted sequences with FS can also reveal morphological abnormalities and absence of the SL ligament. The same criteria also apply for evaluating the less common LT ligament injuries.
+MRI for evaluating ulnar-sided wrist pain
+Ulnar-sided wrist pain is a common and challenging prob- lem. Causes of ulnar-sided wrist pain include injuries to the
+TFCC, LT ligament injuries, and ulnocarpal abutment syn- drome. Other diagnoses include fractures and non-union of fractures, especially of the ulnar styloid, DRUJ problems, and tendinopathies.
+TFCC tears
+TFCC injuries are classified into two groups: those occurring
+A acutely and degenerative lesions. In the latter group, lesions
+Scapholunate interosseous ligament injury occur in the central portion of the TFCC and the incidence increases with advancing age. Acute traumatic tears of the
+TFCC usually occur following a forced axial load of the wrist in an extended and ulnar-deviated position. Acute tears of the TFCC resulting in detachment from the fovea or detach- ment from its radial border can result in DRUJ instability. The gold standard for evaluation of TFCC injuries is arthroscopy.
+MRI has been increasingly used for imaging the TFCC. The sequence which best demonstrates the TFCC is the FS FSE
+T1-weighted and GRE T2 sequence.75 GRE sequences which mimic FS FSE T1-weighted sequences such as the proton density-weighted GRE sequence depicts TFCC disruptions even more distinctly (Fig. 3.39). With the advent of 3.0-T MRI machines, the sensitivity and specificity of MRI for detection of TFCC lesions exceed that of 1.5-T machines.76,77
+Ulnocarpal abutment
+This is a degenerative condition related to excessive load-bear- ing across the ulnar side of the wrist. An ulna positive vari- ance may be present. Radiography may be normal or may show subchondral cyst formation in the lunate and/or tri- quetrum. Stress films can demonstrate dynamic increase in ulnar length relative to the radius (pronated grip film of the
+B wrist). MRI shows foci of low signal intensities in the lunate and triquetrum and occasionally in the ulnar head, reflecting
+Figure 3.37 This 15-year-old girl presented with pain at the ulnar aspect of the metacarpophalangeal joint of her right thumb after an abduction injury from a fall. Plain chondromalacia. On FS STIR or FS T2-weighted sequences, posteroanterior and lateral radiographs showed no abnormalities. Clinical assessment for these same areas show bright signal intensities from bone joint instability was difficult because of her anxiety and pain and a magnetic resonance marrow edema or secondary to the presence of cyst formation imaging scan was performed. The coronal fast spin echo proton density sequence, a variant (Fig. 3.40). form of gradient echo sequences, reveals a distal avulsion/rupture (A) of the ulnar collateral ligament (black arrow). The radial collateral ligament on the other hand is intact and smoothly DRUJ instability and tendinopathies inserts or joins the base of the proximal phalanx of the thumb. (B) The short tau inversion recovery sequence shows bright signal intensity (black arrow) at the site of rupture seen
+CT is the preferred imaging modality for DRUJ instabil- on the proton density sequence, correlating with an acute tear or rupture of the ligament. ity and subluxation. MRI, however, allows visualization of the ligaments and the insertion of the TFCC into the fovea, which contributes to stability of the DRUJ. Furthermore, high signal intensities on FS STIR sequence will suggest reactive
+This is the most common intrinsic wrist ligament injury. marrow edema from persistent DRUJ instability and synovi-
+Presentations vary from occult SL joint ganglions, dynamic tis. The relationship of the ulnar head to the distal end of the
+SL instability, to static SL dissociation. SL dissociation is the radius and DRUJ subluxation is best assessed on an axial FSE
+
+<<p.145>>
+90 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist
+A B
+Figure 3.38 This patient presented with right-sided wrist pain. He had tenderness over the scapholunate junction over the dorsum of the wrist. Radiography showed a normal scapholunate angle on lateral wrist projections and no widening of the scapholunate interval on posteroanterior projections of the wrist. Magnetic resonance imaging coronal fast spin echo proton density sequences with fat suppression (A) showed widening of the scapholunate (SL) interval (star) with absence of the membranous portion of the ligament. The membranous portion of the lunotriquetral (LT) ligament is intact (white arrow). The next sequence (B) shows a more dorsal section of the proximal carpal row with an intact LT ligament (black arrow) and disrupted SL ligament with abnormal fluid signal traversing it and a thickened and fibrillar morphology (white arrow).
+A B
+Figure 3.39 This 27-year-old male presented with right ulnar-sided wrist pain of 1 year’s duration. There was a preceding history of a fall during rollerblading. Magnetic resonance imaging proton density-weighted sequences show that the portion of the triangular fibrocartilage (small arrow) that inserts into the fovea (big arrow) has been avulsed off its insertion (A). In a different patient, the triangular fibrocartilage with its insertion into the fovea preserved (white arrow) is shown (B). This patient had instead a scapholunate ligament injury.
+T1-weighted sequence. A halo of high signal enhancement can MRI for evaluation of fracture nonunion be seen in tendinopathies on axial slices during an FS STIR sequence or an FS T2-weighted sequence. In addition, there Scaphoid fractures are prone to non-union. Radiography to may be thickening of the tendon and abnormal signal within assess for fracture healing lacks a high degree of sensitiv- the tendon itself on coronal slices. ity and specificity. The MRI criterion to assess union is the
+
+<<p.146>>
+Vascular imaging techniques for the upper extremity 91
+MRI for avascular necrosis (AVN) in scaphoid fracture non-union
+The proximal pole of the scaphoid is prone to AVN follow- ing a fracture due to its retrograde vascular axis pattern.79
+Radiographs can show changes associated with AVN, includ- ing sclerosis of the proximal fragment, osseous absorption, and cysts. MRI can detect AVN at an earlier stage. Knowing the vascularity of the proximal fragment guides clinical decision-making, including whether to use vascularized or non-vascularized grafts. Low signal intensity of the proximal fragment on T1-weighted sequences indicates replacement of the normal marrow with fibrous tissue. High signal inten- sity of the proximal pole on gadolinium contrast-enhanced study suggests that vascularity is preserved. This finding has not been consistently proven in all studies, and the relative enhancement should be significantly greater than the sur- rounding carpal bones.78
+Kienbock's disease
+Idiopathic AVN of the lunate is relatively uncommon when
+A compared with post-traumatic AVN of the scaphoid. A neg- presence on T1-weighted sequences of normal signal intensity ative ulnar variance has been shown to be associated with an increased risk of Kienbock’s disease. MRI is of value in detecting early disease, prognosticating, and for monitoring revascularization of the lunate following treatment.80 AVN of the lunate is suggested by low signal intensity on T1-weighted sequence as marrow is replaced by fibrous tissue. Areas of high signal intensity may be seen on FS T2-weighted sequence or FSE FS STIR sequences, suggesting marrow edema or neovascularization (Fig. 3.41). Low signal intensity on such sequences likely indicates established ischemic necrosis with- out any further bone reactive changes.
+Osteomyelitis
+Osteomyelitis of the hand and wrist bones is relatively uncom- mon. It is usually a consequence of previous surgical inter- vention for fractures or other procedures. Traditionally, either scintigraphy or MRI has been used when plain film radiog- raphy has been negative in suspected osteomyelitis. MRI has the advantage of discriminating marrow abnormalities from joint and soft-tissue changes. Areas of marrow involvement will show low signal on T1-weighted sequence and high signal intensity on T2-weighted sequence.
+B
+Figure 3.40 This patient presented with persistent right ulnar-sided wrist pain of 6 months’ duration and he complained of inability, in particular in hammering objects. Vascular imaging techniques for the
+He had tenderness over the ulnar fovea and a positive ulnocarpal grind. Plain film radiography (A) showed no fractures of the ulnar styloid. There was, however, a upper extremity subchondral cyst seen in the proximal ulnar corner of the lunate (black arrow) and there was positive ulnar variance (white arrow). On magnetic resonance imaging, the Digital subtraction angiography (DSA) is the gold standard fat suppression short tau inversion recovery sequence showed high signal intensity in for vascular imaging of the extremities.81,82 Improvements in the same corresponding area of the lunate (B). Note that the triangular fibrocartilage and the ulnar head (white arrows) show no signal enhancement which would typify CT angiography and magnetic resonance angiography (MRA) more advanced involvement. make them increasingly viable alternatives in vascular imaging of the upper extremity. Arterial imaging of the upper limb is usually performed in two different clinical settings: the detec- tion of extremity vascular injury following trauma to the limb, crossing the previous fracture line.78 Non-union is shown by and assessment of vascular disorders involving the upper limb. the presence of high signal intensity at the fracture line on FS The indications for angiography following trauma are:
+STIR or FS T2-weighted sequences or the GRE equivalents. decreased or absent pulse or blood pressure, cold limb, bruit
+
+<<p.147>>
+92 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist to be associated with vascular abnormalities, followed by gunshot wounds (44%).83
+DSA has a role in the assessment of the vascular tree in peripheral arteriosclerotic disease, connective tissue diseases, thoracic outlet syndrome, and Raynaud’s phenomenon. It is also useful for assessing arteriovenous fistulas and vascular tumors and malformation of the upper limb.
+CT angiography (CTA) is less invasive than DSA and can additionally assess vessel wall and extraluminal pathology.
+The data obtained allow reconstruction in three-dimensional and multiple planes. The advancements in CT technology, new protocols, and availability of CTs in proximity of many emergency departments have made CTA an increasingly attractive option for the assessment of the extremity vascu- lar tree following trauma.84,85 In extremity trauma, CTA can identify arterial injuries, including pseudoaneurysm, active arterial hemorrhage, arteriovenous fistulas, occlusion, intimal injury, or vasospasm.86 Venous injury may also be assessed.
+CTA has also been shown to be useful in the evaluation of suspected extremity vascular trauma in pediatric patients.87
+In pediatric patients, CTA allows imaging of the vascular tree where DSA is often not possible.
+A
+The indications for CTA are similar to that of DSA. There are limitations with use of CTA for evaluation following trauma. For example, differentiation of a tapered contour deformity of CTA, which may variously represent dissection, intimal injury, vasospasm, or adjacent hematoma, is diffi- cult.84 Imaging of the distal vascular tree is also difficult. DSA also offers an advantage where there is a possibility of endo- vascular treatment, for example in an arteriovenous fistula.
+The sensitivity and specificity of CT arteriography have been shown to be 95.1% and 98.7% in cases of suspected vascular injury following blunt or penetrating injury.88
+MRA offers advantages over conventional DSA for extrem- ity vascular imaging. MRA is less invasive, does not require iodinated contrast, and can simultaneously demonstrate extra- luminal disease.89 The angiographic effect in MRA is created by various techniques with or without contrast enhancement with gadolinium chelate agent. The use of contrast-enhanced
+MRA with a dedicated surface coil enables quick and high- quality examination of the hand vascular tree.90
+MRA of the wrist and hand has a potential number of indications for its use and has been employed successfully in imaging of vascular malformations, vascular trauma, and vascular occlusion. MRA is performed making use of a cor- onal volume three-dimensional spoiled GRE time-of-flight
+B sequence and dynamic administration of intravenous gado-
+Figure 3.41 A karate enthusiast presented with right wrist central dorsal pain of linium contrast with image acquisition using a wrist coil. The gradual onset that was associated with morning stiffness as well as weakness of inherent contrast from protons in flowing blood relative to grip over the passage of time. Radiography was normal aside from the suggestion the saturated protons in the stationary soft tissue produces the of an area of faint linear sclerosis in the lunate. Magnetic resonance imaging fast image which is formulated based on an MR algorithm which spin echo T1-weighted sequence showed loss of normal marrow signal affecting the deletes the signal from the soft tissue. MRA has the potential radial corner of the lunate (black arrow) (A). Fast spin echo fat suppression short to depict pathologic change in vessels of up to 1 mm in diam- tau inversion recovery sequences showed diffuse marrow enhancement (long white eter and can reliably show the superficial and deep palmar arrow), sparing only the proximal ulnar tip of the lunate (short white arrow) (B). arches of the hand (Fig. 3.42). Some of the disadvantages of
+MRA include the inferior resolution of vasculature at 1 mm diameter or less, susceptibility to motion artifacts, as well as or murmur, uncontrolled bleeding or increasing hematoma, flow artifacts at sites of severe stenosis or thrombosis where neurologic deficit, and proximity of the injury to vascular a high signal intensity91 may be mistaken for flowing blood. structures.83 When the clinical condition warrants immedi- MRA is useful in patients with renal impairment where intra- ate surgery, conventional angiography is contraindicated. vascular ionic contrast could cause further nephrotoxic dam-
+Knife injuries (80%) and blunt trauma (67%) are more likely age, as well as in pediatric patients.
+
+<<p.148>>
+Future directions – Artificial Intelligence in radiology and point of care imaging 93 imaging is its lack of specificity. This is because the tracers used reflect function. The imaging detail required to differentiate physiological and pathological processes is often lacking in these scans. Therefore, it is most useful as a screening tool. The most common radionuclide musculoskeletal imaging is bone scintigraphy with technetium-99m-labelled diphosphonates.
+The three-phase bone scan is highly sensitive for osteomyelitis.
+However, similar findings can be mimicked by conditions such as tumors, fractures, and joint neuropathy. The use of indi- um-111-labeled autologous leukocytes can improve its specific- ity.91 Bone scintigraphy is also useful for diagnosis of complex regional pain syndrome (reflex sympathetic dystrophy),93 occult fractures of the scaphoid,94 and metastatic disease.95
+Newer modalities, such as the combination of scintigraphy with morphologic information, e.g., single-photon emission
+CT/CT can improve diagnostic yields in the extremity.96
+Safety in fluoroscopy
+Fluoroscopy is a powerful imaging tool allowing operative
+A and dynamic assessment of the bones and joints of the hand.
+As the surgeon is often the operator of the machine, this causes exposure to both direct and scattered radiation. Such radiation exposure is an occupational risk, with potential serious effects.
+There was a report suggesting an increased cancer risk in orthopedic surgeons working in an institution with poor com- pliance to use of radiation protective measures when working with standard C-arm devices.97 Another study found a 1.9-fold increased prevalence of cancer and 2.9-fold increased prev- alence of breast cancer in female orthopedic surgeons when compared with the women of similar age and race.98
+Radiation exposure is directly related to the distance from the X-ray source. This relationship is described by the inverse square law. In practical terms, a doubling of the distance from the source reduces the exposure 4 times. Conversely, a halv- ing of the distance results in a four-fold increase in radiation exposure. Some basic knowledge and precautions will min- imize radiation to the worker during its operation (Box 3.5).
+The choice of fluoroscopy affects the potential radiation exposure. Compared to conventional fluoroscopy, mini C-arm fluoroscopy has been shown to emit about half the radiation exposure.99 However, if the surgeon places his or her hand in the path of the X-ray beam during intraoperative use of
+B the mini C-arm, there is a decreased source-to-skin distance resulting in higher radiation exposure to the hand than when
+Figure 3.42 This 23-year-old female had a previous excision of arteriovenous using the standard C-arm.2,100 While the mini C-arm fluoros- malformation more than 5 years ago and now presents with skin changes suggestive copy has been widely adopted in hand surgery, we need to of recurrence. Magnetic resonance angiography delineates the palmar arch well and exercise caution during its use to ensure safety of both the sur- in addition shows blushes of bright signal intensity over the thumb pulp, the first web geon and the patient. area, and over the index finger (A). This correlated well with the pigmented changes (arrowed) seen on the clinical photo (B).
+Future directions – Artificial Intelligence in radiology and point of care imaging
+Radionuclide imaging The application of Artificial Intelligence (AI) is the next big leap in medical radiology following digitalization. Virtual flu-
+Radionuclide imaging is a highly sensitive imaging modality92 oroscopy and software to optimize image acquisition speed with applications in hand and wrist conditions. It can be pos- and positioning of an intraoperative C-arm would mitigate itive even when conventional imaging techniques are unable the radiation risks associated with fluoroscopy.101 AI image to visualize the condition. The main limitation of radionuclide interpretation is the domain of keenest interest to clinicians,
+
+<<p.149>>
+94 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist and remarkable strides have been made in this area. There is
+BOX 3.5 Methods to reduce radiation exposure already good evidence showing that intelligent systems per-
+Increasing the distance between the personnel and the source form as well as clinicians in diagnosis of fractures and other of radiation is key, as it has been shown that the rate of radiation musculoskeletal conditions.102,103 It is a matter of when rather exposure drops significantly beyond the path of the radiation beam than whether these systems will enter clinical use, initially and is minimal beyond 15 cm from the point of focus on the image to support physician reporting, but possibly supplanting it intensifier.99 in some use cases. AI’s influence on radiology will extend to
+1. Increasing distance from radiation source other use cases that affect clinical care. These domains include
+• Placement of the limb directly on the image intensifier (when decision systems to help physicians order the right radiolog- using mini C-arms) ical examinations and radiologists use the right protocol. AI
+• Uninvolved personnel to position themselves away from the will also feature greatly in emerging areas as such radiomics radiation source and quantitative image analysis.104
+2. Shielding Point-of-care imaging, often acquired and interpreted by
+• Lead gowns the clinician, is being increasingly used. This marks a swing
+• Lead-lined operating rooms towards decentralization of some radiology services. In mus- culoskeletal imaging, ultrasound is most ready for this shift,
+• Protective goggles but the other imaging modalities, including the portable MRI
+• Radiation attenuation gloves for operators placing their and nuclear imaging may follow.105 Ultrasound has already hands near radiation source been shown to be cost effective in different clinical settings
+• Shielding for anaesthetists and patients (Acebes, Van Schaik).106,107 Increasing portability, sophistica-
+3. Minimizing radiation use tion and affordability of the equipment will accelerate this
+• Increasing accuracy of fluoroscopy by using laser beams trend of point-of-care imaging.
+• Collimation To capture the most value from these trends, training, of
+• Avoiding long exposure time both of the clinician and support staff, and a re-design of clin- ical operations will be necessary.
+Access the reference list online at Elsevier eBooks+
+
+<<p.150>>
+References 94.e1
+References 27. Maschke SD, Evans PJ, Schub D, Drake R, Lawton JN.
+Radiographic evaluation of dorsal screw penetration after volar fixed-angle plating of the distal radius: a cadaveric study. Hand
+1. Sofka CM, Pavlov H. The history of clinical musculoskeletal (N Y). 2007;2(3):144–150. radiology. Radiol Clin North Am. 2009;47(3):349–356.
+28. Badman BL, Rill L, Butkovich B, Arreola M, Griend RA. Radiation
+2. Vosbikian MM, Ilyas AM, Watson DD, Leinberry CF. Radiation exposure with use of the mini-C-arm for routine orthopaedic exposure to hand surgeons’ hands: a practical comparison of large imaging procedures. J Bone Joint Surg Am. 2005;87(1):13–17. and mini C-arm fluoroscopy. J Hand Surg Am. 2014;39(9):
+1805–1809. 29. Kwon BC, Baek GH. Fluoroscopic diagnosis of scapholunate interosseous ligament injuries in distal radius fractures. Clin Orthop
+3. Peh WC. Modern imaging of the musculoskeletal system: is there
+Relat Res. 2008;466(4):969–976. still a role for radiography? Singapore Med J. 2002;43(8):385–386.
+30. Bain GI, Hunt J, Mehta JA. Operative fluoroscopy in hand and
+4. Fisher MR, Rogers LF, Hendrix RW. Systematic approach to upper limb surgery. One hundred cases. J Hand Surg Br. identifying fourth and fifth carpometacarpal joint dislocations. AJR
+1997;22(5):656–658.
+Am J Roentgenol. 1983;140(2):319–324.
+31. Wong DC, Wansaicheong GK, Tsou IY. Ultrasonography of the
+5. Parkinson RW, Paton RW. Carpometacarpal dislocation: an aid to hand and wrist. Singapore Med J. 2009;50(2):219–225. quiz 226. diagnosis. Injury. 1992;23(3):187–188.
+32. Smith J, Finnoff JT. Diagnostic and interventional musculoskeletal
+6. Gurland M. Carpometacarpal joint injuries of the fingers. Hand ultrasound: part 1. Fundamentals. PM R. 2009;1(1):64–75.
+Clin. 1992;8(4):733–744.
+33. Teh J. Ultrasound of soft tissue masses of the hand. J Ultrason.
+7. Chong AK, Chew WY. An isolated ring finger metacarpal shaft
+2012;12(51):381–401. fracture?--beware an associated little finger carpometacarpal joint dislocation. J Hand Surg Br. 2004;29(6):629–631. 34. Diop AN, Ba-Diop S, Sane JC, et al. [Role of US in the management of de Quervain’s tenosynovitis: review of 22 cases]. J Radiol.
+8. Lane CS. Detecting occult fractures of the metacarpal head: the
+2008;89(9 Pt 1):1081–1084.
+Brewerton view. J Hand Surg Am. 1977;2(2):131–133.
+35. Guerini H, Pessis E, Theumann N, et al. Sonographic appearance of
+9. Eaton RG, Littler JW. Ligament reconstruction for the painful trigger fingers. J Ultrasound Med. 2008;27(10):1407–1413. thumb carpometacarpal joint. J Bone Joint Surg Am.
+1973;55(8):1655–1666. 36. Bodor M, Flossman T. Ultrasound-guided first annular pulley injection for trigger finger. J Ultrasound Med. 2009;28(6):737–743.
+10. Ebrahim FS, De Maeseneer M, Jager T, Marcelis S, Jamadar DA,
+Jacobson JA. US diagnosis of UCL tears of the thumb and Stener 37. Kuo LC, Su FC, Tung WL, Lai KY, Jou IM. Kinematical and lesions: technique, pattern-based approach, and differential functional improvements of trigger digits after sonographically diagnosis. Radiographics. 2006;26(4):1007–1020. assisted percutaneous release of the A1 pulley. J Orthop Res.
+2009;27(7):891–896.
+11. Hergan K, Mittler C, Oser W. Ulnar collateral ligament: differentiation of displaced and nondisplaced tears with US and 38. Renoux J, Zeitoun-Eiss D, Brasseur J-L. Ultrasonographic study of
+MR imaging. Radiology. 1995;194(1):65–71. wrist ligaments: review and new perspectives. Semin Musculoskelet
+Radiol. 2009;13(01):055–065.
+12. Gilsanz VRO. Indicators of Skeletal Maturity in Children and
+Adolescents. New York: Springer-Verlag; 2005. 39. Keogh CF, Wong AD, Wells NJ, Barbarie JE, Cooperberg PL.
+High-resolution sonography of the triangular fibrocartilage: initial
+13. Chew EM, Chong AK. Hand fractures in children: epidemiology experience and correlation with MRI and arthroscopic findings. Am and misdiagnosis in a tertiary referral hospital. J Hand Surg Am.
+J Roentgenol. 2004;182(2):333–336.
+2012;37(8):1684–1688.
+40. Melville D, Jacobson JA, Haase S, Brandon C, Brigido MK, Fessell
+14. Salter RB. Injuries of the epiphyseal plate. Instr Course Lect.
+D. Ultrasound of displaced ulnar collateral ligament tears of the
+1992;41:351–359. thumb: the Stener lesion revisited. Skeletal Radiol. 2013;42(5):667–673.
+15. Levis CM, Yang Z, Gilula LA. Validation of the extensor carpi
+41. Beekman R, Visser LH. Sonography in the diagnosis of carpal ulnaris groove as a predictor for the recognition of standard tunnel syndrome: A critical review of the literature. Muscle & Nerve. posteroanterior radiographs of the wrist. J Hand Surg Am.
+2003;27(1):26–33.
+2002;27(2):252–257.
+42. Pastare D, Therimadasamy AK, Lee E, Wilder-Smith EP.
+16. Yang Z, Mann FA, Gilula LA, Haerr C, Larsen CF.
+Sonography versus nerve conduction studies in patients referred
+Scaphopisocapitate alignment: criterion to establish a neutral lateral with a clinical diagnosis of carpal tunnel syndrome. J Clin view of the wrist. Radiology. 1997;205(3):865–869.
+Ultrasound. 2009;37(7):389–393.
+17. Gilula LA. Carpal injuries: analytic approach and case exercises.
+43. Smith J, Finnoff JT. Diagnostic and interventional musculoskeletal
+AJR Am J Roentgenol. 1979;133(3):503–517. ultrasound: part 2. Clinical applications. PM R. 2009;1(2):162–177.
+18. Peh WC, Gilula LA. Normal disruption of carpal arcs. J Hand Surg
+44. Connolly DJA, Berman L, McNally EG. The use of beam angulation
+Am. 1996;21(4):561–566. to overcome anisotropy when viewing human tendon with high
+19. Bouman HW, Messer E, Sennwald G. Measurement of ulnar frequency linear array ultrasound. Br J Radiol. 2001;74(878):183–185. translation and carpal height. J Hand Surg Br. 1994;19(3):325–329.
+45. Gellhorn AC, Carlson MJ. Inter-rater, intra-rater, and inter-machine
+20. McMurtry RY, Youm Y, Flatt AE, Gillespie TE. Kinematics of the reliability of quantitative ultrasound measurements of the patellar wrist. II. Clinical applications. J Bone Joint Surg Am. tendon. Ultrasound Med Biol. 2013;39(5):791–796.
+1978;60(7):955–961.
+46. Choi YJ, Baek JH, Park HS, et al. A computer-aided diagnosis
+21. Kristensen SS, Thomassen E, Christensen F. Ulnar variance system using artificial intelligence for the diagnosis and determination. J Hand Surg Br. 1986;11(2):255–257. characterization of thyroid nodules on ultrasound: initial clinical
+22. Palmer AK. Triangular fibrocartilage disorders: injury patterns and assessment. Thyroid. 2017;27(4):546–552. treatment. Arthroscopy. 1990;6(2):125–132. 47. European Society of Radiology. ESR statement on portable
+23. Steyers CM, Blair WF. Measuring ulnar variance: a comparison of ultrasound devices. Insights Imaging. 2019;10(1):89. techniques. J Hand Surg Am. 1989;14(4):607–612. 48. Zumsteg JW, Ina JG, Merrell GA. Evaluation of the acquisition of
+24. Shin AY, Deitch MA, Sachar K, Boyer MI. Ulnar-sided wrist pain: ultrasound proficiency in hand surgery fellows. J Ultrasound Med. diagnosis and treatment. Instr Course Lect. 2005;54:115–128. 2019;38(8):2111–2117.
+25. Chung KC, Spilson SV. The frequency and epidemiology of hand 49. Brookes-Fazakerley S, Kumar A, Oakley J. Survey of the initial and forearm fractures in the United States. J Hand Surg Am. management and imaging protocols for occult scaphoid fractures in
+2001;26(5):908–915. UK hospitals. Skeletal Radiology. 2009;38(11):1045–1048.
+26. Thomas AD, Greenberg JA. Use of fluoroscopy in determining 50. Memarsadeghi M, Breitenseher MJ, Schaefer-Prokop C, et al. Occult screw overshoot in the dorsal distal radius: a cadaveric study. scaphoid fractures: comparison of multidetector CT and MR
+J Hand Surg Am. 2009;34(2):258–261. imaging – initial experience. Radiology. 2006;240(1):169–176.
+
+<<p.151>>
+94.e2 SECTION I CHAPTER 3 • Diagnostic imaging of the hand and wrist
+51. Dias JJ. Definition of union after acute fracture and surgery for 74. Steinbach LS, Smith DK. MRI of the wrist. Clin Imaging. fracture nonunion of the scaphoid. J Hand Surg. 2001;26(4):321–325. 2000;24(5):298–322.
+52. Dias J, Taylor M, Thompson J, Brenkel I, Gregg P. Radiographic 75. Nakamura T, Yabe Y, Horiuchi Y. Fat suppression magnetic signs of union of scaphoid fractures. An analysis of inter-observer resonance imaging of the triangular fibrocartilage complex. agreement and reproducibility. J Bone Joint Surg Br. Comparison with spin echo, gradient echo pulse sequences and
+1988;70-B(2):299–301. histology. J Hand Surg Br. 1999;24(1):22–26.
+53. Sanders WE. Evaluation of the humpback scaphoid by computed 76. Anderson ML, Skinner JA, Felmlee JP, Berger RA, Amrami KK. tomography in the longitudinal axial plane of the scaphoid. J Hand Diagnostic comparison of 1.5 Tesla and 3.0 Tesla preoperative MRI
+Surg Am. 1988;13(2):182–187. of the wrist in patients with ulnar-sided wrist pain. J Hand Surg
+54. Lozano-Calderon S, Blazar P, Zurakowski D, Lee S-G, Ring D. Am. 2008;33(7):1153–1159.
+Diagnosis of scaphoid fracture displacement with radiography and 77. Magee T. Comparison of 3-T MRI and arthroscopy of intrinsic computed tomography. J Bone Joint Surg Am. 2006;88(12):2695–2703. wrist ligament and TFCC tears. AJR Am J Roentgenol.
+55. Kaewlai R, Avery LL, Asrani AV, Abujudeh HH, Sacknoff R, 2009;192(1):80–85.
+Novelline RA. Multidetector CT of carpal injuries: anatomy, 78. Karantanas A, Dailiana Z, Malizos K. The role of MR imaging in fractures, and fracture-dislocations. Radiographics. scaphoid disorders. Eur Radiol. 2007;17(11):2860–2871.
+2008;28(6):1771–1784. 79. Gelberman RH, Gross MS. The vascularity of the wrist. Identification
+56. Cole RJ, Bindra RR, Evanoff BA, Gilula LA, Yamaguchi K, of arterial patterns at risk. Clin Orthop Relat Res. 1986;202:40–49.
+Gelberman RH. Radiographic evaluation of osseous displacement 80. Sowa DT, Holder LE, Patt PG, Weiland AJ. Application of magnetic following intra-articular fractures of the distal radius: reliability of resonance imaging to ischemic necrosis of the lunate. J Hand Surg plain radiography versus computed tomography. J Hand Surg Am. Am. 1989;14(6):1008–1016.
+1997;22(5):792–800.
+81. McDonald Jr. EJ, Goodman PC, Winestock DP. The clinical
+57. Slagel BE, Luenam S, Pichora DR. Management of post-traumatic indications for arteriography in trauma to the extremity. A review malunion of fractures of the distal radius. Hand Clin. of 114 cases. Radiology. 1975;116(1):45–47.
+2010;26(1):71–84.
+82. Rieger M, Mallouhi A, Tauscher T, Lutz M, Jaschke WR. Traumatic
+58. Athwal GS, Ellis RE, Small CF, Pichora DR. Computer-assisted arterial injuries of the extremities: initial evaluation with MDCT distal radius osteotomy. J Hand Surg Am. 2003;28(6):951–958. angiography. AJR Am J Roentgenol. 2006;186(3):656–664.
+59. Murase T, Oka K, Moritomo H, Goto A, Yoshikawa H, Sugamoto K. 83. McCorkell S, Harley J, Morishima M, Cummings D. Indications for
+Three-dimensional corrective osteotomy of malunited fractures of angiography in extremity trauma. Am J Roentgenol. the upper extremity with use of a computer simulation system. 1985;145(6):1245–1247.
+J Bone Joint Surg Am. 2008;90(11):2375–2389.
+84. Shah N, Anderson SW, Vu M, Pieroni S, Rhea JT, Soto JA. Extremity
+60. Mino DE, Palmer AK, Levinsohn EM. The role of radiography and CT angiography: application to trauma using 64-MDCT. Emerg computerized tomography in the diagnosis of subluxation and Radiol. 2009;16(6):425–432. dislocation of the distal radioulnar joint. J Hand Surg Am.
+85. Fishman EK, Horton KM, Johnson PT. Multidetector CT and
+1983;8(1):23–31. three-dimensional CT angiography for suspected vascular trauma
+61. Mino DE, Palmer AK, Levinsohn EM. Radiography and of the extremities. Radiographics. 2008;28(3):653–665. computerized tomography in the diagnosis of incongruity of the
+86. Miller-Thomas MM, West OC, Cohen AM. Diagnosing traumatic distal radio-ulnar joint. A prospective study. J Bone Joint Surg Am. arterial injury in the extremities with CT angiography: pearls and
+1985;67(2):247–252. pitfalls. Radiographics. 2005;25(Suppl 1):S133–S142.
+62. Wechsler RJ, Wehbe MA, Rifkin MD, Edeiken J, Branch HM.
+87. Hsu CS, Hellinger JC, Rubin GD, Chang J. CT angiography in
+Computed tomography diagnosis of distal radioulnar subluxation. pediatric extremity trauma: preoperative evaluation prior to
+Skeletal Radiol. 1987;16(1):1–5. reconstructive surgery. Hand (N Y). 2008;3(2):139–145.
+63. Lo IK, MacDermid JC, Bennett JD, Bogoch E, King GJ. The
+88. Soto JA, Mãnera F, Morales C, et al. Focal arterial injuries of the radioulnar ratio: a new method of quantifying distal radioulnar proximal extremities: helical CT arteriography as the initial method joint subluxation. J Hand Surg Am. 2001;26(2):236–243. of diagnosis. Radiology. 2001;218(1):188–194.
+64. Park MJ, Kim JP. Reliability and normal values of various
+89. Stepansky F, Hecht EM, Rivera R, et al. Dynamic MR angiography computed tomography methods for quantifying distal radioulnar of upper extremity vascular disease: pictorial review. Radiographics. joint translation. J Bone Joint Surg Am. 2008;90(1):145–153.
+2008;28(1). e28-e28.
+65. Assoun J, Richardi G, Railhac JJ, et al. Osteoid osteoma: MR
+90. Connell DA, Koulouris G, Thorn DA, Potter HG. Contrast- imaging versus CT. Radiology. 1994;191(1):217–223. enhanced MR angiography of the hand. Radiographics.
+66. Barrett JF, Keat N. Artifacts in CT: recognition and avoidance. 2002;22(3):583–599.
+Radiographics. 2004;24(6):1679–1691.
+91. Palestro CJ, Love C, Schneider R. The evolution of nuclear
+67. Pretorius ES, Fishman EK. Volume-rendered three-dimensional medicine and the musculoskeletal system. Radiol Clin North Am. spiral CT: musculoskeletal applications. Radiographics. 2009;47(3):505–532.
+1999;19(5):1143–1160.
+92. Love C, Din AS, Tomas MB, Kalapparambath TP, Palestro CJ.
+68. Capelastegui A, Astigarraga E, Fernandez-Canton G, Saralegui I, Radionuclide bone imaging: an illustrative review. Radiographics.
+Larena JA, Merino A. Masses and pseudomasses of the hand and 2003;23(2):341–358. wrist: MR findings in 134 cases. Skeletal Radiol. 1999;28(9):498–507.
+93. Wuppenhorst N, Maier C, Frettloh J, Pennekamp W, Nicolas V.
+69. Peh WC, Truong NP, Totty WG, Gilula LA. Pictorial review: Sensitivity and specificity of 3-phase bone scintigraphy in the magnetic resonance imaging of benign soft tissue masses of the diagnosis of complex regional pain syndrome of the upper hand and wrist. Clin Radiol. 1995;50(8):519–525. extremity. Clin J Pain. 2010;26(3):182–189.
+70. Teh J, Whiteley G. MRI of soft tissue masses of the hand and wrist. 94. Beeres FJ, Rhemrev SJ, den Hollander P, et al. Early magnetic
+Br J Radiol. 2007;80(949):47–63. resonance imaging compared with bone scintigraphy in suspected
+71. Ergun T, Lakadamyali H, Derincek A, Tarhan NC, Ozturk A. scaphoid fractures. J Bone Joint Surg Br. 2008;90(9):1205–1209.
+Magnetic resonance imaging in the visualization of benign tumors 95. Hage WD, Aboulafia AJ, Aboulafia DM. Incidence, location, and and tumor-like lesions of hand and wrist. Curr Probl Diagn Radiol. diagnostic evaluation of metastatic bone disease. Orthop Clin North
+2010;39(1):1–16. Am. 2000;31(4):515–528. vii.
+72. Amrami KK. Magnetic resonance arthrography of the wrist: case 96. Linke R, Kuwert T, Uder M, Forst R, Wuest W. Skeletal SPECT/CT presentation and discussion. J Hand Surg Am. 2006;31(4):669–672. of the peripheral extremities. AJR Am J Roentgenol.
+73. Jenkins PJ, Slade K, Huntley JS, Robinson CM. A comparative 2010;194(4):W329–335. analysis of the accuracy, diagnostic uncertainty and cost of imaging 97. Mastrangelo G, Fedeli U, Fadda E, Giovanazzi A, Scoizzato L, Saia modalities in suspected scaphoid fractures. Injury. B. Increased cancer risk among surgeons in an orthopaedic
+2008;39(7):768–774. hospital. Occup Med (Lond). 2005;55(6):498–500.
+
+<<p.152>>
+References 94.e3
+98. Chou LB, Cox CA, Tung JJ, Harris AH, Brooks-Terrell D, Sieh W. 104. Gyftopoulos S, Lin D, Knoll F, Doshi AM, Rodrigues TC, Recht
+Prevalence of cancer in female orthopaedic surgeons in the United MP. Artificial Intelligence in musculoskeletal imaging: current
+States. J Bone Joint Surg Am. 2010;92(1):240–244. status and future directions. AJR Am J Roentgenol.
+99. Athwal GS, Bueno Jr RA, Wolfe SW. Radiation exposure in hand 2019;213(3):506–513. surgery: mini versus standard C-arm. J Hand Surg Am. 105. Iksung K. A portable, low-cost, 3D-printed main magnetic field
+2005;30(6):1310–1316. system for magnetic imaging. Annu Int Conf IEEE Eng Med Biol
+100. Singer G, Herron B, Herron D. Exposure from the large C-arm Soc. 2017;2017:3533–3536. versus the mini C-arm using hand/wrist and elbow phantoms. 106. Acebes C, Harvie JP, Wilson A, Duthie J, Bowen F, Steven M.
+J Hand Surg Am. 2011;36(4):628–631. Clinical usefulness and patient satisfaction with a musculoskeletal
+101. De Silva T, Punnoose J, Uneri A, et al. Virtual fluoroscopy for ultrasound clinic: results of a 6-month pilot service in a intraoperative C-arm positioning and radiation dose reduction. Rheumatology Unit. Rheumatol Int. 2016;36(12):1677–1681.
+J Med Imaging (Bellingham). 2018;5(1):015005. 107. Van Schaik GWW, Van Schaik KD, Murphy MC. Point-of-care
+102. Olczak J, Fahlberg N, Maki A, et al. Artificial intelligence for ultrasonography (POCUS) in a community emergency analyzing orthopedic trauma radiographs. Acta Orthop. department: an analysis of decision making and cost savings
+2017;88(6):581–586. associated with POCUS. J Ultrasound Med. 2019;38(8):2133–2140.
+103. Jones RM, Sharma A, Hotchkiss R, et al. Assessment of a deep- learning system for fracture detection in musculoskeletal radiographs. NPJ Digit Med. 2020;3:144.
+

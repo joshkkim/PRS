@@ -1,0 +1,155 @@
+### Op Tech ch. P6-08: Open Reduction for Carpometacarpal Joint Dislocation (PDF pp.4337-4348, optech3)
+<<p.4337>>
+Open Reduction for
+8 Carpometacarpal Joint
+CHAPTER
+Dislocation
+John R. Fowler and Robert A. Kaufmann
+DEFINITION
+■ Dislocation of the carpometacarpal (CMC) joint of the fingers may be simple (ligamentous disruption without fracture) or complex (associated with a fracture of the distal carpal row and/or metacarpal base).
+■ These injuries most commonly involve a dorsal direction of instability with subluxation or dislocation of the metacarpal base occurring relative to the carpal bones. Although rare, volar dislocations have been reported as well.
+ANATOMY
+■ General
+■ The index and middle finger CMC joints are more constrained than the small and ring finger CMC joints.
+• The index and long finger CMC joints have 11 and 7 degrees of flexion extension, respectively.1
+• The ring and small CMC joints have 20 and 44 degrees of flexion extension, respectively.1
+■ This leads to increased incidence of small and ring finger CMC joint dislocations compared to index and middle CMC dislocations.
+■ Skeletal anatomy
+■ The base of the index metacarpal is concave with radial and ulnar condyles that surround the trapezoid. The ulnar condyle also articulates with the long metacarpal and capitate, and the radial condyle has an articulation with the trapezium.2
+■ The concave long metacarpal base articulates with the convex capitate and
+<<p.4338>> has a dorsoradial process that increases stability.2
+■ The ring finger metacarpal base is locked by its articulations with the metacarpal bases of the middle and small finger and the hamate.2
+■ The small finger metacarpal base has an ulnar slope and articulates with the hamate.2
+■ Viegas et al.3 classified the shape of the ring finger metacarpal base. The description is based on the number and positions of facets. The clinical relevance of this classification system is unclear.
+■ Ligamentous anatomy (FIG 1)
+■ Conflicting descriptions exist in the literature with some authors reporting up to six dorsal and six volar ligaments to each CMC joint4 and others reporting only one dorsal CMC ligament.5
+■ Nakamura and colleagues6 dissected 80 cadaver wrists and noted that the anatomy is different depending on which CMC is being studied.
+• The ring and small finger CMC joint have two distinct dorsal ligaments.
+• The index and long finger CMC joints typically have three distinct dorsal ligaments.
+• An intra-articular ligament exists between the long/ring finger metacarpal base and the capitate/hamate. This ligament resists dorsal dislocation even if the other volar and dorsal ligaments are cut.
+■ Each CMC joint also has volar ligaments that resist dorsal dislocation.
+• The index and long CMC joints have two deep capsular ligaments that connect the metacarpal bases to the trapezium and two superficial ligaments that connect the metacarpal bases to the capitate.
+PATHOGENESIS
+■ The most common mechanism of injury is punching a hard object with a closed fist.
+■ Axial mechanical loading through a flexed MCP joint generates a rotational moment that causes a dorsally directed force on the metacarpal base.
+■ Yoshida and colleagues7 found that capitate and hamate fractures were the most common fractures associated with ring and small finger CMC dislocations.
+<<p.4339>>
+FIG 1 • Dorsal ligaments of the carpometacarpal joints.
+■ The ring and small finger CMC joints are more susceptible to injury than the index and long finger CMC joints due to increased mobility.8
+NATURAL HISTORY
+■ Untreated CMC dislocations and fracture dislocations result in noticeable hand deformity, pain, limited range of motion, and decreased grip strength.9
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ Most patients will present after punching a hard object with a closed fist. Other mechanisms can include an axial load on flexed metacarpals from a fall or motor vehicle accident.
+■ A thorough skin examination should be performed to rule out other injuries associated with punching, including “fight bite,” which would require urgent
+<<p.4340>> surgical debridement.
+■ Assessment of the soft tissues is focused on identifying skin disruption and extensor tendon damage.
+■ There is typically significant swelling, ecchymosis, and the inability to make a composite fist.
+■ Rotational malalignment is uncommon.
+IMAGING
+■ Standard AP, lateral, and oblique radiographs are obtained (FIG 2).
+■ When a PA radiograph is taken in neutral, the normal CMC joints should have parallel articular surfaces, symmetric width between all CMC joint spaces (1–2 mm), and no overlapping joint surfaces.10
+■ Close attention must be paid to the lateral and oblique radiograph to evaluate for dorsal subluxation and/or dislocation of the metacarpal on the distal carpal row.
+■ On a true lateral radiograph the normal angle between the long axis of the index and small metacarpals should be approximately 10 degrees. Angles near
+40 degrees suggest dislocation.11 Comparison to the contralateral side can be useful.
+■ An oblique radiograph with the forearm pronated 30 to 45 degrees from the PA will allow optimal visualization of the small and ring finger metacarpal base articulations with the distal carpal row.11–13 Occasionally, a 15-degree pronation oblique is beneficial to fully assess the injury to the fourth and fifth
+CMC joints.14
+■ In unclear cases, consideration should be given to CT scan to further evaluate the CMC joint.15
+DIFFERENTIAL DIAGNOSIS
+■ Metacarpal fracture
+■ Contusion
+■ CMC dislocation
+■ CMC fracture dislocation
+NONOPERATIVE MANAGEMENT
+■ Nonoperative treatment may be considered if an adequate closed reduction can be obtained and remains stable. Close follow-up with weekly serial radiographs is recommended to ensure maintenance of the closed reduction.
+<<p.4341>>
+■ An ulnar gutter cast for fourth and fifth CMC injuries and a radial gutter cast for second and third CMC injuries are recommended. It is imperative that the cast prevent CMC subluxation through a dorsal mold. Keeping the MCP joint in no more than 40 to 50 degrees of flexion should prevent recurrence of dorsal subluxation at the CMC joints.
+SURGICAL MANAGEMENT
+Preoperative Planning
+■ The surgeon should be prepared to perform both closed and open reduction as needed to obtain a concentric reduction of the CMC joints.
+■ General or regional anesthesia is obtained.
+FIG 2 • PA (A), oblique (B), and lateral (C) radiographs demonstrating dorsal dislocation of the small and ring finger CMC joints.
+■ A drill and multiple K-wires should be available. A mini-fragment set is required to treat carpal fractures that may require open reduction and internal fixation.
+■ Intraoperative fluoroscopy is used to confirm adequate reduction and to direct
+K-wire placement.
+Positioning
+■ The patient is placed in the supine position with the forearm pronated on a radiolucent table.
+■ The surgeon typically sits at the head of the bed to facilitate placement of K-
+<<p.4342>> wires.
+Approach
+■ The approach to the CMC joint is dorsal and centered directly over the CMC joint. For multiple CMC dislocations, the incision can be placed between the two CMC joints.
+■ If all four CMC joints are dislocated and open reduction is required, a single incision can be placed over the middle finger metacarpal and thick flaps raised to visualize all four CMC joints.
+■ The dorsal ulnar and dorsal radial sensory nerves are fully visualized and freed up so that they can be gently retracted during the procedure.
+TECHNIQUES
+■ Closed Reduction and Percutaneous Pinning
+■ A closed reduction is attempted with longitudinal traction on the affected metacarpal and dorsal to volar direct pressure on the metacarpal bases (TECH
+FIG 1A,B).
+■ The reduction is confirmed on AP, lateral, and oblique fluoroscopy images.
+■ While holding direct dorsal to volar pressure on the metacarpal bases, a 0.045- in. K-wire is drilled from the small finger metacarpal into the ring finger metacarpal, 1 to 2 cm distal to the CMC joint (TECH FIG 1C).
+■ Familiarity with the location of the dorsal ulnar sensory nerve is imperative to avoid its injury. As a principle, avoiding the most dorsal ulnar region of the fifth metacarpal shaft will avoid injury to this nerve.
+■ If the ring finger metacarpal base is also involved, the K-wire is also drilled into the middle finger metacarpal shaft.
+■ A second 0.045-in. K-wire is placed in similar fashion, 1 to 2 cm distal to the first K-wire.
+■ The second K-wire prevents rotation around the first K-wire.
+■ A third K-wire may be placed from the small finger metacarpal base into the hamate for added subluxation resistance.
+■ Fluoroscopy confirms maintained reduction of the CMC joints (TECH FIG
+1D–F).
+<<p.4343>>
+■ The pins are cut below the skin.
+■ A well-padded volar splint is placed.
+TECH FIG 1 • A. Photograph of the same injury in FIG 2 demonstrating the dorsal deformity associated with the dorsal dislocation of the metacarpal bases. B.
+Longitudinal traction is placed on the affected fingers and direct dorsal pressure is placed on the metacarpal base to reduced the dislocation. C,D. The pins in place
+<<p.4344>> after closed reduction and percutaneous pinning. E–G.
+AP, oblique, and lateral radiographs, respectively, showing placement of the percutaneous pins and reduction of the CMC bases (compare with FIG 2). Note that on the lateral view (E), the metacarpals all line up and there is no dorsal subluxation of the small and ring finger metacarpal bases.
+■ Open Reduction and Pinning With or Without
+Internal Fixation of Carpal Fractures
+■ A closed reduction is attempted with longitudinal traction on the affected metacarpal and dorsal to volar direct pressure on the metacarpal bases.
+■ If an adequate closed reduction cannot be maintained, an open reduction is performed.
+■ A longitudinal incision is made in between the small and ring finger metacarpal bases.
+■ Blunt dissection is carried out to the extensor tendons. The interval between the extensor digitorum communis to the ring finger and extensor digiti minimi is developed.
+■ The capsule over the CMC joints is incised longitudinally and sharply elevated radially and laterally to allow visualization of the joint.
+■ Fibrosis and/or hematoma is cleared from the joint and a reduction performed.
+■ While holding direct dorsal to volar pressure on the metacarpal bases, a 0.045- in. K-wire is drilled from the small finger metacarpal into the ring finger metacarpal, 1 to 2 cm distal to the CMC joint.
+■ Similar to the closed reduction pinning algorithm, pins are placed into the middle finger metacarpal shaft when the ring CMC joint is also injured.
+■ If the ring finger metacarpal base is also involved, the K-wire is also drilled into the middle finger metacarpal shaft.
+■ A second 0.045-in. K-wire is placed in similar fashion, 1 to 2 cm distal to the first K-wire.
+■ The second K-wire prevents rotation around the first K-wire.
+■ An additional K-wire may be placed from the small finger metacarpal base
+<<p.4345>> into the hamate for added stability.
+■ If there is a sizeable fracture of the dorsal lip of the hamate, this can be addressed using 1.2- or 1.5-mm mini-fragment screws (TECH FIG 2).
+■ Ensure that the drill does not plunge through the volar cortex of the hamate given the close proximity of the ulnar nerve motor branch to the hook of the hamate.
+■ Fluoroscopy confirms maintained reduction of the CMC joints.
+■ The pins are cut below the skin.
+■ The CMC capsule is closed with absorbable suture. The skin is closed with 4-0 nylon.
+■ A well-padded ulnar gutter splint is placed.
+TECH FIG 2 • A. Fracture of the dorsal lip of the hamate. B. After internal fixation of the hamate with a mini-fragment plate. For small fragments, mini-fragment screws alone can be used.
+PEARLS AND PITFALLS
+Radiographs ■ Scrutinize the lateral and oblique radiographs to evaluate for dorsal subluxation/dislocation of the metacarpal base. Obtain a
+CT scan if necessary.
+Preoperative ■ Have a low threshold to obtain a CT scan if necessary. workup
+<<p.4346>>
+Fixation ■ At least two K-wires are needed to maintain joint alignment.
+Ensure that pins gain secure purchase in uninjured metacarpals in order to transmit forces away from zone of injury. Consider third pin directed obliquely from metacarpal into carpal bone to improve biomechanical rigidity of fixation.
+K-wires ■ Bury K-wires under the skin for later removal at 10–12 wk. A longer period of fixation is required to allow healing of the dorsal ligaments.
+Postoperative ■ Cast immobilization is recommended for nonoperatively treated immobilization injuries.
+■ Immobilize unreliable postoperative patients in a cast after sutures are removed.
+POSTOPERATIVE CARE
+■ Patients are placed in an ulnar gutter splint with the MCP joints free.
+■ Early finger motion is started to minimize stiffness.
+■ The postoperative splint is removed at 2 weeks and the patient is placed into either a removable thermoplast splint or a short-arm cast. This decision is based on the perceived reliability of the patient. Less reliable patients are placed into casts.
+■ Radiographs are obtained at 2, 6, and 10 weeks to ensure no further subluxation of the metacarpal base and to evaluate for healing of any carpal fractures that may have been present.
+■ Buried pins are typically removed in the operating room under sedation and local anesthetic at 10 to 12 weeks.
+OUTCOMES
+■ Zhang et al.9 reviewed 20 fracture dislocations of the small and ring finger
+CMC joints at mean follow-up of 1 year.
+■ Mean Michigan Hand Questionnaire score was 98.
+■ Patients obtained similar range of motion and grip strength to the contralateral hand.
+■ Patients treated without surgery had worse mean grip strength (31 kg vs 45 kg) and worse Michigan Hand Questionnaire score (72 vs 98).
+■ Gehrmann and colleagues8 reported on 16 fracture dislocations of the small and ring finger CMC joints and 23 fracture dislocations of the small finger
+<<p.4347>>
+CMC joint treated with either closed reduction and pinning or open reduction and internal fixation at mean follow-up of 13 months.
+■ Mean DASH score at final follow-up was 6.0 for small and ring finger dislocations and 7.2 for small finger dislocations.
+■ Grip strength was 16% less than the uninjured side.
+■ There were no cases of recurrent dislocation or subluxation.
+COMPLICATIONS
+■ Post-traumatic arthritis may occur despite the surgeon’s best effort. This is secondary to cartilage injury during the dislocation event.
+■ Finger stiffness is common secondary to swelling and pain.
+■ Recurrent dorsal subluxation/dislocation is uncommon but has been reported.

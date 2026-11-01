@@ -1,0 +1,477 @@
+### Neligan V6 ch. V6-15: Infections of the hand (PDF pp.441-462, neligan5_6)
+<<p.441>>
+SECTION III • Specific Disorders
+15
+Infections of the hand
+Andrew O’Brien, Ryan P. Calfee, Jana Dengler, and Amy M. Moore
+SYNOPSIS Access the Historical Perspective section online at
+Elsevier eBooks+
+ Hand infections are common, with diverse etiologies. It is important to have a high index of suspicion to allow expeditious diagnosis and treatment in order to prevent morbidity and maximize outcomes.
+ A thorough understanding of hand anatomy and the pathophysiology Basic science/disease process of hand infections is necessary to adequately provide treatment and improve functional outcomes. Skin and soft-tissue infections account for 1.7% of all emer-
+ The treatment of hand infections includes the combination of early gency department visits in the US.6 Further, hand infections diagnosis, empiric broad-spectrum antibiotics which is later tailored to remain one of the few surgical emergencies for hand surgeons culture data, and operative intervention. and account for up to 35% of patients admitted to hand sur-
+ Patients should be followed closely as hand infections can rapidly gery services.7 The fingertip is the most common site for hand progress or spread to deeper tissues. If no clinical response is noted infections followed by the subcutaneous tissue of the dorsum within 24–48 hours of initial intervention, the treatment plan should be and palm, tendon, joint and bone.8–10 The most frequent cause reassessed. of major hand infections is a neglected wound with either a
+ A multidisciplinary team including physicians from the emergency depart- delayed presentation and/or appropriate initial treatment.9 ment, radiology, infectious diseases, and hand surgery as well as hand Numerous factors influence the development and sever- therapists are important for global care of the patient with a hand infection. ity of hand infections. The body is capable of preventing an infection with contamination of less than 105 bacterial organ- isms per gram of tissue.11 Higher concentrations of bacteria overwhelm phagocytic cells (polymorphonuclear cells and
+Introduction macrophages) and acute phase antibacterial proteins (lyso- zyme, C-reactive protein, interferon, and complement) to pro-
+Hand infections encompass a diverse array of diagnoses from duce infection.12 Factors that impact the severity of infection paronychia involving the fingertip to necrotizing fasciitis of include the anatomic location, virulence of the organism, via- the hand and forearm. The etiology of infections is equally bility and vascularity of the surrounding soft tissue, timing of diverse; however, most are the result of direct inoculation of intervention, and health status of the patient. bacteria from penetrating trauma and lacerations. If not iden- Immunocompromised patients are more vulnerable to and tified and treated expeditiously, these infections can result in suffer increased morbidity from infection. Malnutrition, immu- significant morbidity. nosuppression, immunodeficiency, alcohol or intravenous
+The purpose of this chapter is to review the basic princi- drug abuse, autoimmune disorders, systemic steroid use, and ples, evaluation, and management of patients presenting with diabetes impair the immune response and increase risk of infec- infections based on anatomic location (fingertip, finger, hand, tion.13–15 These compromised hosts also have increased polymi- wrist, joints, and bone). We will also discuss atypical infec- crobial infections and opportunistic infections.8,9 Patients with tions, and infection mimickers such as gout and pyoderma weakened immunity may have attenuated clinical signs and gangrenosum. A multidisciplinary team, including specialists symptoms which can lead to delayed recognition of infection from infectious disease, radiology, emergency medicine, pri- and increased severity at presentation. Thus, it is important to mary care, and hand surgery, is necessary to effectively diag- have a high index of suspicion for infection when evaluating nose and manage infections of the hand. an immunocompromised patient with “hand pain”.
+
+<<p.442>>
+Historical perspective 337.e1 used heat to remove undesirable microorganisms, which was
+Historical perspective later termed “pasteurization”. This concept was recognized and utilized in the surgical arenas thereafter.1
+The treatment for hand infections dates back to the Golden A momentous leap in the treatment of hand infections
+Age of Greece and there have been many contributions to occurred when the relationship between hand anatomy and our understanding of and ability to treat infections over infection was established. In 1905, Allen Kanavel published time. Hippocrates, a Greek physician, is often referred to as his work on fascial and synovial spaces of the hand. Kanavel the “true father of hand surgery”. He was born in 460 BCE used injection studies to define the fascial spaces of the hand and authored works that described the treatment of wound and described their patterns of communication.3 Based on infections in addition to the treatment of fractures, joints, his findings, he identified the appropriate location of surgi- and dislocations.1 His treatment principles were practiced cal incisions which are still utilized today. A few years later, and popularized in Greece and continue to hold true today. Kanavel also characterized infections as to their findings on
+For example, in the treatment of infections, Hippocrates exam. For example, he described the classic signs of flexor is quoted as saying that the dressing should be kept loose tenosynovitis, now referred to as Kanavel’s cardinal signs,
+“so as not to intercept the pus but allow it to flow away as well as advocated for thorough surgical debridement and freely”.2 drainage of established infections.4
+Although not clearly delineated in the literature with Finally, the introduction of antibiotics revolutionized the regards to hand surgery, a few important steps in the evo- treatment of all infections. In 1929, Alexander Fleming iden- lution of medicine and surgery have certainly impacted our tified a contaminant on a culture plate that inhibited growth current understanding and treatment of hand infections. In of Staphylococcus. Years later this substance was purified and
+1846, the first surgical procedure was performed using sul- produced as the drug penicillin. Penicillin use became wide- fur ether inhalational anesthesia at Massachusetts General spread in the 1940s and its positive impact on clinical results
+Hospital. The development of “painless” surgery could then were evident.5 Although penicillin resistance was found early, be used for the treatment of hand infections with surgical alternative antibiotics have continued to be discovered and drainage. Contributing to the understanding of the basis of their importance in our current treatment algorithm for hand infection and its treatment in the mid-1800s, Louis Pasteur infections has not wavered.
+
+<<p.443>>
+338 SECTION III CHAPTER 15 • Infections of the hand
+Causative organisms organism. Human bites, or “fight bites”, are notorious sources of hand infections. Although S. aureus and alpha-hemolytic
+Staphylococcus and Streptococcus species are the most common Streptococcus are usually isolated from these wounds, Eikenella organisms to cause hand infection. S. aureus is particularly corrodens is also found. Neisseria gonorrhea, a gram-negative virulent, producing leukocidin, a neutrophil toxin. S. aureus diplococcus, should be considered in the young, sexually has been reported to cause up to 80% of hand infections.7,16,17 active patient with a hand infection without a clear nidus of
+Although gram-positive organisms are most common, gram- infection. Domestic animal bites are usually polymicrobial, negative, fungal, mycobacterial organisms and viruses are also but are often associated with Pasteurella multocida. Fungal or culprits, especially in polymicrobial infections. Methicillin- mycobacterial organisms should be suspected in the presence resistant S. aureus (MRSA) infections, both nosocomial and of chronic, indolent infections. Atypical mycobacteria such as community acquired, have increased in prevalence over the Mycobacterium marinum are associated with injuries from fish- past few decades. In the US, community-acquired MRSA is now ing, fish tanks, and swimming pools. Sporothrix schenckii and responsible for the majority of hand infections.8,18,19 Risk factors Enterobacter agglomerans infections occur following contami- for community-acquired MRSA include crowded living con- nation with soil or plant material such as rose thorns.12,20 ditions such as day care, the homeless, inmates, athletes with Appropriate antibiotic coverage should be chosen based on the shared clothing or sporting equipment, and military personnel. severity of infection and the exposure history. Ideally, antibiotics
+Empiric antibiotic coverage for presumptive MRSA infection is would be initiated after Gram stain and cultures are obtained. In recommended based on the local prevalence of MRSA.19 cases of severe infections, a multidisciplinary approach includ-
+Although S. aureus is the most common culprit of hand ing an infection specialist is recommended to adequately treat infections, it is helpful to consider the etiology of the infec- the patient and optimize outcomes. Current antibiotic recom- tion and associate it with the possible offending microbial mendations for common organisms are listed in Table 15.1.
+Table 15.1 Antibiotic recommendations for common organisms
+Organism Antibiotic Additional information
+Methicillin-sensitive Staphylococcus Cephalexin, amoxicillin-clavulanate (orally) aureus
+Methicillin-resistant Staphylococcus Trimethoprim/sulfamethoxazole (orally), linezolid (orally or IV). If sulfa Linezolid: expensive, avoid aureus allergy: clindamycin or doxycycline in endocarditis or meningitis,
+Vancomycin (IV), daptomycin (IV) weekly complete blood cell
+Quinupristin/dalfopristin (IV) monitoring
+Tigecycline (IV) Daptomycin: weekly creatinine
+Ceftaroline (IV) phosphokinase monitoring
+Vancomycin-resistant enterococci Daptomycin, linezolid (orally or IV), tigecycline (IV), quinupristin/ dalfopristin (IV)
+Gram negative Piperacillin/tazobactam
+Ceftriaxone
+Ertapenem
+Quinolones/ciprofloxacin
+Pseudomonas Piperacillin/tazobactam
+Cefepime
+Meropenem
+Anaerobic infections Ampicillin/sulbactam, piperacillin/tazobactam, ertapenem, meropenem
+Metronidazole
+Clindamycin
+Tigecycline
+Vibrio vulnificus Ceftriaxone and doxycycline
+Imipenem and doxycycline
+Nocardia Trimethoprim/sulfamethoxazole. If sulfa allergy: imipenem, ceftriaxone, 6 months of treatment in amikacin immune-suppressed patients
+Sporothrix schenckii Itraconazole
+Fluconazole and voriconazole
+Mycobacterium marinum Clarithromycin/azithromycin
+Trimethoprim/sulfamethoxazole minocycline
+Ethambutol
+
+<<p.444>>
+Diagnosis/patient presentation 339
+Table 15.1 Antibiotic recommendations for common organisms
+Organism Antibiotic Additional information
+Aeromonas hydrophilia Ciprofloxacin
+Imipenem
+Trimethoprim/sulfamethoxazole
+Cutaneous anthrax Ciprofloxacin Treatment for 60 days to treat
+Doxycycline any remaining spores
+Tularemia Gentamicin and doxycycline
+Reproduced with permission from Osterman M, Draeger R, Stern P. Acute hand infections. J Hand Surg. 2014;39:1628–35. or clinical conditions such as surgery or trauma. Thus, it is
+Diagnosis/patient presentation sensitive, but nonspecific. In cases requiring long-term par- enteral antibiotics, i.e. osteomyelitis, flexor tenosynovitis, or necrotizing fasciitis, blood cultures should be obtained. These
+Clinical tips should be negative prior to any long-term indwelling line being placed.
+Global treatment of the patient with a hand infection Radiographic imaging is important in the assessment of
+• Early recognition and intervention improve outcomes. hand infections. Plain radiographs should be taken with
+• Identify risk factors: Immunocompromised? Diabetes? any presenting hand infection to rule out the presence of a
+Steroid use? foreign body or subcutaneous emphysema. They will also
+• Obtain baseline lab work, radiographs, and blood cultures. allow for assessment of the underlying bone and joints,
+• Obtain wound cultures and start empiric antibiotics. Cover providing either diagnostic information or a baseline from for MRSA if local prevalence is high. which to compare in the future as radiographic evidence of osteomyelitis occurs 2–3 weeks after the onset of infection.22
+• Once an area of fluctuance and/or abscess is identified,
+Ultrasound and magnetic resonance imaging (MRI) are also surgical intervention with incision, drainage, irrigation and useful tools for the diagnosis and treatment of musculo- debridement should be performed. skeletal infections. Ultrasound can diagnose early suppu-
+• Plan for multiple washouts (every 24–48 hours) until infection rative flexor tenosynovitis, localize foreign bodies and/or is controlled. focal fluid collections. MRI is useful for early detection of
+• Immobilize the extremity for tissue rest and elevation. osteomyelitis and can be used for evaluation of cellulitis,
+• Once tolerable, begin aggressive hand therapy to maximize abscess formation, and necrotizing fasciitis.22 For the diag- return of function. nosis of osteomyelitis in the presence of hardware, a tagged
+99 mTc-labeled white blood cell radionuclide scan with bone marrow imaging can be performed. This study avoids the
+Pain, erythema, edema, fluctuance, and tenderness are confounder of artifact or scatter seen on computed tomogra- prominent features of an existing hand infection. Systemic phy (CT) or MRI.23 signs are often rare. Early recognition and intervention can Early or superficial infections, including cellulitis, may greatly improve outcomes. respond to nonsurgical intervention. Antibiotics, immobi-
+When evaluating a patient with a possible hand infection, lization, and elevation should be initiated. Patients should it is important to perform a thorough medical history to iden- be followed closely as the infection can rapidly progress or tify risk factors. Handedness, occupation, immunization his- spread to deeper tissues necessitating operative management. tory (e.g. tetanus), smoking, drug or alcohol abuse history, Further, if no clinical response is noted following nonoper- and previous surgeries or trauma are important details to ative treatment, deeper involvement should be suspected. obtain. Prior personal or family history of MRSA infections Once an area of fluctuance and/or abscess is identified, sur- is suggestive of another MRSA infection. On physical exam, gical intervention with incision, drainage, irrigation, and it is important to assess the entire extremity for lymphangitic debridement should be performed. Ideally, cultures would spread, indicating clinically advanced infection. A head-to- be obtained prior to the administration of antibiotics. Fluid toe examination should also be performed to identify other should be sent for Gram stain, aerobic and anaerobic cultures, sources or concomitant sites of infection. and sensitivities. Fungal stains, fungal cultures, and myco-
+Routine laboratory studies such as the white blood cell bacterial cultures should be sent if suspicion is high or if the count (WBC) and the erythrocyte sedimentation rate (ESR) patient is immunocompromised. are often normal in the evaluation of a hand infection. When In the following section we review the basic principles, elevations do occur, they are usually associated with more evaluation, and management of specific upper extremity severe cases.21 Measurement of the acute-phase reactant infections according to anatomic location. A comprehensive
+C-reactive protein (CRP) can be helpful when monitoring understanding of hand anatomy including the intricate syno- treatment response, especially in patients with osteomyelitis. vial connections and spaces are essential for adequate treat-
+The CRP level can elevate in response to a variety of stressors ment and improved surgical outcomes.
+
+<<p.445>>
+340 SECTION III CHAPTER 15 • Infections of the hand
+Fingertip
+Fingertip infections
+Paronychia
+Clinical tips
+Paronychia
+• Assess for abscess formation deep to the nail plate that may require removal of part of or the complete nail. Figure 15.1 Acute paronychia involving the paronychium with inflammation
+• Incise away from the nail plate to avoid inadvertent injury to extending towards the eponychial fold. the germinal matrix.
+• Be sure to leave a small drain or gauze wick to prevent pre- mature closure of the eponychium.
+• Rule out herpetic whitlow at the time of presentation.
+Paronychia accounts for 30–50% of all hand infections, making it the single most common infection in the hand.8
+This infection is most commonly caused by Staphylococcus aureus followed by Streptococcus and Pseudomonas.24 Parony- chias originate from either the proximal nail fold or the par- A B C onychium (skin fold on either lateral side of the nail plate).
+The infection typically begins unilaterally or just proximal to the nail. Untreated, the paronychia can expand around the nail, which is termed the “runaround” infection. The infection may also spread deep between the nail plate and the nail bed. Acute bacterial infection follows disruption of the barrier between the nail plate and the surrounding nail folds such as may occur with manicures, hangnails, or nail D E biting.
+Early paronychia presents with pain, redness, and swelling Figure 15.2 Incisions for drainage of paronychia. (A) The nail plate and eponychial (Fig. 15.1). As the infection progresses, gross purulence may fold are elevated with a Freer elevator. (B) A skin incision is placed parallel to the collect around, or deep to, the nail plate. Extension toward the lateral nail fold to drain the paronychia. (C) If proximal extension is needed, the palmar fingertip may result in a felon. Before developing an incision can be carried from the corner of the nail fold and extended laterally at associated abscess, the developing paronychia is treated with an angle. (D) A second skin incision can be performed to adequately drain the paronychia. (E) Wicking the incision site with gauze is recommended to prevent oral antibiotics and warm soapy soaks.25 premature closure and re-collection of pus.
+After developing an abscess, drainage is required. Small abscesses with thin skin coverings can be unroofed and cul- tured. However, in many of the cases referred for hand spe- with previous diagnoses of diabetes and psoriasis.26,27 By cialty care, formal surgical decompression is required. This definition, a paronychia is chronic after being present for decompression is performed with a digital block and a small at least 6 weeks. Candida albicans is the primary pathogen elastic digit tourniquet. The authors recommend first elevat- responsible for chronic paronychia, although gram-positive ing the involved proximal or lateral nail fold from the nail cocci, gram-negative rods, and mycobacteria have all been plate. If purulence has accumulated deep to the nail plate, implicated by culture data from the subungual space.26,28 then at least part of the nail is removed. Skin incisions are Patients with chronic paronychia present with thickened, made parallel to the lateral nail folds if required. Paronychia indurated, and erythematous tissue proximal to the nail involving the proximal nail fold may be incised transversely plate (Fig. 15.3). Nail plates may become thickened and dis- over the most superficial portion of the abscess or decom- colored. The eponychial fold may retract. The pain associated pressed with incisions extending proximally from the corners with chronic paronychia is less impressive than that reported of the nail fold (Fig. 15.2). In cases in which skin incisions are during acute paronychia infection. Chronic paronychia may required, we leave a thin plastic drain or cotton gauze wick to involve multiple fingertips. allow passive egress of fluid. Patients are allowed to remove Treatment for chronic paronychia is frequently surgical the drain/wick and dressing 1–2 days after surgery and con- but a trial of topical antifungal cream (2% ketoconazole or 2% tinue soapy water soaks twice a day until all wounds are miconazole) or oral antifungal medication (itraconazole or fluco- sealed and dry. nazole) may be attempted. In the authors’ experience, this may
+Chronic paronychia is a distinct entity most commonly take months to obtain results and these medications are pre- found in patients with prolonged exposure of the fingertips scribed by a dermatologist. Eponychial marsupialization is the to a wet environment – i.e., bartenders, swimmers, dish- surgical treatment for chronic paronychia (Fig. 15.4). Performed washers, food-handlers, nurses – and has been associated with a digital block and tourniquet at the base of the finger, a
+
+<<p.446>>
+Diagnosis/patient presentation 341
+A Figure 15.5 Herpetic whitlow. Clinical signs include 1–3-mm grouped vesicles present along the digital neurovascular bundles. open for healing via secondary intention. Soft gauze dressings are changed once or twice a day until the wounds have healed.
+Patients are also started on a course of antibiotics, which are de- escalated based on intraoperative cultures. In our experience, marsupialization has been effective but changing the patient’s occupational or leisure activities to minimize prolonged expo- sure of the fingertips to liquids is important to prevent recurrence.
+Paronychia must be differentiated from herpetic whit- low at the time of presentation. Herpetic whitlow is a viral infection caused by herpes simplex type 1 (60% of cases) or
+2 (40% of cases). It is caused from a viral inoculation of the host via infected body fluids. The virus invades the dermis and subcutaneous tissue and symptoms begin 2–14 days after exposure. Symptoms of this infection include a painful, burning or tingling sensation of the affected digit followed by
+B erythema, edema, and the development of 1–3 mm grouped vesicles over the next 7–10 days (Fig. 15.5). The infection is
+Figure 15.3 Chronic paronychia involving the thumb. (A) Dorsal view showing usually self-limiting with resolution within 3 weeks. Herpetic thickened, indurated, and erythematous tissue proximal to the nail plate. The nail whitlow is characterized by a primary infection followed by plate is also thickened and discolored. (B) Lateral view demonstrates retraction of the eponychial fold. a latent period in which the virus enters the cutaneous nerve endings and migrates to the peripheral ganglia. Recurrences can be induced with physiologic or psychological stress, fever, and sun exposure. Unroofing the vesicles may allow for a definitive diagnosis, usually with culture and Tzanck smear, but deeper debridement risks secondary bacterial infection or more disseminated herpetic infection.17,29 Other potential mimics of paronychia include pemphigus vulgaris, drug- induced paronychia associated with isotretinoin, and swelling secondary to trauma; such diagnoses may be considered in the setting of refractory paronychia.
+Felon
+Clinical tips
+A B
+Felon
+Figure 15.4 Eponychial marsupialization for chronic paronychia. (A,B) A 3-mm- • Protect neurovascular bundles should a midaxial approach wide crescent-shaped excision of skin is performed to the depth of the germinal matrix. The germinal matrix is maintained and unharmed. be indicated.
+• Surgical decompression requires blunt dissection of all pulp septae to adequately evacuate the infection regardless of incision used.
+3–5-mm-wide crescent-shaped portion of skin is removed start- • Avoid violation of the flexor tendon sheath to prevent iatro- ing 1 mm proximal to the eponychial fold. Although marsu- genic flexor tenosynovitis. pialization has been described to various depths, the authors
+• Postoperative management should include the use of antibi- have removed the entire dermal layer but left the roof of the otics, gauze wick to allow for subsequent drainage, soaks, germinal matrix intact. Removing the deformed nail plate has and early range of motion. reduced recurrence of chronic paronychia.26 The wounds are left
+
+<<p.447>>
+342 SECTION III CHAPTER 15 • Infections of the hand
+A B C
+Figure 15.6 Severe paronychia with felon. (A) Dorsal view of purulent paronychia with felon. (B) Volar view of midline incision. (C) Dorsal view of debrided finger with nail plate removed.
+A felon is an infection in the subcutaneous pulp space of the fingertip. Staphylococcus aureus remains the most common causative organism. Felon infections have been demonstrated to be increasingly secondary to community-acquired MRSA, and polymicrobial infections have been described.18,30
+A felon behaves like a deep space infection forming an abscess because it is confined within the matrix of vertical fibrous septa in the pulp space. Felons most commonly follow penetrating Felon trauma to the fingertip. Patients present with painful swol- A len fingertips that are exquisitely tender over the pulp space (Fig. 15.6). The swelling and pain should be confined to the pulp Midlateral incision
+Volar midline incision space distal to the distal interphalangeal flexion crease. When not treated, the felon may progress to cause tissue necrosis in the pulp space, or seed infection into the distal phalanx (osteomy- elitis and/or tendon rupture), adjacent interphalangeal joints (septic arthritis), or the flexor tendon sheath (tenosynovitis).17,31
+Failure to identify osteomyelitis may result in recurrent infec- tion, and subsequent reoperation or amputation, so plain radio- graphs should be considered at the time of presentation.
+With the exception of the rare pulp space infection present- B C ing prior to abscess formation, felons require surgical decom-
+Figure 15.7 Incisions for felon drainage. (A) Cross-section of the distal fingertip, pression. Similar to paronychia, various surgical approaches showing inflammation and collection of fluid within the septa. (B) A unilateral are described; however, so-called fish-mouth incisions risk midlateral incision allows access to the septations of the distal pulp. Care needs devascularizing the pulp, leading to further tissue necrosis, to be taken to avoid the neurovascular bundles. (C) A single volar incision can be and therefore should be avoided (Fig. 15.7). A longitudinal inci- used. This approach has less risk to the digital neurovascular bundles. To avoid scar sion in the pulp space is an approach that minimizes risk to contracture, the incision should not pass the flexion crease.
+
+<<p.448>>
+Diagnosis/patient presentation 343 the digital neurovascular structures. Alternatively, a midaxial incision may be used (typically radial side of small finger and thumb, ulnar side of index, long, and ring fingers to minimize the chance of painful pinch or resting the hand on a painful scar). Regardless of the skin incision, blunt dissection with a tenotomy scissor or hemostat is required to disrupt the fascial bands in the pulp space to ensure complete decompression. Tendon sheaths
+Nonviable tissue is debrided and the wound is irrigated. A small plastic drain or cotton gauze wick is left in the wound and dressing changes with soapy water soaks and drain/wick
+Metacarpal heads removal commence the following day. Most cases may resolve in 3–4 weeks with appropriate management; however, pulp instability may persist for 6 months to 1 year, and if encoun- tered, pulp deformity and atrophy may be a permanent sequela.
+Finger
+Pyogenic flexor tenosynovitis
+Clinical tips
+Pyogenic flexor tenosynovitis Ulnar bursa
+• Kanavel’s signs on exam include: Radial bursa
+• fusiform digit
+• flexed resting posture of digit
+• tenderness over the flexor tendon sheath
+• pain with passive extension of the digit.
+• Pyogenic flexor tenosynovitis warrants urgent surgical intervention.
+• Open the tendon sheath proximally over A1 pulley and expose the sheath distally either through a midaxial or volar Figure 15.8 Anatomy of the digital flexor tendon sheaths, radial and ulnar bursae. zigzag incision. The synovial sheath envelops the flexor tendon from the insertion of the flexor digitorum profundus to the metacarpal neck proximal to the A1 pulley.
+• Use 5 French pediatric feeding tube to irrigate the tendon sheath copiously from proximal to distal.
+• Plan for multiple washouts (every 24–48 hours) until infection is controlled. and the critical gliding mechanism. If not treated expedi- tiously, this can lead to tendon necrosis and rupture.33 Due to the synovial connections as described above, infection can
+The flexor tendon sheath is a double-walled structure travel quickly throughout the hand and proximally into the with a visceral and parietal layer. The visceral layer is forearm. In patients with communicating radial and ulnar closely adhered to the tendon forming the epitenon. The bursae, a horseshoe abscess can occur. outer parietal layer is in contact with the pulley system. A In 1914, Allen Kanavel described the physical findings closed system is created between these two mesothelium- of patients with pyogenic flexor tenosynovitis. Kanavel’s lined layers. This synovial sheath envelops the flexor ten- cardinal signs include (1) tenderness over the course of the dons from the level of the insertion of the flexor digitorum tendon sheath, (2) a flexed posture of the finger, and (3) profundus at the distal interphalangeal joint to the meta- excruciating pain on passive extension of the finger. Later a carpal neck proximal to the A1 pulley (Fig. 15.8). The flexor fourth sign, fusiform swelling of the finger, was added.1,3,4 tendon sheaths of the thumb and small finger communicate Disproportionate pain on passive extension is the most sensi- with the radial and ulnar bursae, respectively, and extend tive and reproducible clinical sign. However, not all signs are into the carpal tunnel and space of Parona.32 In up to 80% of present if the patient presents with a very early infection or if individuals the radial and ulnar bursae communicate. The the patient is immunocompromised. Palpation over the flexor nutrient supply to the flexor tendons is from direct vascu- tendon sheath is helpful to differentiate pyogenic flexor teno- lar inflow via the vincula in addition to diffusion from the synovitis from other diagnoses such as gout, herpetic whitlow synovial fluid. or septic arthritis.
+Pyogenic flexor tenosynovitis occurs when bacteria are Radiographic studies may also aid in the diagnosis of flexor inoculated into the synovial sheath – most commonly from tenosynovitis. Plain radiographs serve to identify underlying penetrating trauma. Bacterial proliferation in the sheath leads fractures, foreign bodies, or osteomyelitis. Disproportionate to increased pressure and disruption of the vascular supply increases in volar, compared to dorsal soft tissue swelling of
+
+<<p.449>>
+344 SECTION III CHAPTER 15 • Infections of the hand the proximal phalanx on plain film may also be indicative with serial examinations may be employed. However, if of flexor tenosynovitis.34 Sonographic evaluation of tendon patients fail to respond to non-operative treatment in a short sheath for surrounding fluid or increases in diameter also period of time, one should have a low threshold to proceed serves as an possible adjunct in the diagnosis of flexor teno- with surgical intervention. synovitis.35–38 MRI, while not routinely recommended, may Many surgical drainage approaches have been described evaluate for the involvement of Parona’s space, or the radial varying from extensive open dissection of the sheath to lim- or ulnar bursa. ited exposure and catheter irrigation (Fig. 15.9).4,41–43 The goal
+The treatment of pyogenic flexor tenosynovitis includes of treatment is to adequately irrigate and drain the synovial both surgical and medical management. As most patients space while protecting the critical structures of the sheath, present after 24–48 hours after inoculation, surgical inci- i.e., the pulley system. Closed-catheter irrigation approaches sion and irrigation of the flexor sheath is usually warranted. can be attempted as an initial intervention, in the appropriate
+Parenteral antibiotic therapy should also be initiated. As direct patients, as open operative debridement has been associated inoculation is the most common source of infection, skin flora, with impaired functional and mobility outcomes.42,44 We rec- i.e., S. aureus and Streptococcus species, should be covered and ommend a proximal incision made proximal to the A1 pul- antibiotics should later be tailored to culture data. If non- ley. Distally, the tendon sheath is exposed either through a operative treatment is chosen in the case of early tenosynovi- midaxial or volar zigzag incision. A 14-gauge angiocatheter tis, then close observation is necessary. or a 5 French pediatric feeding tube is placed in the proximal
+Non-surgical treatment may be considered if the diagno- incision for irrigation. Irrigation should always proceed from sis of flexor tenosynovitis is made early in presentation.39,40 proximal to distal to avoid proximal seeding of the infection.
+These patients present within 24 hours of the onset of symp- Wounds are left opened, usually wicked for the first 24 hours. toms, have mild pain and swelling, may display only some If there is lack of clinical response within 24–48 hours using a of Kanavel’s cardinal signs, and typically are not diabetic or limited exposure then more extensive debridement should be immunocompromised. Careful examination must be under- pursued (Fig. 15.10). taken to rule out any purulent burden within the tendon After surgical drainage, close observation is required and sheath; DiPasquale et al. recommend assessing for active multiple trips to the operating room may be needed for ade- drainage from puncture wounds, or further evaluation with quate debridement and irrigation. Patients should remain on ultrasound for the identification of purulent collections.40 In parenteral antibiotics as determined with consultation from the absence of any collections, early intravenous (IV) antibiot- infectious disease specialists. Active and aggressive hand ics, elevation, immobilization, and close inpatient monitoring therapy should begin as soon as tolerated to improve range
+Brunner incision
+Collar button incision
+A1 pulley
+Midpalmar space incision Dorsal thenar incision
+Thenar +/- carpal tunnel extension Hypothenar incision
+No incision (webspace)
+A B
+Figure 15.9 Incisions for approaching infections of the (A) volar and (B) dorsal hand.
+
+<<p.450>>
+Diagnosis/patient presentation 345
+• Operative decompression is indicated for all deep space infections.
+• If an operative tourniquet is to be used, avoid Esmarch exsanguination to prevent proximal spread of the infection.
+• Repeat irrigation and debridement may be required in the absence of clinical improvement.
+In 1905, Allen Kanavel published his work on the fascial and synovial spaces of the hand. Kanavel used injection studies to define the fascial spaces of the hand and described their patterns of communication.1,3,4 Based on his findings, he identified the appropriate location of surgical incisions which are still used today. These potential subfascial or deep spaces
+A include the subaponeurotic, thenar, midpalmar, hypothe- nar, interdigital webspace, and Parona’s spaces (Fig. 15.11).
+Knowledge of the relevant anatomy associated with these spaces is critical for adequate management of infections asso- ciated with them.
+Deep space infections of the hands are caused by direct penetrating trauma, contiguous spread from other areas of the hand including subcutaneous spaces and tendon sheaths, and more rarely, from hematogenous spread. S. aureus and
+Streptococcus species are most commonly implicated as the infectious organism. Antibiotic therapy in addition to inci- sion, irrigation, and debridement are the mainstay of manage- ment for deep space infections.45 There are multiple accepted approaches to the deep spaces of the hand (see Fig. 15.9).
+The subaponeurotic space is found on the dorsum of the
+B hand in the space bound by the extensor tendons dorsally and the metacarpals with interosseous muscles volarly. Patients
+Figure 15.10 Pyogenic flexor tenosynovitis. (A) Clinical photo of index finger present with significant edema and erythema on the dorsum pyogenic flexor tenosynovitis caused by a dog bite. (B) The patient required an open of the hand with difficulty and pain with passive and active debridement and multiple washouts to obtain control of the infection and remove finger extension. Subcutaneous infections are difficult to dis- nonviable soft tissue. tinguish from subaponeurotic space infections but surgical intervention is advocated for both. Longitudinal incisions avoiding exposure and desiccation of the extensor tendons is of motion of the finger. The most common complication after preferred. flexor tenosynovitis is loss of active motion. Risk factors asso- The thenar space is located volar to the fascia of the adduc- ciated with poor outcomes include delayed presentation, age tor pollicis muscle and dorsal or deep to the index flexor ten- greater than 43 years, diabetes mellitus, peripheral vascular dons. The radial extension is to the adductor pollicis insertion disease, renal failure, subcutaneous purulence, digital isch- on the proximal phalanx of the thumb. The midpalmar sep- emia, and polymicrobial infections.15 A treatment algorithm tum of the third metacarpal is the ulnar extension of the space. for flexor tenosynovitis may be seen in Algorithm 15.1. On presentation, the thumb is often held in palmar abduction and is exquisitely tender to palpation, there is pain with pas-
+Hand sive adduction, and patients are often unable to demonstrate active opposition. Often in more severe cases, the infection
+Deep space infections extends into the first webspace and dorsoradial aspect of the hand. This extensive infection has been described as a dumb-
+Clinical tips bell or pantaloon infection.46 Incision and drainage can be per- formed from either a dorsal or volar, or more commonly, a
+Deep space infections combined approach, but should avoid running parallel to
+• Volar abscesses will have tenderness and edema in the the first webspace to avoid a first-webspace contracture. palm, but will often present with predominate dorsal Furthermore, careful dissection is required to prevent injury swelling. to the recurrent motor branch of the median nerve, the prin-
+• Thenar space infections will present with an abducted ceps polllicis artery, and the remaining neurovascular bundles thumb, poor active opposition, and pain with passive to the thumb and index finger. adduction. The midpalmar space is located deep to the flexor ten- dons of the long, ring, and small fingers and superficial to the
+• Hypothenar space infections may present with limited pal- long and ring finger metacarpals and interosseous muscles. It mar and dorsal swelling or tenderness. extends radial to the septum of the long finger metacarpal and
+
+<<p.451>>
+346 SECTION III CHAPTER 15 • Infections of the hand
+Algorithm 15.1
+Patient with infection of the hand and suspicion for flexor tenosynovitis
+History and physical
+Hand radiographs
+Are Kanavel’s signs present?
+No Yes
+Assess for and treat Onset of symptoms > other causes of 24 hours or presence of Onset of symptoms <24 infection (abscess, clinically significant hours and mild felon, etc.) symptoms
+History of
+Initiate empiric immunosuppression or antibiotics diabetes
+Closed-catheter irrigation of the Yes No tendon sheath
+Antibiotic therapy and
+Improvement serial examination
+Improvement
+No Yes
+Assess for deep space No Yes or bursa infection
+Open debridement
+Repeat washout every
+24-48 hours until improvement is seen
+Continue antibiotic Continue antibiotic Continue antibiotic therapy, therapy, therapy, immobilization, and immobilization, and immobilization, and elevation elevation elevation
+Close follow-up Close follow-up Close follow-up
+Clinical algorithm for acute management of flexor tenosynovitis.
+
+<<p.452>>
+Diagnosis/patient presentation 347
+Septum of 3rd metacarpal
+Thenar space
+A
+Midpalmar space
+Hypothenar
+Thenar muscles muscles
+B
+Figure 15.11 Deep spaces of the hand.
+Figure 15.12 Collar button abscess. (A) Volar view of hand with second interdigital webspace infection. (B) Dorsal view showing the index and long fingers held in abduction. Volar and dorsal incisions are recommended for adequate drainage of this space. ulnar to the hypothenar musculature. On presentation, there at the intermetacarpal extension, resembling the hourglass is predominant dorsal swelling, although volar hand edema is shape of collar buttons of dress shirts of the early twentieth cen- notable and there is loss of the palmar concavity. Patients have tury. On presentation, there is tenderness of the included web- pain with passive motion of the long and ring fingers. Multiple space and distal palm, and the fingers adjacent to the affected incision options exist, but regardless of the choice, a large expo- webspace are held in abduction (Fig. 15.12). This abducted sure is preferable to obtain access to this space while carefully positioning can differentiate collar button abscesses from dor- protecting the critical neurovascular structures of the palm. sal subcutaneous collections in which fingers are not abducted.
+Infection in the hypothenar space is extremely rare. This Volar and dorsal incisions are advocated for adequate drainage space is bound radially by the hypothenar septum originat- of this space. Direct incision through the webspace should not ing from the palmar fascia and is deep to the hypothenar be performed to avoid adduction contracture. musculature but superficial to the small finger metacarpal. The space of Parona is located proximally deep to the flexor
+On presentation, soft tissue swelling is often limited to the tendons and superficial to the pronator quadratus muscle. hypothenar eminence and palmar or dorsal edema is typically This space is contiguous with the radial and ulnar bursae and less pronounced than infections of the midpalmar or thenar infections to this space are often extensions from infections of spaces. A longitudinal incision is made over the hypothenar the hand as in the case of flexor tenosynovitis. Patients present musculature extending through the hypothenar fascia. with significant forearm edema, tenderness, and pain with fin-
+The second, third and fourth interdigital webspaces are ger flexion. Depending on the severity of the infection, acute located beneath the palmar fascia and dorsally by the dorsal carpal tunnel syndrome can also be seen.16 A longitudinal hand fascia. An infection of this space is termed a collar button incision on the ulnar aspect of the forearm is recommended abscess because it spreads volarly and dorsally but is narrowed with extension distally across the wrist crease. This includes
+
+<<p.453>>
+348 SECTION III CHAPTER 15 • Infections of the hand release of the transverse carpal ligament. The median nerve isolation.48 These infections were initially characterized into and flexor tendons are protected. two types, which has since been expanded to four based
+In general, incisions should be planned to allow for on the bacteriology of the infection: type 1 – polymicrobial, adequate irrigation and debridement of nonviable tissue often mixed anaerobes and aerobes; type 2 – monomicro- while also protecting important neurovascular structures. bial, group A β-hemolytic streptococcus with or without a
+The wounds created from surgical drainage and irrigation superimposed Staphylococcus aureus infection; type 3 – gram- should most often be left open and packed with moist to dry negative, typically marine organisms such as Vibrio spp.; and dressings. If critical structures are exposed, tacking sutures type 4 – fungal, as seen in immunocompromised patients.49,50 can be placed while still allowing adequate packing of the Clostridium perfringens is a classic, although infrequent, affected spaces. Alternatively, the wounds can be loosely microbe implicated in gas gangrene, and is predictive of closed over a Silastic drain. The hand should be splinted, limb loss and mortality when isolated from necrotizing soft- elevated, and closely monitored for clinical improvement. tissue infections.48,51
+One should have a low threshold for return to the operating Patients typically present with fever, rapidly spread- room if there is lack of clinical improvement over the follow- ing erythema, and tenderness to palpation; as the infection ing 24–48 hours. Parenteral antibiotic therapy is begun after progresses, edema, bullae, and skin necrosis may develop cultures are obtained and is later tailored to culture results. (Fig. 15.13). Across two series, the most common examina-
+Although costly and time-consuming, MRI may aid in the tion findings at the time of presentation were warmth (97%), identification of deep space abscesses.22 Early motion with erythema (95–100%), edema (82%), and disproportionate the assistance of a hand therapist should be emphasized to pain (98–100%).48,52 Patients are frequently hemodynamically avoid postoperative complications of tendon adhesions and unstable, with elevated white blood cell counts, coagulopathy, joint stiffness. and shock. When the infection is spreading up a limb along the fascial planes, the clinical situation can rapidly deterio-
+Wrist/forearm rate in hours. Radiographs and CT or MRI may demonstrate gas within the soft tissues but the sensitivity and specificity of imaging for necrotizing soft-tissue infections is variable.
+Necrotizing soft-tissue infection Wong et al. developed the LRINEC (Laboratory Risk Indicator for Necrotizing Fasciitis) Score to help distinguish necrotizing
+Clinical tips soft-tissue infection from other soft-tissue infections such as cellulitis.53 This score utilizes C-reactive protein (mg/L), total
+Necrotizing soft-tissue infection white blood cell count (per mm3), hemoglobin (g/dL), sodium
+• Necrotizing soft-tissue infection is a surgical emergency. (mmol/L), creatinine (µmol/L), and glucose (mmol/L) to
+• Most common risk factors include: assign a score of 0–13, with scores 6–8 raising clinical suspi-
+• history of drug abuse cion of necrotizing soft-tissue infection, and scores ≥8 being
+• immunosuppression highly predictive of disease. However, subsequent studies suggest the LRINEC score alone may lack the appropriate sen-
+• diabetes. sitivity to effectively rule out necrotizing soft-tissue infection
+• Group A β-hemolytic streptococcus is the most common and may better serve as a predictor of eventual outcomes and organism. mortality.54–57
+• The characteristic findings include pathologic “dishwater” If surgical debridement will be delayed, pursuing advanced fluid or pus along the fascial planes. In involved areas, the imaging in acute cases of necrotizing soft-tissue infection is subcutaneous tissues easily separate off the underlying not recommended. The formal diagnosis of necrotizing soft- fascia. tissue infection is dependent on microscopic examination of
+• All necrotic tissue and fibrinous material should be radically biopsied fascia; however, clinical diagnosis is often required debrided. to prevent delays in surgical care.58
+• Plan for multiple washouts and debridements (every 24– Aggressive, emergent surgical debridement is required to
+48 hours) until infection is controlled. treat necrotizing soft-tissue infection, and delays in opera- tive treatment have been associated with increased mortail- ity.48 The infection typically extends wider than anticipated.
+Necrotizing soft-tissue infection is a rare infection that The characteristic findings during surgery include pathologic requires emergent surgery. This infection spreads rapidly “dishwater” pus along the fascial planes. In involved areas, and threatens both life and limb. Despite the severity of the the subcutaneous tissues easily separate off the underlying infection, it often begins after rather minor skin trauma. In fascia. All necrotic tissue and fibrinous material is radically a review of 317 affected limbs, demographic risk factors for debrided, including muscle in necrotizing myositis. Although necrotizing soft-tissue infection included intravenous drug antibiotics are not the primary treatment for this aggres- abuse, smoking, and trauma, with diabetes being the most sive infection, empiric drugs are started immediately as all common medical comorbidity.47 Immunosuppression, liver attempts are made to stabilize the patient. Empiric treatment disease, and peripheral vascular disease have also been includes three components: (1) either vancomycin or daptomy- associated with this infection. Necrotizing soft-tissue infec- cin for gram-positive and MRSA coverage; (2) a carbapenem tions are often polymicrobial although group A β-hemolytic such as meropenem or ertapenem, or piperacillin-tazobactam streptococcus is the most common organism identified in for activity against gram-negative and anerobic bacteria;
+
+<<p.454>>
+Diagnosis/patient presentation 349
+C
+D
+E
+F
+A
+B G
+Figure 15.13 Necrotizing fasciitis in a neutropenic patient with leukemia. (A) Subcutaneous emphysema present on forearm X-ray. (B,C) Volar and dorsal views of upper extremity showing classic signs of progressive erythema and bullae are present. (D–G) Multiple washouts were performed to gain control of infection. and (3) clindamycin to decrease the expression of group-A debridements per patient.47,48,61 Debridements are repeated streptococcal-associated exotoxins.59,60 Antibiotic delivery is every 24–48 hours based on the patient’s clinical condition. subsequently tailored according to culture results after the In some cases, amputation is required to adequately control initial debridement. the spread of infection; diabetes, heart disease, skin necro-
+In the best cases, surgical debridement preserves both sis, bullae, and soft-tissue edema have all been found to be the patient’s life and limb. Planned, staged debridements predictors of limb loss secondary to necrotizing soft-tissue of affected limbs are expected, with an average of 3–4 infection.51,62,63
+
+<<p.455>>
+350 SECTION III CHAPTER 15 • Infections of the hand
+Joints Tendon laceration from sharp trauma
+Septic arthritis Extensor tendon
+3rd metacarpal
+Clinical tips
+Septic arthritis
+• Joint aspirate should be sent for Gram stain and culture.
+Cell count, crystal analysis, and protein and glucose levels should be evaluated if adequate fluid is obtained.
+• Septic arthritis requires drainage either via arthroscopy or open arthrotomy.
+• Gout, pseudogout, and inflammatory arthritis may mimic septic arthritis and should be considered in differential diagnosis.
+Proximal phalanx
+A
+Septic arthritis is the presence of pyogenic infection in the closed joint space and requires prompt diagnosis and treat- ment to prevent articular destruction. Any joint from the fingers to the wrist can be affected. Septic arthritis most com- monly results from penetrating injury, hematogenous spread, or from extension of infection from surrounding tissue. “Fight bite” injuries over the proximal interphalangeal (PIP) and metacarpophalangeal (MCP) joints are the most common penetrating injury and in a series of 159 injured hands, joint penetration was confirmed in 96% of cases and intra-articular purulence encountered in all cases explored >24 hours after injury (Fig. 15.14).61 Distal interphalangeal (DIP) joints are at risk for septic arthritis following rupture of mucous cysts (Fig. 15.15). S. aureus and Streptococcus are the most common pathogens producing septic arthritis. Infrequent but nota- B ble causes of monoarticular septic arthritis include Neisseria gonorrhoeae in the young adult and Haemophilus influenzae in Figure 15.14 Septic arthritis caused by “fight bite”. (A) During clenched fist children. injury, the tendon and joint are usually penetrated. (B) A typical appearance of septic
+Septic arthritis is characterized by swelling and pain with arthritis due to a “fight bite”. A laceration is present over the metacarpal phalangeal near complete loss of joint motion (active and passive) sec- joint and there is edema with surrounding erythema. ondary to pain. Any periarticular penetrating trauma com- plicated by subsequently increasing pain and lack of motion avoiding the nail bed tissue. The capsule of the DIP joint is should be evaluated for a septic arthritis. Fluctuance is diffi- excised from either side of the terminal tendon. The PIP joint cult to appreciate in the small joints of the fingers and wrist. is approached between one lateral band and the central slip of
+Although C-reactive protein levels and erythrocyte sedimen- the extensor mechanism. The MCP joint is approached either tation rate may be elevated, these markers are not specific to through the extensor hood (midline or adjacent to the exten- infection and do not differentiate between septic arthritis and sor tendon) or by developing the interval deep to each sagittal systemic inflammatory arthropathy. Joint aspiration is useful band which allows complete capsulectomy without any com- as both a diagnostic and potentially therapeutic measure as promise of the extensor apparatus. The surgical approach to the differential diagnosis routinely includes gout or pseudo- any of these joints incorporates any open wounds or draining gout. The patient history is important and should include any sinuses. For the septic wrist, debridement can be completed history of inflammatory, or crystalline arthropathy (although arthroscopically or open.66 In our practices, we use a dorsal the hand can be the first manifestation) and to note whether gentle S-shaped incision with elevation of the extensor com- or not any recent systemic illness occurred. Radiographs alone partments after opening the third extensor compartment. cannot diagnose septic arthritis, but may identify foreign bod- Either a longitudinal or ligament-sparing capsulotomy is ies, fractures, osteomyelitis, or chondrocalcinosis. performed and the radiocarpal, midcarpal, and distal radio-
+Once diagnosed, septic arthritis requires drainage of the ulnar joints are debrided. Care is taken to preserve the dor- inflammatory fluid to preserve articular surfaces. Although, sal radioulnar ligament and triangular fibrocartilage complex serial aspiration has been proposed to treat septic arthritis, (TFCC). arthroscopic or open approaches have remained the main- After capsulectomy, the joints are irrigated and loose syno- stays of treatment with the exception of palliative or unsta- vial tissue is debrided. No attempt is made to close the cap- ble patients.64,65 Operative approach to the DIP, PIP, and sule and skin wounds are loosely approximated leaving room
+MCP joints is standard dorsal incisions. For the DIP joint, a for small elastic drains. When gross purulence is encountered, dorsal H- or Y-type incision affords excellent exposure while it is our practice to routinely return to the operating room for a
+
+<<p.456>>
+Diagnosis/patient presentation 351 second debridement 48 hours later. Cultures are taken during the initial debridement and an infectious disease specialist is consulted as parenteral antibiotics are typically recommended for several weeks.
+If patients have a medical contraindication to surgery, serial aspiration with irrigation is performed. In that case, the involved joint is aspirated and then flushed with saline with inflow and re-aspiration until the fluid leaving the joint is clear.
+A Stiffness is the most common complication following sep- tic arthritis, and prolonged time from onset of symptoms to definitive treatment has been associated with limitations in mobility.67–69 More severe outcomes, such as arthritis, arthro- desis, and amputation, have also been reported secondary to septic arthritis and are associated with older age, diabetes, immunosuppression, or other comorbidities, such as a history of cancer or peripheral vascular disease.70
+Bone
+B Osteomyelitis
+Osteomyelitis is defined as a microbial invasion of the bone.
+It accounts for 6% of hand infections and 70% of osteomyelitis cases involve a single bone, most often the distal phalanx.71
+A bone infection can lead to substantial morbidity and even amputation, thus its identification and adequate treatment are imperative.
+There are numerous etiologies for osteomyelitis, but the most common mechanisms are penetrating wounds, open fractures, contiguous spread from an adjacent infection, and hematogenous seeding from a distant infection.12,16 S. aureus and Streptococcus species are the usual offending organisms.
+A bone biopsy is the most accurate method for isolating the causative organism and allowing for narrowed antibiotic use.
+In the development of osteomyelitis, there is a reproducible sequence of events. Initially causative organisms from etiologies given above will cause microthrombi within intraosseous ves- sels and periosteal elevation. This is followed by osteolysis. If the infection is allowed to progress, a sequestrum, or bone abscess, is formed. In an effort to contain the infection, a sclerotic mar- gin is formed around the infection called an involucrum. This sequestrum involucrum indicates chronic infection and prevents blood flow to the infection and limits antibiotic penetration.12
+Thus, in these circumstances open debridement is required.
+Patients with osteomyelitis present with pain, erythema, and edema. Often patients have been previously treated for super- ficial infections without resolution (Fig. 15.16). Systemic symp- toms are rarely found at presentation. ESR and WBC are usually normal, but CRP levels can be elevated. Radiographic findings are usually absent early in the disease process, thus a high index of suspicion is needed to accurately diagnose osteomyelitis.
+After 2–3 weeks of infection, changes on plain radiographs can be seen (Fig. 15.17). These include osteolysis, osteopenia, osteo- sclerosis, periosteal reaction and metaphyseal rarefaction.12,72
+The presence of a sequestrum or involucrum indicates advanced disease. Radionuclide WBC scans or MRI can be used to detect early disease prior to changes on plain radiographs.
+C
+The treatment of osteomyelitis involves early detection,
+Figure 15.15 Septic arthritis of distal interphalangeal (DIP) joint. (A) Dorsal and surgical debridement of infected tissue, stabilization of bone (B) lateral view of infected mucous cyst after attempted drainage by the patient. (when necessary) and antibiotic therapy guided by bone biopsy (C) X-rays demonstrate classic dorsal osteophyte of DIP joint with narrowing. and sensitivities. Parenteral therapy is the preferred method of
+
+<<p.457>>
+352 SECTION III CHAPTER 15 • Infections of the hand
+A
+B
+A
+C
+Figure 15.16 (A) Chronic ulcerative wound in an IV drug abuser. (B,C) Forearm
+X-rays demonstrate underlying periosteal reaction of the ulna consistent with osteomyelitis. antibiotic delivery for bone infections. However, a multidisci- plinary approach including an infectious disease consultation is recommended. Early detection of osteomyelitis with the absence of osteonecrosis can sometimes be treated without sur- gical debridement and close follow-up.12 Surgical techniques that can be employed to eradicate infection include creation of a cortical window and bone curettage. In severe cases, bone resection and/or amputation may need to be performed. If a sequestrum is present, complete surgical debridement of the devitalized tissue is required to prevent recurrent infections.
+Once the infection has been cleared, subsequent bony reconstruction can then be considered. Numerous tech- niques have been described, including the use of autografts, B allografts, two-stage induced-membrane techniques as in the
+Figure 15.17 (A) Initial X-ray of 2-year-old child with nail bed injury. (B) X-ray
+Masquelet technique, and vascularized free tissue transfer 2 weeks after injury when patient presented with increased pain, erythema, and using the medial femoral condyle flap or the free fibular flap edema of finger. There is cortical destruction of the middle phalanx consistent with depending on the size of the resultant defect.73–78 osteomyelitis.
+Atypical infections the hand have been reported.83 Multidrug therapy with isoni- azid, rifampin, pyrazinamide, ethambutol, and streptomycin
+Mycobacterial infections is the first-line treatment. Manifestations of tuberculosis in the hand include cutaneous tuberculosis, tenosynovitis, carpal
+Mycobacterium marinum is the most commonly identified tunnel syndrome, bursitis, and arthritis.83 In late stages of the mycobacterium in hand infections, and has been linked to disease, “rice bodies” containing bacilli are often encountered aquatic injuries.79–81 Infections may present as self-limiting ver- during operative exploration. If mycobacterial infection is rucous lesions, subcutaneous granules with or without overly- suspected, involved tissue samples should be sent for acid- ing ulcerations, or as deep infections of the hand.80 Treatment fast staining and histologic examination. Tissue culture relies often depends on the type of presentation seen. Myocbacterium on egg-based Lowenstein–Jensen medium, and samples are leprae is the causative agent of leprosy, or Hansen’s disease, often slow-growing. and is characterized by a triad of nerve thickening, an anes- thetic skin patch, and a hypopigmented skin lesion. Treatment is typically multidrug antibiotic therapy, although nerve
+Fungal infections decompression may improve pain symptoms and quality of Fungal infections of the skin and nail, dermatomycosis and life.82 Mycobacterium tuberculosis is primarily a pulmonary dis- onychomycosis respectively, are often caused by Candida ease; however, rare instances of extrapulmonary infections of albicans, Trycophyton, Microsporum, or Epdidermophyton.84
+
+<<p.458>>
+Diagnosis/patient presentation 353
+Diagnosis can be aided by the presence of hyphae on potas- of negatively birefringent crystals in joint fluid under polarized sium hydroxide (KOH) preparation.85,86 Dematomycosis microscopy. Secondary bacterial infection can occur in the set- occurs on the glabrous skin of the palm or in intertriginous ting of gout so joint fluid is also sent for Gram stain and culture. web-spaces, and is often treated with topical antifungals such Gout is treated with either non-steroidal anti-inflammatories as azoles or tolnaftate. Onychomycoses may be treated with (NSAIDs) or oral steroids. Relatively rapid improvement is hygiene and long-term therapy with topical agents such as expected within a few days. In chronic uncontrolled gout, pain- ciclopirox.86 More advanced disease or disease in the setting ful tophi may develop and are surgically debulked if symptom- of immunocompromised patients may require oral antifungal atic. With recurrent gout attacks, patients should be counseled therapy and surgical removal of the nail plate. on dietary modifications and consideration is given to chronic
+Deep fungal infections of the hand are rare and potentially suppressive medical treatment coupled with gout-specific life-threatening. Aspergillus spp., Blastomyces spp., Histoplasma medication for attacks. capsulatum, and Rhizopus spp. are opportunistic pathogens, and have all been implicated in hand infections in immunocom- promised patients. These infections require a multidisciplinary
+Pseudogout evaluation with appropriate medical management. Surgical Pseudogout is a second crystalline arthropathy similar to intervention is variable depending on the offending organism gout. It also affects peripheral joints and presents with the and the clinical presentation. Aspergillus infections of the hand same acute onset of warm, erythematous, painful joints. have been reported in patients with hematologic malignancies Pseudogout attacks result from crystallization of calcium and transplant-associated immunosuppression.84,87–89 Treatment pyrophosphate. This crystal is positively birefringent under consists of systemic therapy with voriconazole and surgical polarized microscopy. Unlike gout, dietary modifications debridement. Blastomycosis is endemic to the Mississippi River are not preventative. On radiographs, pseudogout charac- and Ohio River Valley and can present as nodules, plaques, teristically produces calcified soft tissues such as the TFCC. or ulcers to the dorsum of the hand with or without fistulous Treatment consists of immobilization for comfort and either connections to underlying bone.79,90 Itraconazole is typically the NSAIDs or steroid medication. antifungal treatment of choice. Histoplasma capsulatum is often associated with cat and bat feces, as well as the acidic soil of the Mississippi River and Ohio River Valley. Extrapulmonary
+Pyogenic granuloma disease in the hand tends to manifest as tenosynovitis; acute Pyogenic granulomas are a benign process although the out- carpal tunnel symptoms have also been described when flexor ward appearance is typically quite concerning for patients. tenosynovium compresses the median nerve.91,92 Treatment This characteristically exophytic mass appears like a mass of is itraconazole, ketoconazole, or amphotericin B with surgi- granulation tissue that is friable and easily bleeds (Fig. 15.18). cal debridement and decompression of deep hand infections. There is no surrounding erythema. These masses often follow
+Mucormycosis can be a devastating fungal infection related a penetrating injury. Topical silver nitrate is the initial treat- to Rhizopus spp. In these patients, cutaneous manifestations ment. This can be repeated several times if needed. If the mass begin as pustules, blisters, ulcerations, or nodules, and can does not involute, surgical excision is expected to be curative. quickly progress to vascular thrombosis and widespread tis- Under tourniquet control, a 1-mm border of skin is excised sue necrosis. Necrosis is often preceded by the formation of with the stalk of the granuloma. The underlying subcutane- a black eschar which can serve as a harbinger for worsening ous tissues are typically normal in appearance and recurrence disease.93,94 Extensive surgical debridement is often required, as is not expected.96 The wound can be closed primarily or left to well as systemic therapy with amphotericin-B. Cases of cuta- heal by secondary intention. neous mucormycosis have also been reported in the immuno- competent patient following extensive soft tissue trauma with considerable soil contamination.94,95
+Mimics of infection
+Gout
+Gout is a crystalline arthropathy that is typically a leading diag- nosis in the differential when approaching acute infections.
+Patients with gout have abnormal uric acid metabolism and experience gout flares when uric acid crystals come out of solu- tion in cool peripheral joints. Affected joints acutely become erythematous, painful, and swollen. These joints are similar to septic joints in that they are painful to move but typically exhibit more sensitivity to even light touch and the patients do not routinely have any antecedent infection or trauma that would produce a septic joint. Gout is the leading presumed diagnosis in an older patient with a spontaneous erythematous and painful DIP joint when the inflammation clearly is centered over the joint as opposed to being contiguous with the parony- chium. The definitive diagnosis is established by identification Figure 15.18 Pyogenic granuloma of finger after previous superficial trauma.
+
+<<p.459>>
+354 SECTION III CHAPTER 15 • Infections of the hand
+Pyoderma gangrenosum with simple “fight bite” infections, lost motion at the injured
+PIP joint is common, with a recent series documenting a mean
+This ulcerative skin lesion expands centrifugally with a loss of 24° extension, and a loss of 30° of flexion.61 necrotic center. It is associated with systemic diseases includ- Notably, a septic wrist is a marker of systemic frailty ing ulcerative colitis and Crohn’s disease in addition to dia- and illness. In a large series of 36 patients with 40 septic betes and rheumatoid arthritis. When recognized, pyoderma wrists both open and arthroscopic treatment were effective. gangrenosum is managed with corticosteroids and local Although repeated irrigation and debridement were frequent, wound care. Surgical debridement, although contraindicated, the arthroscopically treated patients had fewer operations has often occurred prior to establishing the diagnosis. and shorter hospital stays. However, the 90 day perioperative mortality rate for this diagnosis was high with 18% in patients treated open and 21% in the patients treated arthroscopically.66
+Patient selection Similar to the elevated mortality after femoral neck fracture in the older adult, the septic wrist is not the cause of mortality
+A thorough history and physical examination as well as a but the systemic illness necessary to produce a septic wrist is high index of suspicion is required when evaluating patients substantial. who present with a painful, erythematous, and swollen hand. When considering the ultimate outcome after necrotizing
+The diagnosis of a hand infection has to be based not only fasciitis, a life saved and a limb salvaged is a success. The inci- on anatomical knowledge, but also on medical knowledge to dence of amputation for necrotizing fasciitis is approximately distinguish surgical problems from rheumatological ones. The 20–30%. The overall incidence of mortality after necrotizing key to improved outcomes and decreased morbidity is early fasciitis is also 20–30% across series.47,48,97 The odds of death identification of infection combined with appropriate medical increase with systemic illness. Anaya et al. determined in 166 and surgical management. patients that comorbid cardiac disease, WBC >30,000, and Cr
+>2 mg/dL were all risk factors for death.51
+Postoperative care
+Secondary procedures
+After treating infections surgically, most wounds are left open to drain and allow secondary healing as long vital structures are not exposed. When closure is required, critical structures Clinical tips are covered and drains are placed to allow drainage. For most Secondary procedures infections, we recommend soapy water soaks to be completed twice daily starting 1–2 days after debridement. Drains are • Once the infection is eradicated, secondary procedures can removed at the first soak. Damp-to-dry dressings are contin- optimize function. ued until wounds have sealed. • Scar contractures can be treated with Z-plasty releases to
+For substantial infections with planned staged debride- improve joint excursion. ments, we recommend either damp to dry dressings or • Flexor tenolysis may improve function after pyogenic flexor negative-pressure dressings. The negative-pressure dressing tenosynovitis but there must be: is highly effective in drawing out edematous fluid. If using • Tissue equilibrium negative-pressure dressings, then daily complete blood • Plateaued progression with hand therapy counts should be monitored as hemoglobin values can drift • Significantly greater passive than active range of motion down with the continuous fluid loss. of the digit
+• Patient compliance with hand therapy and a home exer- cise program.
+Outcomes, prognosis, and • Arthrodesis is a reasonable solution to the painful stiff joint complications with arthrosis after infection.
+• Amputation is always a consideration as a secondary
+Most hand infections are readily managed with surgical procedure or immediate salvage depending on the extent of debridement and antibiotics. Risk factors for poor outcomes or infection. the need for amputation to control infection include immuno- • When amputating digits for infection, amputate through compromised hosts (e.g., diabetics, transplant patients, rheu- joints with preservation of the articular surface on the proxi- matoid arthritis patients on disease-modifying drugs) and mal bone to keep that portion of the skeleton sealed. patients that smoke tobacco or have compromised peripheral vasculature. In these patients with impaired healing potential, initial counseling should include the possibility of amputation After eradication or control of infection, secondary proce- or other salvage procedures due to inability to heal. dures may be required to optimize function. Even straight-
+Most abscesses and focal infections will resolve without forward soft-tissue infections may leave scars that contract long-term sequelae. However, stiffness is a common compli- or limit joint excursion. For these superficial scars, we have cation following pyogenic flexor tenosynovitis or septic arthri- had good success with standard Z-plasty scar rearrange- tis. This is frequently proportional to the degree of infection ment to restore tension-free motion. Tenolyses of the flexor or and is managed with early range of motion and aggressive extensor tendons may be needed following either subcutane- therapy following the resolution of infection. However, even ous abscesses, deep space infections, or flexor tenosynovitis.
+
+<<p.460>>
+Future directions 355
+When considering tenolysis, it is important that the soft tis- Likewise, amputation for the post-infected digit that is either sues have reached an equilibrium at which point recurrent persistently hypersensitive or bypassed secondary to pain and transient swelling has ceased and the tissues have softened stiffness is often the best option for the hand. When ampu- from a hardened or “woody” state common after trauma. tating digits for infection, the authors prefer to amputate
+Second, patience is warranted in allowing the patient to truly through joints with preservation of the articular surface on the plateau with therapy before adding another surgical insult proximal bone to keep that portion of the skeleton sealed. For to the digit. The patient should have significantly more pas- ray resections after infection, the authors recommend avoid- sive than active range of motion to expect improvement from ing osteotomy and transposition of an adjacent metacarpal as tenolysis. One must also consider each patient’s ability to par- that necessitates internal fixation and requires healing at the ticipate in appropriate therapy as the success of tenolyses is transposition site. strongly dependent on the postoperative course.
+Arthrodeses are a more common secondary procedure after intra-articular infections. Arthrodesis is a reasonable solution Future directions to the painful stiff joint with arthrosis after infection. The authors recommend performing arthrodeses through prior The identification and treatment of hand infections have incisions if possible and taking care to raise full-thickness remained relatively unchanged since first described by Allen flaps for exposure. For the interphalangeal joints, these flaps Kanavel in 1905. A clear understanding of hand anatomy and can raise the extensor apparatus with the skin as a single layer. pathophysiology is important for early identification and
+In the hand and wrist, the authors have not routinely consid- effective medical and surgical management. Over the past ered arthroplasty after infection. Despite being feasible after few decades, the incidence and prevalence of MRSA infec- debridement and a prolonged course of antibiotics, arthro- tions have continued to plague appropriate antibiotic care, plasty is not expected to increase motion in what are usually and further resistance to once effective alternatives is also on stiff affected joints. the rise.98 Additionally, atypical infections, such as mycobacte-
+Lastly, amputation is always a consideration as a secondary rial, fungal, and viral infections, cause delays in diagnosis and procedure or immediate salvage depending on the infection. treatment. As such, apt recognition of hand infections, and the
+Persistent osteomyelitis or recalcitrant soft-tissue infections development of effective antibiotic coverage is imperative for (e.g., fungal) are certainly well treated with amputation. adequate treatment of infections.
+Access the reference list online at Elsevier eBooks+
+
+<<p.461>>
+References 355.e1
+References 28. McGinley KJ, Larson EL, Leyden JJ. Composition and density of microflora in the subungual space of the hand. J Clin Microbiol.
+1. Kono M, Stern PJ. The history of hand infections. Hand Clin. 1998; 1988;26(5):950–953.
+14(4):511–518. vii. 29. Hurst LC, Gluck R, Sampson SP, Dowd A. Herpetic whitlow with
+2. Gahhos FN, Ariyan S. Hippocrates, the true father of hand surgery. bacterial abscess. J Hand Surg Am. 1991;16(2):311–314.
+Surg Gynecol Obstet. 1985;160(2):178–184. 30. Imahara SD, Friedrich JB. Community-acquired methicillin-resistant
+3. Kanavel A. An anatomical and clinical study of acute phlegmons of Staphylococcus aureus in surgically treated hand infections. J Hand the hand. Surg Gynecol Obstet. 1905;1:221–259. Surg. 2010;35(1):97–103.
+4. Kanavel A. Infections of the Hand. 2nd ed. Philadelphia: Lea & Febiger; 31. Watson PA, Jebson PJ. The natural history of the neglected felon.
+1914. Iowa Orthop J. 1996;16:164–166.
+5. Flynn JE. Modern considerations of major hand infections. N Engl 32. Doyle JR. Anatomy of the flexor tendon sheath and pulley system:
+J Med. 1955;252(15):605–612. a current review. J Hand Surg Am. 1989;14(2 Pt 2):349–351.
+6. Pallin DJ, Egan DJ, Pelletier AJ, et al. Increased US emergency 33. Schnall SB, Vu-Rose T, Holtom PD, Doyle B, Stevanovic M. Tissue department visits for skin and soft tissue infections, and changes in pressures in pyogenic flexor tenosynovitis of the finger. Compartment antibiotic choices, during the emergence of community-associated syndrome and its management. J Bone Joint Surg Br. 1996;78(5): methicillin-resistant Staphylococcus aureus. Ann Emerg Med. 2008;51 793–795. (3):291–298. 34. Yi A, Kennedy C, Chia B, Kennedy SA. Radiographic soft tissue
+7. Tosti R, Ilyas AM. Empiric antibiotics for acute infections of the thickness differentiating pyogenic flexor tenosynovitis from other hand. J Hand Surg Am. 2010;35(1):125–128. finger infections. J Hand Surg Am. 2019;44(5):394–399.
+8. Fowler JR, Ilyas AM. Epidemiology of adult acute hand infections 35. Schecter WP, Markison RE, Jeffrey RB, Barton RM, Laing F. Use of at an urban medical center. J Hand Surg Am. 2013;38(6):1189–1193. sonography in the early detection of suppurative flexor tenosynovitis. J Hand Surg Am. 1989;14(2 Pt 1):307–310.
+9. Houshian S, Seyedipour S, Wedderkopp N. Epidemiology of bacterial hand infections. Int J Infect Dis. 2006;10(4):315–319. 36. Yates MC, Chiasson KF, Pacheco ZS, Gullett JP, Denney BD, Pigott
+DC. Point-of-care ultrasound diagnosis of flexor tenosynovitis caused
+10. Türker T, Capdarest-Arest N, Bertoch ST, et al. Hand infections: a by an unusual pathogen. Oxf Med Case Reports. 2020;2020(12). retrospective analysis. PeerJ. 2014;2:e513. omaa115.
+11. Robson MC, Heggers JP. Delayed wound closure based on bacterial 37. Prunières G, Igeta Y, Hidalgo Díaz JJ, et al. Ultrasound for the counts. J Surg Oncol. 1970;2(4):379–383. diagnosis of pyogenic flexor tenosynovitis. Hand Surg Rehabil.
+12. Barbieri RA, Freeland AE. Osteomyelitis of the hand. Hand Clin. 2018;S2468–1229(18):30061–30066.
+1998;14(4):589–603. ix. 38. Jardin E, Delord M, Aubry S, Loisel F, Obert L. Usefulness of
+13. Gunther SF, Gunther SB. Diabetic hand infections. Hand Clin. 1998; ultrasound for the diagnosis of pyogenic flexor tenosynovitis: a
+14(4):647–656. prospective single-center study of 57 cases. Hand Surg Rehabil.
+14. Stern PJ, Staneck JL, McDonough JJ, Neale HW, Tyler G. Established 2018;37(2):95–98. hand infections: a controlled, prospective study. J Hand Surg Am. 39. Frenkel Rutenberg T, Velkes S, Sidon E, et al. Conservative
+1983;8(5 Pt 1):553–559. treatment for pyogenic flexor tenosynovitis: a single institution
+15. Pang H-N, Teoh L-C, Yam AKT, Lee JY-L, Puhaindran ME, Tan AB-H. experience. J Plast Surg Hand Surg. 2020;54(1):14–18.
+Factors affecting the prognosis of pyogenic flexor tenosynovitis. J Bone 40. DiPasquale AM, Krauss EM, Simpson A, Mckee DE, Lalonde DH.
+Joint Surg Am. 2007;89(8):1742–1748. Cases of early infectious flexor tenosynovitis treated non-surgically
+16. McDonald LS, Bavaro MF, Hofmeister EP, Kroonen LT. Hand with antibiotics, immobilization, and elevation. Plast Surg (Oakv). infections. J Hand Surg Am. 2011;36(8):1403–1412. 2017;25(4):272–274.
+17. Osterman M, Draeger R, Stern P. Acute hand infections. J Hand 41. Draeger RW, Bynum DK. Flexor tendon sheath infections of the
+Surg Am. 2014;39(8):1628–1635. quiz 1635. hand. J Am Acad Orthop Surg. 2012;20(6):373–382.
+18. Bach HG, Steffin B, Chhadia AM, Kovachevich R, Gonzalez MH. 42. Gutowski KA, Ochoa O, Adams WP. Closed-catheter irrigation is as
+Community-associated methicillin-resistant Staphylococcus aureus effective as open drainage for treatment of pyogenic flexor hand infections in an urban setting. J Hand Surg Am. 2007;32(3): tenosynovitis. Ann Plast Surg. 2002;49(4):350–354.
+380–383. 43. Neviaser RJ. Closed tendon sheath irrigation for pyogenic flexor
+19. Harrison B, Ben-Amotz O, Sammer DM. Methicillin-resistant tenosynovitis. J Hand Surg Am. 1978;3(5):462–466.
+Staphylococcus aureus infection in the hand. Plast Reconstr Surg. 44. Giladi AM, Malay S, Chung KC. A systematic review of the
+2015;135(3):826–830. management of acute pyogenic flexor tenosynovitis. J Hand Surg
+20. Abrams RA, Botte MJ. Hand infections: treatment recommendations Eur Vol. 2015;40(7):720–728. for specific types. J Am Acad Orthop Surg. 1996;4(4):219–230. 45. Burkhalter WE. Deep space infections. Hand Clin. 1989;5(4):553–559.
+21. Covey DC, Albright JA. Clinical significance of the erythrocyte 46. Jebson PJ. Deep subfascial space infections. Hand Clin. sedimentation rate in orthopaedic surgery. J Bone Joint Surg Am. 1998;14(4):557–566. viii.
+1987;69(1):148–151. 47. Angoules AG, Kontakis G, Drakoulakis E, Vrentzos G, Granick MS,
+22. Patel DB, Emmanuel NB, Stevanovic MV, et al. Hand infections: Giannoudis PV. Necrotising fasciitis of upper and lower limb: a anatomy, types and spread of infection, imaging findings, and systematic review. Injury. 2007;38(Suppl 5):S19–26. treatment options. Radiographics. 2014;34(7):1968–1986. 48. Wong C-H, Chang H-C, Pasupathy S, Khin L-W, Tan J-L, Low C-O.
+23. Palestro CJ, Love C, Tronco GG, Tomas MB, Rini JN. Combined Necrotizing fasciitis: clinical presentation, microbiology, and labeled leukocyte and technetium 99m sulfur colloid bone marrow determinants of mortality. J Bone Joint Surg Am. 2003;85(8): imaging for diagnosing musculoskeletal infection. Radiographics. 1454–1460.
+2006;26(3):859–870. 49. Giuliano A, Lewis F, Hadley K, Blaisdell FW. Bacteriology of
+24. Rockwell PG. Acute and chronic paronychia. Am Fam Physician. necrotizing fasciitis. Am J Surg. 1977;134(1):52–57.
+2001;63(6):1113–1116. 50. Morgan MS. Diagnosis and management of necrotising fasciitis: a
+25. Brook I. Paronychia: a mixed infection. Microbiology and multiparametric approach. J Hosp Infect. 2010;75(4):249–257. management. J Hand Surg Br. 1993;18(3):358–359. 51. Anaya DA, McMahon K, Nathens AB, Sullivan SR, Foy H, Bulger E.
+26. Bednar MS, Lane LB. Eponychial marsupialization and nail Predictors of mortality and limb loss in necrotizing soft tissue removal for surgical treatment of chronic paronychia. J Hand Surg infections. Arch Surg. 2005;140(2):151–157. discussion 158.
+Am. 1991;16(2):314–317. 52. Childers BJ, Potyondy LD, Nachreiner R, et al. Necrotizing fasciitis:
+27. Shafritz AB, Coppage JM. Acute and chronic paronychia of the a fourteen-year retrospective study of 163 consecutive patients. Am hand. J Am Acad Orthop Surg. 2014;22(3):165–174. Surg. 2002;68(2):109–116.
+
+<<p.462>>
+355.e2 SECTION III CHAPTER 15 • Infections of the hand
+53. Wong C-H, Khin L-W, Heng K-S, Tan K-C, Low C-O. The LRINEC 75. Hara A, Yokoyama M, Ichihara S, Kudo T, Maruyama Y. Masquelet (Laboratory Risk Indicator for Necrotizing Fasciitis) score: a tool for technique for the treatment of acute osteomyelitis of the PIP joint distinguishing necrotizing fasciitis from other soft tissue infections. caused by clenched-fist human bite injury: a case report. Int J Surg
+Crit Care Med. 2004;32(7):1535–1541. Case Rep. 2018;51:282–287.
+54. Corona PS, Erimeiku F, Reverté-Vinaixa MM, Soldado F, Amat C, 76. Pruzansky ME, Lee Y, Pruzansky J. Masquelet technique for
+Carrera L. Necrotising fasciitis of the extremities: implementation phalangeal reconstruction and osteomyelitis. Tech Hand Up Extrem of new management technologies. Injury. 2016;47(Suppl 3): Surg. 2020;25(1):52–55.
+S66–S71. 77. Rossello C, Antonini A, Zoccolan A, Burastero G, Rossello MI.
+55. Fernando SM, Tran A, Cheng W, et al. Necrotizing soft tissue Reconstructive surgery for thumb osteomyelitis: a new way of infection: diagnostic accuracy of physical examination, imaging, remodelling the vascularized medial femoral condyle flap. A case and LRINEC score: a systematic review and meta-analysis. Ann report. Handchir Mikrochir Plast Chir. 2019;51(6):440–443.
+Surg. 2019;269(1):58–65. 78. Scaglioni MF, Chang EI, Gur E, et al. The role of the fibula head
+56. Abdullah M, McWilliams B, Khan SU. Reliability of the Laboratory flap for joint reconstruction after osteoarticular resections. J Plast
+Risk Indicator in Necrotising Fasciitis (LRINEC) score. Surgeon. Reconstr Aesthet Surg. 2014;67(5):617–623.
+2019;17(5):309–318. 79. Elhassan BT, Wynn SW, Gonzalez MH. Atypical infections of the
+57. Hodgins N, Damkat-Thomas L, Shamsian N, Yew P, Lewis H, Khan hand. J Am Soc Surg Hand. 2004;4(1):42–49.
+K. Analysis of the increasing prevalence of necrotising fasciitis 80. Hurst LC, Amadio PC, Badalamente MA, Ellstein JL, Dattwyler RJ. referrals to a regional plastic surgery unit: a retrospective case Mycobacterium marinum infections of the hand. J Hand Surg. 1987; series. J Plast Reconstr Aesthet Surg. 2015;68(3):304–311. 12(3):428–435.
+58. Chauhan A, Wigton MD, Palmer BA. Necrotizing fasciitis. J Hand 81. Flondell M, Ornstein K, Björkman A. Invasive Mycobacterium marinum
+Surg Am. 2014;39(8):1598–1601. quiz 1602. infection of the hand. J Plast Surg Hand Surg. 2013;47(6):532–534.
+59. Babiker A, Li X, Lai YL, et al. Effectiveness of adjunctive clindamycin 82. Reis FJJ, Cunha AJLA, Gosling AP, Fontana AP, Gomes MK. Quality in β-lactam antibiotic-treated patients with invasive β-haemolytic of life and its domains in leprosy patients after neurolysis: a study streptococcal infections in US hospitals: a retrospective multicentre using WHOQOL-BREF. Lepr Rev. 2013;84(2):119–123. cohort study. Lancet Infect Dis. 2021;21(5):697–710.
+83. Al-Qattan MM, Al-Namla A, Al-Thunayan A, Al-Omawi M.
+60. Andreoni F, Zürcher C, Tarnutzer A, et al. Clindamycin affects Tuberculosis of the hand. J Hand Surg Am. 2011;36(8):1413–1421. group A streptococcus virulence factors and improves clinical quiz 1422. outcome. J Infect Dis. 2017;215(2):269–277.
+84. Chan E, Bagg M. Atypical hand infections. Orthop Clin North Am.
+61. Shewring DJ, Trickett RW, Subramanian KN, Hnyda R. The 2017;48(2):229–240. management of clenched fist “fight bite” injuries of the hand.
+85. Ely JW, Rosenfeld S, Seabury Stone M. Diagnosis and management
+J Hand Surg Eur Vol. 2015;40(8):819–824. of tinea infections. Am Fam Physician. 2014;90(10):702–710.
+62. Chang C-P, Hsiao C-T, Lin C-N, Fann W-C. Risk factors for mortality
+86. Coleman NW, Fleckman P, Huang JI. Fungal Nail Infections. J Hand in the late amputation of necrotizing fasciitis: a retrospective study.
+Surg. 2014;39(5):985–988.
+World J Emerg Surg. 2018:13.
+87. Jones NF, Conklin WT, Albo VC. Primary invasive aspergillosis of
+63. Khamnuan P, Chongruksut W, Jearwattanakanok K, Patumanond J, the hand. J Hand Surg. 1986;11(3):425–428.
+Tantraworasin A. Necrotizing fasciitis: epidemiology and clinical predictors for amputation. Int J Gen Med. 2015;8:195–202. 88. Olorunnipa O, Zhang AY, Curtin CM. Invasive aspergillosis of the hand caused by Aspergillus ustus: a case report. Hand (N Y). 2010;
+64. Ravindran V, Logan I, Bourke BE. Medical vs surgical treatment for
+5(1):102–105. the native joint in septic arthritis: a 6-year, single UK academic centre experience. Rheumatology (Oxford). 2009;48(10):1320–1322. 89. Epstein MD, Segalman KA, Mulholland JH, Orbegoso CM.
+Successful treatment of primary cutaneous Aspergillus flavus
+65. Piper D, Smith G, Archer JE, Woffenden H, Bose D. Management of infection of the hand with oral itraconazole. J Hand Surg Am. native joint septic arthritis, serial aspiration vs. arthroscopic
+1996;21(6):1106–1108. washout during the COVID-19 pandemic. Cureus. 2020;12(11): e11391. 90. Banerjee S, Dooley TP, Gilroy S, Parkinson JR. Blastomycotic osteomyelitis: an unusual cause of hand swelling. J Hand Surg.
+66. Sammer DM, Shin AY. Comparison of arthroscopic and open
+2017;42(11). 932.e1-932.e6. treatment of septic arthritis of the wrist. J Bone Joint Surg Am.
+2009;91(6):1387–1393. 91. Vitale MA, Roden AC, Rizzo M. Tenosynovitis of the wrist and thumb and carpal tunnel syndrome caused by Histoplasma capsulatum:
+67. Sinha M, Jain S, Woods DA. Septic arthritis of the small joints of case report and review of the literature. Hand (N Y). 2015;10(1):54–59. the hand. J Hand Surg Br. 2006;31(6):665–672.
+92. Liang KV, Ryu JH, Matteson EL. Histoplasmosis with tenosynovitis of
+68. Wittels NP, Donley JM, Burkhalter WE. A functional treatment the hand and hypercalcemia mimicking sarcoidosis. J Clin Rheumatol. method for interphalangeal pyogenic arthritis. J Hand Surg Am.
+2004;10(3):138–142.
+1984;9(6):894–898.
+93. Al-Qattan MM, Al Mazrou AM. Mucormycosis of the upper limb.
+69. Boustred AM, Singer M, Hudson DA, Bolitho GE. Septic arthritis of
+J Hand Surg. 1996;21(2):261–262. the metacarpophalangeal and interphalangeal joints of the hand.
+Ann Plast Surg. 1999;42(6):623–628. discussion 628-629. 94. Moran SL, Strickland J, Shin AY. Upper-extremity mucormycosis infections in immunocompetent patients. J Hand Surg Am. 2006;
+70. Giuffre JL, Jacobson NA, Rizzo M, Shin AY. Pyarthrosis of the small
+31(7):1201–1205. joints of the hand resulting in arthrodesis or amputation. J Hand
+Surg Am. 2011;36(8):1273–1281. 95. Lineberry KD, Boettcher AK, Blount AL, Burgess SD. Cutaneous mucormycosis of the upper extremity in an immunocompetent
+71. Waldvogel FA, Papageorgiou PS. Osteomyelitis: the past decade. host: case report. J Hand Surg Am. 2012;37(4):787–791.
+N Engl J Med. 1980;303(7):360–370.
+96. Witthaut J, Steffens K, Koob E. Reliable treatment of pyogenic
+72. Gold RH, Hawkins RA, Katz RD. Bacterial osteomyelitis: findings on granuloma of the hand. J Hand Surg Br. 1994;19(6):791–793. plain radiography, CT, MR, and scintigraphy. AJR Am J Roentgenol.
+1991;157(2):365–370. 97. Elliott DC, Kufera JA, Myers RA. Necrotizing soft tissue infections.
+Risk factors for mortality and strategies for management. Ann Surg.
+73. Klifto CS, Gandi SD, Sapienza A. Bone graft options in upper-
+1996;224(5):672–683. extremity surgery. J Hand Surg Am. 2018;43(8):755–761.
+98. Kistler JM, Thoder JJ, Ilyas AM. MRSA incidence and antibiotic
+74. Tabib W, Haddad H. Management of second metacarpal chronic trends in urban hand infections: a 10-year longitudinal study. Hand osteomyelitis by induced membrane technique. Case Reports Plast (N Y). 2019;14(4):449–454.
+Surg Hand Surg. 2018;5(1):49–53.
+

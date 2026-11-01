@@ -1,0 +1,249 @@
+# ch 62: 107 notes | tag !!PSU::Resources::Grabbs.Smith::Part.VI::(062)_Augmentation_Mammoplasty_Mastopexy
+eYBMb2yQy9	A	MGJNA	i2	Standard breast measurements: {{c1::base width}}, {{c2::sternal notch to nipple}}, {{c3::upper pole pinch}}, and nipple to fold at rest and on stretch.
+				X: photos document asymmetry; 3D imaging simulates the result
+yBejsJJFVK	A	MGJ-A	i2	An upper pole pinch thickness of at least {{c1::2 cm}} is needed for a {{c2::subglandular or subfascial}} implant.
+				X: less: upper pole visibility and rippling
+				T: Breast
+WjNXWnNJRI	A	-GJ-A	i2	Upper pole pinch under 2 cm favors a {{c1::submuscular or dual-plane}} augmentation, while {{c2::1.5 to 2 cm}} may permit a {{c3::subfascial}} pocket.
+				X: thicker coverage hides the implant edge and reduces rippling
+FsbZLLnK7g	A	-G---	i1	The breast base width is measured from a point {{c1::1 cm lateral to the midline}} to a point at the {{c2::anterior axillary fold}}.
+				X: base diameter: the key implant sizing determinant
+ZUVDGyzZBO	A	MGJ-A	i1	Regnault classified breast ptosis based on the relationship of the {{c1::nipple-areolar complex::NAC}} to the {{c2::inframammary fold::IMF}}.
+				X: [GRABB and JANIS: qualitative NAC-to-IMF grades; MICHIGAN: grades by cm below the IMF] ignores composition, skin quality, vertical excess
+eCGwragPxs	A	-GJ--	i1	In Regnault grade {{c1::III::severe}} ptosis, the NAC lies {{c2::well below the IMF::most dependent point}} of the breast along its inferior contour.
+				X: Other Regnault grades. Grade NAC vs IMF I NAC at the IMF II NAC below IMF, above lowest parenchyma Pseudoptosis NAC at/above IMF; parenchyma sags below fold
+1krCTgycpC	A	-G---	i0	Hall-Findlay describes patients as {{c1::high or low breasted}} by where the breast {{c2::footprint}} lies on the chest wall.
+				X: IMF near the distal third of the humerus: low-breasted
+iWvfGFikdn	A	-GJ-A	i2	The {{c1::base diameter}} of the breast is considered one of the most important determinants in sizing of the implant.
+				X: final width = implant base + soft tissue
+				T: Breast
+UOd4Pa0vYr	A	MGJ-A	i3	For a given volume, a higher-profile implant is {{c1::narrower and shorter}} but {{c2::projects further}} from the chest wall than a lower-profile one.
+				X: more volume than the base width allows: higher profile trade-off: lower pole stretch
+				T: Breast
+p7BCxPRFdn	A	-GJ--	i0	Saline implants weigh {{c1::more}} than silicone, loading the lower pole and raising the risk of {{c2::lower pole stretch}} and revision.
+vBrhdDtpCK	A	MGJ-A	i2	In the United States, {{c1::smooth}} implants are now used in most cases after {{c2::textured}} implants were associated with {{c3::BIA-ALCL}}.
+				X: smooth: mobile, low rippling, settle with the breast textured: pocket stability, less lower pole stretch
+vMOT5biWzC	A	-G---	i0	The nanosurface implant, {{c1::Motiva}}, is classified as {{c2::smooth}}, and its surface reduces capsule formation, giving very low {{c3::contracture}} rates.
+				X: not available in the US greater lower pole expansion: constricted lower pole, pseudoptosis, high contracture risk
+EB7okcP8vd	A	MGJ--	i1	The {{c1::inframammary fold::IMF}} is the preferred breast augmentation incision for most surgeons.
+				X: hidden scar, lower contracture, best pocket visualization risk: scar migration, bra irritation
+cX8eg2RgWX	A	-GJ--	i0	Recommended augmentation incision length is {{c1::3 to 4 cm}} for saline implants and {{c2::4 to 5 cm}} for smooth silicone implants.
+				X: starts 1 cm medial to the breast meridian form-stable implants: up to 1 cm longer
+KCeP77VMYa	A	-G--A	i2	The IMF is formed by fusion of the {{c1::anterior and posterior leaves of the superficial fascia}}, bound to the dermis at the inferior pole.
+				X: true IMF position drives every breast incision
+gyrtRete26	A	-G---	i1	The true IMF is found by the {{c1::IMF expansion test}}: the breast is grasped and {{c2::autorotated inferiorly}} to find the inferior extent of the fold.
+				X: best predictor of the postoperative fold; mark sitting
+nQJfm6cRYT	A	-GJ-A	i1	Nipple-to-fold on stretch: {{c1::7 cm}} for a 200 mL implant, {{c2::8 cm}} for 300 mL, and {{c3::9 cm}} for 400 mL.
+				X: base 11, 12, 13 cm [GRABB: 7/8/9 cm at 200/300/400 mL; JANIS High Five: 7 cm at 250, 8 at 300, 8.5 at 350, 9 at 375, 9.5 at 400 cc]
+cpSw7Mx7pD	A	-G---	i1	An additional formula for optimal nipple-to-fold distance for a smooth implant is {{c1::one-half implant projection + one-half implant height}}.
+				X: optimal at or below the measured N-IMF: no fold lowering optimal greater: lower the IMF
+lhfmmC8sL2	A	MGJ-A	i4	The {{c1::subglandular or subfascial}} pocket avoids {{c2::animation deformity}}, better corrects constricted or ptotic lower poles, and hurts less.
+				X: needs 2 cm or more upper pole pinch subfascial preferred for pocket control (shaped implants)
+zJbFtQHUJC	A	MGJ--	i3	The {{c1::submuscular}} pocket offers lower {{c2::capsular contracture}} rates, better implant coverage, a more natural upper pole, and more support.
+				T: Breast
+dsrMN9dgI1	A	MGJ-A	i4	The {{c1::dual-plane}} technique of {{c2::Tebbetts}} maximizes implant coverage while limiting animation and the {{c3::waterfall}} deformity.
+				X: muscle released along the planned IMF, 1 cm above the fold, creating a subglandular inferior pocket
+ACuX8z9Xvg	A	-GJ-A	i4	Dual plane level {{c1::I}} is division of the pectoralis {{c2::along the IMF}}.
+				X: higher levels: more inferior subglandular pocket, for pseudoptosis or a constricted lower pole [JANIS by lower pole stretch: I 4 to 6 cm, II 5.5 to 6.5 cm, III 7 to 8 cm]
+EcKjudzDU0	A	MGJ--	i6	Mastopexy techniques are named for the {{c1::skin excision pattern}}, but success depends more on {{c2::pedicle selection and parenchymal management}}.
+				X: mastopexy alone: for ptosis, not volume
+wzfThRBqmF	A	-GJ-A	i2	A {{c1::superior or superomedial}} pedicle suits NAC elevation under {{c2::5 to 6 cm}} with good tissue, an {{c3::inferior}} pedicle poor tissue or over 6 cm.
+				X: superior pedicles allow debulking of the ptotic lower pole
+mMX9CSgG6j	A	MGJ--	i2	{{c1::Circumareolar}} mastopexy suits grade 1 ptosis, pseudoptosis, or tuberous breasts, elevating the NAC {{c2::2 cm or less}} and reducing areolar diameter.
+				X: widens and flattens: good in tuberous, bad in deflated breasts
+				T: Breast
+K1Ew0eM0eM	A	MGJ--	i3	{{c1::Circumvertical}} mastopexy suits grade 1 to 2 ptosis needing NAC elevation under {{c2::4 cm}}, enough if nipple to native fold is under {{c3::10 cm}}.
+				X: horizontal laxity with modest vertical excess small vertical redundancy: lateral J or small T wedge
+lvdPAaDRw5	A	MGJ--	i2	The {{c1::Hall-Findlay}} vertical mastopexy reduces inferior parenchyma and supports the shape by suturing the {{c2::medial and lateral pillars}} together.
+				X: Typically uses a medial/superomedial pedicle.
+iswj4AAJF3	A	MGJ--	i3	An {{c1::inverted-T}} Wise pattern suits grade 2 to 3 ptosis, and the {{c2::vertical skin excess}} decides between {{c3::circumvertical}} and inverted-T.
+				X: Greater vertical excess → larger horizontal wedge and longer IMF incision.
+oGb26mMMOz	A	-GJ--	i1	With a good NAC position but glandular ptosis, a {{c1::lower pole mastopexy}} spares the NAC: IMF resection, the {{c2::smile}}, or the {{c3::sailboat}} pattern.
+				X: Addresses vertical and horizontal laxity without a periareolar scar.
+wlJA4xSk0d	A	MGJ-A	i3	Augmentation mastopexy can be {{c1::single-stage}} in many patients, and a {{c2::superior or superomedial}} pedicle allows {{c3::debulking the lower pole}}.
+				X: some patients still warrant staging
+TmEUqUbFQ0	A	MGJ--	i1	Relative indications for {{c1::staged}} augmentation mastopexy: BMI over {{c2::30}}, large pendulous breasts, NAC elevation over {{c3::5 to 6 cm}}, smoking.
+				X: Table 62.1 also: prior surgery altering blood supply; patient unwilling to accept a reoperation rate over 20%
+IJ2nohdXvT	A	-GJ--	i1	The {{c1::inferior}} pedicle is avoided in augmentation mastopexy because pocket dissection sacrifices its {{c2::deep fourth internal mammary}} supply.
+				X: secondary IMF supply divided by the mastopexy: essentially random supply superior pedicle vessels run superficially in the upper pole
+e0twaGSuOe	A	-G---	i1	Superior and superomedial pedicle vessels originate along the {{c1::sternal border}} and can be sacrificed by aggressive {{c2::medial pectoral division}}.
+				X: superficial upper pole position normally allows implant plus mastopexy without NAC compromise
+3UbTaAfPRU	A	MGJ--	i3	In augmentation mastopexy, the {{c1::subpectoral or dual-plane}} pocket preserves the {{c2::musculocutaneous perforators}} better than a subglandular pocket.
+				X: larger implants add closure tension and risk NAC ischemia; lower-profile implants usual
+qS5huTwFAu	A	-G--A	i2	In augmentation mastopexy, {{c1::lower-profile}} implants are chosen because they are {{c2::taller and wider}}, filling the upper pole with less stretch.
+				X: dual plane stays the pocket of choice (waterfall risk)
+7CZssPyc11	A	-GJ--	i0	The incidence of {{c1::hematoma}} after primary breast augmentation ranges from {{c2::0.5-2.0%}}.
+				X: treat: evacuation, hemostasis, washout, drain; implant exchange usually unnecessary untreated: infection, asymmetry, contracture
+On3H3gw2k9	A	MGJ--	i0	Infection after primary augmentation approaches {{c1::2%}}, reduced by {{c2::chlorhexidine}} prep and pocket irrigation with {{c3::50% Betadine}}.
+				X: treat: exploration, irrigation, debridement, drainage; usually implant removal, re-augment at 6 months mild: prolonged antibiotics
+n4EQBuFpbI	A	-GJN-	i0	Nipple sensation changes after augmentation come from injury to the {{c1::lateral intercostal cutaneous nerves}} with aggressive lateral dissection.
+				X: periareolar no more likely than inframammary to cause sensory loss permanent change about 15%
+H9izIpNYwe	A	MGJ--	i0	A {{c1::saline}} implant shell disruption deflates completely and harmlessly, from {{c2::fold fatigue}} or {{c3::valve incompetence}}.
+				X: 5th-generation cohesive gels rupture less than 4th
+nhW22ABSsL	A	MGJ--	i0	FDA silicone implant surveillance: {{c1::MRI or high-resolution ultrasound}} at {{c2::5 to 6 years}}, then every {{c3::2 to 3 years}}.
+				X: [GRABB: 5 to 6 years then every 2 to 3; MICHIGAN (older): MRI at 3 years then every 2]
+UiCOTFBVeQ	A	MGJ-A	i0	{{c1::Capsular contracture}} is the number-one complication in aesthetic breast surgery, with incidence as high as {{c2::15-30%}}.
+				X: a capsule always forms; contracture = excess scar with shrinkage and firmness Baker grades
+LrHhpDnZjg	A	MGJ-A	i0	The {{c1::Baker}} classification grades {{c2::capsular contracture}} clinically.
+				X: Grade Findings I Soft; normal II Palpable, minimally firm; not visible III Visible; moderately firm IV Painful, hard; breast distorted grades III and IV: capsulotomy or capsulectomy
+yytSUzaoz7	A	-GJ--	i0	The most cited explanation for capsular contracture is chronic subclinical infection within a {{c1::biofilm}} on the implant shell.
+				X: Staphylococcus epidermidis, Propionibacterium, Enterobacter, Bacillus
+TtxZvGBrPq	A	-GJ--	i0	Contracture prevention: {{c1::50% Betadine}} irrigation, insertion sleeve, nipple shields, {{c2::leukotriene antagonists}}, and {{c3::ADM}} for recurrence.
+				X: zafirlukast, montelukast ADM: recurrence 1-4%
+				T: Breast
+PXA39gyG62	A	MGJ--	i0	{{c1::Implant malposition}} is the second most common complication of breast augmentation; most malpositions are {{c2::preventable}}.
+				X: lateral or medial: over-dissection laterally or over-release of sternal attachments inferior: IMF mismanagement, oversized implant superior: under-dissected lower pole, inadequate dual plane, contracture
+UA5wwUaqwJ	A	-GJ-A	i3	{{c1::Animation deformity}} is unique to {{c2::submuscular}} implants, and a {{c3::subglandular or subfascial}} pocket prevents it.
+				X: bothersome in patients who lift weights
+				T: Breast
+xZw39GRsG0	A	MGJ-A	i1	All BIA-ALCL cases with a known history involved a {{c1::textured}} implant, mostly {{c2::salt-loss}} texturing, and Allergan {{c3::Biocell}} was recalled.
+				X: Smooth implants have not been associated with BIA-ALCL.
+				T: Breast
+2ZauwQLtYX	A	-GJ--	i0	A seroma {{c1::1 year}} or more after implant is aspirated for {{c2::culture, CD30 immunohistochemistry, and flow cytometry}}, then staged by {{c3::PET-CT}}.
+				X: presentations: late seroma, capsular mass, skin erosion, lymphadenopathy
+wq52DwBONM	A	MGJ--	i1	The most concerning immediate mastopexy complication is {{c1::ischemia of the NAC or skin flaps}}, usually from {{c2::excessive closure tension}}.
+				X: remove sutures, check perfusion, untwist the pedicle topical nitroglycerin or DMSO for venous congestion; resect volume; leave the NAC open and inset next day no flow: free nipple graft
+B3g4mFfoOn	A	-GJ--	i0	{{c1::Loss of upper pole volume}} is a common late finding after mastopexy, most reliably corrected by {{c2::adding an implant}}.
+				X: fat grafting helps cleavage but not projection staged implant 6 months or more after mastopexy
+MgbMZHuCb2	A	MGJ--	i0	Delayed mastopexy complications include poor scars, {{c1::recurrent ptosis}}, {{c2::bottoming out}}, asymmetry, contour deformity, and {{c3::fat necrosis}}.
+				X: revise after 6 months or more recurrent ptosis: revision mastopexy with mesh or ADM fat necrosis excised if deforming, painful, or obscuring surveillance
+yqLFGO01KM	A	-G--A	i0	The {{c1::Baker}} scale grades contracture I to IV, and Spear and Baker (1995) added classes {{c2::IA and IB}} for {{c3::prosthetic reconstruction}}.
+				X: accommodates the visible but soft reconstructed breast
+omLCbd72g7	H	----A	i0	The {{c1::High Five}} system of Tebbetts and Adams (2005) uses {{c2::five}} measurements for five augmentation decisions, with a {{c3::3%}} reoperation rate.
+				X: size exchange reoperation 0.2% tissue-based planning: match the implant to the tissue
+				T: Breast
+WJIE9T4Rce	A	-G--A	i1	Stevens (2014) reviewed 1192 simultaneous augmentation mastopexies and found the procedure {{c1::safe}}, with a {{c2::16.9%}} revision rate.
+				X: scarring 5.7%, wound healing 2.9%, saline deflation 2.4%: comparable to either operation alone
+7SRqpDmvtC	H	----A	i0	Fourth and fifth generation {{c1::saline and silicone}} implants rupture at about {{c2::1% per year}} (Calobrace, 20-year review).
+				T: Breast
+GSidIO81RE	A	MG--A	i2	The {{c1::Wise}} pattern is the {{c2::inverted-T}} skin resection design for significant ptosis and large-volume reductions.
+				X: pairs with any pedicle
+mQJDTkRMYZ	A	-G---	i0	Fat grafting improves {{c1::upper pole fullness and cleavage}} but does little for breast {{c2::projection}}.
+				X: implant: the reliable way to add stable upper pole volume and projection
+hCTMYNDXrW	A	MGJ--	i0	Skin preparation with {{c1::chlorhexidine}} before augmentation is preferred because it covers most organisms, including {{c2::MRSA}}.
+				X: bundle: perioperative antibiotics, 50% Betadine irrigation, insertion sleeve, nipple shields
+KTF7P3VtDx	A	-GJ-A	i1	Implant malposition is often corrected with a new pocket, such as the {{c1::neosubpectoral}} pocket, reinforced with {{c2::acellular dermal matrix or mesh}}.
+				X: neosubpectoral: fresh plane between the old capsule and pectoralis
+joO3br7jQa	A	-GJ--	i2	The {{c1::waterfall}} deformity is breast tissue cascading over the lower edge of a {{c2::submuscular}} implant that fails to expand the lower pole.
+				X: prevented by the dual plane, which lets the implant expand the lower pole [JANIS: double-bubble type A = waterfall]
+VWmsluumfl	H	----A	i1	Submuscular breast implant placement has {{c1::lower}} capsular contracture rates than {{c2::subglandular}} placement.
+				T: Breast Breast
+0FsZag3KBQ	H	-----	i0	Circumareolar mastopexy tends to {{c1::widen}} the breast and {{c1::decrease projection}}.
+				X: Beneficial in tuberous breasts; undesirable in a deflated breast.
+				T: Breast Breast
+BGlagcoxTj	H	-----	i0	An implant insertion sleeve is {{c1::protective::protective/risk}} against capsular contracture, not a risk factor.
+				T: Breast Breast
+tn62Rz~^uE	A	-GJ-A	i4	Dual plane level {{c1::II}} is release of breast tissue off the {{c2::pectoralism major muscle}} up to the {{c2::lower areola}}.
+				X: Higher levels give more inferior subglandular pocket — used to redrape tissue (pseudoptosis) or expand a constricted/tuberous lower pole. [Janis dual-plane criteria differ by lower-pole stretch: I 4–6 cm, II 5.5–6.5 cm, III 7–8 cm.]
+cv?~![MZaA	A	-G--A	i3	Dual plane level {{c1::III}} is release of breast tissue up to the {{c2::upper border of the areola}}.
+				X: Higher levels give more inferior subglandular pocket — used to redrape tissue (pseudoptosis) or expand a constricted/tuberous lower pole. [Janis dual-plane criteria differ by lower-pole stretch: I 4–6 cm, II 5.5–6.5 cm, III 7–8 cm.]
+m])+V[tdWe	A	MGJ--	i6	Mastopexy alone to address ptosis is reserved for a patient in whom the major concern is {{c1::breast ptosis}} and not that of {{c2::breast volume}} or {{c2::upper pole fullness}}.
+				X: Mastopexy alone is reserved for patients whose main concern is ptosis, not volume/upper-pole fullness.
+V1nNhFU3AC	A	----A	i0	Polythelia is associated with abnormalities of the {{c1::renal}} system.
+				X: supernumerary nipples occur in 2-6% of females
+				T: Breast
+Oqvb5Jgatk	A	----A	i0	The most common location for ectopic breast tissue is the {{c1::axilla}}.
+				X: anywhere along the milk line from axilla to groin same propensity for disease as normal breast
+				T: Breast
+B02sXdgv9/	A	----A	i0	{{c1::Amazia}} is absence of the mammary gland with the nipple-areolar complex present.
+				X: athelia: absence of the nipple
+				T: Breast
+pECzO66MEf	A	----A	i0	{{c1::Amastia}} is complete absence of the mammary gland and the nipple-areolar complex.
+				T: Breast
+v64w07RCT/	A	----A	i0	{{c1::Anterior thoracic hypoplasia}} is breast hypoplasia with a sunken chest wall but a normal sternum and pectoralis major.
+				X: superiorly displaced nipple-areolar complex, posteriorly displaced ribs Poland syndrome: pectoralis major abnormal
+				T: Breast
+mkXeGocXy5	A	----A	i0	Postmenopausal involution of the breast follows the fall in {{c1::estrogen}} and progesterone.
+				T: Breast
+lRcoL4YiNX	A	----A	i0	Breast ptosis results from tissue atrophy, loss of skin elasticity, and attenuation of the {{c1::Cooper ligaments}}.
+				T: Breast
+dapyR2XM7C	A	----A	i0	The hallmarks of tuberous breast are a {{c1::constricted base}}, a high inframammary fold, and herniation of parenchyma into the areola.
+				X: also hypoplastic parenchyma, deficient lower pole, enlarged areola, asymmetry
+				T: Breast
+xXd3XJNp/8	A	----A	i0	The proposed cause of tuberous breast is a constricting {{c1::fibrous ring}} at the periphery of the areola.
+				X: thickened superficial fascia, denser in the lower breast
+				T: Breast
+23uHB33HPd	A	----A	i0	Tuberous breast correction uses a periareolar approach with {{c1::radial release}} of the parenchymal bands and lowering of the inframammary fold.
+				T: Breast
+vgZr0OUQIG	A	----A	i0	A double-bubble deformity is two parallel transverse lines in the lower pole, the upper one being the {{c1::native inframammary fold}}.
+				X: lower line: limit of pocket dissection or implant descent
+				T: Breast
+d1042z0tus	A	----A	i0	Anatomy predisposing to a double-bubble deformity is a tuberous breast, a constricted fold, or a short {{c1::fold-to-nipple}} distance.
+				X: also glandular ptosis, excessive implant size, overdissection of the pocket
+				T: Breast
+79Cp3ympQy	A	----A	i0	Subpectoral implant placement {{c1::increases::increases/decreases}} the risk of double-bubble deformity relative to subglandular placement.
+				T: Breast
+lJZSJCAZkO	A	----A	i0	A nonhealing implant wound weeks after surgery with negative routine cultures suggests {{c1::atypical mycobacterial}} infection.
+				X: request acid-fast staining and mycobacterial cultures Mycobacterium fortuitum, Mycobacterium abscessus erythema, swelling, clear drainage, often no fever
+				T: Breast
+CrJXkJZg0x	A	----A	i0	Atypical mycobacterial implant infection needs implant removal, debridement, and {{c1::3 to 6 months}} of antibiotics.
+				X: ciprofloxacin, trimethoprim-sulfamethoxazole, clarithromycin, doxycycline no reimplantation for at least 6 months
+				T: Breast
+I9VriCL3sh	A	----A	i0	Postoperative antibiotics have {{c1::not::have/have not}} been shown to prevent capsular contracture after augmentation.
+				T: Breast
+HVH7NGBQlZ	A	----A	i0	The most common organism isolated from contracted breast implant capsules is {{c1::Staphylococcus epidermidis}}.
+				X: implies contamination at insertion
+				T: Breast
+bmNoM1Gzd5	A	----A	i0	Screening mammography of an augmented breast uses {{c1::Eklund}} views, with the implant pushed back and the breast tissue pulled forward.
+				T: Breast
+dddojgJK68	A	----A	i0	The most sensitive and specific study for silent rupture of a silicone breast implant is {{c1::MRI}}.
+				X: ultrasound: cheaper but operator dependent
+				T: Breast
+Ls6UK/fRgs	A	----A	i0	The {{c1::linguine}} sign on MRI is the collapsed implant shell floating in gel and indicates {{c2::intracapsular}} rupture.
+				T: Breast
+BS/2QpCRwE	A	----A	i0	BIA-ALCL is a {{c1::CD30}}-positive, ALK-{{c2::negative}} T-cell lymphoma.
+				X: systemic anaplastic large cell lymphoma: ALK positive
+				T: Breast
+uqkPssFnrI	A	----A	i0	The most common presentation of BIA-ALCL is an isolated {{c1::late-onset seroma}}.
+				X: 66% isolated late seroma, 8% isolated mass about 10 years after implantation
+				T: Breast
+q2xg5EMct3	A	----A	i0	The first study for a suspected BIA-ALCL fluid collection or mass is {{c1::ultrasound}}.
+				X: fluid: fine-needle aspiration mass: tissue biopsy
+				T: Breast
+wp4RxoTCJo	A	----A	i0	Treatment of localized BIA-ALCL is removal of the implant with {{c1::complete capsulectomy}}.
+				X: advanced disease: chemotherapy, radiotherapy, lymph node dissection
+				T: Breast
+08FUtrTkI+	A	----A	i1	Most late seromas around textured implants are benign and come from a {{c1::double capsule}}.
+				X: textured surface pulls away from the capsule still aspirated for CD30 to rule out lymphoma
+				T: Breast
+NLJtMnj2Eh	A	----A	i2	Capsular contracture risk in primary augmentation is lower with an {{c1::inframammary}} incision, textured implants, and subpectoral placement.
+				X: higher with periareolar or axillary incision, smooth implants, subglandular placement no benefit from massage or a support bra
+				T: Breast
+9awySN0pEb	A	----A	i0	The capsular contracture benefit of textured implants is seen in the {{c1::subglandular}} position and is minimal in a subpectoral pocket.
+				T: Breast
+NNz4RO6ooP	A	----A	i0	Increasing silicone cross-linking makes an implant more {{c1::cohesive}} and form stable, with less rippling and folding.
+				X: drawbacks: gel fracture, shell delamination
+				T: Breast
+GNlQiJuIFE	A	----A	i1	The main drawback of shaped implants is {{c1::rotation}}, which demands a precise surgical pocket.
+				X: malrotation about 1.5%
+				T: Breast
+sD4kvs7n9t	A	----A	i0	Compared with smooth implants, textured implants have more visible {{c1::rippling}}.
+				X: more pronounced with saline fill and thin coverage minimized by subpectoral placement
+				T: Breast
+Y004mvc/ew	A	----A	i0	The most common complication of implant-based augmentation mammaplasty is {{c1::reoperation}}.
+				T: Breast
+yy9AJfoNKx	A	----A	i0	In transaxillary augmentation, staying subdermal and out of the {{c1::axillary fat}} protects the intercostobrachial nerve.
+				X: also the medial brachial cutaneous nerve injury: numbness of the inner arm
+				T: Breast
+Qmq+2UkFm0	A	----A	i0	Silicone breast implants have {{c1::no}} demonstrated causative association with connective tissue disease.
+				T: Breast
+e//4HzwTVz	A	-G--A	i1	In Regnault grade {{c1::I}} ptosis, the nipple lies within 1 cm of the inframammary fold and above the lower contour of the breast.
+				T: Breast
+JJLeqRWvUn	A	-G--A	i1	In Regnault grade {{c1::II}} ptosis, the nipple lies 1 to 3 cm below the inframammary fold but above the lower contour of the breast.
+				T: Breast
+X4Em01yhZU	A	-G--A	i1	In {{c1::pseudoptosis}}, the nipple is at or above the inframammary fold with the majority of the breast tissue below it.
+				T: Breast
+vVE0rFAbs8	A	----A	i0	The most common complication of circumareolar mastopexy is {{c1::areolar widening}}.
+				X: limited by a permanent wagon-wheel suture skin resection kept to a 2:1 ratio of outer to areolar diameter
+				T: Breast
+pIRLMNSiK3	A	----A	i0	A nipple set too high after vertical mastopexy is lowered by resecting {{c1::lower pole skin}} at the inframammary fold.
+				X: converts the scar to a T
+				T: Breast
+00+mxM7tG+	A	----A	i0	The mastopexy outcome most difficult to correct is a {{c1::high-riding nipple}}.
+				X: little spare skin between nipple and clavicle
+				T: Breast
+v/SOtTzPUh	A	----A	i0	The ideal upper pole to lower pole ratio of the breast is {{c1::45:55}}.
+				T: Breast
+uEW5Wl6G1u	A	----A	i0	After massive weight loss the breast shows grade III ptosis, {{c1::medialization}} of the nipple-areolar complex, and a lateral axillary fat roll.
+				X: breast mound lateralized, flat upper pole
+				T: Breast

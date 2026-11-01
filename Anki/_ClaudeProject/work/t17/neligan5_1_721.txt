@@ -1,0 +1,205 @@
+532
+CHAPTER 30 •  Melanoma
+preoperative lymphoscintogram and intraoperative blue dye. 
+The sentinel nodes are then removed for careful histologic 
+examination, which achieves unprecedented accuracy in stag-
+ing the regional lymph nodes.
+The important role of lymphoscintigraphy in SLNB is to 
+map the precise lymphatic pathway(s) to the draining sentinel 
+lymph node(s) in each patient using radiolabeled tracers and 
+real-time imaging. The lymphatic collecting vessels can be fol-
+lowed on dynamic imaging until a sentinel node is reached. 
+More than one draining lymphatic collecting vessel is often 
+seen for a melanoma, which may go to the same or different 
+sentinel lymph nodes. In the procedure of SLNB, only sentinel 
+lymph nodes should be removed, and second-tier nodes that 
+receive tracer upstream should be left in place to minimize 
+surgical morbidity.
+Sappey demonstrated the lymphatic drainage patterns of 
+the human body in 1874 by injecting mercury into the skin. 
+The resultant Sappey’s lines (Fig. 30.9) are a helpful guide for 
+determining the likely directions of lymphatic drainage from 
+a skin site.113 They indicated that lesions located more than 
+Table 30.5 Prospective randomized trials addressing surgical excision margins for primary cutaneous melanoma
+Surgical 
+trials
+Breslow 
+thickness 
+(mm)
+Number of 
+randomized 
+patients  
+(N analyzed)
+Treatment 
+comparisons, 
+in cm  
+(N patients)
+Primary 
+site
+Outcome 
+time 
+points, 
+years 
+(average 
+follow-up)
+Risk ratios 
+(95%CIs) 
+(narrow: wide)
+References
+Thin melanoma
+French 
+Cooperative 
+Study
+(French)
+≤2
+≤0.5
+0.5–1.0
+1.01–1.5
+≥1.5
+Missing
+337 (326)
+18
+141
+105
+61
+1
+2 vs. 5
+(167 vs. 170)
+Extremities, 
+trunk, head, 
+and neck
+5 and 10
+(16)
+Local: 0.26
+(0.03, 2.27)
+Nodal: 1.21
+(0.56, 2.62)
+Distant: 0.41
+(0.13, 1.28)
+Death: 1.13
+(0.72, 1.78)
+Khayat et al. 
+(2003)87
+Banzet et al. 
+(1993)88
+Swedish 
+Melanoma 
+Study Group I 
+(SMSGI)
+≤2
+<0.5–1.0
+> 1–2
+989 (989)
+244
+745
+2 vs. 5
+(476 vs. 513)
+Trunk, limbs
+5 and 10
+(11)
+Local: 0.65
+(0.16, 2.69)
+Nodal: 1.24
+(0.90, 1.70)
+Distant: 1.08
+(0.79, 1.46)
+Death: 0.94
+(0.76, 1.17)
+Ringborg et al. 
+(1996)89
+Cohn-
+Cedermark et al. 
+(2000)90
+WHO 
+Melanoma 
+Program 
+(WHO)
+≤2
+≤0.5
+0.51–1.0
+1.1–1.5
+1.51–2.0
+≥2.1
+Missing
+703 (612)
+112
+244
+148
+97
+9
+2
+1 vs. 3
+(305 vs. 307)
+Trunk, limbs
+4, 8, 12
+(>8)
+Local: 2.68
+(0.72, 10.02)
+Nodal: 0.88
+(0.50, 1.55)
+Distant: 1.22
+(0.61, 2.44)
+Death: 0.85
+(0.57, 1.27)
+Veronesi et al. 
+(1988)91
+Veronesi and 
+Cascinelli 
+(1991)92
+Cascinelli 
+(1998)93
+Combined (1–4 mm)
+MelMarT
+>1
+1–2
+2–4
+>4
+400 (377)
+223
+121
+33
+1 vs. 2
+(185 vs. 192)
+Trunk,
+extremities,
+head, and 
+neck
+1
+(>1)
+None reported
+Moncrieff et al. 
+(2018)94
+Intergroup
+Melanoma 
+Surgical Trial
+(Intergroup)
+1–4
+1–1.99
+2–2.99
+3–4.0
+486 (470/468)
+272
+141
+73
+2 vs. 4
+(244 vs. 242)
+Trunk, 
+proximal limb
+5 and 10
+(10)
+Local: 0.83
+(0.26, 2.67)
+Nodal: 0.96
+(0.60, 1.53)
+Distant: 1.21
+(0.87, 1.67)
+Death: 1.29
+(0.95, 1.76)
+Balch et al. 
+(1993)95
+Karakousis et al. 
+(1996)96
+Balch et al. 
+(2001)97
+(Continued)
+ 

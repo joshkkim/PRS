@@ -1,0 +1,188 @@
+### Review of PRS ch. 22: Soft-Tissue and Hand Infections (PDF pp.243-248, review_prs)
+<<p.243>>
+22
+Soft-Tissue and Hand Infections
+BITES • Antivenin is indicated for progressive injury or symptoms
+• If nonurgent, skin test first for hypersensitivity reaction is
+1. Human bites preferred
+• Generally polymicrobial: Staphylococcus aureus, Streptococcus, • Avoid debridement and/or tourniquet application
+Corynebacterium, Eikenella corrodens, and anaerobes 5. Spider bites
+• Eikenella species unique to human bites • Brown recluse spider
+• Treat with penicillin including ampicillin and amoxicillin • Venom inoculation causes a dermonecrotic reaction: blistering,
+• Eikenella species are resistant to clindamycin ischemia, ulceration at the bite site
+• Note that fight bites require operative exploration and washout • Treat with Dapsone because bacteria can be inoculated into joint spaces and spread • Watch for hematologic side effects proximally by extensor tendon motion • Black widow spider
+2. Dog bites • Venom is a neurotoxin that causes severe muscle pain and
+• Immediately irrigate wounds with saline and wash with soap cramping. Late findings include abdominal pain, tremors, and/or Betadine emesis, excessive salivation, and shock
+• Leave puncture wounds open to heal by secondary intent • Treat with calcium gluconate and benzodiazepines (e.g.,
+• Lacerations can be repaired after copious irrigation if wound diazepam) appears clean • Spider antivenin can be used in immunocompromised patients
+• Penicillin antibiotics are most commonly used 6. Scorpion stings
+• Treatment of choice in penicillin allergy is combination of • Stings are typically self-limiting in adults trimethoprim-sulfamethoxazole and clindamycin • Symptoms include severe localized pain and hyperesthesia and
+• Must be concerned about rabies can progress to blurry vision, strabismus, dyspnea, dysphagia,
+• If a known animal, it should be quarantined for at least 10 incontinence, fevers, and muscle contraction days • Treat initially with cold compresses and observation
+• If an unknown animal, rabies prophylaxis is indicated • In children, symptoms can be more severe
+• Rabies prophylaxis • Treat with admission, monitoring, and potentially intuba-
+• If prior vaccination: wash wound thoroughly and tion for airway protection provide booster vaccine • Avoid debridement and tourniquet application
+• If no prior vaccination: wash wound thoroughly, ad- 7. Special considerations minister rabies vaccine and rabies immunoglobulin • Tetanus prophylaxis
+3. Cat bites • If prior vaccination
+• Cat bites tend to result in puncture wounds that can seal • Tetanus-prone wound (contaminated, etc.): administer quickly; therefore, incision and drainage is recommended tetanus booster if last dose occurred more than 5 years
+• High rate of infection from cat bites before new injury
+• Many infections are polymicrobial; however, Pasteurella multo- • Non-tetanus-prone wound (clean): administer tetanus cida is unique to cat bites booster if last dose occurred more than 10 years from
+• Pasteurella is resistant to cephalexin and cefazolin new injury
+• Treat with amoxicillin-clavulanate or fluoroquinolone and • If no prior vaccination clindamycin for penicillin-allergic patients • Tetanus immunoglobulin
+• Preferred treatment for pediatric patients is trimethoprim- sulfamethoxazole (Bactrim) and clindamycin
+4. Snake bites
+NECROTIZING SOFT-TISSUE INFECTIONS
+• The majority of snake bites are from pit vipers 1. Necrotizing fasciitis: a progressive soft-tissue infection affecting
+• Treat with immediate immobilization to prevent spread of skin, subcutaneous tissue, and fascia and sparing muscle venom, tetanus prophylaxis, broad-spectrum antibiotics, and • Extremely high mortality and rapid progression observation for venom inoculation (worsening edema, pain, • Can result from minor trauma or hematogenous spread ecchymosis, altered mental status, coagulopathy, compartment • Most patients have predisposing morbidity, placing them at syndrome) risk
+229
+<<p.244>>
+230 SECTION 5 Integument
+• Immunocompromised • Proptosis
+• Diabetes • Pain with globe movement
+• Renal failure • Diagnosis: computed tomography (CT) scan
+• Substance abuse • Treatment: broad-spectrum intravenous antibiotics and operative
+• Head and neck infections can result from pharyngeal drainage abscesses, tonsillar abscesses, and dental abscesses 3. Purpura fulminans
+• Requires emergent debridement of all devitalized tissue • Signs: acute onset of hemorrhagic bullae formation, desquama-
+2. Classification tion, bilateral symmetric gangrene, and shock
+• Type 1 (75% of cases): polymicrobial, mixed aerobic and • Rapid progression, with high mortality anaerobic infections (non-group-A Streptococcus) • Most common pathogens are Neisseria meningitidis and
+• Treat with ampicillin-sulbactam, clindamycin, ciprofloxacin, MRSA or gentamicin • Typically involves pediatric patients
+• Type 2: monomicrobial, group-A Streptococcus (Streptococcus • Treatment: supportive care, broad-spectrum intravenous anti- pyogenes) biotics, and activated protein C
+• Treat with clindamycin and penicillin • Delay surgery until demarcation occurs, except in the setting
+3. Progression of infection of acute wound infection or compartment syndrome
+• Initial cellulitis stage: tenderness, erythema, edema, warm skin, fever 4. Hidradenitis suppurativa
+• May have increased white blood cells (WBCs), thrombocy- • A defect of the follicular epithelium causing follicle occlusion, topenia, hyperkalemia rupture, and formation of abscesses and sinus tracts, which
+• Cellulitis progresses to ischemia with severe pain, crepitus, and leads to chronic apocrine gland inflammation and secondary bullae formation bacterial infections
+• Final stage is characterized by frank necrosis, anesthesia, and • Commonly affects hair-bearing regions with apocrine glands
+“dishwater” drainage and skin folds (e.g., axilla, groin, perineum)
+4. Principles of management • Most common pathogens are S. aureus and Streptococcus
+• Fluid resuscitation viridans
+• Intravenous antibiotics • Treatment: antibiotics (clindamycin) and incision and drainage
+• Emergent surgical debridement of acute abscesses followed by wide excision of all involved skin
+• Include fasciotomies in setting of compartment syndrome and sinus tracts with healing by secondary intent or grafting
+• Many require multiple trips to the operating room for serial 5. Toxic shock syndrome debridement • Signs: fever (! 102°F), hypotension, diffuse macular rash, and
+• Hyperbaric oxygen is indicated as an adjunct to surgical de- desquamation of the palms and soles 2 weeks after onset of bridement for patients with persistent or extensive necrosis symptoms
+• Negative pressure wound therapy (NPWT) is often used as a • Can occur after surgery, trauma, or retained foreign bodies (e.g., bridge to reconstruction after debridement nasal packing, tampons, etc.)
+5. Fournier’s gangrene • Most common pathogens are S. aureus and group-A S. pyogenes.
+• A necrotizing soft-tissue infection of the perineum • Streptococcal toxic shock syndrome characterized by severe
+• Risk factors: diabetes, alcoholism, smoking, leukemia, immuno- disproportionate pain, with potential progression to coagu- compromised lopathy and organ failure
+• Rapid progression and high mortality • Treatment: supportive care and antibiotics
+• Treat as above and include antibiotic coverage for anaerobic 6. Wound infections
+Clostridium species • Can develop after surgery, trauma, or injury
+6. Vibrio vulnificus • Risk factors can include host (diabetes, malnutrition, obesity, a. Gram-negative bacillus that can cause necrotizing fasciitis and is ischemia, steroid use, immunosuppression), wound (presence commonly associated with warm salt-water environments (e.g., of nonviable tissue, foreign bodies, contamination), and proce-
+Florida) dural (length of operation) characteristics b. Classically presents with hemorrhagic bullae • Of the wound factors, contamination portends the highest c. Treatment: levofloxacin, third-generation cephalosporins risk
+• Treatment: drainage and/or debridement, antibiotics, support- ive care
+OTHER COMMON SOFT-TISSUE INFECTIONS 7. Mucormycosis
+1. Methicillin-resistant S. aureus (MRSA) • Rare, opportunistic infection of the nasal cavity and sinuses
+• Increasingly common flora, especially in the nares • Can rapidly spread to the orbits and brain by erosion of bone
+• More virulent and resistant to penicillins and cephalosporins and invasion of blood vessels
+• Suspect in patient with persistent infection in the setting of • Can result in neurologic symptoms, orbital pain/erythema, penicillin antibiotic treatment. proptosis
+• Treat with vancomycin, linezolid, trimethoprim-sulfamethoxazole • Caused by saprophytic fungi and typically affects patients with (Bactrim), or clindamycin diabetes and those who are immunosuppressed
+• Nasal mupirocin (Bactroban) can be used to decolonize patients • Characterized by acute systemic illness, nasal obstruction, who are noted to be carriers by nasal culture “black” nasal secretions or nasal mucosa, and necrosis of the
+2. Orbital cellulitis turbinates and adjacent mucosal tissues on nasal endoscopy
+• Signs • Imaging often reveals a mass within the sinus that extends
+• Edema of the upper and lower eyelids • Diagnosis: biopsy of tissue, with frozen section immediately evalu-
+• Erythema and cellulitis in the periorbital region ated for signs of infection (nonseptate hyphae, rhizoids, spores)
+<<p.245>>
+CHAPTER 22 Soft-Tissue and Hand Infections 231
+• Treatment: reversal of immunosuppression where possible, sys- 2. Flexor tenosynovitis temic antifungals (e.g., amphotericin B), and surgical debride- • Kanavel’s signs: fusiform swelling, partially flexed finger postur- ment ing, pain over the flexor sheath, pain with passive extension
+• May require repeated debridements, and potentially sacrifice • Most common pathogens are S. aureus or E. corrodens through of the severely involved orbit human bite injuries
+• Treatment: intravenous antibiotics, irrigation of the flexor ten- don sheath
+HAND INFECTIONS • Can access flexor sheath through incisions at the A1 and A5
+1. Hand abscess pulley or distal flexor crease (Fig. 22.2)
+• Often complex due to deep communication with anatomic 3. Septic arthritis hand spaces • Infection of the joint space
+• Horseshoe abscess: communication of flexor sheath infec- • Signs: joint edema, pain with motion and joint impaction, ery- tion with Parona space in the distal forearm thema, limited motion
+• Parona space: potential space in the distal forearm that • Diagnosis: aspiration of the joint joins the radial and ulnar bursa, superficial to the prona- • Elevated synovial fluid WBC count (!50,000–100,000) with tor quadratus, and contiguous with the midpalmar and predominance of neutrophils is the most sensitive marker of thenar space septic arthritis
+• Treat with aggressive debridement of the digit and Parona • Most common pathogens are S. aureus and S. viridans. space (can access through an extended carpal tunnel inci- • Treat with penicillin or first-generation cephalosporin sion) • Other potential organisms
+• Collar button abscess: tracks from dorsal to volar within the • Neisseria species web space via the palmar fascia • Often develops without history of trauma (hematoge-
+• Hallmark sign: finger abduction away from the affected nous spread) web space • Gram-positive diplococci on Gram stain of joint fluid
+• Treat with dorsal and volar incision and drainage and • No incision and drainage necessary because Neisseria intravenous antibiotics (Fig. 22.1) does not destroy joint cartilage
+• Treatment: aspiration of joint fluid, intravenous third- generation cephalosporin (e.g., ceftriaxone)
+• Serratia species
+• Often affects patients with history of diabetes, immuno- suppression, or intravenous drug abuse
+• Tuberculosis infections can masquerade as tenosynovitis or arthritis.
+• Diagnosis is made by the presence of rice bodies on im- aging studies.
+4. Paronychia
+Septum of 3rd metacarpal • Infection of the nail fold
+• Often present without any specific history of trauma or exposure
+Thenar space • Treatment
+• Acute paronychia: removal of a segment of the nail plate and antibiotics
+• May require incision within the nail fold for drainage
+• Most common pathogens are S. aureus and Streptococcus.
+• Chronic paronychia: removal of a segment of the nail plate and antifungal medication
+• May require marsupialization of the paronychia with healing by secondary intent if antifungal medication fails
+Midpalmar • Most common pathogen is candida space 5. Felon (Fig. 22.3)
+• Infection of the volar pad of a finger after a traumatic puncture
+Hypothenar
+Thenar muscles muscles injury
+• Complex infections because of the multiple fibrous septae within the finger pads
+• Signs: severe pain, swelling
+• Treatment: incision and drainage (with care to divide the fi- brous septae) and antibiotics
+6. Herpetic whitlow
+• A lesion on the finger or thumb secondary to the herpes simplex virus
+• Signs: pain, multiple vesicles on an erythematous base
+Fig. 22.1 Deep spaces of the hand. (Reprinted from Neligan PC, Chang • Risk factors: immunocompromised patients
+J, eds. Plastic Surgery. 3rd ed. Elsevier; 2013:333–345.) • Diagnosis: Tzanck smear shows giant cells
+<<p.246>>
+232 SECTION 5 Integument
+Closed irrigation
+Brunner incision
+Collar button incision
+A1 pulley
+Midpalmar space incision Dorsal thenar incision
+Thenar +/– carpal tunnel extension Hypothenar incision
+No incision (web space)
+Fig. 22.2 Hand incisions. (Reprinted from Neligan PC, Chang J, eds. Plastic Surgery. 3rd ed. Elsevier; 2013:333–345.)
+•Treatment: acyclovir (oral or topical) only if started within 2 to
+3 days of onset, otherwise observation; surgical incision or de- bridement may result in superinfection or encephalitis
+7. Sweet syndrome
+• Also known as acute febrile neutrophilic dermatosis
+• Signs: fever and painful erythematous skin lesions that primarily appear on the arms, neck, face, and back
+• Diagnosis: biopsy reveals neutrophilic infiltration of the dermis and epidermis
+Felon
+$
+• Treatment: corticosteroid administration
+8. Atypical mycobacterial infections
+Midlateral incision • Resulting from exposure to ocean water, aquatic life, or marine
+Volar midline incision environments
+• Most common pathogen is Mycobacterium marinum
+• Signs: tenosynovitis signs without pain; classically presents with an infection that rarely produces signs of infection (e.g., pro- gressive wound/ulcer with no pain or systemic signs/symptoms)
+9. V. vulnificus infections
+• Infections resulting from exposure to water, raw aquatic life, or puncture wounds from fish and/or stingrays
+• Signs: pain, cellulitis, severe edema, and hemorrhagic bullae
+% & formation
+• Can progress to bacteremia and systemic symptoms
+Fig. 22.3 (A) Anatomy of a felon. (B and C) Options for felon incisions. • High mortality rate (Reprinted from Neligan PC, Chang J, eds. Plastic Surgery. 3rd ed. Elsevier; • Treatment: intravenous fluoroquinolone (or a third-generation
+2013:333–345.) cephalosporin with a tetracycline) and supportive care (Table 22.1)
+<<p.247>>
+CHAPTER 22 Soft-Tissue and Hand Infections 233
+TABLE 22.1 General Recommendations for Hand Infections
+Infection Likely Organism(s) Initial Antibiotic Therapya Surgical Therapy
+Cellulitis Staphylococcus or Cephalexin. Use clindamycin or trimethoprim- Only indicated for associated abscess
+Streptococcus sulfamethoxazole (Bactrim) for suspected
+MRSA
+Abscess Staphylococcus Vancomycin. Add piperacillin-tazobactam (Zosyn) Immediate drainage (no closure), soaks, and for diabetic/immunocompromised patients motion 1 day after surgery
+Flexor tenosynovitis Staphylococcus, anaerobes, Ampicillin-sulbactam (Unasyn). Replace Unasyn Consider 12- to 24-hour observation for early signs; polymicrobial with Zosyn for diabetic/immunocompromised otherwise, drainage of flexor sheath (no closure), patients and add vancomycin if suspect possible soaks, and motion 1 day after surgery
+MRSA
+Septic arthritis Staphylococcus Vancomycin. Add ceftriaxone if suspect Neisseria Immediate drainage (no closure), soaks, and gonorrhoeae motion 1 day after surgery
+Animal bite Pasteurella multocida is Unasyn or oral (PO) equivalent. If penicillin Clean thoroughly in ER and observe closely for classic, but Staph, Strep, and allergic, consider fluoroquinolone and signs of deep infection. Cat teeth inoculate the anaerobes are common clindamycin deep tissues, so consider incising the puncture site to facilitate drainage. Dog teeth tear local tissues; wound will usually drain spontaneously
+Human bite Eikenella corrodens is classic, Unasyn or PO equivalent. If penicillin allergic, Clean thoroughly in ER and observe closely for but Staph, Strep, and consider fluoroquinolone and clindamycin signs of a deep infection (e.g., abscess, FTS, anaerobes are common etc.). “Fight bites” require immediate drainage, even in the absence of overt infection
+Necrotizing fasciitis Streptococcus or polymicrobial Vancomycin and clindamycin and piperacillin- Emergent radical debridement(s), hemodynamic tazobactam (Zosyn) monitoring, possible amputation
+Gas gangrene Clostridium perfringens, Strepto- Vancomycin and clindamycin and piperacillin- Emergent radical debridement(s), hemodynamic coccus pyogenes, Staphylococ- tazobactam (Zosyn). Consider high-dose monitoring, possible amputation cus aureus, Vibrio vulnificus, penicillin. polymicrobial
+FTS, flexor tenosynovitis; MRSA, methicillin-resistant Staphylococcus aureus. a
+Antibiotic coverage should be adjusted once cultures are back to decrease the creation of antibiotic-resistant organisms and to minimize drug side effects to the patient. (Reprinted from Cameron JL, Cameron AM, eds. Current Surgical Therapy. 11th ed. Saunders; 2014:724–732.)
+SUGGESTED READINGS Fagan, S., Chai, J., Spies, M., et al., 2012. Chapter 43: Exfoliative diseases of the integument and soft tissue necrotizing infections. In: Herndon, D.N. (Ed.),
+Abu El-Naaj, I., Leiser, Y., Wolff, A., et al., 2013. The surgical management of Total Burn Care, 4th ed. Elsevier, pp. 471–481. rhinocerebral mucormycosis. J. Craniomaxillofac. Surg. 41 (4), 291–295. Masden, D.L., Forthman, C.L., 2014. Hand infections. In: Cameron, J.L., Cam-
+Bidic, S.M., Schaub, T., 2013. Chapter 16: Infections of the hand. In: Neligan, eron, A.M. (Eds.), Current Surgical Therapy, 11th ed. Saunders, pp. 724–732.
+P.C., Chang, J. (Eds.), Plastic Surgery, 3rd ed. Elsevier, pp. 333–345. Norris, R.L., Auerbach, P.S., Nelson, E.E., et al., 2012. Chapter 22: Bites and
+Brinster, N.K., Liu, V., Hafeez, D., et al. (Eds.), 2011. Dermatopathology. stings. In: Townsend, C.M., Beauchamp, R.D., Evers, B.M., et al. (Eds.),
+Saunders. Sabiston Textbook of Surgery, 19th ed. Saunders, pp. 548–562.
+Dodds, S.D., 2010. Chapter 11: Hand infections and injection injuries. In: O’Neal, P.B., Itani, K.M., 2014. Necrotizing skin and soft tissue infections. In:
+Trumble, T.E., Rayan, G.M., Budoff, J.E., et al. (Eds.), Principles of Hand Cameron, J.L., Cameron, A.M. (Eds.), Current Surgical Therapy, 11th ed.
+Surgery and Therapy, 2nd ed. Elsevier, pp. 193–200. Saunders, pp. 745–750.
+Durand, M.L., 2015. Chapter 118: Periocular infections. In: Bennett, J.E., Shenoy, E.S., Hooper, D.C., 2013. Chapter 38: Skin and soft tissue infections.
+Dolin, R., Blaser, M.J. (Eds.), Principles and Practice of Infectious Diseases, In: Parsons, P.E., Wiener-Kronish, J.P. (Eds.), Critical Care Secrets, 5th ed.
+8th ed. Saunders, pp. 1432–1438. Mosby, pp. 262–270.
+Evans, D.C., Steinberg, S.M., 2011. Chapter 135: Infections of skin, muscle, Slavin, E.M., 2013. Chapter 184: Skin and soft-tissue infections. In: Adams, J.G. and soft tissue. In: Vincent, J.L., Abraham, E., Moore, F.A., et al. (Eds.), (Ed.), Emergency Medicine Clinical Essentials, 2nd ed. Saunders, pp. 1550–1554.
+Textbook of Critical Care, 6th ed. Saunders, pp. 1028–1035.
+<<p.248>>
+This page intentionally left blank

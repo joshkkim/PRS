@@ -1,0 +1,6 @@
+# note: no numbered figures indexed for flaps 29
+figures: {'scope': ['grabb 5', 'janis 8', 'michigan 6', 'neligan V1-25', 'prs_essentials 22', 'flaps 25', 'flaps 28', 'flaps 29', 'flaps 30'], 'figures': 85, 'on_card': 57, 'omitted': 28, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 5', 'janis 8', 'michigan 6', 'neligan V1-25', 'prs_essentials 22', 'flaps 25', 'flaps 28', 'flaps 29', 'flaps 30'], 'tables': 3, 'on_card': 2, 'omitted': 1, 'open': 0}
+ch005: NEW 46 (stem median 96, max 141) | UPDATED 21 (text-changed 0) | FAILS 0 | WARN 0
+
+

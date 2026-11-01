@@ -1,0 +1,59 @@
+Diagnosis
+491
+diagnosing malignant melanoma and nevus. It is also required 
+for the diagnosis of seborrheic keratosis, basal cell carcinoma 
+(BCC), and vascular lesions. Marghoob et al.1 have recom-
+mended the use of a revised two-step diagnostic algorithm, in 
+which the ﬁrst step is to differentiate melanocytic from non-
+melanocytic pigmented lesions by using speciﬁc dermoscopic 
+criteria. The second step is to differentiate between the var-
+ious nonmelanocytic lesions by using other speciﬁc dermo-
+scopic criteria (Algorithm. 29.1). The dermoscopic criteria that 
+are used to diagnose melanocytic lesions, seborrheic keratosis, 
+BCC, and vascular lesions are shown in Box 29.2.
+Ultrasound and Doppler imaging
+To observe skin lesions, high-frequency ultrasound around 
+20–50 MHz is needed.2 However, if the lesion shows exten-
+sion perpendicular to the skin surface that exceeds a depth of 
+20 mm, the standard ultrasound (3–10 MHz) should be used. 
+In such cases, computed tomography (CT) and magnetic res-
+onance imaging (MRI) can provide additional information. 
+Ultrasound can be used to determine tumor thickness, its rela-
+tionship with adjacent structures, and the presence of lymph 
+node metastasis. A variety of ultrasound devices are suitable 
+for this purpose, including mechanical or electron scanning, 
+one-dimensional A-mode, two-dimensional B-mode, and 
+three-dimensional C-mode devices.
+Doppler imaging using color Doppler imaging (CDI) or 
+power Doppler imaging is useful for the differential diagnosis 
+of benign and malignant skin tumors, assessing inﬂamma-
+tory reactions, and detecting lymph node metastases. This is 
+because 90% of malignant skin tumors exhibit a high blood 
+ﬂow rate of 3–20 cm/s that is not observed in more than 95% of 
+benign skin tumors. The resolution of power Doppler imaging 
+is higher than that of CDI. M-mode and duplex (a combination 
+Neural tube
+Notocord
+Surface ectoderm
+Digestive tract
+Neural crest cells
+Melanocytes
+Enteric neural plexus
+Figure 29.1 The human embryo at 3–4 weeks.
+Ectoderm
+Mesenchyme
+A
+Stratum germinativum
+Periderm
+B
+Stratum intermedium
+C
+Stratum corneum
+Stratum granulosum
+Stratum spinosum
+Melanocyte
+Stratum germinativum
+Dermis
+D
+Figure 29.2 Development of the skin. (A) The 5th week of fetal life. (B) The 7th week of fetal life. (C) The 4th month of fetal life. (D) At birth.
+ 

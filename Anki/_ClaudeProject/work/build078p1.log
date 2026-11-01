@@ -1,0 +1,6 @@
+figures: {'scope': ['grabb 78', 'janis 70', 'janis 71', 'michigan 38'], 'figures': 45, 'on_card': 44, 'omitted': 1, 'open': 0, 'existing_without_image': 12}
+tables: {'scope': ['grabb 78', 'janis 70', 'janis 71', 'michigan 38'], 'tables': 8, 'on_card': 8, 'omitted': 0, 'open': 0}
+ch078: NEW 66 (stem median 93, max 145) | UPDATED 87 (text-changed 0) | FAILS 0 | WARN 1
+
+FIG 12 existing chapter notes still have no image (rerun: attach one or tag Needs.Figure): z55uhEvp3A TQAX7M1YCz BCoyViEOdh ous8EVODa5 YxBzVipxBE iYkyhTqIB7 OHtARkAAEv W7vWENJ6j5 3y2iSHscQp DBPb42W941 EnFzka4QRi y0t2BIyDKi
+test import: {'new': 55, 'updated': 98, 'duplicate': 0, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 9982 KB

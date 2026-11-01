@@ -1,0 +1,106 @@
+## optech3 p4290 size 612x792 |   img 155,72,457,430
+## optech3 p4290 size 612x792 |   txt 101,440,509,536: FIG 1 • Type of distal phalanx fractures. A. Bony mallet fractures. B. Jersey finge
+## optech3 p4293 size 612x792 |   img 101,144,540,408
+## optech3 p4294 size 612x792 |   img 180,72,432,370
+## optech3 p4294 size 612x792 |   txt 101,380,497,496: TECH FIG 1 • A. Oblique radiograph demonstrating bony mallet fractures of the small
+## optech3 p4295 size 612x792 |   img 145,72,467,325
+## optech3 p4295 size 612x792 |   txt 101,335,510,432: TECH FIG 2 • A. After a K-wire is placed just proximal to the avulsion fragment, th
+## optech3 p4297 size 612x792 |   img 101,72,540,618
+## optech3 p4297 size 612x792 |   txt 101,627,505,704: TECH FIG 3 • Preoperative AP (A) and lateral (B) radiographs demonstrating an open 
+## optech3 p4303 size 612x792 |   img 126,72,487,337
+## optech3 p4303 size 612x792 |   txt 101,347,508,580: FIG 1 • Extra-articular proximal phalanx shaft fractures typically assume an apex v
+## optech3 p4307 size 612x792 |   img 101,72,540,364
+## optech3 p4307 size 612x792 |   txt 101,374,504,471: TECH FIG 1 • AP (A) and lateral (B) radiographs demonstrating an intra-articular co
+## optech3 p4308 size 612x792 |   img 101,72,540,366
+## optech3 p4308 size 612x792 |   img 101,385,540,613
+## optech3 p4308 size 612x792 |   txt 101,623,505,719: TECH FIG 2 • AP (A), oblique (B), and lateral (C) radiographs showing an extra-arti
+## optech3 p4310 size 612x792 |   img 101,220,540,446
+## optech3 p4310 size 612x792 |   txt 101,455,508,551: TECH FIG 3 • AP (A) and lateral (B) radiographs demonstrating an extra-articular fr
+## optech3 p4311 size 612x792 |   img 102,247,510,576
+## optech3 p4312 size 612x792 |   img 105,72,507,397
+## optech3 p4312 size 612x792 |   txt 101,407,508,523: TECH FIG 4 • AP (A) and lateral (B) radiographs demonstrating an extra-articular fr
+## optech3 p4319 size 612x792 |   img 157,162,455,515
+## optech3 p4320 size 612x792 |   img 101,72,540,459
+## optech3 p4320 size 612x792 |   txt 101,469,505,663: TECH FIG 1 • A. The Jahss technique. The metacarpophalangeal and proximal interphal
+## optech3 p4323 size 612x792 |   img 101,72,540,674
+## optech3 p4323 size 612x792 |   txt 101,683,492,702: TECH FIG 2 • A. Dorsal skin incision and exposure of
+## optech3 p4325 size 612x792 |   img 101,72,540,629
+## optech3 p4325 size 612x792 |   txt 101,639,505,716: TECH FIG 3 • A. A radiolucent tool is used to locate the entry site for the pins, a
+## optech3 p4326 size 612x792 |   txt 72,629,524,702: FIG 4F). ■ Close periosteum over the fracture site if possible. ■ Close skin with 
+## optech3 p4327 size 612x792 |   img 101,72,540,525
+## optech3 p4327 size 612x792 |   txt 101,534,509,708: TECH FIG 4 • A. A longitudinal incision is made over the affected metacarpal shaft.
+## optech3 p4328 size 612x792 |   txt 72,461,524,533: FIG 5I–K). ■ Close periosteum over plate if possible. ■ Close skin with nylon su
+## optech3 p4329 size 612x792 |   img 101,72,540,428
+## optech3 p4330 size 612x792 |   img 101,72,540,711
+## optech3 p4331 size 612x792 |   txt 101,73,496,364: TECH FIG 5 • A,B. AP and lateral radiographs demonstrating displaced metacarpal shaf
+## optech3 p4337 size 612x792 |   img 141,72,471,449
+## optech3 p4337 size 612x792 |   txt 101,459,501,478: FIG 1 • Dorsal ligaments of the carpometacarpal joints.
+## optech3 p4339 size 612x792 |   img 101,291,540,453
+## optech3 p4339 size 612x792 |   txt 101,463,499,520: FIG 2 • PA (A), oblique (B), and lateral (C) radiographs demonstrating dorsal dislo
+## optech3 p4341 size 612x792 |   img 101,127,540,351
+## optech3 p4341 size 612x792 |   img 101,371,540,579
+## optech3 p4341 size 612x792 |   txt 101,589,511,705: TECH FIG 1 • A. Photograph of the same injury in FIG 2 demonstrating the dorsal def
+## optech3 p4343 size 612x792 |   img 101,290,540,453
+## optech3 p4343 size 612x792 |   txt 101,463,508,540: TECH FIG 2 • A. Fracture of the dorsal lip of the hamate. B. After internal fixatio
+## optech3 p4348 size 612x792 |   img 126,72,487,319
+## optech3 p4348 size 612x792 |   txt 101,329,496,406: FIG 1 • The anatomy of the ulnar collateral ligament of the thumb metacarpophalange
+## optech3 p4349 size 612x792 |   img 192,109,421,292
+## optech3 p4349 size 612x792 |   txt 101,302,503,379: FIG 2 • A Stener lesion occurs when the stump of the ulnar collateral ligament (arr
+## optech3 p4353 size 612x792 |   img 104,233,540,483
+## optech3 p4353 size 612x792 |   txt 104,493,503,706: TECH FIG 1 • A. Planned incision for treatment of ulnar collateral ligament injurie
+## optech3 p4355 size 612x792 |   img 104,72,540,496
+## optech3 p4355 size 612x792 |   txt 104,505,502,699: TECH FIG 2 • A. The proximal phalanx insertion site is debrided, and the drill is u
+## optech3 p4356 size 612x792 |   img 104,369,540,654
+## optech3 p4356 size 612x792 |   txt 104,664,496,702: TECH FIG 3 • A. Planned curvilinear incision for ulnar collateral ligament reconstr
+## optech3 p4357 size 612x792 |   img 104,523,540,653
+## optech3 p4357 size 612x792 |   txt 104,662,492,700: TECH FIG 4 • A. The palmaris longus tendon is palpated and skin incisions planned. 
+## optech3 p4359 size 612x792 |   img 104,72,540,347
+## optech3 p4359 size 612x792 |   txt 104,357,504,628: TECH FIG 5 • A. The bone tunnels are planned to reconstruct the proper collateral l
+## optech3 p4361 size 612x792 |   img 104,72,540,578
+## optech3 p4361 size 612x792 |   txt 104,588,504,704: TECH FIG 6 • A. The guide wire is placed at the isometric point on the metacarpal h
+## optech3 p4366 size 612x792 |   img 101,454,540,670
+## optech3 p4366 size 612x792 |   txt 101,679,453,717: FIG 1 • PA radiographs demonstrating a Bennett fracture (A) vs a Rolando fracture (
+## optech3 p4367 size 612x792 |   img 141,72,471,544
+## optech3 p4367 size 612x792 |   txt 101,554,499,612: FIG 2 • Anatomy of the thumb carpometacarpal joint with special focus on the anteri
+## optech3 p4368 size 612x792 |   img 135,109,477,419
+## optech3 p4368 size 612x792 |   txt 101,429,507,487: FIG 3 • The deforming forces in thumb metacarpal base fractures result in the chara
+## optech3 p4369 size 612x792 |   img 126,72,487,314
+## optech3 p4369 size 612x792 |   txt 101,324,509,440: FIG 4 • The Gedda classification for Bennett fractures. Type I: large volar-ulnar f
+## optech3 p4372 size 612x792 |   img 101,72,540,677
+## optech3 p4372 size 612x792 |   txt 101,687,439,705: TECH FIG 1 • A. Illustration demonstrating the
+## optech3 p4374 size 612x792 |   img 101,72,540,626
+## optech3 p4374 size 612x792 |   txt 101,636,488,713: TECH FIG 2 • A,B. Preoperative PA and lateral radiographs demonstrating Bennett fra
+## optech3 p4375 size 612x792 |   img 101,343,540,647
+## optech3 p4375 size 612x792 |   txt 101,657,496,715: TECH FIG 3 • A,B. PA and lateral radiographs demonstrating a Rolando fracture. C. I
+## optech3 p4379 size 612x792 |   img 149,72,464,323
+## optech3 p4379 size 612x792 |   txt 101,333,506,430: FIG 1 • Anatomy of proximal interphalangeal (PIP) joint. In this view of volar aspe
+## optech3 p4380 size 612x792 |   img 130,72,482,521
+## optech3 p4380 size 612x792 |   txt 101,531,508,628: FIG 2 • A. Illustration of volar plate avulsion with dorsal PIP dislocation. B. The
+## optech3 p4381 size 612x792 |   img 110,72,503,215
+## optech3 p4381 size 612x792 |   txt 101,225,491,321: FIG 3 • Fracture stability. Fractures with 50% articular involvement are inherently
+## optech3 p4383 size 612x792 |   img 101,72,540,297
+## optech3 p4383 size 612x792 |   txt 101,307,497,442: FIG 4 • A–C. Radiographs of the left ring finger demonstrate a fracture-dislocati
+## optech3 p4384 size 612x792 |   img 156,232,456,449
+## optech3 p4384 size 612x792 |   txt 101,459,502,497: FIG 5 • Skin markings to access the volar aspect of the finger. A traditional Brune
+## optech3 p4385 size 612x792 |   img 104,409,540,582
+## optech3 p4385 size 612x792 |   txt 104,591,498,707: TECH FIG 1 • A. The distal margin of A2 and the proximal margin of A4 pulleys are i
+## optech3 p4387 size 612x792 |   img 104,450,540,666
+## optech3 p4387 size 612x792 |   txt 104,675,478,713: TECH FIG 2 • A. Preparation of the middle phalanx surface. The volar plate is refle
+## optech3 p4389 size 612x792 |   img 104,72,540,505
+## optech3 p4389 size 612x792 |   txt 104,514,503,708: TECH FIG 3 • A. Lateral aspect of the joint demonstrating the Keith needle placemen
+## optech3 p4395 size 612x792 |   img 149,143,463,307
+## optech3 p4395 size 612x792 |   txt 101,317,507,433: FIG 1 • Anatomy of the proximal interphalangeal (PIP) joint, including the proper (
+## optech3 p4396 size 612x792 |   img 101,72,540,369
+## optech3 p4396 size 612x792 |   txt 101,379,510,515: FIG 2 • The distal portion of the hamate bone of the carpometacarpal joint—which 
+## optech3 p4398 size 612x792 |   img 107,72,505,343
+## optech3 p4398 size 612x792 |   txt 101,353,509,546: FIG 3 • A. Lateral radiograph of a middle finger demonstrating a small volar plate 
+## optech3 p4399 size 612x792 |   img 101,72,540,256
+## optech3 p4399 size 612x792 |   txt 101,265,508,536: FIG 4 • A. Lateral radiograph demonstrating a patient with a 7-week-old dorsal PIP 
+## optech3 p4402 size 612x792 |   img 143,447,467,671
+## optech3 p4402 size 612x792 |   txt 104,681,501,719: TECH FIG 1 • Shotgun exposure of the PIP joint of the ring finger with a PIP fractu
+## optech3 p4404 size 612x792 |   img 104,72,540,420
+## optech3 p4404 size 612x792 |   txt 104,429,503,623: TECH FIG 2 • A. Illustration of the lateral PIP joint demonstrating the preferred b
+## optech3 p4406 size 612x792 |   img 104,179,540,536
+## optech3 p4406 size 612x792 |   txt 104,546,501,700: TECH FIG 3 • A. The donor site between the base of the fourth and fifth metacarpal 
+## optech3 p4408 size 612x792 |   img 104,72,540,554
+## optech3 p4408 size 612x792 |   txt 104,564,493,718: TECH FIG 4 • A. Provisional fixation of the hemihamate graft with a 0.035-in. K-wir

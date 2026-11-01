@@ -1,0 +1,117 @@
+### Op Tech ch. P6-05: Distal Phalanx Fractures (PDF pp.4291-4302, optech3)
+<<p.4291>>
+Section II: Hand Fractures and Dislocations
+5
+CHAPTER
+Distal Phalanx Fractures
+John R. Fowler and Thomas B. Hughes
+DEFINITION
+■ Distal phalanx fractures can be divided into several main categories (FIG 1):
+■ Extensor tendon injuries, including soft tissue–only extensor tendon avulsions and “bony mallet” injuries that involve avulsion of a fragment of the distal phalanx. Bony mallet injuries may cause volar subluxation of the distal phalanx.
+■ Distal phalanx fractures without involvement of the ligaments or tendons
+■ Open epiphyseal fracture with nail bed laceration (Seymour fracture)
+■ A fracture is present in one-third of all mallet fingers.1
+■ Mean age is 30, and the middle finger is most commonly involved.2
+■ Mallet injuries may be classified using the Wehbe and Schneider classification2
+■ Type I: No subluxation at DIP joint
+■ Type II: DIP joint subluxation
+■ Type III: Epiphyseal injury
+■ The types are further subdivided based on the amount of articular surface that is involved:
+• Type A involves less than 1/3 of the articular surface.
+• Type B involves 1/3 to 2/3 of the articular surface.
+• Type C involves greater than 2/3 of the articular surface.
+<<p.4292>>
+FIG 1 • Type of distal phalanx fractures. A. Bony mallet fractures. B. Jersey finger—avulsion of the flexor digitorum profundus from the base of the distal phalanx.
+C. Distal phalanx shaft/epiphyseal fracture or tuft fracture.
+ANATOMY
+■ The terminal tendon inserts on the distal phalanx articular edge and has a footprint of approximately 12 mm.3
+■ The terminal tendon insertion is, on average, 1.4 mm proximal to the leading edge of the germinal matrix.3
+■ The extensor tendon inserts on the epiphysis, and flexor tendon inserts on the metaphyseal portion of the distal phalanx.4 This results in a flexed posture for epiphyseal fractures.
+<<p.4293>>
+PATHOGENESIS
+■ The classic mechanism for a mallet injury is a ball striking the tip of the finger, causing eccentric flexion, resulting in tendon rupture and/or distal phalanx fracture.
+■ Subluxation of the joint may occur with large fracture fragments as the collateral ligaments are attached to the fracture fragment and the flexor digitorum profundus then has unopposed pull.1
+■ Biomechanical studies have found that fractures involving less than 43% of the joint surface do not result in joint subluxation, whereas fractures involving over 52% of the joint surface do result in joint subluxation.5
+■ Seymour fractures are more commonly caused by a crushing mechanism resulting in distal phalanx epiphyseal fracture with nail bed laceration.4 This is an open fracture that requires immediate debridement, reduction, nail bed repair, and pinning.
+NATURAL HISTORY
+■ Bony mallet injuries without volar subluxation of the joint have excellent healing rates.
+■ The average extensor lag with nonoperative treatment is 7 degrees.
+■ Seymour fractures that are not treated with formal irrigation and debridement historically have a high infection rate and risk for osteomyelitis.4
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ Patients typically present after a “jamming”-type injury of the finger with a chief complaint of inability to extend the finger at the distal interphalangeal joint.
+■ The distal interphalangeal joint is often swollen and erythematous. There is a variable amount of nail plate ecchymosis depending on the specific fracture type.
+IMAGING
+■ AP and lateral radiographs of the finger are obtained.
+NONOPERATIVE MANAGEMENT
+■ Conservative treatment in a DIP extension splint is indicated for soft tissue mallet fingers and bony mallet injuries involving less than 40% of the articular surface and injuries without volar subluxation.
+<<p.4294>>
+■ The DIP extension splint is worn continuously for 6 weeks and then only at night for an additional 2 weeks.
+■ The vast majority of fractures without volar subluxation of the distal phalanx should be treated nonoperatively. K-wire fixation is a secondary solution.
+SURGICAL MANAGEMENT
+■ Indications for surgical management
+■ Open fracture (Seymour fracture or open bony mallet)
+■ More than 40% articular surface involvement
+■ Volar subluxation of the distal phalanx
+■ A relative indication is a patient who is a professional (such as a surgeon) who cannot wear an extension splint continuously for 6 weeks. They require pinning, with the pin buried under the skin and removed after 6 weeks.
+Positioning
+■ The patient is placed in the supine position with the arm on a radiolucent table.
+■ The surgeon sits so that the dominant hand can drill the K-wires retrograde into the finger. For right-handed surgeons, this is at the head of the table.
+Approach
+■ Mallet fingers are treated percutaneously. Seymour fractures require open debridement and pinning.
+TECHNIQUES
+■ Closed Reduction and Pinning
+■ First, a closed reduction is performed under live fluoroscopy by hyperextending the distal interphalangeal joint by 5 to 10 degrees.
+■ If this results in apposition of the bony mallet fragment and distal phalanx, a
+0.045 in. K-wire is placed from the fingertip, through the distal phalanx, and across the distal interphalangeal joint (TECH FIG 1).
+■ The pin can be cut and bent above the skin for removal in the office or buried and removed at a later time.
+■ If the dorsal bony fragment remains significantly displaced, the finger is
+<<p.4295>> flexed, and under live fluoroscopy, a 0.045 in. K-wire is placed 1 to 2 mm proximal to the avulsion fragment and then drilled into the head of the middle phalanx.6
+<<p.4296>>
+TECH FIG 1 • A. Oblique radiograph demonstrating bony mallet fractures of the small and ring finger distal phalanges. The joint reduced with extension of the distal phalanx, and the avulsion fragments became closely opposed. Postoperative (B) and lateral (C) AP demonstrate near anatomic overall alignment.
+■ The finger is then fully extended (TECH FIG 2A), and a second 0.045 in. K- wire is placed from the fingertip, through the distal phalanx, and across the distal interphalangeal joint (TECH FIG 2B).6
+<<p.4297>>
+TECH FIG 2 • A. After a K-wire is placed just proximal to the avulsion fragment, the distal phalanx is extended to reduce the avulsion fragment to the distal phalanx. B.
+A second K-wire is placed across the DIP joint to hold the distal phalanx in extension.6
+■ The starting point for this K-wire is just volar to the nail bed. One must be careful not to be too dorsal because nail deformities can occur if the K-wire is driven through the nail bed.
+■ Open Reduction and Internal Fixation
+■ An H-shaped incision is made dorsally, over the distal interphalangeal joint.
+■ Thick flaps are raised proximally and distally to expose the terminal tendon.
+■ The fracture is reduced and held in place with a 0.035 in. K-wire.
+■ Depending on the size of the fragment, two 1.3- to 1.5-mm mini-fragment screws are placed to stabilize the fracture.
+■ The reduction is indirect as visualization is blocked.
+<<p.4298>>
+■ Open Treatment of Seymour Fractures
+■ The nail bed is carefully removed using a combination of a Freer elevator and a hemostat. Care is taken to not injure the underlying nail bed.
+■ There is usually a transverse laceration in the nail bed at the level of the germinal matrix.
+■ It may be necessary to make a longitudinal incision on either edge of the eponychium to lift the eponychium up “like a car hood” to allow better visualization of the germinal matrix.
+■ The finger is flexed to expose the open epiphyseal fracture. The interposed soft tissue is carefully removed and the bone is well irrigated. Excessive debridement of the bone is not performed as this would risk epiphyseal closure.
+■ The fracture is reduced and a 0.045 in. K-wire retrograde across the fracture and then across the DIP joint (TECH FIG 3).
+■ The nail bed is repaired using 5-0 chromic suture. The eponychial fold incisions are repaired using 5-0 chromic as well.
+■ The nail plate is trimmed, washed, and replaced under the eponychial fold to prevent scarring to the nail bed. Alternatively, the foil wrapper from the chromic suture package is cut in the shape of a nail and placed under the eponychial fold.
+<<p.4299>>
+TECH FIG 3 • Preoperative AP (A) and lateral (B) radiographs demonstrating an open distal phalanx epiphyseal fracture. The fracture site was debrided and reduced. C,D. Two 0.045 in. K-wires were then drilled
+<<p.4300>> retrograde across the fracture and across the DIP joint for stability.
+PEARLS AND PITFALLS
+Indications ■ Classic indications include volar subluxation of the distal phalanx and/or a fracture involving more than 40% of the joint surface.
+Seymour ■ Early irrigation, debridement, and pinning are essential to successful fractures outcomes. These fractures have a high risk of osteomyelitis if not appropriately treated.
+Treatment ■ Attempt to avoid skin incisions and treat percutaneously, if possible, to avoid dorsal skin necrosis.
+POSTOPERATIVE CARE
+■ Patients are immobilized in a DIP extension splint, leaving the PIP joint free.
+■ Early active motion of the PIP joint is encouraged to prevent stiffness and contracture.
+OUTCOMES
+■ Hofmeister et al.7 reported on 24 fingers that underwent extension block pinning at a mean follow-up of 74 weeks.
+■ Mean time to union was 35 days.
+■ Mean extension was −4 degrees.
+■ Mean flexion was 78 degrees.
+■ Three fingers had a superficial pin site infection that resolved with oral antibiotics.
+■ Two fingers had loss of reduction less than 2 mm.
+■ Darder-Prats and colleagues8 reviewed 22 mallet fractures that underwent extension block pinning at mean follow-up of 25 months. All patients reported a good or excellent result.
+■ Krusche-Mandl et al.9 reviewed 24 patients with Seymour fractures and noted that 23/24 obtained full range of motion and there were no chronic infections.
+However, 5 patients had distal phalanx growth disturbances and 6 had limited nail dystrophies.
+<<p.4301>>
+COMPLICATIONS
+■ The majority of distal phalanx fractures (with the exception of Seymour fractures) should be treated nonoperatively due to the high complication rate associated with operative treatment.
+■ King et al.10 reported complications in 41% of operatively treated mallet fractures in their series. The most common complication was dorsal skin necrosis. Other complications included osteomyelitis, pin tract infection, nail deformity, and recurrent extensor lag.
+■ Stern and Kastrup11 reported a 53% complication rate for operatively treated mallet fractures. The complications included nail deformity, pin infection, and joint incongruity.
+■ Superficial pin site infections usually resolve with pin removal and oral antibiotics.
+■ Patients may have persistent extensor lag at the DIP joint despite operative treatment. Additionally, surgical intervention may result in permanent decreased DIP flexion.

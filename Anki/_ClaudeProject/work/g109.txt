@@ -1,0 +1,209 @@
+### Grabb ch. 109: Abdominal Wall Reconstruction (PDF pp.3672-3719, grabb9)
+<<p.3672>>
+CHAPTER 109 Abdominal Wall
+Reconstruction
+Ibrahim Khansa and Jeffrey E. Janis
+KEY POINTS
+Abdominal wall reconstruction is a major undertaking, and the surgeon must use proper patient selection criteria and optimize/prehabilitate the patient as much as possible before surgery is performed.
+While every patient’s situation and anatomy are different, universal principles that have been shown to improve outcomes are primary musculofascial repair, reinforcement with mesh, and proper management of the skin and subcutaneous tissue.
+Appropriate postoperative management, including adequate pain control, is essential to successful outcomes.
+ANATOMY OF THE ABDOMINAL WALL
+Muscle/Fascia
+The rectus abdominis muscles are paired muscles that originate from the pubic symphysis and the pubic crest and insert onto the fifth, sixth, and seventh costal cartilages and the xiphoid process.
+They are separated by the linea alba and are bordered laterally by the semilunar lines. They are encased in the rectus sheath. The anterior rectus sheath is composed of contributions from the external oblique and internal oblique aponeuroses. Above the arcuate line, the posterior rectus sheath consists of contributions from the internal
+<<p.3673>> oblique aponeurosis and the transversalis fascia, although the transversus abdominis muscle contributes as well.1 Below the arcuate line, the posterior rectus sheath only gets contributions from the transversalis fascia.
+Lateral to the semilunar line, the muscular/fascial layers (from superficial to deep) include the external oblique aponeurosis, external oblique muscle, internal oblique aponeurosis, internal oblique muscle, transversalis fascia, and transversus abdominis muscle.
+Nerves
+Innervation to the rectus abdominis muscle originates segmentally from the lower intercostal and lumbar nerves, which travel in the layer between the internal oblique and transversus abdominis muscles. These nerves pierce the posterior rectus sheath just medial to the semilunar line before entering the rectus abdominis muscle (Figure 109.1).
+<<p.3674>>
+FIGURE 109.1 Muscular layers, fascial layers, and neurovascular bundles of the abdominal wall. (From
+Khansa I, Janis JE. Modern reconstructive techniques for abdominal wall defects after oncologic resection. J Surg
+Oncol. 2015;111(5):587-598. Figure 1.)
+Vessels
+Blood supply to the abdominal wall includes the superior epigastric vessels (which are a continuation of the internal mammary vessels), the deep inferior epigastric vessels (which originate from the external iliac vessels superior to the inguinal ligament), the superficial epigastric vessels (which originate from the femoral vessels below the inguinal ligament), and segmental lower intercostal and lumbar vessels that travel with their corresponding nerves.
+Vascular perforators to the abdominal wall soft tissue arise from the epigastric vessels through the rectus abdominis muscle. They are usually grouped into a medial and lateral row,2 with the medial row being dominant, especially the periumbilical perforators which are typically located within 3 cm of the umbilicus (Figure 109.2).3
+<<p.3675>>
+FIGURE 109.2. Distribution of abdominal vascular perforators, with most perforators being periumbilical. (Reproduced with permission from Schaverien M, Saint-
+Cyr M, Arbique G, Brown SA. Arterial and venous anatomies of the deep inferior epigastric perforator and superficial inferior epigastric artery flaps. Plast Reconstr
+Surg. 2008;121:1909-1919. Figure 10.)
+CAUSES AND SYMPTOMS OF ABDOMINAL
+WALL DEFECTS
+Defects of the abdominal wall fall into two major types: hernias, which are true defects of the muscle and fascia with protrusion of intra-abdominal contents, and bulges, which are areas of abdominal wall weakness and denervation, without a true defect. Defects of the abdominal wall may have several etiologies: congenital (such as omphaloceles), oncologic (because of extirpation of benign or malignant tumor), traumatic, or iatrogenic, with the latter being the most common. In fact, the incidence of hernia after laparotomy exceeds 10%.4
+<<p.3676>>
+In some patients with relatively small abdominal wall defects, incarceration of the bowel may potentially lead to bowel obstruction, strangulation, necrosis, perforation, and peritonitis. In those situations, surgery may need to be performed in an urgent or emergent fashion, and the main priority is relief of the incarceration, possibly bowel resection, and repair of the defect to prevent future incarceration.
+On the other hand, in the vast majority of cases, hernias are addressed in elective fashion. Most hernias are asymptomatic. Some patients may complain of intermittent discomfort. Others may have difficulty performing certain physical activities because of weak abdominal wall musculature. In those elective situations, the surgeon has the opportunity to optimize the patient preoperatively to achieve higher odds of success.5,6
+PREOPERATIVE OPTIMIZATION OF MODIFIABLE
+RISK FACTORS
+Complications of abdominal wall reconstruction fall into three categories5:
+1. Surgical site occurrences (SSOs), including infection, hematoma, seroma, dehiscence, skin necrosis, and enterocutaneous fistula
+2. Hernia or bulge recurrence
+3. Medical complications, such as venous thromboembolism, pneumonia, myocardial infarction, etc.
+Proper patient selection and optimization are essential to minimizing complications in abdominal wall reconstruction. Many patients have risk factors for complications, most of which are modifiable, and it is best to defer elective abdominal wall surgery until patients have been prehabilitated.5,7
+The first step in patient optimization is risk stratification to estimate the risk of SOSs and hernia recurrence. Several risk stratification schemes have been devised. The Ventral Hernia Working Group (VHWG) classification classifies patients into four grades depending
+<<p.3677>> on their comorbidities and the degree of contamination (Figure
+109.3).8 Another classification scheme, the Kanters classification, is validated and has predictive value for the risk of SOSs (Figure
+109.4).9 Other useful risk stratification schemes include the Ventral
+Hernia Risk Score10 and the Carolinas Equation for Determining
+Associated Risks.11
+FIGURE 109.3 Ventral Hernia Working Group risk stratification. COPD, chronic obstructive pulmonary disease. (Reproduced with permission from Breuing K,
+Butler CE, Ferzoco S, et al. Incisional ventral hernias: review of the literature and recommendations regarding the grading and technique of repair. Surgery.
+2010;148:544-558, with permission from Elsevier.)
+<<p.3678>>
+FIGURE 109.4. Kanters risk stratification, including risk of surgical site occurrences for each grade. COPD, chronic obstructive pulmonary disease; DM, diabetes mellitus;
+SSO, surgical site occurrence. (Reproduced with permission from Kanters AE, Krpata DM, Blatnik JA,
+Novitsky YM, Rosen MJ. Modified hernia grading scale to stratify surgical site occurrence after open ventral hernia repairs. J Am Coll Surg. 2012;215:787-793.)
+Obesity
+Obesity is a major risk factor for SOSs12 and hernia recurrence, with the risk of recurrence increasing linearly with body mass index (BMI).6 Every unit of BMI increase leads to a 10% increase in the risk of hernia recurrence,13 and the risk of hernia recurrence at 2 years reaches 45% for BMI above 50 kg/m2.14,15
+In the absence of signs and symptoms of acute abdomen, many surgeons recommend deferring ventral hernia repair when BMI is greater than 40 kg/m2 because of prohibitively high recurrence rates.
+Some patients may benefit from referral for bariatric surgery before abdominal wall reconstruction is undertaken.
+Tobacco Use
+<<p.3679>>
+Tobacco use significantly increases the risk of SSOs after abdominal wall reconstruction, including a 2.5-fold increase in the risk of infection.16 The deleterious effects of tobacco occur through multiple mechanisms, including nicotine-mediated vasoconstriction, decreased tissue perfusion, and increased platelet aggregation.
+Several studies have shown that complete tobacco and nicotine cessation starting 4 weeks before surgery until 4 weeks after surgery significantly decreases risk of SSOs.17,18
+Diabetes and Hyperglycemia
+Hyperglycemia is known to increase the risk of infection and wound healing problems, and elective abdominal wall reconstruction in diabetics should be delayed until the HbA1c is 7.5% or below.5 Even a single instance of preoperative or postoperative serum glucose greater than 200 mg/dL has been shown to significantly increase the risk of infection and dehiscence.19,20 Therefore, the goal for perioperative serum glucose should be 160 mg/dL or less.
+Nutrition
+Major surgery, such as abdominal wall reconstruction, can tip the body into a catabolic state by increasing sympathetic activity and stress hormone production.6 Therefore, patients should have adequate nutritional stores preoperatively to achieve favorable outcomes. Indeed, the risk of complications in major surgery, including mortality, increases significantly in patients who are malnourished.21-25 In particular, in abdominal wall reconstruction, low serum albumin is associated with a 10-fold increase in the risk of infection.21 Therefore, elective abdominal wall reconstruction should not be performed if albumin is below 3.25 g/dL or if prealbumin is below 15 mg/dL or has a downward trend.
+Multiple randomized controlled trials have shown that preoperative nutritional optimization, with a goal serum albumin level of 3.25 g/dL or higher, reduces infectious and noninfectious complications.26,27 In addition to protein optimization, several vitamins (A, B1, B2, B12, C, and D) and minerals (zinc, calcium, magnesium, and selenium) have been found to improve wound healing.28
+<<p.3680>>
+Patients who may benefit from preoperative nutritional supplementation may be identified in several different ways: The
+Nutritional Risk Screening 2002 is a scoring system that is validated in surgical patients.6 Another scoring system, the Nutrition Risk in
+Critically Ill score, is validated in critical care patients.6
+Contamination Control
+Even when performed under “sterile” conditions, abdominal wall reconstruction tends to have higher rates of surgical site infections than other clean operations.29 If no open wounds are present, the skin should be prepped with an alcohol-containing preparation agent, as these have been shown to result in fewer infections than povidone-iodine alone.30,31 Adequate wait time should be allowed before draping to avoid surgical fires. Preoperative antibiotics should be given 30 to 59 minutes before incision,32-34 except vancomycin which usually requires a longer infusion time.32 Using a no-touch technique when manipulating synthetic mesh likely decreases the risk of contamination,35 and presoaking it in antibiotic irrigation may also help it resist infection,36 although further studies are needed.
+Maintaining normothermia has also been shown to decrease the risk of infection.37
+Thromboembolism Risk
+Several factors place patients undergoing abdominal wall reconstruction at high risk of venous thromboembolism: immobility, increased intra-abdominal pressure, and venous stasis.38 The risk of venous thromboembolism in these patients has been estimated to be
+2.3%.39 Therefore, strict measures should be implemented to minimize that risk.40 Sequential compression devices must be applied before anesthesia induction and remain on at all times when not ambulating.41 Patients should be encouraged to ambulate as early as the evening after surgery. In addition, postoperative chemoprophylaxis should be strongly considered.38
+Prevention of Pulmonary Complications
+<<p.3681>>
+Atelectasis is common in surgical patients, especially those who have undergone abdominal wall reconstruction. Studies have shown that starting pulmonary physiotherapy with the use of incentive spirometry in the recovery room improves oxygenation and pulmonary capacity42 and decreases length of stay and pulmonary complications.43 Patients should also be encouraged to ambulate at least once on the evening of surgery, and at least five times a day thereafter.
+Pain Control
+In addition to improving patient satisfaction,44 adequate postoperative pain control is essential to ensure early ambulation and allow deep breathing and coughing. In addition, uncontrolled pain has been shown to increase the risk of wound healing complications, possibly by increasing sympathetic tone and thereby impairing tissue perfusion.45 At the same time, surgeons must strive to minimize the use of opioids, as these can cause respiratory depression, nausea, constipation, delirium, and rapid tolerance leading to hyperalgesia.46-48
+Adequate, safe postoperative pain control requires a multimodal approach.49 Intraoperative infiltration of local anesthetic, especially as a transversus abdominis plane block, is effective.50,51 The use of liposomal bupivacaine may provide longer-lasting pain control.52
+Other interventions that have been shown to reduce postoperative pain include the use of abdominal binders,53 epidural catheters,54 and nonnarcotic multimodal drugs,55 such as nonsteroidal anti- inflammatory drugs,56 acetaminophen,57 and gabapentinoids.58,59
+One emerging technical strategy to decrease postoperative pain is the use of self-adhering sutureless mesh, in patients who are candidates.60,61
+The development of chronic pain (persistent pain 1 year after surgery) is a feared complication after abdominal wall reconstruction.
+Risk factors for chronic pain development include presence of preoperative pain, presence of pain at 1 month postoperatively, younger age, female sex, and recurrent hernia repair.62
+<<p.3682>>
+Fluid Management
+Many patients undergoing abdominal wall reconstruction have risk factors for heart failure and acute kidney injury, with the risk of acute kidney injury exceeding 20%.63 Therefore, careful fluid management must be undertaken. Risk factors for kidney injury include higher baseline serum creatinine, diabetes mellitus, hypertension, American
+Society of Anesthesiologists score greater than 2, and longer operative time.63
+Other Risk Factors for Complications
+Although it is the duty of the surgeon to optimize modifiable risk factors preoperatively, certain patient-related risk factors may not fully modifiable preoperatively. Coronary artery disease and chronic obstructive pulmonary disease are common in patients with ventral hernias, and the surgeon must work closely with the cardiologist and pulmonologist to alleviate the effects of these disorders, and to decide whether surgery can be safely performed. The presence of contamination, whether from succus or purulence, significantly increases the risk of SOSs and hernia recurrence,64 and the surgeon may consider staging the repair,65-68 and/or using biologic mesh.69
+Patients with abnormal collagen production or processing may also be at risk for hernia formation and/or recurrence.70
+COMPLEX OPEN HERNIA REPAIR
+The primary goal of complex hernia repair is the reconstruction of a strong, stable, dynamic abdominal musculofascial wall. This durable reconstruction achieves two aims: to prevent bowel herniation and incarceration and to improve patients’ health-related quality of life, as it pertains to pain, physical functioning, bowel function, social functioning, and ability to work. Over the long term, a dynamic repair is more durable than an adynamic repair, as it is able to resist stress and strain much better.71
+To obtain a durable, dynamic abdominal wall reconstruction, two principles should be followed:
+<<p.3683>>
+1. Primary repair of well-innervated and vascularized fascia72
+2. Mesh use as reinforcement in most patients
+Primary Musculofascial Closure
+To reconstruct a dynamic abdominal wall, healthy fascia should be directly reapproximated in the midline. This implies excising any damaged or attenuated fascia, and mobilizing the healthy fascia to the midline. When suturing fascia, evidence favors using a continuous suturing technique,73 using monofilament absorbable sutures,74,75 and taking suture bites 5 to 8 mm from the fascial edge.76-78 Some surgeons use mesh sutures, which have a greater surface area of interface with the fascia, and may therefore decrease
+“cheesewiring” through the fascia.79
+Inlay repairs, which involve placing mesh as a “bridge” between fascial edges, result in much higher rates of hernia recurrence than primary fascial closures and should be avoided whenever possible.72,80-83
+In many situations, especially large or recurrent hernias, there is excessive tension that precludes primary fascial reapproximation.
+Tension can be harmful in two different ways: it can cause
+“cheesewiring” of sutures through the fascia, leading to fascial dehiscence and hernia recurrence, and it can lead to abdominal compartment syndrome because of excessive pressures inside the abdomen. The risk of abdominal compartment syndrome should be considered high in cases where the peak airway pressure rises by
+12 mm Hg or more from baseline or where the plateau airway pressure rises by 4.4 mm Hg or more from baseline.84 In these cases, to decrease tension on fascial closure, components separation (unilateral or bilateral) can be performed.
+Anterior Components Separation
+First described by Wells85 and Young,86 and popularized by Ramirez et al,87 anterior components separation is a technique that allows medialization of the abdominal wall musculofascial tissue by delaminating the external oblique muscle from the other core
+<<p.3684>> muscles (Figure 109.5). The original description required wide subcutaneous undermining, identification of the semilunar line, and external oblique aponeurotomy 2 cm lateral to the semilunar line.
+This aponeurotomy should be completed from the iliac crest inferiorly to 6 cm above the costal margin superiorly. The avascular plane between the external and internal oblique muscles is then entered and dissected from medial to lateral until the posterior axillary line is reached, at which point the vascular pedicles of the external oblique from the lower posterior intercostal arteries may be visualized.
+Anterior components separation allows a maximal advancement of
+5, 10, and 3 cm in the epigastric, waist, and suprapubic areas, respectively, on each side.88
+<<p.3685>>
+FIGURE 109.5. Open anterior component separation technique. A. Layers of the abdominal wall. B. Dissection for open component separation. C. After medialization and closure of the rectus complexes. (Based on Ramirez OM,
+Ruas E, Dellon AL. “Components separation” method for closure of abdominal wall defects: an anatomic and clinical study. Plast Reconstr Surg. 1990;86:519-526, and from
+Steele S. Steele’s Colon and Rectal Surgery. Wolters
+Kluwer; 2023. Figure 71.4A, B.)
+Because of the large undermining, traditional components separation requires ligation or ablation of most abdominal wall perforators and creates a large dead space, thereby increasing the risk of surgical site hernia recurrence. Several modifications have been proposed to perform components separation without wide undermining. Some modifications employ endoscopic techniques to delaminate the external oblique muscle.89 Others access the semilunar line through one90,91 or two narrow subcutaneous tunnels (Figures 109.6 and 109.7).92 These minimally invasive techniques have been shown to have significantly lower rates of SOSs than traditional, open techniques.89,92,93
+<<p.3686>>
+FIGURE 109.6. Illustration of the subcutaneous tunnels created to access the external oblique aponeurosis to perform minimally invasive anterior components separation. (Printed with permission from A. B. Hernandez of Gory Details Illustration. In: Butler CE, Campbell KT.
+Minimally invasive component separation with inlay bioprosthetic mesh (MICSIB) for complex abdominal wall reconstruction. Plast Reconstr Surg. 2011;128:698-709.
+Figure 1.)
+<<p.3687>>
+FIGURE 109.7 Intraoperative view of minimally invasive anterior components separation. A. A 5-cm subcutaneous tunnel is performed about 5 cm caudal to the costal margin, extending lateral to the semilunar line, and sparing periumbilical perforators. B. The reflection of the semilunar line is identified and accentuated by pushing the rectus abdominis muscle against it. A vertical subcutaneous tunnel is performed along the semilunar line. C. The external oblique aponeurosis is incised just lateral to the semilunar line. A plastic suction tip can be placed deep to the aponeurosis to facilitate dissection. An additional step (not shown) must be performed to complete the components separation: delamination of the external oblique muscle laterally to the posterior axillary line. (From
+Janis JE, Khansa I. Evidence-based abdominal wall reconstruction: the maxi-mini approach. Plast Reconstr
+Surg. 2015;136(6):1312-1323. Figures 2-4.)
+Posterior Components Separation
+Posterior components separation, also known as transversus abdominis release, is another technique used to medialize the abdominal musculofascial tissue. This technique requires virtually no additional skin undermining. The retrorectus plane is first entered, and the rectus muscle is elevated off the posterior rectus sheath until
+<<p.3688>> the semilunar line is reached. Care is taken to preserve the segmental intercostal nerves to the rectus abdominis muscle as they pierce the posterior rectus sheath. Just medial to those nerves, the posterior lamella of the internal oblique aponeurosis and the transversus abdominis muscle are incised. The plane between the transversus abdominis muscle and the underlying transversalis fascia is then dissected laterally to as far as the psoas, if needed, as well as superiorly to the central tendon of the diaphragm and inferiorly to the pubic bone and internal iliac crest (space of Retzius and Cooper ligaments).94 Posterior components separation typically allows 8 to 12 cm of medial advancement of the posterior rectus sheath per side.95
+Mesh Reinforcement
+Mesh reinforcement has been shown to decrease the risk of hernia recurrence by up to 50%, both in the short term and the long term.96-
+99
+The recommended amount of overlap/underlap between the mesh and the fascia is usually 5 cm, although larger defects may require more overlap than smaller defects.100
+Variables that affect mesh properties include mesh type, biodegradability, porosity, and weight.101
+<<p.3689>>
+FIGURE 109.8. Recommendations from the Ventral
+Hernia Working Group regarding mesh use. (Reproduced with permission from Breuing K, Butler CE, Ferzoco S, et al. Incisional ventral hernias: review of the literature and recommendations regarding the grading and technique of repair. Surgery. 2010;148:544-558.)
+1. Mesh type: Meshes can be divided into synthetic, long-term resorbable (biosynthetic) and biologic meshes. Synthetic meshes commonly consist of a polymer, such as polypropylene, polyester, polytetrafluoroethylene, and others. Synthetic meshes tend to be more durable than biologic meshes. Biosynthetic meshes consist of matrices of polymers that the body is able to degrade over a period of months.102 Biologic meshes consist of decellularized allogenic or xenogenic matrices. The most common xenogenic sources for abdominal mesh are porcine or bovine dermis, and porcine intestinal submucosa. Biologic meshes may be cross-
+<<p.3690>> linked, a process that increases tensile strength and delays biodegradation, but also decreases tissue integration.103 In general, non–cross-linked biologic meshes start to become populated with recipient fibroblasts and blood vessels within
+2 weeks of implantation.104 Therefore, those meshes are able to resist bacterial inoculation with bacteria much better than synthetic meshes.105,106 Biologic and biosynthetic meshes are often used in contaminated fields (VHWG grades 3 and 4), including cases where infected synthetic mesh is being removed, and cases where visceral entry occurs, whether accidentally or for enterocutaneous fistula takedown (Figure 109.8).102,107 However, it should be noted that this is considered off-label use as the Food and Drug
+Administration has not approved these products for this indication and that some studies have not found biologic and biosynthetic meshes to be superior to synthetic meshes in contaminated fields.108
+2. Biodegradability: In general, all biologic meshes are considered biodegradable. Synthetic meshes include permanent (polypropylene, polyester, polytetrafluoroethylene) and biodegradable (polyglactin, polyglycolic acid, among others) options.
+3. Porosity: Many synthetic meshes are designed with pores. Larger pores signify less mesh material and consequently lower strength.
+Microporous meshes are those with pores smaller than 75 µm.
+Such small pores inhibit neovascularization, incorporation, and immune cell migration, and microporous meshes therefore undergo encapsulation rather than ingrowth.109 Therefore, microporous meshes tend to resist adhering to viscera, but are also poorly resistant to infection.110 Macroporous meshes, with pores larger than 75 µm, allow cellular infiltration and are therefore more resistant to infection.111
+4. Weight: Mesh weight is dependent on filament weight and pore size. Lightweight meshes usually weigh around 33 g/m2, midweight meshes around 50 g/m2, and heavyweight meshes around 100 g/m2.112 In general, midweight microporous meshes tend to have the most favorable long-term complication profile, because of an optimal balance between tensile strength and
+<<p.3691>> integration. Lightweight meshes are more prone to central mesh failure,113,114 while heavyweight meshes tend to form heavy scar plates that do not resist infection well.115,116
+In practice, many commonly used meshes are composite meshes, which contain two or more different materials to take advantage of each material’s properties. For example, bifacial meshes usually contain two layers: a smooth, microporous surface designed to contact viscera without eliciting adhesions and a macroporous surface to allow tissue integration and vascularization. Another type of composite mesh includes barrier-coated meshes, which consist of nondegradable synthetic mesh coated with materials that inhibit visceral adhesions.117
+The long-term goal for mesh is to become integrated and vascularized. Therefore, mesh should always be placed in full contact with vascularized tissue and should be flat, wrinkle-free, and taut.94 There are various planes for mesh placement118:
+FIGURE 109.9. Intraperitoneal (underlay) mesh placement with transfascial suture fixation. (From Khansa
+I, Janis JE. Modern reconstructive techniques for abdominal wall defects after oncologic resection. J Surg
+Oncol. 2015;111(5):587-598. Figure 4.)
+<<p.3692>>
+FIGURE 109.10 Retrorectus (sublay) mesh placement with transfascial suture fixation. (Adapted from Khansa I,
+Janis JE. Modern reconstructive techniques for abdominal wall defects after oncologic resection. J Surg Oncol.
+2015;111(5):587-598. Figure 5.)
+<<p.3693>>
+FIGURE 109.11 Onlay (overlay) mesh placement. (Adapted with permission from Khansa I, Janis JE. Modern reconstructive techniques for abdominal wall defects after oncologic resection. J Surg Oncol. 2015;111(5):587-598.
+Figure 3.)
+<<p.3694>>
+FIGURE 109.12 Inlay (bridging) mesh placement. (Adapted with permission from Khansa I, Janis JE. Modern reconstructive techniques for abdominal wall defects after oncologic resection. J Surg Oncol. 2015;111(5):587-598.
+Figure 6.)
+1. Intraperitoneal (underlay): The mesh is placed against the inner surface of the peritoneum (Figure 109.9). This technique is limited to barrier-coated synthetic meshes and biologic meshes, as uncoated synthetic meshes can cause significant issues/complications such as adhesions, fistulae, and erosion into bowel. Case must be taken to avoid ripples in the mesh and large gaps between sutures, which may allow internal herniation and bowel incarceration. The mesh can be placed and fixated with minimal subcutaneous undermining. Intraperitoneal mesh placement enjoys a biomechanical advantage, as intra-abdominal pressure pushes the mesh against the fascia, and allows it to offload tension from the fascia. Outcomes of this technique are excellent with low rates of SOSs and hernia recurrence.119
+2. Retrorectus (Rives-Stoppa technique; sublay): The mesh is placed in the plane between the posterior rectus sheath and the rectus muscles (Figure 109.10). This plane is in continuity with the plane of posterior components separation, when performed, allowing for the placement of a larger mesh. This plane is highly vascularized.
+<<p.3695>>
+The posterior rectus sheath and peritoneum protect the viscera from the mesh, whereas the anterior rectus sheath and rectus muscle protect the mesh in case of skin dehiscence. Mesh in this plane can be placed and fixated with minimal subcutaneous undermining. Outcomes of retrorectus mesh placement are excellent, with this plane demonstrating the lowest rates of SOSs and hernia recurrence.61,119 This plane is ideal when used in combination with posterior components separation, in which case more extensive mesh can be placed posterior to the rectus abdominis and transversus abdominis muscles, in a plane known as the retromuscular or extended sublay plane.
+3. Onlay (overlay): The mesh is placed superficial to the anterior rectus sheath (Figure 109.11). This technique requires wide subcutaneous undermining to place an adequately large mesh, therefore requiring the sacrifice of some vascular perforators. The dead space may also lead to higher rates of SOSs.120 However, in patients who are at low risk for complications, the use of the onlay plane with macroporous midweight polypropylene mesh fixated using fibrin glue and/or staples has been shown to have good outcomes.121-124
+4. Inlay (bridging): The mesh is placed as a bridge between fascial edges, without fascial reapproximation (Figure 109.12). This technique has the highest rate of SSOs and hernia recurrence.119
+The rate of hernia recurrence is especially high when biologic mesh is used.80,125
+Mesh Fixation
+There are various techniques to fixate mesh to fascia.126 The most common technique involves transfascial sutures. These are passed through the fascia and the mesh. This can be placed directly with a suture needle. However, placing an adequately large mesh with this technique may require wide subcutaneous undermining. A novel technique for the placement of transfascial sutures is the use of percutaneous laparoscopic suture passers ( Video 109.1).91 This technique is well suited for intraperitoneal and retrorectus mesh placement. U-stitches are preplaced in the mesh, taking 1-cm bites
+<<p.3696>>
+1 cm away from the edge of the mesh. Each point of fascial fixation is then selected to be as lateral as possible to keep the mesh taut. A
+Carter-Thomason laparoscopic suture passer (CooperSurgical, Inc,
+Trumbull, CT) is then inserted percutaneously and used to grasp and pass each suture tail. Each fascial suture requires two passes with the suture passer, through the same skin stab incision but through separate fascial stabs. Once all the sutures have been passed, they can be tied, with the knot resting on top of the anterior rectus sheath.
+Some studies have found increased postoperative pain when transfascial sutures are used.127
+Another type of fascial fixation is tacks, which are most suitable for laparoscopic hernia repair with underlay mesh. While tacks afford the ability to fixate mesh rapidly and with good durability,128 they are expensive.129 Tacks can be absorbable or nonabsorbable, with absorbable tacks having a higher hernia recurrence rate,130 but similar pain outcomes.130,131 Fibrin glue may also be used to fixate mesh to fascia. This technique likely provides lower strength than tacks and sutures,132 but is fast and results in less postoperative pain.133 Fibrin glue is best suited for mesh fixation in the retrorectus and onlay positions.121,134 Yet another option is the use of self- adhering mesh. The most commonly used self-adhering mesh is a macroporous polyester mesh with absorbable polylactic acid microgrips that stick to tissues with high strength. This mesh leads to low pain levels135 and has excellent outcomes in the retrorectus space.60 Yet another novel mesh includes integrated mesh suture extensions for fixation, although data on the efficacy of this mesh are limited.136
+MANAGEMENT OF SKIN AND SUBCUTANEOUS
+TISSUE
+Careful attention must be paid to the skin and subcutaneous tissue to decrease the risk of SOSs. It is useful to conceptualize the management of the skin and subcutaneous tissue into two categories: cases where there is sufficient skin and subcutaneous tissue and cases where there is a defect.
+<<p.3697>>
+In cases where there is sufficient skin and subcutaneous tissue, three principles apply:
+1. Minimize disruption of the abdominal wall vasculature: The vascular supply to the abdominal wall is mostly derived from the superior and inferior deep epigastric vessels, through two rows of perforators on each side.3 The surgeon must strive to preserve as many of those perforators as possible. Minimally invasive anterior components separation, which spares significantly more vascular perforators than open anterior components separation, has been shown to have lower rates of SSOs.89,90,92,137 In addition, percutaneous transfascial suture fixation of mesh is a technique that allows mesh fixation with significantly less undermining than direct suture techniques.91
+2. Excise devascularized or marginal tissue: Devascularized tissue must be excised before closure.138 In addition, if feasible, marginal and undermined skin and subcutaneous tissue should also be excised, as the presence of undermining greater than 2 cm is known to double the risk of SSO.8,10 Tailor tacking can be used to estimate the amount of skin that can be safely excised without causing undue tension. The excision of excess skin is especially beneficial in obese patients who have lost significant weight, where it decreases the risk of SSOs.139-141 Excision of excess skin is most commonly performed around the midline vertical incision (vertical panniculectomy). However, in patients who have horizontal and vertical skin excess, a fleur-de-lis panniculectomy may be necessary. In these patients, the T-junction where the vertical and horizontal limbs meet may be at high risk of wound healing complications. However, the Mercedes modification of the fleur-de-lis panniculectomy may decrease those risks, as it places the T-junction higher on the abdominal wall, outside the pubic area, and leaves the upper triangular flaps with obtuse tips with better vascularity.142
+3. Obliterate dead space: Dead space may allow the accumulation of fluid, leading to seroma, abscess, and wound breakdown.143 The creation of subcutaneous dead space can be minimized by using minimally invasive techniques for components separation,
+<<p.3698>> performing percutaneous suture fixation, and avoiding onlay mesh placement. When subcutaneous dead space is present, it can be collapsed using progressive tension sutures between the musculofascial tissue and Scarpa fascia.144 Closed suction drains should be used wherever there is dead space, whether in the subcutaneous plane, the submuscular plane, or the plane between mesh and fascia. Proper drain management is crucial to minimizing complications145: Drain bulbs should be squeezed side- to-side, and emptied whenever 25% full, the tubing should be stripped frequently, and the drain should be kept until the output is less than 20 mL/d for two consecutive days. Another technique that has been shown to decrease the risk of seroma and other
+SSOs in high-risk patients is the use of incisional negative pressure wound therapy.146-149
+In cases where there is a skin and soft-tissue defect, soft-tissue reconstruction techniques from the reconstructive ladder must be employed. Healing by secondary intention may be a viable option in contaminated wounds, especially where no vital structures are exposed. Skin grafting is another option, but requires a well- vascularized and clean wound bed, and results in thin coverage with color and texture mismatch. Advancement flaps from the abdomen are the next rung on the ladder, but care must be taken to avoid sacrificing a large number of vascular perforators. Another local option is the use of propeller flaps, based on one or two perforators adjacent to the defect.150
+In cases where a soft-tissue defect is present and the surgeon has the luxury of time before having to intervene (most commonly in the case of planned reconstruction in the setting of healed skin graft on viscera), tissue expansion is an excellent reconstructive option.151-153
+Tissue expanders are usually placed subcutaneously on both sides of the defect.154 Some surgeons have advocated placing tissue expanders in the submuscular plane, but such techniques may cause thinning and attenuation of the musculofascial layer.155
+When local tissues are inadequate, regional flaps, most commonly from the thigh, may be necessary. Options include the rectus femoris
+<<p.3699>> flap, the tensor fascia lata flap,156 and the pedicled anterolateral thigh fasciocutaneous flap,157 which can be extended to include the subtotal thigh.158 If these thigh-based flaps are unable to reach their recipient site without undue tension, the pedicle can be transposed under the rectus femoris muscle, or they can be converted to microsurgical free flaps, with the deep epigastric vessels and internal mammary vessels being excellent recipient options. Large fasciocutaneous flaps from the thigh can be especially useful when there is a full-thickness defect including skin and fascia. In those cases, the fascia lata included in the flap can be used to reconstruct the abdominal fascia.158
+CONCLUSION
+The abdominal wall is a complex, multilayered structure that presents significant challenges to the reconstructive surgeon. Proper optimization, planning, and management are essential to achieving successful results.
+QUESTIONS
+1. A 53-year-old man is postoperative day 1 from a large abdominal wall reconstruction with fascial closure and wide intraperitoneal underlay biologic mesh. He remains intubated and sedated in the intensive care unit. He is noted to have decreased urine output, and increased pulmonary peak airway pressure. He is afebrile, with a heart rate of 87 beats/min, and a blood pressure of 115/86 mm Hg. What is the most likely cause of the patient’s presentation? a. Sepsis b. Pulmonary embolus c. Abdominal compartment syndrome d. Cardiogenic shock
+2. Which of the following closure techniques has the highest risk of hernia recurrence?
+<<p.3700>> a. Direct fascial closure with bilateral anterior components separation, with onlay porcine dermal mesh b. The use of retrorectus sutureless, self-adhering synthetic mesh with direct closure of the anterior and posterior rectus sheaths c. The use of barrier-coated synthetic mesh as an intraperitoneal underlay with 4 cm overlap in all directions, and direct closure of the fascia d. The use of cross-linked porcine dermal mesh to bridge the gap between fascial edges, using #0-polydioxanone sutures to secure the mesh to the fascia
+3. A surgeon is attempting to decrease tension on fascial closure by performing posterior components separation. Which if the following is the correct plane of dissection? a. Between peritoneum and transversalis fascia b. Between transversalis fascia and transversus abdominis muscle c. Between transversus abdominis muscle and internal oblique muscle d. Between internal oblique muscle and external oblique muscle
+ANSWERS AND EXPLANATIONS
+1. Answer: c. The patient’s presentation is most compatible with abdominal compartment syndrome (ACS). This occurs when the intra-abdominal pressure is greater than 20 mm Hg.
+ACS can lead to multiorgan dysfunction. This includes decreased cardiac output (because of inferior vena cava compression), increased airway pressure and decreased tidal volume (because of diaphragm elevation), and renal dysfunction (because of decreased renal blood flow). The abdomen is
+<<p.3701>> usually tense. Intravesicular pressure may be obtained to aid in the diagnosis, with bladder pressures greater than 25 mm Hg being suggestive of ACS. The risk of ACS can be decreased during surgery by communicating with the anesthesia team during closure: if the peak airway pressure rises by 12 mm Hg above baseline, or if the plateau airway pressure rises by
+4.4 mm Hg above baseline, then the patient is at higher risk of
+ACS.
+2. Answer: d. Bridged mesh repairs (inlay) have the highest recurrence rate. Attempts should always be made to repair the fascia directly, and reinforce with mesh as needed.
+3. Answer: b. The correct plane of dissection for posterior components separation is between the transversalis fascia and transversus abdominis muscle. For anterior components separation, the correct plane is between the internal oblique muscle and the external oblique muscle.

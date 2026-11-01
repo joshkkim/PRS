@@ -1,0 +1,546 @@
+## greens8 p2399 size 612x783
+  img 178,127,228,193
+  img 179,127,228,193
+  img 122,129,179,193
+  img 184,134,258,217
+  txt 42,237,296,267: Fig. 57.1 Model of burn wound pathophysiology. The zone of stasis may convert to a zone of necrosis if insufﬁcient ﬂuid resuscitation is administered.
+## greens8 p2400 size 612x783
+  img 333,393,555,597
+  txt 117,345,503,375: Fig. 57.2 Decision algorithm for the treatment of cutaneous burns. STSG, Split- thickness skin graft. (With permission from Germann G, Sherman R, Levin SL: Decision Making in Reconstructive Surgery on the Upper Extremity, New York, Springer- Verlag, 1999.)
+  txt 318,599,570,619: Fig. 57.3 Superﬁcial- thickness second- degree burn with blister forma- tion.
+## greens8 p2401 size 612x783
+  img 57,60,279,336
+  img 45,385,291,493
+  txt 42,338,296,368: Fig. 57.4 Deep partial- thickness second- degree burn of the palm. The burn will heal spontaneously because of the healing capacity of the pal- mar skin.
+  txt 42,495,296,515: Fig. 57.5 Deep partial- thickness and full- thickness third- degree burns of the forearm. These burns will require excision and grafting.
+## greens8 p2402 size 612x783
+  img 54,61,294,234
+  img 70,240,277,387
+  txt 48,392,302,431: Fig. 57.6 A, Schematic illustration of escharotomy incisions in the upper extremity. B, Escharotomy incisions in the dorsum of the hand. C, Clinical situation after escharotomy of the dorsum of the hand. D, Escharotomy incisions in the digits, midlateral view.
+## greens8 p2403 size 612x783
+  img 85,60,302,222
+  img 304,60,521,222
+  img 85,225,302,387
+  img 304,225,521,387
+  img 85,390,302,534
+  img 304,390,521,534
+  img 85,537,302,681
+  img 304,537,521,681
+  txt 111,683,500,703: Fig. 57.7 A and B, Partial/deep partial hand burn. C, Status post enzymatic debridement with Nexobrid™. D and E, Complete epithelialization. F to H, Functional and esthetic result. (Courtesy of Prof. Dr. Ulrich Kneser.)
+## greens8 p2404 size 612x783
+  img 42,47,292,228
+  img 321,60,567,220
+  img 51,247,297,415
+  txt 93,220,255,230: Fig. 57.8 Ideal splinting position for the hand.
+  txt 48,417,300,437: Fig. 57.9 Custom- made thermoplastic splint in the intrinsic- plus posi- tion.
+  txt 318,222,572,242: Fig. 57.10 Gore- Tex glove ﬁlled with silver sulfadiazine for conservative treatment of a superﬁcial partial- thickness second- degree burn.
+## greens8 p2405 size 612x783
+  img 75,60,296,204
+  img 299,60,531,204
+  img 75,207,296,360
+  img 299,207,531,360
+  txt 111,362,497,382: Fig. 57.11 A, Biobrane glove ﬁtted to a superﬁcially burned hand. B to D, Excellent cosmetic and functional result after spontaneous healing.
+## greens8 p2406 size 612x783
+  img 64,60,284,207
+  img 321,60,567,188
+  img 64,209,284,355
+  img 334,225,554,328
+  img 334,331,554,477
+  img 64,358,284,504
+  img 334,479,554,582
+  txt 48,507,302,536: Fig. 57.12 A, Tangential excision of a deep partial- thickness burn on the dorsum of the hand. B, Sheet graft transplantation to the excised areas. C, Short- term postoperative result after sheet graft transplantation.
+  txt 318,191,572,210: Fig. 57.13 Cosmetic result of a meshed skin graft transplant on the hand.
+  txt 318,584,572,614: Fig. 57.14 A, Deep full- thickness burn on the left upper extremity. B, Epifascial excision of a severe full- thickness burn on the left upper extremity. C, Application of Integra to the extremity.
+## greens8 p2407 size 612x783
+  img 79,60,309,199
+  img 312,60,527,199
+  txt 111,201,497,221: Fig. 57.15 A, Deep contact burn on both hands with exposed PIP joints after failed skin grafts. B, Result after the application of free serratus fascia ﬂaps to both hands with skin grafts.
+## greens8 p2408 size 612x783
+  img 88,60,299,204
+  img 303,60,530,204
+  img 88,208,299,353
+  img 303,208,530,353
+  txt 117,355,503,395: Fig. 57.16 A, Typical exposure of the PIP joint after a deep partial- thickness second- degree burn and graft loss. B, Design of a reversed dorsal metacarpal artery (DMCA) ﬂap based on the second DMCA. C, Flap raised on its pedicle. The pivot point is in the web space. D, Flap after 5 days. Flap perfusion is excellent, and a skin graft is needed for reconstruction of the donor site.
+## greens8 p2410 size 612x783
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 117,359,503,378: Fig. 57.17 Decision- making algorithm for skin contractures. (With permission from Germann G, Sherman R, Levin SL: Decision Making in Reconstructive Surgery on the Upper Extremity, New York, Springer- Verlag, 1999.)
+  txt 117,646,503,665: Fig. 57.18 Decision- making algorithm for joint contractures. (With permission from Germann G, Sherman R, Levin SL: Decision Making in Reconstructive Surgery on the Upper Extremity, New York, Springer- Verlag, 1999.)
+## greens8 p2411 size 612x783
+  img 57,60,279,207
+  img 315,60,561,222
+  img 57,211,279,358
+  img 57,362,279,510
+  txt 42,512,296,551: Fig. 57.19 A, Typical nail bed deformity with tissue deﬁcit over the proximal matrix. B, Correction of the tissue deﬁcit with local pedicled ﬂaps. Creation of a new nail fold is not possible. C, Simultaneous cor- rection of the ﬁrst web space with Z- plasties.
+  txt 375,224,501,234: Fig. 57.20 Bilateral claw deformity.
+## greens8 p2412 size 612x783
+  img 87,60,308,207
+  img 310,60,531,207
+  img 87,210,308,356
+  img 310,210,531,356
+  txt 233,359,385,368: Fig. 57.21 A to D, Web space contracture.
+## greens8 p2413 size 612x783
+  img 58,60,278,210
+  img 328,60,548,199
+  img 328,202,548,335
+  img 58,213,278,359
+  img 328,338,548,455
+  img 58,362,278,497
+  txt 42,499,296,529: Fig. 57.22 A, Severe contracture of the ﬁrst web space. B, After release of the contracture, a posterior interosseous ﬂap is rotated into the resulting defect. C, Long- term result.
+  txt 312,457,566,487: Fig. 57.23 A, Severe adduction contracture of the palm of a 10- year- old child. B, Resulting defect after release of the contracture. C, Recon- struction with a free parascapular free ﬂap.
+## greens8 p2414 size 612x783
+  img 63,60,285,192
+  img 318,60,570,227
+  img 63,194,285,331
+  img 318,230,570,397
+  txt 48,333,302,373: Fig. 57.24 A, Severe bilateral contractions of the dorsum of the hand. B, Long- term result after release and reconstruction of the right hand with full- thickness skin grafts and use of a conventional groin ﬂap on the left hand.
+  txt 318,399,572,419: Fig. 57.25 A, Signiﬁcant volume deﬁciency in the intertendinous spaces. B, Marked improvement after one session of lipoﬁlling.
+## greens8 p2415 size 612x783
+  img 315,60,561,189
+  img 315,192,561,310
+  txt 375,313,501,322: Fig. 57.26 A and B, Elbow release.
+## greens8 p2416 size 612x783
+  img 64,60,284,207
+  img 64,210,284,357
+  img 64,359,284,506
+  txt 48,508,302,538: Fig. 57.27 A and B, Type II axillary contracture, anteroposterior view. C, Contracture release with an anterolateral thigh free ﬂap. A perfect contour with almost free range of motion was achieved.
+## greens8 p2419 size 612x783
+  img 57,60,279,344
+  txt 42,347,294,366: Fig. 57.28 Clinical situation after a high- voltage injury with ﬂow of cur- rent through the upper extremity.
+## greens8 p2420 size 612x783
+  img 118,60,310,184
+  img 313,60,500,184
+  img 118,187,310,315
+  img 313,187,500,466
+  img 118,318,310,606
+  txt 168,608,450,618: Fig. 57.29 A to E, Severe electrical injury treated by fasciotomy and a free ﬂap.
+## greens8 p2422 size 612x783
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 118,564,500,574: Fig. 57.30 Decision- making algorithm for chemical burns. DMSO, Dimethyl sulfoxide; HF, hydroﬂuoric acid.
+## greens8 p2423 size 612x783
+  img 58,60,278,197
+  img 58,200,278,336
+  img 58,339,278,482
+  txt 42,484,296,544: Fig. 57.31 A, Hydroﬂuoric acid burn of the tip of the thumb with loss of the nail. The area is debrided and a “kite ﬂap” (ﬁrst dorsal metacarpal artery ﬂap) has been raised. The artery is clearly visible in the pedicle, which includes the fascia of the interosseous muscle. B, The ﬂap has securely healed in place. A full- thickness skin graft was applied to the donor site. C, Very appealing esthetic result.
+  txt 48,572,541,585: TABLE 57.1 Common Chemical Agents and Their Characteristics in Causing Tissue Damage
+## greens8 p2424 size 612x783
+  img 333,60,555,308
+  txt 326,310,562,319: Fig. 57.32 Adjustable splint after release of an axillary contracture.
+## greens8 p2425 size 612x783
+  img 45,60,291,187
+  img 45,190,291,330
+  img 45,333,291,477
+  img 45,509,291,677
+  txt 42,479,296,499: Fig. 57.33 A to C, Active dynamic extension splint after release of the extensor tendons.
+  txt 63,680,273,689: Fig. 57.34 Custom- ﬁtted pressure gloves after a skin graft.
+## janis3 p309 size 397x613
+  img 40,54,349,480
+  txt 30,492,323,518: Fig. 21.1 Nomogram for the revised Baux score for mortality following burns. (Reproduced with permission from Williams DJ and Walker JD. A nomogram for calculation of the Revised Baux Score. Burns 41(1), 2015.)
+## janis3 p310 size 397x613
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 141,348,258,356: Fig. 21.2 “Rule of 9” for adults.
+## neligan5_4 p632 size 612x782
+  img 320,258,573,426
+  txt 371,185,576,233: Figure 18.1 The importance of both temperature and time in determining the depth and extent of injury is illustrated by this curve. The threshold for feeling pain precedes injury, and sensation is lost once all cutaneous pain receptors are burned. The data is adapted from various models.
+  txt 317,430,572,459: Figure 18.2 Photograph of a gasoline ﬂame burn to the neck and face illustrating the non-uniform heat exposure corresponding to depth of injury from deep partial to epidermal.
+## neligan5_4 p633 size 612x782
+  img 305,59,557,249
+  img 47,60,299,249
+  txt 37,253,385,264: Figure 18.3 Typical appearance of superﬁcial skin burns from (A) low energy electrical arc ﬂash and (B) sunburn.
+## neligan5_4 p635 size 612x782
+  img 37,59,240,187
+  img 246,60,424,187
+  img 37,236,541,428
+  txt 37,194,556,213: Figure 18.4 Appearance of a full-thickness electrical contact burns resulting from contact with AC electrical power. All contacts are entrance points, and all are exit points because the current is alternating direction of ﬂow during the shock.
+  txt 37,433,440,443: Figure 18.5 MR imaging of an electrical injury to the scalp to visualize the extent of tissue damage and secondary edema formation.
+## neligan5_4 p636 size 612x782
+  img 45,492,381,717
+  txt 393,705,550,735: Figure 18.6 Schematic illustration of the different molecular manifestations of thermal, electrical, and radiation burn trauma.
+## neligan5_4 p637 size 612x782
+  img 36,448,288,679
+  txt 36,683,292,722: Figure 18.7 The anatomic pattern of injury often provides clues to the cause of injury. The burn tideline is associated with sitting in a bath of hot water. The non- burned area in the center of the ring results from contact with the ceramic in the tub, which is a poor conductor of heat.
+## neligan5_4 p639 size 612x782
+  img 37,79,294,243
+  img 24,240,231,713
+  txt 362,661,568,709: Figure 18.8 (A) Flame burn on abdomen showing zones of injury. Dry full-thickness thermal burn coagulation is in the upper aspect of the wound. Away from the coagulation zone, the injury severity becomes progressively less. (B) Schematic showing zones of injury in deep and superﬁcial dermal burns.
+## neligan5_4 p645 size 612x782
+  img 40,401,292,552
+  txt 37,557,285,596: Figure 18.10 Volar escharotomy and extensive fasciotomies of the volar forearm and hand with necrotic muscle debridement following electrical injury. The fasciotomy extended into normal skin above and below the skin contracture. The fasciotomies included the investing compartment fascia and epimysial layers.
+## neligan5_4 p646 size 612x782
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 398,696,558,745: Figure 18.11 Estimation of burn size with the Lund and Browder method. Body surface area calculations in children must account for unique pediatric body proportions, shown here with the Lund and Browder method.
+## neligan5_4 p647 size 612x782
+  img 37,60,541,401
+  txt 37,405,569,425: Figure 18.12 Future burn charting will involve more precise digital technology and adjustable charts to match body morphology. (From Orgill, DP. Excision and skin grafting of thermal burns. New Engl J Med. 2009;360:893–901).
+  txt 313,449,510,459: Table 18.4 Clinical signs of carboxyhemoglobinemia
+## neligan5_4 p650 size 612x782
+  img 320,538,573,706
+  txt 317,711,568,740: Figure 18.13 Application of a topical antimicrobial silver dressing (ACTICOAT) is helpful to control bacterial proliferation in partial- to full-thickness burn injuries, large surface area burns, heavily contaminated, or immunocompromised patients.
+## neligan5_4 p654 size 612x782
+  img -65,247,118,491
+  img 45,247,229,491
+  img 126,248,310,493
+  img 237,248,420,493
+  img 45,498,228,743
+  img 155,498,339,743
+  txt 240,715,548,735: Figure 18.14 (A) Burn wound is marked prior to debridement. (B) Hand scald burn post-debridement. (C) Using a Weck guarded knife for debridement of a hand scald burn.
+## neligan5_4 p655 size 612x782
+  img 37,329,289,519
+  img 295,329,547,518
+  img 37,553,220,730
+  img 225,553,462,730
+  txt 37,523,228,533: Figure 18.15 (A) Healed split-thickness graft. (B) Donor site.
+  txt 37,734,409,745: Figure 18.16 (A) Powered dermatome commonly used to harvest skin grafts. (B) Thin split-thickness autograft harvested.
+## neligan5_4 p656 size 612x782
+  img -87,345,165,535
+  img 169,345,422,534
+  img 302,346,555,535
+  img 45,347,298,536
+  img 45,540,297,729
+  img 177,541,430,730
+## neligan5_4 p662 size 612x782
+  img 48,60,300,222
+  txt 45,226,296,246: Figure 18.18 Appearance of an infected burn wound resulting in systemic sepsis and loss of skin autografts and allografts.
+## neligan5_4 p665 size 612x782
+  img 164,59,406,341
+  img 295,59,537,341
+  img -94,60,158,341
+  img 37,60,289,341
+  img 37,345,289,617
+  img 168,345,420,617
+  txt 309,590,559,619: Figure 18.19 (A) Hypertrophic burn scar 6 months after ﬂame burn to chest and neck. (B) Application of hydrogel or polymer sheeting to scar to increase moisture content and comfort. (C) Scar appearance several months later.
+## neligan5_4 p670 size 612x782
+  img 70,239,337,554
+  img 472,256,555,560
+  img 354,262,437,571
+  img 67,568,307,715
+  img 310,568,550,675
+  txt 45,720,569,739: Figure 19.1 Escharotomy. (A,B) Illustrative line diagram showing the markings of escharatomy. The numbers 1 to 5 indicate dangerous incision sites. (C,D) Planning of the incisions for circumferential full-thickness burns of the upper limb.
+## neligan5_4 p674 size 612x782
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 49,577,266,587: Table 19.1 Classiﬁcation of burn contractures of the hand
+  txt 317,687,577,745: Figure 19.2 (A) The anterior capsule allows the base of the proximal phalanx to glide over the head of the metacarpal. (B) During contracture release, the adhesions over the head of the metacarpal have to be released, otherwise the base will dislocate on attempting to correct the deformity (C). Redrawn from Sabapathy SR, Bajantri B, Bharathi RR. Management of post burn hand deformities. Indian J Plast Surg. 2010;43(Suppl):S72–S79.
+## neligan5_4 p675 size 612x782
+  img 59,168,299,348
+  img 305,168,545,348
+  img 59,354,299,534
+  img 305,354,545,534
+  img 59,540,299,720
+  img 305,540,545,720
+  txt 37,725,561,744: Figure 19.3 (A–C) Pictures showing dorsal contracture of the hand, with contracted ﬁrst web space and ﬂexor contracture of the index ﬁnger. (D) First web release. Note the recommended position of full abduction, pronation of thumb, and stabilization in line with the radial aspect of index ﬁnger. (E) Position of the MCP joints after release.
+## neligan5_4 p677 size 612x782
+  img 59,60,299,220
+  img 305,60,545,240
+  img 59,226,299,406
+  img 305,246,545,406
+  img 59,412,299,572
+  img 305,412,545,591
+  txt 37,596,569,625: Figure 19.4 (A) Severe thumb-in-palm contracture with cupping of the palm. (B) Full release obtained with good ﬁrst web space. Release maintained by K-wires in the thumb and MCP joints. (C) Raw area covered with moderate thick split skin graft and quilted to ensure better take. (D,E) Long-term functional result. (F) Compression garment worn for one year.
+## neligan5_4 p678 size 612x782
+  img 71,59,304,210
+  img 310,60,550,240
+  img 71,216,304,390
+  img 310,246,550,426
+  img 71,396,304,571
+  img 310,432,550,612
+  img 71,577,304,751
+  txt 309,687,548,754: Figure 19.5 (A,B) Sixty-day-old low voltage electrical burns causing contracture of the little ﬁnger and exposure of the dorsum of the PIP joint with loss of central slip. (C) Little ﬁnger contracture release exposing the ﬂexors and neurovascular bundle. (D) Central slip reconstructed by turn-over extensor ﬂap in the middle ﬁnger. The picture also shows the cross-ﬁnger ﬂap raised over the dorsum of the ring ﬁnger. (E–G) Long-term postoperative result showing the functional and aesthetic outcome.
+## neligan5_4 p680 size 612x782
+  img 67,59,307,220
+  img 313,59,554,220
+  img 67,226,307,360
+  img 313,226,553,360
+  img 67,366,307,501
+  txt 313,465,547,503: Figure 19.6 (A) Hypertrophic scar on the dorsum of ﬁngers with partial syndactyly. (B) Excision of the scar and release of the web. It was possible to obtain a ﬂap for the third web but not in the second web. (C–E) Long-term result with split skin graft and scar therapy.
+## neligan5_4 p681 size 612x782
+  img 59,168,299,348
+  img 305,168,545,349
+  img 59,354,299,535
+  img 305,355,545,535
+  img 59,541,299,721
+  img 305,541,545,721
+  txt 37,725,541,745: Figure 19.7 (A,B) Post-electrical burn raw area in the wrist, raw areas in the amputation stumps of the thumb and index, and in the middle, ring, and little ﬁngers. (C) Multiple random pattern ﬂaps from lower abdomen for all the raw areas. (D) Flaps inset. (E,F) Well-settled ﬂaps in the hand.
+## neligan5_4 p683 size 612x782
+  img 55,60,295,240
+  img 301,60,541,240
+  img 39,245,280,406
+  img 286,246,446,486
+  img 452,246,563,486
+  img 39,412,279,595
+  txt 285,549,560,597: Figure 19.8 (A,B) Severely scarred burnt hand with inadequate thumb and deformed and stiff index ﬁnger. (C) Index ﬁnger pollicized with a strip of volar skin for venous drainage. Metacarpal and proximal phalanx excised to obtain optimum length of thumb. (D) The reconstructed thumb. (E) Radiograph showing the technique of ﬁxation. (F) Long-term result.
+## neligan5_4 p684 size 612x782
+  img 68,59,308,220
+  img 314,59,554,297
+  img 67,226,307,360
+  img 313,302,553,437
+  img 67,366,307,526
+  txt 46,530,566,559: Figure 19.9 (A) Preoperative clinical picture of 6-year-old thermal burns to right upper limb with limited elbow movements and ﬁxed ﬂexion deformity at 90° at the elbow. (B) Radiograph of the elbow showing the abnormal bony mass in the elbow region. (C,D) Postoperative results showing the range of elbow movements. (E) Postoperative radiograph after excision of the bony mass around the elbow region.
+## neligan5_4 p685 size 612x782
+  img 182,292,422,475
+  img 43,475,561,721
+  txt 37,725,539,745: Figure 19.10 (A) Fasciotomy incisions for the upper limb on the volar and dorsal aspect. The dorsal incision releases the extensor compartment and the mobile wad compartment. (B) Fasciotomy incisions for the lower limb.
+## neligan5_4 p687 size 612x782
+  img 55,157,295,337
+  img 301,157,541,337
+  img 55,343,295,523
+  img 301,343,541,523
+  img 54,529,294,709
+  img 300,529,540,709
+  txt 37,714,564,743: Figure 19.11 (A) Two-week-old electrical burns to palm and wrist with gangrene of the thumb, and loss of ﬂexors and median and ulnar nerves. (B) Post debridement, pedicled abdominal ﬂap planned for cover. (C) Well-settled abdominal ﬂap. (D,E) Flap edges incised, nerve and tendon ends identiﬁed, and defect bridged by sural nerve and tensor fasciae latae strip grafts. (F,G) Active range of movement obtained at one year.
+## neligan5_4 p695 size 612x782
+  img 37,254,248,448
+  img 247,254,283,513
+  img 288,254,514,512
+  img 37,448,248,513
+  img 36,516,258,722
+  img 257,516,289,722
+  img 294,517,513,722
+  txt 37,725,553,745: Figure 20.1 (A) 2-year-old child with facial burns due to scalds. (B) Collagen sheets have been applied. (C) Face healed and sheet separating in other places on chest. (D) Result at 3 months.
+## neligan5_4 p696 size 612x782
+  img 397,59,554,265
+  img 45,60,218,266
+  img 224,60,391,266
+  img 235,298,387,486
+  img 393,299,557,486
+  img 45,300,229,486
+  txt 45,270,551,290: Figure 20.2 (A) Deep partial-thickness and full-thickness burns in a patient with high TBSA burns on day 10. (B) Managed by conservative treatment and no surgical intervention, healing at 4 weeks. (C) Hypertrophic scarring at 4 months.
+  txt 45,490,557,510: Figure 20.3 (A) 35% mixed ﬂame burns in a 4-month-old child – at 5 days on presentation to us from another facility. He was managed with conservative management and later grafting. (B) At 3 months post-burn. (C) At 6 months post-burn.
+## neligan5_4 p701 size 612x782
+  img 37,60,289,261
+  img 295,61,466,261
+  txt 37,266,561,285: Figure 20.5 (A) Full-thickness electric injury with eschar on scalp. He had a subdural hematoma which was evacuated by craniotomy at another hospital, and ten days later the patient presented to us with dead necrotic scalp and for management of burn. (B) One year postoperative after resurfacing with anterolateral thigh (ALT) ﬂap.
+## neligan5_4 p702 size 612x782
+  img 45,60,297,249
+  img 317,60,460,312
+  txt 45,253,284,263: Figure 20.6 Positioning of neck and shoulders in high percentage acute burn.
+  txt 317,316,450,326: Figure 20.7 Child with pressure garments.
+## neligan5_4 p704 size 612x782
+  img 45,534,297,724
+## neligan5_4 p705 size 612x782
+  img 37,63,289,253
+  img 295,63,547,252
+  img 168,258,420,448
+  txt 36,452,495,463: Figure 20.9 (A) Severe neck contracture, anterior view. (B) Severe neck contracture, left oblique view. (C) Severe neck contracture, right oblique view.
+## neligan5_4 p706 size 612x782
+  img 45,537,278,711
+  img 284,537,421,711
+  img 427,538,561,711
+  txt 45,716,565,745: Figure 20.10 Serial photographs after every surgical session (same patient as Fig. 20.9). (A) Eight months after release and split skin graft, right lateral view. (B) One year after full-thickness grafts to resurface the cheek and chin scars and 13 years since ﬁrst presentation, right lateral view. (C) Six months after junctional scar revision, right lateral view.
+## neligan5_4 p708 size 612x782
+  img 45,60,297,192
+  img 303,60,541,192
+  txt 45,196,334,207: Figure 20.11 (A) Scar over the left forehead and eyebrow. (B) Resurfaced with expanded skin.
+## neligan5_4 p709 size 612x782
+  img 211,59,385,254
+  img 37,60,206,255
+  img 37,283,275,551
+  img 282,284,534,550
+  txt 37,555,362,565: Figure 20.13 (A) Two expanders for more than 40% scalp alopecia, right lateral view. (B) Left lateral view.
+## neligan5_4 p711 size 612x782
+  img 270,425,522,730
+  img 37,427,264,730
+  txt 37,734,381,745: Figure 20.14 (A) Upper third ear deformity. (B) Reconstruction with postauricular skin and costal cartilage graft.
+## neligan5_4 p712 size 612x782
+  img 45,59,297,349
+  img 306,59,548,299
+  img 306,305,546,578
+  img 45,355,297,576
+  txt 45,583,568,602: Figure 20.15 (A) Eyelid ectropion. (B) Intra-op, after release, with full-thickness graft sutured. (C) Dressing with foam and stainless steel mesh. (D) 2 years postoperative. Patient did not follow up for lower lid release until 2 years as his functional problems were relieved after upper lid release.
+## neligan5_4 p715 size 612x782
+  img 103,60,316,269
+  img 322,60,492,269
+  img 37,275,204,484
+  img 210,275,375,484
+  img 381,275,546,484
+  txt 37,489,551,527: Figure 20.16 Severe contractures involving all component parts of the face in an 11-year-old child who got burnt while making tea due to a stove burst, anterior (A) and lateral (B) views. (C) Expander in forehead. (D) Reconstruction of nose using expanded forehead ﬂap. Chin had been earlier reconstructed with a deltopectoral (DP) ﬂap. Oral competence and upward angles of mouth have been obtained with fascia lata sling. (E) Lateral view also showing reconstructed ear with expanded postauricular skin and costal cartilage graft.
+## neligan5_4 p716 size 612x782
+  img 45,60,208,264
+  img 317,60,569,285
+  img 46,333,277,506
+  img 283,333,541,507
+  txt 45,268,304,288: Figure 20.17 The nose has been reconstructed with a radial artery forearm ﬂap, and an expander in situ for alopecia.
+  txt 46,511,306,521: Figure 20.18 (A) A blocked right nostril. (B) Mucosa seen after release of the block.
+  txt 317,290,564,309: Figure 20.19 Nose, lips, and chin deformity. Ectropion of both lips, teeth show, chin scarring, macrostomia, and nostril block.
+## neligan5_4 p718 size 612x782
+  img 45,535,298,724
+  img 303,535,556,724
+  txt 45,729,458,739: Figure 20.20 (A) Microstomia due to accidentally drinking a chemical. (B) Full mouth opening after microstomia release with Z-plasty.
+## neligan5_4 p719 size 612x782
+  img 37,563,203,725
+## neligan5_4 p726 size 612x782
+  img 93,607,295,730
+  txt 37,735,167,745: Figure 21.1 Jackson zones of burn injury.
+## neligan5_4 p728 size 612x782
+  img 37,503,398,743
+  txt 410,706,564,745: Figure 21.2 Cleansing and exposing the burn wound. Prior to assessment (A) the extent of skin injury can be underestimated, particularly in burns that extend into the hairline (B).
+## neligan5_4 p729 size 612x782
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 45,720,204,731: Figure 21.3 (A) Lund and Browder diagram, adult.
+## neligan5_4 p731 size 612x782
+  img 45,421,527,561
+  txt 45,566,571,576: Figure 21.5 Classifying burn depth. (A) Superﬁcial (ﬁrst degree) burn injury. (B) Partial-thickness (second degree) burn injury. (C) Full-thickness (third degree) burn injury.
+  txt 49,595,374,605: Table 21.3 Advanced burn life support recommended ﬂuid rates for burn resuscitation
+  txt 45,388,257,398: Figure 21.4 (A) Rule of Nines diagram. (B) Palmar method diagram.
+## neligan5_4 p735 size 612x782
+  img 99,245,238,352
+  img 238,245,376,352
+  img 101,246,134,407
+  img 99,352,238,459
+  img 238,352,376,459
+  img 268,411,366,569
+  img 99,413,144,569
+  img 324,424,352,551
+  img 99,459,238,567
+  img 238,459,376,567
+  img 99,566,238,674
+  img 238,566,376,674
+  img 99,673,376,710
+  txt 374,725,520,735: Figure 21.6 (A) Lower extremity escharotomy.
+## neligan5_4 p736 size 612x782
+  img 105,59,273,160
+  img 273,59,374,227
+  img 105,69,176,279
+  img 105,159,273,260
+  img 273,226,374,394
+  img 105,260,273,360
+  img 105,360,273,427
+  img 273,393,374,427
+  txt 351,480,568,519: Figure 21.6, cont’d (B) Upper extremity escharotomy. (From Burd A, Noronha FV, Ahmed K, et al. Decompression not escharotomy in acute burns. Burns. 2006;32(3):284–292. Reprinted with permission from Elsevier.)
+  txt 37,708,275,738: Figure 21.7 Chest escharotomy. (From Burd A, Noronha FV, Ahmed K, et al. Decompression not escharotomy in acute burns. Burns. 2006;32(3):284–292. Reprinted with permission from Elsevier).
+## neligan5_4 p739 size 612x782
+  img 45,59,486,460
+  txt 45,464,574,503: Figure 21.8 Use of a temporary skin substitute. (A) 11-year-old male with 9% TBSA ﬂame burns with mixed superﬁcial, intermediate, and deep partial-thickness burns. (B) Small autograft applied to left shoulder, with temporary skin substitute (PermeaDerm B) to remainder of burns after non-excisional debridement. (C) Postoperative day six, skin substitute adherent with no additional dressing changes required; product will lift off as re-epithelialization occurs below. (D) Appearance of chest at one month with early repigmentation.
+## neligan5_4 p740 size 612x782
+  img 309,60,561,295
+  txt 309,300,569,320: Figure 21.9 Use a small-bore nasogastric feeding tube in a patient with burns of the lower face.
+## neligan5_4 p742 size 612x782
+  img 140,558,483,650
+  txt 37,734,315,745: Figure 21.10 Itch Man scale. (© 2000 Shriners Hospitals for Children. All rights reserved.)
+## optech3 p6119 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6120 size 612x792
+  img 101,72,540,270
+  txt 101,280,501,357: FIG 3 • A. Watson Knife. B. Weck knife with guards. C. Dermatome with 1″, 2″, 3″, 4″ guards. D. Weck knife with guard loaded on blade. E. Skin being meshed in a 2:1 fashion.
+## optech3 p6122 size 612x792
+  img 196,72,413,235
+  txt 104,245,462,283: TECH FIG 1 • Contact ankle burn after tangential excision and hemostasis.
+## optech3 p6124 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6127 size 612x792
+  img 198,338,415,500
+  img 198,549,415,712
+  txt 101,510,322,529: FIG 4 • VAC dressing in place.
+## optech3 p6129 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6130 size 612x792
+  img 101,197,540,374
+  img 101,487,540,688
+  txt 101,698,501,717: FIG 1 • A. Arising from the produnda femoral trunk, the
+## optech3 p6132 size 612x792
+  img 101,162,540,279
+  txt 101,289,510,463: FIG 2 • A. For a superficial nonhypertrophic scar on right arm with minimal contracture, the simple technique of Z-plasty will release the contracture scar and break the tension line. B. For this patient, skin grafting is needed to replace the unwanted hypertrophic scar on the dorsum of the right foot and to release the dorsal contracture of the second, third, and fourth toes. C. Both the Z-plasty and skin grafting are needed to fully release the contracture bands of the left ankle and foot.
+## optech3 p6134 size 612x792
+  img 104,163,540,398
+  txt 104,408,500,485: TECH FIG 1 • A. Multiple Z-plasties marked on a contracture band. B. The flap is elevated superficial to the deep fascia. C. The paired Z-plasty flaps are transposed initially.
+## optech3 p6135 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6136 size 612x792
+  img 104,253,540,534
+  txt 104,543,488,620: TECH FIG 2 • A. The contracture band is completely released. B,C. Zigzag incisions (arrows) are made along the cutting edge of the wound to minimize the scar contracture later on.
+## optech3 p6138 size 612x792
+  img 104,72,540,179
+  img 104,475,540,595
+  txt 104,188,496,304: TECH FIG 4 • A. A stitch is placed in the tip of the graft. B. Placing the graft on the dorsal of index finger and holding with thumb and middle finger helps with trimming. C. Graft in place and secured with staples. D. Petroleum jelly gauze is placed on the graft. E. Wrapped before splinting.
+  txt 104,605,480,662: TECH FIG 5 • A. Premeshed acellular allodermal matrix. B. Placement of the matrix. C. Placement of split-thickness skin graft.
+## optech3 p6139 size 612x792
+  img 104,595,540,706
+## optech3 p6140 size 612x792
+  img 104,174,540,268
+  img 104,287,540,591
+  txt 104,77,499,154: TECH FIG 6 • A. Scar contracture of the popliteal fossa with tissue expander placed on the lateral aspect of the thigh. B. Inferior-based flap design. C,D. Contracture scar excised and flap transposed.
+  txt 104,601,500,717: TECH FIG 7 • A. Chronic ulcerative scar on the anterior aspect of the right knee with limited knee extension function. B. Excise the lesion completely. C. Design of the ALT flap and the marking of pivotal point. D. Flap monitor is used during the surgery. E. The ALT flap is incised and elevated. F. The
+## optech3 p6142 size 612x792
+  img 104,72,540,195
+  img 104,264,540,652
+  txt 104,205,471,243: TECH FIG 8 • A. Cauliflowerlike tumor on the right heel. B. The defect after the excision surgery.
+  txt 104,661,491,718: TECH FIG 9 • A. One week after the initial excision surgery, a flap based on the perforator of peroneal artery is elevated. The blue dot shows the location of
+## optech3 p6144 size 612x792
+  img 101,246,527,408
+  img 202,534,410,697
+  txt 101,418,500,515: FIG 4 • A. The angle of a Z-plasty should be about 60 degrees, as shown on this congenital constriction ring of right lower leg. Black = center line; blue = limb lines. B,C. Immediately after Z-plasty, the constriction ring had been excised.
+## optech3 p6146 size 612x792
+  img 101,72,540,178
+  img 101,440,540,558
+  txt 101,187,507,420: FIG 6 • Case outcomes. A. Two-year follow-up of split- thickness skin grafting in the patient in TECH FIG 4. B. One-year follow-up of skin graft combined with acellular dermal matrix in the patient in TECH FIG 5. C. Six-month follow-up of expanded thigh flap to repair a contracture scar in the patient in TECH FIG 6. D. One-year follow-up of an ALT flap in the patient in TECH FIG 7 shows a pliable flap and full extension of the knee. E. Three- month follow-up of the patient in TECH FIG 9, who underwent skin flap repair of a Marjolin ulcer on the heel. F. Ten-year follow-up of the patient in FIG
+  txt 101,567,508,625: FIG 7 • A. Epidermolysis of skin graft. B. Partial necrosis of skin graft caused by hematoma underneath. C. The distal part of an expanded flap became necrotic.
+## optech3 p6147 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6148 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6561 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6562 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6574 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6575 size 612x792
+  img 104,72,540,291
+  txt 104,300,481,338: TECH FIG 3 • A,B. Dorsal hand burn. C. Following release. D. Following release and pinning of MCPs.
+## optech3 p6577 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6578 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6584 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6589 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6595 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6596 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6648 size 612x792
+  img 104,161,540,276
+  txt 104,285,501,541: TECH FIG 2 • A. On our Lumenis UltraPulse fractional CO2 laser, initial settings consist of 30 to 60 mJ/micropulse, 1- × 1-cm2 square spot size, 0.5- second delay between sequential spots, 300-Hz firing rate, and 5% density. B. The CO2 laser handpiece is held so that the distance guide (translucent grey ring) is flat at skin level. The treatment area of indurated autografted burn scar is outlined by skin marker. There should be minimal or no overlap between successive bursts. An assistant suctions vaporized tissue smoke with the tip of the evacuator (purple end of plastic tubing) held a few ce
+## optech3 p6650 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6660 size 612x792
+  img 133,456,476,649
+  txt 104,658,450,696: TECH FIG 3 • The lipoaspirate is injected into a Puregraft drain bag.
+## optech3 p6661 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p6662 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## michigan2 p619 size 379x604
+  img 37,43,337,319
+  txt 37,326,339,342: Figure 54-1. Percent total body surface area burn as estimated by location in adults and children (“Rule of Nines”).
+## michigan2 p621 size 379x604
+  img 71,382,254,547
+  txt 71,555,186,564: Figure 54-2. Jackson burn model.
+## michigan2 p622 size 379x604
+  img 37,224,249,562
+  txt 259,538,353,563: Figure 54-3. Recommended escharotomy incisions are marked with dotted lines.
+## michigan2 p639 size 379x604
+  img 40,349,333,547
+  txt 31,555,107,564: Figure 57-1. Z-plasty.
+## michigan2 p643 size 379x604
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 31,555,289,564: Figure 57-2. Algorithm for tissue expansion reconstruction of the burned breast.
+## prs_essentials p191 size 612x792
+  img 95,334,518,624
+  txt 171,638,444,652: Figure 1. Tissue destruction based on temperature
+## prs_essentials p192 size 612x792
+  img 74,210,498,650
+  txt 72,664,420,691: Figure 2. TBSA burn based on rule of 9’s.
+## prs_essentials p196 size 612x792
+  img 74,72,550,351
+  txt 197,365,418,378: Figure 5. Classification of burns by depth
+## prs_essentials p198 size 612x792
+  img 108,72,540,239
+  txt 302,240,349,254: Figure 6
+  txt 201,559,414,573: Table 2. Burn Center referral guidelines
+## review_prs p250 size 612x783
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 154,328,452,338: Fig. 23.1 Estimation of burn size using the “rule of nines.” BSA, body surface area.
+  txt 111,720,497,740: Fig. 23.2 Estimation of burn size using the Lund and Browder method. (Reprinted from Herndon DN, ed. Total Burn Care. 4th ed. Elsevier; 2012:93–102.)
+## review_prs p251 size 612x783
+  img 48,313,299,502
+  txt 48,505,302,535: Fig. 23.3 Jackson’s three zones of injury on an ankle burn: zone of co- agulation (a), zone of stasis (b), and zone of hyperemia (c). (Reprinted from Herndon DN, ed. Total Burn Care. 4th ed. Elsevier; 2012:125–130.)

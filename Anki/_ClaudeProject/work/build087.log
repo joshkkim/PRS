@@ -1,0 +1,7 @@
+figures: {'scope': ['grabb 87', 'janis 73', 'janis 74', 'netter 442', 'netter 443', 'netter 444', 'netter 445', 'netter 447', 'greens 16', 'greens 13', 'optech P6-14', 'optech P6-15', 'optech P6-16', 'optech P6-17', 'optech P6-18', 'optech P6-19', 'optech P6-20', 'optech P6-21', 'optech P6-22', 'neligan V6-8'], 'figures': 307, 'on_card': 282, 'omitted': 25, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 87', 'janis 73', 'janis 74', 'greens 16', 'greens 13', 'optech P6-14', 'optech P6-15', 'optech P6-16', 'optech P6-17', 'optech P6-18', 'optech P6-19', 'optech P6-20', 'optech P6-21', 'optech P6-22', 'neligan V6-8'], 'tables': 23, 'on_card': 22, 'omitted': 1, 'open': 0}
+ch087: NEW 18 (stem median 109, max 135) | UPDATED 150 (text-changed 0) | FAILS 0 | WARN 0
+
+
+test import: {'new': 0, 'updated': 131, 'duplicate': 32, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 44711 KB
+EXIT 0

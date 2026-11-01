@@ -1,0 +1,241 @@
+# ch 109: 149 notes | tag !!PSU::Resources::Grabbs.Smith::Part.IX::(109)_Abdominal_Wall_Reconstruction
+Bex>><8&eD	H	-----	i0	An abdominal wall bulge is a weakness in the abdominal wall {{c1::musculature}} where abdominal wall anatomy is normal but the muscles are {{c1::denervated}}.
+zpz~(CC,WG	H	-----	i0	Abdominal wall bulges form due to previous surgery causing {{c1::nerve}} injury or failing to restore normal muscle {{c1::anatomy}}, as well as {{c2::neuromuscular disease}}.
+nx@aY=dQ:U	H	-----	i0	In hernia repair, {{c1::meshes}} can significantly decrease recurrence rates.
+				X: 10-year ventral hernia recurrence rates are 60% without mesh and 30% with mesh.
+h^5vRZSiZb	H	-----	i0	An abdominal wall hernia is a defect in the {{c1::musculature}} or {{c1::fascia}} that allows intra-abdominal contents to protrude.
+tuGEI[F,A6	H	-----	i0	Diastasis recti is the widening of the {{c1::linea alba}} {{c2::fascia::layer}}, lateralization of the {{c3::rectus abdominis}} muscles {{c4::without::with/without}} fascia defect.
+JFW4fqBsAk	H	-----	i0	Intrinsic factors for hernias include {{c1::collagen}} disorders and {{c1::neurologic}} diseases.
+				X: Collagen: Ehlers-Danlos, Marfans Neurologic: ALS, shingles
+				T: Needs.Review
+NI*Rv<k2ca	H	-----	i1	Extrinsic factors for hernias adversely affect {{c1::wound healing}}.
+e&Q1d=E}1D	H	-----	i0	Technical factors for hernias include surgical {{c1::performance}}, hernia mesh selection, and {{c1::anchoring}} technique.
+Or7c_X,9Nw	H	-----	i0	In hernia repair, {{c1::small::small/large}} tissue bites lead to better outcomes.
+				X: 5mm by 5mm, compared to 1cm by 1cm
+E0zHMG:I7o	H	-----	i0	In hernia repair, lightweight meshes are associated with {{c1::higher::higher/lower}} rates of recurrence compared to moderate- and heavy-weight meshes.
+k$)[?Gc{Xp	H	-----	i0	In hernia repair, increased mesh fixation points {{c1::do not::do/do not}} improve tension distribution.
+DdAG.7t9.Q	H	-----	i0	The most common predictor of ventral hernia is previous {{c1::abdominal surgery}}.
+cq)f|7xS=*	H	-----	i0	Postpartum women who develop new onset abdominal bulges may not have hernias, but {{c1::diastasis recti}}.
+m<0nJ0QsL>	H	-----	i0	Patients with pelvic malignancies may have received radiation through the {{c1::abdominal wall}}, leading to challenging complications in operations.
+				X: Challenge in hernia repair.
+QqFw0=IX&r	H	-----	i0	Synthetic hernia meshes are called {{c1::textiles}}, whereas biological meshes are called {{c2::grafts}}.
+K`WS1>$^Qg	H	-----	i0	Hernia grafts are advantageous since they reduce risk of {{c1::infection}} caused by meshes.
+qu@{XXun8S	H	-----	i0	Hernia meshes can be coated with {{c1::antiadhesive}} to reduce complications like erosion, adhesion, fistula formation, or sepsis.
+LOYIYAdQ=;	H	-----	i1	An onlay hernia mesh is located {{c1::anterior to::anterior to/posterior to/between}} the {{c2::rectus sheath::location}}.
+o2L/XHg@iQ	H	-----	i1	A retrorectus hernia mesh is located {{c1::between::anterior to/posterior to/between}} the {{c2::recti and posterior sheath::location}}.
+N=6.lwAr$S	H	-----	i1	A preperitoneal hernia mesh is located {{c1::posterior to::anterior to/posterior to/between}} the {{c2::posterior rectus sheath::location}} but {{c1::anterior to::anterior to/posterior to/between}} the {{c2::peritoneum::location}}
+eIUulW#Pw|	H	-----	i1	An intraperitoneal hernia mesh is located within the {{c1::abdomen}}.
+j5|Cl4Cx&Z	H	-----	i0	Lower and middle abdominal defects have {{c1::thigh}}-based flaps whereas the upper abdomen is limited to {{c2::local}} tissue and the {{c2::latissimus}} muscle.
+l._LABj}|2	H	-----	i0	Following laparotomy, hernia prophylaxis includes {{c1::mesh}} installation.
+j0[kS=M4p[	H	-----	i0	A(n) {{c1::incarcerated}} hernia is where parts of the intestine or abdominal tissue are trapped in a sac of hernia, and cannot be returned by manipulation.
+k:UFV/juKO	H	-----	i0	A(n) {{c1::strangulated}} hernia is where hernia contents are ischemic due to a compromised blood supply.
+p%c.P$27;c	H	-----	i0	A(n) {{c1::incision}} hernia is protrusion of tissue at the site of a healing surgical scar.
+BlswD7_F!D	H	-----	i2	The insertion of the rectus abdominis is the {{c1::anterior costal cartilage 5 - 7}} and the {{c1::xiphoid process}}.
+				X: Tissue: rectus abdominis muscle with overlying vertical skin paddle (skin, fat, muscle) Innervation: intercostal T7–T12, denervated when used as a flap Blood: deep inferior epigastric artery and venae comitantes (dominant); superior epigastric artery (minor) >
+6[/)rC7nt	H	-----	i2	The origin of the rectus abdominis is the {{c1::pubic symphsis}} and {{c1::body}}.
+				X: Tissue: rectus abdominis muscle with overlying vertical skin paddle (skin, fat, muscle) Innervation: intercostal T7–T12, denervated when used as a flap Blood: deep inferior epigastric artery and venae comitantes (dominant); superior epigastric artery (minor) >
+KLOui]xU@B	H	-----	i2	The innervation of the rectus abdominis is the {{c1::intercostals of T7 to T12::specific}}.
+				X: Disability in any leads to global hypotrophy of the rectus Tissue: rectus abdominis muscle with overlying vertical skin paddle (skin, fat, muscle) Innervation: intercostal T7–T12, denervated when used as a flap Blood: deep inferior epigastric artery and venae 
+IO%ofi0;Tk	H	-----	i3	Below the arcuate line, the posterior sheath of the rectus muscle is the {{c1::transversalis fascia}}.
+				X: Tissue: rectus abdominis muscle with overlying vertical skin paddle (skin, fat, muscle) Innervation: intercostal T7–T12, denervated when used as a flap Blood: deep inferior epigastric artery and venae comitantes (dominant); superior epigastric artery (minor) >
+nI)SnIFQ{E	A	----A	i3	Above the arcuate line, the posterior sheath of the rectus muscle is the {{c1::internal oblique, transverse abdominis, and transversalis fascia}}.
+				X: Tissue: rectus abdominis muscle with overlying vertical skin paddle (skin, fat, muscle) Innervation: intercostal T7–T12, denervated when used as a flap Blood: deep inferior epigastric artery and venae comitantes (dominant); superior epigastric artery (minor) >
+cH!k8?Z^,R	H	-----	i2	The thoracoabdominal nerves run between the {{c1::internal oblique}} and {{c1::transversus abdominis muscles}}.
+				X: Tissue: rectus abdominis muscle with overlying vertical skin paddle (skin, fat, muscle) Innervation: intercostal T7–T12, denervated when used as a flap Blood: deep inferior epigastric artery and venae comitantes (dominant); superior epigastric artery (minor) >
+JtA+]MA9#S	H	-----	i2	The thoracoabdominal nerves pierce the {{c1::rectus sheath}} and {{c1::rectus abdominis}} as they run anteriorly and cutaneously.
+				X: Tissue: rectus abdominis muscle with overlying vertical skin paddle (skin, fat, muscle) Innervation: intercostal T7–T12, denervated when used as a flap Blood: deep inferior epigastric artery and venae comitantes (dominant); superior epigastric artery (minor) >
+A;.dVfN1[%	H	-----	i2	The superficial inferior epigastric artery and vein lie in the {{c1::subcutanous tissue}}, superficial to the {{c1::rectus abdominis}}.
+				X: Tissue: rectus abdominis muscle with overlying vertical skin paddle (skin, fat, muscle) Innervation: intercostal T7–T12, denervated when used as a flap Blood: deep inferior epigastric artery and venae comitantes (dominant); superior epigastric artery (minor) >
+P6OS6:iu&*	H	-----	i2	The deep inferior epigastric artery and vein lie in the {{c1::posterior rectus sheath}}, deep to the {{c1::rectus abdominis}}.
+				X: Tissue: rectus abdominis muscle with overlying vertical skin paddle (skin, fat, muscle) Innervation: intercostal T7–T12, denervated when used as a flap Blood: deep inferior epigastric artery and venae comitantes (dominant); superior epigastric artery (minor) >
+i}pmO^,~#:	H	-----	i2	The superior epigastric artery and vein lie in the {{c1::posterior rectus sheath}}, deep to the {{c1::rectus abdominis}}.
+				X: Tissue: rectus abdominis muscle with overlying vertical skin paddle (skin, fat, muscle) Innervation: intercostal T7–T12, denervated when used as a flap Blood: deep inferior epigastric artery and venae comitantes (dominant); superior epigastric artery (minor) >
+umIqDT1DNY	A	-GJN-	i1	The rectus abdominis originates from the {{c1::pubic symphysis and crest}} and inserts on the {{c2::5th to 7th costal cartilages}} and xiphoid.
+				X: [GRABB: pubic symphysis and crest; JANIS: pubic ramus]
+OxWf+0qlem	A	-GJN-	i1	The paired rectus abdominis muscles are separated by the {{c1::linea alba}} and are bordered laterally by the {{c1::semilunar lines::linea semilunaris}}.
+Z0gcke+r56	A	-GJN-	i1	The anterior rectus sheath is composed of contributions from the {{c1::external oblique}} and {{c1::internal oblique}} aponeuroses.
+hUGGV1nMHz	A	-GJNA	i1	Above the arcuate line, the posterior rectus sheath is the {{c1::internal oblique aponeurosis}} and {{c1::transversalis fascia}}, plus some transversus.
+				T: Abdominal.Wall
+kDEMes6A/x	A	-GJN-	i1	Below the arcuate line, the posterior rectus sheath gets contributions from the {{c1::transversalis fascia}} only.
+5FV2cgjrsZ	A	-GJNA	i1	The arcuate line is located craniocaudally at the level of the {{c1::anterior superior iliac spines::ASIS}}.
+				X: below: posterior sheath is transversalis fascia only
++vED8iu4gJ	A	-G---	i0	Lateral to the semilunar line, the two deepest muscular/fascial layers are the {{c1::transversalis fascia}} and the {{c1::transversus abdominis muscle}}.
+				X: [Needs.Review: Grabb lists transversalis fascia superficial to transversus abdominis; anatomically it lies deep]
+				T: Abdominal.Wall
+7B6nsPeKiu	A	--JN-	i0	The superficial abdominal fascia has two layers: {{c1::Camper}} fascia, superficial and areolar, and {{c2::Scarpa}} fascia, deeper and more fibrous.
+V5GQZh9uBY	A	-GJ--	i1	The abdominal wall has five paired muscles: rectus abdominis, external and internal oblique, transversus abdominis, and the {{c1::pyramidalis}}.
+				X: pyramidalis: functionally insignificant, not always present
+Bv8GS9hImL	A	--JN-	i0	The rectus abdominis has {{c1::three}} tendinous inscriptions, located at the level of the {{c2::umbilicus, xiphoid, and a point halfway between the two}}.
+y46ZzbeCpM	A	-GJ--	i1	External oblique fibers run {{c1::inferomedially}}, internal oblique fibers {{c2::superomedially}}, and transversus abdominis fibers {{c3::horizontally}}.
+				X: Rectus abdominis fibers run vertically.
+Hv1MEFzOmX	A	-GJNA	i1	Rectus abdominis innervation is segmental from the {{c1::lower intercostal and lumbar nerves}}, running between {{c2::internal oblique and transversus}}.
+				T: Abdominal.Wall
+Famyuolk7P	A	-GJNA	i1	The segmental nerves to the rectus abdominis pierce the posterior rectus sheath just {{c1::medial}} to the semilunar line before entering the muscle.
+				X: Preserving these nerves during components separation avoids denervation and a resulting bulge.
+Rm4WfS22b/	A	--JN-	i0	The {{c1::iliohypogastric}} and {{c1::ilioinguinal}} nerves branch between the oblique muscles, where components separation can injure them.
+r2aKF9IG5/	A	-GJNA	i1	The superior epigastric continues the {{c1::internal mammary}} vessels, and the deep inferior epigastric arises from the {{c2::external iliac}} vessels.
+				T: Abdominal.Wall
+y1KJJ/X7qo	A	-G-N-	i0	The superficial epigastric vessels originate from the {{c1::femoral}} vessels, below the inguinal ligament.
+srR7zfNBiO	A	-GJN-	i2	Vascular perforators to the abdominal wall are grouped into a medial and a lateral row, with the {{c1::medial}} row being dominant.
+4u65w4Nwxe	A	-GJNA	i2	The dominant periumbilical perforators of the abdominal wall are typically located within {{c1::3 cm}} of the umbilicus.
+f6Y+llsGhd	A	--J-A	i1	In the Huger classification, {{c1::Zone I}} lies between the xiphoid and pubic symphysis, bordered by the lateral edges of the rectus muscles.
+				X: supply: superior epigastric and deep inferior epigastric, choke vessels near the umbilicus
+				T: Abdominal.Wall
+E5XW11WovT	A	--J--	i1	Huger {{c1::Zone III}}, lateral to the rectus, is supplied by intercostal perforators from {{c2::T7-T12}} plus the first lumbar pedicle.
+				X: can supply the whole wall if zones I and II are compromised, as in abdominoplasty
+FQaK0rqEPa	A	-G---	i0	An abdominal wall {{c1::hernia}} is a true fascial defect with protrusion of contents, whereas a {{c2::bulge}} is weakness or denervation without a defect.
+TRn5Yxpvv2	A	-GJ--	i0	The most common etiology of abdominal wall defects is {{c1::iatrogenic}}.
+				X: others: congenital (omphalocele), oncologic, traumatic
+AvNiEoh2Oh	A	-GJ--	i0	The incidence of hernia after laparotomy exceeds {{c1::10%}}.
+				X: [GRABB: >10%; JANIS: 11% - consistent]
+QzLjChXJR9	A	-G---	i0	Incarcerated bowel in a hernia may progress to obstruction, {{c1::strangulation}}, necrosis, {{c1::perforation}}, and peritonitis, needing urgent surgery.
+VhAhigBhtn	A	-GJ--	i0	Abdominal wall reconstruction complications: {{c1::surgical site occurrences}}, {{c2::hernia or bulge recurrence}}, and {{c3::medical complications}}.
+WyRZAZbiJx	A	-GJ--	i0	Surgical site occurrences include infection, hematoma, {{c1::seroma}}, dehiscence, skin necrosis, and {{c1::enterocutaneous fistula}}.
+5/TTiJKhPk	A	-G---	i0	The first step in patient optimization for abdominal wall reconstruction is {{c1::risk stratification}} to estimate the risk of SSOs and hernia recurrence.
+nAuhas4pUE	A	-GJ-A	i1	The {{c1::Ventral Hernia Working Group}} classification stratifies patients into {{c2::four}} grades by comorbidities and degree of contamination.
+TuiIVWAGhk	A	-GJ-A	i1	The {{c1::Kanters}} classification is a validated modification of the VHWG scale that has predictive value for the risk of surgical site occurrences.
+				X: VHWG 4 grades to 3: prior wound infection moves to grade 2; clean-contaminated, contaminated, and dirty combine into grade 3
++DKfLksdcf	A	-GJ--	i0	The risk of hernia recurrence increases by {{c1::10%}} for every unit increase in BMI.
+ZxeIX0UDjk	A	-G---	i0	The risk of hernia recurrence at 2 years reaches {{c1::45%}} for a BMI above {{c2::50 kg/m2}}.
+mEH7DXrl30	A	-GJ--	i0	Many surgeons recommend deferring ventral hernia repair when the BMI is greater than {{c1::40 kg/m2}} because of prohibitively high recurrence rates.
+				X: [GRABB: defer if BMI over 40; JANIS: prohibitive at BMI 42 or more, SSO rises above 32]
+uOscNNf7UM	A	-GJ--	i0	Tobacco use increases the risk of infection after abdominal wall reconstruction by {{c1::2.5-fold}}.
+EGek4fzGD7	A	-GJ--	i0	Tobacco and nicotine cessation runs from {{c1::4 weeks}} before surgery to {{c1::4 weeks}} after to reduce surgical site occurrences.
+baOVGQx2Lo	A	-GJ--	i0	Elective abdominal wall reconstruction in diabetics should be delayed until the HbA1c is {{c1::7.5%}} or below.
+DnLuDXu6nk	A	-GJ--	i0	The perioperative glucose goal is {{c1::160 mg/dL}} or less, and a single value over {{c2::200 mg/dL}} raises infection and dehiscence risk.
+4Lv2glDee5	A	-GJ--	i0	In abdominal wall reconstruction, low serum albumin is associated with a {{c1::10-fold}} increase in the risk of infection.
+/PalfHUo/m	A	-GJ--	i0	Elective abdominal wall reconstruction is deferred if albumin is under {{c1::3.25 g/dL}} or prealbumin under {{c2::15 mg/dL}} or falling.
+BlgGy0QHIw	A	--J--	i0	Preoperative nutritional repletion of malnourished patients cuts complications {{c1::2.5-fold}}, sepsis {{c2::6-fold}}, and mortality {{c3::5-fold}}.
+JpUyTQ5rt2	A	-G---	i0	Preoperative antibiotics should be given {{c1::30 to 59 minutes}} before incision, except {{c2::vancomycin}}, which requires a longer infusion time.
+sZMhb55OfF	A	-G---	i0	For skin preparation before abdominal wall reconstruction, {{c1::alcohol-containing}} agents result in fewer infections than povidone-iodine alone.
+				X: wait for drying before draping (fire risk)
+aDcoVTy6Hq	A	-GJ--	i0	The risk of venous thromboembolism in abdominal wall reconstruction patients is estimated to be {{c1::2.3%}}.
+				X: immobility, raised intra-abdominal pressure, venous stasis SCDs before induction, consider chemoprophylaxis
+VactkpINe5	A	-G---	i0	Chronic pain after abdominal wall reconstruction is defined as persistent pain {{c1::1 year}} after surgery.
+				X: Risk factors for chronic pain: preoperative pain, pain at 1 month postoperatively, younger age, female sex, and recurrent hernia repair.
+IzxaYSEYfb	A	-G---	i0	An intraoperative {{c1::transversus abdominis plane}} block anchors multimodal pain control, and {{c2::liposomal bupivacaine}} may last longer.
+bYrTPJlmff	A	-G---	i0	The risk of acute kidney injury after abdominal wall reconstruction exceeds {{c1::20%}}.
+				X: AKI risk factors: higher baseline creatinine, diabetes mellitus, hypertension, ASA score >2, and longer operative time.
+zVrk1bIMRr	A	-GJ-A	i0	A durable, dynamic abdominal wall reconstruction repairs well-innervated, vascularized fascia primarily and adds {{c1::mesh reinforcement}} in most patients.
+				T: Abdominal.Wall
+nJhvTG5NSs	A	-GJ-A	i0	Fascial closure evidence favors a {{c1::continuous}} technique with {{c2::monofilament absorbable}} suture and bites {{c3::5 to 8 mm}} from the edge.
+EMrfYUCyZp	A	-GJ-A	i2	Inlay, or bridging, mesh repairs have {{c1::higher::higher/lower}} hernia recurrence than primary fascial closure and are avoided when possible.
+6o6lD+qhy/	A	-G---	i0	Excessive closure tension can cause {{c1::cheesewiring}} of sutures through fascia and can lead to {{c2::abdominal compartment syndrome}}.
+TIoGXVyECw	A	-GJ-A	i0	Abdominal compartment syndrome risk is high if peak airway pressure rises {{c1::12 mm Hg}} or plateau airway pressure rises {{c2::4.4 mm Hg}} from baseline.
+				X: [GRABB: rises in mm Hg; JANIS and the source paper (Blatnik): cm H2O - the thresholds (12 and 4.4) are the same; the unit differs.]
+kAmU2LPefp	A	-GJ-A	i1	Anterior components separation medializes the abdominal wall by delaminating the {{c1::external oblique}} muscle from the other core muscles.
+				X: Wells and Young first, popularized by Ramirez
+				T: Abdominal.Wall
++wHwTmLzgg	A	-G--A	i1	In anterior components separation, the external oblique aponeurotomy is {{c1::2 cm}} lateral to the semilunar line, up to {{c2::6 cm}} above the costal margin.
+				T: Abdominal.Wall
+QXE1SEC323	A	-GJ-A	i1	Anterior components separation advances {{c1::5}}, {{c2::10}}, and {{c3::3}} cm per side in the epigastric, waist, and suprapubic areas.
+				X: Correct plane for anterior components separation: between the external oblique and internal oblique muscles. IN-SERVICE: one rationale gives about 4 cm epigastric and suprapubic and 10 cm at the waist per side - greatest advancement is at the waist in every so
+				T: Abdominal.Wall
+MOnTsW8m/O	A	-GJ--	i1	Open anterior components separation sacrifices most abdominal wall {{c1::perforators}} and creates a large {{c2::dead space}}, raising SSO risk.
+Pzfgfz0e5s	A	-GJ-A	i3	Minimally invasive anterior components separation has {{c1::lower::lower/higher}} rates of surgical site occurrences than traditional open techniques.
+Wi7p3ol1Fh	A	-GJ-A	i2	Posterior components separation is also known as {{c1::transversus abdominis release}} and requires virtually no additional skin undermining.
+				T: Abdominal.Wall
+qYiwnpOdl2	A	-GJ--	i2	In posterior components separation, dissection past the retrorectus plane runs between the {{c1::transversus abdominis}} and {{c2::transversalis fascia}}.
+				T: Abdominal.Wall
+JbFaW8AGJQ	A	-GJ--	i1	Posterior components separation typically allows {{c1::8 to 12 cm}} of medial advancement of the posterior rectus sheath per side.
+fbr6b4TFWr	A	--J--	i0	Anterior and posterior components separation {{c1::cannot::can/cannot}} both be performed on the same side.
+				X: Doing both on one side would devascularize/denervate the intervening muscle segment.
+UWybFO8Tyr	A	-GJ-A	i0	Mesh reinforcement decreases the risk of hernia recurrence by up to {{c1::50%}}.
+vMBgyFVhuc	A	-GJ-A	i0	The recommended amount of overlap between mesh and fascia is usually {{c1::5 cm}}, with larger defects requiring more.
+				X: [GRABB: usually 5 cm; JANIS: at least 3 to 5 cm]
+KepzaJZbLu	A	-G---	i0	The four variables that affect mesh properties are mesh type, {{c1::biodegradability}}, {{c1::porosity}}, and {{c1::weight}}.
++Cv4J7n191	A	-GJ--	i0	Meshes are divided into synthetic, {{c1::biosynthetic}}, which is long-term resorbable, and {{c1::biologic}}.
+LhK5nNtptI	A	-GJ-A	i0	Cross-linking of biologic mesh increases tensile strength and delays biodegradation, but {{c1::decreases::increases/decreases}} tissue integration.
+FTzKfItqCv	A	-GJ-A	i1	Biologic and biosynthetic meshes are often used in contaminated fields, corresponding to VHWG grades {{c1::3 and 4}}.
+				T: Abdominal.Wall
+lz6Q0znYxI	A	-G---	i0	Macroporous meshes have pores over {{c1::75 µm}}, allowing cellular infiltration, and are {{c2::more::more/less}} infection-resistant than microporous mesh.
+				X: microporous: encapsulation, resists adhesions, poor infection resistance
+l8iiE4Gya+	A	-G---	i0	By weight, lightweight meshes weigh around {{c1::33 g/m2}}, midweight around {{c2::50 g/m2}}, and heavyweight around {{c3::100 g/m2}}.
+ZPGj6wzcWC	A	-G---	i0	{{c1::Midweight}} meshes tend to have the most favorable long-term complication profile, balancing tensile strength and integration.
+				X: lightweight: central mesh failure; heavyweight: scar plates, poor infection resistance [Needs.Review: Grabb says midweight microporous is most favorable, but elsewhere credits macroporous mesh with integration and infection resistance]
+				T: Abdominal.Wall
+XeCTV/RPI3	A	-GJ--	i2	{{c1::Intraperitoneal underlay}} mesh sits against the inner peritoneum and is limited to barrier-coated synthetic and biologic meshes.
+				X: intra-abdominal pressure presses the mesh onto the fascia, offloading tension
+ApaV1oqbI/	A	-GJ-A	i2	The retrorectus, or {{c1::Rives-Stoppa}}, plane between the {{c2::posterior rectus sheath}} and rectus muscles has the lowest SSO and recurrence rates.
+				X: with posterior components separation: extended retromuscular mesh
+				T: Abdominal.Wall
+rIBMbSNZdP	A	-GJ-A	i2	{{c1::Onlay}} mesh, superficial to the anterior rectus sheath, requires wide undermining, sacrificing perforators and adding dead space.
+Vo2vKaZXY3	A	-GJ-A	i2	{{c1::Inlay}} bridging mesh has the highest surgical site occurrence and recurrence rates, especially with {{c2::biologic}} mesh.
+				T: Abdominal.Wall
+lkSqtVnQ1c	A	-G---	i0	The most common mesh fixation to fascia is {{c1::transfascial sutures}}, placed percutaneously with a laparoscopic suture passer.
+				X: Carter-Thomason passer, less undermining
+J55WEr2LNY	A	-G---	i0	Compared with nonabsorbable tacks, absorbable tacks for mesh fixation have a {{c1::higher::higher/lower}} hernia recurrence rate but similar pain outcomes.
+DzPGg30esI	A	-GJ--	i0	Self-adhering mesh is usually macroporous {{c1::polyester}} with absorbable {{c2::polylactic acid}} microgrips and does well in the retrorectus space.
+iV+PUaDK8l	A	-G---	i0	With adequate soft tissue, three principles: preserve wall vasculature, {{c1::excise devascularized or marginal tissue}}, and {{c1::obliterate dead space}}.
+EYsD7z10rY	A	-GJ--	i0	Subcutaneous undermining greater than {{c1::2 cm}} is known to double the risk of surgical site occurrence.
+ANXaHzZVck	A	-GJ--	i0	The {{c1::Mercedes}} modification of the fleur-de-lis panniculectomy places the T-junction higher, outside the pubic area, lowering wound risk.
+				X: The higher T-junction leaves upper triangular flaps with obtuse tips and better vascularity.
+aOgVX05lg3	A	-GJ-A	i0	Subcutaneous dead space can be collapsed using {{c1::progressive tension sutures}} between the musculofascial tissue and Scarpa fascia.
+2EY2fIuzPc	A	-GJ--	i0	Closed suction drains should be emptied when {{c1::25%}} full and removed once output is less than {{c2::20 mL/d}} for two consecutive days.
+bIU9FTyxP4	A	-G---	i0	In high-risk patients, incisional {{c1::negative pressure wound therapy}} decreases the risk of seroma and other surgical site occurrences.
+q+KXxDgV4L	A	-GJ--	i0	For an abdominal soft tissue defect, the usual regional flaps come from the {{c1::thigh}}: rectus femoris, tensor fascia lata, and pedicled ALT.
+				X: Fascia lata carried with a thigh flap can reconstruct the abdominal fascia in full-thickness defects. Free-flap recipient options: deep epigastric and internal mammary vessels.
+Rm0UH/zAiJ	A	-GJ-A	i0	Abdominal compartment syndrome occurs at an intra-abdominal pressure over {{c1::20 mm Hg}}, and a bladder pressure over {{c2::25 mm Hg}} is suggestive.
+				X: low cardiac output (IVC compression), high airway pressure and low tidal volume, renal dysfunction
+				T: Abdominal.Wall
+RZcXN5L4+v	A	--J--	i0	Reoperation risk for hernia recurrence at 5 years: {{c1::24%}} after the first repair, {{c2::35%}} after the second, {{c3::39%}} after the third.
+R6kBgYrFOm	A	--J--	i0	In the Amid mesh classification, Type {{c1::I}} is macroporous, Type {{c2::II}} uniformly microporous, and Type {{c1::IV}} has submicronic pores.
+				X: Type III: macroporous with multifilament or microporous components Type IV: Silastic
+Fu7w4OgYmf	A	--J--	i0	A prolonged operative time of over {{c1::4 hours}} is associated with a 19-fold increase in infection risk after ventral hernia repair.
+				X: COPD: 11.5-fold increased infection risk.
+BZWXiYRVxd	A	--J--	i0	Staged abdominal wall reconstruction is indicated for instability, undeclared injuries, and {{c1::active infection or persistent bioburden}}.
+HHB7KvaGmC	A	-G--A	i0	The {{c1::components separation}} method was described anatomically and clinically by Ramirez, Ruas, and Dellon (1990).
+				X: cadaver study: external oblique separates from internal oblique in an avascular plane, about 10 cm advance at the waist
+YN6x40AwxN	H	----A	i0	Khansa and Janis four principles: patient optimization, {{c1::dynamic musculofascial reconstruction}}, {{c2::skin and subcutaneous management}}, postop care.
+4EiVk2fa8F	A	-G--A	i0	The STITCH trial (Deerenberg, 2015) showed small {{c1::5 mm}} suture bites reduce incisional hernia versus large bites, {{c2::13% vs 21%}} at 1 year.
+				X: small bites 5 mm every 5 mm; large bites 1 cm every 1 cm
+s8Q=qens4i	A	-GJ-A	i1	Ventral Hernia Working Group (VHWG) classification grade {{c1::I::#}} is {{c2::low risk::descriptor}} with low risk of {{c3::complications}} and no history of {{c4::wound infection}}
+I`}z.X|hnF	A	-G---	i1	Ventral Hernia Working Group (VHWG) classification grade {{c1::IV::#}} is {{c2::infected::descriptor}} with {{c3::infected mesh}} and {{c3::septic dehiscence}}.
+SrE5CdzGHp	A	----A	i0	A {{c1::desmoid}} tumor, or aggressive fibromatosis, is benign and locally aggressive and does not {{c2::metastasize}}.
+				X: usually ages 10 to 40 frequently recurs
+				T: Abdominal.Wall
+AyzNQ5abCO	A	----A	i0	Abdominal wall desmoid tumors are often associated with {{c1::pregnancy}} and {{c1::previous surgery}}.
+				T: Abdominal.Wall
+s+/wBMGXIJ	A	----A	i0	Surgical management of an abdominal wall desmoid tumor is en bloc, {{c1::full-thickness}} wide local excision.
+				X: frozen section to confirm negative margins no role for neoadjuvant chemotherapy or radiation small or slowly changing tumors may be observed
+				T: Abdominal.Wall
+WP7tzZJg9J	A	----A	i0	Desmoid tumors are associated with random mutations of the beta-catenin gene {{c1::CTNNB1}} and of the {{c2::APC}} gene.
+				X: APC: adenomatous polyposis coli
+OcILdA+qnN	A	----A	i0	{{c1::Gastroschisis}} is a full-thickness, {{c2::paraumbilical}} abdominal wall defect associated with eviscerated bowel.
+				T: Abdominal.Wall
+ay5HnP/Ta7	A	----A	i0	{{c1::Omphalocele}} is a midline defect within the umbilical ring that is covered by a membrane of {{c2::amnion and peritoneum}}.
+				T: Abdominal.Wall
+vDkfwoGrrC	A	----A	i0	Chromosomal abnormalities accompany at least {{c1::60%}} of omphalocele cases but only about {{c2::1%}} of gastroschisis cases.
+				X: omphalocele: trisomy 18, 13 and 21, Turner syndrome, triploidy
+				T: Abdominal.Wall
+15m3owOplX	A	----A	i0	Both omphalocele and gastroschisis are associated with an elevated maternal serum {{c1::alpha-fetoprotein}}.
+u3dGr8H2u8	A	----A	i0	Large omphalocele and gastroschisis defects are managed with a temporary abdominal {{c1::silo}} that is gradually reduced before delayed closure.
+				X: primary closure is preferred when it does not compromise intestinal blood flow or ventilation
+ebXG/QoJ1P	A	----A	i0	For most omphaloceles under {{c1::5 cm}} in diameter, a single anterior {{c2::component separation}} is sufficient.
+				X: over 5 cm: staged tissue expansion and flap advancement mesh only after autologous options fail
+				T: Abdominal.Wall
+ieBFyXpT4d	A	-G--A	i1	In component separation, the least advancement is obtained in the {{c1::subxiphoid and subcostal}} regions.
+				X: greatest advancement: at the waist, level of the umbilicus
+				T: Abdominal.Wall
+zChvrzEtwl	A	----A	i0	In component separation, incising the posterior rectus sheath longitudinally adds another {{c1::1 to 2 cm}} of mobilization.
+OIzZTO9gR3	A	--J-A	i1	In posterior component separation, the {{c1::transversus abdominis}} is divided because dividing the internal oblique would denervate the rectus.
+				T: Abdominal.Wall
+r2yYQuKNGO	A	--J-A	i1	Posterior component separation begins with a vertical incision of the posterior rectus sheath {{c1::0.5 cm}} medial to the {{c2::linea semilunaris}}.
+				X: dissection continues laterally behind the transversus abdominis, as far as the psoas if needed
+				T: Abdominal.Wall
+uUjnnU9/1t	A	----A	i0	The Rives-Stoppa retrorectus repair is associated with a hernia recurrence rate of {{c1::3 to 6%}}.
+BXAFq/h0wR	A	-G--A	i1	Below the arcuate line, all three aponeuroses pass {{c1::anterior}} to the rectus, leaving no distinct posterior rectus sheath.
+				X: the rectus is separated from the viscera only by transversalis fascia and peritoneum
+				T: Abdominal.Wall
+sDt4yInJkG	A	----A	i0	With biologic mesh, 3-year hernia recurrence is about {{c1::33%}} for a bridged repair versus {{c2::6%}} with midline fascial closure.
+				X: fascial closure at the midline is the most important predictor of recurrence
+				T: Abdominal.Wall
+UnU2VsFxXA	A	----A	i0	Biologic scaffolds are degraded over time by {{c1::collagenase}}, which contributes to their higher recurrence rate than synthetic mesh.
+				X: cross-linking resists collagenase higher cost than synthetic mesh
+				T: Abdominal.Wall
+CbgU+x49LF	A	----A	i0	Acellular dermal matrix succeeds in contaminated fields most likely because it can {{c1::revascularize}}, which helps clear bacteria.
+				T: Abdominal.Wall
+IJ2i92Fch3	A	----A	i0	Dermal matrix grafts can stretch {{c1::50%}} or more under tension, so postoperative {{c2::bulging}} without true herniation is common.
+				X: prevention: suture the graft under maximal stretch porcine rather than human dermal grafts
+xpB7MTodKM	A	----A	i0	In prerenal failure, the BUN to creatinine ratio is above {{c1::20 to 1}} and the fractional excretion of sodium is under {{c2::1%}}.
+				X: urinary sodium under 20 mEq/L urine osmolality over 500 mOsmol/kg normal urinalysis causes: hypovolemia, cardiac failure, sepsis

@@ -1,0 +1,205 @@
+### Op Tech ch. P6-12: Hemihamate Arthroplasty for the Proximal Interphalangeal Joint Fracture Dislocation (PDF pp.4395-4416, optech3)
+<<p.4395>>
+Hemihamate Arthroplasty for the Proximal
+12 Interphalangeal Joint
+CHAPTER
+Fracture Dislocation
+David Wei, Mark A. Vitale, and Amy M. Moore
+DEFINITION
+■ Fracture dislocations of the proximal interphalangeal (PIP) joint are injuries in which the volar lip of the middle phalanx is fractured with accompanying instability of the middle phalanx on the proximal phalangeal head.
+■ The majority of PIP joint fracture dislocations are dorsal dislocations.
+■ PIP joint fracture dislocations are classified by their mechanical stability as well as the percentage of joint surface fractured and other radiographic parameters.1
+■ The most important radiographic determinant of stability is the percentage of the middle phalangeal articular surface that has been fractured:
+■ Disruption of 30% or less of the articular surface is likely to be stable.
+■ Thirty to thirty-five percent of articular surface involvement may be tenuous.
+■ More than 50% of articular surface involvement is considered unstable.1
+■ Other radiographic signs of instability include the dorsal V sign and loss of continuity of the dorsal cortices of the proximal and middle phalanges.2,3
+■ Evaluation of mechanical stability is also important and can be tested by evaluating range of motion of the PIP joint using live fluoroscopic imaging or with radiographs in both full extension and full flexion (usually under a digital block). Injuries in which the PIP joint subluxates as the joint approaches extension are deemed unstable.
+■ Hemihamate arthroplasty, originally introduced by Hastings in 1999, is a method of reconstructing the damaged volar base of the middle phalanx by
+<<p.4396>> using the natural contour of the size-matched portion of the distal dorsal articular surface of the hamate.4
+ANATOMY
+■ The bony anatomy of the PIP joint allows it to function as a hinge, permitting flexion and extension in the sagittal plane.
+■ The normal range of motion of the PIP joint is 0 to 120 degrees.
+■ Stability of the joint is conferred by a combination of bony constraints, the volar plate and the collateral ligaments (FIG 1).
+■ The concave articular surface of the middle phalanx articulates with the convex condyles of the proximal phalanx. There is slight asymmetry between the proximal phalangeal condyles, which causes mild supination of the middle phalanx with flexion.5
+■ The volar plate is a fibrocartilaginous structure that is firmly attached distally to the volar base of the middle phalanx and which originates proximally from the proximal phalanx via two checkrein ligaments. The volar plate resists PIP joint hyperextension.
+■ The collateral ligaments are the primary restraints to radial- and ulnar- directed forces. They are composed of the proper and accessory collateral ligaments.
+■ Hemihamate arthroplasty takes advantage of the anatomy of the hamate (FIG
+2A), which can replicate the volar proximal portion of the middle phalanx (FIG 2B), and cadaveric studies have demonstrated ideal suitability as an autologous graft.6
+■ The distal surface of the hamate, which articulates with the base of the fourth and fifth metacarpals, contains a bicondylar facet that is separated by a central ridge.
+■ The ridge closely replicates the bicondylar facet and central ridge of the proximal portion of the middle phalanx.
+■ Though the contour of the hamate is more shallow than the contour of the middle phalanx (with the phalangeal radius of curvature ranging from 45% to
+61% of the hamate) with proper orientation and tilting of the graft, a stable, congruent joint is achievable.6
+PATHOGENESIS
+■ Two mechanisms of injury to the PIP joint have been described: avulsion and impaction shear.7
+<<p.4397>>
+■ Avulsion injuries occur when the PIP joint is hyperextended. The volar plate remains attached to the proximal phalanx, and the distal attachment avulses a fragment of the middle phalangeal volar lip (FIG 3A).
+FIG 1 • Anatomy of the proximal interphalangeal (PIP) joint, including the proper (P) and accessory (A) collateral ligaments and the bony anatomy consisting of the convex condylar articular surface of the proximal phalanx (P1), which articulates with a concave articular surface of the middle phalanx (P2).
+<<p.4398>>
+FIG 2 • The distal portion of the hamate bone of the carpometacarpal joint—which consists of a central ridge and bicondylar facet and articular cartilage distally, where it articulates with the articular cartilage of the fourth and fifth metacarpal bases (A)—is an ideal match in size, morphology, and dimensions to the volar proximal surface of the PIP joint of the digits (B).
+■ Although avulsion fractures vary in size, there is typically no comminution.
+■ In impaction injuries, an axial load applied to the digit can drive the middle phalanx into the head of the proximal phalanx, creating a shear force through the middle phalangeal base. This creates a shear fracture of the volar lip.
+■ In this mechanism because the fractured base is impacted into the head of the proximal phalanx, the metaphyseal bone of the middle phalanx is often comminuted (FIG 3B). When the volar fragment is sufficiently large, the buttressing effect of the volar margin of the middle phalanx and the restraint of the volar plate and collateral ligaments is lost, allowing the middle phalanx to displace dorsally.
+<<p.4399>>
+NATURAL HISTORY
+■ The natural history of untreated dorsal PIP joint fracture dislocations is loss of motion, pain, and degenerative joint disease.2
+■ Even with adequate treatment, injury can result in chronic pain, stiffness, and swelling, as PIP joint injuries are relatively unforgiving owing to the combination of bony injury, cartilage damage, soft tissue disruption, and scarring.2,8
+■ Traditional surgical options for unstable fracture dislocations of the PIP joint include external fixation, volar plate arthroplasty, and fracture fixation via percutaneous methods or open reduction and internal fixation.
+■ When more than 50% of the volar aspect of the middle phalanx is injured, these traditional techniques lead to recurrent instability.9
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ A patient’s history will typically reveal a specific trauma in which the digit was “jammed” or “sprained”; the patient complaints of swelling, pain, and decreased range of motion.
+■ Physical examination should include a thorough examination of the skin. If surgery is needed and there is a compromised soft tissue envelope, percutaneous pinning or external fixation may be preferred to hemihamate arthroplasty.
+<<p.4400>>
+FIG 3 • A. Lateral radiograph of a middle finger demonstrating a small volar plate avulsion fracture without any evidence of PIP joint subluxation. B. Lateral radiograph of a ring finger demonstrating an impaction injury to the middle phalanx in which the base of the middle phalanx is driven into the head of the proximal phalanx resulting in comminution of the metaphyseal bone of the middle phalanx. This fracture was unstable and required closed reduction with a dorsal blocking splint and ultimately required surgical fixation.
+<<p.4401>>
+FIG 4 • A. Lateral radiograph demonstrating a patient with a 7-week-old dorsal PIP joint fracture dislocation with involvement of approximately 70% of the articular surface and an intact dorsal phalangeal base. B,C. PA and lateral radiographs demonstrating suitability of the ipsilateral hamate bone for a graft without evidence of fracture or degenerative joint disease. Arrows indicate location of harvest site. D. Coronal slice of a CT scan of the same patient revealing an ulnar-sided middle phalangeal defect with impaction causing ulnar deviation of the digit at the PIP joint (arrows). Fine slices via CT imaging allow for preoperative planning to determine how to contour the donor graft from the hamate.
+■ Physical examination should also include inspection for deformity, swelling, ecchymosis, malrotation, or angulation.
+■ Check for local tenderness to palpation of the PIP joint and assess the integrity of the flexor and extensor tendons.
+■ When imaging studies confirm dorsal dislocation, a gentle reduction should be attempted under local anesthetic.
+■ Once reduced, the joint should be inspected for passive and active stability.
+IMAGING
+<<p.4402>>
+■ Basic radiographic imaging (including anteroposterior and lateral radiographs) of both the affected digit and the hand is necessary.
+■ Lateral imaging of the PIP joint allows evaluation of the amount of articular surface that must be replaced (FIG 4A).
+■ Wrist radiographs confirm that the hamate bone is intact and may serve as potential bone graft donor (FIG 4B,C).
+■ In patients with prior injuries to the base of the ring or small finger carpometacarpal joints, the distal dorsal articular surface should be carefully inspected, and the contralateral hand should be considered for harvest of the hamate bone graft.
+■ In addition to radiographs, advanced imaging with a CT scan may be helpful in determining the three-dimensional nature of the middle phalanx defect.
+■ Subtle radioulnar bony deficits, such as impaction and/or comminution may be visualized that are not apparent on radiographs (FIG 4D).
+NONOPERATIVE MANAGEMENT
+■ Nonoperative management for PIP joint fracture dislocations may be considered in those patients with stable injury patterns (less than 30% articular surface involvement).
+■ Stability may be confirmed with a lateral radiograph of the PIP joint in full extension to ensure the absence of any dorsal subluxation.
+■ Treatment options include dorsal blocking splint, buddy taping to a neighboring digit, and early motion.
+■ For those PIP joint fracture dislocations that are unstable but reducible with
+PIP joint flexion of less than 30 degrees, nonsurgical management may be considered.
+■ A dorsal blocking splint may be used to maintain reduction, and frequent radiographic follow-up is required to ensure the PIP joint remains congruent.
+■ A figure-eight splint or silver ring splint may also be used.
+SURGICAL MANAGEMENT
+■ Hemihamate arthroplasty is indicated for the treatment of unstable dorsal PIP joint fracture dislocations that are either acute or not amenable to ligamentotaxis or internal fixation, or subacute/chronic dislocations.
+■ Contraindications of this technique include any fractures involving the dorsal cortex, since the integrity of the dorsal cortex of the middle phalanx is necessary for hamate autograft fixation.
+<<p.4403>>
+■ Other considerations include those fractures with significant extension into the middle phalangeal shaft, as this can affect the positioning and recontouring of the articular surface.
+Preoperative Planning
+■ Lateral radiographs of the PIP joint should be reviewed to estimate the size of the volar articular fragment that needs to be reconstructed.
+■ CT imaging may be useful in confirming the three-dimensional nature of the fractured volar rim and ensure there is no dorsal cortical fracture or significant distal fracture extension along the volar cortex.
+Positioning
+■ The patient is positioned supine on the operating table with the upper extremity on a radiolucent hand table.
+■ A malleable lead/aluminum hand may be used to help retract the nonoperative digits.
+■ The position of the surgeon should take into account the position of the fluoroscopic machine that most easily gives a perfect lateral radiograph of the
+PIP joint to be taken.
+■ One configuration is with the surgeon sitting at the head of the patient with the fluoroscopic C-arm coming from the end of the hand table in the horizontal position and the image intensifier closer to the surgeon. (See Pearls and Pitfalls, below.)
+Approach
+■ A volar “shotgun” approach of the PIP joint is most commonly used and provides excellent exposure. Various skin flaps have been described to accomplish exposure of the volar aspect of the PIP joint.
+TECHNIQUES
+■ Exposure
+■ We use a V-shaped Bruner incision, centered at the PIP joint flexion crease with the apex at the radial (the ulnar border could be used too), extending from the palmar digital crease to the DIP flexion crease.
+<<p.4404>>
+■ Raise skin flaps to expose the underlying flexor tendon sheath, and carefully identify both the radial and ulnar neurovascular bundles.
+■ Create an ulnar-based flap of the flexor tendon sheath by making transverse incisions distal to the A2 pulley and proximal to the A4 pulley, and also along the radial border.
+■ Retraction of this flap ulnarly with a proximal and distal retraction suture helps to protect the neurovascular bundle just superficial to it.
+■ A Penrose drain can be used to retract the flexor tendons, exposing the underlying volar plate.
+■ Incise both radial and ulnar margins of the volar plate and elevate it from its distal attachment to the proximal phalanx to allow proximal retraction.
+■ If the volar plate is still attached to the volar articular fragment, the fragment should be excised.
+■ Release both collateral ligaments off the proximal phalanx sharply, which may be done by using a knife at the level of the joint and cutting proximally along the contour of the proximal phalangeal head so that the incised collateral ligaments can be redraped over the proximal phalanx to enhance healing.
+■ Now, the PIP joint may be fully hyperextended (“shotgunned”) open, exposing the entirety of both articular surfaces (TECH FIG 1).
+TECH FIG 1 • Shotgun exposure of the PIP joint of the ring finger with a PIP fracture dislocation exposing the
+<<p.4405>> head of the proximal phalanx and the fractured base of the middle phalanx. A small Penrose drain can be used to safely retract the flexor tendon system.
+■ Middle Phalanx Preparation
+■ The base of the middle phalanx should be carefully inspected and correlated with preoperative radiographs and imaging.
+■ Use a rongeur or oscillating microsagittal saw on the middle phalanx to create a smooth articular interface to accept the hamate autograft.
+■ A slow and careful approach during this step is recommended to avoid any excess removal of bone and to prevent fracture of the remaining dorsal bony cortex.
+■ If possible, leaving a radial or ulnar bony articular lip may help to provide further stability of the hamate autograft.
+■ An ideal bone defect is one that begins at the articular surface and slopes toward the remaining intact volar cortex, which helps to cant the hamate graft and ultimately recreate the concave contour of the articular surface (TECH
+FIG 2A).
+■ The bone defect should be measured in preparation for hamate graft harvesting using either calipers or a small cut piece of a ruler.
+■ Dimensions that should be noted include the total width, the proximal to distal length, and finally the approximate amount of articular surface that must be recreated (TECH FIG 2B,C).
+<<p.4406>>
+TECH FIG 2 • A. Illustration of the lateral PIP joint demonstrating the preferred bone defect to accept a hemihamate graft, with sloping at the articular surface toward the remaining intact volar cortex. B,C. Careful measurement of the dimensions of the missing volar phalangeal base with a caliper or ruler—including the total width, the proximal to distal length, and the amount of articular surface that must be reconstituted from the donor hamate graft—allows for a close match of the graft to its recipient site.
+■ Hamate Autograft Harvest
+■ Identify the ring and small finger carpometacarpal joints using fluoroscopic guidance so the incision may be accurately positioned.
+<<p.4407>>
+■ Use either a transverse or longitudinal incision centered on the carpometacarpal joints.
+■ Retract and protect any cutaneous branches of the dorsal ulnar nerve as well as the extensor tendons to the ring and small fingers.
+■ Expose the CMC joints subperiosteally by incising the dorsal capsule longitudinally (TECH FIG 3A).
+■ Find the bony ridge between the ring and small finger CMC facets on the hamate. This will be used as the center of the graft.
+■ Using the previously measured dimensions of the PIP joint defect, mark the hamate using an indelible sterile marker, erring on the side of harvesting a slightly larger graft than necessary.
+■ Note that the central ridge on the hamate actually runs at an oblique angle from dorsal to volar. A previous cadaveric study has shown that the hamate has a central ridge and bicondylar facet with articular contours similar to the base of the middle phalanx.6
+■ To ensure that the ridge remains central and in the correct orientation on the graft, make sure the hand is sufficiently pronated on the table before making any cuts (see Pearls and Pitfalls, below).
+■ With an oscillating saw or osteotome, make the sagittal and axial plane cuts first, remembering to take into account the loss of bone that can be expected, depending on the thickness of the instrument used.
+■ Make the coronal plane cut last with a curved osteotome, as this is usually the most difficult cut to make and contributes directly to the concavity of the reconstructed articular surface. Two primary techniques can be used, antegrade or retrograde.
+■ In the antegrade approach, a curved osteotome is used transversely along the proximal dorsal surface of the hamate and aimed into the ring and small finger CMC joint blindly. To ensure adequate thickness of the autograft using the antegrade approach, a small slice of bone is removed just proximal to the axial plane cut (TECH FIG 3B). This extra bone excision will provide room for the curved osteotome to obtain the correct depth of coronal plane cut (TECH FIG 3C–E).
+■ In the retrograde approach,10 the ring and small finger metacarpals are forcefully volarly subluxated to reveal the distal articular surface of the hamate, and the saw or osteotome is aimed volar and proximal to make a retrograde coronal cut.
+<<p.4408>>
+■ Alternatively, a modification to this retrograde approach has been proposed11 that exposes the distal articular surface of the hamate by resecting a portion of the ring and small finger metacarpal bases.
+■ Once excised, the hamate autograft can be further contoured and shaped to fit the recipient site with a fine rongeur.
+TECH FIG 3 • A. The donor site between the base of the fourth and fifth metacarpal and the dorsal aspect of the hamate can be exposed via either a longitudinal or transverse incision. The graft can be visualized after careful subperiosteal elevation. B. The coronal cut of the autograft harvest. To ensure adequate thickness of the autograft using the antegrade approach, a small slice of bone is removed just
+<<p.4409>> proximal to the axial plane cut (indicated in pink). C–E.
+This extra bone excision will provide room for the curved osteotome to obtain the correct depth of coronal plane cut.
+■ Hamate Graft Fixation and Closure
+■ Provisionally fix the graft to the middle phalanx using a central 0.028-in. or
+0.035-in. K-wire in a volar to dorsal direction (TECH FIG 4A).
+■ If the visual contour of the graft is satisfactory, use two 0.035-in. K-wires to secure both the radial or ulnar aspects of the graft to prevent any rotation (TECH FIG 4B).
+■ If 1.3-mm screws are used, there is no need to redrill, and the 0.035-in. K- wires may simply be replaced with screws.
+■ Depending on the size of the graft, a combination of two or three 1.0-, 1.3-, or 1.5-mm screws may be used (TECH FIG 4C,D).
+■ Visually verify the concavity of the articular surface, and fluoroscopically verify screw lengths and overall graft positioning. Ideally, screws will be bicortical such that no more than 1 thread length is visible beyond the dorsal cortex to avoid prominence of the screw tips dorsally (TECH FIG 4E).
+■ Because of the discrepancy of cartilage thickness, a bony step-off visualized on fluoroscopy is not unusual despite visual confirmation of articular congruency; this may be ignored.
+■ If there is any prominence along the volar cortical surface, the graft may be contoured to match the volar cortex of the middle phalanx using a bur or a rongeur.
+■ Reattach the volar plate distally, and the flexor tendon sheath flap maybe placed underneath the flexor tendons as an additional layer.
+<<p.4410>>
+TECH FIG 4 • A. Provisional fixation of the hemihamate graft with a 0.035-in. K-wire. This K-wire hole can later be used for one of the screw holes if appropriately positioned. B. Using a shotgun approach, the surgeon can align the articular contour between the donor hemihamate graft and the remaining articular surface of the recipient dorsal phalangeal base. Because of slight mismatch in the
+<<p.4411>> width of the articular cartilage of the hemihamate graft and the phalangeal base, which may appear as a step-off on a radiograph or fluoroscopic image, it is more important to visually align the contour of the graft than it is to align the fluoroscopic contour of the underlying subchondral bone. C. AP intraoperative fluoroscopic view of final fixation of the hemihamate graft with one 1.0-mm and two 1.3-mm bicortical screws to form an inverted triangle demonstrates correction of preoperative ulnar deviation and good medial to lateral size match of the graft with the native middle phalanx. D. Lateral fluoroscopic view shows restoration of PIP joint stability. E. Screw fixation of the graft should ideally be bicortical but without more than one thread length of the screws beyond the dorsal cortex of the middle phalanx to avoid dorsal prominence.
+PEARLS AND PITFALLS
+Autograft ■ Reconstructing the proper concavity of the articular surface of the contour base of the proximal phalanx is crucial. Cancellous autograft may be used distally to aid in tilting the graft to create a more concave articular surface.
+Hamate ■ The central ridge separating the ring and small finger metacarpal autograft facets on the hamate may not be purely perpendicular to the dorsal anatomy surface.
+■ There are two methods to ensure graft harvest does not result in asymmetry:
+■ Be sure to pronate the hand as much as possible such that the central ridge is as perpendicular to the floor as possible. This will help guide your cuts.
+■ Fluoroscopy can help verify that the hamate ridge is indeed
+<<p.4412>> positioned perpendicular to the cut you make.
+■ If you do an antegrade osteotomy, first use the saw to remove a very small section of hamate proximal to the graft so that you can harvest a deep enough graft with a curved osteotome when making your final cut in the coronal plane.
+Hamate ■ The last cut, or the coronal plane cut, of the hamate autograft is the autograft cut that determines the amount of volar-dorsal articular surface coronal cut harvested.
+Radioulnar ■ A CT scan may be helpful in determining radioulnar asymmetry of asymmetry the fracture fragment. When preparing the proximal phalanx, keeping this asymmetry can be helpful, as the hamate autograft may also be asymmetric.
+Checking for ■ After the proximal phalanx recipient site is prepared, make sure passive passive ROM of the reduced PIP joint is full. If necessary, an motion extensor tenolysis or joint contracture release should be performed.
+■ If this passive motion is not checked until after the autograft is secured, a joint contracture could lead to undue force on the graft and risk graft fixation failure.
+C-arm ■ Obtaining a lateral radiograph of the PIP joint is critical for fluoroscopy evaluating the reconstructed joint bony anatomy. Using a C-arm positioning from the end of the hand table in the horizontal position facilitates manipulation and imaging.
+■ The shoulder is abducted to 90 degrees, and the elbow is flexed at
+90 degrees. With the XR beam horizontal to the floor, the forearm may be easily pronated and supinated until a perfect lateral of the
+PIP joint is obtained.
+■ If a lead hand is used, the other fingers may be fully extended and the shotgunned surgical finger flexed at the MP joint.
+■ Alternatively, an elastic bandage may be used to hold all the nonoperative fingers flexed in a fist with the shotgunned surgical finger extended at the MP joint.
+Proximal ■ In order to reconstruct the concavity of the articular surface, it is phalanx important to prepare the proximal phalanx such that the graft will preparation be tilted to recreate the cup shape of the volar lip.
+■ Creating a slope, rather than a right angle, from the articular surface down to the volar cortex will help with this.
+Collateral ■ The collateral ligament may be repaired to the volar plate for soft ligaments tissue coverage and a gliding surface over the bone graft for the flexor tendons.
+<<p.4413>>
+Postoperative ■ A dorsal blocking splint may be used in about 20 degrees of PIP splinting flexion as described in previous published reports, although they may be placed in closer to full extension if the reconstruction leads to a stable joint.
+Graft ■ Should the graft that was obtained from the ipsilateral hamate be disasters catastrophically contaminated or dropped, consider using the contralateral hamate.
+POSTOPERATIVE CARE
+■ Authors have described various postoperative immobilization protocols including:
+■ Use of a 15-degree dorsal blocking splint to protect volar plate repair and avoid postoperative instability8
+■ Alternately, initial immobilization of the wrist and digit in extension for 3 or
+4 days followed by a thermoplast extension splint to avoid a flexion contracture11
+■ We prefer to utilize a wrist-based (to protect the hamate graft harvest site) intrinsic-plus splint to include the affected finger and border digits for 1 week until sutures are removed. We then transition to a 15-degree dorsal blocking digital splint vs figure-eight splint initiating active wrist and digital range of motion under the supervision of a hand therapist 1 week after surgery with a home exercise program focusing on active range of motion techniques out of the splint.
+■ Protective splints are generally discontinued at 6 weeks, followed by initiation of passive range of motion.
+■ Full unprotected use for heavy lifting and sports is not allowed until bony union is verified by radiographs and clinical exam, which is anticipated at 3 to
+4 months.
+OUTCOMES
+■ A prior cadaveric study comparing the biomechanical characteristics of hemihamate arthroplasty vs volar plate arthroplasty found that although both techniques could adequately restore PIP joint stability, use of volar plate arthroplasty led to an increasing flexion contracture as the middle phalanx palmar base deficit increased.12
+■ Williams and coauthors followed 13 consecutive patients with unstable dorsal
+PIP fracture dislocations treated with hemihamate autograft for 16 months.13
+<<p.4414>>
+On average, 60% of the articular surface was involved on lateral radiographs.
+Average arc of motion of the PIP joint postoperatively was 85 degrees, VAS pain score was 1.3, grip strength averaged 80% of the contralateral side, and eleven patients were very satisfied with their function.
+■ Calfee et al. reported on a cohort of 33 patients with a combination of acute and chronic injuries with 4.5-year follow-up.8 The average arc of postoperative
+PIP joint motion was 70 degrees, VAS score rating was 1.4, and grip strength averaged 95% of the contralateral grip strength. Outcomes were modestly better in injuries treated acutely (within 6 weeks of injury) compared to chronic injuries (injuries treated 6 weeks or later from injury).
+■ Afendras and coauthors reviewed the clinical outcomes of eight consecutive patients who underwent hemihamate arthroplasty at a minimum follow-up of 4 years.14 The average arc of motion was 67 degrees at the PIP joint, and the
+VAS rating was 10 (on a 100-point scale), with 91% grip strength compared to the uninjured side.
+COMPLICATIONS
+■ Williams and coauthors reported two patients with recurrent dorsal subluxation out of a total 13 consecutive patients.13 The authors postulated the subluxation was due to failure of the volar plate repair and inadequate angulation of the graft such that the articular concave geometry was not sufficiently recreated.
+■ Others have suggested that adequate restoration of the middle phalangeal base provides sufficient osseous stability to prevent such subluxation and that extension block pinning and formal volar plate repair are rarely needed.8,15
+■ Two series with long-term follow-up found no instances of subluxation or dislocation.8,14
+■ One series reported intraoperative fracture of the dorsal cortex of the middle phalanx as a possible complication.8
+■ Flexor tendon pulley insufficiency is another reported complication if the critical A2 or A4 pulley systems that are repaired at the conclusion of the case become incompetent.8
+■ PIP joint flexion contracture has been reported and may potentially be avoided by adherence to a closely supervised postoperative hand therapy protocol.8
+■ Donor site pain in the wrist is an infrequent complication reported in 5% of cases,15 and cadaveric studies have shown minimal evidence of instability of the fourth or fifth carpometacarpal joints following graft harvest.6
+<<p.4415>>
+■ Previous series have shown that radiographic signs of degenerative joint disease of the PIP joint have occurred in close to 50% of cases with long-term follow-up, but this has been observed in the absence of pain or other symptoms with no correlation between loss of joint space and functional outcomes.8
+■ In the patient series by Afendras, two of eight patients developed severe symptomatic arthritis, and two of eight developed mild degenerative changes.14
+The authors speculated that this may be due to nonanatomical mismatch of the joint surface and consequent abnormal load bearing, biologic failure of the graft, or chondral damage from the initial injury.

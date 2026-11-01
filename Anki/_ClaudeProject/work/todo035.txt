@@ -1,0 +1,675 @@
+# ch 35: 200 notes, 56 without an image
+IX2{;%!$SR	H	i2	t0	Bowstringing of the {{c1::medial canthal tendon}} is associated with {{c2::a naso-orbito-ethmoid complex fracture}}.
+wmA$:W!RCS	A	i1	t0	In a craniofacial trauma, the {{c2::temporal}} branch of the facial nerve can be evaluated by requesting the patient {{c1::raise their eyebrows}}.
+iR8*6Rh[*U	A	i1	t0	In a craniofacial trauma, the {{c2::zygomatic}} branch of the facial nerve can be evaluated by requesting the patient {{c1::squeeze their eyes shut}}.
+v{:}C;(hBE	A	i1	t0	In a craniofacial trauma, the {{c2::buccal}} branch of the facial nerve can be evaluated by requesting the patient {{c1::puff out their cheeks}}.
+ATvUYeoGf%	A	i1	t0	In a craniofacial trauma, the {{c2::marginal mandibular}} branch of the facial nerve can be evaluated by requesting the patient {{c1::smile}}.
+FB<BHl:<WK	A	i1	t0	In a craniofacial trauma, the {{c2::cervical}} branch of the facial nerve can be evaluated by requesting the patient {{c1::pout}}.
+k`z~lQI&Xk	A	i0	t0	Periorbital ecchymosis can be seen with {{c1::frontal and orbital::2}} bone fractures.
+ij1jtACbj4	A	i1	t0	{{c1::Battle}} sign, a crescent-­shaped bruise overlying the mastoid, can indicate a {{c2::skull-base}} fracture.
+b/r<bGdvae	A	i0	t0	{{c2::Sublingual ecchymosis}} on intraoral examination can be seen with {{c1::mandibular}} fractures.
+t_QLZLyqLN	A	i1	t0	Dural leaks with cerebrospinal fluid leaks present as clear {{c1::rhinorrhea}} or {{c1::otorrhea}}.
+MU6_7o#*k^	A	i1	t0	The {{c1::halo}} sign can be indicative of a cerebrospinal fluid leak, and definitive evaluation includes testing for {{c2::beta-2 transferrin}}.
+rj>iT]v~H	A	i0	t0	Temporal bone fractures may be associated with {{c1::facial}} nerve palsies.
+IN=>T[(Aa?	A	i1	t0	The management of frontal sinus fractures depends on the integrity of the {{c1::anterior table}}, {{c1::posterior table}}, and the {{c1::nasofrontal d
+Mx4M@E6]rF	A	i0	t0	Querying existing {{c1::wear patterns}} on teeth can help differentiate {{c2::malocclusion}} from injury or preexisting misalignment.
+IE+b86QVZE	A	i1	t0	Frontal sinus fractures that are isolated defects of the anterior table without posterior table involvement or nasofrontal duct obstruction are operat
+o>#mJRd9T^	A	i1	t0	Frontal sinus fractures involving the anterior table with nasofrontal duct obstruction are treated with {{c1::open reduction}} and {{c1::sinus obliter
+C?H1ET1%a)	A	i1	t0	If the frontal sinus is one cavity without a {{c1::septum}}, only one {{c2::nasofrontal duct}} needs to be patent to allow drainage.
+O7Ij`TGt<X	A	i1	t0	An isolated posterior table frontal sinus fracture without nasofrontal duct obstruction requires treatment only with an ongoing {{c1::cerebrospinal fl
+o%1es!*)Ib	A	i1	t0	Isolated posterior table fractures of the frontal sinus may precipitate ongoing {{c1::cerebrospinal fluid leaks}}.
+N5gd_KowCr	A	i1	t0	Displacement of the {{c3::posterior}} table of the frontal sinus exceeding {{c1::one table width}} is often viewed as an indication for {{c2::surgical
+xsNOx3v?HE	A	i1	t0	Cranialization of the nasofrontal sinus involves complete removal of the {{c1::posterior table}}, stripping of {{c1::mucosa}}, and {{c1::occlusion of 
+v;w/ex)L0	A	i1	t0	{{c1::Posterior::Anterior/Posterior}} table fracture with {{c2::nasofrontal duct obstruction}} requires {{c3::cranialization}} regardless of the {{c4:
+JS#LWci*hu	A	i1	t0	The long-term complication after frontal sinus fractures is {{c1::formation of mucoceles}}.
+jVV>.o)p_S	H	i2	t0	Patients with basilar skull fractures may have {{c1::retroauricular ecchymosis}} ("Battle sign")
+Q-T#]pvQv~	H	i1	t0	{{c1::Nasal bone}} fracture is the most common of all facial fractures.
+fb9/fTYH?X	H	i1	t0	Accurate clinical evaluation of a nasal bone fracture is best performed at {{c1::same day as the injury}} or {{c1::5 to 7 days after the injury}}.
+C$[/y+++d,	H	i1	t0	With a nasal bone fracture, a critical piece of physical examination is inspection for {{c1::septal hematoma}}.
+K(*SD+E[hU	H	i1	t0	Unrecognized and untreated septal hematomas can lead to {{c1::saddle nose}} deformity.
+lI_0j4Btlw	H	i1	t0	The goal of treating nasal and septal bone fractures in the acute setting is {{c1::restoring the nose to preinjury condition}}.
+BkMqb1Gs{Y	H	i2	t0	A complete nasal block can be performed by anaesthetizing the {{c1::infratrochlear}} and {{c1::infraorbital}} nerves.
+n60(fOMiOS	H	i2	t0	Patients who are evaluated for nasal bone fractures {{c1::four}} weeks from injury are poor candidates for closed reduction.
+O-iX2EaCUQ	H	i1	t0	Outside of the acute setting, treatment of a nasal bone or septal fracture would be a {{c1::formal rhinoplasty}}.
+E-Yy*XCC4=	H	i2	t0	In orbital fractures, treatment of a retrobulbar hematoma involves {{c1::lateral canthotomy}} and {{c1::inferior cantholysis}}.
+nk})<+O*k8	H	i1	t0	Increased intraorbital pressures even for {{c1::60 to 100}} minutes can lead to permenant loss of vision.
+v,fp|/)j@1	H	i2	t0	One symptom of inferior rectus muscle entrapment include persistent {{c2::nausea or vomiting::not restricted gaze}} with {{c1::bradycardia::cardiac}} 
+l`;&U/NRQ!	H	i3	t0	The oculocardiac reflex, known as the {{c1::Aschner-Dagnini}} reflex, is a response where {{c2::pressure or traction on the eye or surrounding muscles
+HX)KJ~:x9Y	H	i2	t0	Inferior rectus muscle entrapment is commonly seen in {{c1::pediatric}} populations due to higher propensity for {{c2::greenstick fractures}}.
+I4{e6U4|Zm	H	i2	t0	Entrapment must be addressed urgently, as muscle ischemia can lead to {{c1::fibrosis}} of the muscle and subsequent {{c2::diplopia}}.
+K)c.IR8&Jq	H	i3	t0	{{c1::Enophthalmos}} is the {{c2::posterior}} displacement of the eyeball within the eye socket.
+L!P^Yb!WG-	H	i4	t0	{{c1::Vertical dystopia}} occurs when the eyes are not on the same {{c2::horizontal}} line of the face.
+rR*VX?n~Ty	H	i4	t0	{{c1::Horizontal dystopia}} occurs when the eyes are displaced {{c2::laterally}}.
+CRu)-A@cgT	H	i1	t0	Orbital floor defects greater than {{c2::2}} cm 2 or involving over {{c1::50}}% of the floor are classic computed tomography findings that may indicat
+PM!Xgrbz9A	H	i1	t0	Patients with orbital floor defects without urgent symptoms require {{c1::follow-up at 1 to 4 weeks::specific}}.
+KBBe?4hOc/	H	i1	t0	Orbital floor fractures may lead to communication of the {{c1::orbit}} and {{c1::sinus}}.
+lxzIH`]5xa	H	i1	t0	Patients with craniofacial trauma are encouraged to avoid {{c2::blowing their nose}} or sneezing against a {{c1::closed mouth}} to avoid {{c3::orbital
+Qg<j&PQ0(o	H	i1	t0	A feared sequelae of orbital emphysema is increased {{c1::intraocular pressures}} and subsequent compression of the {{c2::optic nerve}} or {{c2::centr
+h&0$#D#qcY	H	i1	t0	The two archetypes of incisions to expose an orbital fracture are {{c1::transcutaneous}} and {{c1::transconjuctival}}.
+Q[V@&knqSm	H	i1	t0	{{c2::Transcutaneous}} approaches to an orbital fracture include {{c1::subciliary}}, {{c1::subtarsal}}, and {{c1::infraorbital}} incisions.
+w}R<N4~8N<	H	i1	t0	{{c3::Transcutaneous}} approaches to an orbital fracture have the benefit of {{c2::excellent exposure}}, but the downside of an {{c1::apparent scar}}.
+mnp|0,)C~y	H	i1	t0	The {{c3::subciliary}} approach to an orbital fracture results in a {{c1::well-hidden scar}}, but has an increased risk of {{c2::ectropion}}.
+H0:xnY3y+P	H	i4	t0	{{c3::Ectropion}} describes an {{c1::outward}} turning of the {{c2::eyelid margin}}.
+t/uFT(-2ID	H	i2	t0	The {{c4::subtarsal}} approach is a more direct approach to the orbit with less {{c1::dissection}}, but is also associated with {{c3::ectropion}} and 
+e*B8`?k-04	H	i2	t0	The {{c2::infraorbital}} approach to an orbital fracture has a lower rate of {{c1::ectropion}}, but a compensatorily {{c3::more noticeable scar}}.
+hJ00R3_Fa]	H	i1	t0	The infraorbital approach is reserved for patients who have {{c1::a laceration}} or {{c2::prominent rhytids}} to {{c3::hide the scar}}.
+Co0qO][~)c	H	i2	t0	{{c2::Transconjuctival}} approaches to an orbital fracture include {{c1::preseptal}} and {{c1::postseptal}} approaches, which refer to the {{c3::infer
+hjZ]h}&jL5	H	i1	t0	The {{c2::preseptal}} approach to orbital fractures requires {{c1::meticulous dissection}}, but allows for easier control of {{c3::orbital fat}}.
+G]@Zj=Jo4T	H	i1	t0	The {{c2::postseptal}} approach to orbital fractures can be performed {{c3::quickly}}, but requires retraction of {{c1::orbital fat}}.
+jCvv]LU8BD	H	i2	t0	For transconjuctival approaches, further exposure can be obtained by releasing the {{c1::lower eyelid}} through {{c2::lateral canthotomy}} and {{c2::i
+d+UA9b~?4u	H	i1	t0	For transconjuctival approaches, exposure of the medial orbit can be obtained by extending the incision to the {{c1::retrocaruncular}} or {{c1::transc
+cQ]+{8LmF,	A	i2	t0	When reducing orbital fractures, resorbable plates are effective in {{c1::pediatric}} populations whose orbitals are {{c2::growing}}.
+G:wU[gRDeL	A	i2	t0	Resorbable plates reduce the risk of {{c1::plate malposition}} and obviates the need for {{c2::secondary procedures}} to {{c2::remove plates}}.
+z{W<5=2bsU	A	i2	t0	A challenge of treating orbital fractures is restoration of orbital {{c1::shape}} and {{c1::volume}}.
+c3xUlxEo{Q	A	i2	t0	Following reduction of orbital fractures, {{c2::forced duction}} testing should be performed to ensure {{c1::iatrogenic entrapment}} has not occured.
+uy!|0A[GOP	A	i3	t0	Forced duction testing is performed by {{c1::grasping the conjuctiva and moving the eye}}.
+M}0s.#U;#a	A	i5	t0	The second most common fracture of the facial bones is the {{c1::zygomaticomaxillary complex}} fracture.
+mH;rn5M=iV	A	i5	t0	The zygomaticomaxillary complex fracture includes the tetrapod components: {{c1::zygomaticofrontal suture}}, {{c1::zygomaticotemporal suture}}, {{c1::
+MT!%#wc_gF	A	i5	t0	The goal of zygomaticomaxillary complex fracture fixation is restoring {{c1::facial width}} and {{c1::cheek projection}}.
+B>tWDFG.F]	A	i5	t0	A displaced zygomatic arch fracture impinges on the mandibular {{c1::coronoid process}} and the attached {{c2::muscles of mastication}}.
+l.aZz9cI^e	A	i5	t0	Isolated zygomatic arch fractures should be treated if they result in {{c1::contour deformity}} or {{c1::trismus}}.
+L#C6Z&9gQ]	A	i5	t0	Trismus is difficulty or inability to {{c1::open the mouth}}.
+vHp=^dCJXv	A	i5	t0	Simple zygomatic fractures can be treated with {{c1::reduction alone}}.
+t}X#vQ8QJL	A	i5	t0	Comminuted zygomatic fractures can be treated with {{c1::reduction and plating}}.
+La>}V(3upu	A	i5	t0	The {{c2::temporal}} approach to the zygomatic arch is known as the {{c1::Gillies}} approach.
+B/a`t*:15L	A	i5	t0	The {{c2::transoral}} approach to the zygomatic arch is known as the {{c1::Keen}} approach.
+lln;wY2EXA	A	i7	t0	The Gillies approach to a zygomatic arch fracture is an incision {{c1::two}} centimeters made at the {{c2::hair-bearing scalp overlying the temporalis
+nw3K-@`fzw	A	i7	t0	The Keen approach to a zygomatic arch fracture is a {{c1::lateral upper buccal sulcus}} access incision made at the base of {{c2::zygoma}}.
+yK$GK$1J>^	A	i7	t0	The {{c1::Keen::Gillies/Keen}} approach to a zygomatic arch fracture avoids a skin incision.
+wL<?(dE4|+	A	i7	t0	Fixation of a zygomaticomaxillary complex fracture requires fixation at the {{c1::zygomaticofrontal suture}}, {{c1::zygomaticomaxillary buttress}}, an
+NobUY`}gf(	A	i7	t0	Fixation of a zygomaticomaxillary complex fracture usually is performed through a {{c1::Keen}} approach paired with a {{c1::lower eyelid}} approach to
+ChW7]O}^&}	A	i7	t0	The first point of fixation of a zygomaticomaxillary complex fracture is usually the {{c1::zygomaticofrontal suture}}.
+JL*r&0z/G<	A	i7	t0	For a zygomaticomaxillary complex fracture, reduction at the {{c1::zygomaticosphenoid suture}} ensures appropriate reduction of the tetrapod.
+L{lNh+fQ4e	A	i7	t0	Plating of a zygomatic arch will usually require a {{c1::coronal}} incision for appropriate exposure.
+rMG&bd[Drp	A	i7	t0	After reduction of a zygomaticomaxillary complex fracture will usually require a {{c1::coronal}} incision for appropriate exposure.
+s=t4gKe3Wc	A	i7	t0	After reduction of a zygomaticomaxillary complex fracture, evaluation of the {{c1::orbital floor}} should be conducted.
+B2cuZTs$Ai	A	i7	t0	Oftentimes, reduction of a zygomaticomaxillary complex fracture will reveal a significant {{c1::orbital floor}} defect.
+NUi96N@puq	A	i4	t0	The horizontal craniofacial buttresses include the {{c1::supraorbital}}, {{c1::infraorbital}}, {{c1::zygomatic arch}}, {{c1::transverse maxillary}}, a
+x(tug#j<Cm	A	i4	t0	The vertical craniofacial buttresses include the {{c1::medial nasofrontal (nasomaxillary)}}, {{c1::lateral zygomatic (zygomaticomaxillary)}}, {{c1::pt
+b&c;V)Q|Ej	A	i4	t0	The goal of naso-orbito-ethmoid fracture reduction is to restore the {{c1::contour of the nasal side wall}}, restore shape of the {{c2::medial canthus
+ftg?&RYK|z	A	i4	t0	Naso-orbito-ethmoid fractures are graded using the {{c1::Markowitz}} classification.
+ujy&:MHiIc	A	i4	t0	Type I Markowitz naso-orbito-ethmoid fracture is {{c1::a single bony fragment without avulsion of the medial canthal tendon}}.
+n2Y`aO[4I`	A	i4	t0	Type II Markowitz naso-orbito-ethmoid fracture is {{c1::a comminuted fracture without involvement of the medial canthal tendon}}.
+B)9]:4uH:&	A	i4	t0	Type III Markowitz naso-orbito-ethmoid fracture is {{c1::comminuted fracture with disinsertion of the medial canthal tendon}}.
+g~qVl<3x6u	A	i4	t0	Treatment of a naso-orbito-ethmoid fracture usually requires a {{c1::coronal}} and {{c1::upper buccal sulcus}} incision.
+E5cFzc@lrj	A	i4	t0	{{c2::Lagophthalmos}} is the inability to {{c1::close the eyelid completely}}.
+nuD;]Q3%rx	A	i4	t0	Treatment of naso-orbito-ethmoid fractures requires {{c1::reduction and plating}} for bony fixation.
+g{i~>Y+nBu	A	i8	t0	Reduction and plating naso-orbito-ethmoid fractures requires fixation at the {{c1::nasofrontal articulation}} and the {{c1::medial vertical buttress a
+CPU}3Ur{`]	A	i4	t0	Treatment of Markowitz type III naso-orbito-ethmoid fractures requires {{c1::transnasal wiring}} of the medial canthal tendon within the {{c2::medial 
+qeI3GzCk9I	A	i4	t0	{{c3::Anterior}} placement of transnasal wiring for naso-orbito-ethmoid fractures results in {{c1::lateral displacement}} of the posterior portion of 
+FhEA/?%+z@	A	i4	t0	Severe naso-orbito-ethmoid fractures may present clinically with significant soft tissue {{c1::edema}}, and could benefit from {{c2::bolstering}}.
+eQ64q:j$E3	A	i4	t0	LeFort fractures are fundamentally a disjunction of the {{c1::maxilla}} from the craniofacial skeleton preciptated by {{c2::blunt trauma}}.
+gw/-2;9k+8	A	i4	t0	The commonality among LeFort fractures is disruption of the {{c1::pterygoid plate}}, which provide stability for the {{c2::maxilla}}.
+wA]}.Y`Eoz	A	i4	t0	In true LeFort fractures, the maxilla is unstable and is associated with {{c1::malocclusion::symptom}}.
+mx-_T=|R]H	A	i4	t0	LeFort I fracture is a {{c1::horizontal}} pattern fracture.
+KM^h/~?&u*	A	i4	t0	LeFort II fracture is a {{c1::pyramidal}} pattern fracture.
+F,OrA#Sj{&	A	i4	t0	LeFort III fracture is a {{c1::horizontal}} pattern fracture.
+C<_rH2-e,+	A	i4	t0	LeFort I fracture extend through the {{c1::piriform through the body of the maxilla}}.
+e~32kWoQf3	A	i4	t0	LeFort I fracture violates the {{c1::nasomaxillary}} and {{c1::zygomaticomaxillary}} buttresses.
+B~=&2L-f*4	A	i4	t0	LeFort II extend obliquely through the {{c1::body of the maxilla}} into the {{c1::orbit floor}}, {{c2::medial orbital wall}} to the {{c2::nasofrontal}
+uH+=td;wIG	A	i4	t0	LeFort III fracture is known as a {{c1::complete craniofacial disjunction}}.
+oLF!iYZq3J	A	i4	t0	LeFort III fracture extends through the {{c1::zygomatic arch}}, the full width of the {{c2::orbit}} to the {{c2::nasofrontal junction}}.
+HQ$z&lI:**	H	i2	t1	A {{c2::favorable}} mandibular fracture site is one where the site is {{c1::compressed by the muscles of mastication}}.
+F{aM;@xFd`	H	i2	t1	An {{c2::unfavorable}} mandibular fracture site is one where the site is {{c1::distracted and displaced by the muscles of mastication}}.
+x:+BFYQ]H-	H	i2	t1	Mandibular fractures of the {{c1::condyle}} and {{c1::ramus}} that are accessed externally may have risk of {{c2::facial nerve injury}}.
+t2u}6m&@nn	H	i2	t1	Mandibular fractures of the parasymphysis should aim to preserve the {{c1::mental nerve}}.
+O_CRDe$U|F	H	i3	t1	Fixation of mandibular fractures of the symphsis should aim to {{c1::resuspend the mentalis}}.
+fvLrGD<U`5	H	i2	t1	Mandibular fractures of the {{c1::coronoid}} are not typically treated.
+n5I}(Lc4@r	H	i2	t1	Owing to the {{c1::curved}} nature of the mandible, fractures oftentimes occur in {{c2::two}} areas of the mandible.
+CqEa|e<YK?	A	i2	t1	One common mandibular fracture pattern is {{c1::bilateral condylar}} fractures resulting from a {{c2::fall on the chin}}.
+u!{K7Ef)Nj	H	i2	t1	One common mandibular fracture pattern is {{c1::body and contralateral angle}} fractures resulting from a {{c2::lateral impact}}.
+Ea=EI/nJoR	H	i2	t1	The primary goal of treatment of mandibular fractures is the restoration of {{c1::premorbid occlusion}}.
+v&!A_ZG4i%	H	i2	t1	When treating mandibular fractures, teeth should be removed if they {{c1::prevent fracture reduction}} or {{c2::if the root is fractured}}.
+n_]nlt+>!Z	H	i2	t1	Minimally displaced mandibular fractures may be treated with {{c1::soft, non-chew diet for 4 to 6 weeks}}.
+G-~}3me+M9	H	i2	t1	{{c1::Maxillomandibular fixation}} immobilizes the maxilla and mandibular jaws with wires or rubber bands to promote healing and correct malocclusion.
+v_ByR1Mz>1	H	i2	t1	For maxillomandibular fixation to be used as a sole method of fixation, there must be stable {{c1::teeth}} on {{c2::both sides of the fracture site}}.
+DT5=OW%J&C	H	i2	t1	Maxillomandibular fixation should not exceed {{c1::4 to 6}} weeks, as it may cause {{c2::ankylosis}} of the temporomandibular joint.
+cWUKa@C0C5	H	i2	t1	{{c1::Ankylosis}} is a condition where two or more bones in a joint fuse together, resulting in loss of movement and {{c2::stiffness::symptom}}.
+uMqV*Xs{<l	H	i2	t1	For most mandibular fractures, {{c1::open reduction and internal fixation::open reduction and internal fixation/maxillomandibular fixation}} is prefer
+hh-G,c6QWI	H	i2	t1	Two general concepts for internal fixation of mandibular fractures are {{c1::load-bearing}} and {{c1::load-sharing}} fixation.
+etaV,orI>t	H	i2	t1	Load-bearing fixation of mandibular fractures prevents {{c1::motion}} across the fracture site.
+k43a$}`VGa	H	i2	t1	Load-bearing fixation of mandibular fractures utilizes {{c1::large, thick plates::with descriptors}}.
+AG?C7iwij2	H	i2	t1	In load-bearing fixation of mandibular fractures, any force through the fracture is transmitted through {{c1::plates::plates/bones/plate and bone}}.
+b![$BJm;n/	H	i2	t1	Load-sharing fixation of mandibular fractures utilizes {{c1::miniplates with monocortical screws::device}}.
+O4VdL#{TrH	H	i2	t1	Load-sharing fixation of mandibular fractures allows {{c1::micromotion}} at the fracture site.
+Ca$yFPhkm3	H	i2	t1	Load-sharing fixation of mandibular fractures facilitates {{c1::secondary}} healing through formation of a {{c2::small callous}}.
+Oz5YT|iT+A	H	i2	t1	Load-bearing fixation of mandibular fractures facilitates {{c1::primary}} healing.
+h(G$Y7_7@T	H	i2	t1	Load-sharing fixation of mandibular fractures relies on the {{c1::ideal lines of osteosynthesis}}, representing {{c2::biomechanically favorable}} regi
+P,t]DO?#)j	H	i2	t1	Load-{{c2::sharing}} fixation of mandibular fractures requires sufficient quality of {{c1::underlying bone}}.
+LDQPANIb!h	H	i2	t1	Load-sharing fixation of mandibular fractures, and thus mini-plate fixation, cannot be used in {{c1::comminuted}} fractures or {{c2::atrophic}} bone.
+D7K&01WFQr	H	i3	t1	Access to mandibular symphyseal and parasymphyseal fractures are most commonly intraoral through a {{c1::vestibular}} incision.
+{c3LfqIS`	H	i3	t1	At the lateral aspect of vestibular incisions runs the {{c1::inferior alveolar nerve}} exiting from the {{c1::mental foramen}}.
+d7+a]7H!.d	H	i3	t1	When performing a symphyseal and parasymphyseal mandibular fracture fixation, the {{c1::curvature}} of the mandible must be accounted for by {{c2::ben
+c-l<Qjx/dz	H	i3	t1	{{c2::Chin ptosis}} is also known as a {{c1::witch's chin deformity}}.
+hIXvP]TY2l	H	i3	t1	When repairing mandibular symphyseal and parasymphyseal fracture fixation, the {{c1::mentalis}} muscle should be resuspended to avoid {{c2::witch's ch
+K8a`E9AxYk	H	i3	t1	Mandibular symphyseal and parasymphyseal fracture fixation are susceptible to {{c1::lingual splay}}, where mandibular anterior teeth {{c2::tip or flar
+A1srExnme2	A	i0	t0	An earlier sign of traumatic optic neuropathy than an afferent pupillary defect is {{c1::red color desaturation}}.
++xRpdGP/Ke	A	i0	t0	A Marcus Gunn pupil is a relative {{c1::afferent}} pupillary defect from a lesion of the {{c2::optic nerve}} or severe retinal disease.
+Uo4VbrVs91	A	i0	t0	Blood in the anterior chamber of the eye after facial trauma is a {{c1::hyphema}} and requires emergent ophthalmology consultation.
+V6YWlF6HuK	A	i0	t0	Suspected facial fracture is imaged with a noncontrast thin-cut maxillofacial CT with cuts of {{c1::1 mm}} or less.
+9CUCYdzYmR	A	i0	t0	A growing skull fracture in a child results from an underlying {{c1::dural}} tear, which prevents the fracture from healing.
+WeWE3/Ao60	A	i0	t0	Facial palsy after temporal bone fracture is explored if there is no improvement by {{c1::3 months}}.
+nLTHea53Cm	A	i0	t0	The most common complication of temporal bone fracture is {{c1::cerebrospinal fluid leak}}, followed by facial nerve injury.
+v9P18feLE/	A	i0	t0	Pulsatile proptosis, chemosis, and an orbital bruit after skull base fracture indicate a {{c1::carotid-cavernous fistula}}.
+sra742q9V0	A	i0	t0	Nasotracheal intubation is contraindicated in the presence of a {{c1::skull base}} fracture.
+fnksDcOxWk	A	i0	t0	After securing the airway, the first step for massive oronasal hemorrhage in facial trauma is {{c1::nasal packing}}.
+oA7Ebw+vIS	A	i0	t0	Cervical spine injury accompanies about {{c1::5%}} of mandible fractures.
+b42YtqDDFz	A	i0	t0	The most common cause of failed closed reduction of a nasal fracture is an unrecognized {{c1::septal fracture}}.
+EiE5qbqCBj	A	i0	t0	The bone that forms most of the orbital floor is the {{c1::maxilla}}.
+d2xam0L5xM	A	i0	t0	A medial orbital wall fracture through the lamina papyracea can entrap the {{c1::medial rectus}}, restricting lateral gaze.
+X1joH51gVm	A	i0	t0	An isolated medial orbital wall fracture is approached through a {{c1::transcaruncular}} incision.
+7HWuvCgaMp	A	i0	t0	A pediatric orbital floor fracture with muscle entrapment should be repaired within {{c1::24 hours}}.
+w4kfY9usm0	A	i0	t0	Enophthalmos appears when bony orbital volume increases by more than {{c1::5%}}.
+9cdLLY5bM3	A	i0	t0	Transconjunctival approaches to the orbit carry a risk of {{c1::entropion}}, whereas transcutaneous approaches risk ectropion.
+01ZHzwbNxq	A	i0	t0	The most reliable landmark for reduction of a zygomaticomaxillary complex fracture is the {{c1::lateral orbital wall}}.
+qeV6kpnoBo	A	i0	t0	Epiphora follows repair of naso-orbito-ethmoid fractures in at least {{c1::50%}} of patients, and about half of it resolves.
+qMHARf8Vpm	A	i0	t0	For medial canthopexy, transnasal wires are placed {{c1::posterior and superior}} to the posterior lacrimal crest.
+vLjva755TU	A	i0	t0	Malocclusion from a maxillary fracture that has healed for 8 weeks requires a {{c1::Le Fort I osteotomy}}, not fixation alone.
+cmO+U8dCx/	A	i1	t0	The mandibular fracture site with the highest complication rate is the {{c1::angle}}.
+Lo2xOj93oJ	A	i1	t0	A simple mandibular angle fracture is fixed with a single miniplate along the {{c1::external oblique ridge}}, the Champy technique.
+Wq6zOIGXIE	A	i0	t0	A third molar in the line of an angle fracture is extracted if it is {{c1::fractured}} or prevents reduction.
+6y3I5yAht0	A	i0	t0	The external approach to the mandibular angle through a Risdon incision risks the {{c1::marginal mandibular}} nerve.
+VCzjp1L/L0	A	i0	t0	Posterior to the facial vessels, the marginal mandibular nerve runs within {{c1::1 cm below}} the mandibular border.
+hMMZ0oXDow	A	i0	t0	The least common mandibular fracture site is the {{c1::ramus}}.
+nas1+MB1P7	A	i0	t0	Bilateral subcondylar fractures produce an {{c1::anterior open bite}}.
+tzNRb7iMOR	A	i0	t0	A unilateral subcondylar fracture produces premature contact on the fractured side and an open bite on the {{c1::contralateral}} side.
+dd+Fqe+9iX	A	i0	t0	In a subcondylar fracture the condylar segment is pulled anteromedially by the {{c1::lateral pterygoid}} muscle.
++8eiqqME31	A	i0	t0	Intracapsular condylar head fractures are treated closed with a {{c1::short}} course of maxillomandibular fixation and early motion.
+IY2hluoru0	A	i0	t0	Open treatment of condylar fractures is favored when they are {{c1::bilateral}}, severely displaced, or occlusion cannot be restored closed.
+gUrClxDzaF	A	i0	t0	The best surgical access to a subcondylar fracture is the {{c1::retromandibular}} approach.
+ASDiU+oqat	A	i0	t0	Pediatric condylar fractures are treated {{c1::closed}} because the condyle is a mandibular growth center.
+OylGfvV79e	A	i0	t0	The most common pediatric mandibular fracture site is the {{c1::condyle}}.
+wdmiEtXoZd	A	i0	t0	An atrophic edentulous mandible fracture is treated with {{c1::load-bearing}} fixation using a reconstruction plate.
+YhYLb04pN0	A	i0	t0	Severely comminuted mandible fractures from gunshot wounds are stabilized with {{c1::external fixation}} to avoid devascularizing fragments.
+ixqsHY6xyv	A	i0	t0	The most common complication after mandibular fracture repair is {{c1::infection}}.
+2n/uInvabx	A	i0	t0	A pathologic mandible fracture from osteoradionecrosis is treated with {{c1::resection and free fibula}} reconstruction.
+dosiokri/2	A	i0	t0	Asymptomatic exposed bone from bisphosphonate-related osteonecrosis of the jaw is managed with {{c1::antiseptic mouth rinses}} and oral hygiene.
+Y9LU1TCHYO	A	i1	t0	In panfacial fractures, when oral and nasal intubation are not viable, the airway options are tracheostomy or {{c1::submental}} intubation.
+lDjvCcihYA	A	i1	t0	Untreated panfacial fractures heal with a face that is {{c1::wide}} and underprojected.
+12r3n8jJaJ	A	i0	t0	Facial nerve branches lacerated {{c1::medial}} to the midpupillary line are not repaired because of distal arborization.
+DwRpNcpfft	A	i0	t0	Distal ends of a transected facial nerve can be stimulated for only {{c1::72 hours}} after injury.
+rol/MEqlzv	A	i0	t0	A cheek laceration with buccal branch weakness requires cannulation of the {{c1::Stensen duct}} to exclude duct injury.
++dmLRsJ6yn	A	i0	t0	A lacerated parotid duct is repaired microsurgically over a {{c1::stent}}.
+0bjkNVwhSq	A	i0	t0	A posttraumatic sialocele is first managed {{c1::conservatively}} with aspiration, pressure dressing, and antisialagogues.
+ZADH3q/pMO	A	i0	t0	A lacerated lacrimal canaliculus is repaired over a silicone stent left in place for {{c1::3 to 6 months}}.
+ZjLQeoTYmy	A	i0	t0	An auricular hematoma is evacuated and bolstered to prevent {{c1::cauliflower ear}}.
+nqsBqLK9l2	A	i0	t0	Scalp defects up to {{c1::5 cm}} in diameter can usually be closed with local tissue rearrangement in a single stage.
+GvbAXUb9YA	A	i0	t0	Scalp avulsion involving more than {{c1::50%}} of the scalp is managed with microvascular replantation whenever possible.
+G2GmZe+u/b	A	i0	t0	Lower lip tissue loss of up to {{c1::50%}} can be closed primarily without major deformity.
+HW1H/G0IXz	A	i0	t0	In lip laceration repair, the {{c1::vermilion border}} is marked before local anesthetic is infiltrated.
+JWytNJXaMx	A	i0	t0	Secondary facial nerve reconstruction after trauma is delayed {{c1::3 to 6 months}} until the soft tissues have stabilized.
+q5mGwJ9zKt	A	i0	t0	A tooth fracture that is sensitive to cold with a yellow base has exposed {{c1::dentin}}.
+
+# chapter 35 Skeletal Soft Tissue Injury Face | PENDING | notes 200 | no image 56 | scope figures 408, open 405 | tables open 15 of 15
+scope: grabb 35, janis 34, janis 35, janis 36, michigan 28, neligan V3-1, neligan V3-22, review_prs 5, ellis 1, ellis 2, ellis 3, ellis 4, ellis 5, ellis 6, ellis 7, ellis 8, ellis 9, ellis 10, ellis 11, ellis 12, ellis 13, ellis 14, optech P2-48, optech P2-49, optech P2-50, optech P2-51, optech P2-52, optech P2-53, optech P2-54, optech P2-55, optech P2-56, optech P2-57, optech P2-58, optech P2-59, optech P2-60, optech P2-61, optech P2-62, optech P2-63, optech P2-64, optech P2-65, optech P2-66, optech P2-67, optech P2-68, optech P2-69, optech P2-70, optech P2-71, optech P2-72, optech P2-73, optech P2-74, optech P2-75, optech P2-76, optech P3-02, optech P3-14, optech P8-71
+## grabb9:35
+  grabb9:35:35.1	p1183	Children skull fractures should be
+  grabb9:35:35.2	p1184	A. Frontal sinus fracture with comminution
+  grabb9:35:35.3	p1187	Typical instruments and medications
+  grabb9:35:35.4	p1190	Access incisions for the orbit.
+  grabb9:35:35.5	p1191	A-D. Left orbital floor fracture, before (A,
+  grabb9:35:35.6	p1194	Craniofacial buttresses. Horizontal include
+  grabb9:35:35.7	p1195	Left ZMC fracture (A) , treated with open
+  grabb9:35:35.8	p1196	Markowitz classification of NOE fracture,
+  grabb9:35:35.9	p1198	LeFort fractures. A. LeFort I fracture is
+  grabb9:35:35.11	p1204	Parasymphyseal fracture. One option is
+  grabb9:35:35.13	p1210	There are many regional block options on
+  grabb9:35:35.14	p1214	Partial ear avulsion secondary to dog bite
+  grabb9:35:35.15	p1216	Traumatic dog bite injury involving the left
+## janis3:34
+  janis3:34:34.1	p466	Split face image showing
+  janis3:34:34.2	p467	Transparent soft tissue
+  janis3:34:34.3	p469	Course of the
+  janis3:34:34.4	p470	The lacrimal system is made up of
+  janis3:34:34.5	p471	Method for diagnosing an
+## janis3:35
+  janis3:35:35.1	p482	The forces
+  janis3:35:35.2	p484	Management algorithm for combined anterior and posterior table fracture.
+  janis3:35:35.3	p484	Management
+  janis3:35:35.4	p485	Classiﬁcation of nasoorbital
+  janis3:35:35.5	p487	Nasal fracture algorithm delineating trauma classiﬁcation and respective
+  janis3:35:35.6	p488	Before a closed reduction is performed, an
+  janis3:35:35.7	p488	A Goldman elevator is used to
+  janis3:35:35.8	p488	Mechanism of injury from orbital
+  janis3:35:35.9	p490	A, Transconjunctival approaches to the inferior orbit: 1, subciliary, 2, subtarsal,
+  janis3:35:35.10	p493	Treatment algorithm for zygomaticomaxillary complex (ZMC) fractures.
+  janis3:35:35.11	p494	Reduction maneuvers for an isolated zygomatic arch fracture. A, The
+  janis3:35:35.12	p494	A, Facial buttresses responsible for vertical support: Nasomaxillary, zygomatic,
+  janis3:35:35.13	p495	LeFort midfacial fractures. A, LeFort I fracture separating the inferior portion
+  janis3:35:35.14	p498	A, The ﬁnal facial width is set by plating across the infraorbital rims,
+## janis3:36
+  janis3:36:36.1	p505	A, Anatomic regions of the mandible. B, Frequency of fractures in those regions.
+  janis3:36:36.2	p509	Functional forces acting across the intact
+  janis3:36:36.3	p510	Plating of an angle fracture
+  janis3:36:36.4	p511	A, Fractured mandibular angle. Arrows indicate functional forces that lead to
+  janis3:36:36.5	p511	A, B, Champy’s lines of osteosynthesis.
+## michigan2:28
+  michigan2:28:28.1	p295	Mandible anatomy. (Asset provided by Anatomical Chart Co., 2013.)
+  michigan2:28:28.2	p297	Skeletal orbital anatomy and the relationship of the superior and inferior orbital fis-
+  michigan2:28:28.3	p302	Vertical and transverse buttresses of the facial skeleton. (From Mulholland MW, ed.
+  michigan2:28:28.4	p302	Le Fort fracture patterns. (From Tasman W, Jaeger EA. Duane’s Ophthalmology. 2006
+## neligan5_3:V3-1
+  neligan5_3:V3-1:1.1	p54	The different anatomic regions involved in craniomaxillofacial fractures are shown here. Craniomaxillofacial f
+  neligan5_3:V3-1:1.2	p55	This edentulous 73-year-old patient sustained bilateral mandibular
+  neligan5_3:V3-1:1.3	p56	There are a number of methods for airway management in patients with craniomaxillofacial injuries. Oral intuba
+  neligan5_3:V3-1:1.4	p56	Extensive blood loss can be seen with craniomaxillofacial injuries. (A) Large scalp lacerations can result in 
+  neligan5_3:V3-1:1.5	p57	Ballistic injury with minimal skin loss, but significant skeletal injury.
+  neligan5_3:V3-1:1.6	p57	Intraoral examination remains a critical
+  neligan5_3:V3-1:1.7	p58	Careful examination of the globes
+  neligan5_3:V3-1:1.8	p59	Multiple modalities are available for
+  neligan5_3:V3-1:1.9	p60	Various options for accessing the facial skeleton are shown here. The
+  neligan5_3:V3-1:1.10	p61	(A) The buttresses of the facial skeleton are areas where there is increased thickness of the bony skeleton. T
+  neligan5_3:V3-1:1.11	p61	Positive “halo” test in a patient with skull base injury and cerebrospinal
+  neligan5_3:V3-1:1.12	p62	Pericranial flaps (A) are useful for providing vascularized tissue for
+  neligan5_3:V3-1:1.13	p63	This patient sustained an isolated fracture of the anterior table of the left frontal sinus, without obstructi
+  neligan5_3:V3-1:1.14	p63	(Top row) Obliteration of the frontal sinus should be considered when
+  neligan5_3:V3-1:1.15	p64	The external orbital framework is comprised of the zygomatic, frontal,
+  neligan5_3:V3-1:1.16	p65	Different patterns of orbital injury. (A) Left orbital floor “blow-out” fracture with herniation of periorbita
+  neligan5_3:V3-1:1.17	p66	Different methods for reconstruction of the orbital floor.
+  neligan5_3:V3-1:1.18	p66	Computer-designed 3D anatomic implants for orbital reconstruction (A) are helpful for reconstituting orbital a
+  neligan5_3:V3-1:1.19	p68	Nasal and septal fractures. Bony nasal injuries
+  neligan5_3:V3-1:1.20	p69	Patterns of naso-orbito-ethmoid injury. Type I injuries involve a single piece with the medial canthal tendon 
+  neligan5_3:V3-1:1.21	p70	Saddle nose deformity related to
+  neligan5_3:V3-1:1.22	p71	Traumatic hypertelorism. This patient
+  neligan5_3:V3-1:1.23	p71	Open reduction and internal fixation of naso-orbito-ethmoid (NOE) fracture. (A) Preoperative presentation with
+  neligan5_3:V3-1:1.24	p73	Zygomaticomaxillary complex fracture.
+  neligan5_3:V3-1:1.25	p74	A number of different approaches
+  neligan5_3:V3-1:1.26	p75	Left zygomaticomaxillary complex (ZMC) fracture. Preoperatively (top), there is impaction of the left ZMC, wit
+  neligan5_3:V3-1:1.27	p75	Higher-energy injuries with associated
+  neligan5_3:V3-1:1.28	p77	Patterns of Le Fort injuries. (A) Bilateral Le Fort I fractures (red line). (B) Bilateral Le Fort I fracture w
+  neligan5_3:V3-1:1.29	p77	Variable patterns of malocclusion seen in patients with Le Fort fractures. (A) Symmetric bilateral open bite r
+  neligan5_3:V3-1:1.30	p79	Various approaches to Le Fort fractures. Maxillary intraoral exposure (A) is useful for accessing the zygomati
+  neligan5_3:V3-1:1.31	p81	Various regions of the mandible.
+  neligan5_3:V3-1:1.32	p82	Gingival laceration and occlusal step-off in a patient with a right
+  neligan5_3:V3-1:1.33	p83	Contrecoup injury is common in patients with
+  neligan5_3:V3-1:1.34	p83	Favorability in mandibular fractures. When the orientation of the fracture line is favorable, muscle pull will
+  neligan5_3:V3-1:1.35	p84	(A) Intraoral approach to right
+  neligan5_3:V3-1:1.36	p85	Different methods of rigid fixation for mandibular fractures. (After Ellis E 3rd. Rigid versus non-rigid fixat
+  neligan5_3:V3-1:1.37	p88	Panfacial fractures. A true panfacial injury involves the
+  neligan5_3:V3-1:1.38	p89	(A,B) Frontal photographs of a 34-year-old male following a self-inflicted gunshot wound injury to the face de
+## neligan5_3:V3-22
+  neligan5_3:V3-22:22.1	p883	(A) Frontal view and (B) side view of the growing craniofacial skeleton. Note
+  neligan5_3:V3-22:22.2	p884	Schematic of growing face, in profile. Note decreased protection of
+  neligan5_3:V3-22:22.4	p884	(A–C) Development of the maxillary sinuses. The maxillary sinus plays an important role in determining how tra
+  neligan5_3:V3-22:22.5	p885	Sagittal section of the orbit. (A) Orbital floor fracture with preserved
+  neligan5_3:V3-22:22.6	p886	These are the classic Le Fort fracture patterns described in adult craniofacial fractures: (A) Le Fort I; (B) 
+  neligan5_3:V3-22:22.7	p887	Schematic examples of the oblique craniofacial fracture patterns encountered in children.
+  neligan5_3:V3-22:22.8	p888	Computed tomography (CT) scans in the axial plane demonstrate an oblique fracture at the level of the cranium 
+  neligan5_3:V3-22:22.9	p888	Anatomical vocabulary pertaining to the mandibular condyle. The
+  neligan5_3:V3-22:22.10	p889	(A) Axial computed tomography scan demonstrating condylar head fractures. (B) Coronal view of a condylar neck 
+  neligan5_3:V3-22:22.11	p889	Coronal computed tomography scan demonstrating an orbital floor
+  neligan5_3:V3-22:22.13	p889	Superior orbital fissure (SOF) syndrome may well result from the
+  neligan5_3:V3-22:22.12	p889	Patient with an entrapped left inferior rectus. He is being instructed to
+  neligan5_3:V3-22:22.14	p890	Coronal computed tomography scan demonstrating a right frontal–
+  neligan5_3:V3-22:22.15	p890	(A,B) The skull increases in thickness with craniofacial development
+  neligan5_3:V3-22:22.16	p890	Endocranial surface of a calvarial bone flap demonstrating
+  neligan5_3:V3-22:22.17	p891	(A) Frontal bone fracture after a motor vehicle collision. The bone fragments are mapped out as shown in (B) b
+  neligan5_3:V3-22:22.19	p891	The fracture shown in Fig. 22.18 has been reconstructed according to
+  neligan5_3:V3-22:22.18	p891	Fracture of frontal bone.
+  neligan5_3:V3-22:22.21	p893	Coronal computed tomography scan demonstrating orbital
+  neligan5_3:V3-22:22.20	p893	Galeal flaps pedicled at the level of the brow have been raised to line
+  neligan5_3:V3-22:22.22	p894	Coronal computed tomography scan demonstrating bilateral naso-
+  neligan5_3:V3-22:22.23	p896	Creative mandibulomaxillary fixation strategies are often required in
+  neligan5_3:V3-22:22.24	p896	Drop piriform wires being placed for mandibulomaxillary fixation in a
+  neligan5_3:V3-22:22.25	p898	(A–C) Custom IMF hooks allow for range of motion at the TMJ with rigid fixation of parasymphyseal fracture in 
+  neligan5_3:V3-22:22.26	p898	Circumdental suture functions as a bridle wire in combination with an
+  neligan5_3:V3-22:22.27	p899	Cephalogram of a patient 2 years after a left mandibular body fracture.
+## review_prs:5
+  review_prs:5:5.1	p54	(A) Horizontal and (B) vertical facial buttresses. (Reprinted from Goldenberg DC, Alonso N, Ferreira
+  review_prs:5:5.2	p55	Frontal Sinus Fracture Treatment Algorithm. CSF, cerebrospinal
+  review_prs:5:5.3	p55	Surgical Anatomy of the Orbits. (Reprinted from Goldenberg
+  review_prs:5:5.4	p57	Classification of Naso-Orbital Ethmoid Fractures According
+  review_prs:5:5.5	p58	(A) Le Fort I fracture. (B) Le Fort II fracture. (C) Le Fort III frac-
+  review_prs:5:5.6	p59	Classification of Mandibular Fractures. (Reprinted from Ne-
+  review_prs:5:5.7	p59	Classification of Mandibular Fractures According to the Presence of Teeth. (Reprinted from Guyuron
+## ellis3:1
+  ellis3:1:1.1	p18	Lines of minimal tension (relaxed skin tension lines) are conspicuous in the aged face. These lines or creases
+## ellis3:2
+  ellis3:2:2.11	p36	Placement of tarsorrhaphy suture. A: A 4-0 silk suture is passed through the skin of the upper eyelid and is d
+  ellis3:2:2.12	p37	A: The tarsorrhaphy suture should not be tied tightly but should be left with some space between the knot and 
+  ellis3:2:2.13	p38	Subciliary incision being made. A: The incision is approximately 2 mm below the eyelashes and can be extended
+  ellis3:2:2.14	p40	A: Subcutaneous dissection of skin, leaving pretarsal portion of orbicularis muscle attached to the tarsus. B 
+  ellis3:2:2.15	p41	Sagittal plane through the orbit and globe demonstrating the subcutaneous dissection of the lid margin.
+  ellis3:2:2.16	p42	A and B: Use of scissors to dissect through orbicularis oculi muscle over lateral orbital rim to identify peri
+  ellis3:2:2.17	p42	A and B: Dissection between orbicularis oculi muscle and orbital septum. The dissection should extend complete
+  ellis3:2:2.18	p43	Sagittal plane through orbit showing the level and extent of dissection. Note the bridge of orbicularis oculi 
+  ellis3:2:2.19	p44	A and B: Incision through the bridge of the orbicularis oculi muscle.
+  ellis3:2:2.20	p45	Sagittal plane through orbit showing incision of the bridge of orbicularis oculi muscle.
+  ellis3:2:2.21	p46	A: Photograph showing retraction of the flap in preparation for periosteal incision. Note that the orbital sep
+  ellis3:2:2.22	p50	A: Photograph showing elevation of periosteum over the top of the infraorbital rim. Frontal (B) and sagittal (
+  ellis3:2:2.23	p50	Anatomic dissection showing the position of the inferior oblique muscle (*). It should not be directly visuali
+  ellis3:2:2.24	p51	A: Anatomic dissection showing incision through the contents of the inferior orbital fissure to facilitate orb
+  ellis3:2:2.25	p51	Photograph showing the internal orbit after dissection.
+  ellis3:2:2.26	p52	A and B: Closure of the periosteum with interrupted resorbable sutures.
+  ellis3:2:2.27	p52	Photograph showing closure with running 6-0 nonresorbable suture.
+  ellis3:2:2.28	p53	Lower-eyelid suspensory suture placed at completion of surgery. The suture is placed through the gray line of 
+## ellis3:3
+  ellis3:3:3.1	p68	Sagittal section through orbit showing preseptal and retroseptal placement of incision.
+  ellis3:3:3.3	p71	Photographs showing delivery of small amounts of local anesthetic with a vasoconstrictor, under the conjunctiv
+  ellis3:3:3.4	p72	Placement of a corneal protector (shield). Two or three traction sutures placed through the lower eyelid assis
+  ellis3:3:3.5	p73	Illustration (A) and photograph (B) of initial incision for lateral canthotomy.
+  ellis3:3:3.6	p73	A: Anatomic dissection showing result after initial canthotomy illustrated in Figure 3.5. Note that the inferi
+  ellis3:3:3.7	p74	Illustration (A) and photograph (B) showing technique of inferior cantholysis.
+  ellis3:3:3.8	p74	A: Anatomic dissection showing result after inferior cantholysis illustrated in Figure 3.7. Note that the infe
+  ellis3:3:3.9	p75	Illustration (A) and photograph (B) showing how the scissors are placed into the initial canthopexy incision t
+  ellis3:3:3.10	p76	Illustration (A) and photograph (B) showing incision of the conjunctiva below the tarsal plate. C: Sagittal pl
+  ellis3:3:3.11	p77	The incised edge of the vestibular conjunctiva is dissected free so that a traction suture can be placed.
+  ellis3:3:3.12	p78	A: Illustration showing incision through the periorbita. Small retractors are placed so that the lower eyelid 
+  ellis3:3:3.13	p79	Photographs showing another method of incising the conjunctiva. With the lower eyelid retracted anteriorly, a 
+  ellis3:3:3.14	p79	Subperiosteal dissection of the orbital floor. Note the traction suture placed through the cut end of the conj
+  ellis3:3:3.15	p84	A: Closure of transconjunctival incision and inferior canthopexy. The inferior canthopexy suture is placed (up
+  ellis3:3:3.16	p86	Photographs showing the amount of exposure that can be attained from the extended transconjunctival approach. 
+  ellis3:3:3.19	p94	Incision through the medial conjunctiva. A: Illustration showing the use of scissors to make the incision. Not
+  ellis3:3:3.20	p95	Dissection deep to the conjunctiva. A: Photograph showing the use of scissors to spread into the conjunctival 
+  ellis3:3:3.21	p96	Periosteal incision. Illustration (A) and photograph (B) showing the use of scissors to open the periosteum al
+  ellis3:3:3.22	p97	Exposure of the medial wall of the orbit. A: Illustration demonstrating the path of dissection along the media
+  ellis3:3:3.23	p100	Photographs showing the medial transconjunctival approach combined with a standard transconjunctival approach 
+  ellis3:3:3.24	p102	Photographs showing the inferior oblique muscle (A, arrow). Scissors are shown incising this muscle (B).
+## ellis3:6
+  ellis3:6:6.1	p109	Layers of the scalp above the superior temporal line (top inset) and below the superior temporal line (right i
+  ellis3:6:6.2	p111	A: Anatomic dissection of the temporal region showing temporoparietal fascia (a), superficial layer of the tem
+  ellis3:6:6.3	p113	Anatomic dissection showing branches of the facial nerve. Note the relation of the temporal branch to the zygo
+  ellis3:6:6.4	p114	Branches of the facial nerve. The distance from the anterior concavity of the external auditory canal to the c
+  ellis3:6:6.5	p115	Anatomic dissection showing the position of the temporal branch of the facial nerve in relation to the temporo
+  ellis3:6:6.6	p117	Medial orbital wall of the skull. Note the position of the anterior and posterior ethmoidal foramina. They are
+## ellis3:7
+  ellis3:7:7.1	p120	Facial musculature of importance when performing the maxillary vestibular approach. Dashed line is the locatio
+  ellis3:7:7.2	p122	Effects of the maxillary vestibular approach if simple closure is performed: the nasal tip loses projection, t
+  ellis3:7:7.3	p123	Axial section through the maxilla at the level of the tooth root apices showing the relation of the buccal fat
+  ellis3:7:7.4	p125	Photograph showing injection of local anesthesia with a vasoconstrictor into the submucosa.
+  ellis3:7:7.5	p126	Photograph showing location of incision, 3 to 5 mm superior to the mucogingival junction.
+  ellis3:7:7.6	p126	Illustration (A) and photograph (B) showing incision through the mucosa, submucosa, facial musculature, and pe
+  ellis3:7:7.7	p127	Illustration (A) and photograph (B) showing subperiosteal dissection of the maxilla.
+  ellis3:7:7.8	p128	Illustration (A) and photograph (B) showing submucosal dissection of the nasal cavity. Note the tip of the per
+  ellis3:7:7.9	p129	Photograph showing exposure of entire face of the left anterior maxilla. Note the position of the infraorbital
+  ellis3:7:7.10	p130	Illustration (A) showing the effect of the alar cinch technique on the width of the alar base. After tying the
+  ellis3:7:7.11	p131	Tip of the finger (or thumb) everts the lip and nasal base while the suture is passed.
+  ellis3:7:7.12	p132	Illustration (A) and photograph (B) of V–Y closure of a lip incision. A skin hook is placed in the midline and
+  ellis3:7:7.13	p132	Frontal (A) and lateral (B) photographs showing the lip after V–Y closure of the vestibular incision. Notice t
+  ellis3:7:7.14	p133	The remainder of the incision is closed so that the superior edge is pulled anteriorly.
+  ellis3:7:7.19	p140	A: Photograph showing the use of scissors to assure that the transfixion incision is complete and connected to
+  ellis3:7:7.22	p148	Anatomy of the upper lip. A: Cross-sectional illustration demonstrating how the orbicularis oris muscle fibers
+## ellis3:8
+  ellis3:8:8.1	p159	Anatomic dissection of mental nerve branches.
+  ellis3:8:8.2	p160	Anatomic dissection of the mandibular body showing relation of facial vessels to bone. The only tissue between
+  ellis3:8:8.3	p161	Anatomic dissection showing cross section of soft tissues of the chin. Note the direction of the mentalis musc
+  ellis3:8:8.4	p163	Relation between the buccal fat pad and the retromolar region. Note that the fat extends inferiorly to just ab
+## ellis3:10
+  ellis3:10:10.6	p174	A: Illustration showing incision through platysma, superficial musculoaponeurotic system (SMAS), and parotid f
+  ellis3:10:10.7	p175	A: Illustration and (B), photograph showing blunt dissection through the parotid gland, spreading the hemostat
+  ellis3:10:10.11	p181	A: Photograph showing exposure of the posterior border of the mandibular ramus after dissection through the pa
+  ellis3:10:10.19	p190	Modified Blair incision. The preauricular and retromandibular approaches are connected by an incision hidden i
+## ellis3:11
+  ellis3:11:11.1	p193	Anatomic dissection showing the relation of the great auricular nerve (*) to the sternocleidomastoid muscle (S
+  ellis3:11:11.2	p194	Photographs showing the location of the incision in a male patient. A: The incision can be extended forward in
+  ellis3:11:11.3	p195	A: Illustration demonstrating incision through skin and subcutaneous tissue. B: Photograph of a female patient
+  ellis3:11:11.4	p196	Illustration (A) and photograph (B) showing undermining of the skin with Metzenbaum or facelift scissors.
+  ellis3:11:11.5	p196	Illustration (A) and photograph (B) showing the extent of subcutaneous dissection necessary for exposing the p
+  ellis3:11:11.6	p197	Illustration (A) and photograph (B) showing the posterior mandible exposed through the rhytidectomy approach. 
+  ellis3:11:11.7	p198	Illustration (A) and photographs (B–D) showing subcutaneous drain placement and closure.
+## ellis3:12
+  ellis3:12:12.6	p208	Photographs showing the method of marking skin incision. Digital pressure applied posteriorly on the skin will
+  ellis3:12:12.7	p209	Illustration showing initial incision made in the preauricular skin fold.
+  ellis3:12:12.8	p212	A: Illustration showing dissection superior to the zygomatic arch to the level of the superficial layer of the
+  ellis3:12:12.9	p214	A: Illustration and (B) photograph showing oblique incision through the superficial layer of the temporalis fa
+  ellis3:12:12.10	p217	Illustration (A) and photograph (B) showing the use of a periosteal elevator inserted beneath the superficial 
+  ellis3:12:12.11	p219	Illustration (A) and photograph (B) showing a vertical incision made through intervening tissues just in front
+  ellis3:12:12.12	p220	Photograph showing the capsule of the temporomandibular joint (TMJ) and the exposed zygomatic arch.
+  ellis3:12:12.13	p221	Photograph showing the injection of local anesthetic with epinephrine into the superior joint space.
+  ellis3:12:12.14	p223	After retraction of the tissues superficial to the temporomandibular joint (TMJ) capsule, scissors (A) or a sc
+  ellis3:12:12.15	p224	Photograph showing inner portion of superior joint space. The forceps is grasping the lateral portion of the a
+  ellis3:12:12.16	p225	Incision through the lateral attachment of the temporomandibular joint disk, entering the inferior joint space
+  ellis3:12:12.17	p226	Photograph after the lateral attachment of the temporomandibular joint (TMJ) disk has been incised. The articu
+  ellis3:12:12.18	p227	Closure of the inferior joint space using running suture between lateral disk attachments and the joint capsul
+  ellis3:12:12.19	p228	Illustration (A) and photograph (B) showing closure of the superior joint space using running suture between r
+  ellis3:12:12.20	p229	Closure of the preauricular skin incision with running subcuticular suture.
+  ellis3:12:12.21	p230	Preauricular incision with an oblique anterosuperior extension (hockey-stick).
+  ellis3:12:12.22	p231	Preauricular incision with a retrotragal portion, hiding the scar within the ear. A: Incision outlined. B: Exp
+  ellis3:12:12.23	p231	Retroauricular approach to the temporomandibular joint (TMJ). A: Initial curvilinear incision in the retroauri
+## ellis3:13
+  ellis3:13:13.5	p242	Photographs showing the injection of a vasoconstrictor to assist in hemostasis and develop a plane of dissecti
+  ellis3:13:13.6	p242	A and B: Incisions for an external approach. M, marginal incision; TC, transcolumellar incision. Note how the 
+  ellis3:13:13.7	p243	Photograph showing the position of the marginal incision and transcolumellar incisions. A: Marginal incision m
+  ellis3:13:13.8	p245	Marginal incision. A: Illustration demonstrating the marginal incision being made. Note that the lower lateral
+  ellis3:13:13.9	p246	Photograph showing transcolumellar incision being made with a no. 11 scalpel.
+  ellis3:13:13.10	p246	Illustration (A) and photograph (B) showing the use of scissors to dissect the columellar skin off the medial 
+  ellis3:13:13.11	p247	A and B: Photographs showing large columellar vein.
+  ellis3:13:13.12	p248	Dissection of the lower lateral cartilages. A: Scissors inserted into marginal incision just superficial to th
+  ellis3:13:13.13	p249	Continued dissection of the alar cartilages. A: Illustration showing scissor dissection of the nasal skin from
+  ellis3:13:13.14	p250	(A) Illustration and (B), photograph showing dissection of the nasal dorsum. Double-ball hook elevates the ski
+  ellis3:13:13.15	p251	A and B: Illustrations showing exposure of the external nose. C: Photograph showing the same.
+  ellis3:13:13.16	p254	Exposure of the nasal septum. A: Double skin hooks used to separate the lower lateral cartilages. Note the int
+  ellis3:13:13.17	p255	Closure of the transcolumellar incision.
+  ellis3:13:13.18	p256	A: Insertion of silicone splint lubricated with antibiotic ointment into the nares. Note that a nasal speculum
+  ellis3:13:13.19	p257	Application of thermoplastic splint to external nose. A: The skin is prepared by the application of a “sticky”
+## ellis3:14
+  ellis3:14:14.7	p265	A: Scissors are inserted into the marginal incision and to establish a subperichondrial plane. B: Scissor diss
+## optech3:P2-48
+  optech3:P2-48:1	p1964	A. Frontal sinuses in situ. B. Parasagittal
+  optech3:P2-48:2	p1967	Massive craniofacial wound from shotgun blast
+  optech3:P2-48:3	p1967	A. 3D CT reconstruction demonstrating
+  optech3:P2-48:T1	p1970	A. Planned incision for optimal
+  optech3:P2-48:T2	p1972	A. With the dura retracted, the extent of
+  optech3:P2-48:4	p1976	Intermediate postoperative photo showing the
+## optech3:P2-49
+  optech3:P2-49:1	p1979	Growth of the frontal sinus.
+  optech3:P2-49:2	p1982	A. Coronal CT showing bone window. B.
+  optech3:P2-49:T1	p1984	A. Planned sawtooth coronal incision
+  optech3:P2-49:T2	p1986	Frontal bar is being reconstructed with
+## optech3:P2-50
+  optech3:P2-50:T1	p1993	A. Placement of coronal incision. B.
+## optech3:P2-51
+  optech3:P2-51:1	p1999	A. Sagittal drawing of the frontal sinus drainage
+  optech3:P2-51:2	p2003	An axial CT view of a minimally displaced frontal
+  optech3:P2-51:3	p2004	Algorithm for the management of anterior table
+  optech3:P2-51:4	p2006	A 4-mm endoscope with an endoscopic sheath
+  optech3:P2-51:5	p2007	The surgeon should be seated at the head of
+  optech3:P2-51:T1	p2008	Incisions for endoscopic repair of frontal
+  optech3:P2-51:T2	p2011	Endoscopic view of a percutaneous
+## optech3:P2-52
+  optech3:P2-52:1	p2016	Illustration of the named ethmoid cells, on
+  optech3:P2-52:2	p2021	Noncontrast CT scans of the paranasal sinuses
+  optech3:P2-52:T1	p2024	Uncinectomy. The backbiter (BB) is
+  optech3:P2-52:T2	p2024	Anterior bullectomy. The J-curette (JC)
+  optech3:P2-52:T3	p2026	A. Frontal curettes used to enter into
+  optech3:P2-52:T4	p2028	Incision sites for trephination. Infrabrow
+  optech3:P2-52:T5	p2029	The osteotomy is ideally made at the
+## optech3:P2-53
+  optech3:P2-53:1	p2037	Anatomy of the left orbit.
+  optech3:P2-53:T1	p2042	A. Planned incision in a natural skin
+  optech3:P2-53:T2	p2044	A. Suborbicularis dissection proceeds
+  optech3:P2-53:T3	p2048	A. Once the defect is completely
+## optech3:P2-54
+  optech3:P2-54:1	p2054	Pure globe-to-wall blow-out fracture (A) vs
+  optech3:P2-54:2	p2056	The forced duction test.
+  optech3:P2-54:3	p2058	A. Coronal CT scan image showing left orbital
+  optech3:P2-54:T1	p2061	A. Incision is made in the conjunctiva
+  optech3:P2-54:T2	p2063	A. Implant is positioned on the posterior
+  optech3:P2-54:4	p2064	A. Postoperative CT scan showing repair of
+  optech3:P2-54:5	p2066	Six-month postoperative views. A. Patient
+## optech3:P2-55
+  optech3:P2-55:1	p2070	Lacrimal apparatus.
+  optech3:P2-55:T1	p2074	Surgical markings for the
+  optech3:P2-55:T2	p2075	A. Dissection between the lower lid
+  optech3:P2-55:T3	p2077	Orbital implant contoured and placed
+  optech3:P2-55:T4	p2078	A. Lateral cantholysis incision at the
+## optech3:P2-56
+  optech3:P2-56:1	p2082	A. Skull model demonstrating the thin nature of
+  optech3:P2-56:2	p2084	A. The caruncle (blue arrow) and plica
+  optech3:P2-56:3	p2088	Axial (A) and coronal (B) computed tomography
+  optech3:P2-56:T1	p2093	A. Positioning the incision for cranial
+  optech3:P2-56:T2	p2097	The bone graft is placed over the
+  optech3:P2-56:4	p2099	Intraoperative navigation systems may help
+## optech3:P2-57
+  optech3:P2-57:1	p2104	Submental view of orbital skeletal anatomy
+  optech3:P2-57:2	p2107	Comminuted orbital roof/frontal sinus fracture
+  optech3:P2-57:T1	p2111	Location of skin incisions (A) and
+  optech3:P2-57:T2	p2116	A. Different options of coronal incision
+## optech3:P2-58
+  optech3:P2-58:1	p2122	Key areas of the orbit include the junction
+  optech3:P2-58:2	p2122	A. Absent reduction of the orbital floor (see
+  optech3:P2-58:3	p2124	Orbital floor dissection should reach the palatine
+  optech3:P2-58:4	p2125	When the globe is in a posterior and inferior
+  optech3:P2-58:T1	p2128	A. Elevation of the periorbita is
+  optech3:P2-58:T2	p2129	A. Using either a mechanical saw or a
+  optech3:P2-58:T3	p2130	The pseudotarsorrhaphy stitch should
+## optech3:P2-59
+  optech3:P2-59:1	p2134	Nasal structural anatomy.
+  optech3:P2-59:T1	p2137	A. Application of topical anesthetic via
+  optech3:P2-59:T2	p2138	A. Measurement of the distance from
+  optech3:P2-59:T3	p2139	A. Nasal speculum examination to
+## optech3:P2-60
+  optech3:P2-60:1	p2142	AP (A) and lateral (B) view of nasal anatomy.
+  optech3:P2-60:2	p2146	A. Waters view of a patient with nasal trauma.
+  optech3:P2-60:T1	p2149	A. Fractures are exposed in the
+  optech3:P2-60:T2	p2151	A. For the coronal approach, temporary
+  optech3:P2-60:T3	p2153	A transverse incision is made within a
+  optech3:P2-60:T4	p2154	A. The laceration is opened if previously
+  optech3:P2-60:T5	p2155	A. A transcolumellar (inverted V or
+  optech3:P2-60:T6	p2156	A. A thermoplast splint (Aquaplast) is
+## optech3:P2-61
+  optech3:P2-61:1	p2161	A. The Naso-orbital-ethmoid complex is formed
+  optech3:P2-61:2	p2162	Loss of dorsal nasal support frequently occurs
+  optech3:P2-61:3	p2163	Untreated NOE fractures can lead to a “saddle
+  optech3:P2-61:4	p2163	A,B. Axial and coronal CT scans demonstrate a
+  optech3:P2-61:5	p2165	The Manson Classification of NOE fractures
+  optech3:P2-61:6	p2166	Gruss types 1, 2, and 4 NOE fractures.
+  optech3:P2-61:T1	p2169	A. In situ placement of fixation plate
+## optech3:P2-62
+  optech3:P2-62:1	p2174	A. The zygoma bone and its articulations. B.
+  optech3:P2-62:T1	p2178	A. Relationships of the frontal branch of
+  optech3:P2-62:T2	p2180	Keen approach.
+## optech3:P2-63
+  optech3:P2-63:1	p2185	ZMC showing fracture of four processes of the
+  optech3:P2-63:2	p2187	A. Muscles that attach to the zygoma. B.
+  optech3:P2-63:3	p2189	Impingement of zygomatic arch on coronoid
+  optech3:P2-63:T1	p2193	A. Poor technique, with screw first
+  optech3:P2-63:T2	p2195	Intraoral (Keen) approach, with an
+  optech3:P2-63:T3	p2196	A. Initially, the ZF plate is placed with
+  optech3:P2-63:T4	p2197	The last plate to be placed in the three-
+  optech3:P2-63:T5	p2199	The maximum number of plates (four-
+## optech3:P2-64
+  optech3:P2-64:1	p2206	Key anatomic points that need to be realigned
+  optech3:P2-64:2	p2206	A. AP CT of a late malposition of the ZMC in a
+  optech3:P2-64:3	p2208	A. Demonstration of a Naugle
+  optech3:P2-64:4	p2210	Incisions: periorbital (subciliary, midlid, and
+  optech3:P2-64:T1	p2213	A. The coronal approach provides
+## optech3:P2-65
+  optech3:P2-65:1	p2218	A series of vertical and horizontal buttresses
+  optech3:P2-65:2	p2219	Le Fort I fractures occur above the level of the
+  optech3:P2-65:3	p2220	CT scan showing Le Fort I maxillary fractures.
+  optech3:P2-65:T1	p2222	A and B. The use of Rowe forceps to
+  optech3:P2-65:T2	p2223	Plating schema for Le Fort I fractures. It
+## optech3:P2-66
+  optech3:P2-66:1	p2228	Approaches for exposure of the maxilla for
+  optech3:P2-66:T1	p2232	Instruments used in reduction of
+  optech3:P2-66:T2	p2233	A. Most common plating configuration
+## optech3:P2-67
+  optech3:P2-67:1	p2239	Craniofacial disjunction/Le Fort III type fracture
+  optech3:P2-67:T1	p2244	A coronal incision is made and a
+  optech3:P2-67:T2	p2245	A. Once all fractures are exposed, the
+  optech3:P2-67:T3	p2246	Le Fort III type fracture in a 25-year-old
+## optech3:P2-68
+  optech3:P2-68:1	p2252	Normal occlusion.
+  optech3:P2-68:T1	p2255	A. Arch bar relationship to the teeth and
+  optech3:P2-68:T2	p2257	A,B. Placement of MMF wires. C. MMF
+## optech3:P2-69
+  optech3:P2-69:1	p2262	Bony anatomy of the mandible.
+  optech3:P2-69:2	p2263	Muscle attachments of the mandible.
+  optech3:P2-69:T1	p2267	Incisions for access.
+  optech3:P2-69:T2	p2269	General plating technique.
+  optech3:P2-69:T3	p2272	Champy plate placed on the external
+  optech3:P2-69:T4	p2274	Transbuccal trocar approach for inferior
+  optech3:P2-69:T5	p2275	Retromandibular, retroparotid approach
+  optech3:P2-69:T6	p2278	External fixation application technique.
+## optech3:P2-70
+  optech3:P2-70:1	p2282	Classification of mandibular condyle fractures.
+  optech3:P2-70:2	p2283	Complex anatomy overlying mandibular
+  optech3:P2-70:3	p2285	Relevant fascial layers in the area of the
+  optech3:P2-70:4	p2287	A. Orthopantomogram of left condylar base
+  optech3:P2-70:5	p2290	Retromandibular incision relative to facial nerve
+  optech3:P2-70:T1	p2293	Retromandibular incision preoperative
+  optech3:P2-70:T2	p2294	Three different options for fixation of the
+  optech3:P2-70:T3	p2296	Preoperative markings for preauricular
+  optech3:P2-70:T4	p2298	Intraoperative view of exposure to TMJ.
+  optech3:P2-70:6	p2299	A, B. Slight lateral posterior open bite due to
+## optech3:P2-71
+  optech3:P2-71:1	p2304	Coronoid fracture as shown on sagittal (A),
+  optech3:P2-71:T1	p2306	A. Hemostats have been used to bluntly
+  optech3:P2-71:T2	p2307	A. The vestibular incision is extended
+## optech3:P2-72
+  optech3:P2-72:1	p2312	A. Immediate postoperative panoramic plain
+  optech3:P2-72:T1	p2316	A patient presented with a left
+  optech3:P2-72:T2	p2318	A patient presented with nonunion of
+  optech3:P2-72:T3	p2318	Nonviable bone is removed using the
+  optech3:P2-72:T4	p2321	A. Risdon (submandibular) approach to
+## optech3:P2-73
+  optech3:P2-73:1	p2328	A. Axial CT imaging can be used to visualize
+  optech3:P2-73:2	p2330	The “outside-in” technique focuses on repairing
+  optech3:P2-73:3	p2331	Anterior (A), intraoral (B), and posterior (C)
+  optech3:P2-73:4	p2332	The Hinds incision is particularly helpful for
+  optech3:P2-73:5	p2333	Preauricular incisions can be utilized to expose
+  optech3:P2-73:6	p2333	A. The Risdon incision can be used to expose
+  optech3:P2-73:7	p2334	The submental incision, used in repair of
+  optech3:P2-73:8	p2335	A. The transcervical incision is made above the
+  optech3:P2-73:T1	p2337	A. Preoperative appearance. B. Arch
+  optech3:P2-73:9	p2343	Postoperative review of midfacial (A) and
+## optech3:P2-74
+  optech3:P2-74:1	p2349	A. Pediatric skull demonstrating the size of the
+  optech3:P2-74:2	p2351	A. Preoperative imaging showing orbital floor
+  optech3:P2-74:3	p2352	A. Operating room setup. B. Having the
+  optech3:P2-74:T1	p2354	A. Eyelid incisions for approach to the
+  optech3:P2-74:T2	p2357	A. Transconjunctival approach to the
+  optech3:P2-74:T3	p2358	Amount of exposure capable with a
+## optech3:P2-75
+  optech3:P2-75:1	p2362	Le Fort fracture classifications.
+  optech3:P2-75:2	p2363	Zygomaticomaxillary complex articulations.
+  optech3:P2-75:3	p2365	Restriction of the left eye (A) correlating with
+  optech3:P2-75:4	p2366	A. Coronal CT hemi–Le Fort II NOE fractures.
+  optech3:P2-75:T1	p2371	Vestibular approach plating medial and
+  optech3:P2-75:T2	p2372	A. Subtarsal approach infraorbital rim
+  optech3:P2-75:T3	p2374	A. Coronal exposure graduated plane.
+  optech3:P2-75:5	p2378	Postoperative photographs of the patient in FIG
+## optech3:P2-76
+  optech3:P2-76:T1	p2385	Place at minimum two screws within the
+  optech3:P2-76:T2	p2387	A. Pass one end of the wire through the
+  optech3:P2-76:T3	p2387	A. Step 1: Make a loop with the wire
+  optech3:P2-76:T4	p2389	A. Pass a 16-gauge intravenous
+  optech3:P2-76:T5	p2390	Mold splint to the reduced mandible and
+  optech3:P2-76:T6	p2392	A. Incise along the gingivobuccal sulcus
+## optech3:P3-02
+  optech3:P3-02:1	p2423	Vital structures of the face.
+  optech3:P3-02:T1	p2428	Regional nerve blocks.
+  optech3:P3-02:T2	p2429	Suture techniques.
+## optech3:P3-14
+  optech3:P3-14:1	p2602	A. Occlusion prior to mandibular resection. B.
+  optech3:P3-14:2	p2603	Tools necessary for MMF.
+  optech3:P3-14:T1	p2604	A. Placement of arch bars on the
+  optech3:P3-14:3	p2605	A. Postoperative panorex image demonstrating
+## optech3:P8-71
+  optech3:P8-71:1	p7274	The facial aesthetic subunits. Scars are more
+  optech3:P8-71:2	p7276	The branches of the facial nerve: temporal,
+  optech3:P8-71:4	p7280	Relaxed skin tension lines are ideal vectors for
+  optech3:P8-71:T1	p7286	A. Suture closure techniques. B,C.
+  optech3:P8-71:T2	p7287	A. Laceration and partial avulsion of the
+  optech3:P8-71:T3	p7288	Laceration of the eyelid margin requires
+  optech3:P8-71:T4	p7289	A. Laceration of the ear through
+  optech3:P8-71:T5	p7291	A demonstration of a lip laceration
+  optech3:P8-71:T6	p7292	Laceration of preauricular region of the
+  optech3:P8-71:T7	p7293	A. Unrestrained child in motor vehicle
+  optech3:P8-71:5	p7295	Child presenting with cellulitis and abscess of
+  table grabb9:35:tbl35.1
+  table grabb9:35:tbl35.2
+  table janis3:34:tbl34.1
+  table janis3:35:tbl35.1
+  table janis3:35:tbl35.2
+  table michigan2:28:tbl28.2
+  table neligan5_3:V3-1:tbl1.1
+  table neligan5_3:V3-1:tbl1.2
+  table neligan5_3:V3-22:tbl22.1
+  table neligan5_3:V3-22:tbl22.2
+  table neligan5_3:V3-22:tbl22.3
+  table optech3:P2-56:tbl1
+  table optech3:P2-56:tbl2
+  table optech3:P8-71:tbl1
+  table optech3:P8-71:tbl2

@@ -1,0 +1,218 @@
+### Janis ch. 31: Velopharyngeal Dysfunction (PDF pp.421-431, janis3)
+<<p.421>>
+31. Velopharyngeal Dysfunction
+James R. Seaward
+Velopharyngeal dysfunction (VPD) is any situation in which air passes inappropriately through the nasal airway during speech
+■ Normal velopharyngeal function involves closure of the velopharyngeal port (velum, posterior and lateral pharyngeal walls) during the production of “oral” speech sounds
+ANATOMY1
+■ Static anatomy (see Chapter 30) (Fig. 31.1)
+■ Dynamic anatomy
+• Velum moves posterosuperiorly as levator veli palatini contracts, aided by other palate muscles, to contact the posterior pharyngeal wall
+• Posterior pharyngeal wall may move anteriorly and lateral pharyngeal walls may move medially to achieve port closure
+▶ Passavant’s ridge is abnormal localized anterior movement of posterior pharyngeal wall during port closure
+Tensor veli palatini muscle
+Levator veli palatini muscle
+Salpingoparyngeus muscle
+Superior pharyngeal constrictor muscle
+Palatoglossus muscle
+Palatopharyngeus muscle
+Stylopharyngeus muscle
+Fig. 31.1 Sagittal view of the normal adult palate showing the relationships of the levator palatini, the uvula, and the palatoglossus and palatopharyngeus muscles within and beyond the palate. The adjacent superior pharyngeal constrictor muscle is also shown. (Adapted from Mathes SJ. Plastic Surgery, 2nd ed. Pediatric Plastic
+Surgery, vol. 4. Philadelphia: Saunders-Elsevier, 2006.)
+389
+<<p.422>>
+TERMINOLOGY
+■ Velopharyngeal dysfunction (VPD): Inappropriate nasal airﬂow during speech from any cause
+■ The term VPI can have several meanings2:
+• Velopharyngeal incompetence: VPD caused by neuromuscular deﬁcit
+• Velopharyngeal insuﬃciency: VPD caused by tissue deﬁcit
+NOTE: Some authors use the term “velopharyngeal inadequacy” for this and “velopha- ryngeal insuﬃciency” as a synonym for VPD.3
+• Velopharyngeal mislearning: VPD not caused by structural or neuromotor abnormalities
+SPEECH
+■ Vowels: Open vocal tract with no signiﬁcant pharyngeal pressure
+• Variation in vowel sounds due to anteroposterior (AP) and vertical tongue, and lip positions
+■ Consonants: Closure or constriction of the vocal tract
+• Plosives (e.g., p, b, t, d, k, g): Occlusion of the vocal tract by the lips or tongue stops airﬂow and pressure builds. Sudden release of the occlusion produces the sound
+• Fricatives (e.g., f, v): Air is forced through a narrow channel made by placing two articulators close together (lower lip against upper teeth for “f” and “v”)
+▶ Sibilants (e.g., s, sh): A subset of fricatives in which the tongue directs air over the edge of the teeth, resulting in high pitch
+• Aﬀricates (e.g., ch): A sound that starts as a plosive and continues as a fricative
+■ Most consonants in American English are “oral”: Require closure of and pressure build-up below the velopharyngeal mechanism
+• Nasal sounds, not requiring velopharyngeal closure, are “m,” “n,” and “ing”
+TIP: In American English “m,” “n,” and “ing” are nasal sounds and can be made well with VPD—a child who can say “mama” well may have severe VPD.
+■ Cleft Speech Errors—Resonance
+• Hypernasality/hyponasality: Increased/decreased reverberation of air passing nasally, most evident in vowel sounds
+• Nasal air emission: Nasal airﬂow during the production of “oral” consonants
+▶ Nasal turbulence: Nasal emission due to a small velopharyngeal gap can be turbulent and more audible—often a fricative type sound from the nose during production of an oral plosive
+TIP: Resonance errors tend to need surgery.
+■ Cleft Speech Errors—Articulation
+• Compensatory misarticulation: Learned strategies to replace one speech sound with another
+▶ Nasal substitution: Replacement of an oral consonant with a nasal (m instead of b)
+▶ Backing: Production of an oral sound more posteriorly in the mouth or pharynx (glottal or pharyngeal stops instead of oral plosives)
+<<p.423>>
+• Obligatory distortion: Inability to produce sounds correctly due to anatomical anomalies (most commonly fricatives/sibilants due to malocclusion)
+TIP: Articulation errors tend to be treated with speech therapy.
+CAUSES
+■ Cleft palate
+•Unrepaired or dehisced palate
+•Submucous cleft palate
+•Palate short, immobile, or musculature anterior within velum
+•Oronasal ﬁstula
+•Following midface advancement (0–20% reported rates following LeFort I)4,5
+■ Noncleft6
+• Neuromuscular: Hypotonia, cerebral palsy, myotonic dystrophy, myasthenia gravis, neuroﬁbromatosis, cerebral or brainstem tumors, developmental delay, traumatic brain injury, cranial nerve defects, or cerebral vascular accident
+• Anatomical: Tonsillar hypertrophy, irregular adenoids, following adenoidectomy, deep pharynx, oral cavity tumors
+• Mixed: 22q11 microdeletion syndrome
+▶ Internal carotid arteries can be abnormally medialized in 22q11. Magnetic resonance angiography (MRA) prior to pharyngoplasty or pharyngeal ﬂap should be considered
+• Mislearning: Deafness, phoneme-speciﬁc VPD
+EVALUATION
+Evaluation of VPD in patients born with a cleft palate begins as soon as patient cooperation permits, typically at 2 years of age. Standardized documentation of perceptual evaluation and investigations is important.7,8
+■ Clinical examination
+• Resting palate: Completeness of repair, scarring, length, ﬁstula
+• Dynamic palate (“ah” and “eh”): Extent and symmetry of palatal lift, position of lift within velum
+• Signs of submucous cleft palate: Biﬁd uvula, zona pellucida, hard palate notch
+• Pharynx: Presence of tonsillar hypertrophy, lateral/posterior pharyngeal wall motion
+• Occlusion and dentition
+• Grimace: Involuntary abnormal facial muscle movement to reduce nasal airﬂow
+▶ Grading:
+♦ 1: Nasal ﬂaring
+♦ 2: Involves nostrils and upper lip
+♦ 3: Includes mid and upper face9
+TIP: The functional eﬀect of a ﬁstula can be assessed in clinic by asking the child to chew some gum and put it into the “hole.”
+<<p.424>>
+■ Perceptual speech evaluation10
+• Standardized sentences (CAPS-A-AM11/Pittsburgh) and spontaneous speech should be assessed by a speech pathologist with cleft experience
+▶ Evaluation for hypernasality, nasal air emission, nasal turbulence, volume, voice quality, articulation errors, and intelligibility
+■ Mirror test: Mirror held under each nostril during oral sounds can detect inaudible nasal air emission9
+■ Video documentation is important for consistency and for independent review
+■ Speech investigations: Allows identiﬁcation of cause and quantiﬁcation of VPD.
+Videoﬂuoroscopy and nasoendoscopy are widely used clinically. Additional investigations are used more for research or for speciﬁc clinical queries
+• Multiview videoﬂuoroscopy: Lateral view without contrast can be performed from 2 years of age
+▶ Barium is placed into both nostrils for contrast
+▶ Lateral view demonstrates extent and direction of velopharyngeal closure, position of the velar genu (location of levator muscles within the palate) and
+Passavant’s ridge. Asymmetric closure can be seen by two lines of contrast.
+Bubbling of contrast indicates VPD despite touch closure
+▶ AP or Towne view demonstrates symmetry of velar movement and lateral pharyngeal wall movement
+TIP: Lateral ﬂuoroscopy can show the gap size as well as velar muscle position.
+TIP: Lateral ﬂuoroscopy in palate asymmetry preferentially shows the side with better closure.
+• Nasoendoscopy: Can be performed from 5 years of age
+▶ Endoscope (2–3 mm diameter) is inserted through the nostril to observe the velum from above
+▶ Qualitative assessment of closure pattern and port size
+▶ Closure patterns (Fig. 31.2) indicate the predominant moving component of the velopharyngeal mechanism12
+Coronal
+Sagittal
+Fig. 31.2 Bird’s-eye view of the velopharynx illustrating directional movements of the representative
+Circular closure. (From Bentz ML, Bauer BS,
+Zuker RM. Principles & Practice of
+Pediatric Plastic Surgery. St Louis:
+Circular with Quality Medical Publishing, 2007.)
+Passavant’s Ridge
+Bowtie
+<<p.425>>
+TIP: Nasoendoscopy shows closure pattern.
+• Nasometry
+▶ A device is worn consisting of a horizontal separator plate against the skin between the mouth and nose, which has a microphone on either side of the plate
+▶ The ratio of sound amplitude through the nasal and oral microphones, the nasalance, is measured and compared to a standard dataset for each speech sound
+• Pressure-ﬂow studies
+▶ Pressure transducers are inserted inside one nostril and the mouth, and a
+ﬂowmeter is inserted into the other nostril
+▶ By measuring the pressure diﬀerence across the velopharyngeal gap together with the ﬂow through the gap, the cross-sectional area of the gap can be computed
+• Dynamic magnetic resonance imaging (MRI)13
+▶ Real-time MRI sequences can image the velopharynx at 15–100 Hz
+▶ This has the potential to provide three-dimensional imaging of the velopharynx
+TREATMENT
+■ Nonsurgical treatment
+• Speech therapy: Indicated for sound-speciﬁc VPD
+▶ There may be beneﬁt from biofeedback in mild VPD14,15
+• Prosthetic management: Typically reserved for when surgery is contraindicated
+Palatal lift: Used for with long, supple palate in patients with neuromotor
+▶ dysfunction
+▶ Velopharyngeal obturator: Used in patients with short, scarred palates
+■ Surgical treatment:
+• Obstructive techniques:
+▶ Pharyngeal flap (Fig. 31.3): A flap of mucosa and pharyngeal constrictor is raised from the posterior pharyngeal wall and inset into the soft palate. This results in a permanent tissue bridge from the velum to the posterior pharyngeal wall, and nasal airflow is achieved through two lateral ports
+♦ Velopharyngeal function is achieved by the lateral pharyngeal walls moving medially to close the ports
+♦ An unlined ﬂap tends to tubularize and narrow. The Hogan pharyngeal
+ﬂap, which uses triangular ﬂaps from the velum to line the pharyngeal
+ﬂap, is a popular technique16
+♦ Variations include superiorly versus inferiorly versus laterally based
+ﬂaps, technique of ﬂap inset, width of ﬂap, and size of ports17
+<<p.426>>
+Catheter
+Endotracheal tube
+Retractor
+A B
+C D E
+Fig. 31.3 Sphincter pharyngoplasty. A, A catheter is passed transnasally and attached to the uvula. B, Proposed incisions (dashed lines) are shown. C, Both tonsillar pillar ﬂaps are elevated. D, Palatopharyngeal ﬂaps are rotated through 90 degrees. They are ready for attachment to the posterior pharyngeal wall. E, Completed sphincter pharyngoplasty.
+The ﬂaps are overlapped and sutured to each other and to the posterior pharyngeal wall. (From Bentz ML, Bauer BS, Zuker RM. Principles & Practice of Pediatric Plastic Surgery.
+St Louis: Quality Medical Publishing, 2007.)
+▶ Pharyngoplasty (Fig. 31.4): Bilateral superiorly based ﬂaps of lateral pharyngeal wall muscle and mucosa are elevated and inset into the posterior pharyngeal wall
+♦ This results in augmentation of the posterior pharyngeal wall as well as constriction of the airway at the level of the pharyngoplasty
+♦ Tonsils and adenoids should be removed 3 months prior to pharyngoplasty to allow adequate ﬂap raising and inset
+♦ Dynamic sphincter (Orticochea/Jackson) pharyngoplasty: The posterior tonsillar pillars containing palatopharyngeus are used to create the pharyngoplasty, inset above C1. Palatopharyngeus contracts during speech and assists in closure of the velopharynx18
+♦ Hynes pharyngoplasty: Flaps are raised above the velum from salpingopharyngeus and inset at the level of the velar genu as seen on
+ﬂuoroscopy19,20
+• Nonobstructive techniques:
+▶ Furlow double-opposing Z-plasty: Retropositions velar musculature and lengthens palate
+♦ See Chapter 30 for details
+♦ Repeat Furlow for VPD following primary Furlow-type palatoplasty can be used21,22
+<<p.427>>
+A B C
+D E F
+G H
+Fig. 31.4 Posterior pharyngeal ﬂap. A, Sutures are placed bilaterally in the soft palate to enhance visualization. A midline incision divides the soft palate to the posterior nasal spine. B, Soft palate ﬂaps are retracted. C, An incision is made along the dotted line on the posterior pharyngeal wall down to the prevertebral fascia. A pharyngeal ﬂap is created.
+A book ﬂap incision that will line the lateral ports with mucous membrane is then made bilaterally on the nasal surface of the soft palate D, The pharyngeal ﬂap is plotted with indelible ink and elevated to the prevertebral fascia. Two soft palate ﬂaps are opened laterally. E, The free inferior edge of the pharyngeal ﬂap is sutured to the posterior edge of the soft palate. F, Sutures are placed between the pharyngeal ﬂap and the nasal edges of the soft palate. The raw surfaces arising from the origin of the pharyngeal ﬂap are closed by simple approximation of tissue. G, Two ﬂaps from the soft palate used to cover the raw tissue of the pharyngeal ﬂap are sutured to the base of the pharyngeal ﬂap. H, The oral side of the soft palate is sealed to conceal the pharyngeal ﬂap. (From Bentz ML, Bauer
+BS, Zuker RM. Principles & Practice of Pediatric Plastic Surgery. St Louis: Quality Medical
+Publishing, 2007.)
+<<p.428>>
+Straight-line (Sommerlad) palate re-repair: Retropositions the abnormally
+▶ oriented velar muscles into a more eﬃcient, posterior position23
+♦ Aims to improve velar function and increase the functional length of the velum
+▶ Palatal lengthening using buccal ﬂaps24–26
+♦ Division of the velum from the hard palate allows retroposition/ lengthening of the velum by >1.5 cm
+♦ The resulting defect is ﬁlled using sandwiched bilateral buccal myomucosal ﬂaps with one side providing mucosa for the nasopharynx and the other for the oropharynx
+▶ Velar fat grafting: Injection of autologous fat into the posterior velum can be eﬀective for small gap VPD27
+▶ Posterior pharyngeal wall augmentation
+♦ A wide variety of materials have been used including cartilage, fascia, fat, silicone, Teﬂon, Proplast, and Goretex. Synthetic materials have high extrusion rates28
+♦ Posterior pharyngeal wall fat grafting has resulted in complications of obstructive sleep apnea as the fat hypertrophied following weight gain, and cerebrovascular compromise due to fat embolus
+■ Treatment Choice
+• The optimal treatment for VPD remains unclear with inconclusive evidence of superiority of any one algorithm17,29–31
+• A reasonable algorithm (popular for in-service questions):
+▶ Consider palate re-repair, either straight-line or Furlow, for small velopharyngeal gaps (>70–90% closure)
+▶ Technique choice for large velopharyngeal gaps is based on closure type:
+Pharyngoplasty for coronal closure, pharyngeal ﬂap for noncoronal
+• An alternative algorithm including more of the techniques above is:
+▶ Assess position of velar genu as well as gap size
+♦ For small–moderate gap and anterior–midpalate velar musculature, re-repair palate and retroposition muscle (straight line or Furlow)
+♦ For small–moderate gap and posterior velar musculature, consider palatal lengthening with buccal myomucosal ﬂaps or pharyngoplasty
+♦ For touch closure, consider velar fat grafting or re-repair
+♦ For large gap and short but highly mobile palate consider palatal lengthening with buccal myomucosal ﬂaps
+♦ For large gap and coronal closure pattern, pharyngoplasty
+♦ For large gap and noncoronal closure pattern, pharyngeal ﬂap
+POSTOPERATIVE CARE
+■ Airway monitoring: Particularly important in infants with Pierre Robin sequence
+• Continuous pulse oximetry
+• Avoidance of oversedation
+■ Analgesia
+• Combination of nonnarcotic and narcotic analgesia to achieve analgesia while reducing nausea and respiratory compromise
+<<p.429>>
+■ Diet
+• Soft diet is begun shortly postoperatively
+▶ Emphasize no hard objects inside the mouth
+• Intravenous hydration if oral intake is inadequate
+■ Discharge criteria
+• Adequate airway protection, adequate oral intake, analgesia, and passing urine
+• Most patients go home on postoperative day 1
+COMPLICATIONS
+■ Obstructive sleep apnea (OSA)30
+• Pharyngeal ﬂap: 23% at 1 month and 21% at 12 months had elevated
+Obstructive Apnea Index
+• Pharyngoplasty: 15% at 1 month and 6.3% at 12 months had elevated
+Obstructive Apnea Index
+■ Persistent VPD
+■ Fistula
+■ Hyponasality
+KEY POINTS
+☑ VPD may be due to anatomical, neuromuscular, or combined causes or mislearning, and has both cleft and noncleft causes.
+☑ Perceptual evaluation identiﬁes VPD; speech investigations conﬁrm VPD and aid in treatment planning.
+☑ VPD is typically treated surgically but there is poor consistency between centers about the most eﬀective procedure.
+☑ Acute OSA is a potentially life-threatening complication of VPD surgery.

@@ -1,0 +1,668 @@
+### Janis ch. 51: Breast Augmentation (PDF pp.718-741, janis3)
+<<p.718>>
+51. Breast Augmentation
+Jacob G. Unger, Konrad Sarosiek
+BACKGROUND/HISTORY
+■ Breast augmentation is the most common cosmetic surgery with 313,000 procedures performed in 20181
+■ Czerny2 performed the ﬁrst breast augmentation in 1895 with a lipoma
+■ Through the early 1900s multiple injectables were used for augmentation, often with disastrous results3–5
+■ Cronin and Gerow created the ﬁrst silicone implant in 1961 with the Dow Corning
+Corporation
+• Introduced in 1964 as a silicone envelope with a thick liquid silicone within and a Dacron patch
+• Considered the ﬁrst-generation silicone implant6
+■ Saline implants were introduced in the 1970s as an alternative to silicone.
+■ In 1992 the U.S. Food and Drug Administration (FDA) placed a moratorium on silicone implants for primary augmentation because of concerns about autoimmune and connective tissue disease
+• In 1999 the NIH Institute of Medicine and the National Academy of Sciences reviewed 17 epidemiologic studies and were unable to detect any link between silicone and systemic, autoimmune, or prenatal disease
+• Studies found silicone in local macrophages, lymph nodes, and breast tissue
+• Studies did not demonstrate elevated systemic levels (normal liver, lung, and spleen)7
+• The U.S. FDA lifted moratorium on silicone implants for general use (aesthetic augmentation) in 2006 based on multiple meta-analyses8–10
+• In March of 2019, the FDA met with plastic surgeons, patients, and industry leaders to discuss the safety and risks of breast implants. Although the panel did not ﬁnd conclusive evidence to ban the use of textured implants in the US, the discussion led to the following initiatives11:
+▶ Improve the information available to patients and physicians regarding the risks of implant-related illness and breast implant–associated anaplastic large cell lymphoma (BIA-ALCL)
+▶ Improve package labeling to include a boxed warning
+▶ New data collection protocols to improve transparency of adverse events with the public
+▶ Utilization of registries like the National Breast Implant Registry to collect current data
+■ In July of 2019, Allergan, after recommendations from the FDA, issued a voluntary recall of all textured breast implants and expanders used in breast augmentation and breast reconstruction12
+■ Mentor and Sientra textured implants, as of this writing, are still on the market.
+■ Smooth silicone implants are currently approved in the United States for:
+• Breast reconstruction
+• Breast augmentation in patients over 22 years of age13
+686
+<<p.719>>
+■ Silicone implants have evolved through diﬀerent generations13 (Table 51.1)
+• First: Thick shell and thick ﬁller
+• Second: Thin shell and thin ﬁller—less palpable, but higher rupture rate
+• Third: Thick reinforced shells, thick gel
+• Fourth: Reﬁned, thinner shells and higher-quality gels (currently used)
+• Fifth: Cohesive gel, form-stable devices
+Table 51.1 Generations of Silicone Gel-Filled Breast Implants
+Implant Generation Production Period Characteristics
+First 1960s Thick shell (0.25 mm average)
+Thick viscous gel
+Dacron patch
+Second 1970s Thin shell (0.13 mm average)
+Less viscous gel
+No patch
+Third 1980s Thick, silica-reinforced barrier coats shells
+Fourth 1992–present Stricter manufacturing standards
+Reﬁned third-generation devices
+Fifth 1993–present Cohesive silicone gel-ﬁlled devices
+Form-stable devices (Adapted from Adams WP Jr, Mallucci P. Breast augmentation. Plast Reconstr Surg 2012; 130:598e–612e.)
+INDICATIONS14
+■ Enhance breast shape and volume
+■ Improve body image, symmetry, and balance
+■ Help clothes ﬁt better
+■ Provide the appearance of a breast lift and increased cleavage
+■ Rejuvenation after postpartum deﬂation
+CONTRAINDICATIONS
+■ Body dysmorphic disorder
+■ Psychological instability
+■ Responding to peer, spousal, or parental pressure
+■ Attempting to salvage marriage or relationship, or to ﬁnd husband
+■ Patient <18 years old
+■ Signiﬁcant breast disease (severe ﬁbrocystic disease, ductal hyperplasia, high-risk breast cancer)
+■ Collagen vascular disease
+PATIENT EVALUATION
+MEDICAL HISTORY
+■ Personal history of breast disease or cancer
+■ Family history of breast disease or cancer
+■ Pregnancy history: Breast size before, during, and after; plans for future children
+<<p.720>>
+■ Mammography
+• American Cancer Society Guidelines for Breast Cancer Screening recommend yearly mammograms for average-risk patients starting at age 40.13 In high-risk patients including patients with the BRCA mutation, screening magnetic resonance imaging (MRI) is recommended15,16
+■ Current breast size
+■ Desired breast size
+PHYSICAL EXAMINATION
+■ Cancer screening: Masses, dimpling, discharge, and lymph nodes
+■ Skin quality: Tone, elasticity, striae
+■ Asymmetries: Chest wall, scoliosis, and breast
+• Diﬀerence in breast volume
+• Diﬀerence in inframammary fold (IMF) height
+• Diﬀerence in nipple-areola complex (NAC) height
+■ Ptosis (see Chapter 52)
+• Mild ptosis is improved by augmentation
+• Moderate to severe ptosis likely requires mastopexy
+■ Measurements (patient sitting up straight)
+• Height, weight, body frame (small to large)
+• Sternal notch to nipple distance (SN-N)
+• Nipple to IMF distance (N-IMF) during stretch
+• Base width (width of breast base)
+• Parenchymal coverage (pinch test)
+▶ Superior pole
+▶ Lower pole
+• Anterior pull skin stretch (centimeters of stretch from resting to maximal projection with pull at edge of areola)
+• Parenchymal ﬁll (percentage of skin envelope ﬁlled by parenchyma)17
+■ Doctor and Patient Discussion
+• Discuss potential undesirable aspects of surgery prior to the planned operation: Palpability of implant, rippling, malposition, implant leak, capsular contracture, loss of nipple sensation, diﬃculty breast-feeding, need for revision/reoperation, BIA-ALCL18,19
+• Patients have better understanding of the potential complications which leads to higher patient satisfaction
+IMPLANT CHOICE
+VOLUME
+■ Patient’s preference
+• Sizers are placed in bra to establish desired volume (rough estimate, not entirely accurate)
+• Photos of other women may help to establish shape and contour desires and unify the surgeon’s and patient’s expectations
+• Digital imaging: Three-dimensional imaging is gaining popularity as ease of use and surgeon’s familiarity increase. This may be the best tool to align expectations of the surgeon and patient20
+<<p.721>>
+CAUTION: The above-mentioned criteria do not guarantee postoperative results. This should be explicitly stated and documented.
+■ Surgeon’s experience
+• 125–150 mL to increase by one cup size
+• Larger body frames may require larger implant volumes to increase cup size
+■ Breast analysis
+• “High ﬁve system”17
+▶Objective measures to determine optimal implant and volume
+▶Volume based on breast base width
+▶Add or subtract volume based on skin stretch, breast envelope ﬁll, and
+N-IMF distance
+▶ Proven system with excellent reported results and low complication and reoperation rate
+■ Intraoperative breast sizers
+• The use of intraoperative breast sizers intraoperatively can assist in achieving a superior result; however, they may put the patient at a higher risk of complications (infection)21
+■ Pitfalls of large implant volume
+• Using an implant that is too large for the breast envelope will cause irreversible damage to the surrounding parenchyma
+• Atrophy and thinning of both parenchyma and skin will occur
+• Increased palpability may result
+• Traction rippling occurs over time, especially laterally and inferiorly
+TIP: To create a long-lasting result, harmony between patient’s desires and what the tissue characteristics and envelope will allow is essential.
+FILLER TYPES
+■ Saline
+• Advantages
+▶Adjusts quickly to body core temperature
+▶Leaks are safely absorbed by body
+▶Easier to adjust for size and correct breast asymmetry
+• Disadvantages
+▶ Wrinkling
+▶ Leaks lead to complete deﬂation
+▶ Less natural feel
+■ Silicone
+• Advantage
+▶ More natural feel than saline
+• Disadvantages
+▶ Slow to adjust to body core temperature (e.g., implants remain cold after swimming)
+▶ Rupture may cause local inﬂammation and granulomas
+• Construction
+▶ Silicone shell with silicone ﬁller
+▶ Silicone: Polymer of dimethylsiloxane; longer chains lead to increased viscosity
+<<p.722>>
+SURFACE
+■ Most commonly used implants in the United States are smooth-walled round implants.22
+■ Textured
+• Advantages
+▶ Lower contracture rates in a subglandular plane (surface disorients collagen deposition)23–25
+▶ Less migration and implant rotation
+▶ Submuscular pocket placement likely equilibrates contracture risk between smooth and textured24
+• Disadvantages
+▶ Thicker shells
+▶ More palpable
+▶ Traction rippling
+▶ Associated with BIA-ALCL26
+• Technique
+▶ Intraoperative positioning of implant is critical because textured surface resists migration or movement in pocket; base must be properly oriented along IMF
+■ Smooth
+• Advantages
+▶ Thinner capsule formed
+▶ Less palpable: Preferable for patients with thin coverage
+• Disadvantage
+▶ Slightly higher contracture rates (especially in subglandular pocket)25
+■ Polyurethane (PU)-covered (no longer available in the US)
+• Advantage
+▶ Dramatically low contracture rates (<1% over 10 years)
+• Disadvantage
+▶ Pulled from U.S. market because PU breaks down as a carcinogenic compound (although levels likely insigniﬁcant)
+• Construction
+▶ PU coating separates over weeks to months and becomes incorporated into the capsule, helping to disperse contractile forces
+▶ Textured implants were developed to mimic the eﬀect of PU on the capsule
+DIMENSION/SHAPE
+■ Round (circular implant): Most commonly used in the United States
+• Low proﬁle
+• Moderate proﬁle
+• Moderate-plus proﬁle
+• High proﬁle
+▶ Increased projection for given base width at each level of projection27
+▶ Increased volume for given base width
+■ Anatomic (implant height diﬀerent from width)
+• Designed to give more natural breast shape
+• Increased implant height and projection for a given base width
+• Upper pole tapered; fuller lower pole, reducing upper pole collapse and ﬁlling lower pole of breast
+• Disadvantage: Must be oriented properly and symmetrically
+• Most textured to maintain position
+<<p.723>>
+NOTE: Anatomic implants have regained national interest with the advent of com- mercially available “form-stable” implants that maintain their shape once placed with a breast pocket. Form-stable implants oﬀer the advantage over cohesive gel of not drastically changing shape when the patient stands. Upper pole ﬁll is maintained re- gardless of gravity or compressive forces. Gel implants augment and conform to the existing soft tissue envelope, whereas form-stable, shaped implants force the soft tis- sue envelope to conform around the implant’s shape.
+INCISION CHOICE28 (Table 51.2)
+Generally, using the inframammary or periareolar incision will provide the best exposure for the surgeon but result in a scar on the breast.18
+Table 51.2 Incision Options for Breast Augmentation
+Factor Axillary Periareolar Inframammary Transumbilical*
+Implant Plane
+Submuscular + + + –
+Subglandular – + + +
+Implant Type
+Saline, round + + + +
+Saline, shaped – + + –
+Silicone, round or shaped – + + –
+Preoperative Breast Volume
+High (>200 g) + + + +
+Low (<200 g) + + – +
+Preoperative Breast Base Position
+High + + + +
+Low – + + +
+Breast Shape
+Tubular — + — —
+Glandular ptosis + + + +
+Ptosis (grades I and II) – + – –
+Areolar Characteristics
+Small diameter + — + +
+Light or indistinct + – + +
+Inframammary Fold
+None + + — +
+High + + – +
+Low + + + +
+Secondary Procedure – + + –
+*Included for completeness, but generally not recommended.
++, Applicable; –, not generally recommended. (Adapted from Hidalgo DA. Breast augmentation: choosing the optimal incision, implant, and pocket plane. Plast Reconstr Surg 2000; 105:2202–2206.)
+<<p.724>>
+INFRAMAMMARY FOLD
+■ Advantages
+• Well hidden with mild ptosis or well-deﬁned IMF
+• Best control of pocket development
+• Can avoid contact with breast ducts, which are colonized by bacteria, theoretically reducing the risk of bioﬁlm formation and capsular contracture
+■ Disadvantage
+• Visible scar on breast (if not planned properly)
+■ Technique
+• Place incision at planned new IMF location, which may be lower than the preoperative IMF
+• The new, postoperative IMF is best determined using the high ﬁve system17
+• Keep most of the incision lateral to nipple because it is more visible when placed medially
+TIP: This incision is commonly 5 cm in length for placement of silicone implants.
+By creating a line along the breast meridian the surgeon can place the incision along the IMF, drawn from 1 cm medial to the meridian to 4 cm lateral. This is a safe way to place the incision in the appropriate location.
+PERIAREOLAR
+■ Advantages
+• Well hidden at interface of NAC and skin
+• Good access if diameter of areola is >3.5 cm
+• No decreased nipple sensation compared with IMF technique29
+■ Disadvantages
+• May traverse and scar a cancer-prone organ
+• White or hypopigmented scar when placed within areola
+• May cause indented scar if layers not repaired in meticulous fashion
+• Potential for visible scarring, especially risky if patient prone to hypertrophic scarring
+• Contamination theory suggests possible increased rate of capsular contracture from ductal bacteria30–32
+■ Technique
+• Place around the lower half of the areola within areolar fade or at the junction of the areola and breast skin
+▶ Create a stair-step dissection
+♦ Cut through skin and dissect inferiorly, following the subcutaneous plane to the inferior edge of the breast mound, then create a pocket
+♦ This technique is preferred because less parenchyma is disrupted, and layered closure allows a discontinuous tract from the skin to the implant
+TRANSAXILLARY
+■ Advantage
+• No breast scar
+■ Disadvantages
+• Potential scar visibility when sleeveless and raising arms
+• Diﬃcult to insert silicone implants
+<<p.725>>
+■ Technique
+• Although it was a blind procedure in the early 1970s, now it is signiﬁcantly advanced by endoscopic technique33,34
+• Make 2–3 cm horizontal incision at highest point of axilla, 1 cm behind border of pectoralis. Dissect medially in superﬁcial subcutaneous plane, and continue to posterolateral border of pectoralis, incising vertically to enter subpectoral or subglandular plane
+TIP: Avoid deep dissection in axilla; intercostobrachial and medial brachial cutaneous nerves are vulnerable.
+TRANSUMBILICAL
+■ Advantage
+• Scar hidden and distant from breast
+■ Disadvantages
+•Diﬃcult, blind dissection
+•High or asymmetrical placement
+•Diﬃcult to make adjustments or corrections
+•Can only use saline implants
+■ Technique
+• Blind dissection from superior umbilical incision through inferomedial breast; expander or implant sizer inﬂated to create pocket, then replaced with permanent implant
+POCKET PLANE AND DISSECTION (Fig. 51.1)
+SUBGLANDULAR
+■ Advantages
+• Good projection and shape
+• Prevents distortion in active patients
+■ Disadvantages
+• Higher contracture rate24,25
+• Implant edges may be palpable
+• Interference with A B C mammography35
+■ Contraindication: Thin
+Fig. 51.1 Implant location. A, Subglandular augmentation. parenchymal coverage B, Completely submuscular augmentation. C, Biplanar (upper pole pinch test augmentation. (From Nahai F. The Art of Aesthetic Surgery:
+<2 cm) Principles and techniques, 2nd ed. St Louis: Quality Medical
+■ Technique Publishing, 2011.)
+• Dissection on top of pectoralis major but deep to the breast gland
+<<p.726>>
+SUBPECTORAL
+■ Advantages
+• Lower contracture rates24,25
+• Thick soft tissue coverage
+• Good preservation of nipple sensation
+■ Disadvantage
+• Potential animation deformity during pectoralis contraction
+■ Incidence of animation deformity varies with the median percentage of 58%36
+■ However, utilizing the dual-plane technique or the triple-plane technique can reduce the rates to 30 or 33%, respectively37,38
+• Lateral displacement of implant over time
+• Diﬃcult to control upper pole ﬁll
+■ Relative contraindication
+• Muscular or active patient
+■ Technique
+• Dissection below pectoralis major but above pectoralis minor
+• Does not disrupt inferior attachments of pectoralis if “total submuscular”
+• Elevates the anterior border of the serratus muscle
+• Rarely performed unless the patient has extremely thin lower pole coverage
+• High risk of disrupting the IMF18
+BIPLANAR (DUAL PLANE)39
+■ Advantages
+• Subpectoral coverage of upper pole
+• Thick soft tissue coverage
+• Low contracture rate
+• Less implant displacement at rest and during pectoralis contraction
+• Allows implant to be positioned along IMF
+• Increases implant–parenchymal interface, which expands lower pole and prevents double-bubble deformity
+• Allows nipple to lie at the most projecting part of implant
+■ Disadvantage
+• Usually restricted to IMF incision when performing dual plane II and III
+■ Contraindication
+• IMF pinch test <0.4 cm: Requires complete retromuscular pocket placement
+■ Rationale
+• If implant is completely submuscular (no dual plane), the complete muscle coverage restricts expansion of inferior pole, forcing implant superiorly and laterally
+• Especially with ptotic and loose breast parenchyma, breast tissue may slide inferior to the axis of the implant while implant remains ﬁxed higher on the chest wall, causing a type A double-bubble deformity (Waterfall deformity)
+• The inferior pectoralis attachments are released, and some superior pectoralis retraction occurs. This maximizes implant contact with lower pole breast parenchyma, with the advantage of upper pole coverage by the pectoralis.
+Further, releasing some attachments between the parenchyma and pectoralis allows the parenchyma to stretch and glide over the implant to be centered over the point of maximal projection
+<<p.727>>
+TIP: Do not release the sternal attachments of the pectoralis because it will cause window-shading and decrease implant coverage.
+■ Types (Fig. 51.2)
+• Dual plane I39
+▶ Pectoralis released along IMF in addition to subpectoral dissection
+▶ Used for most typical breasts
+▶ Criteria
+PARENCHYMA-MUSCLE PECTORALIS MUSCLE PECTORALIS MUSCLE
+INTERFACE SEPARATION DIVISION POSITION RELATED TO
+IMPLANT
+No division
+Type I
+Parenchyma Complete division Type I
+No PM interface separation along IMF
+Type II
+No division
+Type II
+PM interface separation Complete division to inferior edges of areola along IMF
+Type III
+No division
+Type III
+Complete division
+PM interface separation along IMF to inferior edges of areola
+Fig. 51.2 Dual-plane augmentation techniques. The extent of dissection at the parenchyma– muscle interface (left), the position of the inferior edge of the divided pectoralis origins (center), and the position of pectoralis relative to the implant (right) are shown. (PM,
+Parenchyma-muscle.) (Adapted from Tebbetts JB. Dual-plane breast augmentation: optimizing implant-soft-tissue relationships in a wide range of breast types. Plast Reconstr Surg 2001;
+107:1255–1272.)
+<<p.728>>
+♦ All breast above IMF (no ptosis)
+♦ Tight attachment of parenchyma to pectoralis
+♦ Minimally stretched lower pole (4–6 cm from NAC to IMF)
+• Dual plane II39
+▶ In addition to release of pectoralis along IMF and subpectoral dissection, the pectoralis is separated from breast parenchyma to the level of inferior
+NAC
+▶ Criteria
+♦ Most breast above IMF
+♦ Loose parenchymal–pectoral attachments
+♦ Moderate lower pole stretch (5.5–6.5 cm from NAC to IMF)
+• Dual plane III39
+▶ Released as for dual plane II, but separation of pectoralis from parenchyma is continued to level of superior NAC
+▶ For glandular ptotic or constricted breasts
+▶ Criteria
+♦ At least a third of breast below IMF
+♦ Very loose parenchymal–pectoral attachments
+♦ Marked lower pole stretch (7–8 cm from NAC to IMF)
+♦ Can be used for grade 1 or mild grade 2 ptosis
+♦ Lower pole constricted
+▶ Constricted breast
+♦ Use radial and concentric scoring through breast parenchyma
+TREATMENT OF THE INFRAMAMMARY FOLD
+■ Appropriate IMF height centers the axis of the implant behind or just below the
+NAC
+• N-IMF length should correspond to implant volume, approximately17:
+▶ 7 cm at 250 cc
+▶ 8 cm at 300 cc
+▶ 8.5 cm at 350 cc
+▶ 9 cm at 375 cc
+▶ 9.5 cm at 400 cc
+■ Areola-to-IMF distance: Should approximate radius of implant and half of breast base width
+TIP: IMF can be carefully lowered when a significant discrepancy exists between implant size and N-IMF distance, or with asymmetry. This is done with minimal sharp dissection and mostly blunt stretching of the IMF fascial planes.
+If complete disruption of the native IMF occurs, complete reconstruction with suture technique is needed.
+TECHNICAL POINTS40
+■ Use of a deﬁned process for breast augmentation can improve outcomes41,42:
+• Four Deﬁned Steps41:
+▶ Structured patient education and informed consent
+<<p.729>>
+▶ Tissue-based preoperative planning
+▶ Reﬁned surgical technique
+▶ Structured postoperative instructions
+■ Ideal breast43,44
+• Mildly concave upper pole
+• Convex lower pole
+• Nipple points 20 degrees superiorly from a horizontal plane
+• 45:55 upper pole to lower pole ratio
+■ Perioperative antibiotics (ﬁrst-generation cephalosporin 30–59 minutes before incision)
+■ Precise dissection
+■ Meticulous prospective hemostasis
+■ Hand-switched monopolar cautery
+■ Talc-free gloves
+■ Antibiotic irrigation
+• Triple antibiotic solution (TAB)25
+▶ Mix 50,000 units bacitracin, 80 mg gentamicin, and 1 g cefazolin in 500 cc normal saline solution (soak pocket 5 minutes)
+• In 2017, U.S. FDA removed the betadine warning on the Directions for Use (DFU) of breast implants, thereby allowing pocket irrigation and implant irrigation with povidone-iodine solution45,46
+▶ Mixture of 50 mL povidone-iodine, 1 g of cefazolin, and 80 mg of gentamicin in 500 mL of sterile saline was found to eliminate all organisms in vitro commonly identiﬁed in breast implant pockets47,48
+▶ Hypochlorous acid (HOCl) has recently emerged as a breast pocket irrigant, which is naturally produced by our white blood cells in minute quantities and when used as an irrigant, provides antimicrobial activity without risks of cytotoxicity to ﬁbroblasts49,50
+■ Deep closing sutures placed before inserting implant, with knots away from implant
+■ Skin wiped with antibiotic solution
+■ Gloves changed before insertion of permanent implant
+■ “No-touch technique”: Minimizes implant contamination from skin51
+■ For saline implants, sterile saline injected through closed system
+■ Incisions must be extended by up to 1 cm when using form-stable implants to permit their insertion13
+POSTOPERATIVE CARE
+MEDICATIONS
+■ Acetaminophen or ibuprofen is preferred for routine pain control
+■ The addition of intercostal nerve blocks can lead to reduced narcotic demand in the immediate postoperative period52–54
+■ Narcotics are only given as needed for severe pain
+■ Carisoprodol (Soma, Vanadom) may help pectoralis relax
+■ Diazepam (Valium) or similar anxiolytics may also be useful for pectoralis relaxation
+<<p.730>>
+■ Postoperative antibiotics are of no proven beneﬁt, but some surgeons do prescribe them. (Some consider the ﬁeld to be clean-contaminated by bacteria from breast secretory glands)
+BRASSIERE AND DRESSING
+■ Steri-Strips, Dermabond, or Prineo System (Ethicon, Cincinnati, OH) for 2 weeks, or until it falls oﬀ
+■ Brassiere optional; no underwire or push-up bras for 6 weeks
+ACTIVITY
+■ Implant displacement exercises
+• Push implant medially and superiorly
+• Begin on postoperative day 3 or when not painful for patient
+• Ten pushes, three times a day for 1 month, then once daily
+■ Aerobic exercise after 2 weeks
+■ Heavy lifting after 6 weeks
+■ Surveillance of silicone implants for rupture
+• As per the FDA, an MRI should be done 3 years after implant placement and subsequently every 2 years55,56
+COMPLICATIONS (Table 51.3)
+CAPSULAR CONTRACTURE
+■ The body naturally forms capsules around all implants. Capsular contracture is capsular tightening and compression that distort the implant
+■ Baker classiﬁcation system
+• I: Normal, soft, nonpalpable implant
+• II: Palpable, minimally ﬁrm to touch, not visible
+• III: Visible, easily palpated, and moderately ﬁrm
+• IV: Painful, hard, and breast distorted
+■ Etiologic factors
+• Subclinical infection31,48,57–59
+▶ Correlation well established, but causal relationship uncertain
+▶ Staphylococcus epidermidis most common, but many other types of bacteria implicated
+• Hypertrophic scar/inﬂammatory process hypothesis
+▶ Talc and operative towel ﬁbers have been found within histologic studies of capsules60
+▶ Foreign body reaction is thought to be a possible cause61
+■ Time course
+• Most early contractures occur within 2 years62
+• Late occurrence may be secondary to systemic bacterial seeding or capsular maturation
+■ Historical rates and risk factors before 1992 FDA ban
+• Pocket location61
+▶ Subglandular: 32% contracture rate
+▶ Subpectoral: 12% contracture rate
+<<p.731>>
+Table 51.3 Complications from Silicone Breast Implants at Allergan 10-Year Follow-up
+Compared to Mentor 8-Year Follow-up and IDEAL IMPLANT 6-Year Follow-up and Sientra
+10-Year Follow-up
+Primary Augmentation Revision Augmentation
+Allergan Natrelle^
+-Capsular contracture 19.4% 27.5%
+-Reoperation 36.1% 46.0%
+-Implant removal 20.8% 32.4%
+-Rupture 10.1% 6.3%
+Mentor Memory Gel^
+-Capsular contracture 10.9% 24.1%
+-Reoperation 20.1% 37.8%
+-Implant removal 7.3% 21.1%
+-Rupture 13.6% 15.5%
+IDEAL Implant*
+-Capsular contracture 5.7% 11.5%
+-Reoperation 27.6% 39.3%
+-Implant removal 14.7% 37.8%
+-Rupture 6.8% 2.6%
+Sientra#
+-Capsular contracture 12.9% 13.7%
+-Reoperation 24.0% 38.8%
+-Implant removal N/A N/A
+-Rupture 7.8% 5.2%
+^ Adapted from FDA. https://www.fda.gov/media/80685/download
+* Adapted from Nichter LS, Hardesty RA, Anigian GM. IDEAL IMPLANT structured breast implants: core study results at 6 years. Plast Reconstr Surg 2018;142(1):66–75.
+# Adapted from Stevens WG, Calobrace MB, Alizadeh K, Zeidler KR, Harrington JL, d’Incelli RC. Ten-year core study data for Sientra’s Food and Drug Administration–approved round and shaped breast implants with cohesive silicone gel. Plast Reconstr Surg 2018;141(4S):7S.
+• Filler63
+Silicone: 50% contracture rate
+▶
+Saline: 16% contracture rate
+▶
+• Implant surface23,64 (Fig. 51.3)
+▶ Smooth: 58% contracture rate
+▶ Textured: 11% contracture rate
+■ Current data AFTER FDA reinstatement in 200665 (Table 51.3)
+• With signiﬁcantly lower contracture rates, data have shown less correlation between implant texture, ﬁller, and pocket choice
+• Saline trial: 2009, Mentor Corporation (Santa Barbara, CA)66
+▶ 4.2% contracture rate with primary augmentation
+▶ 29% contracture rate with primary reconstruction
+<<p.732>>
+70
+Smooth
+60
+Textured
+50
+% Contracture
+40
+30
+20
+10
+0
+1 2 3 4 5 6 7 8 9 10
+Years
+Fig. 51.3 Development of subglandular capsular contracture in smooth versus textured implants at 10 years. (Adapted from Collis N, Coleman D, Foo IT, et al. Ten-year review of a prospective randomized controlled trial of textured versus smooth subglandular silicone gel breast implants. Plast Reconstr Surg 2000; 106:786–791.)
+• Saline trial: 2004, Inamed (Allergan) Corporation (Irvine, CA)67
+7.2% contracture rate with primary augmentation
+▶
+12.5% contracture rate with primary reconstruction
+▶
+• Silicone premarket approval data for Allergan 10 year Study and Mentor 8 year
+Study, is listed above in Table 51.368
+■ Treatment
+• Capsulectomy
+▶ Indications69
+♦ Baker III or IV classiﬁcation
+♦ Calciﬁed or thick capsule
+♦ Ruptured silicone implant
+♦ Silicone granulomas
+♦ Infection around implant
+♦ Polyurethane implant
+♦ Previous implant needs to be replaced with larger-volume implant
+♦ New plane needed (e.g., subglandular changes to subpectoral)
+♦ If primary plane was subpectoral, a neosubpectoral pocket may be used70,71
+○ This allows creation of a new pocket posterior to the muscle for control of pocket size and minimal trauma
+▶ Advantages
+♦ Low contracture recurrence
+♦ Removal of potential contaminants
+▶ Disadvantages
+♦ Hemostasis more diﬃcult
+♦ Anteriorly: Thins soft tissue coverage
+♦ Posteriorly: Risk of pneumothorax (in case of previous subpectoral implant)
+▶ Technique
+♦ Subglandular plane: Complete capsulectomy is preferred in the subglandular plane, but caution is needed anteriorly with thin soft tissue coverage
+<<p.733>>
+♦ Subpectoral/dual plane: Anterior capsulectomy alone and posterior scoring or curettage; posterior capsule densely adherent to chest wall; risk of entering chest cavity
+CAUTION: Posterior capsulectomy in subpectoral or dual-plane augmentations should be approached with extreme caution and only performed if required for calciﬁcations or gross silicone contamination. Curettage of the posterior capsule creates a rough surface to facilitate adherence of the potential space and is often adequate.
+• Open capsulotomy
+▶ Controlled scoring through capsule, concentric and radial
+▶ 37–89% recurrence
+• Closed capsulotomy
+▶ Manual external compression in an attempt to break capsule
+▶ Not recommended because of risk of implant rupture and bleeding
+▶ 31–80% recurrence
+• Breast massage and displacement exercises
+• Exercise (early, <2 weeks postoperatively)
+▶ This is a preventative measure that is commonly employed
+• Pharmacotherapy
+▶ Leukotriene inhibitors (e.g., montelukast [Singulair]): Some eﬀect on prevention and improvement of contracture72
+CAUTION: Montelukast has been associated with rare liver toxicity.
+▶ Papaverine hydrochloride (Pavabid)
+▶ Oral vitamin E
+▶ Intraluminal steroids: Reduced contracture but higher rate of implant rupture, skin erosion, atrophy, and ptosis; not recommended
+▶ Cyclosporine (Neoral, Sandimmune), mitomycin C (Mutamycin)
+LEAKAGE OR RUPTURE
+■ Historical rupture rates
+• Saline: 1% per year
+• Silicone65,73
+Mentor MemoryGel implant rupture rates in 8 years
+▶
+13.6% for primary augmentation
+♦
+♦ 15.5% for revision augmentation
+▶ Allergan Natrelle implant rupture rates in 10 years
+♦ 9.3% for primary augmentation
+♦ 5.4% for revision augmentation
+▶ Sientra cohesive gel implants in 8 years
+♦ 6.4% for primary augmentation
+♦ 5.2% for revision augmentation
+• Essentially both silicone and saline implants rupture at approximately 1% per year with fourth- and ﬁfth-generation implants
+■ Etiologic factors
+• Fold ﬂaw
+• Underﬁlling
+• Manufacturing ﬂaws
+<<p.734>>
+• Technical errors
+• Higher problem rates with thin-shell implants (second generation)
+■ Diagnosis
+• Examination
+▶ Asymmetry
+▶ Obvious deﬂation (less obvious with silicone)
+• Radiographs
+▶ Mammogram: Low sensitivity, moderate speciﬁcity, low expense
+• Ultrasound
+▶ Findings: Snowstorm, stepladder appearance
+▶ Moderate sensitivity, moderate speciﬁcity, moderate expense
+• MRI
+▶ Findings: Linguine sign—sine qua non for intracapsular rupture
+▶ High sensitivity, high speciﬁcity, high expense
+■ Treatment
+• Treat as soon as possible to prevent further distortion of the deﬂated breast, contraction of the capsules, and local inﬂammation and granulomas from silicone leakage
+• Remove implant and residual implant material
+• Perform capsulotomy and capsulectomy as needed
+• Implant may require replacement
+CAPSULAR CALCIFICATIONS74
+■ Related to implant age
+■ 0% occurrence for implants <10 years old
+■ 100% occurrence for implants >23 years old
+■ Remove by capsulectomy
+NIPPLE SENSATION
+■ Permanent sensory change: 15% of patients
+HEMATOMA
+■ Rare: 0.5% of patients
+CLINICAL INFECTION OF IMPLANT
+■ Rare: <1% of patients
+■ Usually requires implant removal
+ASYMMETRY
+■ Almost universal
+■ Need to set levels of expectation with patient preoperatively
+MIGRATION AND TISSUE CHANGES
+■ Bottoming out
+• Increased N-IMF distance, greater than half of base width
+• Related to poor tissue characteristics, large implant size, and over-dissection of
+IMF
+■ Double-bubble deformity type A (waterfall deformity)
+• Implant is Above breast mound
+<<p.735>>
+• Implant is held high on chest wall by total pectoral coverage or contracture, and loose parenchyma slides oﬀ pectoral muscles inferior to axis of the implant
+• The dual-plane approach helps to prevent this deformity
+■ Double-bubble deformity type B
+• Implant is Below breast mound
+• With signiﬁcant over-dissection of IMF, implant can slide caudal to the breast mound and create a second IMF below the native IMF and breast mound
+• The native IMF will remain as a constricting band of soft tissue that compresses the implant and surrounding tissue to create the classic double bubble
+CANCER SURVEILLANCE
+■ Implants cause interference with normal mammogram imaging
+■ Eklund mammogram views displace breast and implant to increase parenchymal imaging after breast augmentation
+■ Patients with subglandular breast implants were associated with more advanced breast tumors when discovered by self-palpation75
+■ With appropriate imaging, no increased risk for cancer is found76; diagnosis not delayed; no diﬀerence in survival or recurrence35,77
+BREAST IMPLANT–ASSOCIATED ANAPLASTIC L ARGE CELL LYMPHOMA (BIA-ALCL)77–79
+■ As of January 5th 2020, 733 US and Global medical device reports have been submitted to the FDA regarding BIA-ALCL80 up from just 11 in 2006 and 573 unique conﬁrmed cases worldwide26
+■ Median time to diagnosis is 9 years although some have presented as early as 4 months81
+■ Etiology: Current studies suggest that chronic inﬂammation coupled with bioﬁlms and bacterial growth chronically stimulate the immune system, speciﬁcally T-cells potentially leading to BIA-ALCL82
+■ Ralstonia spp. were initially postulated as the potentially causative organism but further research is ongoing looking at the role of genetic predisposition (JAK1 &
+STAT3 genes) coupled with an allergic response, bacteria, or a yet-to-be-identiﬁed factor26,83
+■ This bioburden is thought to be associated with textured implants
+■ The baseline risk of breast ALCL is 1:1,000 to 1:30,000 in patients with textured implants79 depending on manufacturing technique
+■ All texturing is not equal84:
+• Mentor: Utilizes negative imprinting or stamping of surface
+• Sientra: Utilizes ammonium carbonate and heat
+• Allergan: Utilizes sodium chloride crystals that are washed oﬀ to create texturing85
+■ Most common presenting symptoms: Swelling, pain, erythema86
+■ Consider this diagnosis with late-presenting peri-implant seromas
+■ Fluid should be submitted for cytologic evaluation with Wright-Giemsa-stained smears and cell block immunohistochemistry testing for cluster of diﬀerentiation (CD30) and anaplastic lymphoma kinase (ALK) markers
+• CD30 is a member of the TNF family and a transmembrane cytokine receptor
+<<p.736>>
+■ At this time, no reported cases of ALCL have been reported in patients only exposed to smooth breast implants
+■ The FDA should be notiﬁed of any conﬁrmed cases of ALCL
+■ Overall prognosis for patients with BIA-ALCL remains excellent with treatment
+■ Treatment consists of complete capsulectomy with implant removal and possible additional chemotherapy and/or radiation87
+■ No current role for prophylactic breast implant removal (even if textured)
+KEY POINTS
+☑ Early mammograms are recommended for patients undergoing breast surgery (by age 30–35 years).
+☑ Eklund mammographic views improve radiographic imaging of breast tissue after augmentation.
+☑ It is important to note asymmetries during preoperative evaluations and discuss these with the patient. If there are asymmetries before surgery, there will be asymmetries afterward.
+☑ Mild ptosis is improved with augmentation. However, when the N-IMF distance is >9.5 cm, the patient will likely need concomitant mastopexy.
+☑ Subglandular augmentation is not recommended with thin upper pole coverage (superior pole pinch test is <2 cm).
+☑ The dual-plane technique takes advantage of extra upper pole pectoralis coverage while maximizing the implant–parenchymal interface in the lower pole. This can also help to prevent double-bubble deformity.
+☑ Larger implants increase long-term detrimental eﬀects on the breast.
+☑ Textured implant surfaces are hypothesized to disorient collagen deposition, thereby potentially reducing contracture rates. The main indication for textured implants is to reduce mobility within the breast pocket.
+☑ Bacterial contamination is likely one of the main etiologic factors for capsular contracture.
+☑ Triple antibiotic irrigation and other techniques reduce contracture rates.
+☑ Late/delayed seroma should always be evaluated for BIA-ALCL.
+☑ MRI is the most sensitive and speciﬁc test for implant rupture or leakage.
+☑ The risk for morbidity or mortality from breast cancer is not higher in breast implant patients.

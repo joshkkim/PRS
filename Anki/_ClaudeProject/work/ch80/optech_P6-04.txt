@@ -1,0 +1,153 @@
+### Op Tech ch. P6-04: Drainage of Septic Flexor Tenosynovitis (PDF pp.4280-4290, optech3)
+<<p.4280>>
+4Drainage of Septic Flexor
+CHAPTER
+Tenosynovitis
+John R. Lien and Kevin C. Chung
+DEFINITION
+■ Pyogenic flexor tenosynovitis is a bacterial infection in the flexor tendon sheath of the fingers or the thumb.
+ANATOMY
+■ The flexor tendon sheath extends from the A1 pulley to the distal interphalangeal joint (FIG 1).
+■ The thumb flexor tendon sheath and radial bursa are contiguous.
+■ The small finger flexor tendon sheath and ulnar bursa are contiguous.
+■ The radial and ulnar bursae communicate through the space of Parona, which lies between the fascia of the pronator quadratus and flexor digitorum profundus tendon sheath.
+PATHOGENESIS
+■ Most infections are caused by a penetrating injury to the tendon sheath.
+■ The most common organism responsible for disease is Staphylococcus aureus.1
+<<p.4281>>
+FIG 1 • Flexor tendon sheaths of the hand. There is potential communication between the thumb and small finger sheaths with the radial and ulna bursae, respectively.
+■ Hematogenous disease can be caused by disseminated gonococcal infection.
+■ Inoculated bacteria use the synovial fluid within the sheath as nutrition.
+■ Bacterial growth leads to increased volume and pressure within the tendon sheath.
+■ Horseshoe abscess: Thumb or small finger flexor tenosynovitis can extend proximally into the space of Parona and track back up distally the opposite side flexor sheath.
+NATURAL HISTORY
+■ Left untreated, the infection creates adhesions within the tendon sheath,
+<<p.4282>> resulting in stiffness and loss of tendon gliding.
+■ Increased pressure obstructs extrinsic vincular blood supply to the tendon, contributing to tendon necrosis and rupture.
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ History of penetrating trauma. Evaluate for puncture wound on the palmar aspect of the digit.
+■ Assess the timing of injury and onset of symptoms.
+■ Diagnosis is clinical. Kanavel’s four cardinal symptoms and signs are useful in diagnosis1:
+■ Exquisite tenderness along the flexor tendon sheath
+■ Semiflexed position of the digit
+■ Fusiform swelling of the digit
+■ Pain with passive extension of the digit
+■ Examine the thenar and hypothenar eminences to assess for proximal extension of thumb or small finger tenosynovitis.
+■ Examine the distal forearm; tenderness or fullness of the volar wrist may indicate extension to the space of Parona (FIG 2).
+IMAGING
+■ Radiographs should be obtained to assess for foreign body, pyarthrosis, or osteomyelitis.
+■ Laboratory evaluation with CBC, ESR, and CRP is helpful to monitor the disease process.
+DIFFERENTIAL DIAGNOSIS
+■ Felon
+■ Paronychia
+■ Herpetic whitlow
+■ Gout
+■ Local abscess
+■ Septic arthritis
+■ High-pressure injection injury
+<<p.4283>>
+FIG 2 • Thumb flexor tenosynovitis with extension into the space of Parona. Note swelling and erythema in radial volar forearm.
+■ Nonseptic acute flexor tenosynovitis from an inflammatory process such as rheumatoid arthritis
+NONOPERATIVE MANAGEMENT
+■ Early infection (less than 24–48 hours after inoculation) in immunocompetent patients with mild symptoms may be treated with intravenous antibiotics, immobilization, and elevation.1
+■ If symptoms do not improve within the first 12 to 24 hours of antibiotic therapy, surgical treatment is warranted.
+SURGICAL MANAGEMENT
+■ Indications for surgical management:
+■ Patients presenting with symptoms for more than 24 to 48 hours
+■ Immunocompromised or diabetic patient
+<<p.4284>>
+■ Failure of symptom improvement with nonoperative management.
+Preoperative Planning
+■ Plan for carpal tunnel decompression and extension to the distal forearm if there is concern for proximal involvement.
+Positioning
+■ Supine with hand table
+■ General anesthesia
+■ Tourniquet without Esmarch exsanguination
+Approach
+■ Closed tendon sheath irrigation is preferred for acute infections.2 The limited incisions prevent tendon desiccation and minimize postoperative scarring.
+■ Extensile open debridement of the flexor tendon sheath through a longitudinal midlateral incision is used in the setting of subacute or chronic infection with thick purulence and phlegmon. The volar skin should not be disturbed to avoid wound separation, leading to exposure of the flexor tendon sheath that will require flap coverage to avoid tendon desiccation.
+TECHNIQUES
+■ Closed Tendon Sheath Irrigation (Acute
+Presentation)
+Debridement and Exposure
+■ Thoroughly irrigate and debride any wounds.
+■ Distal exposure of the flexor tendon sheath
+■ Make a 1-cm midaxial skin incision on the noncontact side of the digit overlying the A5 pulley (TECH FIG 1A).
+■ Deepen the incision by dividing Cleland ligaments, dorsal to the neurovascular bundle.
+■ Bluntly elevate the volar flap of the incision in order to visualize the A5 pulley of the flexor tendon sheath (TECH FIG 1B).
+<<p.4285>>
+■ Incise the A5 pulley longitudinally and send any purulent or cloudy material for culture and sensitivity.
+■ Proximal exposure of the flexor tendon sheath
+■ Make a chevron or oblique incision in the palm overlying the A1 pulley (see
+TECH FIG 1A).
+■ Bluntly dissect the soft tissue overlying the flexor tendon sheath, taking care not to injure the neurovascular bundles.
+TECH FIG 1 • A. Incision markings for index finger tendon sheath exposure. B. Distal portal exposure of
+A5 pulley. The incision is dorsal to the neurovascular bundle and away from the contact surface of the distal pulp.
+■ Identify the A1 pulley.
+■ The A1 pulley does not have to be incised to perform tendon sheath irrigation. However, if there is thickened tenosynovium at this level, debride and send cultures.
+■ In the thumb, proximal exposure is performed through a thenar crease incision with release of the distal centimeter of transverse carpal ligament.
+The irrigation catheter is inserted along the flexor pollicis longus tendon.
+Tendon Sheath Irrigation
+■ Place a 16-gauge intravenous catheter or 5F pediatric feeding tube in the proximal flexor sheath under the A1 pulley.
+■ From the proximal catheter, irrigate the tendon sheath with sterile saline until the effluent is clear (TECH FIG 2). We typically irrigate at least 500 mL of
+<<p.4286>> fluid.
+■ If resistance is met, place a second catheter distally to facilitate irrigant egress.
+■ If irrigant is exiting through a debrided wound proximal to the distal catheter, irrigate thoroughly and then replace the proximal catheter in the distal aspect of the debrided wound to complete distal irrigation of the tendon sheath. Be sure that the saline is not injected into the subcutaneous tissue to avoid pressure necrosis of the soft tissue.
+Wound Management
+■ Release the tourniquet and achieve hemostasis.
+■ Place small drains such as a 0.25 in. Penrose in the proximal and distal incisions.
+TECH FIG 2 • Irrigation of flexor tendon sheath with pediatric feeding tube.
+■ Loose sutures are placed only to prevent tendon exposure and desiccation. The
+<<p.4287>> wounds should be left open otherwise.
+■ Apply a forearm-based splint with the hand in resting position.
+Open Debridement of Flexor Tendon Sheath (Subacute or Chronic Presentation)
+■ Thoroughly irrigate and debride any wounds.
+■ Make a midlateral incision from the distal interphalangeal flexion crease to the metacarpophalangeal flexion crease.
+■ Elevate a full-thickness palmar flap over the flexor tendon sheath. Extend the incision with oblique Bruner incisions distally and proximally if necessary.
+■ Identify the proximal extent of the flexor sheath system at the A1 pulley either through a separate chevron incision or by oblique proximal extension of the midlateral incision (TECH FIG 3A).
+■ Debride purulent and unhealthy appearing tenosynovium. Typically, this tissue cannot be washed away with closed sheath irrigation.
+TECH FIG 3 • A. Extensile exposure of flexor tendon sheath in setting of extensive purulence. B.
+Debridement of ruptured necrotic flexor digitorum profundus tendon.
+■ Necrotic tendon and/or pulley may need to be debrided (TECH FIG 3B).
+■ Send tissue for culture and sensitivities.
+■ Thoroughly irrigate the wound.
+Wound Closure
+<<p.4288>>
+■ Release the tourniquet and obtain hemostasis.
+■ The palmar flap may be loosely closed over the flexor tendon sheath; compared to a standard Bruner approach, the midlateral approach minimizes the risk of tendon desiccation (TECH FIG 4).
+■ Leave drains in place to allow for fluid egress.
+■ Apply a forearm-based splint with the hand in resting position.
+TECH FIG 4 • Wound closure to cover the flexor tendons.
+PEARLS AND PITFALLS
+Diagnosis ■ Prompt clinical diagnosis is essential to initiate early treatment.
+Incision ■ Plan incisions so they may be incorporated into extensile placement exposures if needed.
+■ Avoid injury to the neurovascular bundle. The digital nerve trifurcates at the distal interphalangeal joint crease.
+■ Inadequate exposure may fail to drain the infection.
+Culture ■ Obtain stains, cultures, and sensitivities for aerobic, anaerobic, fungal, acid-fast bacillus, and atypical mycobacterial organisms.
+<<p.4289>>
+■ If a hematogenous source is suspected, obtain blood cultures and gonococcal tests.
+Tendon ■ Avoid high-pressure injection if there is resistance to syringe sheath irrigation. Reposition the entrance and egress catheters if irrigation necessary.
+■ If there is extensive infection, indicated by thick phlegmon or viscous drainage from the tendon sheath, extensile exposure may be necessary.
+■ Continue irrigation until there is clear effluent.
+Postoperative ■ Return for interval irrigation and debridement if there is no clinical improvement within 24–48 h.
+POSTOPERATIVE CARE
+■ Elevate the extremity.
+■ Continue empiric antibiotics while cultures are pending. Include methicillin- resistant S aureus coverage.
+■ Remove the dressing postoperative day one and begin soaks 3 times daily.
+■ Initiate early motion of the digits to minimize stiffness.
+■ If symptoms do not improve within the first 24 to 48 hours, return to the operating room for additional irrigation and debridement.
+■ In the setting of severe infection with persistent infection and/or tendon necrosis, discuss amputation with the patient.
+OUTCOMES
+■ Patients average 70% to 80% recovery of total active motion.3
+■ Risk factors for failure of surgical treatment resulting in amputation include3:
+■ Age over 43 years
+■ Diabetes mellitus, peripheral vascular disease, or renal failure
+■ Presence of subcutaneous purulence
+■ Ischemic changes at presentation
+■ Polymicrobial infection
+COMPLICATIONS
+■ Finger stiffness
+■ Persistent infection
+■ Digital nerve injury
+■ Tendon desiccation and rupture
+<<p.4290>>

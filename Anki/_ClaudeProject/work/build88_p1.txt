@@ -1,0 +1,7 @@
+figures: {'scope': ['grabb 88', 'janis 75', 'michigan 39', 'netter 429', 'netter 430', 'netter 439', 'netter 441', 'netter 460'], 'figures': 36, 'on_card': 33, 'omitted': 3, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 88', 'janis 75', 'michigan 39'], 'tables': 6, 'on_card': 6, 'omitted': 0, 'open': 0}
+ch088: NEW 153 (stem median 105, max 155) | UPDATED 14 (text-changed 0) | FAILS 0 | WARN 0
+
+
+test import: {'new': 47, 'updated': 112, 'duplicate': 8, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 12578 KB
+exit 0

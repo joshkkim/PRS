@@ -1,0 +1,179 @@
+### Op Tech ch. P6-11: Volar Plate Arthroplasty of the Proximal Interphalangeal Joint (PDF pp.4380-4394, optech3)
+<<p.4380>>
+Section III: Joints
+Volar Plate Arthroplasty of
+11 the Proximal
+CHAPTER
+Interphalangeal Joint
+James T. W. Saunders and Amy M. Moore
+DEFINITION
+■ Volar plate arthroplasty (VPA) of the proximal interphalangeal joint (PIP) involves the elevation and advancement of the volar plate in an attempt to resurface the fractured articular region of the middle phalanx and reduce dorsal subluxation of the PIP joint.
+ANATOMY
+■ A combination of bony constraints, the volar plate and the collateral ligaments provide stability of the PIP joint (FIG 1).
+■ The concave articular surface of the middle phalanx articulates with the convex condyles of the proximal phalanx, allowing the joint to function as a hinge.
+■ The volar plate is a fibrocartilaginous structure that originates from the proximal phalanx via two strong checkrein ligaments. It inserts distally to the volar base of the middle phalanx. The volar plate resists PIP joint hyperextension.
+■ The proper and accessory collateral ligaments are the primary restraints to radial- and ulnar-directed forces. The accessory collateral ligaments, situated volarly, attach to the lateral margin of the volar plate as it crosses the joint.
+<<p.4381>>
+FIG 1 • Anatomy of proximal interphalangeal (PIP) joint.
+In this view of volar aspect of the joint, note the relationship between the volar plate and collateral ligaments. These structures create stability of the joint and are often injured with PIP joint dislocations.
+PATHOGENESIS
+■ The strong volar plate is frequently injured in dorsal PIP dislocations and/or hyperextension injuries of the PIP joint.
+■ The most common injury is avulsion of the volar plate from the base of the middle phalanx due to the strength of checkrein ligaments and attachments to the accessory collateral ligaments.
+■ The distal attachment often avulses a fragment of the base of the middle phalanx (FIG 2).
+■ Disruption of 40% to 50% of the volar articular surface of the base of the middle phalanx can lead to joint instability (ie, dorsal subluxation of the middle phalanx) requiring correction (FIG 3).1
+<<p.4382>>
+FIG 2 • A. Illustration of volar plate avulsion with dorsal
+PIP dislocation. B. The middle phalanx subluxes dorsally, creating a V deformity of the dorsal joint. C. A volar bone fragment is commonly avulsed with the volar plate (arrow).
+<<p.4383>>
+FIG 3 • Fracture stability. Fractures with 50% articular involvement are inherently unstable. Fractures with
+30% to 50% involvement are tenuous and need to be evaluated closely for instability. Fractures of less than
+30% tend to be stable.
+NATURAL HISTORY
+■ Disruption of the volar plate with or without an associated base of middle phalanx fracture can lead to2:
+■ Pain
+■ Premature degenerative arthritis
+■ Stiffness and loss of PIP joint motion
+■ Persistent dorsal subluxation of the joint
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ The most common cause of acute injury is an axial or dorsal load to the finger leading to a dorsal dislocation. The patients will often report that their finger was “jammed” or “dislocated.”
+■ Patients most often reduce the joint themselves prior to presentation.
+■ On physical examination:
+■ Patients have ecchymosis, edema, decreased range of motion, and tenderness located to the PIP joint.
+■ Repeated dorsal dislocation on flexion of the PIP joint is characteristic of a volar plate disruption.
+■ Minimal resistance to hyperextension at the PIP joint is also suggestive of volar plate injury.
+• This is best tested under anesthetic block.
+<<p.4384>>
+• Always compare to noninjured digits.
+■ Acute or chronic development of a swan-neck deformity can suggest a volar plate injury.
+IMAGING
+■ Appropriate preoperative radiographic imaging of the affected finger is important to assess bony injury. These include AP and lateral radiographs (FIG
+4A–C).
+■ Radiographs in both flexion and extension allow the stability of the joint to be assessed when volar base of middle phalanx fractures exist.
+■ Preoperative live fluoroscopy is also useful to further assess stability of the joint in real time.
+■ Complex fractures can be evaluated with a high-resolution CT to evaluate bony fragment size and location (FIG 4D).
+■ In cases of acute or chronic instability without an underlying fracture, signs of arthritic damage or malalignment should be evaluated.
+NONOPERATIVE MANAGEMENT
+■ Nonoperative management for PIP joint dislocations may be considered in those patients with stable injury patterns (less than 30% articular surface involvement).
+■ Stability may be confirmed with a lateral radiograph of the PIP joint.
+■ If mild subluxation of the PIP joint exists, the digit should be examined for adequate reduction with the joint blocked in 15 to 20 degrees of flexion using a dorsal blocking splint. If a dorsal blocking splint offers an adequate reduction, conservative treatment can be pursued with close follow-up. If more than 60 degrees of flexion is needed to maintain reduction, surgical intervention should be considered.
+<<p.4385>>
+FIG 4 • A–C. Radiographs of the left ring finger demonstrate a fracture-dislocation of the PIP joint with dorsal subluxation. There is also a displaced intra- articular fracture of the distal phalanx. D. A CT scan of the affected digit can be obtained to evaluate the size and number of bony fragments involving the middle phalanx.
+■ Treatment options for stable PIP joints include dorsal blocking splint, buddy taping to a neighboring digit, and early motion. A figure-eight splint or silver ring splint may also be used.
+SURGICAL MANAGEMENT
+■ For most PIP fracture-dislocations, joint reconstruction with a hemihamate arthroplasty (HHA) has largely replaced the use of VPA because of the HHA’s ability to restore near-anatomic alignment of the joint. However, the HHA is technically demanding and has a steep learning curve. For inexperienced surgeons, the VPA is a reasonable conservative option.
+■ Indications:
+■ Acute dorsal dislocation injury with gross instability
+■ Acute fracture dislocation involving over 30% of the articular surface with subluxation of the middle phalanx.
+■ Chronic dorsal subluxation with failed conservative management
+<<p.4386>>
+■ Osteoarthritis of PIP joint3
+Preoperative Planning
+■ Appropriate preoperative imaging is necessary to assess bony joint quality/deformity.
+■ The dorsal cortex must be intact to perform VPA.
+■ Articular surface of the proximal phalanx must also be intact.
+■ General, regional, or local anesthesia can be used.
+FIG 5 • Skin markings to access the volar aspect of the finger. A traditional Bruner incision is also acceptable.
+Positioning
+■ Patient is placed in the supine position with the affected limb abducted on a radiolucent hand table.
+■ Tourniquet is placed on upper arm or forearm.
+■ A malleable lead/aluminum hand may be used to help retract the nonoperative digits.
+Approach
+■ A volar approach through either a Chevron-shaped or Bruner-style incision is based over the PIP joint (FIG 5).
+<<p.4387>>
+TECHNIQUES
+■ Volar Plate Advancement for Base of Middle
+Phalanx Fractures
+Exposure
+■ Exposure is planned from the A2 pulley to A4 pulley (TECH FIG 1A).
+■ A2 and A4 pulleys are preserved, but the flexor tendon sheath between them is incised and reflected.
+■ A Penrose drain can then be looped around the exposed flexor tendons to retract them, allowing visualization of the underlying volar plate (TECH FIG
+1B).
+■ With the volar plate exposed, the fracture can be visualized by hyperextending the PIP joint.
+■ Incise and free the lateral margins of the volar plate from the accessory collateral ligaments with a Beaver or no. 15c blade.
+TECH FIG 1 • A. The distal margin of A2 and the proximal margin of A4 pulleys are identified (purple dotted lines), and the flexor tendon sheath is reflected laterally. The pulleys are maintained. B. The flexor tendons are reflected laterally and secured with a
+Penrose drain. The volar plate (VP) is incised and
+<<p.4388>> reflected proximally to expose the joint.
+■ The distal margin of the volar plate often maintains its attachments to the fracture fragment, which can be sharply excised if necessary.
+■ If not completely free, the volar plate is then divided transversely as distally as possible to maximize the length of the now proximally based flap.
+■ This can be done by first placing a Freer elevator under the volar plate to identify the distal margin and then sliding a no. 15 blade under the volar plate to divide it.
+■ It is important to obtain a volar plate flap as long and broad as possible.
+■ To further hyperextend or shotgun the joint (in cases of joint reconstruction), the collateral ligaments must be released from the middle phalanx at this point.
+Preparation of the Middle Phalanx
+■ The middle phalanx is then prepared with a rongeur to make smooth the volar articular surface with careful maintenance of the dorsal articular surface and cortex (TECH FIG 2A).
+■ Two straight Keith needles are drilled through the middle phalanx base from volar to dorsal angling them slightly distally (TECH FIG 2B).
+■ Each needle is started laterally at the volar margin of the cartilaginous surface and aimed toward the midline dorsally (toward the triangular ligament) to avoid injuring the lateral bands or central slip on the dorsal surface.
+• Flexing the DIP joint as the K-wires are driven will help prevent the DIP joint from being locked in extension if the extensor mechanism is caught with the pull-through suture.
+■ In the situation of a middle phalanx fracture, the needles are started at the lateral margin of the remaining intact cartilaginous surface.
+Passing and Setting the Suture
+■ A Prolene or stainless steel suture is passed in a grasping fashion around the fibrocartilaginous portion of the volar plate ending at the distal margin (TECH FIG 3A).
+■ After the needle is removed, the suture ends are fed through the holes in the
+Keith needles.
+■ The Keith needles are then manually pulled through the dorsal aspect of the
+<<p.4389>> finger using a needle driver.
+■ If both needles can be brought out through the same hole in the triangular ligament, you can minimize the chance of injuring or entrapping the extensor mechanism.
+■ The suture is passed through a folded wad of petroleum-impregnated gauze for skin protection before being passed through a button.
+■ The suture tension is set temporarily over the button with the PIP joint extended to 0 degrees (TECH FIG 3B,C).
+■ Fluoroscopic images are taken to ensure an adequate reduction (TECH FIG
+3D,E).
+■ It is important to observe congruent joint surfaces through a full range of motion on fluoroscopy.
+■ If hinging (gapping over the dorsal cortex) is still present, consider further advancement of the volar plate or releasing the dorsal joint capsule.
+■ Once satisfied with positioning, the sutures can be permanently secured over the button (TECH FIG 3F).
+■ The lateral margins of the volar plate are then sutured to the adjacent collateral ligament margins to restore three-dimensional stability.
+■ In the case of a base of middle phalanx fracture, an oblique Kirschner wire is placed to maintain 20 to 30 degrees of flexion and joint congruity.
+TECH FIG 2 • A. Preparation of the middle phalanx surface. The volar plate is reflected, and the dorsal
+<<p.4390>> cortex and articular surface are maintained. B. The dotted lines show the paths of the Keith needles for the pull-through technique. The needles are angled in a volar to dorsal direction toward the midline of the finger. They are also angled slightly in a proximal to distal direction to avoid injury to the central slip dorsally.
+<<p.4391>>
+TECH FIG 3 • A. Lateral aspect of the joint demonstrating the Keith needle placement and locking suture placement of volar plate. B. The sutures are pulled through the middle phalanx and secured over a button. C. The volar plate is tensioned symmetrically (white arrow) to obtain joint congruity. D. Lateral radiograph demonstrates dorsal subluxation following a volar base of middle phalanx fracture. The middle phalanx is subluxed dorsally creating a dorsal V sign with overexaggeration of the dorsal joint space.
+<<p.4392>>
+Approximately 30% of the articular surface is involved in the fracture. E. Postreduction radiographs demonstrate restoration of joint congruity using a stainless steel wire with the volar plate arthroplasty. F.
+A petroleum-impregnated gauze strip is used to avoid injury to the underlying skin.
+■ Correction of PIP Joint Instability Without a
+Middle Phalanx Fracture
+■ The procedure is similar to the volar plate arthroplasty for volar base of middle phalanx fractures with the following differences:
+■ A postreduction K-wire can be replaced with a dorsal blocking splint if the reduction is maintained through a full arc of motion allowing for immediate mobilization of the PIP joint.
+■ Although the volar plate should still be separated from the collateral ligaments, the collateral ligaments do not need to be divided as the joint is not shotgunned open.
+PEARLS AND PITFALLS
+Fracture ■ Patients with volar base of middle phalanx fractures need characterization radiographs to assess the stability of the joint.
+■ The dorsal cortex and articular surface must be intact.
+■ The fracture pattern should be evaluated in flexion and extension preoperatively.
+■ Volar plate arthroplasty is appropriate for volar base of middle phalanx fractures with greater than 40% of the articular surface involved.
+Timing ■ Operative management within the acute time period avoids working against scar tissue.
+Pull-through ■ Volar placement of the wire and angled distal to central slip is wire placement key to an adequate reduction.
+■ Centralized dorsal placement of the wire will prevent entrapment of the extensor mechanism.
+<<p.4393>>
+■ Symmetric tension setting of the volar plate will ensure adequate reduction.
+Intraoperative ■ Joint congruity throughout a full range of motion fluoroscopy intraoperatively must be obtained and maintained.
+Postoperative ■ Initiate early guarded range of motion to prevent flexion care contracture.
+POSTOPERATIVE CARE
+■ VPA for unstable volar base of middle phalanx fractures:
+■ K-wire immobilization of the joint is maintained for 3 weeks.
+■ DIP joint ROM is started immediately to promote tendon glide.
+■ Active range of motion of the PIP joint is initiated 4 weeks following surgery.
+■ Dynamic extension splinting is initiated if full extension has not been reached by 5 to 6 weeks following surgery.
+■ The button and suture are removed 5 to 6 weeks following surgery.
+■ Buddy taping is initiated once the dorsal blocking splint is discontinued at 6 weeks.
+■ Return to sporting activities is permitted at 8 weeks as long as buddy taping is maintained.
+■ VPA for nonfractured joints with restored congruency:
+■ DIP and PIP range of motion is initiated the day after surgery with a dorsal blocking splint in place under the guidance of a hand therapist.
+■ The button and suture are removed 5 to 6 weeks after surgery.
+■ Buddy taping is initiated once the dorsal blocking splint is discontinued at 6 weeks.
+■ Dynamic extension splinting is initiated if full extension has not been reached within 5 to 6 weeks after surgery.
+■ Return to sporting activities is permitted at 8 weeks as long as buddy taping is maintained.
+OUTCOMES
+■ Reported outcomes vary greatly, but two long-term follow-up papers demonstrate maintenance of motion and stability of the reconstruction.
+■ Eaton and Malerich in 1980 reviewed 24 patients over a 100-year period and noted the following2:
+■ An average of 95 degrees of motion and a 6-degree flexion contracture if
+<<p.4394>> treated within 6 weeks from a fracture
+■ An average of 78 degrees of motion and a 12-degree flexion contracture if treated after 6 weeks from the date of fracture
+■ Dionysian and Eaton reported their VPA results of 17 patients with an average of 11.5 years’ follow-up and found4:
+■ Patients with VPA within 4 weeks of injury maintained total active ROM of
+85 degrees.
+■ Patients with VPA after 4 weeks of injury averaged 61 degrees of active
+ROM.
+COMPLICATIONS
+■ Complications are relatively uncommon with reports of patient satisfaction rates as high as 94%.5
+■ Complications can include the following:
+■ Redisplacement: Due to failure to achieve a stable reduction or suture failure
+■ PIP joint angulation: Commonly due to a failure to recognize or manage an asymmetric fracture pattern
+■ DIP joint stiffness: Failure to initiate early DIP motion or capturing the extensor mechanism in the pull-through suture can lead to stubborn DIP stiffness.
+■ Flexion contracture: This is the most common complication and is due to splinting or stabilization in excessive PIP flexion or failure to initiate aggressive/hand therapist–supervised hand therapy at an appropriate interval.

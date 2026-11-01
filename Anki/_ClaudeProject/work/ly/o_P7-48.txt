@@ -1,0 +1,143 @@
+### Op Tech ch. P7-48: Liposuction for Treatment of Lymphedema (PDF pp.6107-6116, optech3)
+<<p.6107>>
+48Liposuction for Treatment of
+CHAPTER
+Lymphedema
+Dung Nguyen and Joseph Baylan
+DEFINITION
+■ Lymphedema is lymphatic transport alteration/damage resulting in the accumulation of proteinaceous fluid in the interstitial compartment.
+■ Liposuction is the surgical removal of local excess fat from under the skin by vacuum suctioning using a cannula introduced through small skin incisions.
+■ Dry liposuction is performed without the use of local anesthetic or dilute epinephrine.
+■ Superwet liposuction uses a 1:1 mL ratio of infiltrate-to-aspirate for large volume aspirate removal, decrease blood loss, avoidance of lidocaine toxicity, and to minimize resultant fluid shifts.
+■ The pitting test refers to the amount of depression of the tissue (in millimeters) after the thumb is pressed as hard as possible on the extremity for 60 seconds.
+■ Tissue edema that harbors more fluid will have more pitting and tissue edema that is mainly hypertrophied fat or fibrous tissue shows little or no pitting.
+ANATOMY
+■ Vital structures, such as neurovascular bundles and tendons that travel beneath the skin, can be injured during liposuction.
+■ The key anatomical areas to avoid during liposuction in the upper extremity are the axilla, antecubital region, and the wrist.
+■ In the lower extremity, liposuction at the femoral triangle, popliteal fossa, and ankles should be avoided.
+■ Subcutaneous fat is divided into superficial, intermediate, and deep layer.
+Distribution of each layer varies depending on anatomical location and liposuction is carried out in the intermediate and deep layer.
+<<p.6108>>
+■ Lymphatic capillaries are present in a subdermal plexus, which merge together into larger lymphatic vessels to form a complex network that carries lymph through the body. The lymph fluid enters a lymph node basin (ie, inguinal region, axilla) via several afferent lymph vessels where it is filtered and then transported toward the lymphatic ducts by efferent lymph vessels. Deep liposuction in the region of a lymph node basin can disrupt the lymphatic network and cause neurovascular injury.
+PATHOGENESIS
+■ Long-term accumulation of lymph fluid causes chronic tissue inflammation that induces excess differentiation of fat precursors, fat hypertrophy, tissue fibrosis, and hyperkeratosis.
+■ Hypertrophied adipose tissue and tissue fibrosis are late signs of lymphedema.
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ Candidates for liposuction are those with late stage II (spontaneously irreversible) to stage III lymphedema (lymphostatic elephantiasis).
+■ These patients have been treated and are refractory to complex decompressive physiotherapy (CDPT) and compression garments.
+■ Physical examination:
+■ Presence of nonpitting edema on pitting test.
+■ Intact skin without open wounds.
+■ No erythema or signs of infection.
+■ Negative Homans sign, defined as calf pain with extension of the foot.
+■ Treatment contract:
+■ The success of the surgery relies on the patient being reliable and compliant with compression garment use 24/7 for life.
+■ Patients who wish to proceed with surgery are asked to sign a treatment contract before surgery.
+IMAGING
+■ Dual-energy x-ray absorptiometry (DXA) is used to estimate the excess fat, muscle, and bone tissue in the lymphedema limb.
+■ From the DXA scan, measurements are made in grams and transferred to volumes by density, which is useful in estimating the amount of excess fat to remove in patients scheduled for liposuction.
+SURGICAL MANAGEMENT
+<<p.6109>>
+■ Preoperative preparation:
+■ Optimize nonsurgical therapy to reduce residual pitting edema in the tissue as much as possible prior to surgery.
+■ Patients who have history of deep vein thrombosis (DVT) should get a baseline venous duplex study.
+■ Appropriate preoperative evaluation of cardiopulmonary status is always indicated prior to any surgical procedure.
+■ The patient must be aware of potential complications to include bleeding, infection, pain, numbness and tingling, contour irregularity, and wound healing problems.
+■ Garments:
+■ Two sets of garments are made to match the size of the normal limb (Juzo, class II 30–40 mm Hg): one set is given to the surgeon to put on the patient immediately after surgery; the other set, the patient will bring to the first postoperative clinic appointment.
+■ Upper extremity garments include Juzo compression sleeve from wrist to axilla with shoulder strap and gauntlet.
+■ Lower extremity garments include Juzo open toe compression stocking with adjustable waistband, toe cap, and biker shorts for compression of the thigh and hip area.
+■ Donning device to aid in putting on and removing garments.
+■ These garments are not sterilizable in the United States.
+TECHNIQUES
+■ Anesthesia
+■ General endotracheal anesthesia is preferred.
+■ Epidural or peripheral nerve blockade performed by a regional anesthesia team is optional for postoperative pain management.
+■ Position
+■ The patient is placed in supine position, and the affected extremity is rested on a hand table or a leg raise, respectively (TECH FIG 1).
+<<p.6110>>
+■ During surgery, the extremity is raised with the help of an assistant to access the posterior surface of the limb.
+TECH FIG 1 • Positioning of affected extremity prior to suction-assisted lipectomy.
+■ Equipment
+■ Sterile tourniquet.
+■ Liposuction set to include 3 and 4-mm cannulas.
+■ Suction-assisted or power-assisted liposuction machine.
+■ Wetting solution containing 20 mL of 1% lidocaine, 1 ampule of 1:1000 (1 mg/mL) epinephrine and 8 mL of sodium bicarbonate (8.4 mEq/L) in 1 L of lactated ringers.
+■ Details of Procedure
+<<p.6111>>
+00:00 / 00:00
+Video p7-c048
+■ Preoperative antibiotic should be given prior to incision.
+■ Piperacillin-tazobactam (Zosyn) is preferred for broad-spectrum antibacterial coverage, particularly in patients with diabetes or significant comorbidities.
+■ After general endotracheal anesthesia is established, the entire affected extremity is prepped and draped circumferentially in the usual sterile fashion.
+Superwet Liposuction
+■ Begin with superwet liposuction of the upper arm or thigh. Wetting solution is used in the proximal limb to minimize bleeding because tourniquet is not possible in this location.
+■ The amount of tumescent infused is the same as the expected amount of lipoaspirate removed. This is determined preoperatively by DXA scan.
+■ Using a no. 11 blade, 5 to 8 stab incisions, 3 mm in length, are made circumferentially in the proximal half of the arm or thigh.
+■ Wetting solution is injected in 1:1 infiltrate: aspirate ratio into the subcutaneous tissues of the upper arm or thigh using an infiltrating cannula.
+Wetting solution is infused until skin turgor is present at the desired location.
+■ After 10 to 15 minutes, liposuction is performed in the proximal extremity circumferentially.
+■ We prefer a 4-mm liposuction cannula for large volume liposuction and a 3- mm liposuction cannula for fine tuning and contouring with suction set at a medium setting.
+■ Start with the limb at rest on the table and begin liposuction of the anterior,
+<<p.6112>> medial, and lateral surfaces first.
+■ The limb is then raised and held by an assistant or placed on a leg raise (for a lower extremity) to allow liposuction of the posterior limb.
+■ Liposuction should be performed in segments to ensure maximal volume reduction at each location.
+■ Avoid liposuction of the axilla or the femoral triangle, respectively, to avoid inadvertent neurovascular injury.
+■ The end point is achieved when no fat is seen in the suction tubing and the skin is loose and hanging (TECH FIG 2).
+TECH FIG 2 • Tumescent liposuction is performed in the proximal thigh.
+Dry Liposuction
+■ Dry liposuction is used for the remainder of the limb to avoid bleeding and excessive swelling of the tissue. This is beneficial in the immediate postoperative period for easier placement of the compression garment. It also facilitates quicker recovery as there is less postoperative edema.
+■ Place a sterile tourniquet on the proximal extremity with an Esmarch used to exsanguinate the limb.
+■ The tourniquet should be inflated to 175 mm Hg in the arm and 275 mm Hg in the leg.
+■ 10 to 20 skin stab incisions, 3 mm in length, are then made along the length of the extremity using a no. 11 blade to gain access for circumferential liposuction.
+■ Using a combination of 3 and 4 mm cannulas, gentle circumferential
+<<p.6113>> liposuction of the limb down to the wrist or ankle is performed to remove the excess fibrofatty deposits.
+■ Liposuction near the wrist and ankle should be done cautiously and with the smaller cannula to prevent excessive tissue trauma.
+Irrigation
+■ All incision sites are irrigated with bacitracin solution (50 000 units/L) and cleaned.
+■ Apply antibiotic ointment to skin.
+■ With large volume of fat and lipoaspirate removed, there will be a noticeable reduction in the limb size and increased skin laxity in the extremity after liposuction is completed (TECH FIG 3).
+Compression Garment Application
+■ The most challenging part of the operation is application of a clean custom compression garment, which is made preoperatively using the unaffected extremity as a sizer for the garment.
+■ We have found the most effective method is to be starting at the great toe and having an assistant lift the extremity while pulling force is being applied proximally to allow for the garment to span from the toes to the proximal thigh.
+■ Use of a donning device is also helpful to get the garment pass the hand or foot. The incisions are left open to drain through the sleeve.
+■ The tourniquet is then released once the garment is pulled to the level of the proximal thigh and secured.
+■ The entire extremity is additionally lightly wrapped with 6-in. Bias wrap to absorb the drainage.
+■ Total tourniquet time should be 120 minutes or less.
+■ There is typically minimal blood loss.
+<<p.6114>>
+TECH FIG 3 • Liposuction is performed in segments.
+There is noticeable excess of skin envelope of the thigh and leg with reduction of large adipose volume.
+A. Dry liposuction is performed below the midthigh under tourniquet. B. Large volume of fibrofatty tissue is removed.
+PEARLS AND PITFALLS
+Patient selection ■ The ideal patient is one who has isolated nonpitting edema and can be compliant with 24/7 postoperative compression garment.
+Approach ■ Use a systematic approach to liposuction by complete liposuction of each section of the extremity at a time.
+■ Avoid liposuction at the axilla, the femoral triangle, or at the joints.
+Tourniquet time ■ Allocate appropriate tourniquet time to each segment of the limb to avoid spending too much or inadequate time in one area.
+■ Avoid liposuction at the axilla, the femoral triangle, or at the joints.
+Compression ■ Use a donning device to aid in garment placement. garment application
+<<p.6115>>
+FIG 1 • A. 69-year-old female with 5 years history of right leg lymphedema status post hysterectomy, lymph node dissection, and postoperative radiation therapy.
+Preoperative DXA scan calculates 6150 mL of edema in the right leg. B. Results 1.5 years after liposuction of
+6300 mL of fat from the right leg. C. 68-year-old female with 10 years history of left lower extremity lymphedema status post radical hysterectomy, pelvic lymph node dissection, and postoperative radiation therapy for cervical cancer. Preoperative DXA scan calculates 2583 mL of edema in the left leg. D. Results at 1 year after 3300 mL of fat tissue removed by liposuction.
+POSTOPERATIVE CARE
+■ Due to the large amount of fluid (sometimes in excess of 10 L, depending on severity of lymphedema) removed from liposuction, overnight observation is indicated due to potential fluid shifts and for pain control.
+■ Patients are kept on an IV antibiotic for 24 hours and are discharged with a 2- week course of cephalexin (Keflex) or trimethoprim-sulfamethoxazole (Bactrim DS) for penicillin allergic patients.
+■ Prescription for oral narcotics is given for pain control.
+■ Patients are encouraged to ambulate regularly.
+■ Compression garment is to stay on 24/7 and may change the Bias wrap as needed when soiled.
+<<p.6116>>
+FOLLOW-UP
+■ First postoperative appointment is on postoperative day 3, and the patient is asked to bring the second premade garment set to clinic to be changed by the surgeon.
+■ Patients are instructed to change their garment daily thereafter and to wear it
+24/7.
+■ Subsequent visits are every 3 months in the initial 1 to 1.5 years with each visit adjustments to the garments are made as the edema improves.
+■ Once complete reduction is achieved, the patient is seen annually.
+OUTCOME
+■ In patients who can remain compliant with 24/7 compression garment use, complete volume reduction can be achieved after 1.5 years and maintained long term (FIG 1).
+COMPLICATIONS
+■ Blistering, particularly at the ankles, for which Mepilex may be used to protect areas of sensitive skin as needed
+■ Infection
+■ Contour irregularity
+■ DVT
+■ Paresthesias

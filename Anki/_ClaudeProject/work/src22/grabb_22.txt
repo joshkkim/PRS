@@ -1,0 +1,297 @@
+### Grabb ch. 22: Cleft Lip and Palate: Principles and Treatment (PDF pp.660-706, grabb9)
+<<p.660>>
+CHAPTER 22 Cleft Lip and Palate:
+Principles and Treatment
+Ingrid M. Ganske and Carolyn R. Rogers-Vizena
+KEY POINTS
+Cleft care is a longitudinal endeavor provided by an interdisciplinary team.
+Presurgical infant orthopedics narrow a complete cleft to reduce tension on the repair.
+Unilateral cleft lip repair restores vertical height using principles of adjacent tissue transfer.
+Bilateral cleft lip repair is technically challenging but has the advantage of symmetry.
+Cleft palate repair should occur before 12 months when critical language develops. Late repair leads to worse speech outcomes but may be necessary in medically complex children.
+Insufficient velopharyngeal function after palate repair may warrant additional speech surgery.
+Alveolar bone grafting before eruption of the permanent canine closes any residual oronasal fistula and provides bony continuity of the maxillary arch.
+Some patients with cleft lip and/or palate will require orthognathic surgery to correct midfacial hypoplasia after completion of facial growth.
+Definitive cleft septorhinoplasty is deferred until skeletal maturity.
+<<p.661>>
+Cleft lip and palate (CLP) are the most common congenital craniofacial anomalies treated by plastic surgeons. Successful care of children with CLP requires understanding orofacial anatomy and mastering technical skills to optimize functional and aesthetic outcomes. Collaboration with an interdisciplinary team, appreciation for the psychosocial impact of facial differences, and longitudinal follow-up are paramount. Cleft care is a rare opportunity for the plastic surgeon to significantly impact a child’s well-being. Dedicated surgeons continue to refine techniques and treatments to achieve optimal long-term outcomes that minimize the toll of care on patients and parents.
+ANATOMY
+Lip and Nasal Anatomy
+Surface anatomy of the upper lip (Figure 22.1) is related to underlying muscular anatomy. The orbicularis oris muscle creates the labial sphincter with two major subdivisions. Pars marginalis is the inferior continuous band of fibers. Pars peripheralis, the superior aggregate of fibers that interdigitate at the midline, shapes the philtrum. Lip and nasal blood supply arises from the superior labial branches of the paired facial arteries.
+<<p.662>>
+FIGURE 22.1. Surface anatomy of the lip. 1, Columellar- labial junction; 2, philtral dimple; 3, philtral ridges; 4, high points of Cupid’s bow; 5, low point of Cupid’s bow; 6, white roll; 7, vermilion-cutaneous junction; 8, free margin; and 9, median tubercle.
+In unilateral cleft lip (CL), orbicularis fibers are discontinuous and oriented toward the alar base laterally and the columella medially
+<<p.663>> (Figure 22.2). The maxillary alveolus is prominent medially and often collapsed laterally. On the cleft side, the nasal tip and ala are displaced inferiorly and posterolaterally, corresponding to deformity of the underlying lower lateral cartilage and maxilla. The nasal spine and caudal septum deviate away from the cleft, while the posterior septum is convex toward the cleft1 (Figure 22.3).
+<<p.664>>
+FIGURE 22.2 Orbicularis oris muscle anatomy in unilateral CL/P. (From Chong DK, Isaac KV. Anatomical subunit repair of unilateral cleft lip. In: Chung KC, Disa JJ,
+Gosain A, Lee G, Mehrara B, Thorne CH , eds. Operative
+Techniques in Plastic Surgery. Wolters Kluwer; 2020:2596-
+2605. Tech Figure 8.1.8B.)
+<<p.665>>
+FIGURE 22.3 Nasal cartilage anatomy in unilateral CL/P. (From Flores RL, Cho GJ. Unilateral cleft lip repair:
+Millard/Mohler modifications. In: Chung KC, Disa JJ,
+Gosain A, Lee G, Mehrara B, Thorne CH, eds. Operative
+Techniques in Plastic Surgery. Wolters Kluwer; 2020:2605-
+2615. Figure 8.2.1.)
+In bilateral CL, the nasal tip is broad and flat, with both lower lateral cartilages having the abnormal configuration described for unilateral CL. Orbicularis fibers orient toward both alar bases. The superior labial arteries supply the lateral lip only, while the columellar and posterior septal arteries supply the prolabium. In a complete alveolar cleft, the premaxilla (central maxillary element) is protuberant and lateral alveolar segments are collapsed.
+Palatal Anatomy
+The midline incisive foramen is located just posterior to the alveolus.
+Structures anterior constitute the primary palate and are affected in
+CL, while structures posterior constitute the secondary palate and are affected in cleft palate (CP). The soft palate is a sling formed by paired muscles including the levator veli palatini, palatopharyngeus,
+<<p.666>> palatoglossus, and musculus uvuli, reinforced by the aponeurosis of the tensor veli palatini (Figure 22.4). The levator veli palatini is the primary elevator of the soft palate during speech, and the tensor veli palatini is the principal dilator of the Eustachian tube. The soft palate has a rich blood supply from branches of the maxillary, ascending pharyngeal, and ascending palatine arteries. Hard palate mucoperiosteum is primarily supplied by the greater palatine branches of the maxillary artery.
+FIGURE 22.4. Palate anatomy. Left: Normal. Right: CP (Veau II). (Note: Image created with input from Fotor AI
+Image Generator.)
+CP results in communication between the oro- and nasopharynx.
+When the hard palate is affected, the maxillary and palatine bones are separated from each other and the vomer. A soft palate cleft results in separation of the velar sling, with disoriented anterior insertion of muscles that cannot properly control oronasal airflow or
+Eustachian tube function (Figure 22.4).
+<<p.667>>
+PHENOTYPIC SPECTRUM AND CLASSIFICATION
+Spectrum of Cleft Lip and Cleft Palate
+CL is classified by the extent of labial soft tissue and alveolar discontinuity. Clefting ranges from minor forms to complete CLP on one or both sides (Figure 22.5).2 CP is most frequently characterized using the Veau classification to describe involvement of the soft palate, hard palate, and alveolus (Figure 22.6). Isolated CP may occur in conjunction with Robin sequence, defined by the triad of microretrognathia, glossoptosis, and airway obstruction. CP occurring in Robin sequence results from the embryological downstream effect of micrognathia: a small oral cavity leads to retropositioning of the tongue such that it impedes descent and fusion of the palatal shelves.
+<<p.668>>
+FIGURE 22.5 CL spectrum. A. Unilateral complete, B. unilateral incomplete, C. unilateral minor form (disruption of free margin of lip with 3- to 5-mm elevation of Cupid’s bow peak), D. unilateral microform (disruption of free margin of lip with <3 mm elevation of Cupid’s bow peak),
+E. unilateral mini-microform (notch of vermilion-cutaneous junction without elevation of Cupid’s bow peak), F. bilateral complete with protuberant premaxilla, G. bilateral complete, H. bilateral asymmetric (right complete, left incomplete), I. bilateral incomplete, J. bilateral asymmetric (right microform, left incomplete).
+<<p.669>>
+FIGURE 22.6 Veau classification of CP. (From Isaac KV,
+Chong DK. von Langenbeck Palatoplasty. In: Chung KC,
+Disa JJ, Gosain A, Lee G, Mehrara B, Thorne CH, eds.
+Operative Techniques in Plastic Surgery. Wolters Kluwer;
+2020:2668-2674. Figure 8.9.1.)
+Classification of Cleft Lip and Palate
+The Kernahan striped-Y classification is a visual tool for documenting the extent of clefting. The anatomic structures represented by each segment are lip (1 and 4), alveolus (2 and 5), hard palate anterior to the incisive foramen (3 and 6), hard palate posterior to incisive foramen (7), soft palate (8), and uvula (9). The
+LAHSHAL classification alphanumerically describes the cleft: L, lip (right); A, alveolus (right); H, hard palate (right); S, soft palate; H, hard palate (left); A, alveolus (left); L, lip (left). An upper-case letter denotes a complete cleft, lower-case letter an incomplete cleft, an asterisk is used for a minorform cleft, and a dot or period indicates normal3 (Figure 22.7).
+<<p.670>>
+FIGURE 22.7. Examples of cleft spectrum and respective
+Kernahan and LAHSHAL classification. A. Unilateral incomplete CL with notched alveolus and intact palate; B. bilateral complete CL with asymmetric cleft alveolus (right complete, left incomplete) and complete CP (Veau IV); C. cleft soft palate.
+EPIDEMIOLOGY
+Cleft lip with or without cleft palate (CL/P) is found most often in
+Native Americans (3.6 per 1000 newborns), followed by Japanese (2.1 per 1000), Chinese (1.7 per 1000), and Caucasians (1.0 per
+1000). People of African descent have the lowest rates at 0.3 per
+1000 newborns. Racial heterogeneity is not observed in isolated CP, which occurs in 0.5 per 1000 live births.
+CL/P occurs twice as frequently in males as females; conversely, isolated CP is twice as common in females. CL is more often complete than incomplete and more frequent on the left than the right or bilateral in a ratio of 6:3:1.4
+The cause of CL/P is multifactorial, involving environmental and genetic factors (see Chapter 23). Intrauterine exposure to
+<<p.671>> anticonvulsant medications, opioids, tobacco, alcohol, and retinoic acid have all been implicated. Over 180 different syndromes arising from specific genetic mutations are also associated with CL/P. Of infants born with CL, approximately 15% occur as part of a syndrome. The most common are van der Woude syndrome, in which CL/P occurs along with pathognomonic lower lip pits or sinuses, CHARGE syndrome, trisomy 13, and various forms of ectodermal dysplasia. Up to 50% of patients with isolated CP have an underlying syndrome, with chromosome 22q microdeletions and
+Stickler syndrome among the most common.
+For families without known forms of syndromic CL/P, the risk for subsequent children is dependent on the number of affected individuals in the family. If one child or parent has CL/P, there is a risk of 4% for subsequent children. If two previous children have
+CL/P, risk increases to 9%, and if one parent and one child are affected, risk to subsequent children is 17%. Likewise, if one child has isolated CP, the risk for a subsequent child is 2%, and if two children are affected the risk increases to 10%. If one parent has CP, risk for a child is 6%, and if one parent and one child have CP, the risk is 15%.
+MULTIDISCIPLINARY AND EARLY CARE
+Treatment of CL/P requires coordinated, interdisciplinary care by a pediatrician, plastic surgeon, oral surgeon, otolaryngologist, geneticist, dentist, orthodontist, audiologist, feeding specialist, speech pathologist, psychologist, and social worker in a center dedicated to treating cleft-related issues from infancy through adulthood. Care often begins prenatally. Early care focuses on familial support, feeding, and weight gain.
+Because an infant with CP has an open communication between the oral and nasal cavities, the child cannot generate suction to successfully nurse. Specialty bottles and nipples that allow for flow of milk without negative pressure are needed. The aberrant soft tissue musculature also leads to Eustachian tube dysfunction such that early referrals to audiology and otolaryngology are indicated to prevent long-term hearing loss. Any infant with isolated CP should
+<<p.672>> be evaluated for Robin sequence, as the airway obstruction resulting from micrognathia warrants immediate attention.5
+Well-coordinated cleft care minimizes the number of operations performed while ensuring the child has the necessary treatments at appropriate times. The full spectrum of surgical procedures required depends on the type of cleft. Table 22.1 lists the typical treatments, providers, and time frames for each phase of care.
+TABLE 22.1. TIMELINE OF TREATMENT FOR CLEFT LIP
+AND PALATE
+Cleft Team
+Age Treatment
+Member
+Prenatal Prenatal imaging, Multidisciplinary diagnosis, and counseling
+Newborn Medical evaluation, feeding Multidisciplinary assessment, newborn hearing evaluation, family counseling and treatment planning, genetic counseling
+0-3 mo Presurgical orthopedics Orthodontist, plastic surgeon
+3-6 mo (or Primary nasolabial repair ± Plastic surgeon following gingivoperiosteoplasty completion of presurgical orthopedics)
+9-12 mo Primary cleft palate repair Plastic (delayed if and placement of surgeon, airway or myringotomy tubes otolaryngologist
+<<p.673>> medical concerns)
+12-36 mo Speech evaluation and Speech therapy pathologist
+3-5 y Treatment of Speech velopharyngeal pathologist, insufficiency plastic surgeon, otolaryngologist
+7-10 y Alveolar cleft bone grafting Orthodontist, (mixed ± palatal expansion oral surgeon, dentition) Treatment of secondary plastic surgeon nasolabial deformities
+Adolescence Definitive or presurgical Orthodontist orthodontics
+Skeletal Le Fort I advancement ± Oral surgeon, maturity mandibular orthognathic plastic surgeon (around 16 y surgery for female, Definitive open rhinoplasty
+18+ years for male)
+PRESURGICAL INFANT ORTHOPEDICS
+Goals
+For children with complete CLP, presurgical infant orthopedics (PSIO) are used to reduce the cleft width in order to simplify lip repair, improve aesthetics, enable gingivoperiosteoplasty (GPP) (gum repair), and reduce revisions. The various forms of PSIO treatment are typically managed by a dental specialist. Advantages must be balanced with potential negative impact on maxillofacial growth.6
+Nasoalveolar Molding
+<<p.674>>
+The modern era of PSIO began in the 1950s with McNeil, who used a series of acrylic plates that gradually decreased cleft width with each successive appliance. Nasoalveolar molding (NAM), described by Grayson, expanded upon the McNeil approach and added a nasal stent to shape the nasal cartilage.7 NAM is the most commonly used
+PSIO in North America.8 It is initiated in the first week or two of life and adjusted weekly over approximately 3 months to progressively bring the alveolar segments together. When the alveolar segments approach each other, the nasal stent is added to round the lower lateral cartilage in unilateral clefts (Figure 22.8) and elongate the short columella in bilateral clefts.
+FIGURE 22.8. Unilateral NAM.
+Lip Taping and DynaCleft
+Lip taping relies on external compression to slowly narrow the gap between alveolar segments. It is introduced in the first few weeks of life and can be combined with an externally fixated nasal elevator
+<<p.675>> (DynaCleft Nasal Elevator, CranioMandibular Rehab, Inc) to shape the malleable infant nasal cartilages similar to NAM. While lip taping and DynaCleft have the advantage of implementation without dental expertise, they rarely achieve close enough approximation to facilitate GPP in unilateral CL or retract the protuberant premaxilla in bilateral CL.
+Latham-Type Appliances
+Pin-retained appliances were described in the 1960s and refined by
+Latham and Millard.9 These custom-fabricated acrylic and mechanical devices are inserted at an older age (usually 2-
+3 months) than other PSIO techniques and require a shorter duration of treatment (typically 5-7 weeks). The Latham appliance is fixated with pins during a brief general anesthetic, and an overnight hospital stay is standard to ensure resumption of feeding. The older age of insertion and limited need for follow-up care are advantages when patients travel great distances10 (Figure 22.9).
+FIGURE 22.9 Latham-type appliance. A. Unilateral appliance. B. Intraoral view of appliance in situ as reflected by a mirror. C. Extraoral view of appliance with
+DynaCleft nasal elevator in place.
+PRIMARY UNILATERAL CLEFT LIP REPAIR
+Goals of Unilateral Cleft Lip Repair
+<<p.676>>
+Unilateral CL deformity is characterized by a lack of vertical lip height at the cleft margin. Lip repair techniques strive to establish appropriate height of the lip, Cupid’s bow shape, orbicularis oris muscle continuity with philtral ridge projection, and level mucosa with median tubercle fullness. While the universal goal is symmetry, there is no consensus about the ideal repair technique. Various protocols can yield comparable outcomes in experienced hands.
+Timing and Staging of Unilateral Lip Repair
+CL is typically repaired between 3 and 6 months of age, contingent on the child’s age of presentation, overall health, and completion of
+PSIO, if utilized. When PSIO is not an option for a child with a wide complete cleft, consideration may be given to performing a two-stage lip repair in order to reduce tension on the scar and optimize alignment. Staging consists of a preliminary nasolabial adhesion, followed approximately 3 months later by formal lip repair (Figure
+22.10).
+FIGURE 22.10 Nasolabial adhesion. Left: Infant with right unilateral CL/P. Right: Following nasolabial adhesion.
+Unilateral Cleft Lip Repair Techniques
+<<p.677>>
+Historical Perspective
+While the earliest repairs simply approximated the lip elements, leaving the cleft side shorter than the noncleft side, over the past century, various techniques have been applied to better address the vertical deficiency (Figure 22.11). The first of these modern techniques, developed by Rose and Thompson, utilized curvilinear paring incisions around the cleft margin to lengthen the incision line, a principle now known as the “Rose-Thompson effect” (Figure
+22.11A). Greater height correction was obtained by LeMesurier, who introduced the Z-plasty in CL repair. This technique placed a quadrilateral flap low on the lip, with scar lines that crossed both the cleft-side philtral column and central philtrum (Figure 22.11B).
+Tennison modified LeMesurier’s repair into a triangular flap that aligned the scar along the peak of Cupid’s bow on the cleft side, and
+Randall further refined this with standardized philtral height measurements to determine the base width of the flap needed to appropriately lengthen the cleft side (Figure 22.11C).
+FIGURE 22.11. CL repairs. A. Rose-Thompson. B.
+LeMesurier. C. Randall-Tennison. D. Millard.
+Rotation Advancement Repair Techniques
+To further align scars along anatomic boundaries, Millard introduced the concept of rotation advancement repair in 195511 (Figure 22.12).
+The central lip is rotated downward with the use of a back-cut that crosses midline but does not violate the noncleft philtral ridge. The lateral advancement flap insets into the defect created by the back- cut of the rotation flap, positioning the Z-plasty just below the nasal sill and medializing the alar base. The C-flap closes the nasal floor.
+<<p.678>>
+In wide clefts, advancement of the lateral flap required incising around the alar base; efforts to avoid this conspicuous scar have led to many modifications. Variations of the Millard repair continue to be widely used.
+<<p.679>>
+<<p.680>>
+FIGURE 22.12 Mohler repair. Above and center:
+Complete CL markings using Mohler-Cutting modification of rotation advancement repair following Latham-type
+PSIO and DynaCleft nasal elevator. Below: age 5 years.
+The Mohler modification shifts the back-cut onto the columella, positioning the scar at the base of the columella rather than crossing the upper lip.12 Cutting further adapted the Mohler repair by enlarging the columellar back-cut, enabling even more downward rotation of the medial lip, and, in conjunction with a hemimembranous septal incision, allowing for dissection and upward rotation of the lower lateral cartilage to lengthen the columella13 (Figure 22.12). Cutting also incorporated a laterally based triangular vermillion flap to correct the discrepancy of vermillion height on the cleft and noncleft sides, a technique first described by Noordhoff.14
+Mulliken’s modification of the rotation advancement repair incorporates yet another triangular flap in the white roll to further lengthen the rotation flap at Cupid’s bow. Instead of a back-cut, this technique utilizes a columellar releasing incision for retrograde positioning of the medial crura without narrowing the columella (Figure 22.13).15
+<<p.681>>
+<<p.682>>
+FIGURE 22.13 Mulliken repair. Above and center:
+Incomplete CL markings using Mulliken modification of rotation advancement repair. Solid lines denote initial incisions, while dotted lines for white roll releasing incision (greater segment) and corresponding unilimb Z-plasty and skin excision (lesser segment) are made later in the operation and tailored to individual anatomy. Below: age 6 years.
+Fisher Anatomic Subunit Approximation
+The anatomic subunit approximation introduced by Fisher is a blend of rotation advancement and Randall repairs.16 This technique eliminates incisions extending onto the columella. The design involves straight lines with a premeasured inferior triangular flap on the lateral segment that insets into a back-cut above the white roll to correct the vertical deficiency of the medial side. Landmarks are anatomically determined, enabling custom design of the lateral lip based on the relative lengths of the medial and lateral lip components (Figure 22.14).
+<<p.683>>
+<<p.684>>
+FIGURE 22.14. Fisher repair. Top and center: Anatomic points and surgical markings. Bottom: Immediate postoperative result. (Reprinted with permission from
+Fisher DM. Unilateral cleft lip repair: an anatomical subunit approximation technique. Plast Reconstr Surg.
+2005;116(1):61-71. Copyright ©2005 American Society of
+Plastic Surgeons.)
+Muscle Repair
+Regardless of skin incision pattern, muscular alignment is necessary to reconstitute the oral sphincter. The orbicularis is freed from aberrant attachments medially to allow downward rotation, but dissection of overlying skin is limited to maintain the philtral dimple.
+Laterally, muscle may be freed more aggressively for independent movement of muscle and skin. This allows alar base advancement and reduces skin closure tension.
+Unilateral Cleft Primary Rhinoplasty
+There are numerous strategies to address the cleft nasal deformity, starting with the lip repair. Centralizing the caudal septum, repairing the nasal floor and side wall, and positioning the alar base help correct the nasal foundation and minimize deforming forces on the alar cartilage.17 Many surgeons additionally perform some variation of primary tip rhinoplasty to elevate the alar cartilage, and to even slightly overcorrect it, anticipating the tendency for relapse with time and growth. McComb described separating the lower lateral cartilage from the skin envelope through the medial and lateral cleft margins and repositioning the cartilage using percutaneous transfixion sutures.18 Elevating sutures can also be placed under direct visualization through an open approach using the Tajima reverse-U incision, initially described in secondary cleft rhinoplasty, or a nostril rim incision.15 For minor nasal tip deformity, a closed approach is
+<<p.685>> often preferred to minimize scarring that may interfere with formal nasal reconstruction after completion of facial growth.
+PRIMARY BILATERAL CLEFT LIP REPAIR
+Goals of Bilateral Cleft Lip Repair
+Bilateral CL deformity is characterized by a broad, flat nasal tip and a short, wide prolabium making repair challenging. Mulliken described five key principles of repair19:
+1. Preserve or create nasolabial symmetry
+2. Establish orbicularis oris muscular continuity
+3. Design philtral flap size and shape in anticipation of growth
+4. Construct the median tubercle with lateral labial elements rather than prolabial vermilion
+5. Reposition and fixate lower lateral cartilages to project the nasal tip and elongate the columella
+Timing and Staging of Bilateral Cleft Lip Repair
+Similar to unilateral CL, bilateral CL is typically repaired between 3 and 6 months of age. Repositioning a protuberant premaxilla is often necessary prior to repair and can be achieved with PSIO. When
+PSIO is not possible due to geographic location or age at presentation, the premaxilla can be surgically repositioned with a
+“premaxillary setback,” in which an osteotomy is made in the vomer and a wedge of bone removed. Typically the bilateral operation is done in a single stage to optimize symmetry.
+Bilateral Cleft Lip Repair Techniques
+Historical Perspective
+In past paradigms, surgeons used the prolabium solely to reconstruct the columella and united the lateral labial elements in the midline, or used the prolabium to reconstruct the superior portion of the philtrum and united the lateral elements inferiorly. The mid-
+<<p.686>> twentieth century brought major advances, particularly widespread use of prolabial tissue to reconstruct the entire philtrum. Multiple surgeons described techniques with similar principles: prolabial skin and vermilion reconstruct the philtrum and central tubercle, and lateral lip elements advance to meet the constructed philtrum, with little tissue discarded. Millard advanced bilateral CL repair by discarding prolabial vermilion as well as using the lateral aspects of the prolabium as “forked flaps” to elongate the columella.20 With subsequent recognition that the splayed nasal cartilages cause the shortened columella, the paradigm has shifted away from utilizing prolabial skin in this manner, instead recruiting columellar length by repositioning nasal tip cartilages.18,19
+Mulliken Technique for Bilateral Cleft Lip Repair
+Mulliken’s contributions to bilateral CL repair cannot be understated.
+His repair builds on previous work by applying concepts derived from the study of facial growth to optimize long-term aesthetic outcomes.
+Nasolabial dimensions established at the time of the operation will change with growth. Thus, the repair must be designed to overcorrect “slow-growing” structures such as columellar length, nasal tip projection, and median tubercle height and reduce “fast- growing” structures such as philtral width and interalar width. Other objectives include the creation of a deep gingivolabial sulcus, primary repair of alveolar gingivoperiosteum when possible, and augmentation of the philtral ridges using de-epithelialized flanking flaps.
+Based on anthropometric studies, the philtral flap in an infant is designed to be approximately 2 mm at the columellar-labial junction,
+4 mm peak-to-peak at Cupid’s bow, and 6 to 7 mm in length. The lateral incisions bow inward laterally to account for future widening.
+Flanking flaps of de-epithelialized dermis augment the philtral ridges and optimize blood supply. Lateral labial elements are marked similar to the advancement flap of a unilateral CL repair, adding a 2- to 3-mm extension of white roll, vermillion, and mucosa beyond the peak of Cupid’s bow, for construction of the median tubercle (Figure
+22.15A).
+<<p.687>>
+FIGURE 22.15 Mulliken bilateral CL repair. A.
+Anthropometric landmarks and markings: prn (pronasale), c (highest point of the columella), al (alare), sbal (subalare), sn (subnasale), cphs (crista philtri superior), cphi (crista philtri inferior), ls (labiale superius), and sto (stomion). B. Flanking flaps de-epithelialized and philtral flap elevated. C. Prolabial mucosa trimmed and inset for labial sulcus. D. Lateral flaps mobilized in supraperiosteal plane and orbicularis muscle dissected. E.
+Gingivoperiosteoplasty and closure of labial sulcus. F.
+Orbicularis repaired and secured to anterior nasal spine.
+G. Bilateral nostril rim incisions. H. Exposure of lower
+<<p.688>> lateral cartilages and placement of suspension sutures. I.
+Final closure and diagram of intranasal sutures: a single interdomal suture apposes genua and two intercartilaginous sutures on each side elevate the lateral crura to the dorsal septum and upper lateral cartilages.
+Following prolabial incisions, the philtral flap is elevated in a deep subcutaneous plane (Figure 22.15B). Prolabial mucosa is defatted and secured to premaxillary periosteum to construct a sulcus (Figure
+22.15C). Lateral elements are incised and orbicularis oris muscle is circumferentially dissected (Figure 22.15D). Incisions are made in the mucosal sulcus, including a back-cut bilaterally to allow lateral lip advancement (Figure 22.15E). Orbicularis oris muscle is approximated at the midline (Figure 22.15F). The median tubercle is constructed from the lateral lip elements by joining white roll, vermillion, and mucosa at the midline. Finally, the nostril floors are closed and philtral flap is inset.
+Bilateral Cleft Primary Rhinoplasty
+Primary rhinoplasty is a defining element of the Mulliken bilateral CL repair. Rim incisions are used to expose the lower and upper lateral cartilages and dorsal septum (Figure 22.15G). Cartilages are dissected in a supraperichondrial plane, freeing abnormal attachments (Figure 22.15H). A single interdomal suture brings the middle crura together, and two intercartilagenous sutures elevate each lateral crura to the dorsal septum and upper lateral cartilages (Figure 22.17I). An interalar cinch suture and bilateral sutures from alar bases to the premaxillary periosteum narrow and secure the alar position.
+<<p.689>>
+FIGURE 22.17 Intravelar veloplasty (IVVP). A. Two-flap palatoplasty with dissection and end-to-end repair of soft palate musculature. B. Oral closure, indicating position of the IVVP. (From Tollefson T. Cleft Lip and Palate. In:
+Larrabee WF Jr., Ridgway J, Patel S, eds. Master
+Techniques in Otolaryngology—Head and Neck Surgery:
+Facial Plastic Surgery. Wolters Kluwer; 2018:445-464.
+Figure 36.18.)
+McComb18 described an alternative primary rhinoplasty technique that remains popular today in varying iterations. In his original technique, sutures were placed and tied over bolsters through a gull- wing incision on the nasal tip. Most surgeons now use either rim incisions or dissection via existing lip incisions to place percutaneous transfixion sutures without bolsters.
+PRIMARY CLEFT PALATE REPAIR
+Goals of Palate Repair
+Palate repair aims to achieve functional oronasal competence, thereby preventing nasal regurgitation and facilitating intelligible speech. There are multiple ways to repair both the hard and soft palates. While surgeons often have a preferred combination, these
+<<p.690>> techniques can be selected to suit the specific cleft morphology. For this reason, repair of the hard and soft palates are described separately.
+Timing of Palate Repair
+The timing of repair balances competing concerns: early repair leads to better speech outcomes21 but may negatively affect maxillofacial growth.22 An intact velopharyngeal sphincter is necessary to develop normal speech mechanics. When repair is delayed beyond early speech development, typically 12 months of age, a child will develop maladaptive errors. Some surgeons stage palatal closure, repairing the soft palate early for speech and delaying hard palate closure until
+2 to 8 years to avoid the negative impact of surgical manipulation on growth. Most surgeons repair the hard and soft palate synchronously around 9 to 12 months of age rather than obligate a child to two operations and the interim use of a palatal obturator. Tympanostomy with placement of myringotomy tubes is coordinated under the same anesthetic as the palate repair to address Eustachian tube dysfunction that may further compromise speech and language development.
+Despite the speech consequences of later repair, safety must be prioritized. Palate repair should be delayed if issues such as poor weight gain, cardiac anomalies, or airway conditions are not optimized. In Robin sequence, palatoplasty should be approached cautiously and potentially at a slightly older age to minimize postoperative airway compromise.
+Hard Palate Repair
+Variations of hard palate repair are all based on flaps supplied by the greater palatine vessels. Palatal mucoperiosteum is elevated in a subperiosteal plane as either bipedicled or unipedicled flaps, which are repositioned medially, leaving donor sites of various size and location that heal by secondary intention (Figure 22.16). Extensive dissection of the hard palate and exposed bone have been implicated in facial growth restriction, yet the surgeon is tasked with mobilizing palatal tissue sufficiently to facilitate two-layer tension-free closure to prevent dehiscence and fistula formation.
+<<p.691>>
+FIGURE 22.16 Hard palate repair techniques. A. Von
+Langenbeck bipedicled palatoplasty. B. Veau-Wardill-
+Kilner V-Y pushback palatoplasty. C. Bardach two-flap palatoplasty.
+Von Langenbeck Technique
+One of the earliest methods of hard palate repair was described by von Langenbeck in the mid-19th century (Figure 22.16A). Using relaxing incisions just medial to the alveolar ridge, palatal mucoperiosteum is raised as bipedicled flaps. The anterior soft tissue attachment contributes additional blood supply to the greater palatine pedicle. Direct visualization of the arteries is limited, and care must be taken to avoid injury during flap elevation. Lateral relaxing incisions heal by secondary intention. This technique is still employed today and is most useful for narrow hard palatal clefts.
+<<p.692>>
+Veau-Wardill-Kilner Technique
+The Veau-Wardill-Kilner pushback technique involves unipedicled flaps repaired with a large V-Y retroposition of palatal tissue. This technique has largely fallen out of favor due to concern that the large anterior donor sites impair maxillary growth.23
+Bardach Two-Flap Palatoplasty
+The most versatile is the Bardach two-flap repair24 (Figure 22.16C).
+With incisions posterior to the alveolus that extend around the anterior hard palate and along the cleft margin, the vascular pedicles can be fully exposed and dissected. This creates island flaps that, along with infracturing the hamulus and wide lateral dissection, enable midline closure of the most extensive clefts. The residual donor site is distributed along the lateral aspects of the hard palate.
+Nasal Lining Closure
+With the hard palate oral flap techniques, nasal lining closure is achieved using mucoperiosteum from the vomer and nasal mucosa of the hard palate. Vomerine flaps are raised as superiorly based flaps. Repair of both nasal and oral lining helps prevent fistula development, which may result when there is excessive tension, poor vascularity, infection, or trauma to the healing palate.
+Vomerine Flap Hard Palate Closure at Primary Lip
+Repair
+In some cleft centers, closure of the hard palate is performed early using a vomerine flap at the time of CL repair. A nasal septal and vomerine mucoperiosteal flap is elevated and inset deep to the oral mucoperiosteum of the cleft side, closing the nasal floor and hard palate. The raw periosteal surface of the flap mucosalizes, thus repairing the anterior hard palate in a single layer. The posterior hard palate is closed at the time of soft palate repair, using either no relaxing incisions or a von Langenbeck bipedicled technique.25
+<<p.693>>
+Soft Palate Repair
+A key tenet of modern soft palate repair is reorienting and approximating velar musculature to facilitate normal speech. The two most popular techniques for soft palate repair differ in whether the muscles are circumferentially dissected and repaired with a straight- line incision or left attached to mucosa on one surface using Z- plasties to elongate the velum. Although proponents of each technique tend to be strong advocates, data reported by the highest- volume centers demonstrate both techniques have good outcomes.
+The impact of volume and experience is key: better outcomes are seen with both techniques as surgeon experience increases.21,24,26
+Thus, regardless of the type of soft palate repair used, good muscular reorientation and approximation are most important.
+Intravelar Veloplasty
+Intravelar veloplasty26 refers to circumferential dissection of the levator levi palatini and palatopharyngeus muscles from the oral and nasal mucosae and their attachments to the posterior hard palate so that they can rotate posteromedially. The muscles are repaired end- to-end or in an overlapping fashion to properly tension the muscular sling (Figure 22.17). This technique aligns soft palatal structures in an anatomically correct relationship that is achievable even in very wide clefts.
+Furlow Double-Opposing Z-Plasty
+Furlow double-opposing Z-plasty has grown in popularity since its initial description in the 1980s.27 Velar musculature is left attached to mucosa on the posteriorly rotating limb of opposing Z-plasties designed on the oral and nasal surfaces21 (Figure 22.18). This lengthens the soft palate and theoretically causes less scar formation and blood supply disruption than circumferential muscular dissection. The drawback is that Z-plasty repair lengthens at the expense of palatal width, making closure of wide clefts challenging. It may be necessary to leave defects that heal by secondary intention
+<<p.694>> or cover them with soft tissue from elsewhere, such as buccal fat pad or buccal myomucosal flaps.
+FIGURE 22.18. Furlow double-opposing Z-plasty. Top left: Markings in Veau I CP; dashed lines denote oral incisions. Top center: Left musculomucosal flap and right mucosal flap retracted, and left mucosal flap and right musculomucosal flap are incised. Top right: Nasal repair with right musculomucosal flap rotated posteriorly to retroposition the levator sling. Bottom center: Following nasal closure and release of oral flaps. Bottom right: Left musculomucosal flap has been rotated posteriorly and right mucosal flap rotated anteriorly for oral closure. (Reprinted with permission from Chung KC, Gosain AK.
+Operative Techniques in Pediatric Plastic and
+Reconstructive Surgery. Wolters Kluwer, 2020.)
+Tissue Augmentation
+Tissue augmentation during primary palatoplasty has recently gained popularity. Benefits may include minimizing subperiosteal dissection and exposed raw surfaces, decreasing the risk of fistula, and lengthening the soft palate. Disadvantages include the risk of
+<<p.695>> deformity and expending a useful donor site if secondary procedures are necessary.
+Buccal Fat
+Buccal fat is used in various ways: filling relaxing incisions to avoid the consequences of scar formation on maxillary growth, as a vascularized interposition to fill dead space between oral and nasal mucosae at the junction of the hard and soft palates where fistula risk is highest, and incorporation into the lateral extents of Furlow Z- plasty closure to minimize tension.28 Flaps are harvested through existing relaxing incisions or a small incision lateral to the maxillary tuberosity.
+Buccal Flaps
+Buccinator myomucosal flaps, or buccal flaps, have a robust random-pattern blood supply, differentiating them from facial artery myomucosal flaps. They have been described in primary palatoplasty for closure of the hard palate to avoid subperiosteal dissection and relaxing incisions; for reinforcing the hard palate–soft palate junction in a very wide cleft; for lengthening a short soft palate (Figure 22.19); or for relieving tension experienced upon rotation and inset of Z-plasty flaps.29 Utilizing such flaps in primary repair compromises a useful future donor site if revisions are needed and often warrants a second operation to divide the flap base if it interferes with molar contact or dental hygiene.
+<<p.696>>
+FIGURE 22.19 Buccal myomucosal flaps. Left: Wide cleft with 20-mm gap at posterior hard palate. Center: Short soft palate; neither hemi-uvula reaches posterior pharynx.
+Right: After intravelar veloplasty, with right buccal myomucosal flap augmenting nasal lining (not visualized) and left flap (white *) interposed between oral mucosa of soft palate and mucoperiosteum of hard palate (black *).
+SECONDARY PROCEDURES
+Speech
+Children with a history of orofacial clefting often have trouble with speech. Those with repaired CL and alveolus may have trouble with articulation due to dentoalveolar anomalies. This improves with orthodontic treatment and speech therapy. Those with repaired CP may experience velopharyngeal insufficiency (VPI), in which inadequate closure of the palate against the posterior pharyngeal wall fails to prevent nasal air escape during speech. Treatment of
+VPI is discussed in more detail in Chapter 32.
+Alveolar Cleft Repair
+Closure of the cleft alveolus supports erupting dentition, stabilizes the maxillary arch, closes the oronasal fistula, and facilitates dental restoration. Primary bone grafting during lip repair in infancy has been described but has fallen out of favor due to concern for maxillary growth disruption. Instead, GPP is often performed during lip repair. This entails elevating alveolar mucoperiosteal flaps that
+<<p.697>> are primarily repaired across the cleft to create a periosteum-lined space where bone can form. Initially involving wide periosteal undermining that raised concern for facial growth restriction, GPP can be done with limited dissection and minimal effect on growth when PSOI is employed to first narrow the alveolar gap.9,30 Despite some bone generation, GPP often does not obviate the need for further bone grafting later in childhood.30
+Boyne and Sands31 described a protocol for secondary alveolar bone grafting that continues to be standard of care. Cancellous bone is interposed between the alveolar segments when half of the canine root has formed on radiograph.32 The graft is obtained from the anterior or posterior iliac crest, and a piece of cortical bone can be used to recreate the bony nasal floor.33 Palatal expansion before bone grafting can improve surgical access and nasal floor closure; the graft can also respond to mechanical stimulation for postoperative expansion. Advances in allograft bone substitutes and osteogenic growth factor alternatives may someday obviate the need for autologous bone; however, the long-term outcome, safety, and cost remain unclear.34
+Orthodontic and Orthognathic Treatment
+Dental anomalies from orofacial clefting and surgical repairs become apparent as childhood and adolescence progress. Congenitally absent and/or abnormal teeth occur when the lip and alveolus are involved. Orthodontic treatment is an important part of optimizing occlusion. This may include palatal expansion and braces, as well as restoration of missing teeth by dental substitution or with bone- retained dental implants.
+Maxillary hypoplasia occurs in many patients with orofacial clefting35 and is attributed to surgical dissection and scar formation.
+Growth deficiency correlates with severity of the original cleft and extent of surgical treatment needed. While it is uncommon in cases of CL or CP alone, nearly half of patients with unilateral and up to
+70% of those with bilateral CLP will be affected.35 In mild cases, maxillary hypoplasia may be camouflaged by orthodontic treatment, but in more severe cases, orthodontic treatment paired with orthognathic surgery (most often Le Fort I advancement or rarely
+<<p.698>> maxillary distraction) is necessary. These procedures are discussed in Chapter 29. Cleft-specific considerations for orthognathic surgery include the possibility of affecting speech. While correcting occlusion may help improve the articulation components of speech intelligibility, maxillary advancement may worsen borderline velopharyngeal function and potentially necessitate a late secondary speech operation. Finally, planning for cleft orthognathic surgery should take into account a higher tendency for relapse due to tension from the scarred soft tissue envelope.
+Nasolabial Revisions
+Revisions following lip repair may be performed at any time but, when possible, are coordinated with other necessary procedures, including additional speech operations or alveolar bone grafting.
+Secondary deformities following unilateral CL repair include misalignment at Cupid’s bow, irregularities of the free margin of the lip with either redundant tissue or notching referred to as a whistle deformity, inappropriate lip length (too short or too long), and poor scarring. Some situations are amenable to minor revisions such as introducing a unilimb Z-plasty to correct the vermilion-cutaneous junction at Cupid’s bow. The labial free margin can be revised by trimming redundancy or augmenting deficiency with of a dermal graft placed in a submucosal pocket.36 Adjusting a lip that is too short or long or that demonstrates unacceptable scar widening or grooving is best revised by fully reopening the repair.
+Bilateral cleft closure, while having the advantage of symmetry, can be unsatisfactory in other ways. The most common is central lip whistle deformity. If the primary repair preserved abnormal prolabial mucosa, the resultant median tubercle is thin and chapped. This can be revised by recreating the defect and reconstructing central lip vermilion from lateral lip elements. Another common problem is the excessively wide philtrum, which can be narrowed by de- epithelializing excess lateral philtral tissue and using it to augment the philtral ridges.37 An overly tight upper lip or an absent prolabium from resection or iatrogenic injury warrants an Abbe flap. This borrows tissue from the relatively protuberant lower lip, rotating it
+<<p.699>> superiorly into the upper lip on a mucosal bridge. Inset is completed
+2 weeks later when the pedicle is divided.
+Secondary and Formal Cleft Rhinoplasty
+Nasal deformity correction is among the most challenging aspects of cleft surgery. Primary cleft rhinoplasty performed during lip repair is limited to the nasal tip and lower third of the nose. Despite improvement in nasal form with this intervention, there is nearly always residual deformity that becomes more pronounced with growth. Later in adolescence, the septum and nasal bones can be repositioned without concern for disrupting facial growth. In the interim, however, there may be such a degree of deviation and effect on the child’s social well-being that a “secondary” or “intermediate” rhinoplasty is considered. Prior to maturity, a limited approach is used to correct aesthetic and functional tip deformities while minimizing growth restriction and preserving cartilage for anticipated definitive septorhinoplasty. Secondary rhinoplasty may be done through an open or semiopen approach using a unilateral or bilateral rim incision. This allows dissection and suspension of the lower lateral cartilage(s) to the contralateral genua, dorsal septum, and ipsilateral upper lateral cartilage. Many surgeons avoid intermediate nasal interventions to minimize scar formation that may obscure the later outcome.
+Following completion of skeletal growth, the full extent of septal and nasal deviation is systematically appraised, including the skeletal base, nasal bones, septal and tip cartilage, and skin envelope. If orthognathic surgery is indicated, this should be completed first, because Le Fort osteotomy advances the anterior nasal spine and nasal tip and widens the alar bases. Techniques employed in aesthetic and functional rhinoplasty (see Chapters 54 and 55) are also used for cleft nasal reconstruction, but additional structural support is typically needed to counteract the long-standing deformity and constricted skin envelope.
+CONCLUSION
+<<p.700>>
+This chapter summarizes the work of pivotal surgeons in the field and is by no means exhaustive in description or references. The interested reader is directed to several additional texts that thoroughly discuss aspects of care only succinctly addressed here:
+Cleft Craft,38 Comprehensive Cleft Care39 and Interdisciplinary Cleft
+Care.40
+QUESTIONS
+1. A 3-month-old infant with bilateral complete cleft lip and palate is noted to have saliva draining from bilateral pits in the lower lip. The child most likely has which of the following syndromes: a. Van der Woude syndrome b. CHARGE syndrome c. Trisomy 13 d. Stickler syndrome
+2. A 2-year-old with a history of repaired cleft palate has delayed speech development. What is the most appropriate next step? a. Frenulotomy b. Speech therapy c. Myofascial therapy d. Hearing assessment
+3. A teenager with repaired unilateral cleft lip is evaluated for difficulty breathing through the nose. This is most likely attributable to: a. Non-cleft-side nostril stenosis b. Choanal atresia c. Deviation of the septum posteriorly into the cleft-side nasal passage d. Ectodermal dysplasia
+4. Options for presurgical infant orthopedics include all of the following except: a. NAM
+<<p.701>> b. Mandibular distraction c. Latham appliance d. Lip taping
+ANSWERS AND EXPLANATIONS
+1. Answer: a. Van der Woude syndrome, an autosomal dominant condition resulting from IRF-6 mutation, presents with
+CL/P and pathognomonic lower lip pits. While CHARGE syndrome and trisomy 13 often include bilateral complete CL/P, they are not associated with lower lip pits. Stickler syndrome is a common cause of Robin sequence and isolated CP.
+2. Answer: d. In CP, abnormal insertions of the tensor veli palatini lead to Eustachian tube dysfunction and middle ear effusions, which can decrease hearing if not appropriately treated. Myringotomy tubes placed at the time of palate repair may occlude or extrude, warranting close otolaryngologic and audiology follow-up through the early childhood years. Speech therapy may also be indicated, but ear and hearing assessment is critical. Frenulotomy, or tongue tie release, is performed for feeding or articulation issues attributable to a short frenulum and myofascial therapy is a massage technique, neither of which is appropriate for language delay.
+3. Answer: c. Unilateral cleft nasal deformity is characterized by caudal deviation of the septum away from the cleft and posterior bowing of the septum into the cleft nasal passage, effectively narrowing both nasal passages. Nostril stenosis on the cleft side (rather than noncleft side) may occur if the nostril is overcorrected during repair. Choanal atresia presents in infancy.
+4. Answer: b. NAM, Latham appliance, and lip taping are all treatments that help narrow the alveolar cleft in preparation for lip repair, a concept referred to as “presurgical infant
+<<p.702>> orthopedics.” Mandibular distraction is a treatment to correct micrognathia and may be employed to improve severe airway obstruction in Robin sequence.

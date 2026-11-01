@@ -1,0 +1,1164 @@
+### grabb9:4:4.2 p134 [612x792] imgs: 111,140,501,496
+   cap: (not found)
+### janis3:4:4.4 p67 [397x613] imgs: 54,92,194,176 30,473,190,556
+   cap p67 @222,79,356,168: Fig. 4.4 The distinct deep fascial perforators of Nakajima can be considered more simply to be either direct or indirect perforators. These perforators all arise from the same source vessel, but only indirect perforators (dotted lines) ﬁ rst course through some other intermediary tissue (here depicted as muscle) before piercing the deep fascia.
+### janis3:4:4.5 p67 [397x613] imgs: 54,92,194,176 30,473,190,556
+   cap p67 @204,466,355,546: Fig. 4.5 Diﬀ erent types of direct and indirect perforator vessels with regard to their surgical importance: Direct perforator perforating the deep fascia only, indirect muscle perforator traveling through muscle before piercing the deep fascia, and indirect septal perforator traveling through the intermuscular septum before piercing the deep fascia.
+### janis3:4:4.6 p68 [397x613] imgs: 206,357,370,489
+   cap p68 @206,505,349,553: Fig. 4.6 Three types of venous ﬂ aps. (Adapted from Inoue G, Suzuki K. Arterialized venous ﬂ ap for treating multiple skin defects of the hand. Plast Recontr Surg 91:299–302; discussion 303–306, 1993.)
+### janis3:5:5.2 p90 [397x613] imgs: 35,318,215,454 27,451,217,594
+   cap p90 @231,338,363,418: Fig. 5.2 Basic types of direct and indirect perforator vessels. 1, Direct perforator perforating the deep fascia only. 2, Indirect muscle perforator passing through muscle before piercing the deep fascia. 3, Direct septal perforator traveling between the intermuscular septum before piercing the deep fascia.
+### janis3:5:5.3 p90 [397x613] imgs: 35,318,215,454 27,451,217,594
+   cap p90 @229,502,354,528: Fig. 5.3 The classic six distinct types of deep fascia perforators originally described by Nakajima.3
+### janis3:5:5.4 p92 [397x613] imgs: 250,54,362,231 250,231,362,337 59,418,314,511
+   cap p92 @35,172,242,324: Fig. 5.4 The angiosomes of the source arteries of the body. 1, Thyroid; 2, facial; 3, buccal internal maxillary; 4, ophthalmic; 5, superﬁ cial temporal; 6, occipital; 7, deep cervical; 8, transverse cervical; 9, acromiothoracic; 10, suprascapular; 11, posterior circumﬂ ex humeral; 12, circumﬂ ex scapular; 13, profunda brachii; 14, brachial; 15, ulnar; 16, radial; 17, posterior intercostals; 18, lumbar; 19, superior gluteal; 20, inferior gluteal; 21, profunda femoris; 22, popliteal; 22A, descending geniculate saphenous; 23, sural; 24, peroneal; 25, lateral plantar; 26, anterior tibial; 27, lateral femoral circumﬂ ex; 28, adductor profunda; 29, medial plantar; 30, posterior tibial; 31, superﬁ 
+### janis3:5:5.8 p94 [397x613] imgs: 208,240,350,380 208,379,350,484
+   cap p94 @208,214,339,222: Fig. 5.8 Evolution in ﬂ ap selection.
+### janis3:5:5.9 p94 [397x613] imgs: 208,240,350,380 208,379,350,484
+   cap p94 @203,495,359,539: Fig. 5.9 Common perforator ﬂ ap donor site regions by source vessel territory. PAP, profunda femoris artery perforator; DIEA, deep inferior epigastric artery perforator; SIEA, superﬁ cial inferior epigastric artery.
+### michigan2:5:5.1 p65 [379x604] imgs: 83,43,299,331
+   cap: (not found)
+### michigan2:5:5.2 p67 [379x604] imgs: 120,36,256,381
+   cap: (not found)
+### neligan5_1:V1-23:23.1 p442 [612x782] imgs: 70,59,276,266 346,60,530,416 70,265,276,300
+   cap p442 @37,304,287,352: Figure 23.1 Schematic representation of the arterial supply and venous drainage of the capillary bed. Note the choke arteries (small black arrows) and bidirectional avalvular veins (small shaded arrows) that allow equilibration of ﬂow and pressure to the capillary bed from arterioles (red arrows) and from the capillary bed through venules (blue arrows).
+### neligan5_1:V1-23:23.2 p442 [612x782] imgs: 70,59,276,266 346,60,530,416 70,265,276,300
+   cap p442 @309,420,567,459: Figure 23.2 Tompsett’s arterial skeleton of the body. This corrosion cast of the newborn body shows the arterial architecture of the body. (From Taylor GI, Palmer JH. The vascular territories [angiosomes] of the body: experimental study and clinical applications. Br J Plast Surg. 1987;40:113.)
+### neligan5_1:V1-23:23.3 p444 [612x782] imgs: 60,165,540,586
+   cap p444 @37,592,544,612: Figure 23.3 Carl Manchot’s vascular territories of the human integument. (A) Cutaneous vascular territories, ventral surface. (B) Cutaneous vascular territories, dorsal surface. (From Manchot C. Die Hautarterien des menschlichen Körpers. Leipzig: FCW Vogel, 1889.)
+### neligan5_1:V1-23:23.4 p445 [612x782] imgs: 76,59,267,498
+   cap: (not found)
+### neligan5_1:V1-23:23.7 p446 [612x782] imgs: 327,60,567,414
+   cap p446 @318,418,577,504: Figure 23.7 Montage of the cutaneous arteries of the body. The skin has been incised along the ulnar border in the upper extremities, and the integument has been removed with the deep fascia on the left side and without it on the right. Note: (1) the direction, size, and density of the perforators, which are large on the torso and head and become progressively smaller and more numerous toward the periphery of the limbs; and (2) the reduced-caliber (choke) anastomotic arteries, which link the perforators into a continuous network. (From Taylor GI, Palmer JH. The vascular territories [angiosomes] of the body: experimental study and clinical applications. Br J Plast Surg. 1987;40:113.)
+### neligan5_1:V1-23:23.5 p447 [612x782] imgs: 45,58,298,540
+   cap p447 @45,544,300,573: Figure 23.5 Cadaver with body landmarks and incision lines marked. (From Taylor GI, Palmer JH. The vascular territories [angiosomes] of the body: experimental study and clinical applications. Br J Plast Surg. 1987;40:113.)
+### neligan5_1:V1-23:23.6 p448 [612x782] imgs: 36,58,385,406 223,58,389,406
+   cap p448 @44,266,566,409: Figure 23.6 Lateral view of one female subject (A) and anterior view of another (B). (A) The arm has been removed. Note the network of large vessels that sweep laterally from the ventral and dorsal midlines, ascend from the groins, descend from the shoulder girdle, and converge on the summits of the scalp and the breasts. This demonstrates the principle that vessels radiate from ﬁxed concave zones and radiate to mobile convex areas. (B) A lower midline scar interrupts the vessels with compensatory opening of a large choke vessel above the umbilicus (arrow) to re-establish the ﬂow across the midline. (From Taylor GI, Palmer JH. The vascular territories [angiosomes] of the body: experimental s
+### neligan5_1:V1-23:23.8 p449 [612x782] imgs: 209,59,380,258 38,77,199,257 46,544,286,697
+   cap p449 @391,58,567,259: Figure 23.8 Sectional strip radiographic studies of the breast (A), thigh (B), sole of the foot (C), and buttock (D). (D) includes the underlying gluteus maximus muscle. The schematic diagram illustrates the dominant horizontal axis of vessels that provides the primary supply to the skin in each case and its relationship to the deep fascia (arrow). (A) They predominate in the subdermal plexus. Note from left to right the internal thoracic perforator and lateral thoracic artery converging on the nipple in the radiograph of the loose skin region of the torso. (B) They are seen coursing on the surface of the deep fascia in this relatively ﬁxed skin area. (C) The source artery itself is the domi
+### neligan5_1:V1-23:23.10 p449 [612x782] imgs: 209,59,380,258 38,77,199,257 46,544,286,697
+   cap p449 @308,692,566,740: Figure 23.10 Map of the arterial perforators of 0.5 mm diameter or more, which are color-coded to correspond to the underlying parent arteries and course with the associated perforating veins. They provide the basis for perforator ﬂaps. (From Taylor GI, Palmer JH. The vascular territories [angiosomes] of the body: experimental study and clinical applications. Br J Plast Surg. 1987;40:113.)
+### neligan5_1:V1-23:23.9 p449 [612x782] imgs: 209,59,380,258 38,77,199,257 46,544,286,697
+   cap p449 @37,701,296,740: Figure 23.9 Computed tomography angiography of a cadaver pelvis, showing bony, vascular, and skin three-dimensional anatomy. Using MIMICS software, the various anatomic structures can be included or removed. (From Morris SF, Tang M, Almutairi K, et al. The anatomic basis of perforator ﬂaps. Clin Plast Surg. 2010;37:553–570.)
+### neligan5_1:V1-23:23.11 p450 [612x782] imgs: 321,59,573,589 47,63,186,162 185,63,289,195 47,161,186,195
+   cap p450 @45,199,297,237: Figure 23.11 Schematic illustration of direct and indirect cutaneous vessels. D, Dermis; DC, direct cutaneous; DF, deep fascia; M, muscle; MC, musculocutaneous; SA, source artery; SC, septocutaneous; SF, superﬁcial dermis. (From Geddes CR. MSc Thesis. Dalhousie University, Halifax, Nova Scotia, Canada.)
+### neligan5_1:V1-23:23.12 p450 [612x782] imgs: 321,59,573,589 47,63,186,162 185,63,289,195 47,161,186,195
+   cap p450 @318,593,560,632: Figure 23.12 The venous network of the integument of a female subject. This is a montage of venograms from an injection study. (From Taylor GI, Caddy CM, Watterson PA, et al. The venous territories [venosomes] of the human body: experimental study and clinical implications. Plast Reconstr Surg. 1990;86:185.)
+### neligan5_1:V1-23:23.13 p452 [612x782] imgs: 51,47,302,440 308,47,571,440 63,495,249,648 248,495,310,709 312,541,559,689 312,541,559,689 63,648,249,709
+   cap p452 @46,444,578,483: Figure 23.13 (A) Arterial and (B) venous studies of the anterior torso. Note the “corkscrew” choke arteries that link adjacent territories in the arterial study and the mixture that has extruded from the deep inferior epigastric veins as a result of the resistance of the valves. Radiographic lead beads identify the origin of the cutaneous perforators from their source vessels in the arterial study. (From Taylor GI, Caddy CM, Watterson PA, et al. The venous territories [venosomes] of the human body: experimental study and clinical implications. Plast Reconstr Surg. 1990;86:185.)
+### neligan5_1:V1-23:23.14 p452 [612x782] imgs: 51,47,302,440 308,47,571,440 63,495,249,648 248,495,310,709 312,541,559,689 312,541,559,689 63,648,249,709
+   cap p452 @46,725,573,755: Figure 23.14 Illustrations and radiographs of venous injection studies of the supraspinatus (A), gracilis (B), and sartorius (C) muscles. Note the oscillating veins that separate them into type I, II, and III muscles and the efferent veins entering the supraspinatus and gracilis muscles (dashed arrows). (From Taylor GI, Caddy CM, Watterson PA, et al. The venous territories [venosomes] of the human body: experimental study and clinical implications. Plast Reconstr Surg. 1990;86:185.)
+### neligan5_1:V1-23:23.15 p453 [612x782] imgs: 57,60,285,269 57,268,285,373
+   cap p453 @38,377,297,472: Figure 23.15 The neurovascular patterns found in the integument. (A) A long artery connected to its neighbor by a true anastomosis courses with the nerve. (B) A chain- linked system of arteries hitchhikes with the nerve. (C) The nerve and artery pierce the deep fascia at separate sites. Branches of the vessel peel off to accompany the nerve as it crosses the main arterial trunk. (D) The nerve at ﬁrst courses parallel to an artery and then approaches the neighboring artery from its periphery to descend along its branches toward the main trunk. (E) The nerve crosses the primary and secondary arcades of the artery before coursing parallel to the vascular network. (From Taylor GI, Gianoutsos MP,
+### neligan5_1:V1-23:23.16 p454 [612x782] imgs: 46,62,395,465
+   cap p454 @51,331,576,464: Figure 23.16 Arterial injection of the right upper limb and torso. (A) Note the chain-linked systems of arteries (arrows) that course with the cutaneous nerves in the upper limb. (B) On the torso, the nerves are marked on the arterial study. They course with the cutaneous arteries, cross them at angles and collect arterial branches, or approach the arteries from opposite directions (arrows). (From Taylor GI, Palmer JH. The vascular territories [angiosomes] of the body: experimental study and clinical applications. Br J Plast Surg. 1987;40:113; and Taylor GI, Gianoutsos MP, Morris SF. The neurovascular territories of the skin and muscles: anatomic study and clinical implications. Plast Recons
+### neligan5_1:V1-23:23.17 p455 [612x782] imgs: 58,293,236,460 235,293,378,493 58,459,236,493
+   cap p455 @390,469,576,517: Figure 23.17 Classiﬁcation of muscle on the basis of nerve supply. (From Taylor GI, Gianoutsos MP, Morris SF. The neurovascular territories of the skin and muscles: anatomic study and clinical implications. Plast Reconstr Surg. 1994;94:1.)
+### neligan5_1:V1-23:23.19 p456 [612x782] imgs: 317,418,557,542 68,428,308,533 62,542,302,680 317,583,557,667
+   cap p456 @45,681,576,739: Figure 23.19 (A) Arteriogram of the skin of the pig. Note numerous small perforators on lateral torso, a superﬁcial vein that has ﬁlled in the study (arrow), the larger segmental vessels near the ventral and dorsal midline, and the large perforator of the deep circumﬂex iliac artery near the hip. (B) Angiogram of the dog. Note the large perforator of the deep circumﬂex iliac artery and the thoracodorsal artery (arrows) near the hip and shoulder, respectively. (C) Arteriogram of the rabbit. Note the very large perforators of the deep circumﬂex iliac artery and thoracodorsal arteries dorsally and the superﬁcial inferior epigastric artery and lateral thoracic arteries ventrally. Note also the l
+### neligan5_1:V1-23:23.20 p457 [612x782] imgs: 417,53,556,258 47,61,167,258 293,71,418,258 167,115,288,258 37,321,369,657
+   cap p457 @37,277,562,306: Figure 23.20 Injection studies of the anterior torso with the integument removed and umbilicus located (large dot). The studies of the human and dog (A and C) are almost identical, with the deep inferior epigastric artery larger than the deep superior epigastric artery. In the pig and rabbit (B and D), the reverse applies. (From Taylor GI, Minabe T. The angiosomes of the mammals and other vertebrates. Plast Reconstr Surg. 1992;89:181.
+### neligan5_1:V1-23:23.21 p457 [612x782] imgs: 417,53,556,258 47,61,167,258 293,71,418,258 167,115,288,258 37,321,369,657
+   cap p457 @378,553,569,658: Figure 23.21 Comparative study of the rectus abdominis muscle from the various mammals studied. There is a striking similarity between the studies. However, in all animals except the pig, the muscle extends on to the thorax more cranially than in the human, and this region of the rectus receives additional branches from the internal thoracic artery. The reciprocal size relationship of the deep superior epigastric artery and deep inferior epigastric artery between species is a good example of the law of equilibrium. (From Taylor GI, Minabe T. The angiosomes of the mammals and other vertebrates. Plast Reconstr Surg. 1992;89:181.)
+### neligan5_1:V1-23:23.18 p458 [612x782] imgs: 285,128,537,305 69,129,279,304 346,313,526,628 67,314,340,627
+   cap p458 @37,632,566,671: Figure 23.18 Schematic diagram (left) of (A) type I (latissimus dorsi), (B) type II (deltoid), (C) type III (gastrocnemius), and (D) type IV (rectus abdominis) muscles to match radiograph (right) of each muscle. Nerves and vessels are seen together in the radiographs. The nerves are straight, whereas the vessels are spiral. The nerves, labeled with computer wire, appear black and the vessels pale and “ghost-like” in this subtraction study. (From Taylor GI, Gianoutsos MP, Morris SF. The neurovascular territories of the skin and muscles: anatomic study and clinical implications. Plast Reconstr Surg. 1994;94:1.)
+### neligan5_1:V1-23:23.22 p459 [612x782] imgs: 228,53,413,428 44,54,228,428
+   cap p459 @423,276,571,419: Figure 23.22 The technique by which the angiosomes were deﬁned. (A) The cutaneous perforators with their choke connections are depicted on the left. The origin of the perforators from their underlying source arteries and their muscle branches is shown on the right. (B) The vascular territories of each source artery are illustrated in the integument (left) and deep tissues (right) by lines drawn through the choke connecting vessels. Note that the territories correspond in these two layers and how they appear as sectors in the limbs. (From Taylor GI, Palmer JH. The vascular territories [angiosomes] of the body: experimental study and clinical applications. Br J Plast Surg. 1987;40:113.)
+### neligan5_1:V1-23:23.23 p460 [612x782] imgs: 86,60,519,414
+   cap p460 @37,418,565,476: Figure 23.23 The angiosomes of the source arteries of the body shaded to correspond to Fig. 23.10. The angiosomes are: (1) thyroid; (2) facial; (3) buccal (internal maxillary); (4) ophthalmic; (5) superﬁcial temporal; (6) occipital; (7) deep cervical; (8) transverse cervical; (9) acromiothoracic; (10) suprascapular; (11) posterior circumﬂex humeral; (12) circumﬂex scapular; (13) profunda brachii; (14) brachial; (15) ulnar; (16) radial; (17) posterior intercostals; (18) lumbar; (19) superior gluteal; (20) inferior gluteal; (21) profunda femoris; (22) popliteal; (22a) descending genicular (saphenous); (23) sural; (24) peroneal; (25) lateral plantar; (26) anterior tibial; (27) lateral femoral c
+### neligan5_1:V1-23:23.26 p461 [612x782] imgs: 49,499,341,725
+   cap p461 @382,596,575,739: Figure 23.26 The cutaneous perforators of the forearm, color-coded to match the angiosomes. Large and small skin perforators are indicated by size of the colored markers. Compare with Fig. 23.22. ADM, Abductor digiti minimi; ANC, anconeus; APB, abductor pollicis brevis; APL, abductor pollicis longus; BR, brachioradialis; ECRB, extensor carpi radialis brevis; ECRL, extensor carpi radialis longus; ECU, extensor carpi ulnaris; ED, extensor digitorum; EDM, extensor digiti minimi; EPB, extensor pollicis brevis; EPL, extensor pollicis longus; FCR, ﬂexor carpi radialis; FCU, ﬂexor carpi ulnaris; FDM, ﬂexor digiti minimi; FDS, ﬂexor digitorum sublimis; FPB, ﬂexor pollicis brevis; PL, palmaris longus
+### neligan5_1:V1-23:23.27 p462 [612x782] imgs: 49,67,347,158 40,200,343,275 37,317,327,391 38,444,328,538 37,570,329,648
+   cap p462 @392,266,569,409: Figure 23.27 The vascular territories of the (A) superﬁcial, (B) middle, and (C) deep forearm ﬂexor muscles. Note that the junctional zone between angiosomes occurs primarily within the muscles and that most muscles cross at least two angiosomes. Compare with Figs. 23.23 and 23.24. ADM, Abductor digiti minimi; APB, abductor pollicis brevis; B, brachialis; BB, biceps brachii; BR, brachioradialis; FCR, ﬂexor carpi radialis; FCU, ﬂexor carpi ulnaris; FDM, ﬂexor digiti minimi; FDP, ﬂexor digitorum profundus; FDS, ﬂexor digitorum sublimis; FPB, ﬂexor pollicis brevis; FPL, ﬂexor pollicis longus; PL, palmaris longus; PQ, pronator quadratus; PT, pronator teres; S, supinator. (From Inoue Y, Taylor GI
+### neligan5_1:V1-23:23.28 p462 [612x782] imgs: 49,67,347,158 40,200,343,275 37,317,327,391 38,444,328,538 37,570,329,648
+   cap p462 @338,576,564,663: Figure 23.28 The vascular territories of the (A) superﬁcial and (B) deep forearm extensor muscles, showing once again that the junctional zone lies primarily within the muscles. ANC, Anconeus; APL, abductor pollicis longus; BR, brachioradialis; ECRB, extensor carpi radialis brevis; ECRL, extensor carpi radialis longus; ECU, extensor carpi ulnaris; ED, extensor digitorum; EDM, extensor digiti minimi; EI, extensor indicis; EPB, extensor pollicis brevis; EPL, extensor pollicis longus; S, supinator. (From Inoue Y, Taylor GI. The angiosomes of the forearm: anatomic study and clinical applications. Plast Reconstr Surg. 1996;98:195.)
+### neligan5_1:V1-23:23.29 p463 [612x782] imgs: 51,64,346,493
+   cap p463 @389,326,577,498: Figure 23.29 Cross-sectional studies of the forearm at the level of (A) the head of the radius, (B) insertion of the pronator teres, and (C) mid-forearm, showing the angiosomes of the forearm: brachial (yellow), radial (blue), ulnar (red), anterior interosseus (green), and posterior interosseous (orange) arteries. Note that the junctions of the angiosomes occur within the skin, within the muscles, and within the bone. ANC, Anconeus; APL, abductor pollicis longus; B, brachialis; BR, brachioradialis; ECRB, extensor carpi radialis brevis; ECRL, extensor carpi radialis longus; ECU, extensor carpi ulnaris; ED, extensor digitorum; EDM, extensor digiti minimi; EPL, extensor pollicis longus; FCR, ﬂe
+### neligan5_1:V1-23:23.30 p464 [612x782] imgs: 102,71,318,319
+   cap p464 @384,235,567,321: Figure 23.30 Vascular territories of the lower leg. The colored circles represent cutaneous perforators emerging from the deep fascia and depict relative size of the vessels. EDL, Extensor digitorum longus; EHL, extensor hallucis longus; FDL, ﬂexor digitorum longus; GAS, gastrocnemius; PB, peroneus brevis; PL, peroneus longus; PT, peroneus tertius; SO, soleus; TA, tibialis anterior. (From Taylor GI, Pan WR. The angiosomes of the leg: anatomic study and clinical applications. Plast Reconstr Surg. 1998;102:599.)
+### neligan5_1:V1-23:23.31 p465 [612x782] imgs: 156,236,539,698
+   cap p465 @47,700,569,738: Figure 23.31 Vascular territories of the lower leg. (A) Illustration of the anterior muscle group that lies totally within the anterior tibial angiosome (blue). This angiosome extends to include part of the peroneal muscles. (B) Illustration of the lateral muscles and their supply from the anterior tibial (blue) and peroneal (green) angiosomes. EDL, Extensor digitorum longus; EHL, extensor hallucis longus; PB, peroneus brevis; PL, peroneus longus; PT, peroneus tertius; TA, tibialis anterior. (From Taylor GI, Pan WR. The angiosomes of the leg: anatomic study and clinical applications. Plast Reconstr Surg. 1998;102:599.)
+### neligan5_1:V1-23:23.32 p466 [612x782] imgs: 106,336,369,737
+   cap p466 @441,566,565,735: Figure 23.32 Vascular territories of the lower leg. (A) The superﬁcial muscle group with its supply from the arteries of the popliteal (purple), sural (orange), posterior tibial (yellow), and peroneal (green) angiosomes. All muscles cross at least two angiosomes and receive branches from the source arteries of each. (B) The deep muscles and their supply form the source arteries of each angiosome. FDL, Flexor digitorum longus; FHL, ﬂexor hallucis longus; GAS, gastrocnemius; PLA, plantaris; POP, popliteal; SOL, soleus; TP, tibialis posterior. (From Taylor GI, Pan WR. The angiosomes of the leg: anatomic study and clinical applications. Plast Reconstr Surg. 1998;102:599.)
+### neligan5_1:V1-23:23.33 p467 [612x782] imgs: 135,60,454,536
+   cap p467 @46,540,573,598: Figure 23.33 (A–C) Vascular territories of the lower leg. Anterior view of the leg with cross-sections at three levels, viewed distally. The ﬁgures show angiosomes of the anterior tibial (blue), posterior tibial (yellow), peroneal (green), and sural (orange) arteries. Note in each case that the angiosome territories extend from the skin to the bone and that their borders, deﬁned by anastomotic vessels, meet usually within tissues, especially the muscles, rather than between them. EDL, Extensor digitorum longus; EHL, extensor hallucis longus; FDL, ﬂexor digitorum longus; FHL, ﬂexor hallucis longus; GAS, gastrocnemius; PB, peroneus brevis; PL, peroneus longus; PLA, plantaris; PT, peroneus tert
+### neligan5_1:V1-23:23.34 p469 [612x782] imgs: 300,486,564,635 304,488,430,636 50,492,174,634 179,496,303,636
+   cap p469 @46,652,575,738: Figure 23.34 Fresh cadaver lead oxide arterial study of the lateral (A) and anterior (B) view of the composite skin and superﬁcial musculoaponeurotic system (SMAS) unit in the head and neck. The occipital (a), superﬁcial temporal (b), and ophthalmic (c) arteries have been labeled. Note that the facial vein (v) runs a more direct course and at some distance to its arterial counterpart, the facial artery (d). (C) The skin layer alone reveals a vast arterial “blush” zone of the skin and SMAS shown in sagittal view. Note: (1) the rich arterial anastomotic “waves” formed between the branches of the occipital, superﬁcial temporal, and ophthalmic arteries in the scalp; (2) the cluster of small vess
+### neligan5_1:V1-23:23.35 p470 [612x782] imgs: -124,-5,165,351 38,61,293,375 169,61,291,223 283,99,431,220 358,411,518,627
+   cap p470 @216,272,562,349: Figure 23.35 (A) Lead oxide arterial study of the blood supply of the ear and adjacent tissues. Note the arcades formed between the superﬁcial temporal and posterior auricular arteries, highlighted with arrows. (B) Schematic picture shows the branches of the superﬁcial temporal (dark) and posterior auricular (light) supply to the front and back of the ear, respectively. Note also the true and choke anastomoses between these two arteries in the scalp. (C, D) Close-up examination of the arterial anatomy of the external nose. Note the arcades that occur around the alar dome between the columella branch of the superior labial artery and the facial artery. The facial vein has also been partially 
+### neligan5_1:V1-23:23.36 p470 [612x782] imgs: -124,-5,165,351 38,61,293,375 169,61,291,223 283,99,431,220 358,411,518,627
+   cap p470 @312,631,568,660: Figure 23.36 Angiosomes of the muscles of facial expression and mastication in the face. (From Houseman ND, Taylor GI, Pan WR. The angiosomes of the head and neck: anatomic study and clinical applications. Plast Reconstr Surg. 2000;105:2287.)
+### neligan5_1:V1-23:23.37 p471 [612x782] imgs: 52,296,366,506 219,513,345,713 56,515,189,711
+   cap p471 @381,612,569,717: Figure 23.37 (A–D) The angiosomes of the head and neck colored and numbered to match Figs. 23.22 and 23.35. Angiosomes: (1) internal maxillary; (2) facial; (3) ophthalmic; (4) superﬁcial temporal; (5) posterior auricular; (6) occipital; (7) transverse cervical; (8) deep cervical; (9) inferior thyroid; (10) superior thyroid. The sagittal section (B) shows the three angiosomes: (11) vertebral; (12) ascending pharyngeal; (13) lingual, that do not reach the skin surface. (From Houseman ND, Taylor GI, Pan WR. The angiosomes of the head and neck: anatomic study and clinical applications. Plast Reconstr Surg. 2000;105:2287.)
+### neligan5_1:V1-23:23.38 p472 [612x782] imgs: 317,243,557,541
+   cap p472 @309,547,562,576: Figure 23.38 Radiograph of the tongue; note the almost avascular midline. (From Houseman ND, Taylor GI, Pan WR. The angiosomes of the head and neck: anatomic study and clinical applications. Plast Reconstr Surg. 2000;105:2287.)
+### neligan5_1:V1-23:23.24 p473 [612x782] imgs: 93,60,526,414
+   cap p473 @45,418,572,438: Figure 23.24 The venosomes of the body. Compare with Fig. 23.22. (From Taylor GI, Caddy CM, Watterson PA, et al. The venous territories (venosomes) of the human body: experimental study and clinical implications. Plast Reconstr Surg. 1990;86:185.)
+### neligan5_1:V1-23:23.25 p473 [612x782] imgs: 93,60,526,414
+   cap p473 @378,719,572,739: Figure 23.25 Individual perforator angiosome and relationship between different perforators of a source artery.
+### neligan5_1:V1-23:23.39 p476 [612x782] imgs: 65,59,292,251 65,251,292,315
+   cap p476 @46,322,304,465: Figure 23.39 Diagram showing how the size and course of the direct cutaneous perforators x and y, which emerge from ﬁxed points in the deep fascia, could be modiﬁed by growth either before or after birth. (A) The perforators, which are ﬁxed in number and position, form a major connecting network on the surface of the deep fascia in the “resting state”. (B) They are stretched with the deep fascia by the expansion of underlying tissues (e.g., the scalp vessels as the brain and skull expand during fetal development). (C) As the breast develops within the integument, the vessels are displaced toward the dermis and lengthened as they converge on the nipple. (D) They are stretched apart in the lim
+### neligan5_1:V1-23:23.44 p477 [612x782] imgs: 68,484,156,568 300,484,502,606 173,485,247,576 58,598,261,735
+   cap p477 @273,672,563,739: Figure 23.44 Schematic diagrams of (A) the basic venous module, (B) its modiﬁed arrangement in different areas, and (C) how these modules interconnect to form a continuous network. (D) In the integument, this network of venous perforators is reorganized in the subdermal plexus to form longitudinal channels. The valved segments are solid blue, and the avalvular oscillating veins are light blue. (From Taylor GI, Caddy CM, Watterson PA, et al. The venous territories [venosomes] of the human body: experimental study and clinical implications. Plast Reconstr Surg. 1990;86:185.)
+### neligan5_1:V1-23:23.40 p478 [612x782] imgs: 45,60,285,224 72,302,160,509 332,302,548,507 4,303,328,671
+   cap p478 @294,188,573,227: Figure 23.40 Dotted line through choke connecting vessels of a large acromiothoracic perforator to deﬁne its anatomic territory. Compare with Fig. 23.16, left side of chest. (From Taylor GI, Palmer JH. The vascular territories [angiosomes] of the body: experimental study and clinical applications. Br J Plast Surg. 1987;40:113.)
+### neligan5_1:V1-23:23.41 p478 [612x782] imgs: 45,60,285,224 72,302,160,509 332,302,548,507 4,303,328,671
+   cap p478 @45,512,571,532: Figure 23.41 Radiographs of the integument of the upper limb and hand. (A) The skin has been incised along the ulnar border. It has been removed (B) with the deep fascia and (C) without it. (From Taylor GI, Palmer JH. The vascular territories [angiosomes] of the body: experimental study and clinical applications. Br J Plast Surg. 1987;40:113.)
+### neligan5_1:V1-23:23.42 p479 [612x782] imgs: 37,209,277,369 36,429,201,633 204,429,369,633
+   cap p479 @288,341,558,371: Figure 23.42 The interconnecting arcades of the small intestine. (From Crosthwaite GL, Taylor GI, Palmer JH. A new radio-opaque injection technique for tissue preservation. Br J Plast Surg. 1987;40:497.)
+### neligan5_1:V1-23:23.43 p479 [612x782] imgs: 37,209,277,369 36,429,201,633 204,429,369,633
+   cap p479 @44,587,564,635: Figure 23.43 (A) The wing of a moth and (B) the leaf of a tree, showing their interconnecting arcades of “veins”. (From Taylor GI, Palmer JH. The vascular territories [angiosomes] of the body: experimental study and clinical applications. Br J Plast Surg. 1987;40:113.) A B
+### neligan5_1:V1-23:23.45 p480 [612x782] imgs: 35,38,319,307
+   cap p480 @46,299,306,395: Figure 23.45 Top: Schematic diagram of the integument and underlying muscle (shaded) in a limb illustrating the superﬁcial (S) and deep (D) venous systems with their interconnecting network. A large vena communicans (C) connects these systems, and the alternative pathways of four venae comitantes are shown. The valved veins are dark blue, and the oscillating veins are light blue. Bottom: Similar diagram representing other regions where the predominant venous drainage is by means of the venae comitantes. Note in each diagram that oscillating veins link adjacent territories in the integument and deep tissues. (From Taylor GI, Caddy CM, Watterson PA, et al. The venous territories [venosomes] of
+### neligan5_1:V1-23:23.46 p481 [612x782] imgs: 45,59,285,261
+   cap p481 @36,265,292,333: Figure 23.46 (A) Arterial and (B) venous studies of the integument of the upper limb with: (1) the axillary; (2) lower lateral brachial; (3) supraclavicular; (4) intercostobrachial; (5) posterior antebrachial; (6) medial antebrachial; (7) medial brachial; (8) lateral antebrachial; (9) dorsal branch of ulnar; (10) superﬁcial radial; (11) median; and (12) ulnar nerves labeled. (From Taylor GI, Gianoutsos MP, Morris SF. The neurovascular territories of the skin and muscles: anatomic study and clinical implications. Plast Reconstr Surg. 1994;94:1.)
+### neligan5_1:V1-23:23.47 p482 [612x782] imgs: 53,59,294,218
+   cap p482 @46,221,304,259: Figure 23.47 Doppler probe for the design of skin ﬂaps. The handheld Doppler can be used to identify cutaneous perforators for the design of skin ﬂaps. In this case, the Doppler is used to design a ﬂap based on perforators of the deep inferior epigastric vessels.
+### neligan5_1:V1-23:23.48 p483 [612x782] imgs: 52,60,221,229 397,118,570,228 227,119,391,229
+   cap p483 @46,233,577,281: Figure 23.48 Use of computed tomography angiography (CTA) in the planning of deep inferior epigastric artery perforator ﬂaps. (A) Axial view of abdomen in patient preoperatively before deep inferior epigastric artery ﬂap reconstruction of the breast. (B) Using CTA to plan surgery. Markings show perforators detected with handheld Doppler. (C) Grid overlay with white dots reﬂects radiologist’s description of cutaneous perforators based on CTA using coordinates: R/L, distance from midline in millimeters, distance inferior to umbilicus, size of perforator in millimeters. (From Al-Dhamin A, Berry R, Prasad MA, et al. Coding system for computed tomographic angiography of inferior epigastric artery
+### neligan5_1:V1-23:23.49 p484 [612x782] imgs: 40,60,293,294
+   cap p484 @37,298,289,356: Figure 23.49 Some of the large axial cutaneous ﬂaps that have been used or are available based on speciﬁc perforating arteries and their accompanying perforating veins, as deﬁned by radiographic studies of the integument. In the scalp and the limbs, they should include the deep fascia. Compare with Figs. 23.10 and 23.16. (From Taylor GI, Palmer JH. The vascular territories [angiosomes] of the body: experimental study and clinical applications. Br J Plast Surg. 1987;40:113.)
+### neligan5_1:V1-23:23.50 p484 [612x782] imgs: 40,60,293,294
+   cap p484 @375,672,569,740: Figure 23.50 Propeller ﬂap. (A) The ﬂap is likened to the blades of a propeller. (B) The ﬂap is designed based on the largest adjacent uninjured perforator to the wound; a = b + c + 1 cm. (C) The ﬂap is elevated based on the perforator. (D) The portion of the ﬂap b is used to cover the donor site and the ﬂap a is used to cover the wound. (From Teo TW. The propeller ﬂap concept. Clin Plast Surg. 2010;37:615–626.)
+### neligan5_1:V1-23:23.55 p487 [612x782] imgs: 54,60,294,533
+   cap p487 @45,535,304,574: Figure 23.55 Arteriogram of control (left) and delayed (right) rectus abdominis muscle of a dog 12 weeks after re-anastomosis of the previously ligated deep inferior epigastric artery (arrow). Note that the choke vessels remain tortuous and dilated, revealing that the effect of the delay is permanent and irreversible.
+### neligan5_1:V1-23:23.51 p488 [612x782] imgs: 
+   cap p488 @46,458,578,572: Figure 23.51 Perforator vascular territories of the human body. The vascular territories of the body which correspond to regions of musculocutaneous and septocutaneous perforators to the skin. AIA, Anterior interosseous artery; ATA, anterior tibial artery; BA, brachial artery; CSA, circumﬂex scapular artery; DCA, dorsal carpal arch; DCIA, deep circumﬂex iliac artery; DGA, descending genicular artery; DIEA, deep inferior epigastric artery; DPA, dorsal pedis artery; DPAA, deep palmar arch; DPIA, dorsal branch of posterior intercostal artery; EPA, external pudendal artery; FA, facial artery; IGA, inferior gluteal artery; IOA, infraorbital artery; IPA, internal pudendal artery; ITA, internal tho
+### neligan5_1:V1-23:23.52 p488 [612x782] imgs: 
+   cap p488 @307,719,575,739: Figure 23.52 Perforator ﬂap nomenclature. (From Geddes CR, Morris SF, Neligan PC. Perforator ﬂaps – evolution, classiﬁcation and applications. Ann Plast Surg. 2003;50:90–99.)
+### neligan5_1:V1-23:23.54 p489 [612x782] imgs: 318,60,558,221 60,71,287,270 69,71,277,270 76,71,277,220 189,71,277,129 233,143,277,204
+   cap p489 @309,225,554,273: Figure 23.54 Arteriogram of control (left) and delayed (right) rectus abdominis muscles of a dog 7 days postoperatively. Note the dilated choke vessels in the delayed ﬂap by ligation of the deep inferior epigastric artery (arrow). (From Dhar SC, Taylor GI. The delay phenomenon: the story unfolds. Plast Reconstr Surg. 1999;104:2079.)
+### neligan5_1:V1-23:23.53 p489 [612x782] imgs: 318,60,558,221 60,71,287,270 69,71,277,270 76,71,277,220 189,71,277,129 233,143,277,204
+   cap p489 @37,293,294,380: Figure 23.53 Diagrammatic representation of the same ﬂap raised with and without a surgical delay to illustrate the necrosis line and the changes in the choke vessels. (A) The adjacent territory x is captured with safety, and the necrosis line occurs at the choke–vessel interface with vessel y or the one beyond. (B) Vessel x had been delayed. Note the effect on the choke vessels and the site of the necrosis line. (C) Vessels x and y have been delayed in this bipedicled ﬂap. Vessel z is divided and the tip of the ﬂap elevated at a second stage to provide the longest ﬂap. (From Callegari PR, Taylor GI, Caddy CM, et al. An anatomic review of the delay phenomenon I: experimental studies. Plast R
+### neligan5_1:V1-23:23.56 p490 [612x782] imgs: 
+   cap p490 @45,192,302,240: Figure 23.56 Time sequence of delay. Immediately after the surgical elevation of a ﬂap, the overall vascular diameter is reduced by vasoconstriction. Following this, gradual dilation occurs during the ﬁrst 48 hours, and then dramatic dilatation occurs from 48 to 72 hours. The rate of vessel enlargement then begins to plateau, and gradually, vessels increase thereafter
+### neligan5_1:V1-24:24.1 p497 [612x782] imgs: 51,67,297,301 307,148,554,298
+   cap p497 @37,306,202,316: Figure 24.1 (A) Advancement ﬂap. (B) Rotation ﬂap.
+### neligan5_1:V1-24:24.2 p498 [612x782] imgs: 450,84,524,328 127,111,237,299 268,112,377,300 52,145,111,265 105,376,258,529
+   cap p498 @45,338,570,348: Figure 24.2 Keystone ﬂap. (A,B) A keystone ﬂap is a curvilinear-shaped trapezoidal-design ﬂap essentially being two V–Y advancement ﬂaps along the long axis of the ﬂap.
+### neligan5_1:V1-24:24.3 p498 [612x782] imgs: 450,84,524,328 127,111,237,299 268,112,377,300 52,145,111,265 105,376,258,529
+   cap p498 @45,534,306,573: Figure 24.3 Updated modiﬁed “atomic system” with “six Cs” of ﬂap characteristics, but especially “core” or source of ﬂap circulation, where each has a distinct role in determining ﬂap nomenclature. (From Hallock GG. The complete classiﬁcation of ﬂaps. Microsurgery. 2004;24:157–161.)
+### neligan5_1:V1-24:24.4 p499 [612x782] imgs: 318,59,558,219 353,280,523,535
+   cap p499 @309,223,568,262: Figure 24.4 Example of a gracilis muscle ﬂap. It can be named a medial circumﬂex femoral artery-based (circulation) gracilis muscle (constituents) free (contiguity) ﬂap with antegrade ﬂow (construction) with no conditioning (conditioning) and muscle only (conformation) according to the complete classiﬁcation.
+### neligan5_1:V1-24:24.5 p499 [612x782] imgs: 318,59,558,219 353,280,523,535
+   cap p499 @309,540,554,560: Figure 24.5 Example of a musculo-fascio-cutaneous ﬂap including the gracilis muscle and the combined skin and fascia.
+### neligan5_1:V1-24:24.6 p500 [612x782] imgs: 89,140,260,396 56,452,566,707
+   cap: (not found)
+### neligan5_1:V1-24:24.7 p500 [612x782] imgs: 89,140,260,396 56,452,566,707
+   cap p500 @46,728,296,738: Figure 24.7 Mathes–Nahai classiﬁcation of muscle and musculocutaneous ﬂaps.
+### neligan5_1:V1-24:24.8 p502 [612x782] imgs: 339,52,533,333 69,59,280,380 339,323,533,604
+   cap p502 @45,385,218,395: Figure 24.8 Arc of muscle rotation (latissimus muscle).
+### neligan5_1:V1-24:24.9 p502 [612x782] imgs: 339,52,533,333 69,59,280,380 339,323,533,604
+   cap p502 @318,600,575,620: Figure 24.9 Gluteus maximus segmental muscle transposition. (A) Superior half of gluteus maximus, arc to sacrum. (B) Inferior half of gluteus maximus muscle.
+### neligan5_1:V1-24:24.10 p503 [612x782] imgs: 65,59,260,248 265,59,538,248 304,252,540,431 65,253,300,431 65,436,248,620
+   cap: (not found)
+### neligan5_1:V1-24:24.11 p504 [612x782] imgs: 69,59,289,275 320,75,552,265 53,306,196,576 402,312,567,576 222,313,387,576
+   cap p504 @45,279,274,290: Figure 24.11 (A,B) Pectoralis major muscle ﬂap segmental transposition.
+### neligan5_1:V1-24:24.12 p504 [612x782] imgs: 69,59,289,275 320,75,552,265 53,306,196,576 402,312,567,576 222,313,387,576
+   cap p504 @45,587,506,597: Figure 24.12 Tibialis anterior muscle ﬂaps split for segmental transposition. (A) Segmental ﬂap. (B) Posterior advancement. (C) Anterior turnover ﬂap.
+### neligan5_1:V1-24:24.13 p505 [612x782] imgs: 309,297,567,730
+   cap p505 @309,734,538,745: Figure 24.13 Mathes–Nahai classiﬁcation of fascia/fasciocutaneous ﬂaps.
+### neligan5_1:V1-24:24.14 p507 [612x782] imgs: 48,60,555,727
+   cap p507 @37,712,201,722: Figure 24.14 Classiﬁcation of fasciocutaneous ﬂaps.
+### neligan5_1:V1-24:24.15 p508 [612x782] imgs: 326,59,567,240 45,67,304,204 326,244,567,405 326,410,567,570
+   cap p508 @46,208,301,285: Figure 24.15 The six distinctive deep fascia perforators according to Nakajima and colleagues are indicated. A, direct cutaneous branch of a muscular vessel; B, septocutaneous perforator; C, direct cutaneous; D, musculocutaneous perforator; E, direct septocutaneous; F, perforating cutaneous branch of a muscular vessel. A separate type of fasciocutaneous ﬂap could be named after each different perforator. (Modiﬁed from Nakajima H, Fujino T, Adachi S. A new concept of vascular supply to the skin and classiﬁcation of skin ﬂaps according to their vascularization. Ann Plast Surg. 1986;16:1–19.)
+### neligan5_1:V1-24:24.16 p508 [612x782] imgs: 326,59,567,240 45,67,304,204 326,244,567,405 326,410,567,570
+   cap p508 @318,574,577,604: Figure 24.16 Evolution of the abdominal skin ﬂap for breast reconstruction from transverse rectus abdominis muscle (TRAM) ﬂap (A) to muscle-sparing TRAM (B) to deep inferior epigastic perforator (DIEP) ﬂaps (C).
+### neligan5_1:V1-24:24.17 p509 [612x782] imgs: 43,60,502,195
+   cap p509 @37,200,544,219: Figure 24.17 Each perforasome is linked with adjacent perforasomes by means of direct and indirect linking vessels. Direct linking vessels communicate directly with adjacent perforators and indirect linking vessels are communicating through the subdermal plexus.
+### neligan5_1:V1-24:24.18 p509 [612x782] imgs: 43,60,502,195
+   cap: (not found)
+### neligan5_1:V1-24:24.19 p510 [612x782] imgs: 236,59,576,201 47,269,302,373
+   cap: (not found)
+### neligan5_1:V1-24:24.20 p510 [612x782] imgs: 236,59,576,201 47,269,302,373
+   cap p510 @46,390,305,486: Figure 24.20 The different types of direct and indirect perforator vessels with regard to their surgical importance. 1, Direct perforators perforate the deep fascia only; 2, indirect muscle perforators predominantly supply the subcutaneous tissues; 3, indirect muscle perforators predominantly supply the muscle but have secondary branches to the subcutaneous tissues; 4, indirect perimysial perforators travel within the perimysium between muscle ﬁbers before piercing the deep fascia; 5, indirect septal perforators travel through the intermuscular septum before piercing the deep fascia. (Adapted from Blondeel PN, Van Landuyt KH, Monstrey SJ, et al. The “Gent” consensus on perforator ﬂap termino
+### neligan5_1:V1-24:24.21 p512 [612x782] imgs: 179,59,576,344
+   cap p512 @45,231,167,345: Figure 24.21 Layer of subcutaneous fat layer. Subcutaneous fat is divided into superﬁcial fat layer with small fat lobule and deep fat layer with large fat lobule by superﬁcial fascia. Note the fascia-like pseudofascia within the superﬁcial fat. Based on the anatomical layers, ﬁve elevation planes are shown. The perforator ﬂap can be elevated in subfascial, suprafascia, superthin, ultrathin, and subdermal (PSP, pure skin perforator) planes.
+### neligan5_1:V1-24:24.23 p513 [612x782] imgs: 38,59,295,214 38,214,295,331 330,252,568,497 41,331,291,473 38,473,295,562
+   cap p513 @308,502,461,512: Figure 24.23 Flap vascular connections to bone.
+### neligan5_1:V1-24:24.22 p513 [612x782] imgs: 38,59,295,214 38,214,295,331 330,252,568,497 41,331,291,473 38,473,295,562
+   cap p513 @37,566,297,586: Figure 24.22 One form of perforator-based local ﬂap, the propeller ﬂap, is an island ﬂap that reaches the recipient site through an axial rotation.
+### neligan5_1:V1-24:24.24 p514 [612x782] imgs: 81,58,235,278 404,62,554,278 242,83,394,278 253,299,459,567 66,368,231,566
+   cap p514 @45,571,575,591: Figure 24.24 Deep circumﬂex iliac artery composite ﬂap. (A) Marking. (B) Division of the external oblique aponeurosis and pedicle identiﬁcation. (C) Division of the internal oblique. (D) Release of TFL. (E) Completion of dissection.
+### neligan5_1:V1-24:24.25 p515 [612x782] imgs: 40,59,292,263 336,59,556,547
+   cap p515 @37,267,293,297: Figure 24.25 Independent vascularized segments of the scapula based on circumﬂex scapular and thoracodorsal pedicles. s, Subscapular artery; D, circumﬂex scapular artery; t, thoracodorsal artery; a, scapular arterial branch.
+### neligan5_1:V1-24:24.26 p515 [612x782] imgs: 40,59,292,263 336,59,556,547
+   cap p515 @309,551,569,580: Figure 24.26 An osteocutaneous ﬂap with composition of radius bone, and attached fasciocutaneous ﬂap is elevated based on the proximal radial artery and vein pedicle.
+### neligan5_1:V1-24:24.27 p516 [612x782] imgs: 240,93,572,452
+   cap p516 @51,424,219,453: Figure 24.27 The calvarial osseous ﬂap based on the superﬁcial temporal artery with a segment of temporal fascia and muscle is elevated.
+### neligan5_1:V1-24:24.28 p517 [612x782] imgs: 37,59,200,472 210,125,365,432
+   cap: (not found)
+### neligan5_1:V1-24:24.29 p518 [612x782] imgs: 50,59,189,488 212,203,359,437 44,502,180,741 245,510,365,749
+   cap p518 @365,413,553,490: Figure 24.29 One of the most widely used bones, the ﬁbula, has vascular supply from the peroneal artery, giving rise to multiple arcuate vessels along the ﬁbula and a nutrient vessel in the mid-third of the ﬁbula bone (A). The branches of the anterior tibial artery supply the head, neck, and epiphysis and this part of the ﬁbula bone can be used as an osseous ﬂap to reconstruct the defect after proximal humerus resection in a growing child (B).
+### neligan5_1:V1-24:24.30 p518 [612x782] imgs: 50,59,189,488 212,203,359,437 44,502,180,741 245,510,365,749
+   cap p518 @372,674,572,751: Figure 24.30 The extrinsic blood supply to the peripheral nerves consists of arteriae nervorum that rise directly from the perforating vessels (A). These small arteriae nervorum enter the nerve and terminate intraneurally. The intrinsic blood supplies are the longitudinally oriented arterioles located on the epineurium, perineurium, and endoneurium (B). Thus, the nerve ﬂap can be harvested from superﬁcially located sensory nerves based on perforating vessels originating from a proximal source vessel.
+### neligan5_1:V1-24:24.32 p519 [612x782] imgs: 66,59,202,511 329,59,547,365
+   cap p519 @309,370,555,390: Figure 24.32 Lymph node vascular supply, based on arterial inﬂow and venous outﬂow, should be elevated with the surrounding fat tissue.
+### neligan5_1:V1-24:24.31 p519 [612x782] imgs: 66,59,202,511 329,59,547,365
+   cap p519 @37,515,295,545: Figure 24.31 The sural nerve ﬂap, where an arterial supply such as the superﬁcial sural artery, medial or lateral sural artery would be missing and the lesser saphenous vein would be arterialized.
+### neligan5_1:V1-24:24.33 p519 [612x782] imgs: 66,59,202,511 329,59,547,365
+   cap p519 @309,609,567,629: Figure 24.33 A bipedicle ﬂap is a ﬂap with dual pedicle often used as a random pattern skin ﬂap to cover the defect on the extremity or transabdominal bipedicle ﬂap.
+### neligan5_1:V1-24:24.34 p520 [612x782] imgs: 48,59,363,147 48,192,363,278 45,319,179,737 193,329,318,743
+   cap p520 @374,251,573,300: Figure 24.34 A ﬂap based on the antegrade ﬂow has a major pedicle that ﬂows with the ﬂap (A) but when the same ﬂap has its orthograde pedicle ligated proximally, it becomes a ﬂap based on the distal part of the major pedicle and the ﬂow of the ﬂap becomes reversed (B).
+### neligan5_1:V1-24:24.35 p520 [612x782] imgs: 48,59,363,147 48,192,363,278 45,319,179,737 193,329,318,743
+   cap p520 @324,710,577,749: Figure 24.35 The reverse sural ﬂap is elevated by ligating the sural artery and nerve proximally (A) and distally positioning the ﬂap resulting in a reverse ﬂow from the peroneal artery (B). The arc of rotation allows the ﬂap to reach the heel but skin graft is usually needed to cover the donor site.
+### neligan5_1:V1-24:24.36 p521 [612x782] imgs: 75,59,257,299
+   cap p521 @37,304,295,343: Figure 24.36 Supercharging is using an external power source to boost the engine’s performance (A). Turbocharging is using the engine’s exhaust for additional power, like using the same main vascular source to connect to an additional pedicle from the same ﬂap (B).
+### neligan5_1:V1-24:24.37 p521 [612x782] imgs: 75,59,257,299
+   cap p521 @309,647,565,695: Figure 24.37 The venous ﬂap classiﬁcation. Type I is a “through-and-along-valve” type which mimics similar blood ﬂow as in a standard vein graft with a straight or Y-shaped pattern. Type II is against-valve, which is arterial inﬂow against the valve through the afferent vein with a reversed Y- or H-shaped venous network. In type III venous ﬂaps, venous ﬂow drains through efferent veins against intravenous valves.
+### neligan5_1:V1-24:24.38 p522 [612x782] imgs: 68,59,308,219 313,59,553,219 68,224,308,384 313,224,553,384 68,389,308,549 313,389,554,549 68,554,308,733 313,554,553,733
+   cap p522 @46,738,180,748: Figure 24.38 (A–H) Venous ﬂap to thumb.
+### neligan5_1:V1-24:24.39 p523 [612x782] imgs: 41,59,292,228
+   cap p523 @37,233,281,253: Figure 24.39 Standard delay ﬂap modiﬁcation. (A) Cutaneous territory of ﬂap. (B) Delay incision. (C) Delay incision with partial distal ﬂap elevation.
+### neligan5_1:V1-24:24.41 p525 [612x782] imgs: 309,59,568,394 42,324,290,684
+   cap p525 @309,399,568,475: Figure 24.41 The “conjoined ﬂaps” are ﬂaps with at least two anatomically distinct territories, each retaining their independent vascular supply but joined by means of some common physical boundary. Conjoined ﬂaps can be further divided into two subgroups distinguished by the different source of vascularization: perforator based or branch based. The larger caliber and often subfascial or axial branches of the branch-based form may have completely unrelated origins from different angiosomes (the independent type), or these branches may arise from a common source vessel (common type).
+### neligan5_1:V1-24:24.40 p525 [612x782] imgs: 309,59,568,394 42,324,290,684
+   cap p525 @37,688,269,718: Figure 24.40 Compound ﬂaps can be subdivided into solitary (composite) or combined types (conjoined and chimeric) based on primary source of vascularization.
+### neligan5_1:V1-24:24.42 p526 [612x782] imgs: 58,59,563,550
+   cap p526 @46,554,575,584: Figure 24.42 The “chimeric ﬂaps” consist of multiple otherwise independent ﬂaps that each have an independent vascular supply, but in turn all pedicles are linked to a larger common source vessel. It is further divided into three subclasses differentiated by: (1) perforator-based, (2) branch-based, and (3) fabricated. The fabricated component can be attached to the terminus of the source vessel to the combination (sequential type) or to a branch indigenous within the ﬂap (internal type).
+### neligan5_1:V1-24:24.43 p527 [612x782] imgs: 37,66,295,353 46,385,286,545
+   cap p527 @37,361,238,371: Figure 24.43 Chimeric ﬂaps from the subscapular artery system.
+### neligan5_1:V1-24:24.46 p527 [612x782] imgs: 37,66,295,353 46,385,286,545
+   cap p527 @309,529,427,539: Figure 24.46 Reconstructive triangle.
+### neligan5_1:V1-24:24.44 p527 [612x782] imgs: 37,66,295,353 46,385,286,545
+   cap p527 @37,549,289,588: Figure 24.44 A sequential chimeric ﬂap is used for a patient with tibia and soft tissue defect after trauma. A chimeric fabricated anterolateral thigh (ALT) perforator ﬂap with a small strip of vastus lateralis muscle sequentially combined with contralateral ﬁbula ﬂap is shown.
+### neligan5_1:V1-24:24.47 p528 [612x782] imgs: 326,59,567,301
+   cap p528 @45,228,303,257: Figure 24.47 The “reconstructive elevator” concept suggests the most appropriate ﬂoor from which to choose our reconstruction, based on the speciﬁc requirements of the patient, the wound and the circumstances.
+### neligan5_1:V1-24:24.48 p528 [612x782] imgs: 326,59,567,301
+   cap p528 @317,305,570,344: Figure 24.48 The angiogram shows that the descending branches of the lateral femoral circumﬂex artery are the collateral vessels responsible for ﬂow to the distal leg. This information can be vital in maintaining the ﬂow to the distal leg and ALT ﬂaps should not be elevated.
+### neligan5_1:V1-24:24.49 p531 [612x782] imgs: 71,60,312,220 316,60,533,386 72,225,312,386 71,391,312,551
+   cap p531 @37,555,565,584: Figure 24.49 Using an available ﬂap without changing position allows for a safe and faster surgery. The patient shows a defect on the posterior aspect of the heel pad after resection of malignant melanoma (A). A ﬂap is designed and elevated based on the superior gluteal artery along with the superﬁcial nerve (B). Follow-up shows good contour of the heel and the donor site (C,D).
+### neligan5_1:V1-24:24.50 p533 [612x782] imgs: 
+   cap p533 @37,372,290,440: Figure 24.50 Vasoconstriction in surgical trauma and vascular damage in ischemia – reperfusion injury. In surgical trauma, norepinephrine is released by sympathetic nerve endings and thromboxane A2, leukotriene B4, and serotonin are released by traumatized platelets and hemoglobin by red blood cells to cause vasoconstriction. Traumatized endothelial cells also decrease synthesis of vasodilating prostacyclin and endothelium-derived relaxing factor/nitric oxide (EDRF/NO). In reperfusion of ischemic blood vessels, superoxide radicals (O2
+### neligan5_1:V1-24:24.51 p535 [612x782] imgs: 4,135,303,503 49,516,214,736 219,516,385,736 390,516,556,736
+   cap p535 @37,475,258,485: Figure 24.51 Pectoralis major ﬂap. Standard arc to middle third of face.
+### neligan5_1:V1-24:24.52 p535 [612x782] imgs: 4,135,303,503 49,516,214,736 219,516,385,736 390,516,556,736
+   cap p535 @37,741,270,751: Figure 24.52 (A–C) Pectoralis major ﬂap for head and neck reconstruction.
+### neligan5_1:V1-24:24.53 p536 [612x782] imgs: 45,59,276,331 73,347,228,494 233,347,388,494 393,347,548,494 73,498,231,736 236,499,394,736
+   cap p536 @317,319,497,329: Figure 24.53 Trapezius ﬂap. Arc to face and anterior neck.
+### neligan5_1:V1-24:24.54 p536 [612x782] imgs: 45,59,276,331 73,347,228,494 233,347,388,494 393,347,548,494 73,498,231,736 236,499,394,736
+   cap p536 @46,741,339,751: Figure 24.54 (A–E) Vertical trapezius musculocutaneous ﬂap for head and neck reconstruction.
+### neligan5_1:V1-24:24.55 p537 [612x782] imgs: 37,59,383,452 318,477,558,638
+   cap p537 @396,406,565,454: Figure 24.55 The facial artery perforator ﬂap is an evolved form of nasolabial ﬂap and overcomes the limit by providing a thinner ﬂap, does not need a second procedure of dividing the ﬂap, and provides a better rotation and mobility of the ﬂap.
+### neligan5_1:V1-24:24.56 p537 [612x782] imgs: 37,59,383,452 318,477,558,638
+   cap p537 @309,642,565,672: Figure 24.56 The submental perforator ﬂap based on the perforator of the submental artery provides excellent texture, color match, and hair-bearing properties ideal for head and neck reconstruction.
+### neligan5_1:V1-24:24.57 p539 [612x782] imgs: 37,61,395,743
+   cap p539 @404,725,541,745: Figure 24.57 Various designs of superiorly pedicled TRAM ﬂaps.
+### neligan5_1:V1-24:24.59 p540 [612x782] imgs: 92,59,257,216 337,59,554,333 92,221,257,477 320,338,444,476 452,338,575,476 92,482,257,639 320,482,444,620 452,486,575,623
+   cap p540 @318,628,573,666: Figure 24.59 The LICAP ﬂap is supplied by the lateral branch of the posterior intercostal artery found at the junction of the midaxillary line and the lower border of the corresponding rib. Perforators rising between the fourth and sixth intercostal are ideal options for partial breast reconstruction.
+### neligan5_1:V1-24:24.58 p540 [612x782] imgs: 92,59,257,216 337,59,554,333 92,221,257,477 320,338,444,476 452,338,575,476 92,482,257,639 320,482,444,620 452,486,575,623
+   cap p540 @46,643,212,653: Figure 24.58 (A–C) TRAM ﬂap breast reconstruction.
+### neligan5_1:V1-24:24.60 p541 [612x782] imgs: 301,31,570,265 302,212,571,446
+   cap p541 @309,420,560,450: Figure 24.60 Pectoralis major ﬂap. (A) Standard ﬂap to anterior mediastinum based on thoracoacromial pedicle. (B) Turnover arc to anterior mediastinum based on perforator vessels from internal mammary artery and associated veins.
+### neligan5_1:V1-24:24.61 p542 [612x782] imgs: 57,59,223,280 228,59,393,280 398,59,564,280 57,285,223,505 228,285,393,505
+   cap p542 @45,510,304,520: Figure 24.61 (A–E) Bilateral pectoralis muscle ﬂaps for mediastinal reconstruction.
+### neligan5_1:V1-24:24.62 p543 [612x782] imgs: 309,548,436,725 436,548,567,725 358,610,388,652 470,610,502,652 502,610,533,652 467,648,502,694 502,648,537,694 358,652,387,695
+   cap p543 @309,729,471,740: Figure 24.62 Reconstructive zones of the abdomen.
+### neligan5_1:V1-24:24.63 p545 [612x782] imgs: 37,44,220,299 225,60,408,293 37,286,220,585 225,298,408,573
+   cap p545 @417,535,568,574: Figure 24.63 (A–D) Rectus femoris musculocutaneous ﬂap with intraperitoneal mesh for management of a chronic type II, zone 1B defect.
+### neligan5_1:V1-24:24.64 p546 [612x782] imgs: 
+   cap p546 @46,381,295,439: Figure 24.64 The ﬁve zones of the abdomen are the periumbilical hub (green), the epigastric (red), left and right lateral (yellow), and infraumbilical (blue). They are shown with the preferred perforator ﬂap for cutaneous coverage inscribed. ALT, Anterolateral thigh; DIEAP, deep inferior epigastric artery perforator; DSEAP, deep superior epigastric artery perforator. (From Blondeel PN, Morris SF, Hallock GG, Neligan PC. Perforator Flaps. 2nd edn. St. Louis: QMP; 2013.)
+### neligan5_1:V1-24:24.65 p547 [612x782] imgs: 79,59,301,199 305,59,526,199 79,204,300,344 305,204,463,344 23,387,419,749
+   cap p547 @36,349,391,359: Figure 24.65 (A–D) Bilateral gracilis and gluteal thigh ﬂaps for reconstruction of a radiation defect of the perineum.
+### neligan5_1:V1-24:24.66 p547 [612x782] imgs: 79,59,301,199 305,59,526,199 79,204,300,344 305,204,463,344 23,387,419,749
+   cap: (not found)
+### neligan5_1:V1-24:24.67 p548 [612x782] imgs: 398,58,564,307 57,59,223,305 228,59,393,305 57,306,223,487 228,310,394,483
+   cap p548 @46,488,298,498: Figure 24.67 (A–E) Rectus abdominis musculocutaneous ﬂap for groin coverage.
+### neligan5_1:V1-24:24.68 p549 [612x782] imgs: 38,60,151,293 169,61,291,300 81,336,263,528 268,336,523,528 81,532,338,725 343,532,523,725
+   cap p549 @305,291,536,301: Figure 24.68 Gastrocnemius ﬂap. (A,B) Arc to knee and upper third of leg.
+### neligan5_1:V1-24:24.69 p549 [612x782] imgs: 38,60,151,293 169,61,291,300 81,336,263,528 268,336,523,528 81,532,338,725 343,532,523,725
+   cap p549 @37,730,350,740: Figure 24.69 (A–D) Gastrocnemius musculocutaneous ﬂap for knee and proximal third of tibia defect.
+### neligan5_1:V1-24:24.70 p550 [612x782] imgs: 45,59,159,293 171,65,304,302
+   cap p550 @45,312,227,322: Figure 24.70 Soleus ﬂap. (A,B) Arc to middle third of leg.
+### neligan5_1:V1-24:24.71 p550 [612x782] imgs: 45,59,159,293 171,65,304,302
+   cap p550 @46,513,296,551: Figure 24.71 The propeller ﬂap based on a single perforator can be elevated as a fasciocutaneous or a skin ﬂap harvested above the fascia. The ﬂap is designed around a perforator as a pivot point and forming two blades with an unequal length that can be rotated to ﬁll the defect.
+### neligan5_1:V1-24:24.72 p551 [612x782] imgs: 48,60,225,178 230,60,391,301 395,60,556,301 48,183,225,301 353,358,521,633
+   cap p551 @37,306,565,335: Figure 24.72 A patient is shown with a defect after sarcoma resection of the posterior aspect of the mid thigh. A perforator is mapped out using Doppler nearest to the defect (A). After checking the status of the perforator (B), a free-style perforator-based propeller ﬂap on the upper thigh is designed, elevated, and rotated to reconstruct the mid- posterior thigh defect (C,D).
+### neligan5_1:V1-24:24.73 p551 [612x782] imgs: 48,60,225,178 230,60,391,301 395,60,556,301 48,183,225,301 353,358,521,633
+   cap p551 @37,495,296,553: Figure 24.73 The MSAP ﬂap. The illustration shows that the ﬁrst perforator is usually detected 8 cm from the midpoint of the popliteal crease within a distal half circle drawn with a 2 cm radius. m, Medial malleolus; p, midline of popliteal crease. (Adapted from Kim HH, Jeong JH, Seul JH, Cho BC. New design and identiﬁcation of the medial sural perforator ﬂap: an anatomical study and its clinical applications. Plast Reconstr Surg. 2006;117:1609–1618.)
+### neligan5_1:V1-24:24.74 p551 [612x782] imgs: 48,60,225,178 230,60,391,301 395,60,556,301 48,183,225,301 353,358,521,633
+   cap p551 @309,660,477,670: Figure 24.74 Flexor digitorum brevis ﬂap. Arc to heel.
+### neligan5_1:V1-24:24.75 p552 [612x782] imgs: 58,337,231,698 223,337,396,698 390,337,563,698
+   cap p552 @46,702,557,751: Figure 24.75 (Left) The common ﬂaps that can be used to reconstruct an upper thoracic cervical defect include (A) the trapezius muscle ﬂap and (B) the latissimus dorsi ﬂap. (Center) the common ﬂaps that can be used to reconstruct a midthoracic defect include the (A) trapezius muscle ﬂap, (B) latissimus dorsi ﬂap, and (C) paraspinous turnover ﬂap. (Right) Defects in the lower lumbar area can be reconstructed with (A) a reversal lattismus dorsi ﬂap with skin island, (B) a composite latissimus and gluteus maximus ﬂap, or (C) a superiorly based gluteus ﬂap. (Adapted from Mathes DW, Thornton JF, Rohrich RJ. Management of posterior trunk defects. Plast Reconstr Surg. 2006;118:73e–83e.)
+### neligan5_1:V1-24:24.76 p554 [612x782] imgs: 68,59,308,220 313,59,553,220 68,225,308,385 313,225,553,385
+   cap p554 @45,390,567,429: Figure 24.76 Freestyle propeller ﬂaps based on a single perforator with accurate design allows coverage of various defects of the back without injuring muscle function, provides sufﬁcient bulk to obliterate dead space and can be closed primarily leading to minimal donor site morbidity. A patient with a defect of the upper back is shown (A). After identifying a perforator using Doppler, the design is completed to cover the defect and then elevated based on a single perforator (B,C). The patient is shown to have good contour and minimal donor site morbidity during follow-up (D).
+### neligan5_1:V1-24:24.77 p555 [612x782] imgs: 318,59,558,240 318,245,558,425 318,430,558,610
+   cap p555 @37,374,218,384: Figure 24.77 Gracilis ﬂap. Arc of rotation to the perineum.
+### neligan5_1:V1-24:24.78 p555 [612x782] imgs: 318,59,558,240 318,245,558,425 318,430,558,610
+   cap p555 @309,615,548,634: Figure 24.78 (A–C) Gracilis musculocutaneous ﬂap for ischial pressure sore coverage.
+### neligan5_1:V1-24:24.79 p556 [612x782] imgs: 48,55,223,307 230,55,404,307 82,314,232,513 236,314,385,513 390,314,539,513 83,517,232,736 236,517,385,736
+   cap p556 @423,235,572,302: Figure 24.79 Gluteus maximus–gluteal thigh ﬂap. (A) V–Y segmental muscle advancement (superior half of gluteus maximus muscle). Flap advancement for sacral coverage. (B) V–Y segmental muscle advancement (inferior half of gluteus maximus muscle). Flap advancement for sacral coverage.
+### neligan5_1:V1-24:24.80 p556 [612x782] imgs: 48,55,223,307 230,55,404,307 82,314,232,513 236,314,385,513 390,314,539,513 83,517,232,736 236,517,385,736
+   cap p556 @46,741,355,751: Figure 24.80 (A–E) Gluteus maximus musculocutaneous ﬂap for treatment of a sacral pressure sore.
+### neligan5_1:V1-24:24.81 p557 [612x782] imgs: 48,60,288,241 293,60,533,241 48,245,288,426 293,245,534,426 48,431,288,611
+   cap p557 @298,594,557,614: Figure 24.81 (A–E) Inferior half of the gluteus maximus musculocutaneous ﬂap for ischial coverage.
+### neligan5_1:V1-24:24.82 p558 [612x782] imgs: 110,60,331,363 422,415,564,628 57,416,199,629 204,487,417,628
+   cap p558 @46,367,572,396: Figure 24.82 Angiosome of the buttock and the potential perforator ﬂaps which can be used in this region. Key: Orange, lumbar; top blue, superior gluteal; top green, lateral sacral; top purple, internal pudendal; yellow, inferior gluteal; lateral green, lateral circumﬂex femoral; lower blue, adductor; aqua, profunda; lower purple, source vessels. (Image from Pan WR, Taylor GI. The angiosomes of the thigh and buttock. Plast Reconstr Surg. 2009;123:236–249.)
+### neligan5_1:V1-24:24.83 p558 [612x782] imgs: 110,60,331,363 422,415,564,628 57,416,199,629 204,487,417,628
+   cap p558 @46,633,568,653: Figure 24.83 (A) A patient with a pressure sore. After identifying a perforator near the defect, in this case an inferior gluteal artery perforator, the rest of the ﬂap is designed based on the free-style principle and then rotated to cover the defect (B,C).
+### neligan5_1:V1-24:24.84 p559 [612x782] imgs: 318,60,558,219 318,295,558,455
+   cap p559 @309,224,567,272: Figure 24.84 A line is drawn between the anterior superior iliac spine and superior lateral border of the patella on the donor thigh. The perforator branches are identiﬁed with Doppler near the midpoint of this line. According to our clinical experience, about 90% of perforators are found within 3 cm diameter drawn at the midpoint of the line.
+### neligan5_1:V1-24:24.85 p559 [612x782] imgs: 318,60,558,219 318,295,558,455
+   cap p559 @309,459,568,479: Figure 24.85 Descending branch of the lateral femoral circumﬂex artery is explored along with the perforator to the skin ﬂap.
+### neligan5_1:V1-24:24.87 p560 [612x782] imgs: 326,324,567,504 54,523,295,720 326,561,567,720
+   cap p560 @318,509,576,538: Figure 24.87 When a perforator is encountered, the caliber and location of the vessels are assessed and if possible should be maintained until the largest perforator can be selected.
+### neligan5_1:V1-24:24.86 p560 [612x782] imgs: 326,324,567,504 54,523,295,720 326,561,567,720
+   cap: (not found)
+### neligan5_1:V1-24:24.89 p561 [612x782] imgs: 37,59,295,431
+   cap p561 @37,452,294,510: Figure 24.89 Marking the anterior border of the latissimus dorsi muscle increases the possibility of including all perforators from this region. One can also use the Doppler to mark the perforators. Incision begins with the anteroinferior border of the skin paddle allowing identiﬁcation of the anterior border of the latissimus dorsi muscle and adjustment of the ﬂap design accordingly to place the anterior margin of the skin paddle in front of the anterior border.
+### flaps2:1:1.1 p47 [612x783] imgs: 
+   cap p47 @321,298,569,337: Figure 1.1 The reconstructive “ladder” or “elevator.” Both are really saying the same: do not merely use the simplest technique possible; use the simplest technique that will achieve optimal form and function. It all comes down to surgical judgment.
+### flaps2:2:2.1 p50 [612x783] imgs: 352,244,537,670
+   cap p50 @321,684,569,733: Figure 2.1 The evolution of flaps has reflected a progression to better ensure the adequacy of their intrinsic circulation, beginning with the least reliable, nourished only via the subdermal plexus, and ultimately coming back again full circle to the subdermal vascular network “supercharged” by retained perforators.
+### flaps2:2:2.2 p52 [612x783] imgs: 167,50,307,171 328,50,459,171 169,201,304,325 328,206,459,276 90,368,534,489 61,593,299,690
+   cap p52 @57,331,567,351: Figure 2.2 The subtypes of fasciocutaneous flaps in Cormack and Lamberty’s classification schema differ according to the means of vascu­ larization of the “fascial plexus.”
+### flaps2:2:2.3 p52 [612x783] imgs: 167,50,307,171 328,50,459,171 169,201,304,325 328,206,459,276 90,368,534,489 61,593,299,690
+   cap p52 @57,506,554,516: Figure 2.3 Mathes and Nahai’s tripartite system of fasciocutaneous flaps is based on the three major types of deep fascial perforators.
+### flaps2:2:2.4 p52 [612x783] imgs: 167,50,307,171 328,50,459,171 169,201,304,325 328,206,459,276 90,368,534,489 61,593,299,690
+   cap p52 @57,694,305,733: Figure 2.4 The six distinct deep fascia perforators according to Nakajima et al.14 A different type of fasciocutaneous flap can be sustained by each discrete type of perforator. S, source or “mother” vessel; F, deep fascia.
+### flaps2:2:2.5 p53 [612x783] imgs: 49,91,287,188
+   cap p53 @45,192,293,252: Figure 2.5 The deep fascia perforators of Nakajima et al.14 (see Fig. 2.4) can be more simply considered to be either “direct” or “indirect” perforators. All perforators arise from the same source vessel (S) but only “indirect” perforators (dotted lines) first pass through another tissue intermediary (here depicted as muscle) before piercing the deep fascia.
+### flaps2:2:2.6 p54 [612x783] imgs: 91,70,519,246 100,311,527,485
+   cap p54 @57,265,569,285: Figure 2.6 The classic classification schema for muscle flaps by Mathes and Nahai45 is divided into five types, according to the predominant vascular pattern for that type muscle. D, dominant pedicle; M, minor; SS, secondary segmental; S, segmental.
+### flaps2:2:2.7 p54 [612x783] imgs: 91,70,519,246 100,311,527,485
+   cap p54 @57,519,569,559: Figure 2.7 Taylor’s46 alternative schema classified muscles according to the increasing complexity of their innervation, and concomitant diminished suitability for use as a dynamic muscle transfer. (A) Type I: single unbranched nerve entering muscle. (B) Type II: single nerve that branches just before entering muscle. (C) Type III: multiple branches from same nerve trunk. (D) Type IV: multiple branches from different nerve trunks.
+### flaps2:2:2.8 p55 [612x783] imgs: 66,54,270,219 311,72,553,260 45,353,291,485
+   cap p55 @45,242,293,292: Figure 2.8 Osseous flaps according to Serafin47 can be classified as either endosteal, where the blood supply directly enters the bone, usually via a nutrient foramen (left), or periosteal, which circumscribes the bone within the periosteum to eventually reach the bone indirectly.
+### flaps2:2:2.10 p55 [612x783] imgs: 66,54,270,219 311,72,553,260 45,353,291,485
+   cap p55 @309,274,557,374: Figure 2.10 Chimeric flaps can be stratified into three subclasses on the basis of either their intrinsic vasculature or whether prefabri­ cated via a microanastomosis. Perforator-based chimeric flaps are nourished by perforators arising from a common source vessel. Larger caliber and usually subfascial vessels to the branch-based chimeric flap also ultimately are connected to a common “mother” vessel. In the fabricated chimeric flap, the added component can be attached to the terminus of the source vessel to create a “flow- through” (sequential type) or to a branch indigenous within the flap (internal type).
+### flaps2:2:2.9 p55 [612x783] imgs: 66,54,270,219 311,72,553,260 45,353,291,485
+   cap p55 @45,497,293,577: Figure 2.9 Conjoined flaps have two subclasses distinguished by the distinctly different caliber of their source of vascularization. The larger caliber and often subfascial or axial branches of the branch- based form may have completely unrelated origins from different angiosomes (independent type), or these branches may arise from a common source vessel (common type). The perforator-based form usually has multiple deep fascia perforators arising from a common source vessel.
+### flaps2:2:2.11 p56 [612x783] imgs: 
+   cap p56 @57,337,567,357: Figure 2.11 The “atomic system” that enumerates all known characteristics that are essential to fully describe any flap. (Reprinted with per­ mission from Tolhurst DE. A comprehensive classification of flaps: the atomic system. Plast Reconstr Surg 1987; 80:608–609).
+### flaps2:3:3.1 p66 [612x783] imgs: 241,54,390,350 242,384,395,680
+   cap p66 @57,688,569,707: Figure 3.1 (A,B) Conventional and perforator-based workhorse flaps available in several regions of the body. Tissue types and some potential combinations that can be carried with the flaps are mentioned: B, bone; M, muscle; S, skin; F, fascia; Mu, mucosa.
+### flaps2:3:3.2 p70 [612x783] imgs: 360,54,501,281 123,118,356,281 100,351,260,591
+   cap p70 @57,285,569,325: Figure 3.2 (A) Although the bulk and contour of this latissimus dorsi muscle free flap used to cover the degloved plantar and posterior hindfoot was acceptable, the final appearance after the necessary skin graft was not ideal. (B) This can be compared with metachronous bilateral anterolateral thigh free flaps used to cover complications of an open distal tibial fracture, where both blend almost imperceptibly into each other and the surrounding lower limb to give a superior appearance.
+### flaps2:3:3.3 p70 [612x783] imgs: 360,54,501,281 123,118,356,281 100,351,260,591
+   cap p70 @57,595,303,624: Figure 3.3 This scapular free flap was obviously too bulky for cover­ age of the dorsal foot subunit. A thin flap would have been a prefer­ able choice to allow more immediate use of shoewear.
+### flaps2:3:3.4 p71 [612x783] imgs: 139,464,260,710 264,464,461,710
+   cap p71 @45,714,557,733: Figure 3.4 (A) A linear scar typical when primary closure of the anterolateral thigh free flap donor site is possible; (B) and the poor aesthetic result if a skin graft were necessary.
+### flaps2:3:3.5 p72 [612x783] imgs: 73,54,319,187 323,54,551,222 73,191,320,354 323,226,551,354
+   cap p72 @57,358,569,418: Figure 3.5 (A) Open left mid-tibia fracture with a large cavity surrounding the exposed bone (arrow); (B) undersurface of chimeric anterolateral (ALT) thigh free flap with two perforators (p), and a portion of vastus lateralis (VL) muscle that is separately supplied by the distal continuation (arrow) of the lateral circumflex femoral descending branch source vessel (proximal pedicle in microclamps). (C) The ALT flap was used to cover the bone and medial leg open wound, whereas the VL muscle (arrow) was independently inset into the cavity between the exposed ends of the tibia to eliminate all dead space. (D) Once coverage had healed satisfactorily, conversion to internal fixation of the tibia
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+### flaps2:26:26.1 p460 [612x783] imgs: 
+   cap p460 @57,195,305,264: Figure 26.1 Three-dimensional description of the flap. The X and Y axes are on the skin surface of the donor site. The Y represents the axiality of the circulation of the specific donor site. The point O represents the vascular insertion point to the flap projecting to the surface of the skin. The point P is the branching point of the main vessel to the flap pedicle, and the point P′ is the projection of the point P to the XY plane.
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+### flaps2:26:26.2 p460 [612x783] imgs: 
+   cap p460 @321,417,569,467: Figure 26.2 The XY plane of each specific donor site of the flap. (A) Lateral upper arm flap. (B) Thoracodorsal artery perforator flap. (C) Deep inferior epigastric artery perforator flap. (D) Groin flap. (E) Tensor fascia lata perforator flap. (F) Anterolateral thigh flap. (G) Saphenous flap. (H) Peroneal flap.
+### flaps2:26:26.3 p461 [612x783] imgs: 
+   cap p461 @45,297,557,326: Figure 26.3 Example of flap planning (maxillofacial defect reconstructed with a rectus abdominis myocutaneous flap). Two-dimensional outline of the necessary size of the flap is projected to the XY plane of the donor site considering the necessary length and adequate direction of the pedicle vessel.
+### flaps2:26:26.4 p461 [612x783] imgs: 
+   cap p461 @45,480,293,500: Figure 26.4 Theoretical distance of flap transposition on condition that the junction of the pedicle is fixed.
+### flaps2:26:26.5 p461 [612x783] imgs: 
+   cap p461 @309,507,557,526: Figure 26.5 Conventional thin flap. A small amount of the adipose tissue around the pedicle vessels cannot be removed.
+### flaps2:26:26.6 p462 [612x783] imgs: 
+   cap p462 @57,207,305,236: Figure 26.6 Microdissected thin flap. Minimal adipose tissue is observed around the bifurcation of the perforator vessel, and a con­ siderable amount of the adipose tissue remains on the donor site.
+### flaps2:26:26.7 p462 [612x783] imgs: 
+   cap p462 @321,232,569,252: Figure 26.7 The perforator of the groin flap emerges from the deep fascia covering the sartorius muscle near the origin of the muscle.
+### flaps2:26:26.8 p462 [612x783] imgs: 
+   cap p462 @321,439,569,498: Figure 26.8 Elevation of the microdissected thin tensor fascia lata (TFL) perforator flap. An initial incision is made on the medial margin of the temporal design of the flap. After microdissection (MD), actual insertion points of the branched perforator vessel to the thin layer of the flap are marked on the skin surface, and the outline of the flap is corrected, based on these points.
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+### flaps2:26:26.9 p463 [612x783] imgs: 
+   cap p463 @45,211,293,251: Figure 26.9 The perforator of the flap in Figure 26.8, which is approximately 2.5 mm in thickness. The operative field for the micro­ dissection is prepared, spreading the suprafascial plane by two Gelpi retractors.
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+### flaps2:26:26.12 p463 [612x783] imgs: 
+   cap p463 @309,415,557,435: Figure 26.12 The elevated microdissected thin tensor fascia lata perforator flap.
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+### flaps2:26:26.10 p463 [612x783] imgs: 
+   cap p463 @45,453,293,492: Figure 26.10 After the microdissection, a small hole is made around the perforator. Elevation of the flap is easily performed, dissecting from the surrounding tissue toward the central hole of the flap into the thin layer of the adipose tissue.
+### flaps2:26:26.13 p464 [612x783] imgs: 
+   cap p464 @181,171,446,181: Figure 26.13 Three anatomic patterns of the intra-adiposal perforators.
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+### flaps2:26:26.14 p465 [612x783] imgs: 
+   cap p465 @309,275,557,305: Figure 26.14 A conceptual diagram of the territory cones. Colored cones represent territories supplied by each branch arbo­ rized in the adipose tissue.
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+### flaps2:26:26.15 p465 [612x783] imgs: 
+   cap p465 @309,594,557,634: Figure 26.15 Insertion points and directions of each intra-adiposal perforator into the subdermal plexus (arrows a, b, c, d) are marked on the skin (a′, b′, c′, d′). The design and elevation of the flap should take these points and arrows into consideration.
+### flaps2:26:26.16 p466 [612x783] imgs: 
+   cap p466 @321,703,558,722: Figure 26.16 A patient with a neck skin defect and a left man­ dibular body defect after a cancer resection procedure.
+### flaps2:26:26.17 p467 [612x783] imgs: 
+   cap p467 @127,390,476,400: Figure 26.17 Planning of the flap and elevated microdissected tailored anterolateral thigh flap.
+### flaps2:26:26.18 p467 [612x783] imgs: 
+   cap p467 @221,712,382,722: Figure 26.18 At 6 months postoperatively.
+### flaps2:27:27.1 p473 [612x783] imgs: 
+   cap p473 @321,324,569,343: Figure 27.1 Cut circumferentially to prevent separation of intima and media.
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+### flaps2:27:27.3 p474 [612x783] imgs: 
+   cap: (not found)
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+MuPDF error: syntax error: too few sample function dimension sizes
+
+### flaps2:27:27.2 p474 [612x783] imgs: 
+   cap p474 @45,186,293,196: Figure 27.2 Kinking can result from having differing pedicle lengths.
+### flaps2:62:62.1 p1077 [612x783] imgs: 
+   cap p1077 @57,704,569,733: Figure 62.1 The dominant cutaneous perforators emerging from the deep fascia, with different colors identifying their corresponding source arteries in the deep layers. Note their relationship to the intermuscular and the intramuscular septa. (Redrawn with permission from Taylor GI, Palmer JH. The vascular territories (angiosomes) of the body: experimental study and clinical applications. Br J Plast Surg 1987;40[2]:113–41.)
+### flaps2:62:62.2 p1082 [612x783] imgs: 111,121,248,224 252,121,489,437 111,227,248,330 111,334,248,437
+   cap p1082 @54,441,548,471: Figure 62.2 (A) Defect in the left neck. A perforator was located near the defect. (B) A flap was designed based on the Dopplered per­ forator. (C) The Dopplered perforator was located and the flap was completely elevated and pedicled to reconstruct the defect. (D) Several months following the surgery the flap has healed and the donor site skin graft has taken.
+### flaps2:62:62.3 p1083 [612x783] imgs: 227,147,448,312 396,153,558,275 66,154,227,275 66,279,227,400 231,279,393,400 397,279,558,400
+   cap p1083 @66,404,560,473: Figure 62.3 (A) Diabetic foot with infected second toe requiring debridement. (B) An ALT had been used to reconstruct a through-and- through cheek defect. The patient had a bulky flap and oral incontinence. A perforator was located using a handheld Doppler and a flap was designed based on that perforator. The design was made in a way to allow for excision of bulky tissue, and elevate the lower lip to a better position to reduce drooling. (C) One side of the flap was incised and the Dopplered perforator was located. (D) The rest of the free-style flap was elevated. (E) The free-style flap was transferred to reconstruct the foot defect. (F) The donor site of the free-style flap was close prima
+### flaps2:62:62.4 p1084 [612x783] imgs: 111,151,298,291 302,151,489,291 111,295,298,435 302,295,489,435
+   cap p1084 @54,439,548,489: Figure 62.4 (A) Foot defect reconstructed with a free anterolateral thigh flap 2 years prior to presentation with a forefoot ulcer. The plan was to debulk the ALT flap as well as harvest a free-style flap using perforators of that flap. A handheld Doppler was used to map out two perforators. (B) An incision was made and the ALT flap was elevated from medial to lateral until the more distal Dopplered perforator was located. (C) After debridement of the forefoot wound, the free-style flap was advanced and rotated to cover the forefoot defect. (D) The wound was well-healed at follow-up.
+### flaps2:62:62.5 p1085 [612x783] imgs: 66,154,171,293 174,154,279,293 264,154,450,293 453,154,558,293
+   cap p1085 @66,297,560,336: Figure 62.5 (A) Large left upper back defect. Doppler mapping of the left back determined the location of a large perforator (in red). A skin island was designed over the Dopplered perforator. (B) The flap was raised in the subfascial plane from lateral to medial until the Dopplered perforator was located. The vessel was traced until adequate length and size were achieved. The rest of the flap was raised. (C) The flap is seen on the back-table. (D) Postoperatively, the patient is well-healed at the recipient site and the donor site.
+### review_prs:26:26.1 p272 [612x783] imgs: 56,497,438,713 80,497,462,713
+   cap p272 @111,730,497,750: Fig. 26.1 A-D, Flap prefabrication technique. TE, tissue expansion. (Reprinted from Wei FC, Mardini S, eds. Flaps and Reconstructive Surgery. Elsevier; 2009:103–116.)
+### review_prs:26:26.2 p273 [612x783] imgs: 53,308,224,468 224,308,394,468 394,308,565,468 53,468,326,564 326,468,565,564
+   cap p273 @117,255,503,275: Fig. 26.2 Classiﬁcation of venous ﬂaps. (A) Type I. (B) Type II. (C) Type III. (Reprinted from Neligan PC, Gurtner GC, eds. Principles in Plastic Surgery Vol 1. 3rd ed. Elsevier; 2013:512–572.)
+### review_prs:26:26.3 p273 [612x783] imgs: 53,308,224,468 224,308,394,468 394,308,565,468 53,468,326,564 326,468,565,564
+   cap p273 @117,584,503,604: Fig. 26.3 Mathes-Nahai classiﬁcation of muscle and musculocutaneous ﬂaps. (Reprinted from Neligan PC, Gurtner GC, eds. Principles in Plastic Surgery Vol 1. 3rd ed. Elsevier; 2013:512–572.)
+### review_prs:26:26.4 p274 [612x783] imgs: 
+   cap p274 @111,699,497,739: Fig. 26.4 Z-plasty technique. (A) Central limb designed along the scar. Both limbs are equal in length, and angles A and B are 60 degrees. (B) The ﬂaps are transposed and sutured. Note that the original central limb has been lengthened and the scar is reoriented. (Reprinted from McCarthy JG, Galiano RD, Boutros SG, eds. Current Therapy in Plastic Surgery. Elsevier; 2006:3–10.)
+### review_prs:26:26.5 p275 [612x783] imgs: 
+   cap p275 @48,374,302,424: Fig. 26.5 W-plasty. (A and B) W-plasty for repair of a straight scar. Tri- angles become smaller at the end of the scar. A W-plasty, however, results in excision of nonscarred skin. (Reprinted from McCarthy JG, Galiano RD, Boutros SG, eds. Current Therapy in Plastic Surgery. Elsevier; 2006:3–10.)
+### review_prs:26:26.6 p275 [612x783] imgs: 
+   cap p275 @318,405,572,425: Fig. 26.6 Rhomboid ﬂap. (Reprinted from McCarthy JG, Galiano RD, Boutros SG, eds. Current Therapy in Plastic Surgery. Elsevier; 2006:11–21.)
+### review_prs:26:26.7 p276 [612x783] imgs: 42,60,183,272 186,60,327,272 329,60,471,272 42,274,183,485 186,274,327,485 97,531,228,627 97,626,228,690
+   cap p276 @339,397,566,487: Fig. 26.7 Closure of nasal defect with bilobed ﬂap. (A) 1 ! 1-cm skin defect of tip. (B) Bilobe ﬂap designed for repair. Anticipated standing cutaneous deformity marked for excision in alar groove. Linear axis of each lobe designed 45 degrees from each other, with primary lobe axis positioned 45 degress from axis of defect. (C) Transfer of ﬂap requires complete undermining of entire nasal skin. (D) Flap in place. (E) 1 year postoperative. No revision surgery performed. (Reprinted from Baker SR. Local Flaps in Facial Reconstruction. 2nd ed. Mosby; 2007.)
+### review_prs:26:26.8 p276 [612x783] imgs: 42,60,183,272 186,60,327,272 329,60,471,272 42,274,183,485 186,274,327,485 97,531,228,627 97,626,228,690
+   cap p276 @42,710,296,740: Fig. 26.8 Arterial and nervous supply of the scalp. (Reprinted from Neligan PC, Rodriguez ED, eds. Plastic Surgery Vol 3. 3rd ed. Elsevier; 2013:105–133.)
+### review_prs:26:26.9 p277 [612x783] imgs: 444,311,510,389 444,311,502,379 510,312,538,388 510,315,538,379 474,332,510,371 460,336,510,371 510,356,537,388 445,357,510,389
+   cap p277 @119,592,505,632: Fig. 26.9 Local scalp ﬂaps. (A and B) Scalp rotation ﬂaps. (C) Pinwheel ﬂap. (D) Bipedicle advancement ﬂaps. (E) Double opposing rotation ﬂaps. (F) Y to T ﬂap. (G) Bipedicled fronto-occipital ﬂaps. (Reprinted from Marchac D. Deformities of the forehead, scalp, and cranial vault. In: McCarthy JG, ed. Plastic Surgery. Philadelphia: WB Saunders; 1990:1538.)
+### review_prs:26:26.10 p278 [612x783] imgs: 228,191,430,392 228,225,263,314 351,271,387,340 404,278,430,381 405,278,430,380 244,332,313,392 186,336,229,385 187,336,229,383 250,353,281,392 -14,466,344,814
+   cap p278 @120,432,506,472: Fig. 26.10 Orticochea three-ﬂap technique. Two ﬂaps based on the superﬁcial temporal artery are used to reconstruct the defect. A posterior-based ﬂap based on the occipital vessels is used to ﬁll the donor defect. (Reprinted from Arnold PG, Rangarathnam CS. Multiple ﬂap scalp reconstruction: orticochea revisited. Plast Reconstr Surg. 1982;69:607.)
+### review_prs:26:26.11 p278 [612x783] imgs: 228,191,430,392 228,225,263,314 351,271,387,340 404,278,430,381 405,278,430,380 244,332,313,392 186,336,229,385 187,336,229,383 250,353,281,392 -14,466,344,814
+   cap: (not found)
+### review_prs:26:26.12 p279 [612x783] imgs: 67,32,419,530
+   cap p279 @116,499,503,539: Fig. 26.12 Recommended dissection plane for the paramedian forehead ﬂap. The paramedian forehead ﬂap can be elevated in the subcutaneous plane distally, with a transition proximally to the subperiosteal plane to include the supratrochlear artery. (Reprinted from Menick F, ed. Nasal Reconstruction: Art and Practice. Elsevier; 2009:109–155.)
+### review_prs:26:26.15 p280 [612x783] imgs: 48,60,198,252 339,60,537,284 138,187,288,380 138,187,198,252 315,338,464,717 70,474,290,714
+   cap p280 @312,288,566,328: Fig. 26.15 Anatomic landmarks and ﬂap markings. Typical preoperative markings preparatory to a myocutaneous ﬂap based on the dorsal scapular artery. (Reprinted from Wei FC, Mardini S, eds. Flaps and Reconstructive Surgery. Elsevier; 2009:249–269.)
+### review_prs:26:26.13 p280 [612x783] imgs: 48,60,198,252 339,60,537,284 138,187,288,380 138,187,198,252 315,338,464,717 70,474,290,714
+   cap p280 @42,384,296,443: Fig. 26.13 (A) Superiorly based facial artery musculomucosal (FAMM) ﬂap may be used for defects of the anterior palate, alveolus, maxillary antrum, nose, upper lip, and orbit. (B) Inferiorly based FAMM ﬂap may be used for defects of the posterior palate, tonsillar fossa, alveolus, ﬂoor of mouth, and lower lip. (Reprinted from Neligan PC, Rodriguez ED, eds. Plastic Surgery Vol 3. 3rd ed. Elsevier; 2013:461–472.)
+### review_prs:26:26.14 p280 [612x783] imgs: 48,60,198,252 339,60,537,284 138,187,288,380 138,187,198,252 315,338,464,717 70,474,290,714
+   cap p280 @42,711,296,751: Fig. 26.14 Prominent mandible angle: mandible angle ostectomy and external corticotomy with microfat graft in older ages. (Reprinted from Neligan PC, Rodriguez ED, eds. Plastic Surgery Vol 3. 3rd ed. Elsevier; 2013:254–277.)
+### review_prs:26:26.17 p281 [612x783] imgs: 90,296,294,604 323,297,529,604
+   cap p281 @117,720,503,740: Fig. 26.17 (A and B) Mathes-Nahai classiﬁcation of fascia/fasciocutaneous ﬂaps. (Reprinted from Wei FC, Mardini S, eds. Flaps and Reconstructive Surgery. Elsevier; 2009:305–319.)
+### review_prs:26:26.18 p282 [612x783] imgs: 147,465,392,569 392,465,462,569 147,588,392,696 392,588,462,696
+   cap p282 @111,720,497,740: Fig. 26.18 Radial forearm ﬂap. (A) Standard arc to antecubital fossa. (B) Reverse arc to palmar surface of hand. (Reprinted from Neligan PC, Gurtner GC, eds. Principles in Plastic Surgery Vol 1. Elsevier; 2013:512–572.)
+### review_prs:26:26.19 p283 [612x783] imgs: 216,60,355,191 355,60,390,289 239,82,324,198 216,190,355,289 215,292,374,423 374,292,406,520 215,422,374,520
+   cap p283 @119,524,505,554: Fig. 26.19 Groin ﬂap elevation. (A) The dominant pedicle is the superﬁcial circumﬂex iliac artery; (B) venae comitantes and superﬁcial circumﬂex iliac vein. (Reprinted from Neligan PC. Plastic Surgery. 3rd ed. Elsevier; 2013:127–150.)
+### review_prs:26:26.20 p284 [612x783] imgs: 137,84,316,253 315,84,459,287 137,252,316,287
+   cap p284 @111,290,497,330: Fig. 26.20 Gracilis muscle ﬂap elevation. It is a type II circulation pattern (the dominant pedicle is the termi- nal branch of the medial circumﬂex femoral artery, and one or two minor pedicles arise as branches of the superﬁcial femoral artery) and can reach to cover the abdomen, ischium, groin, and perineum as a muscle or musculocutaneous ﬂap. (Reprinted from Neligan PC. Plastic Surgery. 3rd ed. Elsevier; 2013:127–150.)
+### review_prs:26:26.21 p285 [612x783] imgs: 263,63,386,200 385,63,446,338 263,200,386,338
+   cap p285 @117,341,503,391: Fig. 26.21 The anterolateral thigh ﬂap. Numerous perforators are found along the region of intermuscular septum between the vastus lateralis and rectus femoris. These perforators usually drain into the descend- ing branch of the lateral femoral circumﬂex artery, proceed proximally to the lateral circumﬂex artery, and then on to the profunda femoris artery. (Reprinted from Neligan PC. Plastic Surgery. 3rd ed. Elsevier; 2013:127–150.)
+### review_prs:26:26.22 p286 [612x783] imgs: 96,60,240,433
+   cap p286 @42,437,296,507: Fig. 26.22 The reverse sural artery ﬂap is a fasciocutaneous ﬂap based on the median superﬁcial sural artery and its communication with the perforating branch of the peroneal artery situated in the region of the lateral malleolar gutter. Reverse ﬂow is established after elevation of the ﬂap and with division of the sural artery and the nerve proximally. (Reprinted from Neligan PC. Plastic Surgery. 3rd ed. Elsevier; 2013:127–150.)
+### prs_essentials:6:2 p34 [612x792] imgs: 207,113,405,262
+   cap: (not found)
+### prs_essentials:6:3 p35 [612x792] imgs: 183,224,428,357 178,426,434,547 160,561,451,676
+   cap: (not found)
+### prs_essentials:6:4 p35 [612x792] imgs: 183,224,428,357 178,426,434,547 160,561,451,676
+   cap: (not found)
+### prs_essentials:6:5 p36 [612x792] imgs: 242,61,438,256
+   cap: (not found)
+### prs_essentials:6:6 p37 [612x792] imgs: 125,72,500,180
+   cap: (not found)
+### optech3:P5-37:1 p4217 [612x792] imgs: 
+   cap: (not found)
+### optech3:P5-37:2 p4220 [612x792] imgs: 
+   cap: (not found)
+### optech3:P5-37:3 p4220 [612x792] imgs: 
+   cap: (not found)
+### optech3:P5-37:T1 p4223 [612x792] imgs: 104,310,540,606
+   cap: (not found)
+### optech3:P5-37:T2 p4224 [612x792] imgs: 
+   cap: (not found)
+### optech3:P5-37:T3 p4224 [612x792] imgs: 
+   cap: (not found)
+### optech3:P5-37:T4 p4225 [612x792] imgs: 
+   cap: (not found)
+### optech3:P7-42:1 p6029 [612x792] imgs: 
+   cap: (not found)
+### optech3:P7-42:T1 p6035 [612x792] imgs: 
+   cap: (not found)
+### optech3:P7-42:T2 p6036 [612x792] imgs: 104,72,540,380
+   cap: (not found)
+### optech3:P7-42:T3 p6038 [612x792] imgs: 
+   cap: (not found)
+### optech3:P7-51:1 p6152 [612x792] imgs: 144,72,468,431
+   cap: (not found)
+### optech3:P7-51:2 p6154 [612x792] imgs: 
+   cap: (not found)
+### optech3:P7-51:3 p6155 [612x792] imgs: 
+   cap: (not found)
+### optech3:P7-51:T1 p6158 [612x792] imgs: 104,72,540,280
+   cap: (not found)
+### optech3:P7-51:T2 p6160 [612x792] imgs: 
+   cap: (not found)

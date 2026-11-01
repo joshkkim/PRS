@@ -1,0 +1,326 @@
+### Janis ch. 30: Cleft Palate (PDF pp.408-420, janis3)
+<<p.408>>
+30. Cleft Palate
+Chris M. Reid, Marcin Czerwinski, Amanda A. Gosman
+EMBRYOLOGY
+PRIMARY PALATE
+■ The lip, nostril sill, alveolus, and hard palate anterior to the incisive foramen
+■ The medial and lateral nasal prominences of the frontonasal process migrate and fuse with the maxillary prominence to form the primary palate during weeks 4–7 of gestation
+■ The median palatine process forms by the fusion of the bilateral medial nasal prominences
+SECONDARY PALATE
+■ The hard palate posterior to the incisive foramen and the soft palate
+■ Migration and fusion of the lateral palatal processes of the maxillary prominence form the secondary palate during weeks 5–12 of gestation
+■ At 8 weeks of gestation the lateral palatal processes are vertical and then rotate into horizontal positions, fusing from anterior to posterior as the tongue takes an inferoposterior position within the oral cavity
+PATHOGENESIS
+■ Interruption of the migration or fusion of these processes may result in a cleft of the palate
+■ Clefts of the lip and/or palate (CL/P) and isolated palatal clefts (CPO) are pathogenetically distinct
+• CL/P is thought to occur secondary to failure of mesodermal penetration
+• CPO is thought to occur secondary to failure of epithelial fusion
+■ The right lateral palatal process becomes horizontal before the left process, increasing the risk of a left-sided cleft
+ANATOMY
+HARD PALATE SKELETAL ANATOMY
+■ Primary palate (anterior to incisive foramen)
+• Premaxillary portion of maxilla
+■ Secondary palate (posterior to incisive foramen)
+• Palatine processes of maxilla
+• Palatine processes of palatine bone
+SOFT PALATE (VELUM) MUSCULAR ANATOMY (Fig. 30.1)
+■ Levator veli palatini (LVP)
+• Originates from petrous portion of temporal bone and eustachian tube, passes inferior to musculus uvulae, and joins opposite side LVP to form a muscular sling in the intermediate 40% of velar length
+376
+<<p.409>>
+Palatine aponeurosis from tensor veli palatini muscle
+Incisive foramen
+Greater palatine artery
+Transverse palatine folds and nerves (rugae)
+Greater palatine foramen
+Palatine process of maxilla
+Lesser palatine foramen
+Palatine glands Lesser palatine artery and nerves
+Horizontal plate of palatine bone Tendon of tensor veli palatini muscle
+Interdigitating fibers of levator veli palatini muscle Pterygoid hamulus
+Uvular muscle Pterygomandibular raphe
+Retromolar glands
+Buccinator muscle
+Palatopharyngeus
+Superior pharyngeal
+Palatine tonsil constrictor muscle
+Palatoglossus muscle
+Fig. 30.1 Anatomy of the normal palate.
+• Function: Elevates and lengthens velum posteriorly
+■ Tensor veli palatini (TVP)
+• Originates from spine and scaphoid fossa of sphenoid bone and eustachian tube, travels around pterygoid hamulus, giving rise to palatal aponeurosis, and joins opposite side TVP in anterior 25% of the soft palate
+• Function: Opens the eustachian tube; may serve as an anterior insertion point for LVP palatopharyngeus and musculus uvulae
+■ Palatopharyngeus
+• Arises from superior pharyngeal constrictor muscle and thyroid cartilage, passes through posterior tonsillar pillar, and inserts into posterior border of hard palate, palatal aponeurosis, and LVP
+• Function: Depresses soft palate; elevates and constricts oropharynx (CN XI innervated)
+■ Palatoglossus
+• Originates from the tongue, passes through anterior tonsillar pillar, and inserts into ﬁbers of LVP
+• Function: Depresses and pulls soft palate anteriorly (CN X innervated)
+■ Musculus uvulae (the only intrinsic muscle of the soft palate)
+• Originates from palatine aponeurosis and reaches an indistinct termination at the base or within the substance of the uvula
+• Bulk of the muscle resides in the middle 40% of the nasal side of the soft palate
+• Function: Upward movement and shortening of the uvula; creates a “bulge” (levator eminence, velar knee) on the nasal side of the soft palate
+<<p.410>>
+■ Superior pharyngeal constrictor
+• Originates from the posterior pharyngeal raphe and courses downward and forward to insert into the pterygoid hamulus, lateral pterygoid plate, pterygomaxillary ligament, mandible, and ﬂoor of the mouth
+• Function: Mesial movement of the lateral pharyngeal wall
+BLOOD SUPPLY AND INNERVATION
+■ Hard palate
+• Greater palatine artery (from the maxillary artery, via the descending palatine artery) and greater palatine nerve (CN V) pass through the greater palatine foramen, providing dominant hard palate supply
+• Nasopalatine artery (from the maxillary artery, via the sphenopalatine artery) and nasopalatine nerve (CN V) communicate with the greater palatine artery and nerve at the incisive foramen to supply the premaxilla
+• Anterior superior alveolar artery (from the maxillary artery, via the infraorbital artery) and posterior superior alveolar artery (from maxillary artery directly) supply the anterior and posterior alveoli, respectively
+■ Soft palate
+• Ascending pharyngeal (from the external carotid artery) and ascending palatine arteries (from facial artery) provide principal velar blood supply
+• Lesser palatine artery (from the maxillary artery, via the descending palatine artery) and lesser palatine nerve (CN V) pass through the lesser palatine foramen
+• All muscles of the velum are innervated by the pharyngeal plexus (CN IX, CN X, and contributions from CN XI), except for the TVP, which is supplied by CN V
+TIP: The following question is typically asked on written examinations: Which muscle of the velum is not innervated by the pharyngeal plexus, and what is its innervation?
+CLEFT PALATE ANATOMY1 (Fig. 30.2)
+■ Varying degrees of cleft anomaly exist, from a biﬁd uvula to a complete overt bilateral cleft of the palate with associated alveolar and lip clefts
+Tensor veli palatini muscle
+Pterygoid hamulus
+Fig. 30.2 Anatomy of
+Levator veli palatini the cleft palate. muscle (Adapted from Ross
+RB, Johnston MC.
+Cleft Lip and Palate.
+Superior pharyngeal Baltimore: Williams & constrictor muscle Wilkins, 1972.)
+Palatopharyngeus muscle
+<<p.411>>
+■ Muscular abnormality is conﬁned to the portion that is within the palate, with normal extrinsic velar portions.2
+• Fibers of musculus uvulae, medial ﬁbers of palatopharyngeus and LVP insert into ﬁbrous tissue along the medial border of the velar cleft
+• Lateral ﬁbers of palatopharyngeus insert into palatal aponeurosis and medial border of the cleft of the hard palate
+• TVP ﬁbers (palatal aponeurosis) and palatoglossus insert along posterior border of hard palate
+■ The muscle ﬁbers are often hypoplastic with corresponding thicker connective tissue layer occupying the muscular bed3
+CLEFT CLASSIFICATION
+Kernahan and Stark developed a cleft classiﬁcation system based on embryologic development and later proposed a symbolic striped-Y classiﬁcation based on it.4,5
+Smith’s modiﬁcation of the latter system accurately describes cleft varieties using an alphanumeric system6 (Fig. 30.3).
+■ Clefts of primary palate (lip and premaxilla) only
+• Unilateral (R or L)
+▶ Total
+▶ Subtotal
+• Median Right Left
+▶ Total (premaxilla absent)
+▶ Subtotal (premaxilla a a’ rudimentary) b b’
+• Bilateral
+▶ Total
+1 c c’ 1’
+▶ Subtotal d d’
+■ Clefts of the secondary palate
+2 2’ only 3 3’
+• Total
+• Subtotal 4 4’
+• Submucous (triad of biﬁd 5 5’ uvula, zona pellucida, and 6 6’ hard palatal notch) a a’
+■ Clefts of primary and secondary palates
+• Unilateral (R or L)
+Fig. 30.3 Smith’s modiﬁcation of the Kernahan striped-Y classiﬁcation. Boxes are shaded to indicate the extent of the cleft. The circle represents the incisive foramen. All right-sided clefts are designated by numerals without prime and left-sided clefts are designated by numerals with prime. Incomplete cleft lips vary from microform to one to two thirds of the anterior primary palate, and these are classiﬁed as a-c or a’-c’ for right and left, respectively. Lips with Simonart’s band are classiﬁed as d. The alveolus is documented as 2 or 2’. The palate anterior to the incisive foramen and posterior to the alveolus is documented as 3 or 3′. The secondary palate, lying posterior to the incisive foramen, is subdivided into three segments based on the anatomic segments involved in the cleft.
+4 denotes a cleft up to the palatine process of the maxillary bone, 5 is a cleft up to the palatine process of the palatine bone, 6 is a cleft including the soft palate only, and a is a submucous cleft. (Adapted from Smith AW, Khoo AK, Jackson IT. A modiﬁcation of the
+Kernahan Y classiﬁcation in cleft lip and palate deformities. Plast Reconstr Surg 1998;
+6:1842–1847.)
+<<p.412>>
+▶ Total
+▶ Subtotal
+• Median
+▶ Total (premaxilla absent)
+▶ Subtotal (premaxilla rudimentary)
+• Bilateral
+▶ Total
+▶ Subtotal
+EPIDEMIOLOGY
+OVERALL INCIDENCE OF ORAL CLEFTS
+■ Cleft lip, with or without cleft palate, and isolated cleft palate are genetically and epidemiologically distinct
+• 1:690 live births (5.9 per 10,000 live births CPO, 5.6 CL/P, and 3.1 CL)7
+• Biﬁd uvula: 2% of the population8
+R ACIAL DISTRIBUTION9
+■ CL/P
+• Asians: 2:1000
+• Whites: 1:1000
+• Blacks: 0.5:1000
+■ CPO
+• 0.5:1000 births, equal in all races
+GENDER DISTRIBUTION
+■ Male/female CL/P: 2:1
+■ Male/female CPO: 1:2
+POSITIONAL DISTRIBUTION
+■ Left/right/bilateral CL/P: 6:3:1
+FAMILIAL DISTRIBUTION10
+■ CL/P
+• Normal parents (with or without a family history of CL/P), one child with CL/P:
+Frequency of CL/P in next child is 4%
+• Normal parents, two children with CL/P: Risk for next child is 9%
+• Parent with CL/P, no aﬀected children: Risk for next child is 4%
+• Parent with CL/P, one child with CL/P: Risk for next child is 17%
+• Risk of CL/P in siblings increases with severity of deformity (bilateral greater than unilateral)11
+▶ Child with unilateral CL: Risk of CL/P for next child is 2.5%
+▶ Child with bilateral CL and CP: Risk of CL/P for next child is 5.7%
+■ CPO
+• Normal parents, one child with CP: Frequency of CP in next child is 2%
+• Normal parents, family history of CP, one child with CP: Risk for next child is 7%
+• Normal parents, two children with CP: Risk for next child is 1%
+• Parent with CP, no aﬀected children: Risk for next child is 6%
+• Parent with CP, one child with CP: Risk for next child is 15%
+<<p.413>>
+ASSOCIATED ANOMALIES
+NONSYNDROMIC CLEFTS
+Nonsyndromic clefts are characterized by one or multiple anomalies that are the result of a single initiating event or primary malformation.
+■ Incidence of isolated associated anomalies
+• CL/P: 7–14%15 (bilateral unilateral), CPO 17%11
+■ Robin sequence (RS) is the most common associated anomaly.12
+• Triad includes micrognathia/retrognathia, glossoptosis, and airway obstruction. CP is a common but not essential ﬁnding
+• When present, the palatal cleft is typically very wide and U-shaped compared with the V-shaped cleft of the palate without RS
+SYNDROMIC CLEFTS
+Syndromic clefts are characterized by more than one malformation involving more than one developmental ﬁeld, occurring together at least 15–20% of the time. More than 300 syndromes include a palatal cleft.
+■ Incidence11
+• CL/P: 13.8%
+• CP: 41.8%
+■ Common syndromes
+• Stickler syndrome: 25% of syndromic CP13
+▶ Autosomal dominant
+▶ Mutation in gene for type 2 collagen
+▶ RS, ocular malformations, hearing loss, and arthropathies
+• Velocardiofacial (Shprintzen’s) syndrome: 15% of syndromic CP13
+▶ Autosomal dominant with variable expression
+▶ 22q11 “CATCH 22” chromosomal deletion (diagnose with ﬂuorescence in situ hybridization [FISH])
+▶ Cardiovascular abnormalities, abnormal facies, developmental delay
+• Van der Woude syndrome: 19% of syndromic CL/P and CP13
+▶ Autosomal dominant with 70–100% penetrance
+▶ CL/P or CP and lower lip pits
+ETIOLOGIC FACTORS
+GENETIC FACTORS
+The genetic contribution to nonsyndromic oral clefts is estimated to be 20–50%.
+Remaining percentages are attributed to environmental or gene–environment interactions.14
+■ Nonsyndromic CP
+• Mode of inheritance likely to be a recessive single-gene model, several interacting loci, or both15,16
+■ Nonsyndromic CL/P
+• Combination of multiple interacting major genes and multifactorial inheritance17,18
+ENVIRONMENTAL FACTORS
+■ Maternal: Tobacco use (Odds ratio (OR), 1.48), alcohol consumption (OR, 1.28), obesity (OR, 1.48), stressful events (OR, 1.41), low zinc levels (OR, 1.82), fever during pregnancy (OR, 1.30)19–21
+<<p.414>>
+■ Teratogens (e.g., alcohol, anticonvulsants, retinoids): Associated with multiple malformations, which may include oral clefts but not associated with isolated oral clefts
+■ Folic acid deﬁciency (OR, 4.36); supplementation is a protective factor 21,22
+■ High altitude: Increased relative risk of CL/P22
+■ Parental age: Increased incidence of CL/P if both parents older than 30 years, paternal age more signiﬁcant than maternal age
+MANAGEMENT
+INITIAL EVALUATION
+Initial evaluation should be performed shortly after birth and focus on airway, feeding, presence of concomitant anomalies, and presentation of a management plan to the family.
+■ Airway compromise is rare in the absence of associated anomalies (most commonly RS)
+• Evaluation
+▶ Degree of respiratory compromise (respiratory rate and eﬀort, continuous pulse oximetry, serial arterial blood gas (ABGs), polysomnography)
+▶ Pathogenesis of respiratory compromise (degree of micrognathia/ retrognathia, ± laryngotracheobronchoscopy)
+• Treatment depends on cause. Options include:
+▶ Lateral/prone positioning
+▶ Tongue–lip adhesion
+▶ Mandibular distraction osteogenesis
+▶ Tracheotomy
+▶ Nasopharyngeal airway and endotracheal intubation may provide temporary support in patients who failed positioning before operative intervention
+■ Feeding: Presence of a cleft palate prevents the generation of negative pressure necessary for adequate suction. Most patients require assistance through the use of nipples with large cross-cut ﬁssures, squeezable bottles, or palatal obturator
+• Early consultation with a feeding specialist is essential to ensure appropriate parental teaching, provide feeding supplies, and monitor weight gain
+■ Middle ear function23: Incidence of otitis media in patients with cleft palate is 97%.28 Incidence of hearing loss is 50%. Eustachian tube dysfunction may be related to abnormal insertion of velopharyngeal musculature and oronasal reﬂux leading to tube irritation
+• Early myringotomy tube placement may be associated with improved hearing and speech outcomes
+Full interdisciplinary cleft team evaluation is usually performed after discharge. Each team should be accredited by the American Cleft Palate–Craniofacial Association and must include a pediatrician, plastic surgeon, pediatric otolaryngologist, audiologist, speech pathologist, pediatric dentist, orthodontist, oral surgeon, developmental psychologist, social worker, and geneticist.
+SURGERY
+■ Goals
+• Separation of the oral and nasal cavities and prevent ﬁstula formation
+<<p.415>>
+• Lengthen the palate to minimize velopharyngeal insuﬃciency and promote proper speech development
+• Create a functional transverse orientation of the levator muscle sling, repositioning of LVP muscles from a posteroanterior to a lateromesial course to create an intact velopharyngeal sphincter
+• Minimize maxillary and alveolar growth disturbances by surgical dissection of only as much as required to achieve normal palatal anatomy
+■ Timing
+Timing of repair is variable; late enough to minimize the potential negative eﬀect on facial growth, and early enough to provide a functional velum during the critical period of speech development
+• Early (<12 months) repair is important to facilitate normal speech development. Some studies also note improved middle ear function23
+• Late (>12 months) repair allows greater uninterrupted maxillary growth
+• Optimal time for repair is controversial. Most favor early palatal closure during 9–12 months. Presence of an associated abnormality increases the risk for postoperative airway compromise and may delay the traditional repair time
+■ Techniques—soft palate
+• Intravelar veloplasty24,25: LVP and palatopharyngeus complex is freed from its abnormal insertion, cut free from tensor aponeurosis, dissected oﬀ the nasal and oral mucosae, and reoriented transversely to construct the velopharyngeal sphincter. Several variations of the technique exist26
+• Double opposing Z-plasty27: Two Z-plasties based on cleft midline are designed from oral and nasal surfaces of the soft palate. Anteriorly based ﬂaps contain only mucosa, and posteriorly based ﬂaps contain mucosa and LVP. As the nasal mucosal ﬂaps are transposed, the levator sling is reoriented transversely.
+Lengthening according to the Z-plasty principle is achieved. Repositioning of the musculus uvulae in an oblique direction renders this technique not completely anatomic (Fig. 30.4)
+■ Techniques—hard palate28: Soft palate construction is required in conjunction with the below techniques to allow optimal speech outcomes
+• Von Langenbeck palatoplasty: Bilateral, bipedicled, mucoperiosteal ﬂaps are elevated and sutured in the midline (Fig. 30.5)
+• Bardach two-ﬂap palatoplasty: Bilateral mucoperiosteal ﬂaps based on greater palatine arteries are elevated and sutured in the midline (Fig. 30.6)
+• Veau-Wardill-Kilner V-Y push back palatoplasty: Bilateral mucoperiosteal ﬂaps based on greater palatine arteries are elevated and closed in a V-Y fashion to lengthen the palate (Fig. 30.7)
+• Palatoplasty adjuncts
+▶ Wide cleft closure: Vomer ﬂaps29 (Fig. 30.8), oral mucosa ﬂap islandization with greater palatine foramen osteotomy, lateral nasal mucosa relaxing incisions, staged early soft palate with late hard palate closure
+▶ Adult cleft palate closure: A primary pharyngeal ﬂap may be indicated to improve speech outcomes
+▶ Buccinator musculomucosal ﬂap (or buccal ﬂap): Axial ﬂap based on the facial and/or buccal arteries; can be unilateral or bilateral30
+<<p.416>>
+A B C
+Fig. 30.4 Furlow’s double opposing Z-plasty palatoplasty technique. (Adapted from Furlow
+L. Cleft palate repair by double opposing Z-plasty.
+Plast Reconstr Surg 1986;
+D E 78:724–738.)
+Fig. 30.5 Von Langenbeck
+A B palatoplasty. (Adapted from Randall P, LaRossa
+D. Cleft palate. In:
+McCarthy JG, ed. Plastic
+Surgery. Philadelphia: WB
+Saunders, 1990.)
+C D
+<<p.417>>
+Fig. 30.6 V-Y pushback palatoplasty (Veau-
+Wardill-Kilner). (Adapted from Randall P,
+LaRossa D. Cleft palate. In:
+McCarthy JG, ed. Plastic
+Surgery. Philadelphia: WB
+Saunders, 1990.)
+A B
+A B
+Fig. 30.7 Two-ﬂap palatoplasty. (Adapted from Aﬁﬁ GY, Kaidi
+AA, Hardesty RA. Cleft palate repair. In: Evans GRD, ed.
+Operative Plastic Surgery. New
+York: McGraw-Hill, 2000.)
+A B
+Fig. 30.8 Bilateral, superiorly based vomer ﬂaps. (Adapted from Nguyen PN, Sullivan
+PK. Issues and controversies in the management of cleft palate. Clin Plast Surg 1993;
+20:671–682.)
+POSTOPERATIVE CARE
+■ Immediate
+• Airway monitoring is particularly important in infants with RS
+▶ Continuous pulse oximetry is needed
+▶ Avoidance of oversedation is important in preventing respiratory compromise. Treatment is targeted at its cause
+<<p.418>>
+• Analgesia31
+Local anesthesia inﬁltration most common, may supplement with maxillary
+▶ nerve blocks
+▶ Intravenous (IV) acetaminophen to limit narcotic requirements
+• Adequate oral intake should be ensured
+▶ A soft diet is begun shortly postoperatively. Intravenous hydration is important during period of poor/absent oral intake
+▶ No hard objects should be inside the mouth
+• Discharge criteria
+▶ Adequate airway protection, analgesia, and oral intake are required. Most patients leave home on postoperative day 1
+■ Long term: Most cleft team evaluations are performed on an annual or biannual basis
+• Wound healing
+▶ Most dehiscences become apparent within the early postoperative period.
+Small ﬁstulas may become visible only after palatal expansion
+• Speech
+▶ Velopharyngeal closure is evaluated as speech development advances using a combination of perceptual and instrumental assessment (see Chapter 31)
+• Maxillary growth
+▶ Three-dimensional development of the maxilla may be assessed using a combination of facial photographic and cephalometric analysis and occlusal evaluation
+• Hearing
+▶ A hearing test, otoacoustic emissions, and automated brainstem responses may be used to evaluate middle and inner ear function
+• Psychosocial development
+▶ Formal assessment by a trained developmental psychologist should be obtained on a regular basis
+COMPLICATIONS
+■ Acute
+• Airway compromise
+• Bleeding
+▶ Intraoperative prevention by ensuring complete hemostasis is the best approach. If postoperative bleeding occurs, treatment options include sustained digital pressure, intranasal oxymetazoline application, and operative exploration
+• Prolonged hospitalization
+• Dehydration
+• Death (0.5%)
+■ Chronic
+• Palatal ﬁstula: By deﬁnition must occur posterior to incisive foramen
+▶ Incidence: 8.6%, most at hard–soft palate junction32
+▶ Risk factors: Having cleft lip and palate, cleft width, staged palatal repair, reoperation
+▶ Treatment: Usually only if symptomatic, options include re-repair, turnover- rotation lining ﬂaps, facial artery musculomucosal (FAMM) ﬂap(s), tongue
+ﬂap, radial forearm free ﬂap, palatal obturator
+<<p.419>>
+• Velopharyngeal dysfunction
+• Malocclusion: Anterior underjet, posterior crossbite
+• Midface hypoplasia
+KEY POINTS
+☑ CL/P is genetically, embryologically, and anatomically distinct from isolated
+CP.
+☑ If the greater palatine artery pedicle is accidentally divided when performing a unipedicled palatal ﬂap repair, then the ﬂap usually survives on the posterolateral supply from the lesser palatine, ascending pharyngeal, and ascending palatine arteries.
+☑ The tensor veli palatini is the only muscle in the velum not supplied by the pharyngeal plexus. It is supplied by the trigeminal nerve (CN V).
+☑ Associated anomalies and syndromes are more common with isolated CP than with CL/P. RS is the most common anomaly associated with CP.
+☑ Optimal management of patients with cleft palate requires an interdisciplinary team.
+☑ Speech and hearing outcomes are best with early palate repair. Facial growth is best with late palate repair.

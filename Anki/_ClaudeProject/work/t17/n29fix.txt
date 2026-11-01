@@ -1,0 +1,5 @@
+neligan5_1 678 Neligan_V1_chV1-29_fig29.1 240,52,565,250
+neligan5_1 678 Neligan_V1_chV1-29_fig29.2 58,266,526,524
+neligan5_1 681 Neligan_V1_chV1-29_fig29.3 40,58,570,523
+neligan5_1 682 Neligan_V1_chV1-29_fig29.4 50,55,580,552
+neligan5_1 683 Neligan_V1_chV1-29_fig29.5 32,55,572,512

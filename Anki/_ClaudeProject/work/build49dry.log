@@ -1,0 +1,6 @@
+# note: no numbered figures indexed for michigan 9
+figures: {'scope': ['grabb 49', 'janis 107', 'michigan 9', 'neligan V1-22', 'neligan V2-16', 'neligan V5-4', 'optech P1-15', 'optech P4-32', 'optech P4-33', 'optech P1-36', 'optech P1-38', 'flaps 7'], 'figures': 97, 'on_card': 93, 'omitted': 4, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 49', 'janis 107', 'michigan 9', 'neligan V1-22', 'neligan V2-16', 'neligan V5-4', 'optech P1-15', 'optech P4-32', 'optech P4-33', 'optech P1-36', 'optech P1-38', 'flaps 7'], 'tables': 5, 'on_card': 4, 'omitted': 1, 'open': 0}
+ch049: NEW 4 (stem median 144, max 144) | UPDATED 223 (text-changed 0) | FAILS 0 | WARN 0
+
+

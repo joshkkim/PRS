@@ -1,0 +1,466 @@
+# ch 87: 155 notes, 124 without an image
+x7hDDx+WCJ	A	i1	t0	The proximal carpal row consists of the {{c1::scaphoid, lunate, triquetrum, and pisiform}}.
+3htJ8lVuch	A	i1	t0	The distal carpal row consists of the {{c1::trapezium, trapezoid, capitate, and hamate}}.
+ofimU70taX	A	i0	t0	The three extracapsular carpal ligaments are the {{c1::pisometacarpal, pisohamate, and transverse carpal ligament}}.
++AIkmshUlr	A	i0	t0	Extrinsic carpal ligaments bridge the carpal bones to the {{c1::forearm}}, whereas intrinsic ligaments bridge the carpal bones to {{c2::each other}}.
+ZftjRiBWxt	A	i0	t0	Extrinsic carpal ligaments attach mostly to {{c1::bone}}, whereas intrinsic ligaments attach mostly to {{c2::cartilage}}.
+eOeStKjBQX	A	i1	t0	The four volar radiocarpal extrinsic ligaments are the {{c1::radioscaphoid, radioscaphocapitate, and long and short radiolunate}}.
+EARQE6yrWe	A	i2	t0	The three volar ulnocarpal extrinsic ligaments are the {{c1::ulnocapitate, ulnotriquetral, and ulnolunate}}.
+vpH5h151V1	A	i1	t0	The single dorsal extrinsic carpal ligament is the {{c1::radiotriquetral}} ligament.
+sFr5rWqHYC	A	i1	t0	The space of Poirier lies between the {{c1::radioscaphocapitate and long radiolunate}} ligaments.
+2ArFxA96Qh	A	i1	t0	The space of Poirier is a weak spot that allows the {{c1::lunate}} to dislocate in {{c2::perilunate}} injuries.
+Z0DAQyDk7S	A	i1	t0	The intrinsic transverse intercarpal ligaments of the proximal row are the {{c1::scapholunate and lunotriquetral}} ligaments.
+LpshxlB2V2	A	i0	t0	The oblique orientation of the scaphoid causes it to {{c1::flex}}, whereas the dorsally narrow lunate is predisposed to {{c2::extension}}.
+KoLUJdBgDz	A	i0	t0	Wrist motion is initiated by the wrist flexors and extensors acting through the {{c1::carpometacarpal joints}} to move the {{c2::distal row}}.
+WhI0ltlfrC	A	i0	t0	The most frequently injured intercarpal ligament is the {{c1::scapholunate}} ligament.
+FIzQN9Ctaj	A	i1	t0	The normal scapholunate angle is {{c1::30 to 60 degrees}}.
+oH8h1EQxSd	A	i2	t0	In DISI, scapholunate disruption lets the lunate {{c1::extend::flex/extend}}, giving a scapholunate angle over {{c2::60 degrees}}.
+K4/EVWsTw4	A	i2	t0	In VISI, lunotriquetral injury lets the lunate {{c1::flex::flex/extend}}, giving a scapholunate angle under {{c2::30 degrees}}.
+qWC89ZEYUs	A	i0	t0	{{c1::DISI}} is the most common dissociative carpal instability pattern, and {{c2::VISI}} the second.
+9dCqtQ/kFu	A	i0	t0	The dorsal portion of the scapholunate interosseous ligament is thought to be the most important for proper wrist {{c1::kinematics}}.
+aLFWYGVcG4	A	i0	t0	Palpable bony landmarks of the wrist include the {{c1::Lister tubercle, scaphoid tubercle, pisiform, and hook of hamate}}.
+fv36ES0SmZ	A	i1	t0	The {{c1::Gilula lines}} are used to assess carpal alignment and reveal carpal bony incongruities on radiographs.
+bUuKINq1mE	A	i1	t0	The Gilula lines outline the proximal and distal edges of the {{c1::proximal carpal row}} and the proximal margins of the {{c2::capitate and hamate}}.
+3uPzU+sMSy	A	i0	t0	CT has high accuracy for {{c1::bony anatomy}}, whereas MRI gives detailed information of {{c2::ligamentous structures}}.
+XhoH8rcoQq	A	i0	t0	In the acute wrist injury setting, {{c1::CT}} is usually preferred because injury edema renders {{c2::MRI}} less useful.
+SQFTX/4sra	A	i0	t0	The {{c1::scaphoid}} is the most common carpal bone fracture.
+Rsir5pM5uR	A	i0	t0	Scaphoid fractures represent up to {{c1::70%}} of all carpal bone fractures.
+PzXaXdpHxE	A	i0	t0	Scaphoid and triquetrum fractures together account for over {{c1::80%}} of all carpal bone fractures.
+YMqk0gVuSE	A	i0	t0	Scaphoid fractures carry greatest risk in young males aged {{c1::15 to 19 years}}.
+n85ApEPzPK	A	i0	t0	The most common scaphoid fracture mechanism is a {{c1::fall onto an outstretched hand}}.
+X0XNM489Or	A	i0	t0	Approximately {{c1::one-third}} of scaphoid fractures are sport-related.
+8hnyqtcYBM	A	i0	t0	The scaphoid is anatomically divided into the {{c1::proximal pole, waist, and distal pole}}.
+8aXs5hdeh2	A	i0	t0	The scaphoid functions as the {{c1::keystone}} of the wrist, connecting the proximal and distal rows.
+6omxAXkRMr	A	i0	t0	Up to {{c1::75-80%}} of the scaphoid surface is cartilaginous articular surface.
+3zWGRYXsxN	A	i0	t0	The scaphoid is predominantly vascularized by the {{c1::dorsal radial artery}} branch in a {{c2::retrograde}} fashion.
+0cE7z1yOLg	A	i0	t0	The retrograde blood supply limits {{c1::proximal pole}} vascularity, so union rates are higher at the {{c2::distal}} end of the scaphoid.
+/GhaTfFJtI	A	i0	t0	Approximately {{c1::20-30%}} of scaphoid vascularity arises from volar radial artery branches nourishing the distal tuberosity.
+/5bmugvUjr	A	i0	t0	Proximal pole scaphoid fractures have an avascular necrosis incidence of {{c1::13-50%}}.
+HDeE5B5Hh/	A	i0	t0	Acute scaphoid fracture is assessed with tenderness in the {{c1::anatomic snuff-box}} and {{c1::scaphoid tubercle}} plus a positive {{c1::axial loadin
+02QwZQE1vT	A	i0	t0	The probability of scaphoid fracture is approximately {{c1::60%}} if all three clinical findings are positive after acute wrist injury.
+rikCCn9Toe	A	i0	t0	{{c1::Snuff-box tenderness}} is individually the most sensitive clinical test for scaphoid fracture, at {{c2::93%}}.
+ammnFxxAsW	A	i0	t0	Approximately {{c1::15-25%}} of nondisplaced scaphoid fractures are not visible on initial plain radiographs.
+Rx/EYHO3Zn	A	i0	t0	If a scaphoid fracture is suspected with negative radiographs, reassess with repeat radiographs at {{c1::10 to 14 days}} or advanced imaging.
+WtMy44Ohoe	A	i0	t0	For scaphoid fracture with negative plain radiographs, CT sensitivity and specificity are {{c1::72%}} and {{c2::99%}}.
+qZBtLu3j/S	A	i0	t0	For scaphoid fracture with negative plain radiographs, MRI sensitivity and specificity are {{c1::88%}} and {{c2::100%}}.
+VWiWNlC2nj	A	i0	t0	The clenched-fist PA view extends the scaphoid and accentuates a {{c1::waist}} fracture.
+m76TNRptU3	A	i1	t1	The two most commonly used scaphoid fracture classifications are the {{c1::Herbert and Russe}} classifications.
+MY0/2N5yLu	A	i1	t0	Herbert type {{c1::A}} scaphoid fractures are stable acute fractures: A1 tubercle, A2 incomplete waist.
+GAh4D+e6P0	A	i1	t0	Herbert type {{c1::B}} scaphoid fractures are unstable acute fractures: distal oblique, complete waist, proximal pole, fracture-dislocation.
+XI/BtdkNSO	A	i1	t0	Herbert type {{c1::D}} scaphoid fractures are nonacute: fibrous union, pseudarthrosis, sclerotic pseudarthrosis, avascular necrosis.
+1wIFKPq/Zs	A	i1	t0	In the Russe classification, {{c1::horizontal oblique}} scaphoid fractures are most stable and {{c1::vertical oblique}} least stable.
+Xs+Lc1o1rG	A	i0	t0	Up to {{c1::95-99%}} of nondisplaced scaphoid fractures unite.
+EFEs/LLPMK	A	i0	t0	Displaced scaphoid fractures carry a {{c1::20%}} risk of nonunion with conservative management.
+hwxuTH2RkD	A	i0	t0	The most common scaphoid fracture location is through the {{c1::waist}}.
+bXMjnwsKBt	A	i0	t0	Traditional thumb spica cast immobilization for scaphoid fracture is {{c1::6 to 10 weeks}}.
+jlHFFbpm2n	A	i0	t0	Thumb immobilization {{c1::has not::has/has not}} been shown to be necessary for scaphoid fracture healing.
+moegBbmP7f	A	i0	t0	Traditionally, more than {{c1::1 mm}} of scaphoid displacement is considered significant and an indication for surgery.
+Bak8zM2XfO	A	i0	t0	The percutaneous scaphoid approach is only for {{c1::nondisplaced or minimally displaced}} fractures not requiring open reduction.
+A59bpeXD3o	A	i0	t0	For open scaphoid fixation, the distal scaphoid is approached {{c1::volarly}}, the proximal pole {{c1::dorsally}}, and the waist from either.
+KCDGHLHwxS	A	i0	t0	In scaphoid humpback deformity, the {{c1::volar}} approach allows correction of the intrascaphoid angle and corticocancellous bone grafting.
+sfJFjU0j8r	A	i0	t0	The {{c1::headless compression screw}}, introduced by Herbert and Fisher, is presently the most common scaphoid fixation method.
+ykUTk9ZGdB	A	i0	t0	K-wire fixation of scaphoid fractures is generally avoided because it cannot achieve rigid fixation and fracture-site {{c1::compression}}.
+OmEQqBuJD0	A	i0	t0	Plate fixation of the scaphoid routinely needs {{c1::removal}} after healing because of intra-articular implant placement.
+IeAXDCQpPm	A	i0	t0	The most commonly used definition of scaphoid nonunion is no union at {{c1::24 weeks}}.
+vL7f5D3MaD	A	i0	t0	Approximately {{c1::5-12%}} of adult scaphoid fractures progress to nonunion despite adequate management.
+EdyiJmzGO4	A	i0	t0	The standard management to achieve scaphoid union in nonunion is {{c1::bone grafting with internal fixation}}.
+J6EIXeJ3Tj	A	i0	t0	Mean scaphoid nonunion union rates are {{c1::80-88%}} with nonvascularized grafts and {{c2::84-92%}} with vascularized grafts.
+QDgPzZTA+3	A	i0	t0	Current evidence suggests vascularized bone graft is {{c1::not superior}} to nonvascularized grafts for scaphoid nonunion.
+KMJdtx1oW9	A	i0	t0	Progressive wrist arthritis from an ununited scaphoid is termed {{c1::SNAC}}.
+bwOGQeIOEl	A	i0	t0	SNAC progresses from the {{c1::radial styloid}} to scaphocapitate, capitolunate, and eventually radiocarpal and intercarpal articulations.
+LkDvarozCU	A	i0	t0	{{c1::Proximal row carpectomy}} is a preferred salvage for SNAC when there is no midcarpal arthritis.
+RdDye6rkSR	A	i0	t0	The most common scaphoid malunion is a {{c1::humpback}} deformity, with the distal pole flexed and proximal pole extended.
+VrrCj0H8N/	A	i0	t0	Vascularized graft options for scaphoid nonunion include the {{c1::1,2 ICSRA::supraretinacular artery}} and the free medial femoral condyle graft.
+LgR13a0nlg	A	i0	t0	The {{c1::triquetrum}} is the second most common carpal bone to fracture.
+uvCo75Rf+W	A	i0	t0	Triquetrum fractures comprise approximately {{c1::18%}} of all carpal fractures.
+IdTlbzbtLs	A	i0	t0	The most common triquetrum fracture, comprising over {{c1::90%}}, is the {{c2::dorsal chip}} fracture.
+LFVn6s/CEr	A	i1	t0	The typical triquetral avulsion fracture draws a {{c1::pooping duck}} sign on the lateral radiograph.
+M5DAT95E7E	A	i0	t0	The common triquetrum fracture mechanism is a fall onto an outstretched hand with {{c1::dorsiflexion and ulnar deviation}}.
+0dognRtvFm	A	i0	t0	The recommended radiographs for triquetrum fracture are posteroanterior, {{c1::45° pronated oblique}}, and lateral views.
+TIyaAv3CPN	A	i0	t0	Isolated triquetral chip fractures are managed conservatively with immobilization for {{c1::4 to 6 weeks}}.
+NuZhFFX+e9	A	i0	t0	Triquetral body fractures comprise only approximately {{c1::3%}} of all triquetrum fractures.
+qQhUeAUQVd	A	i0	t0	Triquetral body fractures displaced more than {{c1::1 to 2 mm}} may require surgical fixation.
+WLJGC2PCK+	A	i0	t0	Trapezium fractures can be provisionally misdiagnosed as fractures of the {{c1::scaphoid distal pole}}.
+7m0vz5sZGV	A	i0	t0	Trapezium fracture with {{c1::2 mm}} of displacement or any CMC joint subluxation may indicate surgical fixation.
+a61z9+k/uw	A	i0	t0	Trapezial ridge fractures are commonly caused by avulsion of the {{c1::transverse carpal ligament}}.
+5osHbHZQQC	A	i0	t0	Acute lunate fracture must be distinguished from {{c1::Kienbock disease}} and a congenitally bipartite lunate.
+H2cgvMRBzp	A	i0	t0	Lunate fractures carry an increased risk of progression to {{c1::Kienbock disease}}.
+E/4Ezcf7Yi	A	i0	t0	Hamate body fractures often occur with {{c1::fourth and fifth}} carpometacarpal joint dislocations.
+/FpBqtR3ZQ	A	i0	t0	Hamate hook fractures commonly arise from a {{c1::direct impact}} when catching a ball or in racket sports.
+x9hCYKM7GV	A	i0	t0	Hamate hook fracture is diagnosed by hypothenar pain, hook tenderness, and pain from resisted {{c1::ring and little finger}} flexion.
+iBvfsM6lwm	A	i0	t0	Hamate hook nonunion may cause {{c1::ulnar finger flexor tendon}} ruptures.
+r8fa8I3XHe	A	i0	t0	The {{c1::carpal tunnel view}} radiograph helps reveal a hook of hamate fracture.
+dh1gCjQoAF	A	i0	t0	The {{c1::hook of hamate pull test}} applies force to the small and ring finger flexors with the wrist supinated and ulnarly deviated.
+pnhxMtaA1C	A	i0	t0	Nondisplaced hamate fractures have a nonunion rate over {{c1::50%}}, so early surgical treatment yields the best results.
+mq0o8DGHVh	A	i0	t0	The {{c1::capitate}} is the largest carpal bone.
+T/pRL7eKvw	A	i1	t0	The capitate is the {{c1::second most common}} carpal fracture in children because carpal ossification begins there.
+U5XU0oxMlP	A	i0	t0	In scaphocapitate syndrome, the proximal capitate rotates {{c1::180°}} in the sagittal plane.
+EcapeAzo7q	A	i0	t0	The {{c1::anvil}} mechanism fractures the capitate when hyperextension crushes it against the radius.
+211QOoRINJ	A	i0	t0	The pisiform is a sesamoid within the {{c1::flexor carpi ulnaris}} tendon and usually fractures after a direct blow.
+tgNcmjDArZ	A	i0	t0	The best radiograph for a pisiform fracture is obtained in slight {{c1::supination}}, with the carpal tunnel view especially useful.
+jp1D61SAsm	A	i0	t0	The {{c1::trapezoid}} is the rarest carpal bone to fracture.
+9YqHw0UEfk	A	i0	t0	Excision of the trapezoid is contraindicated because of risk of subluxation of the {{c1::index metacarpal}}.
+4RWSAqKilb	A	i0	t0	Whenever a carpal bone is fractured, {{c1::median and ulnar}} nerve function should be carefully evaluated.
+nujWDreWTB	A	i0	t0	Radiocarpal dislocation is rare, only {{c1::0.2%}} of all dislocations.
+q2qx70BDhE	A	i1	t0	Dumontier type {{c1::I}} radiocarpal dislocation has no or minor radial styloid avulsion, type {{c1::II}} a styloid fracture over {{c2::one-third}} of
+bmaqoEFrJ3	A	i1	t0	In type II radiocarpal dislocation, the key is to fix the {{c1::radial styloid}}, which holds the main ligamentous stabilizers.
+730yV5hZrJ	A	i0	t0	Perilunate dislocations are the most common carpal dislocation, about {{c1::7%}} of all carpal traumas.
+xZE+6BWLRS	A	i0	t0	Perilunate dislocations are stereotypically seen in {{c1::men in their twenties or thirties}} in contact sports, falls from height, or MVAs.
+LJxrjdHlV2	A	i0	t0	The perilunate injury mechanism is a high-energy axial load to a {{c1::hyperextended}} wrist in {{c2::ulnar deviation}} with intercarpal supination.
+fa9VXq7gKh	A	i0	t0	Up to {{c1::25%}} of perilunate injuries are missed at first presentation.
+eFUrvxvwtF	A	i1	t0	The flexed lunate on a perilunate dislocation lateral radiograph is the {{c1::spilled teacup}} sign.
+xVeSiN0Ay7	A	i1	t0	Mayfield stages: I {{c1::scapholunate dissociation}}, II {{c1::capitolunate}}, III {{c1::lunotriquetral dissociation}}, IV {{c1::lunate dislocation}}.
+ni+T4CE7Xo	A	i1	t0	A {{c1::lesser arc}} perilunate injury is purely ligamentous, with all perilunate ligaments torn.
+9cpjh74cxR	A	i1	t0	A {{c1::greater arc}} perilunate injury combines ligamentous injuries with one or more carpal fractures.
+pg84PAyMZn	A	i0	t0	{{c1::Dorsal}} perilunate dislocations, with the lunate palmar to the capitate, comprise {{c2::97%}} of cases.
+D/dE/b8YiD	A	i0	t0	{{c1::Transscaphoid}} greater arc injury is the most common perilunate dislocation pattern.
+G5J923QWkn	A	i0	t0	Translunate perilunate dislocation is {{c1::extremely rare}}.
+NJ+T35BU7e	A	i1	t0	Closed reduction of the dislocated lunate uses the {{c1::Tavernier}} maneuver: axial traction on the extended wrist, then flexion with pressure on the
+Gl++4v76/v	A	i0	t0	Perilunate dislocations are unstable and generally {{c1::not amenable to conservative management}}.
+ISIUZnNgsm	A	i0	t0	Immediate intervention for perilunate injury is indicated for an {{c1::open injury}} or {{c2::progressive median nerve dysfunction}}.
+vfPgH6VjaF	A	i0	t0	The dorsal perilunate approach allows carpal alignment restoration and {{c1::scapholunate}}-ligament repair.
+EcLVSEevLe	A	i0	t0	The volar perilunate approach allows {{c1::carpal tunnel release}} and lunotriquetral-ligament and volar capsule repair at the space of Poirier.
+uy1auXV6Bv	A	i0	t0	Transarticular wires in perilunate repair are held approximately {{c1::8 weeks}}.
+M4hJTMdbkw	A	i0	t0	The incidence of posttraumatic osteoarthritis after perilunate injury is more than {{c1::50%}}.
+leAusr8y17	A	i0	t0	After perilunate dislocation, wrist range of motion is {{c1::55-77%}} and grip strength {{c2::65-87%}} of the healthy side.
+IDMXezVsLW	A	i0	t0	No patient regains {{c1::normal}} motion and grip strength after a perilunate dislocation.
+ra7hwP1Rxr	A	i0	t0	The most common isolated carpal dislocation is the {{c1::palmar lunate}} dislocation, usually a stage IV lesser arc injury.
+imW9YBsQ24	A	i0	t0	Axial fracture dislocations are related to high-energy {{c1::crush or blast}} injuries.
+aA3I/8PEth	A	i1	t0	Axial fracture dislocations are classified as {{c1::radial or ulnar column}} injuries depending on the dislocated segment.
+ouJrF//Ces	A	i1	t0	The radial column axial pattern involves peri- or trans-trapezium/trapezoid injury with the {{c1::first and/or second}} ray.
+dIXr0mgove	A	i1	t0	The ulnar column axial pattern involves trans- or perihamate, triquetrum, and/or pisiform injury with the {{c1::fourth and fifth}} rays.
+KTWSLR/Jw+	A	i0	t0	An increased scapholunate gap on radiograph is called the {{c1::Terry Thomas}} sign.
+CsvIvDNdYR	A	i0	t0	The scapholunate gap should be compared with the asymptomatic wrist, since up to {{c1::5 mm}} can be within normal limits.
+PyTfrMywnv	A	i0	t0	The {{c1::cortical ring}} sign represents a hyperflexed scaphoid whose distal pole is seen on end.
+B6sS4Mkky/	A	i0	t0	The {{c1::Watson}} scaphoid shift test produces a clunk as the scaphoid subluxates over the dorsal radius during ulnar-to-radial deviation.
+MD1XeYuVeb	A	i0	t1	The {{c1::Geissler}} arthroscopic grading stages scapholunate injury, with a positive {{c2::drive-through}} sign at grade IV.
+lUauCw+yJt	A	i0	t0	In transscaphoid, transcapitate perilunate dislocation, the capitate proximal pole rotates {{c1::90 to 180 degrees}}, making closed reduction nearly i
+5eDiRzApFe	A	i0	t0	The SWIFFT trial (Dias, 2020) found {{c1::cast immobilization}} effective for scaphoid waist fractures displaced {{c2::2 mm or less}}, surgery for non
+D9v+258YX0	A	i1	t0	In a lunate dislocation, the only ligament still attached to the lunate is the {{c1::short radiolunate}} ligament.
+kq/+pV31JO	A	i0	t1	In SLAC wrist, arthritis begins at the {{c1::radioscaphoid}} joint and spares the {{c2::radiolunate}} joint until advanced stages.
+aHMs/FsmMm	A	i0	t1	Watson stage {{c1::III}} SLAC wrist is arthritis between the capitate and lunate.
+QXXR8rN3D0	A	i0	t0	Four-corner arthrodesis fuses the {{c1::capitate, lunate, triquetrum, and hamate}}.
+2U381x5d1b	A	i0	t0	Proximal row carpectomy requires intact cartilage on the {{c1::capitate head}} and the lunate fossa of the radius.
+BuGKBYVEeu	A	i0	t0	The gold standard for diagnosing scapholunate ligament injury is {{c1::wrist arthroscopy}}.
+TxThCkg+fA	A	i0	t0	Dynamic scapholunate instability has normal static radiographs because the {{c1::secondary stabilizing}} ligaments are intact.
+ROkNjnmUY8	A	i0	t0	Prophylactic antibiotics are not necessary for clean hand surgery lasting less than {{c1::2 hours}}.
+Fhuebz8kha	A	i0	t0	The scaphoid view is a posteroanterior view with the wrist in {{c1::ulnar deviation}} and the beam angled 20 degrees.
+LTAzJ2TRug	A	i0	t0	Nondisplaced distal pole and tubercle scaphoid fractures are treated with immobilization alone for {{c1::6 to 12 weeks}}.
+nZ5NiTrr1/	A	i0	t0	The stalk of a dorsal wrist ganglion usually originates at the {{c1::scapholunate}} interval.
++afa2sO072	A	i0	t0	The dart-thrower's motion, from radial deviation in extension to ulnar deviation in flexion, occurs through the {{c1::midcarpal}} joint.
+G3JEopQKqi	A	i0	t0	Vascularity of the proximal pole of the scaphoid is best assessed with {{c1::MRI}} with gadolinium.
+r38gYidFi8	A	i0	t0	A scaphoid malunion with a lateral intrascaphoid angle over {{c1::45 degrees}} is treated with an opening wedge bone graft.
+r0zS8ZCgmL	A	i0	t0	After the scaphoid and triquetrum, the next most commonly fractured carpal bone is the {{c1::trapezium}}.
+fAiK+Rr4EZ	A	i0	t0	The ligament most important in preventing radial subluxation of the thumb metacarpal at the CMC joint is the {{c1::anterior oblique}} ligament.
+axj92lwRHr	A	i0	t0	Trapeziectomy alone gives pain relief and function {{c1::equal}} to trapeziectomy with ligament reconstruction and tendon interposition.
+dWi23eaMB4	A	i0	t0	Thumb basal joint subluxation is shown on the {{c1::Eaton}} stress view, with the radial borders of the thumb tips pressed together.
+
+# chapter 87 Management of Wrist Fractures and Dislocations | PENDING | notes 155 | no image 124 | scope figures 282, open 268 | tables open 20 of 22
+scope: grabb 87, janis 73, janis 74, greens 13, greens 16, optech P6-14, optech P6-15, optech P6-16, optech P6-17, optech P6-18, optech P6-19, optech P6-20, optech P6-21, optech P6-22, netter 442, netter 443, netter 444, netter 445, netter 447
+## grabb9:87
+  grabb9:87:87.2	p2909	A 21-year-old man with a displaced scaphoid waist fracture after a road traffic
+  grabb9:87:87.9	p2919	A-H. Injury in a 35-year-old man who fell from a height. He was diagnosed
+## janis3:73
+  janis3:73:73.1	p1046	Relative incidence of carpal bone
+  janis3:73:73.2	p1047	Mechanisms of scaphoid fracture. A, Hyperextension. B, Axial load. (Adapted
+  janis3:73:73.3	p1051	Typical mechanism of injury for
+  janis3:73:73.4	p1053	Anvil mechanism resulting in capitate body fracture.
+## janis3:74
+  janis3:74:74.1	p1057	Carpal instability dissociative
+  janis3:74:74.2	p1057	Carpal instability nondissociative
+  janis3:74:74.4	p1059	A, Volar ligaments of the
+  janis3:74:74.7	p1062	Greater arc injuries are fractures that
+  janis3:74:74.8	p1062	Stages of progressive perilunar
+  janis3:74:74.10	p1063	Watson (scaphoid shift) test.
+  janis3:74:74.11	p1064	Scapholunate gap (Terry-
+  janis3:74:74.12	p1064	Cortical ring sign seen
+  janis3:74:74.13	p1064	Clenched-pencil
+  janis3:74:74.14	p1065	MRI of a
+  janis3:74:74.15	p1066	Tenodesis
+  janis3:74:74.16	p1067	Reduction
+  janis3:74:74.17	p1068	Gilula’s arcs are smooth arcs
+  janis3:74:74.20	p1072	Tavernier’s method for reduction of perilunate dislocations. 1, Apply manual
+  janis3:74:74.21	p1073	Axial fracture dislocations of the carpus. (Adapted from Taljanovic MS,
+  janis3:74:74.22	p1074	Wrist arthroscopy tower setup: wrist traction surface hand device is placed
+  janis3:74:74.23	p1077	Portal anatomy. (FCR, ﬂexor carpi radialis; FDS, ﬂexor digitorum superﬁcialis;
+  janis3:74:74.24	p1077	Portal anatomy with skin landmarks. (DRUJ, distal radioulnar joint; EDC,
+  janis3:74:74.25	p1078	Arthroscopic images. A, Normal scapholunate joint. B, Abnormal scapholunate
+  janis3:74:74.26	p1080	Anatomic depiction of
+## greens8:13
+  greens8:13:13.1	p535	Frontal view of a dissected cadaver specimen showing the
+  greens8:13:13.2	p535	The carpus has been “shotgunned” open at the midcarpal
+  greens8:13:13.3	p536	Schematic representation of wrist ligaments. These drawings do not replicate the exact shape and
+  greens8:13:13.4	p537	Human cadaver wrist dissected to show the relationship of some ligaments with the underlying
+  greens8:13:13.5	p538	A, The C-shaped scapholunate interosseous ligament and its dorsal (dSLIL), membranous (mSLIL),
+  greens8:13:13.6	p540	Schematic representation of the oval ring concept of the wrist
+  greens8:13:13.7	p541	Sagittal computed tomography scans of the scaphoid (A) and lunate (B), covered by a transparent
+  greens8:13:13.8	p541	Direction of rotation of the proximal carpal row during radial to
+  greens8:13:13.9	p542	Graphical display of range of motion (±1 standard deviation) for three pairs of human cadaveric
+  greens8:13:13.10	p543	The wrist can be thought of mechanically as a universal (cardan) type of articulation, utilizing joint
+  greens8:13:13.11	p544	A, Like the most stable configuration of a boat at mooring, the lunate has four “critical ligament
+  greens8:13:13.12	p544	Schematic representation of the mechanism of carpal sta-
+  greens8:13:13.13	p545	Schematic representation of the four stages of perilunate instability, viewed from the ulnar side.
+  greens8:13:13.14	p546	Views of the two major patterns of sagittal malalignment as described by Linscheid et al.73 In
+  greens8:13:13.15	p549	Gilula defined three smooth, curved lines (1, 2, and 3) joining
+  greens8:13:13.16	p550	The shape of the lunate on a posteroanterior view may help differentiate a dislocated from a
+  greens8:13:13.17	p551	A, Schematic representation of the most frequent displacements (red curved arrows) exhibited
+  greens8:13:13.18	p552	Carpal angle determination is based on tracing axes to the carpal bones on true lateral radio-
+  greens8:13:13.19	p552	A, Carpal height ratio is calculated by dividing the carpal height (L2) by the length of the third
+  greens8:13:13.20	p553	A, Scaphoid view of a 16-year-old male with persistent nonunion and scaphoid nonunion advanced
+  greens8:13:13.21	p554	Utility of cartilage-sensitive MRI in SLAC wrist. A, Coronal fast spin echo MR pulse sequence
+  greens8:13:13.22	p555	Watson and colleagues111 described the scaphoid shift test.
+  greens8:13:13.23	p556	Bilateral radiographic scapholunate widening is not uncommon. It is imperative to obtain compara-
+  greens8:13:13.24	p556	Posteroanterior view of the wrist of a 35-year-old man who
+  greens8:13:13.25	p557	A, Lateral view of the same patient shown in Fig. 13.23.
+  greens8:13:13.26	p558	A, Coronal proton density (PD)-weighted image in a 64-year-old woman presenting with persistent
+  greens8:13:13.27	p561	A, The “window” approach to the carpus preserves all dorsal ligaments while yielding clear visual-
+  greens8:13:13.28	p562	Open reduction and scapholunate (SL) ligament repair in a 27-year-old man who sustained SL
+  greens8:13:13.29	p563	A, The Blatt capsulodesis is a nonanatomic repair that advances the dorsal capsule and portions
+  greens8:13:13.30	p563	Schematic representation of two capsulodesis procedures described to stabilize the scaphoid with
+  greens8:13:13.31	p565	Schematic representation of “three-ligament tenodesis.”
+  greens8:13:13.32	p566	A 32-year-old lawyer sustained an injury to his left wrist while playing soccer 8 months ago. A,
+  greens8:13:13.33	p567	Schematic representation using FCR tendon graft to
+  greens8:13:13.34	p567	Arthroscopically guided tendon reconstruction of both dorsal
+  greens8:13:13.35	p568	Intraoperative photos demonstrating the SL 360-degree procedure. A, The graft has been passed from
+  greens8:13:13.36	p570	Reduction-association of the scapholunate joint, the so-called
+  greens8:13:13.37	p570	Schematic representation of the bone tunnels used in the
+  greens8:13:13.38	p570	Tendon reconstructions of scapholunate (SL) dissociations
+  greens8:13:13.39	p573	A, Schematic representation of the so-called antipronation spiral tenodesis (arrows) described in a
+  greens8:13:13.40	p574	The ANAFAB (anatomic front and back) procedure simultaneously reconstructs the radiopalmar STT, the dorsal sca
+  greens8:13:13.41	p576	Schematic representation (A) and case example (B) of a radioscapholunate fusion with distal
+  greens8:13:13.42	p578	A, Schematic representation of typical carpal bone displacements (curved arrows) that occur
+  greens8:13:13.43	p579	A, The “shear test” as described by Kleinman197 is similar to the ballottement test described by
+  greens8:13:13.44	p579	A, Posteroanterior view of a static lunotriquetral dissociation in a 44-year-old lawyer who had
+  greens8:13:13.45	p580	Dynamic radiographs of static lunotriquetral dissociation. A, During radial deviation, the scaphoid
+  greens8:13:13.46	p581	A, The lunotriquetral angle is difficult to identify in a lateral radiograph of a normal wrist, and its
+  greens8:13:13.47	p582	A 44-year-old policeman who was injured in a fight had painful chronic dynamic lunotriquetral
+  greens8:13:13.48	p584	Simplified representation of the four types of carpal instability nondissociative (CIND), and the
+  greens8:13:13.49	p584	Ulnar translocation in a 50-year-old woman with rheumatoid arthritis. A, Widened radial styloid-
+  greens8:13:13.50	p586	When the wrist inclines ulnarly, the proximal row undergoes a progressive extension. In some
+  greens8:13:13.51	p587	Stress views are particularly important to assess dynamic
+  greens8:13:13.52	p588	In the initial phase, wrists with a painful CIND-VISI instability should be treated with a so-called
+  greens8:13:13.53	p589	A 21-year-old man sustained a hyperextension injury to the right wrist 2 years earlier. Since then,
+  greens8:13:13.54	p590	A tenodesis procedure that reinforces the two major ligaments involved in CIND-VISI. A distally
+  greens8:13:13.55	p592	Carpal dislocations constitute a spectrum of injury, and
+  greens8:13:13.56	p593	Posteroanterior (A) and lateral (B) radiographs, as well as 3D reconstruction of a computed tomog-
+  greens8:13:13.57	p593	Schematic representation of Tavernier’s method of reduction
+  greens8:13:13.58	p594	Nonoperative treatment of this dorsal perilunate dislocation, which consisted of reduction, cast
+  greens8:13:13.59	p596	A 31-year-old male professional motorcycle racer fell during a race. A, Computed tomography
+  greens8:13:13.60	p596	A, Schematic representation of the two levels of ligament
+  greens8:13:13.61	p597	A 19-year-old man sustained trauma in a motorcycle accident. A, Posteroanterior view of wrist
+  greens8:13:13.62	p598	A, Probable mechanism of fracture-dislocation of the capi-
+  greens8:13:13.63	p599	Lateral (A) and posteroanterior (B) radiographs of a transscaphoid, transtriquetrum, perilunate
+  greens8:13:13.64	p599	Volar lunate (L) dislocation was not diagnosed at presenta-
+  greens8:13:13.65	p600	Example of a rare translunate anterior dislocation of the wrist. A, Initial posteroanterior view could
+  greens8:13:13.66	p601	Schematic representation of the most frequently reported axial fracture-dislocations. A to C, In
+  greens8:13:13.67	p602	Perihamate, peripisiform axial-ulnar dislocation. Vertical
+  greens8:13:13.68	p602	Anterolateral dislocation of the scaphoid, type I (without con-
+## greens8:16
+  greens8:16:16.1	p762	Incidence of scaphoid fracture by age decade. (From Van Tas-
+  greens8:16:16.2	p762	A, A three-dimensional reconstruction of the scaphoid from CT images of 25 normal wrists. Note
+  greens8:16:16.3	p763	Ligamentous attachments to the radial and ulnar aspects of the scaphoid. A, Medial surface of a
+  greens8:16:16.4	p763	Schematic representation of the blood supply of the scaphoid. (Copyright © Elizabeth Martin.)
+  greens8:16:16.6	p764	The radioscaphocapitate ligament crosses the scaphoid waist
+  greens8:16:16.5	p764	Example of intrascaphoid angle of 66 degrees. (From Trumble
+  greens8:16:16.7	p765	Scaphoid view. The subject makes a fist and places the fore-
+  greens8:16:16.8	p765	Clenched pencil views. A, The subject gently presses a card
+  greens8:16:16.9	p769	The difference in pitch between the leading thread (P1)
+  greens8:16:16.10	p770	Acute scaphoid fracture at waist showing open reduction and internal fixation with a dorsally
+  greens8:16:16.11	p772	A, With the wrist in neutral position, the trapezium blocks the scaphoid bone. B, With the wrist in
+  greens8:16:16.12	p772	A 60-degree pronated oblique view (from neutral) for assess-
+  greens8:16:16.13	p773	In 1998, Haddad and Goddard reported on a simplified volar
+  greens8:16:16.14	p774	A, On the coronal plane, a good landmark for the starting
+  greens8:16:16.15	p775	Broken drill bit from attempting to drill over a bent guide-
+  greens8:16:16.16	p775	Example of supplemental fixation for stability. (Copyright ©
+  greens8:16:16.17	p777	Perilunate fracture dislocation with preoperative (A) AP and (B) lateral radiographs. C and D
+  greens8:16:16.18	p781	Russe technique using two corticocancellous bone grafts.
+  greens8:16:16.19	p782	A, Schematic representation of normal alignment of the scaphoid (S), lunate (L), and capitate (C).
+  greens8:16:16.20	p783	A, Preoperative planning for insertion of a wedge-shaped graft.
+  greens8:16:16.21	p783	A to C, Temporary radiolunate Kirschner wire fixation to reduce DISI in scaphoid nonunion surgery.
+  greens8:16:16.22	p784	Volar incision over flexor carpi radialis. Nonunion site is
+  greens8:16:16.23	p784	A cortical window is made on the volar cortex of the distal
+  greens8:16:16.24	p784	A “matchstick” is made from the volar cortex of the distal
+  greens8:16:16.27	p785	Drawing showing axial cut through the scaphoid comparing
+  greens8:16:16.25	p785	Cancellous bone graft is packed in the remainder of the non-
+  greens8:16:16.26	p785	Posteroanterior (PA) and lateral line drawings showing the
+  greens8:16:16.28	p786	A, Oblique radiograph of wrist showing scaphoid nonunion after attempted open reduction and
+  greens8:16:16.29	p788	Second intermetacarpal vascular bundle implantation.
+  greens8:16:16.30	p789	Use of a dorsal radius 1,2 ICSRA vascularized graft in cases of malunion or humpback deformity.
+  greens8:16:16.32	p789	The first and second compartments are incised at their
+  greens8:16:16.33	p790	Harvest and inset of the volar distal radius vascularized bone
+  greens8:16:16.34	p791	A, Raising the medial femoral condyle graft. B, The graft transferred to the scaphoid nonunion. C
+  greens8:16:16.35	p799	Wrist radiograph, lateral view. Dorsal cortical fracture of the
+  greens8:16:16.36	p799	Posterioranterior radiograph of a patient following stabiliza-
+  greens8:16:16.37	p801	Classification of trapezial body fractures by Walker and col-
+  greens8:16:16.38	p801	Posteroanterior radiograph demonstrating a fracture of the
+  greens8:16:16.40	p802	The fracture from Fig. 16.39 was approached volarly, elevat-
+  greens8:16:16.41	p802	Following anatomic reduction of the fracture from Fig.
+  greens8:16:16.42	p803	The fractures of the trapezial ridge were classified by Palmer.
+  greens8:16:16.43	p803	The mechanism of injury to fractures of the capitate. A, The neck of the capitate may impact on
+  greens8:16:16.44	p804	Capitate neck fracture. A, Posteroanterior radiographic view
+  greens8:16:16.45	p805	A, Transscaphoid, transcapitate perilunate fracture-dislocations are best stabilized through a dorsal
+  greens8:16:16.47	p805	Hook of hamate fracture (arrow). Carpal tunnel radiograph
+  greens8:16:16.46	p805	Mechanism of hook of hamate fracture. (From Sennwald
+  greens8:16:16.48	p806	The motor branch of the ulnar nerve runs very near the base
+  greens8:16:16.49	p808	A lateral wrist radiograph (A) and computed tomography
+  greens8:16:16.50	p808	Postoperative radiographs after open reduction and internal
+  greens8:16:16.51	p808	A radiograph with a carpal tunnel view indicating a pisiform
+  greens8:16:16.52	p810	Lateral view line drawings of the five patterns of lunate frac-
+  greens8:16:16.53	p811	A high-energy injury resulting in a lunate body fracture (arrows) and associated radial styloid frac-
+  greens8:16:16.54	p812	The vascular supply of the lunate has been thoroughly stud-
+  greens8:16:16.55	p813	Viegas type 1 and Type 2 lunates. (Redrawn and modified
+  greens8:16:16.57	p813	Microanatomy of the lunate. Three-dimensional micro-CT
+  greens8:16:16.56	p813	Zapico lunate types. (Redrawn and modified from Geissler
+  greens8:16:16.58	p814	Lunate fragmentation. Micro-CT sagittal images of Kienböck lunate. A, Fragmentation and col-
+  greens8:16:16.60	p814	Cartilage bone interface illustrating subarticular venous plexus.
+  greens8:16:16.59	p814	The intraosseous volar and arterial supply of the lunate. Note
+  greens8:16:16.61	p815	Compartment syndrome of bone. Diagrammatic representation of the normal vascularization of
+  greens8:16:16.62	p816	Morphologic factors associated with Kienböck disease. A, The “at-risk” factors increase the load
+  greens8:16:16.63	p816	The uncovered type I lunate. The capitate is positioned on the
+  greens8:16:16.64	p817	Capitate nutcracker. A, The capitate is seen at the center of the “target sign” on the radial aspect
+  greens8:16:16.65	p818	Modified Lichtman radiologic classification. I, Normal plain radiographs, except possible linear of
+  greens8:16:16.66	p819	Sagittal and coronal views on a CT scan clearly showing a coronal fracture and fragmentation of
+  greens8:16:16.67	p820	The Schmitt classification for Kienböck disease using contrast-enhanced MRI. (Redrawn from
+  greens8:16:16.68	p821	Contrast-enhanced MRI showing increased signal in the
+  greens8:16:16.69	p821	The Bain and Begg arthroscopic classification for the treatment of Kienböck disease. (Redrawn
+  greens8:16:16.70	p822	Arthroscopic image of a nonfunctional proximal lunate artic-
+  greens8:16:16.71	p823	New algorithm for treatment, which uses the primary factors to determine the treatment recom-
+  greens8:16:16.72	p824	Arthroscopic removal of necrotic bone from the proximal
+  greens8:16:16.73	p825	Radial shortening osteotomy. A, The procedure is performed through an FCR bed approach, and
+  greens8:16:16.74	p826	Capitate shortening osteotomy. A, Via a dorsal approach, a single cut dorsal waist osteotomy is
+  greens8:16:16.75	p826	Postoperative radiographs following single cut capitate osteotomy. (From Bain GI, Krishna SV,
+  greens8:16:16.77	p827	Anatomic representation of the 1,2 intercompartmental
+  greens8:16:16.76	p827	Dorsal capsular based vascularized flap (A). The distal radius
+  greens8:16:16.78	p828	The 4 + 5 ECA VBG. A, Elevation of a dorsal retinacular flap over the fifth compartment. EDC, Exten-
+  greens8:16:16.79	p829	Vascular anatomy of the dorsal distal radius. 1,2 ICSRA, 1,2
+  greens8:16:16.80	p830	Second intermetacarpal artery vascularized graft. A, The second intermetacarpal artery is mobi-
+  greens8:16:16.81	p831	Volar vascularized graft. A, Volar approach to the distal radius, and radial shortening osteotomy performed. A
+  greens8:16:16.82	p832	Medial femoral trochea graft to reconstruct proximal lunate. Portion of MFT harvested to provide
+  greens8:16:16.83	p833	A, CT scan showing a coronal fracture and fragmentation of the lunate. The lunate fossa and cap-
+  greens8:16:16.84	p833	Open versus closed fusion techniques. Open fusion uses an
+  greens8:16:16.85	p834	RSL fusion. A, A 13-year follow-up. Hardware (staples) have been removed but a functional luno-
+  greens8:16:16.86	p835	Graner procedure of lunate excision (A) capitate osteotomy (B) with iliac crest interposition graft
+## optech3:P6-14
+  optech3:P6-14:1	p4436	Dorsal wrist arthroscopy portals.
+  optech3:P6-14:2	p4442	A. Arthroscopy equipment. Top row from left to
+  optech3:P6-14:3	p4443	Patient positioning for left wrist arthroscopy.
+  optech3:P6-14:T1	p4446	A. Diagram of a right wrist from dorsal
+  optech3:P6-14:T2	p4447	A. Diagram of right wrist, dorsal
+  optech3:P6-14:T3	p4448	A. Diagram of right wrist, dorsal
+  optech3:P6-14:T4	p4450	A. Diagram of right wrist, dorsal
+  optech3:P6-14:T5	p4451	A. Radiograph demonstrating
+  optech3:P6-14:T6	p4453	A. Diagram of the right wrist, dorsal
+  optech3:P6-14:T7	p4454	A. Diagram of right wrist, dorsal
+  optech3:P6-14:T8	p4454	A. Diagram of the right wrist. B. “Drive-
+  optech3:P6-14:T9	p4455	A. Diagram of right wrist, dorsal
+## optech3:P6-15
+  optech3:P6-15:1	p4464	The scapholunate ligament is a C-shaped
+  optech3:P6-15:3	p4466	A. PA radiograph of the wrist showing diastasis
+  optech3:P6-15:2	p4467	Watson scaphoid shift test. The examiner uses
+  optech3:P6-15:T1	p4469	A. Dorsal wrist incision. B. The
+  optech3:P6-15:T2	p4471	A. K-wires are used for reduction of the
+  optech3:P6-15:T3	p4472	The distally based FCR tendon graft is
+  optech3:P6-15:T4	p4473	A. The FCR tendon is secured into the
+  optech3:P6-15:4	p4475	Five-month postoperative clinical photographs
+## optech3:P6-16
+  optech3:P6-16:1	p4480	The lunotriquetral ligament is C-shaped,
+  optech3:P6-16:2	p4481	A. Dorsal wrist ligaments. The important dorsal
+  optech3:P6-16:3	p4482	A. Reverse perilunate injuries start on the ulnar
+  optech3:P6-16:4	p4483	A. Lunotriquetral compression test. The
+  optech3:P6-16:5	p4484	PA, oblique, and lateral radiographs of a patient
+  optech3:P6-16:6	p4485	The VISI deformity is marked by the lunate in a
+  optech3:P6-16:7	p4486	A dorsal wrist incision is used, centered
+  optech3:P6-16:T1	p4488	A,B. Longitudinal incision of the wrist
+  optech3:P6-16:T2	p4490	A. Joystick K-wires are placed into the
+  optech3:P6-16:T3	p4492	A. Bone tunnels are made through the
+  optech3:P6-16:8	p4495	Six-month follow-up after lunotriquetral ligament
+## optech3:P6-17
+  optech3:P6-17:1	p4498	A. PA (B) and lateral radiographs showing
+  optech3:P6-17:2	p4499	The scaphoid is supplied by dorsal and volar
+  optech3:P6-17:3	p4502	A. Coronal and (B) sagittal CT slices showing a
+  optech3:P6-17:4	p4505	A. The patient should be positioned supine, with
+  optech3:P6-17:T1	p4507	A. Longitudinal approximately 4-cm
+  optech3:P6-17:T2	p4508	Inserting 0.045-in. K-wires into proximal
+  optech3:P6-17:T3	p4509	Final confirmation of appropriate screw
+  optech3:P6-17:5	p4513	A: PA and (B) lateral PA and lateral radiographs
+  optech3:P6-17:6	p4514	Early outcome (at 12 weeks postoperatively)
+## optech3:P6-18
+  optech3:P6-18:1	p4517	Scaphoid waist nonunion characterized by a
+  optech3:P6-18:T1	p4521	A–C. A volar Russe incision along the
+  optech3:P6-18:T2	p4523	A. The pronator quadratus has been
+  optech3:P6-18:T3	p4523	Corticocancellous autograft is press-fit
+  optech3:P6-18:T4	p4524	AP and lateral intraoperative
+  optech3:P6-18:T5	p4525	A. A dorsal longitudinal incision just
+  optech3:P6-18:2	p4527	CT scans obtained 6 weeks postoperatively
+  optech3:P6-18:3	p4528	Routine x-rays at 10 months postoperatively
+## optech3:P6-19
+  optech3:P6-19:1	p4531	Chronic scaphoid waist nonunion with tapered
+  optech3:P6-19:2	p4532	Radiocarpal joint with avascular proximal
+  optech3:P6-19:T1	p4536	A. Illustration demonstrating the fourth
+  optech3:P6-19:T2	p4538	A. The 1,2-ICSRA bone flap with
+  optech3:P6-19:T3	p4540	Volar vascularized bone flap based on
+  optech3:P6-19:T4	p4542	A. Markings for the medial femoral
+  optech3:P6-19:T5	p4545	A. Scaphoid waist chronic fibrous
+  optech3:P6-19:3	p4547	Intraoperative image following resection of
+  optech3:P6-19:4	p4548	Osseous union following MFC vascularized
+  optech3:P6-19:5	p4549	A–C. Radiograph and CT scans showing
+  optech3:P6-19:6	p4550	Osseous union of the proximal scaphoid pole
+## optech3:P6-20
+  optech3:P6-20:1	p4553	A: The volar ligaments of the wrist include from
+  optech3:P6-20:2	p4554	The Mayfield classification of perilunate injuries
+  optech3:P6-20:3	p4555	A lesser arc injury refers to a purely ligamentous
+  optech3:P6-20:4	p4558	A. AP radiograph of a perilunate dislocation
+  optech3:P6-20:5	p4559	The Tavernier’s maneuver consists of (1)
+  optech3:P6-20:6	p4561	A dorsal ligament-sparing capsulotomy splits the
+  optech3:P6-20:T1	p4563	On volar approach to the wrist, the
+  optech3:P6-20:T2	p4564	Using a ligament-sparing capsulotomy,
+  optech3:P6-20:T3	p4566	A. The scapholunate angle is restored
+  optech3:P6-20:T4	p4570	A. AP radiograph demonstrates a trans-
+  optech3:P6-20:T5	p4571	AP radiograph of a greater arc
+  optech3:P6-20:7	p4574	At 6 months postoperatively, functional
+## optech3:P6-21
+  optech3:P6-21:1	p4578	A. Normal orientation of the scaphoid and radius
+  optech3:P6-21:2	p4579	The slider-crank model of the wrist joint posits a
+  optech3:P6-21:3	p4581	A dorsal incision is centered over the Lister
+  optech3:P6-21:T1	p4582	Exposure of the SL joint in this patient
+  optech3:P6-21:T2	p4583	Postoperative AP and lateral
+  optech3:P6-21:T3	p4585	A,B. AP and lateral depictions of the
+  optech3:P6-21:T4	p4586	Two mini Mitek anchors secure the
+## optech3:P6-22
+  optech3:P6-22:1	p4591	A. Diagram of the carpus. B. Location of volar
+  optech3:P6-22:T1	p4596	A. Incision for dorsal exposure of the
+  optech3:P6-22:T2	p4597	A. Markings for L-shaped capsulotomy
+  optech3:P6-22:T3	p4599	The proximal row has been resected.
+  optech3:P6-22:T4	p4601	A. The posterior interosseous nerve
+  optech3:P6-22:T5	p4602	A. The proximal capitate is resected
+  optech3:P6-22:2	p4605	Postoperative (A) PA and (B) lateral radiographs
+## netter7:442
+  netter7:442:plate	p613	Carpal Bones
+## netter7:443
+  netter7:443:plate	p614	Movements of Wrist
+## netter7:444
+  netter7:444:plate	p615	Ligaments of Wrist
+## netter7:445
+  netter7:445:plate	p616	Ligaments of Wrist (Continued)
+## netter7:447
+  netter7:447:plate	p618	Wrist and Hand: Radiographs
+  table janis3:74:tbl74.1
+  table janis3:74:tbl74.3
+  table janis3:74:tbl74.4
+  table greens8:13:tbl13.1
+  table greens8:13:tbl13.2
+  table greens8:13:tbl13.3
+  table greens8:13:tbl13.4
+  table greens8:13:tbl13.5
+  table greens8:13:tbl13.6
+  table greens8:16:tbl16.1
+  table greens8:16:tbl16.2
+  table greens8:16:tbl16.3
+  table greens8:16:tbl16.4
+  table greens8:16:tbl16.5
+  table greens8:16:tbl16.6
+  table optech3:P6-14:tbl1
+  table optech3:P6-14:tbl2
+  table optech3:P6-14:tbl6
+  table optech3:P6-14:tbl7
+  table optech3:P6-22:tbl1

@@ -1,0 +1,42 @@
+{
+"N0o5lNCef5": {
+"add": {
+"a": "Neligan V1 Figure 16.5. Skin eversion technique. Application of deep stitches approximates the dermis and relieves tension on the epidermis, contributing to less scar widening.<br><img src=\"Neligan_V1_chV1-16_fig16.5.png\" style=\"width: 350px;\">"
+},
+"set": {},
+"tags_add": [],
+"tags_rm": []
+},
+"MJmKuLKyMd": {
+"add": {
+"x": "[MICHIGAN: over 10 years for all wounds; PRS ESSENTIALS: booster within 5 years for contaminated wounds]",
+"a": "Updated tetanus vaccine. Administer if not within 10 years of booster for clean minor wounds or within 5 years for contaminated wounds. [PRS Essentials Ch. 5]<br>Neligan V1 Algorithm 15.1. Treatment algorithm for acute lacerations.<br><img src=\"Neligan_V1_chV1-15_alg15.1.png\" style=\"width: 500px;\"><br>Neligan V1 Figure 15.6. Laceration with primary closure.<br><img src=\"Neligan_V1_chV1-15_fig15.6.png\" style=\"width: 300px;\">"
+},
+"set": {
+"m": "<b>Table 2-1. Tetanus prophylaxis guidelines (CDC Guidelines, 1998).</b><br><table border=\"1\" cellpadding=\"3\" style=\"border-collapse:collapse;\"><tr><th>Tetanus toxoid history</th><th>Clean, minor wounds</th><th>Contaminated or major wounds</th></tr><tr><td>&lt;3 doses, or unknown</td><td>Tetanus toxoid</td><td>Tetanus toxoid<br>Tetanus immunoglobulin</td></tr><tr><td>&ge;3 doses</td><td>Nothing (except tetanus toxoid if &gt;10 y since last booster)</td><td>Nothing (except tetanus toxoid if &gt;10 y since last booster; consider immunoglobulin if toxoid is not administered)</td></tr></table> [Michigan Ch. 2]"
+},
+"tags_add": [
+"!!PSU::Needs.Review::Wound.Healing",
+"!!PSU::Resources::PRS.Essentials::(005)_Wounds"
+],
+"tags_rm": []
+},
+"3c2oDM09cX": {
+"add": {
+"a": "Neligan V1 Algorithm 15.1. Treatment algorithm for acute lacerations.<br><img src=\"Neligan_V1_chV1-15_alg15.1.png\" style=\"width: 500px;\"><br>Neligan V1 Figure 15.6. Laceration with primary closure.<br><img src=\"Neligan_V1_chV1-15_fig15.6.png\" style=\"width: 300px;\">"
+},
+"set": {
+"m": "<b>Table 2-1. Tetanus prophylaxis guidelines (CDC Guidelines, 1998).</b><br><table border=\"1\" cellpadding=\"3\" style=\"border-collapse:collapse;\"><tr><th>Tetanus toxoid history</th><th>Clean, minor wounds</th><th>Contaminated or major wounds</th></tr><tr><td>&lt;3 doses, or unknown</td><td>Tetanus toxoid</td><td>Tetanus toxoid<br>Tetanus immunoglobulin</td></tr><tr><td>&ge;3 doses</td><td>Nothing (except tetanus toxoid if &gt;10 y since last booster)</td><td>Nothing (except tetanus toxoid if &gt;10 y since last booster; consider immunoglobulin if toxoid is not administered)</td></tr></table> [Michigan Ch. 2]"
+},
+"tags_add": [],
+"tags_rm": []
+},
+"wmA$:W!RCS": {
+"add": {},
+"set": {
+"a": "<b>Operative Techniques Table 1. The Physical Exam Findings Behind Injuries of the Facial Nerve Branches.</b><br><table border=\"1\" cellpadding=\"3\" style=\"border-collapse:collapse;\"><tbody><tr><th>Facial Nerve Branch Injured</th><th>Weakness Observed on Physical Exam</th></tr><tr><td>Temporal branch</td><td>Inability to elevate eyebrow</td></tr><tr><td>Zygomatic branch</td><td>Inability to close eye</td></tr><tr><td>Buccal branch</td><td>Inability to elevate upper lip</td></tr><tr><td>Marginal mandibular branch</td><td>Inability to evert lower lip</td></tr><tr><td>Cervical branch</td><td>Inability to activate platysma</td></tr></tbody></table><br>Operative Techniques Fig 2. The branches of the facial nerve: temporal, zygomatic, buccal, marginal mandibular, cervical. Extensive branching and cross-innervation is present medial to the lateral canthus (marked line).<br><img src=\"OpTech_chP8-71_fig2.png\" style=\"width: 450px;\"><br>Ellis Figure 6.3. Anatomic dissection showing branches of the facial nerve. Note the relation of the temporal branch to the zygomatic arch (*). In this specimen, the branch crosses just anterior to the articular eminence of the temporomandibular joint.<br><img src=\"Ellis_ch006_fig6.3.png\" style=\"width: 450px;\"><br>Ellis Figure 6.4. Branches of the facial nerve. The distance from the anterior concavity of the external auditory canal to the crossing of the zygomatic arch by the temporal branch varies from 8 to 35 mm.<br><img src=\"Ellis_ch006_fig6.4.png\" style=\"width: 450px;\">"
+},
+"tags_add": [],
+"tags_rm": []
+}
+}

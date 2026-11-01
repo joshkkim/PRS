@@ -1,0 +1,492 @@
+### Neligan V1 ch. V1-16: Scar prevention, treatment, and revision (PDF pp.276-298, neligan5_1)
+<<p.276>>
+Plastic Surgery
+16
+Scar prevention, treatment, and revision
+Michelle F. Griffin, Evan Fahy, Michael S. Hu, Elizabeth R. Zielins,
+Michael T. Longaker, and H. Peter Lorenz
+Access video lecture content for this chapter online at Elsevier eBooks+
+SYNOPSIS Personal and social significance of
+ Mammalian skin healing is a complex orchestrated process that scars results in scar formation. Scars are problems that arise in all areas of aesthetic and reconstructive surgery. As scars can cause a huge For physicians scars represent an endpoint in wound healing. psychological and physical burden for patients, they pose a significant For patients, however, scars exemplify something far more challenge for even the most experienced surgeon. Thus, the preven- deeply personal and emotional. Scars caused by disease, vio- tion and treatment of scar formation is vital to achieving acceptable lent trauma, or aberrations of development can result in life- patient satisfaction and outcomes. Careful planning and execution long physical and psychological burdens. Treating scars thus in wound creation and closure will maximize the ability to create an requires an understanding of the psychological and social dis- acceptable scar. tress a patient may experience.
+ Successful skin wound healing relies on restoring tissue integrity to Scars may arise from both culturally sanctioned and prohib- as close to a homeostasis state as possible. The surgeon must utilize ited practices. Ritual scarring, or cicatrization, was an import- their fundamental tools of plastic surgery, including planning, careful ant part of identifying tribal belonging in parts of Africa and marking, placement of incisions and meticulous postoperative care, Australia.1 In tribal communities in Sudan and Papua New to achieve optimal wound healing and reduce scar formation. From Guinea, the prevalence of keloid formation in certain racial appropriate and accurate approximation of wound edges to ensuring groups was exploited for spiritual and cultural markings. an infection and tensile-free environment, the surgeon must appreci- Likewise, the Japanese art of tattoo, or irezumi, carried suf!- ate the variable and multiple factors that contribute to scar formation cient cultural weight as to be banned by the Meiji government in skin. until 1945, when occupational forces again legalized its prac-
+ In recent years, extensive study has aimed to unlock the mechanisms tice. Today tattooing and, to a lesser degree, branding and scar- that initiate and regulate scar formation. Mouse models have demon- i!cation, continues to be a popular form of self-expression.2 strated that specific cell types may be primarily responsible for scar Gender plays a clear role in the effect of scars in society. formation following skin injury. Pre-clinical animal models have aided A recent study suggested that facial scars in men indicate the understanding of skin biology in the context of abnormal and risk-taking and bravery, and these men are subsequently pathological scarring, including keloid and hypertrophic scar. Elucidat- perceived as more attractive.3 The same effect was not found ing the pathways and cell types responsible for scar formation may present new therapeutic targets to potentially overcome and prevent when observers were shown similarly scarred women. scarring. Nevertheless, many scars carry negative social implications for both genders. Studies of quality of life measures in burn
+ Scar treatment is rarely achieved without ensuring that management is patient-focused with a deep understanding of the patient’s experience patients reveal that scars cause signi!cant decrease in the and expectations. Here we first describe a systematic and strategic quality of patients” social and professional life.4 For instance, approach to assessing scars, emphasizing the need to assess both both depression and posttraumatic stress disorder (PTSD) the physical and psychological need of the patient. We then present have been identi!ed as potential long-term sequelae, with non-surgical and surgical approaches to prevent, treat, and revise scars. rates for PTSD in burn patients ranging from 23% to 45% at
+We further provide an overview of standard and emerging treatments 1 year following injury.5 Risk factors include avoidant coping used to treat skin scarring. strategies and pre-existing psychiatric history as well as hand
+<<p.277>>
+Plastic Surgery
+Assessing scars 187 and face involvement and burn severity.6 Therefore under- combination of surgery and counseling. Frequently, schedul- standing the speci!c aspects of the patient’s life most affected ing a second or third visit to ensure the patient understands by the presence of scarring can help direct both medical and the treatment plan and has realistic expectations prior to non-medical therapy. undergoing the planned procedure is in the surgeon’s best
+Psychologist Thomas F. Cash described the importance in interest. reconciling a patient’s “view from the outside” and “view from the inside” when coping with deformity.7 Understanding the social context and patient’s emotional relationship to scars Assessing scars is vital to treatment. A potentially useful tool in understand- ing and assessing these variables is Psychological Aspects of Clinical evaluation of a scar is necessary in determining the
+Reconstructive and Cosmetic Plastic Surgery: Clinical, Empirical, best course of treatment and effectiveness of therapy. The ideal and Ethical Perspectives.8 This title reflects a multidisciplinary scale for scar assessment should demonstrate validity, inter- effort of leading psychologists, psychiatrists, and surgeons in observer reliability, and clinical applicability. Though multiple determining and delivering care to patients with real or per- objective and subjective assessment tools have been devised ceived deformities. to characterize scars, there is as yet no universal consensus on scar grading. However, the most frequently used measure is the Burn Scar Index, also known as the Vancouver Scar Scale
+History and physical examination (VSS) (Table 16.1).10 Originally published in 1990, the VSS is an observer-dependent scale designed to assess changes in burn
+As with the evaluation of most maladies, assessment of a scars with maturity and in response to treatment. Scars are patient with an unsatisfactory scar begins with a focused his- assessed based on four variables: pigmentation, vascularity, tory and targeted physical examination. While obtaining the pliability, and height. Scores are then assigned across these four history, the etiology of the scar and relevant associated factors variables based on the degree of variance from normal skin. (e.g., prior dissatisfactory surgery, relation to violent crime or When applied, the scale can be a useful tool for prognosis and infection) should be elucidated. In communicating with the patient, the treating physician should be empathetic without attempting to attribute the patient’s current complaints to care Table 16.1 The Vancouver Scar Scale provided by prior treating physicians. This can usually be
+Pigmentation accomplished by focusing on the problem at hand and appro- priate next steps. 0 Normal: color that closely resembles the color of the rest of the
+The physical exam includes an assessment of both the scar body and surrounding tissue. With facial scars, attention must be 1 Hypopigmentation paid to normal folds and features as determined by the aes- thetic subunits.9 Examination of other scars on the patient to 2 Hyperpigmentation determine predisposition to poor scarring can also be help- Vascularity ful. Evaluation of the scar should include written and pho- 0 Normal: color that closely resembles the color of the rest of the tographic documentation of size, color, and texture. The body relationship of the scar to surrounding structures in motion and repose should be carefully assessed to determine tether- 1 Pink ing and contracture. 2 Red
+3 Purple
+Key points: History and examination Pliability
+History 0 Normal
+Etiology 1 Supple: flexible with minimal resistance
+History of infection 2 Yielding: giving way to pressure
+Associated symptoms (pain, itching)
+3 Firm: inflexible, not easily moved, resistant to manual pressure
+Radiation and steroid exposure
+4 Banding: rope-like tissue that blanches with extension of the
+Physical Exam scar
+Size, color, texture
+Relationship to normal structures 5 Contracture: permanent shortening of the scar, producing deformity or distortion
+Tethering and contracture
+Changes with movement Height
+0 Normal: flat
+Scar formation can cause functional, aesthetic, and emo- 1 <2 mm tional problems. Before initiating treatment, the physician 2 <5 mm must take the time to understand and address each of these
+3 >5 mm elements. The extent of scar should be considered along with the patient’s goals in getting treatment. Arriving at realis- Reproduced from Sullivan T, Smith J, Kermode J, et al. Rating the burn scar. J Burn
+Care Rehabil. 1990;11:256–260. tic targets and expectations may require multiple visits or a
+<<p.278>>
+188 CHAPTER 16 • Scar prevention, treatment, and revision Plastic Surgery treatment evaluation. In 1995, Baryza and Baryza11 found that by ultrasound and spectrometry.20 Skin elasticity meters, com- adding a low-cost instrument could improve interobserver mercialized for evaluation of scleroderma, have also been reliability. They combined a ruler, a transparent piece of plas- used to examine scars.21 Lastly, three-dimensional systems tic, and a scoring “cheat sheet” to aid in measuring, blanching, have been used in a number of studies to create high de!- and determining the score, respectively. nition and easily reproducible topographic representation of
+While perhaps the most commonly used assessment tool, scars. While these instruments demonstrate a high degree the VSS is limited by its historical focus on burn scars, lack of of accuracy, reliability and clinical utility, the added expense consideration of patient’s own perceptions, exclusion of pain and additional technical training required have limited them and pruritus, as well as a lesser applicability to larger-scale largely to research settings. heterogenous scars.12 Other evaluation measures, such as the
+Visual Analog Scale (VAS), the Patient and Observer Scar
+Assessment Scale (POSAS), the Stony Brook Scar Evaluation Scar biology
+Scale (SBSES), and the MCFONTZL classi!cation system, have been created with varying levels of validation and adop- Skin wound healing is a complex molecular process, which tion.13 The large variety of different scales reflects the relative inevitably results in scar formation. Scars are typically char- imperfection of each individual system. acterized by their abundance of disorganized collagen, loss
+The VAS assesses parameters such as color, contour, and of mechanical strength, and dermal appendages. Wound texture to correlate intraobserver as well as photographic and repair has been extensively studied, representing a controlled histologic !ndings.14 The scale can be applied to both burn and sequence of events involving a network of cell types and surgical scars. Similarly, the POSAS was developed in 2004 for molecular pathways. burns and has since been validated for linear scars. This scale Wound healing occurs in three distinct overlapping stages: has the bene!t of incorporating patient opinion to a VSS-like inflammation, proliferation, and remodeling (Fig. 16.1). scale and can better assess symptoms such as pain, itchiness, Following tissue injury, circulating platelets are !rst activated and thickness.15,16 A third scale, the SBSES, is a photo-based to initiate a hemostatic cascade, to form a !brin clot at the scale similar to VAS and was initially developed as a tool for injury site. Consequently, during the inflammatory stage, the emergency medicine physicians to evaluate wounds from 5 wound is in!ltrated with immune cells to remove cell debris to 10 days after wounding up to the time of suture removal.17 and pathogens. Platelet adhesion during hemostasis activates
+The SBSES has since been adapted for long-term evaluation of several inflammatory cytokines that attract immune cells to scars 3–12 months after injury and has been used as an out- the wound site. Neutrophils are the key inflammatory cells come measure in Food and Drug Administration-mandated that are initially needed to debride the wound site. The secre- clinical trials.18 Lastly, the MCFONTZL classi!cation system tion of cytokines by the neutrophils stimulates the migration was developed speci!cally for facial trauma (Table 16.2).19 This of additional inflammatory cells, including monocytes and system incorporates billing and uses a mnemonic to divide macrophages. The monocytes differentiate into macrophages the face into the maxilla, chin, forehead, orbits, nose, temple, at the wound site, which further play both inflammatory and zygoma, and lip. These scales have been useful in comparing regenerative roles. Two distinct subtypes of macrophages have outcomes from conventional versus minimally invasive sur- been described: the “classically” activated (M1) or “alterna- gery, use of wound closure adhesives, and new therapeutic tively” activated (M2).22 The “M1” subpopulation represents agents for scar treatment. the proinflammatory phenotype, which are responsible for
+A number of instruments have also been used to facilitate phagocytosis or removal of damaged tissue and production objective assessment of scars. Blood flow has been analyzed of proinflammatory cytokines (e.g., interleukin 1(IL-1), IL-6, by laser Doppler, while depth and color have been studied and transforming growth factor alpha (TGF-α).23 The alterna- tive “M2” phenotype macrophages exhibit secretion of high levels of anti-inflammatory cytokines to resolve inflamma- tion and promote wound healing.22 Towards the end of the inflammatory phase, but prior to its resolution, the prolifer-
+Table 16.2 MCFONTZL assessment system ative phase begins. The ongoing secretion of the cytokines
+A Area MCFONTZL aesthetic unit designation by macrophages during the inflammatory phase encourages
+!broblasts, endothelial cells to initiate the proliferative phase.
+S Side During the proliferative phase, at approximately 4 days
+T Thickness Depth of penetration post dermal injury, the provisional platelet plug is replaced by
+E Extension Branching a new extracellular matrix (ECM). Fibroblasts are responsible for highly regulated synthesis and deposition of the ECM. The
+R Relaxed skin tension Directionality (relaxed skin tension lines) newly formed ECM is termed “granulation tissue” due to its line conformality “granular” appearance from its highly vascularized compo-
+I Index laceration Laceration with maximum continuous skin sition. Initially the less dense ECM is comprised of !bronec- interruption tin, collagen type III, and hyaluronic acid.22 Scars are initially
+S Soft-tissue defect red due the tissue’s dense capillary network. Over time, the capillaries decrease within the granulation tissue and the red
+K Coding Current procedural terminology code colour fades. In contrast, mature scars are hypopigmented
+Reproduced from Lee RH, Gamble WB, Robertson B, et al. The MCFONTZL and lighter than the surrounding skin. classification system for soft-tissue injuries to the face. Plast Reconstr Surg. During the proliferative phase a subset of !broblasts tran-
+1999;103:1150–1157. sition to an activated myo!broblast phenotype, characterized
+<<p.279>>
+Plastic Surgery
+Scar biology 189
+100% Platelets Fibroblasts
+Wound strength Neutrophils Neovascularization
+% Specific cell, matrix or process
+Macrophages Lymphocytes
+80%
+Collagen
+Platelets Fibroblasts
+% Healing
+Neutrophils Neovascularization
+Macrophages Lymphocytes
+Fibrin Red blood corpuscle
+24h 48h 3–5 days 6 weeks 1 year Collagen TGF-β, PBGF
+Time
+A Injury B Coagulation C Early inflammation (24 hours)
+D Late inflammation (48 hours) E Proliferation (72 hours) F Remodeling (weeks to months)
+Figure 16.1 (A–F) Phases of wound healing. Wounds progress through inflammation, proliferation, and finally remodeling. Chart shows how the different cell populations within a wound contribute to skin repair over time. PDGF, Platelet-derived growth factor; TGF-β, transforming growth factor-beta. by their alpha smooth muscle actin expression. These !bro- mature healed scar becomes gradually denser with time, blasts contribute to wound contraction, attaching to the ECM with !broblasts remodeling the ECM with type 1 collagen.22 framework to support wound edge approximation. Lastly, in Matrix metalloproteinases (MMPs) secreted by the !broblasts, response to hypoxia and the secretion of angiogenic factors inflammatory cells, and epidermal cells are responsible for the such as vascular endothelial growth factor (VEGF) by inflam- ECM remodeling of the granulation tissue into the !nal scar matory cells, capillaries extend from the wound edges to form composition. The reorganization and cross-linking of the ECM a capillary network within the granulation tissue.23 The oxy- by the !broblast during this phase, gradually strengthens the genation of the wound bed following vascularization sup- network of !bers over time. However, the tensile strength of ports tissue regeneration. Furthermore, to achieve successful the wounded skin will only reach 80% of the tensile strength wound healing, re-epithelialization is required, which occurs of unwounded skin. within hours of the injury and is mediated by the surrounding Throughout the wound healing process of skin, !bro- epidermal cells. blasts play the most vital role in tissue repair and invariably
+Lastly, during the remodeling phase, the newly formed the degree of scar formation. Traditionally !broblasts have granulation tissue is highly organized and aligned, to allow been de!ned as a homogenous population of connective tis- for scar maturation.24 The remodeling phase is the lon- sue resident cells that secrete the ECM in response to wound gest stage of wound healing, lasting from 1 to 2 years. The injury. However, recent work, has shown that !broblasts are
+<<p.280>>
+190 CHAPTER 16 • Scar prevention, treatment, and revision Plastic Surgery
+Embryonic day:
+12.5
+Common fibroblast progenitor cell
+14.5
+Epidermis
+Awl/auchene Reticular dermal
+Papillary dermal papilla fibroblast progenitor Papillary dermis
+16.5 fibroblasts
+Papillary dermal Reticular
+Reticular fibroblast progenitor fibroblasts dermis
+Postnatal day:
+2+ Dermal Lipo- adipose fibroblasts
+Papillary dermal Zigzag Reticular dermal Adipocyte fibroblast dermal papilla progenitor precursor Paniculus carnosus
+Awl/auchene Arrector pili muscle Zigzag
+Arrector hair follicle hair follicle pili muscle Adipocyte Dermal papillae
+Heterogeneity and development of murine fibroblasts Localization of murine fibroblast-subtype niches
+Figure 16.2 Diagrams to illustrate the different mouse fibroblasts developmental hierarchy identified in mouse skin (left) and their localization in the skin. (Adapted with permission from Driskell RR, Lichtenberger BM, Hoste E, et al. Distinct fibroblast lineages determine dermal architecture in skin development and repair. Nature. 2013;504:277–281.) a heterogeneous cell population within the skin with dis- bone morphogenetic protein (BMP) signaling.29 The reverse of tinct functional roles. Fibroblasts within murine and human this process has also been reported where adipocytes within unwounded dermis have been shown to exhibit !broblast the wound site lose their intracellular lipid stores and express heterogeneity based on three criteria: (1) their embryonic ori- !broblast markers to participate in scar formation.30 gin, (2) tissue anatomical site, and (3) the microenvironments. While !broblast heterogeneity has been highly studied
+Fibroblast subpopulations have been elucidated based on their in mouse skin, it remains to be understood how these !nd- developmental lineages. In 2015, engrailed-1 lineage-derived ings will translate to human !broblasts. Understanding that
+!broblasts were reported to be responsible for scarring in !broblast heterogeneity may dictate wound healing outcomes the mouse skin dermis, providing a link between develop- in skin is crucial for the clinical setting. The identi!cation of mental lineage and wound healing.25 In addition, this study unique !broblast populations that cause skin !brosis could further highlighted that Wnt1 lineage-derived !broblast pop- provide therapeutic targets to overcome skin scar formation. ulation in the oral mucosa are responsible for the decreased scarring response of the !broblasts within the oral mucosa.25
+More recently, Leavitt et al. demonstrated that paired related Scar prevention: skin regeneration after homeobox 1 expression de!nes !broblasts responsible for ventral scar production in mice.26 repair
+One of the most intriguing concepts in scar biology is the anatomical diversity of !broblasts with the skin.27 In 2013, One exciting approach to decrease scar formation focuses on
+Driskell et al. demonstrated that skin !broblasts are derived mechanical tension across the wound. Surgeons have long from a common !broblast progenitor cell and differenti- known that greater tension across skin wounds produces ate into two broad dermal lineages based on their anatom- greater scar.12 Because wound mechanical forces provoke ical location within the skin by embryonic day (E12.5) (Fig. dermal !broblasts to produce scars, a targeted reduction of
+16.2).28 The upper dermal lineage, the “papillary” !broblasts, wound mechanotransduction signal presents an opportu- contribute to new hair follicle formation and the lower der- nity to induce tissue regeneration. We have demonstrated mal lineage, the “reticular” !broblasts, participate in early that mechanical tension drives engrailed-1 activation in wound repair. Lastly, !broblasts have shown to differ by their !broblasts, which when blocked, promotes wound regener- response to the microenvironmental niche. Recent studies ation with recovery of skin appendages, ultrastructure, and have shown that !broblast subtypes are able to transition into mechanical strength.27 Although these outcomes are promis- other !broblast subtypes and even different cell types due to ing, further work is needed to translate them to our human the exposure of speci!c external stimuli. For example, in 2017, patients. These !ndings also suggest two possible outcomes it was reported that the activated !broblasts, the myo!bro- to postnatal skin wound healing: a !brotic response and a blasts, could give rise to adipocytes under the stimulation of regenerative response.27
+<<p.281>>
+Plastic Surgery
+Conditions of excessive scarring 191 and are most common in wounds across flexion surfaces, the
+Conditions of excessive scarring extremities, breasts, sternum, and neck.
+Hypertrophic scarring is a self-limited process and usually
+Wound healing is a tightly regulated process involving cell– regresses with time. These scars eventually fade in color and cell signaling and environmental cues. In normal wounds, flatten to the surrounding skin level, though the unaided pro- repair slows when the dermal defect is closed and epithelial- cess may take years. No clear histological differences between ization is complete. But when appropriate signals are absent hypertrophic scars and keloids exist. Early studies found that or ineffective, the repair process may continue unabated and keloids contained bundles of collagen around focal nodules of result in surplus scarring. Hypertrophic scars and keloids, proliferation.35 Later studies, however, refuted this distinction. both !broproliferative disorders of wound repair, are two To date, clinical treatment of hypertrophic scars remains examples of this. unsatisfactory, and is reflective of our incomplete understand-
+In general, both keloid and hypertrophic scar !broblasts ing of mechanisms underlying hypertrophic scar formation. have an upregulation of collagen synthesis, deposition, and The creation of a consistent and reproducible model for test- accumulation. However, the underlying regulatory mech- ing new treatment modalities, particularly animal models of anisms responsible for this excessive repair are still under hypertrophic scars, is key to advancing our knowledge of investigation. Both pro!brotic cytokines such as transforming hypertrophic scar biology.36,37 growth factor-β1 (TGF-β1) as well as a lack of programmed cell death, or apoptosis, of activated !broblasts secreting ECM Keloid components have been implicated in excessive scarring.31,32 For unknown reasons, hypertrophic scars and keloids are unique Scars that overgrow the original wound edges are called to humans and do not naturally occur in other animals. keloids (Fig. 16.4). This clinical characteristic distinguishes
+Normotrophic, hypertrophic, and keloid scars vary little keloids from hypertrophic scars. True keloid scars are not histologically.33 Pathologic scar types are therefore distin- common and occur predominantly in darkly pigmented indi- guished based on clinical characteristics. Hypertrophic scars viduals, with an incidence of 6–16% in African populations. continue to thicken and rise instead of flattening and shrinking like mature scars, but stay within the original scar boundary.
+In contrast, keloid scars grow beyond the boundaries of the
+Table 16.3 Types of scar initial wound (Table 16.3). Because the timeline from imma- ture to mature to hypertrophic and keloid scar formation can Growth vary due to a number of factors, diagnosis is not always clear. Appearance pattern Cause
+Clinical monitoring of scar evolution with frequent serial
+Normal Hypo- or Contracts Normal tissue examinations is the most important strategy for diagnosing mature scar hyperpigmented, slowly over repair and treating the problem scar. Early application of treatment flat time modalities, discussed in depth later in this chapter, can often prevent further progression and even reverse scar pathology. Immature Red, slightly Turns into Normal tissue scar elevated, mature scar repair
+Hypertrophic scar sometimes itchy
+Hypertrophic Raised, itchy, Self-limited, Excess
+Hypertrophic scars are de!ned as pathologic scars that have painful, confined but may mechanical not overgrown the original wound boundaries, but are instead to its borders take years stress abnormally thickened and raised (Fig. 16.3). Hypertrophic
+Keloid Raised, itchy, Continued Genetic scars are often painful and pruritic. This is thought to be due extending into growth; predisposition, to release of proinflammatory neuropeptide substance P from normal tissue recurs can result from nerve endings following injury.34 Hypertrophic scars usually minor trauma form secondary to excessive tensile forces across the wound
+A B
+Figure 16.3 (A,B) Hypertrophic scars.
+<<p.282>>
+192 CHAPTER 16 • Scar prevention, treatment, and revision Plastic Surgery
+A B
+C D
+Figure 16.4 (A–D) Keloids. (With permission from Dr. Shelly Noland.)
+This demonstrates genetic predisposition with autoso- keloids continues to raise important questions about what mal-dominant features. The keloid scar behaves like a benign factors govern normal and pathologic healing. skin tumor with continued slow growth, and in the majority of cases complete excision with primary closure of the defect results in recurrence.
+Keloids consist primarily of collagen. They are relatively Prevention acellular in their central portions with !broblasts present along their enlarging borders. Keloids do not, however, con- Surgical technique tain a signi!cantly elevated number of !broblasts. Rather, it appears that collagen deposition outpaces degradation, The molecular regulation of scar formation aside, meticulous allowing the lesion to enlarge. surgical technique continues to be the cornerstone of suc-
+Keloid formation may be the result of excessive stimulation cessful scar minimization. To begin, the plastic surgical craft or an inappropriate response to stimulation. In vitro studies utilizes !ne instruments and atraumatic technique to mini-
+!nd that keloid keratinocytes and !broblasts respond differ- mize trauma to tissue. For example, hooks for retraction and ently to growth factors found at the repair site. TGF-β treat- avoidance of double grasping with forceps help prevent crush ment, for example, causes a greater degree of collagen gene injury to delicate tissue. expression in keloid compared to normal wound !broblasts.38 Obtaining a !ne pencil line scar also relies on relieving ten-
+In addition, a greater degree of pro!brotic growth factor sion on the apposed epidermal edges (Fig. 16.5). Undue ten- expression occurs in keloids compared to normal wounds.39 sion clearly plays a role in widened and hypertrophic scars.
+Together, these and other studies suggest that keloid forma- Wound tension causes edge separation and scar widening tion occurs because of increased expression and activity of with time. Wound edges that are sharply de!ned and aligned proliferative growth factors at the wound site.
+Alternatively, a defect affecting the repair process may
+Key points: Surgical technique result in the absence of appropriate “stop” signals for heal- ing. In this proposed mechanism, a lack of stop signals in the Atraumatic technique wound results in continued and unchecked repair. Studies
+Minimizing tension of apoptotic cell numbers have found similar amounts of
+Skin eversion apoptotic cells at the advancing wound edge in both normal
+Perfect apposition and hypertrophic scars. In keloid scars, however, decreased
+Use of natural skin tension expression of apoptotic genes was found.40 The biology of
+<<p.283>>
+Plastic Surgery
+Prevention 193
+A
+B
+C
+D
+E
+Figure 16.5 (A–E) Skin eversion technique. Application of deep stitches approximates the dermis and relieves tension on the epidermis, contributing to less scar widening.
+@ @ 8 @ 8 8 @D I C ( @ D 3 F8 C D @ 2@ED 8 @ @ 8 @ , C8F 8 @
+1 D@ 8 @ A8 C@ EC8 @ 0@ @D 8 EC8C D @ED A8 CC @ @A D , C8F 8 . ) DC 8C8 F8
+<<p.284>>
+194 CHAPTER 16 • Scar prevention, treatment, and revision Plastic Surgery without tension heal with the least amount of scarring. This is accomplished by approximating tissue with deep buried
+Patient-specific factors subdermal stitches to minimize tension of overlying tissue Factors that contribute to poor wound healing can also before !nal apposition. Additionally, the Gillies near–far pul- contribute to poor scarring. Poor nutrition, diabetes, obe- ley can be used to aid approximation of higher tension tissue. sity, and radiation exposure impair healing, and lead to an
+Skin eversion can be seen as an exaggerated application of increased risk of infection. Patients with these comorbidities the principle of tension-free closure and can be accomplished are at higher risk for wound complications and poor scarring. with horizontal mattress and “flask-shaped” simple sutures. Medications such as corticosteroids and isotretinoin can also
+However, care must be taken not to strangulate tissue with negatively affect tissue healing. Lastly, though the exact mech- overly tight stitches. anism has yet to be determined, genetics plays a role in scar-
+To prevent Burow’s triangles (“dog-ears”), sutures should ring, as demonstrated most dramatically in keloid formation. be placed at the wound periphery so that redundancy can be worked towards the middle, allowing for cleaner alignment Wound infections and foreign-body reactions along the epidermis of the two wound edges during appo- sition. When tissues of differing thicknesses are closed, care Wound infections and foreign-body reactions can lead to should be taken to capture a deeper bite of the thinner tissue wound dehiscence and poor scarring. Increased proinflam- and a more super!cial bite of the thicker tissue for proper align- matory cytokines may trigger abnormal !broblast responses.41 ment. Likewise, when tissues are at differing heights, taking a Leaving the initial dressing on for 48–72 hours, the time deeper bite of the lower tissue can help bring that tissue level. needed for epidermal closure, is a frequently used strategy to
+Final closure can be achieved through !ne interrupted and maintain wound sterility. Efforts to prevent wound infection, mattress stitches if care is taken for prompt suture removal. including debridement of any devitalized tissue and admin-
+Removing sutures on the face should be performed no later istration of perioperative antibiotics when indicated, should than 3–5 days after placement. If necessary, the wound can be a priority. be reinforced with adhesive tape strips at the time of suture removal. Failure to remove stitches in a timely fashion can Adjunct therapy result in a dis!guring railroad scar pattern from stitch marks.
+Alternatively, subcuticular stitches or adhesive tissue glue Taping and, more recently, coaptive !lms, have been used as can be used for !nal skin apposition. Permanent sutures such adjunctive therapy to prevent abnormal scarring.42,43 Silicone as polypropylene (e.g., Prolene, Ethicon) or nylon incite less gel sheeting, discussed in more detail later, should also be of an inflammatory reaction than absorbable biodegradable considered a !rst-line prophylaxis. Treatment should begin sutures. However, both permanent and absorbable subcuticu- shortly after wound epithelialization, be worn 12–24 hours lar stitches can be left untied with the ends secured by tape to per day and continued for at least 1 month. Breast and abdom- avoid granuloma formation around knots. Removal of perma- inal binders work as external splints to decrease skin tension nent subcuticular suture can be aided by interval externaliza- further. As with internal sutures, care should be taken not to tion of the stitch so the entire stitch does not have to be pulled constrict adequate blood flow to the wound edge. Current rec- through the wound. ommendations encourage the prophylactic use of these mea-
+To minimize visible scarring, elective incisions are least sures in patients who have wounds in high-risk areas such noticeable when placed parallel to the natural lines of skin as the breast and thorax, or who have previously developed tension (Langer’s lines) (Fig. 16.6). This placement location abnormal scarring.44 has two advantages: the scar is parallel or within a natural Studies of over-the-counter remedies such as vitamin E and skin crease, which camouflages the scar, and the location onion extract have failed to provide good evidence in support places the least amount of tension on the wound. of their use.45–47 These studies have been criticized, however, for their small sample size.48 Modalities such as massage, hydrotherapy, and ultrasound also need additional investiga- tion before their role in treatment of scars can be determined.
+Lastly, camouflage techniques can be a useful adjunct in addressing the psychosocial dimension of scar management.
+These strategies can be incorporated as a nurse-led aspect of a practice and may positively affect patient quality of life.49,50 A new spray-on, computer color-matched camouflage, Microskin, has been shown to improve psychosocial measures in pediat- ric burn patients.51 The product is purported to be water- and sweat-proof, requiring reapplication every 4–5 days.
+Treatment
+Plastic surgeons today must apply surgical, non-surgical, and multimodal strategies in treating dis!guring and patho- logic scars. Treatment should be guided by diagnoses. Proper diagnosis requires addressing the patient’s complaint, assess- ing the characteristics of the scar, and understanding the
+Figure 16.6 Langer’s lines.
+<<p.285>>
+Plastic Surgery
+Treatment 195 state of the scar with respect to scar biology. For instance, hypertrophic scars and keloid scars are similar, it is highly the approach to a 17-year-old male emotionally burdened important to diagnose keloids correctly due to their high risk by mature acne scars involving multiple facial subunits may of recurrence. require a combination of counseling and non-surgical modal- ities. Alternatively, the functional impairment experienced by Treatment of hypertrophic scars a 45-year-old woman with hypertrophic scar limiting elbow range of motion may require more invasive intervention. In Treatment options for hypertrophic (HTS) scars include non- general, noninvasive strategies as described below offer a pharmacological, pharmacological, and surgical approaches. good starting point in the treatment algorithm. Most surgeons would not advocate surgical excision unless
+Treatment for pathological and dis!guring scars requires non-pharmacological and pharmacological approaches have a multimodal strategy. An accurate history of the patient’s been utilized and show little improvement (Fig. 16.7). The complaint and understanding the extent of their symptoms, most important element of treating HTS scars is to correctly especially pain and pruritus, is essential. Non-surgical strate- manage patient expectations, explaining clearly that the treat- gies are a good starting point for the treatment of both hyper- ment may not improve the HTS scar and that in some cases trophic and keloid scars. Although the treatment options for the scarring may recur or further develop.
+Hypertrophic Scar
+Scar assessment
+History Examination
+Scar history Color
+Family history Contour
+Scar symptoms: pain, pruritus, inflammation Pigmentation
+Psychological/Social factors Size
+Patient counseling
+Patient education and manage expectations
+Treatment
+Immature hypertrophic Linear hypertrophic (red, slightly raised) (red, raised, itchy)
+Consider non-surgical options Consider non-surgical and surgical options
+First Line First Line
+Silicone gels Silicone gels
+Compression Compression
+Second Line Second Line
+Intralesional corticosteroid injections Intralesional corticosteroids
+Third Line
+Surgical excision +/- steroids +/-compression
+Alternative (bleomycin, imiquimod)
+Follow-up assessment and reassessment
+Figure 16.7 Management flow chart for hypertrophic scarring. (Adapted with permission from Ud-Din S, Bayat A. New insights on keloids, hypertrophic scars, and striae.
+Dermatol Clin. 2014;32:193–209.)
+<<p.286>>
+196 CHAPTER 16 • Scar prevention, treatment, and revision Plastic Surgery
+First-line therapies for HTS scarring include silicone treat- which is commonly observed following a burn injury. Several ments and pressure therapies. Silicone treatment has been types of surgical excisions have been used to improve HTS used to manage HTS scarring since the early 1980s.52 There are scars, including linear excision, Z-plasty and W-plasty, and various forms of silicone treatment including creams, sprays, !nal options include excision with grafting or flap cover- liquids, gel cushions, and sheets. Silicone gel sheeting is the age. Surgery in combination with adjuvant therapies such most popular silicone treatment of HTS scars. Silicones con- as steroid injections is highly favored to reduce recurrence sist of polymerized siloxanes and have been found to act via rates. In summary, no single modality treatment is effective occlusion and hydration of the stratum corneum.53 Silicone at reversing hypertrophic scarring completely. A multi-modal materials improve color, thickness and elasticity of scars. approach is advised to ensure successful long-term improve-
+The optimal onset and duration of treatment with silicone ment in HTS scar morbidity. treatments is unknown, although daily application for at least 12 hours is recommended for a minimum of 2 months.54 Treatment of keloid scars
+Silicone products are easy to apply, painless, have minimal side effects, and sheeting can be reused decreasing overall Treatment of keloid scars is very similar to that of HTS scarring. cost.55 Unfortunately, the non-uniform response to treatment At the start of treatment, one must stress to patients that there limits its ef!cacy. is no single uniformly current successful treatment for keloid
+Pressure therapy is an alternative non-pharmacological management (Fig. 16.8). Appropriate counseling of patients therapy used initially in 1835 to treat keloids and later in 1860 during keloid treatment is highly important, emphasizing to treat HTS. The working mechanism of pressure treatment that lesions can recur or even increase following treatment. reducing HTS scarring is not fully understood. Evidence Simple surgical excision of a keloid may stimulate additional suggests that pressure therapy may decrease scarring by (1) collagen synthesis and aggravate the scar to become larger decreasing blood, oxygen and nutrient supply to the tissue, than the original one. Explaining that management of keloid (2) improve collagen bundle alignment and restore ECM scars is multimodal, including pressure, steroids, laser, radio- organization, and (3) enhance apoptosis of the alpha smooth therapy, and surgical excision, is crucial to ensuring patient muscle expressing myo!broblasts.56,57 The ear lobes are one compliance. The senior author’s (H.P.L.) protocol is to assume of the most amendable anatomical areas to apply pressure the keloid will recur after surgical treatment alone unless a dressings.58 Pressure therapy should be started immediately prior triggering factor (such as infection and delayed healing) after reepithelialization of the skin injury, and applied for can be prevented. We advise patients that adjuvant therapy
+8–24 hours a day for at least 6 months of skin healing. will likely be needed.
+Second line therapies for hypertrophic scars refractory Primary treatment of keloids includes steroid and or pres- to silicone gels sheeting and compression therapies include sure treatment.65 Triamcinolone acetonide (Kenalog) at 10 mg/ intralesional corticosteroid injections. Steroid therapy alone mL is typically chosen as a starting regimen for steroid treat- and in combination with other therapeutic procedures has ment. Following active monitoring doses up to 40 mg/mL may become the mainstay of HTS treatment. There are several be used. Injections are typically once a week every 3–6 weeks corticosteroids available for use including dexamethasone, for 6–12 months.66 Injections into a well-developed keloid hydrocortisone, and the most chosen triamcinolone acetonide. scar may be painful. New keloids are often more responsive
+Despite the widespread use of steroids for HTS scars, minimal to therapy than older lesions. Several studies have illustrated studies have evaluated its ef!cacy. Studies have shown vari- the steroids in combination with other modalities including able effectiveness rates for corticosteroid from 9% to 50%.59 laser, cryotherapy and surgical excision. Despite the broad
+Steroids decrease !broblast proliferation, collagen synthe- uptake of steroids for keloid management few clinical trials sis, and secretion of proinflammatory mediators to decrease have monitored the effectiveness of the treatment. Response scar formation.60 Local side effects include steroid injection rates to steroids vary from 50% to 100%, with recurrence rates site pain, dermal atrophy, dyspigmentation, and telangiecta- from 9% to 50%.67 sis. Tension offloading using external devices, including the Cryotherapy treats skin lesions with low-temperatures to
+Embrace advanced scar therapy device (Neodyne Biosciences, freeze lesions and has been implemented as a second-line
+Newark, CA), has also shown to reduce scarring with mini- therapy for keloid lesions. It is thought to cause tissue necro- mal effects.61 sis by impairing the blood supply to the lesion.68 Repetitive
+Less common alternative therapies for HTS scars includes cycles of cryotherapy are advised, including 20–30 seconds various laser therapies. Laser therapy aims to destroy the col- for 1–2 minutes for an average of 3–6 months. Despite being lagen that contributes to scar formation and promote new col- a low-cost and effective method, side effects are common and lagen growth through oxyhemoglobin absorbing energy with include hypopigmentation, hyperpigmentation, blistering a consequential thermal injury.62 Ablative lasers including the and postoperative pain.69, A prospective study demonstrated
+600-nm CO2 and 2940-Er:YAG laser have been used in the suc- that intralesional cryotherapy may be bene!cial in 27 patients cessful treatment of hypertrophic scars.63 However, patients with keloid scar, effectively reducing average volume and must be warned that ablative lasers have several side effects improving patient’s pain and itching.69 Unfortunately, despite including edema, persistent erythema, and dyschromia. its encouraging ef!cacy, its side effects often limit its use to
+Non-ablative lasers such as pulse dye that target hemo- smaller lesions. globin and vasculature also have been used to reduce the red Intralesional injection of the pyrimidine analog 5-fluroura- color of HTS.64 cil (5-FU) has been investigated for the management of keloid
+Most surgeons would advocate surgical treatment as a third- scars. The 5-FU will rapidly target proliferating !broblasts line therapy when non-surgical options have failed. Surgery and prevent the production of excessive collagen production.70 can be advised earlier if the HTS scar causes a contracture, A recent randomized control trial compared triamcinolone
+<<p.287>>
+Plastic Surgery
+Treatment 197
+Keloid Scar
+Scar assessment
+History Examination
+Scar history Color
+Family history Contour
+Scar symptoms: pain, pruritus, inflammation Pigmentation
+Psychological/Social factors. Size
+Diagnosis
+If in doubt, perform histological confirmation.
+Patient Counseling
+- Explain high risks of recurrence.
+- Explain risks of no improvement or enhancing symptoms.
+Treatment
+Minor keloid Major, high-risk keloid (dark/raised)
+Consider non-surgical options Consider non-surgical and
+First Line surgical options
+Silicone gels First Line
+Compression Silicone gels
+Second Line Compression
+Intralesional corticosteroids Second Line
+5-FU Intralesional corticosteroids
+Cryotherapy Third Line
+Laser therapy Surgical excision +/- radiotherapy+/- steroids +/-compression
+Radiotherapy
+Alternative (bleomycin, imiquimod)
+Follow-up assessment and reassessment
+Figure 16.8 Management flow chart for the management of keloid scars. (Adapted with permission from Ud-Din S, Bayat A. New insights on keloids, hypertrophic scars, and striae. Dermatol Clin. 2014;32:193–209.) acetonide alone to triamcinolone acetonide with 5-FU in 120 is dif!cult due to the low-quality studies evaluating laser patients with hypertrophic and keloid scars. Combination treatments. therapy showed signi!cantly reduced scar height than single In contrast, treatment of keloids with other drugs has also treatment alone and lower recurrence at a mean follow-up of shown to be effective, including verapamil and bleomycin.75
+22 months.71 Bleomycin, a chemotherapeutic agent, involves tattooing
+Laser treatment has also been used for keloid scarring with 0.1 mL for 2–6 sessions, with reports showing regression of up varying success.72 A recent prospective randomized study to 84%.76 Verapamil, a calcium antagonist thought to reduce illustrated that PDL and YAG laser therapy showed no signif- collagen production has shown to be effective in combina- icant difference in patient scar scores in 20 patients.73A combi- tion with silicone treatment.77 Other topical agents including nation of Silicone and Lithium Triborate (LBO) laser (532 nm) imiquimod 5% cream, onion extract topical gels, and vitamin has also shown to be safe and effective in reducing keloids.74 E have also been studied but have demonstrated varied clin-
+Understanding which laser is optimal for keloid or HTS scars ical success.78–81
+<<p.288>>
+198 CHAPTER 16 • Scar prevention, treatment, and revision Plastic Surgery
+Surgical excision may be used to remove the keloid lesion genetic and physical factors, allows prophylactic measures to following failure of steroid and pressure treatment. Due the be put in place, improving the potential success of keloid and high risk of recurrence, keloid excision is often planned and per- HTS management. Various prophylactic treatments can be formed with adjunct therapy including steroids or radiother- included, varying from patient education, topical treatments apy. Some surgeons may advocate an extralesional removal of to pressure garments (Fig. 16.9). the keloid scar to reduce the risk of recurrence as the edge of the keloid has shown to be highly active.81 A short low dose of radio- therapy following keloid excision is highly advised and shown Scar revision to reduce recurrence in multiple studies.66,82 Radiotherapy aims to weaken the formation of bloods vessels and induce prema- Introduction ture senescence of cells.83,84 Despite its ef!cacy, radiation treat- ment following excision remains a controversial option due to Plastic surgery education and techniques enable practitioners the underexplored risks of long-term malignant transformation. to offer surgical, non-surgical, and combined treatment
+In summary, keloid management is highly multimodal and modalities to patients with scars. Treatment is therefore based involves active patient monitoring with serial treatments to on understanding of underlying pathology rather than lim- achieve a successful outcome. Current keloid treatment algo- ited to a certain tool or device. For the most dis!guring and rithms endorse initial therapy with steroids and pressure debilitating scars, surgery is often a necessary component of treatments and surgical excision for lesions that are dif!cult therapy, if not the only effective therapy. After careful analysis to treat. Due to the dif!cult pathology that keloids pose, it is of a scar’s characteristics (morphology, maturity, distortion of advised that keloid lesions are treated by centers with exper- tissues) and appropriate application of noninvasive measures, tise in their management. the plastic surgeon can then turn to an array of surgical tools to treat a dif!cult scar.
+Preventative management for hypertrophic Indications and keloids scarring
+Patients seek scar revision for a multitude of reasons. As
+Due to the signi!cant clinical challenge that HTS and keloid discussed earlier, scars carry both physical and psychologic scars pose for reconstructive surgeons it is vital that each implications. Understanding what role these factors play in patient is assessed and reassessed on a regular basis. Detailed a patient’s desire for treatment is important in setting and assessment of a patient’s scar history including familial, reaching patient expectations.
+Scar Prevention
+Perform detailed clinical history
+Scar history
+Family history
+Age
+Psychological/Social factors
+Ethnicity
+Consider prophylactic treatments and risk for scar formation
+Low Risk High Risk
+Good Surgical Technique
+Tension-free closure
+Good Surgical Technique Consider Langer’s lines
+Tension-free closure Patient Education
+Consider Langer’s lines Massage
+Patient Education Maintain healthy diet
+Massage Topicals
+Maintain healthy diet Silicone gel
+Topicals Other Treatments
+Silicone gel Postoperative splinting
+Postoperative intralesional steroids
+Pressure therapy
+Figure 16.9 Management flow chart for the prevention of skin scars. (Adapted with permission from Ud-Din S, Bayat A. New insights on keloids, hypertrophic scars, and striae.
+Dermatol Clin. 2014;32:193–209.)
+<<p.289>>
+Plastic Surgery
+Scar revision 199
+Scars eliciting physical symptoms should be examined care- measures can also help serve as a measure of his or her moti- fully. Patients will often report discomfort and tightness as a vations and expectations. This can also be a time to build a result of scar contraction. An exquisitely painful scar should relationship of trust between the patient and physician. Those be examined for Tinel’s sign, which may suggest entrapment eager to proceed may not have realistic expectations and of a cutaneous nerve. Excision or repair of a neuroma is often should be counseled accordingly. Patients should be advised an important part of scar revision. Scar contractures across that early revision will increase the risk of complications and joints, frequently seen in burn patients, can result in limited will reset the clock on wound healing and scar maturity. functionality and reduced range of motion. In such cases, Hypertrophic scarring can be thought of as a chronic treatment should be directed at restoration of function and be inflammatory condition. Early surgery is all the more plagued carried out in conjunction with aggressive physical therapy to by immobility and bleeding. Unless planning to excise the prevent recurrence. entire scar, surgery should be deferred until scar maturity is
+Dis!guring scars can cause signi!cant personal and social achieved. This can often take longer than with normotrophic burdens. The surgeon should be sympathetic and nonjudg- scars and should again be dictated by clinical exam. Dr. mental as these scars may be reminders of past trauma and Millard’s principle “When in doubt, don’t!” bears stressing.85 current hardship. Administering care alongside a mental health professional can help distinguish and address compli- Planning cating psychological issues. For the surgeon, extra care must be taken in these circumstances to con!rm realistic expecta- In addition to timing, several other factors are important to tions and reinforce the goals of care. consider when planning for surgical scar revision. For com- plex reconstructions involving multiple areas, management is
+Timing best directed at larger areas initially. For instance, burn scars involving the head and neck should start with resurfacing of
+Timing of scar revision should reflect an assessment of scar the cervicofacial region before addressing the ectropion. maturity and an understanding of the underlying biology. A Surgeons must also determine if each scar is best treated soft, supple, mature scar is the ideal starting point from which by single or multistaged revision. Single-staged operations to consider revision. Immature scars contain the fragile blood include both simple direct excisions and more complex soft- vessels of neovascularization, which may bleed excessively tissue rearrangements. Unless an initial wound was widened during surgery. In addition, the tissue in and around imma- due to infection and dehiscence, direct excision alone is rarely ture scars is more edematous and less mobile, complicating effective. When applicable, however, preoperative suturing local tissue rearrangement. Tissue primed for scar revision and on-table tissue expansion can be used to decrease tension should be maximally mobile and soft. on a wound after direct excision. Undermining and advance-
+Surgical timing should therefore be based on clinical exam, ment of skin edges similarly allow for reapproximation with- though some suggest delay for at least 18 months. Interval out tension. This can be performed asymmetrically to change exams should be used to monitor a scar until one can be cer- the degree of tension and deformity in neighboring tissue. tain of maturity. Any uncertainty in scar maturity should Serial excision and tissue expansion are staged strategies prompt the physician to wait longer. This can often be dif!- for scar revision. While seemingly simplistic, staged serial cult in patients who are eager for a solution. Nonoperative excisions of scars may provide the best results (Fig. 16.10). Two management such as massage and silicone sheeting should be or three serial excisions of a large scar may accomplish what offered to the patient during this period as it can help max- is hazardous or even impossible in a single stage operation. imize outcome. A patient’s compliance with nonoperative Serial excision is accomplished by circumferentially excising
+A B C
+Figure 16.10 (A–C) Serial excision.
+<<p.290>>
+200 CHAPTER 16 • Scar prevention, treatment, and revision Plastic Surgery the margin of a scar, then undermining and advancing border- should be cautioned that scars may become more apparent ing normal tissue. The pliability of the normal tissue should with changes in expression. be assessed before making the incision. This will dictate how Scar elongation and irregularization are other principles much scar is safe to excise and timing of subsequent stages. that reflect consideration of tension lines caused by the scars
+Tissue expansion is an alternative method for staged scar themselves. Myo!broblasts in a mature scar can cause scar revision. This procedure enables the body to grow extra skin contracture within the axis of the scar. A long, straight scar for use in reconstruction through the placement of expanders will result in uniform contracture in one axis, causing greater under the skin. Tissue expansion has been especially valuable deformity in the surrounding tissue and greater depression of in scalp reconstruction of patients with burn alopecia, though the scar. This tight scar can lead to limitations in movement. it does carry the additional risk of infection associated with Furthermore, the change in contour may be aesthetically dis- implant placement and requires two procedures for insertion pleasing. Thus in addition to reorienting the scar, local tissue and subsequent removal. rearrangement techniques break up the length of the original scar by incorporating neighboring tissue. A longer scar relaxes
+Scar release the pull on each end of the scar towards the center of the scar.
+Contractile forces are displaced into the axis perpendicular to
+Scarring is a three-dimensional process that often extends the length of the scar. Multiple applications of this technique from super!cial to deep tissue. Scar contracture in deep lay- result in an irregular scar, wherein contractile forces are dis- ers can result in puckering and tethering of the overlying tis- persed into multiple axes. This, in turn, results in less tissue sue. This can occur even in the absence of super!cial injury. deformation and a more easily camouflaged scar.
+Fat necrosis following blunt tissue trauma, for instance, can result in a concave skin defect without laceration. Treatment Scar revision techniques of tethered scar requires release from the underlying tissue and sometimes interposition of muscle or fascia. Soft-tissue Local tissue rearrangement requires an understanding of tissue
+!llers, fat autograft, and acellular dermis have all been used properties, careful planning, and meticulous technique. When successfully to !ll depressed scars, although long-term data applied successfully, these simple but fundamental principles are lacking.86–88 embody the art of plastic surgery and enable the surgeon to
+Acne scarring requires special consideration as the multi- attain goals of scar reorientation, elongation, and irregulariza- ple pitted scars of “icepick” acne can be dis!guring and result tion necessary for effectively addressing dif!cult scars. in considerable psychological stress for the patient. Mild to Though some argument exists, the Z-plasty technique can be moderate acne scars may bene!t from resurfacing procedures traced back at least as far as Horner in 1837 and Denonvilliers such as those using CO2 laser or chemical peels to even out in 1854.94 Their procedure for transposing triangular flaps to contour deformities.89 More serious acne scars, however, relieve cicatricial ectropion has evolved over time into the require formal excision to achieve adequate depth. Focal exci- modern Z-plasty. In current nomenclature, Z-plasty refers to sion with release of tethered tissue can be extremely effective transposition of two triangular flaps, usually of equal size and but should !rst be applied to one or two test lesions to assess equal angle, into each other’s defect. patient-speci!c results. Planning and performing Z-plasty requires an under- standing of geometric principles. The !rst published math-
+Principles of tissue rearrangement ematical analysis came from Limberg in 1929.94 Through the Pythagorean theorem he revealed the theoretical gains
+The surgical approach to scar revision should be guided by the in length achievable with changes in the angle of the lateral same principles outlined for scar prevention. These include limbs (Table 16.4).95 In practical application, however, the elas- atraumatic technique, tensionless closure, and proper skin ticity of skin and rigidity of scar create unequal deformation eversion. Scar revision that involves tissue rearrangement, of the central and lateral limbs.96 This deformation results in discussed further below, also requires consideration of ana- lower gains in length in vivo than would be expected in the- tomic landmarks and lines of tension. Restoration of anatomic ory. Deformational forces are magni!ed with smaller flaps landmarks such as the vermilion border, eyelid position, or and with serial Z-plasties. Nevertheless, proper execution of a alar base should take priority over minimizing scar character- Z-plasty is essential to accomplishing four fundamental func- istics.85 The use of local flaps in the face to prevent distortion tions: lengthening a scar, breaking up a line, moving tissue, of anatomic landmarks is an example of this principle. In this and obliterating or creating a web or cleft.97 instance, the larger scar of a flap is preferred when local tissue recruitment would result in deformity of facial landmarks.
+Scar revision should similarly focus on restoring anatomic Table 16.4 Z-plasty gains in length structures to their correct location.
+Scars should be hidden in the resting lines of skin ten- Angle of lateral limb of Theoretical gain in length sion. Presented originally in 1861, Karl Langer’s eponymous Z-plasty of central limb (%)
+“lines” resulted from examination of vertical wounds left by 30 25 circular stab marks into a cadaver.90 Reorientation of a scar
+45 50 to these lines allows for the least tension across a wound.91
+This is achieved in scar revision surgery via tissue rearrange- 60 75 ment techniques such as Z-plasty. The lines of resting tension 75 100 form the basis for the aesthetic units and subunits that dictate
+90 120 facial surgery.92,93 The face, however, is dynamic and patients
+<<p.291>>
+Plastic Surgery
+Scar revision 201
+Key points: The four fundamental functions of
+Z-plasty
+1. To lengthen a scar
+2. To break up a straight line
+3. To move tissues from one area to another
+4. To obliterate or create a web or cleft
+A B
+Z-plasties have been further divided into simple, planimet- ric, skew, and multiple. The simple or stereometric Z-plasty has two flaps of equal angle and length (Fig. 16.11). Traditionally, these flaps are raised at 60° as this angle offers the best balance between elongation in the axis of the scar and the creation of Tension tension forces pulling perpendicular to the scar. Last-minute flap revisions can be avoided by incising and transposing one flap to determine excursion accurately in vivo before cutting 60° your second flap.
+The planimetric Z-plasty is a variation of the classic
+Z-plasty that maintains the flaps in the same plane (Fig.
+16.12).98 By minimizing the amount of rotation and excising redundant tissue, this flap design avoids the contours and depressions created by simple Z-plasty. Flaps may theoreti- cally be designed with lateral limb angles ranging from 60° to 90°, though most often they are planned at 75° angles. The planimetric Z-plasty is ideal for scar releases on flat surfaces where lengthening is the primary objective and contour defor- mities would be suboptimal.
+Skew Z-plasties have lateral limbs departing at different angles from one another (Fig. 16.13). This flap has been sug- gested when anatomic landmarks mandate asymmetric move- ment of one flap. Furnas and Fischer’s topographic study in dogs revealed that the narrow flap transposed easily but was likely to form a “dog-ear”, while the wider flap was dif!cult to transpose and caused more stretch at its base.97 This is coun- terintuitive to some degree as the narrow flap has to travel through a larger arc of rotation to traverse the wide flap. For this reason, deformational forces created by skew Z-plasty 75% gain flaps can be dif!cult to predict and its use should be avoided. in length
+Multiple-flap Z-plasty refers to multiple Z-plasties along a scar length as well as Z-plasties designed with more than two flaps (Fig. 16.14). When performing multiple Z-plasties in series, the previous Z-plasty exerts deformational forces on the tissue of the next Z-plasty, further limiting the actual gain in length. A single large Z-plasty at a speci!c angle will therefore create more length than multiple small Z-plasties at that same angle. A large Z-plasty, however, is not always in keeping with the aesthetic and functional goals of a scar revision. Numerous Z-plasties utilizing multiple flaps have been devised. Among them, the Limberg’s four-flap and
+Mustardé’s “jumping man” !ve-flap Z-plasties are frequently used for release of !rst-webspace contractures (Fig. 16.15).94,99
+Regardless of design, care must be taken to widen the tip of flaps to avoid tip necrosis.100 The thickness of flaps is dic- tated by the quality and location of the tissue. Scars often have distorted and unreliable blood supply, therefore thicker flaps are necessary. In unscarred tissue, care must be taken to ele- vate the subdermal vascular plexus to include the cutaneous microvasculature in your flap.
+Other scar revision techniques include V–Y and Y–V C advancement flaps, W-plasty and geometric broken line. V–Y Figure 16.11 (A–C) Simple Z-plasty.
+<<p.292>>
+202 CHAPTER 16 • Scar prevention, treatment, and revision Plastic Surgery
+Tension
+4
+2
+75° 1
+2
+4
+Figure 16.12 Planimetric Z-plasty.
+Figure 16.13 Skew Z-plasty. (Reproduced from Furnas DW. Transposition of the screw Z-plasty. Br J Plast Surg. 1966;19:88–89.) and Y–V advancement flaps allow for the incorporation of Lastly, geometric broken line is a re!ned technique wherein adjacent tissue without the threat to vasculature necessary for 5–6 mm randomly distributed triangles, squares, trapezoids,
+Z-plasty (Fig. 16.16). These flaps are not transposed and there- and semicircles are incised at the wound edge with reciprocating fore do not require undermining. Like Z-plasties, these flaps shapes planned opposite them. However, this technique is chal- can be carried out in tandem through careful flap design. lenging and labor-intensive, though it may have some utility in
+W-plasty and geometric broken line are techniques for further camouflaging facial scars that cross aesthetic subunits.85 scar irregularization (Figs. 16.17 & 16.18).101 W-plasty uses a zigzag pattern excision of the scar followed by reapproxi- mation of small interdigitated limbs. There is no elongation of the scar and tissue is removed, therefore a net increase in
+Wound dressings and postoperative tension is produced in the axis perpendicular to the scar. In care contrast, Z-plasty trades relaxation in the axis of scar for ten- sion perpendicular to the scar, resulting in no change in over- Mechanical shield all tension. Albert F. Borges has suggested W-plasty as a good revision technique in facial scars that are not in the resting Several studies have con!rmed that tension across the wound lines of skin tension and do not have excessive tension across is a major driver of hypertrophic and keloid scar formation.27 them.97 Hence, the senior authors use mechanical shield silicone
+<<p.293>>
+Wound dressings and postoperativePlastic care Surgery
+203
+A B
+C
+Figure 16.14 (A–C) Multiple Z-plasties. (With permission from Dr. Shelly Noland.)
+C
+A
+A 60°
+60°
+A
+B C
+B C
+D
+60°
+D
+60° D B
+Figure 16.15 Four-flap Z-plasty. dressing devices to protect skin wounds.61 Initially, a sterile perpendicular tension across the incision line is placed. The dressing of choice (e.g., Prineo, Ethicon, US) or Dermabond/ device is used for at least 2 months. The Embrace device has
+Steristrip (3 M, St. Paul, MN) is applied to the wound. shown to decrease postoperative scar formation in a level
+After 2–3 weeks, a mechanical silicone sheeting device 1 evidence clinical trial.61 This study was a 12-month, pro- (Embrace, Neodyne Biosciences, Newark, CA) that blocks spective, open-label, randomized, multicenter clinical trial
+<<p.294>>
+204 CHAPTER 16 • Scar prevention, treatment, and revision Plastic Surgery
+Scar
+Figure 16.16 V–Y and Y–V advancement flaps.
+RSTL
+Figure 16.17 W-plasty. RSTL, Relaxed skin tension lines.
+Figure 16.18 Geometric broken line.
+@ @ 8 @ 8 8 @D I C ( @ D 3 F8 C D @ 2@ED 8 @ @ 8 @ , C8F 8 @
+1 D@ 8 @ A8 C@ EC8 @ 0@ @D 8 EC8C D @ED A8 CC @ @A D , C8F 8 . ) DC 8C8 F8
+<<p.295>>
+Wound dressings and postoperativePlastic care Surgery
+205 that evaluated abdominoplasty scar appearance following occurs, and then the device is stopped temporarily until postoperative treatment with the Embrace silicone device.61 symptoms resolve. If device shielding cannot be performed
+Incisions from 65 healthy adult subjects were randomized due to the location (such as face, hand, scalp locations), then to receive Embrace treatment on one half of an abdomino- risk of recurrence should be minimized through other practi- plasty incision and control treatment (surgeon’s optimal care cal means. Aggressive use of taping, silicone sheeting or gel, methods) on the other half.61 The primary endpoint was the compression, and scar massage are all options to reduce skin difference between assessments of scar appearance for the scarring in these instances. treated and control sides.61 The mean visual analogue scale In addition to mechanical shielding of the incision, post- score for Embrace-treated scars was signi!cantly improved, operative care should be directed towards optimal wound compared with control-treated scars (P <0.05). Both subjects healing, including adequate nutrition, blood sugar control, and investigators found that Embrace-treated scars demon- smoking cessation, and activity precautions. More detailed strated signi!cant improvements in overall appearance at 12 follow-up care should be dictated by patient-speci!c factors. months using the Patient and Observer Scar Assessment Scale However, regardless of the complexity of the wound, both the evaluation (P <0.05). Furthermore, no serious adverse events patient and physician bene!t from long-term follow-up as this were reported.61 The senior author’s (H.P.L.) experience has provides an opportunity to evaluate the ef!cacy of any treat- been that a skin rash or adhesive-related pruritis occasionally ment strategies.
+Access the reference list online at Elsevier eBooks+
+<<p.296>>
+Plastic Surgery
+References 205.e1
+References Science. 2015:348:aaa2151. Identification of a fibroblast subpopulation responsible for scarring in the mouse dorsum.
+1. Fisher A. Africa Adorned. New York: Harry N. Abrams, Inc; 26. Leavitt T, Hu MS, Borrelli MR, et al. Prrx1 !broblasts represent a
+1984:304. pro-!brotic lineage in the mouse ventral dermis. Cell Rep.
+2020;33:108356. Identification of a fibroblast subpopulation responsible
+2. Favazza AR. Bodies Under Siege: Self-Mutilation and Body Modification for scarring in the mouse ventrum. in Culture and Psychiatry. 2nd ed. Baltimore, MD: Johns Hopkins
+University Press; 1996:xix, 373. 27. Mascharak S. desJardins-Park HE, Davitt MF, et al. Preventing engrailed-1 activation in !broblasts yields wound regeneration
+3. Burriss RP, Rowland HM, Little AC. Facial scarring enhances men’s without scarring. Science. 2021:372. Demonstration that mechanical attractiveness for short-term relationships. Personal Individ Differ. tension drives engrailed-1 activation in fibroblasts, which when blocked,
+2009;46:213–217. promotes wound regeneration with recovery of skin appendages,
+4. Brown BC, McKenna SP, Siddhi K, et al. The hidden cost of skin ultrastructure, and mechanical strength. scars: quality of life after skin scarring. J Plast Reconstr Aesthet Surg.
+28. Driskell RR, Lichtenberger BM, Hoste E, et al. Distinct !broblast
+2008;61:1049–1058. This paper describes areas of impact on the needs of lineages determine dermal architecture in skin development and scar patients that should be addressed in the surgeon’s management. repair. Nature. 2013;504:277–281. Description of mouse fibroblast
+5. Baur KM, Hardy PE, Van Dorsten B. Posttraumatic stress disorder subpopulations in mice skin. in burn populations: a critical review of the literature. J Burn Care
+29. Plikus MV, Guerrero-Juarez CF, Ito M, et al. Regeneration of fat
+Rehabil. 1998;19:230–240. cells from myo!broblasts during wound healing. Science.
+6. Van Loey NE, Van Son MJ. Psychopathology and psychological 2017;355:748–752. problems in patients with burn scars: epidemiology and
+30. Shook BA, Wasko RR, Mano O, et al. Dermal adipocyte lipolysis management. Am J Clin Dermatol. 2003;4:245–272. and myo!broblast conversion are required for ef!cient skin repair.
+7. Cash TF, Pruzinsky T. Body Images: Development, Deviance, and Cell Stem Cell. 2020;26:880–895. e886.
+Change. New York: Guilford Press; 1990:xxi, 361.
+31. Singer AJ, Clark RA. Cutaneous wound healing. N Engl J Med.
+8. Sarwer DB, Pruzinsky T. Psychological Aspects of Reconstructive and 1999;341:738–746.
+Cosmetic Plastic Surgery: Clinical, Empirical, and Ethical Perspectives.
+32. Aarabi S, Bhatt KA, Shi Y, et al. Mechanical load initiates
+Philadelphia, PA: JB Lippincott; 2006, xiii, 338. hypertrophic scar formation through decreased cellular apoptosis.
+9. Fattahi TT. An overview of facial aesthetic units. J Oral Maxillofac FASEB J. 2007;21:3250–3261.
+Surg. 2003;61(10):1207–1211.
+33. Verhaegen PD, van Zuijlen PP, Pennings NM, et al. Differences in
+10. Sullivan T, Smith J, Kermode J, et al. Rating the burn scar. J Burn collagen architecture between keloid, hypertrophic scar,
+Care Rehabil. 1990;11:256–260. normotrophic scar, and normal skin: an objective histopathological
+11. Baryza MJ, Baryza GA. The Vancouver Scar Scale: an analysis. Wound Repair Regen. 2009;17:649–656. administration tool and its interrater reliability. J Burn Care Rehabil. 34. Scott JR, Muangman P, Gibran NS. Making sense of hypertrophic
+1995:16535–16538. scar: a role for nerves. Wound Repair Regen. 2007;15(Suppl 1):S27–S31.
+12. Fearmonti R, Bond J, Erdmann D, Levinson H. A review of scar 35. Ehrlich HP, Desmouliere A, Diegelmann RF, et al. Morphological scales and scar measuring devices. Eplasty. 2010;10:e43. and immunochemical differences between keloid and hypertrophic
+13. Vercelli S, Ferriero G, Sartorio F, et al. How to assess postsurgical scar. Am J Pathol. 1994;145:105–113. scars: a review of outcome measures. Disabil Rehabil. 2009;31: 36. Gallant CL, Olson ME, Hart DA. Molecular, histologic, and gross
+2055–2063. phenotype of skin wound healing in red Duroc pigs reveals an
+14. Beausang E, Floyd H, Dunn KW, et al. A new quantitative scale for abnormal healing phenotype of hypercontracted, hyperpigmented clinical scar assessment. Plast Reconstr Surg. 1998;102:1954–1961. scarring. Wound Repair Regen. 2004;12:305–319.
+15. Draaijers LJ, Tempelman FR, Botman YA, et al. The patient and 37. Kloeters O, Tandara A, Mustoe TA. Hypertrophic scar model in the observer scar assessment scale: a reliable and feasible tool for scar rabbit ear: a reproducible model for studying scar tissue behavior evaluation. Plast Reconstr Surg. 2004;113:1960–1965; discussion with new observations on silicone gel sheeting for scar reduction.
+1966–1967. Wound Repair Regen. 2007;15(Suppl 1):S40–S45.
+16. Truong PT, Lee JC, Soer B, et al. Reliability and validity testing of 38. Bettinger DA, Yager DR, Diegelmann RF, et al. The effect of the Patient and Observer Scar Assessment Scale in evaluating linear TGF-beta on keloid !broblast proliferation and collagen synthesis. scars after breast cancer surgery. Plast Reconstr Surg. Plast Reconstr Surg. 1996;98:827–833.
+2007;119:487–494. 39. Kikuchi K, Kadono T, Takehara K. Effects of various growth factors
+17. Hollander JE, Singer AJ, Valentine S, et al. Wound registry: and histamine on cultured keloid !broblasts. Dermatology. development and validation. Ann Emerg Med. 1995;25:675–685. 1995:1904–1908.
+18. Singer AJ, Arora B, Dagum A, et al. Development and validation of 40. Appleton I, Brown NJ, Willoughby DA. Apoptosis, necrosis, and a novel scar evaluation scale. Plast Reconstr Surg. 2007;120: proliferation: possible implications in the etiology of keloids. Am J
+1892–1897. Pathol. 1996;149:1441–1447.
+19. Lee RH, Gamble WB, Robertson B, et al. The MCFONTZL 41. Sandulache VC, Parekh A, Li-Korotky H, et al. Prostaglandin E2 classi!cation system for soft-tissue injuries to the face. Plast inhibition of keloid !broblast migration, contraction, and
+Reconstr Surg. 1999;103:1150–1157. transforming growth factor (TGF)-beta1-induced collagen synthesis.
+20. Nedelec B, Correa JA, Rachelska G, et al. Quantitative measurement Wound Repair Regen. 2007;15:122–133. of hypertrophic scar: interrater reliability and concurrent validity. J 42. Reiffel RS. Prevention of hypertrophic scars by long-term paper
+Burn Care Res. 2008;29:501–511. tape application. Plast Reconstr Surg. 1995;96:1715–1718.
+21. Buchanan EP, Longaker MT, Lorenz HP. Fetal skin wound healing. 43. Atkinson JA, McKenna KT, Barnett AG, et al. A randomized, controlled
+Adv Clin Chem. 2009;48:137–161. trial to determine the ef!cacy of paper tape in preventing hypertrophic
+22. Ferrante CJ, Leibovich SJ. Regulation of macrophage polarization scar formation in surgical incisions that traverse Langer’s skin tension and wound healing. Adv Wound Care (New Rochelle). 2012;1:10–16. lines. Plast Reconstr Surg. 2005;116:1648–1656; discussion 1657–8.
+23. Atri C, Guerfali FZ, Laouini D. Role of human macrophage 44. Mustoe TA, Cooter RD, Gold MH, et al. International clinical polarization in inflammation during infectious diseases. Int J Mol recommendations on scar management. Plast Reconstr Surg.
+Sci. 2018;19(6):1801. 2002;110:560–571. In 2002, The International Advisory Panel on Scar
+Management brought together world leaders in plastic surgery, burn
+24. Velnar T, Bailey T, Smrkolj V. The wound healing process: an management, and dermatology to evaluate critically the literature on scar overview of the cellular and molecular mechanisms. J Int Med Res. therapy and set evidence-based treatment guidelines.
+2009;37:1528–1542.
+45. Baumann LS, Spencer J. The effects of topical vitamin E on the
+25. Rinkevich Y, Walmsley GG, Hu MS, et al. Skin !brosis: identi!cation cosmetic appearance of scars. Dermatol Surg. 1999;25:311–315. and isolation of a dermal lineage with intrinsic !brogenic potential.
+<<p.297>>
+205.e2 CHAPTER 16 • Scar prevention, treatment, and revision Plastic Surgery
+46. Jackson BA, Shelton AJ. Pilot study evaluating topical onion extract triamcinolone with 5-fluorouracil in the treatment of keloids and as treatment for postsurgical scars. Dermatol Surg. 1999;25:267–269. hypertrophic scars: randomised control trial. Burns. 2019;45:
+47. Chung VQ, Kelley L, Marra D, et al. Onion extract gel versus 69–75. petrolatum emollient on new surgical scars: prospective double- 72. Yan D, Zhao B, Yang H, Zhu B, Wang J. A combination of blinded study. Dermatol Surg. 2006;32:193–197. nonoperative treatment modalities used for treatment of keloids.
+48. Feldman SR, Fleischer AB. Clinical trial size and ef!cacy. Dermatol Dermatol Ther. 2014;27:48–51.
+Surg. 1999;25:670–671. 73. Al-Mohamady Ael S, Ibrahim SM, Muhammad MM. Pulsed dye
+49. Davies K, Nduka C, Moir G. Nurse-led management of laser versus long-pulsed Nd:YAG laser in the treatment of hypertrophic and keloid scars. Nurs Times. 2004;100:40–44. hypertrophic scars and keloid: a comparative randomized split-scar trial. J Cosmet Laser Ther. 2016;18:208–212.
+50. Holme SA, Beattie PE, Fleming CJ. Cosmetic camouflage advice improves quality of life. Br J Dermatol. 2002;147:946–949. 74. Cassuto DA, Scrimali L, Sirago P. Treatment of hypertrophic scars and keloids with an LBO laser (532 nm) and silicone gel sheeting. J
+51. Martin G, Swannell S, Mill J, et al. Spray on skin improves
+Cosmet Laser Ther. 2010;12:32–37. psychosocial functioning in pediatric burns patients: a randomized controlled trial. Burns. 2008;34:498–504. 75. Butler PD, Longaker MT, Yang GP. Current progress in keloid research and treatment. J Am Coll Surg. 2008;206:731–741.
+52. Gold MH, McGuire M, Mustoe TA, et al. Updated international clinical recommendations on scar management: part 2 – algorithms 76. Espana A, Solano T, Quintanilla E. Bleomycin in the treatment of for scar prevention and treatment. Dermatol Surg. 2014;40:825–831. keloids and hypertrophic scars by multiple needle punctures.
+Dermatol Surg. 2001;27:23–27.
+53. Durani P, Bayat A. Levels of evidence for the treatment of keloid disease. J Plast Reconstr Aesthet Surg. 2008;61:4–17. 77. Skaria AM. Prevention and treatment of keloids with intralesional verapamil. Dermatology. 2004;209:71.
+54. Lee SM, Ngim CK, Chan YY, Ho MJ. A comparison of Sil-K and
+Epiderm in scar management. Burns. 1996;22:483–487. 78. Chuangsuwanich A, Gunjittisomram S. The ef!cacy of 5% imiquimod cream in the prevention of recurrence of excised
+55. Rayatt S, Subramaniyan V, Smith G. Audit of reactions to topical keloids. J Med Assoc Thai. 2007;90:1363–1367. silicon used in the management of hypertrophic scars. Burns.
+2006;32:653–654. 79. Wananukul S, Chatpreodprai S, Peongsujarit D, Lertsapcharoen P.
+A prospective placebo-controlled study on the ef!cacy of onion
+56. Puzey G. The use of pressure garments on hypertrophic scars. extract in silicone derivative gel for the prevention of hypertrophic
+J Tissue Viability. 2002;12:11–15. scar and keloid in median sternotomy wound in pediatric patients.
+57. Costa AM, Peyrol S, Porto LC, Comparin JP, Foyatier JL, J Med Assoc Thai. 2013;96:1428–1433.
+Desmouliere A. Mechanical forces induce scar remodeling. Study in
+80. Khoosal D, Goldman RD. Vitamin E for treating children’s scars. non-pressure-treated versus pressure-treated hypertrophic scars.
+Does it help reduce scarring? Can Fam Physician. 2006;52:855–856.
+Am J Pathol. 1999;155:1671–1679.
+81. Ogawa R. The most current algorithms for the treatment and
+58. Brissett AE, Sherris DA. Scar contractures, hypertrophic scars, and prevention of hypertrophic scars and keloids. Plast Reconstr Surg. keloids. Facial Plast Surg. 2001;17:263–272.
+2010;125:557–568.
+59. Robles DT, Berg D. Abnormal wound healing: keloids. Clin
+82. Sun Q, Yu ET, Zhou Y, Tong S, Zhou KJ, Guo S. Individualized
+Dermatol. 2007;25:26–32. surgery combined with radiotherapy and triamcinolone acetonide
+60. Cohen IK, Diegelmann RF, Johnson ML. Effect of corticosteroids on injection for the treatment of auricular keloids. BMC Surg. collagen synthesis. Surgery. 1977;82:15–20. 2021;21:256.
+61. Longaker MT, Rohrich RJ, Greenberg L, et al. A randomized 83. Ji J, Tian Y, Zhu YQ, et al. Ionizing irradiation inhibits keloid controlled trial of the embrace advanced scar therapy device to !broblast cell proliferation and induces premature cellular reduce incisional scar formation. Plast Reconstr Surg. 2014;134: senescence. J Dermatol. 2015;42:56–63.
+536–546. Identification that Embrace device can reduce scarring following
+84. Ogawa R, Akita S, Akaishi S, et al. Diagnosis and treatment of abdominoplasty surgery. keloids and hypertrophic scars – Japan Scar Workshop Consensus
+62. Reiken SR, Wolfort SF, Berthiaume F, Compton C, Tompkins RG, Document 2018. Burns Trauma. 2019;7:39.
+Yarmush ML. Control of hypertrophic scar growth using selective
+85. Gillies HD, Millard DR. The Principles and Art of Plastic Surgery. photothermolysis. Lasers Surg Med. 1997;21:7–12.
+Boston: Little, Brown, and Company; 1957. Gillies and Millard
+63. McGoldrick RB, Theodorakopoulou E, Azzopardi EA, Murison M. initially published 16 principles of plastic surgery in The Principles and
+Lasers and ancillary treatments for scar management. Part 2: Art of Plastic Surgery. These were later extended to 33 in The
+Keloid, hypertrophic, pigmented and acne scars. Scars Burn Heal. Principlization of Plastic Surgery. Millard ultimately condensed these
+2017;3:2059513116689805. ideas into the plastic surgeon’s creed: Know the ideal beautiful normal.
+64. Husain Z, Alster TS. The role of lasers and intense pulsed light 86. de Benito J, Fernandez I, Nanda V. Treatment of depressed scars technology in dermatology. Clin Cosmet Investig Dermatol. with a dissecting cannula and an autologous fat graft. Aesthetic
+2016;9:29–40. Plast Surg. 1999;23:367–370.
+65. Ud-Din S, Bayat A. New insights on keloids, hypertrophic scars, 87. Kasper DA, Cohen JL, Saxena A, et al. Fillers for postsurgical and striae. Dermatol Clin. 2014;32:193–209. depressed scars after skin cancer reconstruction. J Drugs Dermatol.
+66. Niessen FB, Spauwen PH, Schalkwijk J, Kon M. On the nature of 2008;7:486–487. hypertrophic scars and keloids: a review. Plast Reconstr Surg. 88. Ramos Duron LE, Martinez Pardo ME, Olivera Zavaleta V, et al.
+1999;104:1435–1458. Application of acellular dermis and autograft on burns and scars.
+67. Sherris DA, Larrabee Jr WF, Murakami CS. Management of scar Ann Transplant. 1999;4:74–77. contractures, hypertrophic scars, and keloids. Otolaryngol Clin North 89. Shamban AT, Narurkar VA. Multimodal treatment of acne, acne
+Am. 1995;28:1057–1068. scars and pigmentation. Dermatol Clin. 2009;27:459–471, vi.
+68. Yosipovitch G, Widijanti Sugeng M, Goon A, Chan YH, Goh CL. A 90. On the anatomy and physiology of the skin. I. The cleavability of comparison of the combined effect of cryotherapy and corticosteroid the cutis. (Translated from Langer, K. [1861]. Zur Anatomie und injections versus corticosteroids and cryotherapy alone on keloids: a Physiologie der Haut. I. Uber die Spaltbarkeit der Cutis. controlled study. J Dermatolog Treat. 2001;12:87–90. Sitzungsbericht der Mathematisch-naturwissenschaftlichen Classe
+69. van Leeuwen MCE, van der Wal MBA, Bulstra AJ, et al. der Kaiserlichen Academie der Wissenschaften, 44, 19.) Br J Plast
+Intralesional cryotherapy for treatment of keloid scars: a Surg. 1978;31:3–8. prospective study. Plast Reconstr Surg. 2015;135(2):580–589. 91. Borges AF. Relaxed skin tension lines (RSTL) versus other skin
+70. Apikian M, Goodman G. Intralesional 5-fluorouracil in the lines. Plast Reconstr Surg. 1984;73:144–150. Cuban-born plastic surgeon treatment of keloid scars. Australas J Dermatol. 2004;45:140–143. Alberto F. Borges (1919–90) extolled the importance of reorienting
+71. Khalid FA, Mehrose MY, Saleem M, et al. Comparison of ef!cacy wounds to the relaxed lines of skin tension. Though himself a master and safety of intralesional triamcinolone and combination of craftsman, his work in examining the principles of scar revision beyond
+<<p.298>>
+Plastic Surgery
+References 205.e3 simple technique places him among historic artisans who have helped 96. Furnas DW, Fischer GW. The Z-plasty: biomechanics and translate craft into science. mathematics. Br J Plast Surg. 1971;24:144–160. This paper describes
+92. Burget GC, Menick FJ. The subunit principle in nasal biomechanics of the Z-plasty. reconstruction. Plast Reconstr Surg. 1985;76:239–247. 97. Furnas DW. The four fundamental functions of the X-plasty. Arch
+93. Borges AF, Gibson T. The original Z-plasty. Br J Plast Surg. Surg. 1968;96:458–463.
+1973;26:237–246. 98. Roggendorf E. The planimetric Z-plasty. Plast Reconstr Surg.
+94. Limberg AA. Skin plastic with shifting triangle flaps. In: Collection 1983;71:834–842. This paper presents the planimetric Z-plasty and of Scientific Works in Memory of 50th anniversary of the Medical compares it with the traditional stereometric Z-plasty.
+Postgraduate Institute. Leningrad: Traumatological Institute; 99. Mustardé JC. The treatment of ptosis and epicanthal folds. Br J
+1929:862. Plast Surg. 1959;12:252–258.
+95. Rohrich RJ, Zbar RI. A simpli!ed algorithm for the use of Z-plasty. 100. Davis JS, Kitlowski EA. The theory and practical use of the
+Plast Reconstr Surg. 1999;103:1513–1517; quiz 1518. Rohrich and Z-incision for the relief of scar contractures. Ann Surg. 1939;109:
+Zbar’s review of the history and technique of Z-plasty highlights key 1001–1015. points in flap design, including flap thickness, angle, and location. Facile 101. Borges AF. W-plasty. Ann Plast Surg. 1979;3:153–159. application of Z-plasty is necessary for all plastic surgeons to master.

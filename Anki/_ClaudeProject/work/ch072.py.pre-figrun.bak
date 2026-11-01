@@ -1,0 +1,28 @@
+import sys, os; sys.path.insert(0, os.path.expanduser("~/mnt/Anki/_ClaudeProject/scripts")); import upd
+SOURCES = ["Gap-check of the existing 79-note set against the nipple-areolar items in the ISE Breast reconstruction, Breast reduction and Breast augmentation decks (2010-2024)"]
+I = " [ASPS in-service rationale]"
+XT = {}
+BR = "!!PSU::Board.Recall::Breast.Reconstruction"
+
+NEW = [
+dict(t="After nipple-sparing mastectomy, remaining nipple sensation comes mainly from the {{c1::anterior::anterior/lateral}} branch of the fourth intercostal nerve.",
+     x="anterior branches run superficially in the subcutaneous tissue<br>lateral branches run deep in the pectoral fascia and through the parenchyma, so they are resected",
+     a="The nipple-areola complex is physiologically innervated by the lateral and anterior branches of the third to fifth intercostal nerves. However, the anterior branches take a superficial course within the subcutaneous tissues of the medial breast while the lateral branches take a deep course within the pectoral fascia and reach the nipple via the breast parenchyma. Therefore, the lateral branches are most likely resected during mastectomy and contribute little to the postoperative innervation of the nipple-areola complex.<br>According to this, the anterior branch of the fourth intercostal nerve is most likely providing sensitivity to the nipple-areolar complex after nipple-sparing mastectomy."+I, tags=[BR]),
+dict(t="The dominant blood supply of the nipple-areolar complex is the {{c1::internal thoracic}} artery.",
+     x="dominant medial supply in 71.3% on preoperative MRI<br>a dual blood supply makes nipple necrosis less likely",
+     a="Multiple cadaver studies have examined the blood supply to the nipple-areola complex (NAC). Most studies have found that the internal thoracic artery is the dominant blood supply, anastomosing with other arteries in the anterior fat. A study of women who underwent nipple-sparing mastectomy with preoperative MRI demonstrated that a dominant medial blood supply occurred 71.3% of the time. NAC necrosis was less likely to occur in patients with a dual blood supply to the breasts."+I, tags=[BR]),
+dict(t="The ideal candidate for nipple-sparing mastectomy is a thin nonsmoker with {{c1::small, nonptotic}} breasts.",
+     x="severe macromastia and ptosis: poor nipple vascularity and nipple malposition",
+     a="Patient selection remains paramount to successful nipple preservation. Typically, thin, non-smoking patients with small, non-ptotic breasts are considered ideal candidates. Severe macromastia and ptosis may not only increase risk of poor nipple vascularity, but also contribute to nipple malposition."+I, tags=[BR]),
+]
+UPD = {
+ "lR2luEaCUC": dict(add=dict(a="Single-pedicle nipple reconstructions, which include such techniques as the skate flap, star flap, C-V flap, and opposing tab flaps as well as other variations, create nipples from remaining mastectomy skin through adjacent tissue transfer. The flap derives its blood supply from the subdermal plexus. The flap design must avoid previous scars at the flap base and must integrate the subcutaneous fat at the base of the pedicle."+I), tags_add=[BR]),
+}
+CV = 'Figure 72.1. CV flap design and inset.<br><img src="GrabbSmith9_ch72_fig72.1.png" style="width: 450px;">'
+for _g in ("pnDndfIe5A", "u8tkOBsC9V", "1HRK9bvpZy", "HI5MJ9ygS9"): UPD[_g] = dict(add=dict(g=CV))
+DUP_OK = []
+NOTES = [
+ "Gap-check only: the chapter already had 79 notes and the nipple reconstruction items in the in-service decks were covered. Three nipple-areolar facts tested in the nipple-sparing mastectomy questions were missing and were added here.",
+ "Oncologic exclusion criteria for nipple-sparing mastectomy were not carded: the in-service rationales themselves carry later corrections (tumor-to-nipple distance 2 cm, then 1 cm), and mHFGcA/ll0 already holds the traditional cutoff.",
+ "Figures: Grabb figure 72.1 (CV flap markings and inset), already in the collection, was propagated to the four other cards that test CV flap geometry. Grabb ch 72 has no drawing of the skate, star, S or bell flap, so those cards remain without a figure.",
+]

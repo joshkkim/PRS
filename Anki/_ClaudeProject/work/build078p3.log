@@ -1,0 +1,9 @@
+# note: no numbered figures indexed for primus 7
+# note: no numbered figures indexed for primus 8
+# note: no numbered figures indexed for primus 9
+figures: {'scope': ['grabb 78', 'janis 70', 'janis 71', 'michigan 38', 'neligan V6-1', 'neligan V6-2', 'neligan V6-3', 'primus 1', 'primus 2', 'primus 3', 'primus 4', 'primus 5', 'primus 6', 'primus 7', 'primus 8', 'primus 9', 'netter 421', 'netter 422', 'netter 423', 'netter 424', 'netter 425', 'netter 426', 'netter 427', 'netter 428', 'netter 431', 'netter 432', 'netter 433', 'netter 434', 'netter 435', 'netter 436', 'netter 437', 'netter 438', 'netter 440', 'netter 449', 'netter 450', 'netter 457', 'netter 458', 'netter 461', 'netter 463', 'netter 464', 'netter 468'], 'figures': 309, 'on_card': 298, 'omitted': 11, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 78', 'janis 70', 'janis 71', 'michigan 38', 'neligan V6-1', 'neligan V6-2', 'neligan V6-3', 'primus 1', 'primus 2', 'primus 3', 'primus 4', 'primus 5', 'primus 6', 'primus 7', 'primus 8', 'primus 9'], 'tables': 15, 'on_card': 15, 'omitted': 0, 'open': 0}
+ch078: NEW 195 (stem median 104, max 153) | UPDATED 146 (text-changed 0) | FAILS 0 | WARN 0
+
+
+test import: {'new': 184, 'updated': 157, 'duplicate': 0, 'conflicting': 0, 'notetypes_same': True, 'wrong_deck': 0} | apkg 288547 KB

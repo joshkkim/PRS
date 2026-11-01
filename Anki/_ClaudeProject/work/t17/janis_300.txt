@@ -1,0 +1,100 @@
+268
+Part II ■ Skin And Soft Tissue
+WORKUP29
+ 
+■Obtain biopsy samples of lesion. Stage patient by evaluating lymph node status 
+and imaging for metastatic disease
+ 
+■Obtain biopsy specimens of all suspicious lesions34,44–49
+• 5–7 mm punch biopsy is adequate but may miss thickest portion of tumor
+• Obtain incisional biopsy for low-suspicion lesion or in cosmetically sensitive 
+regions. Orient incision longitudinally in extremities
+• Excisional biopsy with 1–3 mm margins is recommended
+Table 20.4 Pathologic Staging
+Stage
+Tumor
+Node
+Metastasis
+Stage 0
+Tis
+N0
+N0
+Stage IA
+T1a
+N0
+N0
+Stage IB
+T1b
+N0
+N0
+T2a
+N0
+N0
+Stage IIA
+T2b
+N0
+N0
+T3a
+N0
+N0
+Stage IIB
+T3b
+N0
+N0
+T4a
+N0
+N0
+Stage IIC
+T4b
+N0
+N0
+Stage IIIA
+T(1–4)a
+N1a
+N0
+T(1–4)a
+N2a
+N0
+Stage IIIB
+T(1–4)b
+N1a or N2a
+N0
+T(1–4)a
+N1b, N2b, or N2c
+N0
+Stage NIC
+T(1–4)b
+N1b, N2b, or N2c
+N0
+Any T
+N3
+M0
+Stage IV
+Any T
+Any N
+M1
+(Adapted from Coit D, Andtbacka R, Anker C, et al. NCCN Guidelines: Clinical Practice Guidelines in 
+Oncology: Melanoma Version 2.2013. Available at nccn.org.)
+Node Classiﬁ cation
+NX
+Cannot be assessed
+N1
+One node
+N2
+Two to three nodes
+N3
+Four or more nodes, matted, or in transit satellites with metastatic nodes
+NOTE: a, b, and c subcategories of N: a, micrometastasis (diagnosed after sentinel lymph node biopsy); 
+b, macrometastasis (clinically positive nodes); c, in transit satellites without nodes (N2 only).
+Metastatic Classiﬁ cation
+M1a
+Metastases to skin, subcutaneous, distant nodes
+M1b
+Metastases to lung
+M1c
+Metastases to other viscera or any distant site combined with elevated 
+serum LDH
+(Adapted from Coit D, Andtbacka R, Anker C, et al. NCCN Guidelines: Clinical Practice Guidelines in 
+Oncology: Melanoma Version 2.2013. Available at nccn.org.)
+Tumor Classiﬁ cation
+Depth of Invasion

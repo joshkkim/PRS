@@ -1,0 +1,129 @@
+### Op Tech ch. P6-10: Closed Reduction and Fixation of Bennett and Rolando Fractures (PDF pp.4367-4379, optech3)
+<<p.4367>>
+Closed Reduction and
+10 Fixation of Bennett and
+CHAPTER
+Rolando Fractures
+John R. Fowler and Thomas B. Hughes
+DEFINITION
+■ A Bennett fracture (FIG 1A) is defined as an intra-articular base of the thumb metacarpal fracture consisting of a volar-ulnar fragment that is attached to the anterior oblique ligament.1
+■ A Rolando fracture (FIG 1B) is defined as a comminuted intra-articular metacarpal base fracture.1 The fracture is often a T- or Y-type pattern.
+ANATOMY
+■ The base of the thumb metacarpal has a saddlelike shape to accommodate its articulation with the trapezium. The articular surface is convex when viewed posterior to anterior and concave when viewed from lateral to medial.2
+■ The abductor pollicis longus inserts along the lateral edge of the metacarpal base.
+■ The anterior oblique ligament originates from the volar beak of the thumb metacarpal and inserts onto the trapezium (FIG 2).2
+■ The dorsal ligament complex is the strongest and thickest ligament complex around the thumb CMC joint. It consists of the dorsal radial and posterior oblique subligaments. If the dorsal ligament complex is disrupted, the joint is unstable even if the anterior oblique ligament is intact.2
+■ The intermetacarpal ligament runs transversely from the index metacarpal to the thumb metacarpal.
+PATHOGENESIS
+■ Bennett fractures are caused by an axial load on the partially flexed thumb
+<<p.4368>> metacarpal.
+■ The anterior oblique ligament is attached to the volar-ulnar fragment and the trapezium (FIG 3). This holds the volar-ulnar fragment in place while the metacarpal base subluxates.
+■ The metacarpal base is displaced in a dorsal, radial, and proximal direction.
+■ Bennett fractures are classified using the Gedda classification (FIG 4).
+■ Rolando fractures are the result of an axial load on the thumb metacarpal that has a pilon effect on the articular surface.
+NATURAL HISTORY
+■ As with other intra-articular fractures, articular congruity results in symptomatic arthritis at long-term follow-up.3
+■ Fractures that are not reduced result in chronic instability, pain, and decreased function.
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ History should document the acuity of the injury, as chronic injuries may be less amenable to closed reduction.
+■ Patients typically describe a fall onto the thumb with axial loading.
+Alternatively, athletes may report a jamming-type injury from either a ball or contact with another player or the ground.
+FIG 1 • PA radiographs demonstrating a Bennett fracture (A) vs a Rolando fracture (B).
+<<p.4369>>
+FIG 2 • Anatomy of the thumb carpometacarpal joint with special focus on the anterior oblique ligament and dorsal ligament complex.
+■ There is often significant soft tissue swelling and ecchymosis around the thumb CMC joint.
+■ Evaluate the thumb MP collateral ligaments, the EPL, EPB, and FPL.
+■ Active and passive thumb motion is painful. There may be crepitus of the
+<<p.4370>>
+CMC joint.
+FIG 3 • The deforming forces in thumb metacarpal base fractures result in the characteristic radial displacement of the metacarpal shaft.
+<<p.4371>>
+FIG 4 • The Gedda classification for Bennett fractures.
+Type I: large volar-ulnar fragment with subluxation of the thumb metacarpal. Type II: impaction of the articular surface without subluxation of the thumb metacarpal.
+Type III: avulsion of volar-ulnar metacarpal with dislocation of thumb metacarpal.
+IMAGING
+■ One must obtain at true AP (Robert’s view) and true lateral radiograph (Bett’s view) to assess the amount of articular incongruity.1
+■ A true AP is obtained by maximally pronating the forearm and placing the dorsum of the thumb on the cassette.
+■ A true lateral is obtained by pronating the forearm 20 degrees and placing the lateral border of the thumb on the cassette. The x-ray beam is angled 10 degrees distally.
+■ Computed tomography is not routinely needed for thumb metacarpal base fractures.
+NONOPERATIVE MANAGEMENT
+■ Closed reduction and thumb spica casting is indicated for articular step-off of less than 1 mm.
+<<p.4372>>
+■ Because of comminution and articular incongruity, Rolando fracture is typically not treated nonoperatively.
+SURGICAL MANAGEMENT
+■ Indications for surgery:
+■ Articular step-off more than 1 mm4
+■ Inability to reduce joint subluxation by closed reduction
+Preoperative Planning
+■ The surgeon should be prepared to perform both closed reduction and open reduction as indicated by operative findings.
+■ Have mini-fragment plating system and K-wires available.
+Positioning
+■ The patient is placed in the supine position with an upper arm tourniquet.
+■ The surgeon should sit at the axilla and assistant opposite.
+■ This allows the surgeon the ability to drill K-wires into the index metacarpal or trapeziometacarpal joint.
+Approach
+■ Fractures that require open reduction and internal fixation are typically approached using the Wagner approach to gain access to the joint and fracture fragments.
+TECHNIQUES
+■ Closed Reduction and Pinning of Bennett and
+Rolando Fractures
+■ Longitudinal traction is placed on the thumb (TECH FIG 1A).
+■ The thumb is then abducted and pronated to reduce the fracture.
+■ Reduction is confirmed using fluoroscopy.
+■ A 0.045-in. K-wire is then drilled either into the trapezium or into the index metacarpal (TECH FIG 1B–D).
+■ A second K-wire is used if reduction to the index metacarpal is performed.
+<<p.4373>>
+■ Rolando fractures can also be treated with traction and pinning if alignment can be restored with traction. Pinning of individual fragments is typically not successful because there is often significant comminution.
+<<p.4374>>
+TECH FIG 1 • A. Illustration demonstrating the
+<<p.4375>> reduction maneuver for Bennett fractures. Longitudinal traction and abduction is performed. The surgeon’s thumb places direct ulnar pressure on the base of the metacarpal, and the thumb is then pronated. B. PA radiograph demonstrating typical Bennett fracture. C.
+PA radiograph after pinning. D. Oblique radiograph after pinning.
+■ Open Reduction and Internal Fixation of Bennett
+Fractures
+■ The Wagner approach is used.
+■ The incision is made along the radial border of the thumb between the glabrous and nonglabrous skin.
+■ Blunt dissection is performed down to the fascia overlying the thenar musculature. Branches of the palmar cutaneous branch of median nerve and branches of the dorsal radial sensory nerve are identified and carefully retracted.
+■ The thenar muscles are elevated off of the metacarpal.
+■ A longitudinal incision is made in the thumb CMC joint capsule.
+■ Do not strip the individual fragments of their soft tissue attachments.
+■ The fracture is reduced under direct visualization using ligamentotaxis and/or a fracture clamp and stabilized using K-wires or mini-fragment screws. We prefer to use 1.7-mm mini-fragment screws using a lag technique (TECH FIG
+2).
+■ A K-wire can be placed between the thumb metacarpal and index metacarpal to relieve compression stresses on the fracture site.
+■ Anatomic reduction of the joint surface is confirmed with direct visual inspection.
+■ The capsule is closed using nonabsorbable sutures and the skin is typically closed using interrupted nylon horizontal mattress sutures.
+<<p.4376>>
+TECH FIG 2 • A,B. Preoperative PA and lateral radiographs demonstrating Bennett fracture. C,D. PA and lateral radiographs after open reduction and internal fixation with lag screws.
+<<p.4377>>
+■ Open Reduction and Internal Fixation of Rolando
+Fractures
+■ The Wagner approach is used.
+■ The exposure is similar to the approach above for Bennett fracture.
+■ A longitudinal incision is made in the thumb CMC joint capsule.
+■ Do not strip the individual fragments of their soft tissue attachments.
+■ The fracture is reduced under direct visualization using ligamentotaxis and/or a fracture clamp. A 1.7- or 2.3-mm mini-fragment plate can be contoured and used to stabilize the fracture fragments (TECH FIG 3).
+■ A K-wire can be placed between the thumb metacarpal and index metacarpal to relieve compression stresses on the fracture site.
+■ One or more additional K-wires may be necessary to capture additional fracture fragments or to pin the joint in distraction for stability.
+TECH FIG 3 • A,B. PA and lateral radiographs demonstrating a Rolando fracture. C. Illustration showing placement of a 2.3-mm mini-fragment T-plate
+<<p.4378>> to stabilize the intra-articular fragments.
+PEARLS AND PITFALLS
+Indications ■ Open reduction and internal fixation is indicated if there is more than
+1 mm of articular step off after closed reduction.
+Proper ■ Obtain true AP and lateral radiographs to accurately assess articular imaging step-off.
+Hardware ■ Ensure that there are no intra-articular screws after ORIF.
+Treatment ■ Perform the necessary procedure to restore articular congruity and reduce metacarpal subluxation.
+Approach ■ Perform the Wagner approach to visualize the joint surface and directly visualize articular congruity.
+POSTOPERATIVE CARE
+■ Patients are immobilized in a nonremovable thumb spica splint for 2 weeks.
+■ If closed reduction and pinning is performed, the patient is placed into a short- arm thumb spica cast for 2 weeks.
+■ The pin sites are examined at 4 weeks from surgery. If there is no erythema, the pins are left for another 2 weeks.
+■ If there is pin site irritation, the pins are removed and patient placed into thumb spica cast for another 2 weeks.
+■ If open reduction internal fixation was performed, the patient is placed in a thumb spica cast at the 2-week visit for 4 weeks.
+■ Hand therapy is started at 6 weeks to regain motion and strength.
+OUTCOMES
+■ Middleton et al.5 reported long-term outcomes of 62 patients who underwent closed reduction and pinning of Bennett fractures at mean follow-up of 11 years. Mean DASH was 3, and 94% of patients were satisfied with their outcome and none had undergone further surgery.
+■ Griffiths6 followed 21 patients with Bennett fractures treated with closed
+<<p.4379>> reduction and casting and evaluated at mean 6.8 years after treatment. More than half of patients had lost reduction, but there was little correlation between lost reduction and functional disability or symptoms.
+■ Livesley3 reported on 17 patients at a mean follow-up of 26 years and noted that all 17 had decreased motion and grip strength with radiographic evidence of arthritis and subluxation.
+COMPLICATIONS
+■ Pin tract infections can occur if closed reduction and percutaneous pinning is performed.
+■ Post-traumatic arthritis with decreased motion and strength may develop despite treatment.
+■ Superficial sensory nerve injury may occur during open or percutaneous treatment.

@@ -1,0 +1,7 @@
+# note: no numbered figures indexed for janis 18
+figures: {'scope': ['grabb 3', 'janis 18', 'neligan V1-16'], 'figures': 20, 'on_card': 19, 'omitted': 1, 'open': 0, 'existing_without_image': 0}
+tables: {'scope': ['grabb 3', 'janis 18', 'neligan V1-16'], 'tables': 6, 'on_card': 5, 'omitted': 1, 'open': 0}
+ch003: NEW 24 (stem median 104, max 133) | UPDATED 176 (text-changed 2) | FAILS 0 | WARN 1
+
+NEW#9 sim 0.74 vs g5LueZa/gF: Keloid scars show decreased expression of apoptotic genes.
+       existing: keloids show decreased expression of matrix metalloproteinases mmps

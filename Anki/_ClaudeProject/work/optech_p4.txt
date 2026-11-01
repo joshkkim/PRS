@@ -1,0 +1,124 @@
+## p3134 612x792 imgs [[109, 72, 503, 235], [198, 342, 415, 505]]
+  cap 101,245,486,322: FIG 1 • A,B. Preoperative photos showing thin tissue patient. She has minimal breast volume, poor inframammary fold definition, and distinctly large nipples.
+  cap 101,514,471,572: FIG 2 • Frontal markings show plan to lower the inframammary fold to accommodate dimensions of device to be used.
+## p3135 612x792 imgs [[210, 72, 402, 235], [198, 439, 415, 602]]
+  cap 101,245,505,419: FIG 3 • Instrument tray used for the procedure. The Emory Endoscopic retractor is with paired 10-mm 30- degree-angled endoscope. The cautery handle has a suction port in back, and a hub for hollow cautery rods with spatulated ends. The author prefers mirror image J-shaped rods, but other variants ar
+  cap 101,611,503,708: FIG 4 • All equipment is positioned at the foot of the bed, including the endoscopic tower. All cords are kept in a central position to prevent having to move them during the procedure, regardless of which side is being augmented. The patient is positioned with the arms out
+## p3137 612x792 imgs [[196, 72, 413, 235]]
+  cap 104,245,504,380: TECH FIG 1 • In this patient, an S-shaped incision was planned. This incision design was used due to the narrow width of the segment of hair-bearing skin. This design permits a longer functional length to attempt to minimize potential damage to the device during placement, and minimize ultimate inci
+## p3138 612x792 imgs [[104, 127, 540, 361]]
+  cap 104,371,504,681: TECH FIG 2 • A. The endoscopic equipment is used in a way that ensures proper orientation of the endoscopic tower. The camera head is checked to confirm correct alignment and orientation for the endoscopic dissection. The suction cautery allows for successful smoke evacuation, vital to correct endos
+## p3140 612x792 imgs [[104, 72, 540, 669]]
+  cap 104,679,449,717: TECH FIG 3 • A. The start of the release of the pectoralis major muscle is based on correlating
+## p3143 612x792 imgs [[104, 72, 540, 428]]
+  cap 104,438,503,710: TECH FIG 4 • A. In preparation for device placement, two 1-in. Deaver retractors are used to open access to the tissue tunnel. One is placed parallel to the clavicle and one parallel to the lateral rib cage to maximize the opening. An insertion sleeve is used to assist in placement and to minimize d
+## p3144 612x792 imgs [[104, 354, 540, 505]]
+  cap 104,514,478,610: TECH FIG 5 • A. Incision is closed in a multilayer fashion. B. Initial postoperative visit 1 day following procedure. Tape along the IMF, placed at the conclusion of the procedure is in place to help stabilize the shape and level of the IMF.
+## p3146 612x792 imgs [[198, 72, 415, 235], [128, 342, 485, 676]]
+  cap 101,245,509,322: FIG 5 • Second postoperative visit at 1 week confirms excellent shape. The tape along the IMF is removed but additional support from a tight underwire bra is used to help stabilize the IMF.
+  cap 101,685,449,704: FIG 6 • A–C. Postoperative photos at 6 months.
+## p3147 612x792 imgs [[132, 318, 481, 652]]
+  cap 101,662,458,681: FIG 7 • A–C. Postoperative photos at 18 months.
+## p3151 612x792 imgs [[188, 72, 424, 423]]
+  cap 101,433,496,471: FIG 1 • Subglandular implant placement is deep to the breast tissue but superficial to the pectoralis fascia.
+## p3152 612x792 imgs [[144, 72, 469, 429]]
+  cap 101,439,475,497: FIG 2 • Subfascial implant placement is deep to the breast tissue and the pectoralis major fascia but superficial to the muscle.
+## p3154 612x792 imgs [[101, 72, 540, 317]]
+  cap 101,326,498,442: FIG 3 • A. Submuscular position of the implant with overlying pectoralis muscle and breast parenchyma. Note that the released inferior edge of the pectoralis major allows lower pole expansion (arrow). B. Anterior view of the implant placement below the pectoralis major.
+## p3156 612x792 imgs [[126, 91, 486, 471]]
+  cap 101,481,498,577: FIG 4 • A. Arterial blood supply of the breast. B. Nerve branches supplying the breast. C. Muscular attachments to the chest. The pectoralis major is removed on the right side of the picture revealing the underlying pectoralis minor.
+## p3157 612x792 imgs [[126, 109, 487, 465]]
+  cap 101,475,460,513: FIG 5 • Breast anatomy showing pectoralis fascia posterior to the breast tissue.
+## p3158 612x792 imgs [[210, 72, 402, 343]]
+  cap 101,353,498,411: FIG 6 • Histologic slide of the inframammary fold (IMF) showing the superficial and deep fascia fusing together.7
+## p3160 612x792 imgs []
+  cap 101,77,394,115: FIG 7 • Necessary physical exam breast measurements.
+## p3162 612x792 imgs [[101, 72, 540, 223]]
+  cap 101,233,504,271: FIG 8 • A. Upper pole pinch test less than 2 cm and (B) more than 2 cm.
+## p3163 612x792 imgs [[101, 72, 540, 518]]
+  cap 101,528,432,547: FIG 9 • Examples of chest wall abnormalities.
+## p3164 612x792 imgs [[198, 145, 415, 307]]
+  cap 101,317,485,356: FIG 10 • Left chest wall prominence compared to the right chest wall.
+## p3168 612x792 imgs [[101, 72, 540, 338]]
+  cap 101,348,503,425: FIG 11 • A. The inframammary fold is a natural boundary where the chest and the breast meet. B. Autorotation of the breast. N:IMF is 6 cm at rest. N:IMF is 8 cm on stretch/autorotation.
+## p3170 612x792 imgs [[163, 72, 449, 343]]
+  cap 101,353,467,391: FIG 12 • Arms abducted at approximately 45 to 60 degrees in supine position.
+## p3171 612x792 imgs [[204, 72, 408, 343]]
+  cap 101,353,486,391: FIG 13 • Breast infusion with 20-cc syringe and a 22- gauge spinal needle.
+## p3173 612x792 imgs []
+  cap 104,77,492,173: TECH FIG 1 • A. Paramedian line drawn from the nipple to the IMF. Note the 5 cm incision length. B. 5- cm inframammary incision. C. Cuff of Scarpa fascia. D. Upward rotation of the breast with retractor exposes the underlying pectoralis muscle.
+## p3174 612x792 imgs [[104, 72, 540, 431]]
+  cap 104,441,504,616: TECH FIG 2 • A. Periareolar incision noted with dark purple line. B. Periareolar incision along inferior border of NAC. Solid black line is the IMF. C. Periareolar incision along inferior border of NAC with counter tension. Be careful not to aggressively undermine the NAC. Solid black line is the IM
+## p3175 612x792 imgs [[143, 390, 467, 553]]
+  cap 104,563,501,640: TECH FIG 3 • A. Elevation of the overlying breast tissue with underlying pectoralis muscle and fascia. B. Subglandular pocket with pectoralis muscle/fascia visible posterior to the pocket.
+## p3177 612x792 imgs [[243, 126, 366, 289]]
+  cap 104,299,479,376: TECH FIG 4 • Creation of the subfascial plane. The deep pectoralis fascia is elevated with the breast tissue exposing the underlying pectoralis major muscle.
+## p3178 612x792 imgs [[163, 339, 446, 673]]
+  cap 104,683,473,702: TECH FIG 5 • A. Irrigation of breast pocket prior to
+## p3180 612x792 imgs [[115, 247, 493, 410], [162, 429, 446, 592]]
+  cap 104,602,476,718: TECH FIG 6 • A. Patient sitting upright prior to final closure to assess for symmetry and final aesthetic result. B. Fold stabilization with a 2-0 Vicryl incorporating the deep fascia in the Scarpa fascial closure. C. Image of the final closure incorporating superficial Scarpa fascia and deep fascia
+## p3185 612x792 imgs [[104, 72, 540, 556]]
+  cap 104,566,504,701: TECH FIG 7 • A. Inferior/lateral border of the pectoralis major after it was released along the IMF. B. Inferior release of the pectoralis major heading medially toward the sternum. C. Transition zone (TZ) and transition point (TP). Dashed line reveals pectoralis muscle release medially up to the TP
+## p3191 612x792 imgs [[126, 72, 487, 313], [101, 420, 540, 620]]
+  cap 101,323,510,400: FIG 14 • Preoperative and postoperative photos of a 31- year-old woman who underwent bilateral subglandular breast augmentation through an IMF incision, with 355 cc moderate profile textured implants.
+  cap 101,629,498,706: FIG 15 • A. Waterfall deformity with the breast tissue falling off of the implant. Black curvilinear line represents the breast-implant interface. B, C. Double- bubble deformity resulting from overdissection deep to
+## p3196 612x792 imgs [[142, 72, 470, 464]]
+  cap 101,474,502,570: FIG 1 • Three-dimensional photograph of a 27-year-old female using the VECTRA 3D imaging device. Breast measurements are shown. Differences between right and left breast in terms of volume and sternal notch to nipple distance are recorded.
+## p3198 612x792 imgs [[210, 72, 403, 235]]
+  cap 101,245,510,283: FIG 2 • The markings are made in the preoperative area and reviewed with the patient.
+## p3199 612x792 imgs [[130, 72, 482, 575]]
+  cap 101,585,506,701: FIG 3 • Dual-plane augmentation techniques. The inferior origins of the pectoralis major muscle are disinserted, with preservation of the sternal origins. The more cephalad the dissection between the muscle and the parenchyma, the more cephalad the retraction of the pectoralis muscle.
+## p3200 612x792 imgs [[181, 361, 431, 524]]
+  cap 101,534,507,650: FIG 4 • Preoperative markings of a 25-year-old female undergoing breast augmentation. Dual plane technique type I was used on the right breast, and dual plane technique type II on the left. The lower pole envelope of the right breast is minimally stretched, compared to the more stretched lower envel
+## p3202 612x792 imgs [[189, 72, 420, 235]]
+  cap 104,245,476,322: TECH FIG 1 • Dual plane dissection type II is performed before proceeding with pocket creation. Use of a lighted retractor to separate the pectoralis major from the pectoralis minor muscle.
+## p3203 612x792 imgs [[104, 126, 540, 544]]
+  cap 104,554,496,708: TECH FIG 2 • A,B. The Keller funnel is used for placement of the implants. The no-touch technique is used. There is direct transfer of the implant to the funnel without touching the implant. C. Deeper layer that will be closed is grasped with forceps. D. Closure of the deeper breast tissue is perfor
+## p3204 612x792 imgs [[102, 454, 510, 617]]
+  cap 101,627,488,704: FIG 5 • A. Preoperative frontal view of a 25-year-old woman with micromastia. B. Patient 1 month after submuscular breast augmentation with a 345-mL smooth round implant with moderate projection. Dual
+## p3209 612x792 imgs [[101, 72, 540, 223]]
+  cap 101,233,505,369: FIG 1 • A. Lateral view of a moderate projection (left), full projection (center), and extra full projection (right) 400 mL smooth round silicone gel implant. As the projection increases, the height and the width of the device decrease. B. Moderate height, full projection (left) and full height, ful
+## p3210 612x792 imgs [[192, 72, 420, 415]]
+  cap 101,425,506,521: FIG 2 • Three-dimensional photograph of a 24-year-old female using the VECTRA 3D imaging device. A. Breast measurements. B. Preoperative frontal, lateral, and oblique views. C. Simulated images obtained using a 320-mL shaped implant.
+## p3213 612x792 imgs [[104, 230, 508, 564]]
+  cap 101,575,510,632: FIG 3 • The markings are made in the preoperative area and reviewed with the patient. A. Markings for round implants. B. Markings for shaped implants.
+## p3217 612x792 imgs [[104, 72, 540, 528]]
+  cap 104,537,503,672: TECH FIG 1 • A. Tegaderm is applied over the nipple- areolar complex. B. Inframammary incision made to the level of Scarpa fascia. C. Dissection continues in a cephalad direction. D,E. After breast tissue division, the pectoralis major muscle is encountered. F. Dual plane dissection is performed bef
+## p3218 612x792 imgs [[104, 72, 540, 306]]
+  cap 104,316,495,374: TECH FIG 2 • A,B. The medial origin of the pectoralis major muscle is identified and will be incised to achieve lower pole expansion.
+## p3219 612x792 imgs [[104, 198, 540, 402]]
+  cap 104,412,498,489: TECH FIG 3 • A. Patient in the upright seated position with tester gel implants placed. B–E. The no-touch technique incorporating the Keller funnel is used for placement of the implants.
+## p3220 612x792 imgs [[104, 72, 540, 315]]
+  cap 104,325,497,441: TECH FIG 4 • A. Deeper layer that will be closed is grasped with forceps. B. Closure of the deeper breast tissue is performed before skin closure. C. Skin closure is performed. D. Patient at the seated upright position with the formal implants in place. E. Paper tape placed over the incisions.
+## p3222 612x792 imgs [[101, 72, 526, 406]]
+  cap 101,416,510,513: FIG 4 • A. Preoperative frontal and lateral views of a 38- year-old woman with micromastia (above). B. Images obtained at 3-month follow-up after subfascial breast augmentation with a 300-mL smooth round implant with moderate projection.
+## p3223 612x792 imgs [[101, 300, 540, 626]]
+  cap 101,636,510,713: FIG 5 • A. Preoperative frontal and lateral views of a 24- year-old woman with micromastia. B. Images obtained at 3-month follow-up after submuscular breast augmentation with a 255-mL moderate height, full
+## p3228 612x792 imgs [[184, 162, 428, 325]]
+  cap 101,335,345,353: FIG 1 • Intraoperative positioning.
+## p3231 612x792 imgs [[101, 72, 540, 223]]
+  cap 101,233,506,349: FIG 2 • A. Preoperative photograph. Note small areolae and breasts with limited skin excess. B. Postoperative photograph of same patient 1 year after periareolar mastectomy. No areolar reduction was performed. Note the mild hypertrophic scar on the right, which later underwent revision.
+## p3232 612x792 imgs [[101, 181, 540, 459]]
+  cap 101,469,493,546: FIG 3 • A,B. Preoperative photograph. Note large, heavy, pendulous breasts with enlarged areolae. C,D. Postoperative photograph of same patient 4 months after breast amputation with free nipple grafts.
+## p3233 612x792 imgs [[101, 72, 540, 351]]
+  cap 101,361,508,477: FIG 4 • A,B. Preoperative photograph. Note pendulous breasts with significant skin excess. C,D. Postoperative photograph of same patient 1 month after breast amputation with free nipple grafts. Note that wrinkling of the medial dog ears has not yet resolved in this early photograph.
+## p3235 612x792 imgs [[159, 72, 453, 407]]
+  cap 101,417,511,513: FIG 1 • Regnault classification of breast ptosis. Grade 1: nipple-areolar complex at the level of the inframammary fold. Grade 2: nipple-areolar complex below the level of the inframammary fold. Grade 3: nipple-areolar complex at the lowest portion of the breast.
+## p3238 612x792 imgs [[101, 72, 540, 634]]
+  cap 101,644,485,702: FIG 2 • A,B. Preoperative photographs of an ideal patient for periareolar mastopexy with grade 1 ptosis and deflated breast parenchyma. C,D. Preoperative
+## p3240 612x792 imgs []
+  cap 84,358,139,374: FIG 1A).
+## p3241 612x792 imgs [[104, 72, 540, 380]]
+  cap 104,389,499,622: TECH FIG 1 • A. Markings begin by identifying the midline, inframammary fold, and breast meridian for each breast. The estimated degree of nipple elevation is marked at the 12 o’clock position, addressing any asymmetry in nipple height that may be present. Finally, the outer diameter of the new nipp
+## p3243 612x792 imgs [[104, 143, 540, 422], [104, 441, 540, 582]]
+  cap 104,593,501,708: TECH FIG 2 • Preoperative marking photographs of a vertical mastopexy in a patient with grade 2 ptosis. A. The markings begin with midline, breast meridian, and inframammary folds. Next, the vertical mastopexy incision is marked by placing the superior most part of the keyhole incision approximately
+## p3246 612x792 imgs [[104, 72, 540, 379]]
+  cap 104,388,504,621: TECH FIG 3 • A. Intraoperative photograph following nipple incision guided by 42-mm cookie cutter. Incision around nipple with 42-mm cookie cutter and incision around the planned periareolar de-epithelized portion. B. Intraoperative photograph after de-epithelialization. The remainder of the skin wi
+## p3247 612x792 imgs [[104, 379, 540, 478]]
+  cap 104,488,490,623: TECH FIG 4 • A. Intraoperative view of medial and lateral pillars being sutured together with absorbable monofilament suture. B. Intraoperative view demonstrating medial and lateral pillars sutured together. C. The pillars are supported with an inferior sling of acellular dermal matrix to prevent th
+## p3248 612x792 imgs [[196, 197, 413, 359]]
+  cap 104,369,503,602: TECH FIG 5 • Preoperative markings for Wise pattern mastopexy begin by marking the midline, breast meridian, upper border of the breast, and inframammary folds in black marker. The inframammary fold is then transposed anteriorly onto the breast skin to estimate nipple placement. This is represented 
+## p3250 612x792 imgs [[104, 181, 540, 384]]
+  cap 104,394,499,665: TECH FIG 6 • A. The nipple incision is carried out after measurement with a 38- to 45-mm cookie cutter. In contrast to a breast reduction, all the skin within the Wise pattern is de-epithelialized. B. The breast are retracted superiorly with skin hooks to allow de- epithelialization of the inferior 
+## p3253 612x792 imgs [[101, 72, 540, 634]]
+  cap 101,644,495,702: FIG 3 • A,B. Postoperative photos of the patient in FIG 2A,B after periareolar mastopexy show an improved upper pole breast slope and skin envelope with

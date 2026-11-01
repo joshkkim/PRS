@@ -1,0 +1,385 @@
+### Janis ch. 29: Cleft Lip (PDF pp.395-407, janis3)
+<<p.395>>
+29. Cleft Lip
+Bridget Harrison†, Anna Schoenbrunner, Amanda A. Gosman
+EPIDEMIOLOGY
+■ Cleft lip and/or palate (CL/P) is the most prevalent facial abnormality in the world
+• Incidence of 0.2–2.3 per 1000 births1
+■ CL/P has a variable racial distribution1
+• High: Asian and Native American, approximately 1:450
+• Intermediate: Caucasian, approximately 1:1000
+• Low: African American, approximately 0.5:1000
+■ CL/P more frequent in males (2:1), but no signiﬁcant sex diﬀerence for cleft lip alone
+■ Left unilateral CL/P is the most common conﬁguration
+• Left/right/bilateral: 9/4.5/12
+■ 29% of all infants with CL/P have an associated internal or external malformation
+TIP: Cleft lip with or without cleft palate is the most common craniofacial abnormality.
+EMBRYOLOGY AND ANATOMY
+FACIAL DEVELOPMENT
+■ The face forms from ﬁve facial primordia: Frontonasal prominence, bilateral maxillary prominences, and bilateral mandibular prominences
+• Frontonasal prominence: Forehead, nose, and top of the mouth
+• Maxillary prominences: Lateral sides of the mouth
+■ Failure of medial nasal process to contact maxillary process results in cleft lip3 (Fig. 29.1)
+■ Lip formation occurs during weeks 4–7 of gestation
+NORMAL UPPER LIP ANATOMY
+■ Surface landmarks
+• Philtral columns: Bilateral vertical bulge created by dermal insertion of orbicularis oris ﬁbers
+• Philtral dimple: Concavity between columns created by relative paucity of muscle ﬁbers
+• White roll: Prominent ridge just above cutaneous–vermilion border
+• Vermilion: Red mucosal portion of the lip divided into dry (keratinized) and wet (nonkeratinized); widest at the peaks of Cupid’s bow
+• Red line: Junction between the dry and wet vermilion mucosa
+• Cupid’s bow: Curvature of the central white roll; two lateral peaks are the inferior extension of the philtral columns
+• Tubercle: Vermilion fullness at central inferior apex of Cupid’s bow
+363
+<<p.396>>
+Frontal prominence
+Nasal pit
+Eye
+Nasolacrimal
+Maxillary groove prominence Lateral nasal
+Stomodeum prominence
+Mandibular
+Medial nasal prominence prominence
+A 5 weeks B 6 weeks
+Fig. 29.1 A, 5-week embryo. B, 6-week embryo. The frontonasal and medial nasal prominences fuse to form the intermaxillary segment. Failure of these structures to fuse results in cleft lip deformity.
+■ Muscles
+• Orbicularis oris: Fibers decussate in midline and insert into dermis of opposite philtral column
+▶ Deep portion: Functions as a sphincter; continuous ﬁbers pass from commissure to commissure across midline and extend deep to vermilion
+▶ Superﬁcial portion: Functions in speech and facial expressions
+• Levator labii superioris: Inserts inferiorly on white roll; contributes to peaks of
+Cupid’s bow and functions to elevate lip
+■ Blood supply and innervation
+• Arterial supply: Bilateral superior labial arteries
+• Sensory: Trigeminal nerve (V2)
+• Motor: Facial nerve (VII)
+CLEFT LIP ANATOMY4
+The severity of the anatomic deformity is highly variable and depends on whether the cleft is complete or incomplete.
+TIP: A slight notch in the vermilion may be the only sign of an incomplete cleft.
+Cleft lip results in projection and outward rotation of the premaxilla and retropositioning of the lateral maxillary segment.
+■ Orbicularis oris muscle in lateral lip element ends at margin of the cleft and inserts into the alar wing
+• There is hypoplasia and disorientation of the pars marginalis (part of the orbicularis oris)
+■ Philtrum is short
+■ Vermilion width is decreased on the medial side of the cleft and increased laterally
+<<p.397>>
+■ Bilateral cleft:
+• Two deep clefts separate prolabium from paired lateral elements
+• Prolabium has no Cupid’s bow, no philtrum or philtral columns, and no orbicularis
+• Lateral lip element muscle ﬁbers run parallel to cleft edges toward alar bases
+TIP: The muscle does not typically cross the cleft unless the bridge is at least one-third the height of the lip.5
+■ Simonart’s band
+• Residual skin bridge spanning upper portion of cleft lip
+CLEFT NASAL DEFORMITY (Fig. 29.2)6
+■ Attenuated lower lateral cartilage
+■ Nasal tip and nostrils asymmetrical
+■ Cleft side inferior turbinate hypertrophic
+■ Alar base displaced laterally, posteriorly, and sometimes inferiorly
+■ Deﬁcient vestibular lining on cleft side
+■ Columella shorter on cleft side
+■ Caudal septum deviated to noncleft side
+Fig. 29.2 Unilateral cleft nasal deformity. A,
+Nasal tip deviated. B, Alar cartilage displaced caudally. C, Angle between medial and lateral crura more obtuse. D, Buckling in the lateral crura.
+E, Flattened alar facial angle. F, Widened nostril
+ﬂoor. G, Columella and anterior caudal septal
+E D border deviated. Not shown: Deﬁciency in bony
+C development, and posterior septum convex on cleft side causing varying degrees of obstruction.
+B F A (Adapted from Spira M, Hardy SB, Gerow FJ.
+G
+Correction of nasal deformities accompanying unilateral cleft lip. Cleft Palate 1970; J 7:112.)
+ETIOLOGIC FACTORS AND PATHOPHYSIOLOGY7,8
+GENETIC FACTORS
+■ No single gene has been identiﬁed as the universal culprit of CL/P
+■ Isolated cleft palate is genetically distinct from isolated cleft lip with or without cleft palate
+■ A positive family history increases the likelihood of recurrence (Table 29.1)
+■ Maternal age <20 or >39 may increase the incidence of CL/P
+TIP: A parent aﬀected by CL/P has a 3–5% risk of having an aﬀected child.
+ENVIRONMENTAL FACTORS
+■ Phenytoin increases rate of cleft formation by 10-fold
+■ Infants exposed to anticonvulsants have an increased risk of isolated cleft lip
+■ Smoking during the ﬁrst trimester increases the risk of CL/P
+■ Folic acid plays a role in the prevention of CL/P
+<<p.398>>
+Table 29.1 Risk of Familial Recurrence in Cleft Lip with or without Cleft Palate
+Risk of Familial Recurrence Percent
+One aﬀected parent 3–5
+One aﬀected child 4
+Two aﬀected children 9
+Aﬀected parent and aﬀected child 17
+Monozygotic twins 40–50
+Dizygotic twins 5
+Aﬀected niece or nephew 1
+Aﬀected cousin 0.5
+PRENATAL DIAGNOSIS9
+■ Beneﬁts of prenatal CL/P diagnosis include psychological preparation for parents and family, consultation with craniofacial team, and neonatal planning
+■ Assessment of fetal face and upper lip part of routine second trimester anatomy ultrasound scan
+• CL/P can be detected prenatally in 60–90% of cases; mandates assessment for associated anomalies
+• Isolated cleft palate most diﬃcult to diagnose prenatally
+■ Three-dimensional ultrasound and magnetic resonance imaging (MRI) can improve diagnostic accuracy
+EVALUATION
+TREATMENT PLANNING
+■ Multidisciplinary team approach
+• Requires evaluation by a team, including10
+▶ Audiologist
+▶ Dentist
+▶ Geneticist
+▶ Orthodontist
+▶ Otolaryngologist
+▶ Pediatrician
+▶ Plastic surgeon
+▶ Psychologist
+▶ Social work
+▶ Speech-language pathologist
+CLASSIFICATION
+■ Unilateral or bilateral
+■ Complete or incomplete
+• Complete clefts: Extend through lip into nasal ﬂoor
+• Incomplete clefts: Nasal sill intact
+• Microform cleft: Also known as forme fruste
+▶ Vertical furrow or scar
+▶ Vermilion notch
+<<p.399>>
+White roll imperfection
+▶
+Varying degree of vertical lip shortness
+▶
+■ Kernahan striped Y logo sometimes used for diagrammatic representation of CL/P
+TIP: Microform (forme fruste) cleft lip has three components:
+1. Small notch in vermilion
+2. Band of ﬁbrous tissue running from edge of red lip to nostril ﬂoor
+3. Deformity of the ala on the side of the notch
+FEEDING
+■ Infants with isolated cleft lip can usually be fed by breast or regular bottle
+■ The presence of a cleft palate prevents the creation of adequate suction
+■ Eﬀective nipple is soft and has a cross-cut or several holes
+• Haberman nipple
+▶ One-way valve separates nipple from bottle
+• Squeezable cleft palate nurser (Mead Johnson)
+▶ Long cross-cut nipple on soft squeeze bottle
+• Pigeon nipple
+▶ Long cross-cut nipple on soft squeeze bottle
+TIP: Infants with isolated cleft lip are usually able to feed on their own.
+TREATMENT (Table 29.2)
+INTRAUTERINE REPAIR
+■ Intrauterine repair was encouraged by ﬁndings of scarless healing in fetal ectoderm
+Table 29.2 Cleft Lip Repair
+Procedure Age
+Presurgical orthopedics 1 week–3 months
+Cleft lip repair 3–6 months
+Tympanostomy tubes Coordinated with lip or palate repair or as needed based on ENT assessment
+Palatoplasty 9–18 months
+Speech evaluation 3–4 years
+Velopharyngeal insuﬃciency workup and surgery 4–6 years
+Tip rhinoplasty 6–9 years
+Phase I orthodontics 6–9 years
+Alveolar bone grafting 6–9 years
+Nasal reconstruction 12–18 years
+Phase II orthodontics 14–18 years
+Orthognathic surgery Completion of mandibular growth
+Final touchup surgery (14–18 years)
+Early adulthood
+<<p.400>>
+■ Modeled by Hedrick in the fetal lamb model11
+■ More recent advances use fetoendoscopy to reduce fetal membrane trauma
+■ Major risks include preterm labor
+■ Not currently performed: fetal surgery limited to conditions deemed fatal if not corrected prior to delivery
+PRESURGICAL PREPARATION
+■ Goals
+• Align and approximate maxillary segments
+• Correct malposition of nasal cartilages
+• Elongate columella
+■ Active via Latham device (placed for 4–6 weeks) or nasoalveolar molding devices (NAM) (placed for 3–4 months)
+• Latham device: Two-piece maxillary splint retained by pins
+▶ Requires surgical procedure to place and remove
+• NAM allows for molding of the nose
+• Active presurgical orthopedic techniques require weekly or biweekly clinic visits with expert craniofacial orthodontist and active parental participation
+■ Passive via lip taping or labial/nasolabial adhesion
+TIP: These techniques are eﬀective because of cartilaginous plasticity from circulating maternal estrogen leading to increased levels of hyaluronic acid.
+LIP ADHESION12
+■ Alternative to presurgical orthopedics for complete unilateral or bilateral cleft
+■ Performed at 2–3 months of age under general anesthesia
+■ Incisions placed within tissue that will be discarded at ﬁnal repair
+• Lateral lip and alar base should be released from their attachments to maxilla
+• Retention suture decreases chance of dehiscence; should encircle orbicularis muscle
+• Place silicone nasal conformer for columellar lengthening and to reshape lower lateral cartilages (upsized over next 3–4 months)
+■ May feed immediately after procedure
+GINGIVOPERIOSTEOPLASTY13
+■ Beneﬁt
+• Decrease the need for secondary alveolar bone grafting
+■ Drawback
+• Potential restriction of facial growth and malocclusion due to early closure of alveolar arch
+■ Technique
+• Presurgical orthopedics followed by periosteoplasty and lip adhesion (POPLA) popularized by Millard versus nasoalveolar molding followed by gingivoperiosteoplasty (NAM-GPP)
+• Soft tissue barrier within cleft arch removed and replaced with gingivoperiosteal tunnel meant to facilitate bony healing via guided tissue regeneration
+■ Performed at time of primary lip repair
+<<p.401>>
+METHODS OF UNILATERAL CLEFT LIP REPAIR
+■ Rose-Thompson
+• Straight-line repair
+• May be useful in microform clefts and repair of vermilion notching
+■ Triangular ﬂap repair
+• Popularized by Tennison14 and Randall15
+• Utilizes single Z-plasty at vermilion–cutaneous margin
+■ Quadrangular ﬂap repair
+• Introduced by Hagedorn, modiﬁed by LeMesurier16
+■ Rotation-advancement
+• Introduced by Millard17 in 1955
+• Rotates medial lip element downward and ﬁlls resulting defect with lateral lip
+• Places scar along the proposed philtral column
+• Most commonly used method of unilateral repair
+• Criticisms include technical diﬃculty in wide clefts, wide soft tissue undermining, and tension across nostril sill
+• Geometric-style18 (i.e., Fisher subunit repair)
+▶ Designed to address two shortcomings in rotation-advancement techniques:
+♦ Complex scars beneath nose that disrupt continuity of columellar-labial crease and make future open rhinoplasty diﬃcult
+♦ Horizontal length of lateral lip shortened due to Noordhoﬀ point lying too laterally
+▶ Fisher repair addresses the above two concerns via:
+♦ Placing scars in interfaces of anatomical subunits
+♦ Incorporation of cutaneous triangle above white roll to adjust height of the medial labial element
+TIP: Diﬀerences in rotation-advancement (Millard) and geometric style (Fisher) mostly related to skin incisions and eﬀect on symmetry. Both techniques allow for correction of mucosal, gingival, muscular, and nasal deformities.
+MARKING A UNILATERAL CLEFT LIP
+■ Marks may be made with methylene blue or gentian violet with pointed end of cotton swab or tattooed with 25-gauge needle
+■ Exact markings vary based on repair technique. Key points marked7:
+• Nadir of Cupid’s bow
+• Peak Cupid’s bow on noncleft and cleft sides
+• Wet–dry border on vermilion perpendicular to white roll marks
+• Midline columellar base
+• Height of philtral columns at columellar base
+• Alar base
+MILLARD ROTATION-ADVANCEMENT REPAIR (Fig. 29.3)19
+■ Cutaneous incisions are made through rotation and advancement ﬂaps with No.
+15c, 15, or 67 Beaver knife blade
+■ Mucosal incisions are made with No. 11 blade in submucosal plane
+■ C ﬂap, or columellar ﬂap, is a triangle of skin beginning inferiorly at high point of
+Cupid’s bow
+• Has been used to close nasal sill or lengthen columella
+<<p.402>>
+Fig. 29.3 A,
+Preoperative markings for a unilateral rotation- advancement
+X
+X cleft lip repair. y
+B, Postoperative repair after a unilateral rotation- advancement cleft
+A B lip repair.
+■ M ﬂap, for mucosa or medial, is a rectangular ﬂap of mucosa oﬀ medial lip element
+• Used to line gingivobuccal sulcus following release of oral mucosa
+■ L ﬂap, for lateral, is a superiorly based ﬂap of mucosa on lateral lip element
+• Used to line lateral nasal vestibule
+■ Skin and mucosa are elevated oﬀ orbicularis muscle
+■ Muscle is released from abnormal attachments to nose, columella, nasal sill, and alar base
+■ Incising gingivobuccal sulcus bilaterally releases soft tissues oﬀ maxilla
+■ Dissection performed with medial and lateral incisions using small tenotomy scissors over lower lateral cartilages, nasal tips, and onto-nasal dorsum
+■ Nasal reconstruction may be performed beginning with sutures extending from one alar base to the other
+■ Closure begins with internal structures and proceeds to external, accessible ones
+■ L ﬂap is sutured into defect of lateral wall of nasal vestibule
+■ Lateral gingivobuccal sulcus is closed
+■ M ﬂap is used to close medial sulcus
+■ Orbicularis oris muscle is approximated with Vicryl sutures
+■ Lip is closed after inferior rotation of rotation ﬂap and medial advancement of advancement ﬂap
+■ Superior defect is closed with C ﬂap
+■ Height of dry vermilion on medial labial element less than on lateral elements
+Noordhoﬀ ﬂap is a triangular ﬂap of dry vermilion taken from lateral lip element and rotated into incision along wet–dry junction of medial lip element to even heights of medial and lateral labial elements
+• Prevents notching and whistle deformity
+TIP: Noordhoff flap is incorporated into many repairs including rotation- advancement (Millard) and anatomic subunit (Fisher) method.
+FISHER METHOD (Fig. 29.4)20
+■ Dissection begins on medial lip with scalpel, then scissors to free muscle from skin, vermilion, and mucosa
+• Orbicularis freed from insertion into columellar base and alveolar cleft segment
+■ Attempt rotation of cleft-side peak of Cupid’s bow via Rose-Thompson technique.
+If unable, will need incision through skin and subcutaneous tissues (but not muscle) to level Cupid’s bow on cleft side
+<<p.403>>
+■ Continue rotation of cleft-side
+Cupid’s bow to mimic ﬁnal position of columellar base
+• If unable to approximate, continue incision until correct columellar position is obtained
+• Size of inferior triangle can be redrawn to match size of the above-mentioned incision to level cleft-side
+Cupid’s bow
+■ With lip and columellar base A freed, anterior nasal spine identiﬁed and freed from caudal attachments
+• Caudal septum is identiﬁed and dissected oﬀ the noncleft side to reposition caudal septum in sagittal plane
+▶ Maintain attachment of caudal septum on cleft side to keep caudal septum in straightened position
+■ Continue dissection of lateral B lip along upper sulcus and Fig. 29.4 A, Preoperative markings for Fisher piriform margin to mobilize method of cleft lip repair. B, Postoperative repair lateral lip and alar base after a Fisher cleft lip repair. (From Losee JE,
+Kirschner RE. Comprehensive Cleft Care. 2nd ed.
+■ Medial and lateral lip elements
+Thieme Publishers, 2015.) are approximated at the medial point of closure in the nostril sill
+■ Continue dissection of lateral lip element laterally to alar base to free orbicularis insertion at alar base and upper alveolar cleft margin
+■ Free vestibular web (caudal margin of lower lateral cartilage crus, accessory cartilages, and investing perichondrium) from piriform rim
+• Allows alar base to be advanced anteromedially
+• If large periosteal surface of upper alveolus/piriform margin exposed, inferior turbinate ﬂap can be used to cover
+■ Medial and lateral lip element mucosa reapproximated
+■ Internal nasal valve plication sutures and alar transﬁxion sutures placed to maintain anteromedial advancement
+■ Alar cinch sutures placed to approximate columellar base and cleft-side alar base
+■ Approximate muscles
+■ Skin approximated with deep dermal and simple interrupted sutures
+TECHNIQUES FOR PRIMARY CLEFT RHINOPLASTY21,22
+■ Nasal extensions of presurgical maxillary orthopedic device may help mold cartilage
+<<p.404>>
+■ Nasal ala must be completely released during cleft lip repair
+■ Distal midvault and tip are widely dissected
+■ Sutures are placed from lateral alar base to opposite stable footplate
+■ Mattress sutures through lower lateral cartilage are used to correct alar webbing
+■ Tajima suture (Fig. 29.5)23
+• Infracartilaginous inverted U incision made on cleft side
+• Suture placed through caudal cleft side lower lateral cartilage to contralateral upper lateral cartilage
+• Supports lower lateral cartilage
+■ McComb suture (Fig. 29.6)24
+• Placed from the skin to the middle genu of the lower lateral cartilage on the cleft side and tied over a bolster
+Fig. 29.6 McComb suture. (Adapted
+Fig. 29.5 Tajima suture. (Adapted from from McComb H. Primary correction
+Tajima S, Maruyama M. Reverse-U incision of unilateral cleft lip nasal deformity: for secondary repair of cleft lip nose. Plast a 10-year review. Plast Reconstr Surg
+Reconstr Surg 1977; 60:256–261.) 1985; 75:791–797.)
+BILATERAL CLEFT LIP REPAIR25 (Fig. 29.7)
+■ Philtral ﬂap is marked 3–4 mm wide between peaks of Cupid’s bow and 2 mm wide at columellar–labial junction
+■ Philtral ﬂap is created from central skin of prolabium
+■ Millard repair
+• Cupid’s bow and central tubercle are created from white roll and vermilion of lateral lip segments
+• Modiﬁed Manchester repair uses white roll and vermilion from prolabium for reconstruction of Cupid’s bow and tubercle26,27 (Table 29.3)
+■ Proposed Cupid’s bow peak points and vermilion/mucosal line are marked on the lateral labial elements
+■ Philtral ﬂap is incised, lateral skin deepithelialized, and remaining prolabial skin discarded
+• Millard used banked forked ﬂaps from prolabium for future columellar lengthening
+■ Lateral white line-vermilion ﬂaps are incised, and alar base ﬂaps are elevated
+■ Orbicularis is dissected from lateral labial elements
+<<p.405>>
+5’ 1 5
+10 3’ 3 10
+11 11
+4’ 2 4
+7’ 6’
+9’
+8’ 6 7 9
+8
+A B
+Fig. 29.7 A, Preoperative markings for bilateral complete cleft lip repair. B, Postoperative repair after a bilateral complete cleft lip and nasal deformity. (From Bentz M, Bauer B,
+Zuker R. Principles and Practice of Pediatric Plastic Surgery. 2nd ed. Thieme Publishers,
+2016.)
+Table 29.3 Comparison of Modiﬁed Manchester and Millard Repairs for Bilateral Cleft
+Lips
+Modiﬁed Manchester Millard
+Central vermilion Reconstructed from prolabium Reconstructed from lateral lip elements
+Lateral prolabium Discarded Banked as forked ﬂaps
+Orbicularis Not reconstructed Reconstructed in repair (Data from Millard DR. Closure of bilateral cleft lip and elongation of columella by two operations in infancy. Plast Reconstr Surg 47:324–331, 1971; and Broadbent TR, Woolf RM. Bilateral cleft lip repairs: review of 160 cases, and description of present management. Plast Reconstr Surg 1972; 50:36–41.)
+■ Nasal ﬂoor is reconstructed with bilateral mucosal ﬂaps
+■ Orbicularis is closed and philtral ﬂap is inset
+POSTOPERATIVE CARE
+■ Immediate postoperative feeding may be allowed and does not increase complications28,29
+■ Wound may be cleansed with cotton swab and half-strength H2O2
+■ Although used by some surgeons postoperatively, arm restraints are generally unnecessary30
+■ Silicone gel sheeting may be started after 1 week and used for 6–8 weeks
+COMPLICATIONS31
+■ Whistling deformity
+• Central vermilion deformity more common after bilateral cleft lip repair
+<<p.406>>
+• Presents as notching or inadequate vermilion with exposure of central incisors in repose
+• If excess vermilion present lateral to defect or in buccal sulcus, V-Y advancement can ﬁll defect
+• May require Abbé ﬂap
+■ Short lip
+• More frequent after Millard repair
+• Can be corrected with rerotation/advancement or V-Y advancement from nostril sill
+■ Long lip
+• More frequent after LeMesurier or triangular ﬂap repair
+• Requires full-thickness excision below nostril sill
+■ Widened lip scar
+• May be evidence of inadequate orbicularis continuity
+■ Lip landmark abnormalities
+• May be corrected with elliptical excision or Z-plasty
+KEY POINTS
+☑ The incidence of CL/P varies according to race, whereas the incidence of cleft palate does not.
+☑ Evaluation of patient with cleft lip begins with description of defect, determination of associated anomalies, and appropriate consultations.
+☑ Cleft care requires comprehensive team approach.
+☑ Presurgical orthopedics can optimize primary repair of the cleft lip and nose.
+☑ Primary cleft rhinoplasty is commonly incorporated into primary lip repair.
+☑ Accurate primary cleft lip repair is the best prevention for secondary deformities.
+☑ Correction of secondary deformities is optimally performed after cessation of facial growth.

@@ -1,0 +1,891 @@
+{
+ "1": {
+  "part": "I",
+  "title": "Wound Healing",
+  "start": 35,
+  "book": "janis3",
+  "end": 43
+ },
+ "2": {
+  "part": "I",
+  "title": "General Management Of Complex Wounds",
+  "start": 44,
+  "book": "janis3",
+  "end": 52
+ },
+ "3": {
+  "part": "I",
+  "title": "Sutures and Needles",
+  "start": 53,
+  "book": "janis3",
+  "end": 63
+ },
+ "4": {
+  "part": "I",
+  "title": "Basics of Flaps",
+  "start": 64,
+  "book": "janis3",
+  "end": 88
+ },
+ "5": {
+  "part": "I",
+  "title": "Perforator Flaps",
+  "start": 89,
+  "book": "janis3",
+  "end": 100
+ },
+ "6": {
+  "part": "I",
+  "title": "Tissue Expansion",
+  "start": 101,
+  "book": "janis3",
+  "end": 113
+ },
+ "7": {
+  "part": "I",
+  "title": "Vascularized Composite Allografts And Transplant",
+  "start": 114,
+  "book": "janis3",
+  "end": 119
+ },
+ "8": {
+  "part": "I",
+  "title": "Basics of Microsurgery",
+  "start": 120,
+  "book": "janis3",
+  "end": 136
+ },
+ "9": {
+  "part": "I",
+  "title": "Biomaterials",
+  "start": 137,
+  "book": "janis3",
+  "end": 152
+ },
+ "10": {
+  "part": "I",
+  "title": "Negative Pressure Wound Therapy",
+  "start": 153,
+  "book": "janis3",
+  "end": 162
+ },
+ "11": {
+  "part": "I",
+  "title": "Lasers in Plastic Surgery",
+  "start": 163,
+  "book": "janis3",
+  "end": 174
+ },
+ "12": {
+  "part": "I",
+  "title": "Anesthesia",
+  "start": 175,
+  "book": "janis3",
+  "end": 190
+ },
+ "13": {
+  "part": "I",
+  "title": "Pain Management in Plastic Surgery",
+  "start": 191,
+  "book": "janis3",
+  "end": 201
+ },
+ "14": {
+  "part": "I",
+  "title": "Photography for the Plastic Surgeon",
+  "start": 202,
+  "book": "janis3",
+  "end": 225
+ },
+ "15": {
+  "part": "I",
+  "title": "Decreasing Complications In Plastic Surgery",
+  "start": 226,
+  "book": "janis3",
+  "end": 244
+ },
+ "16": {
+  "part": "II",
+  "title": "The Basics of Skin",
+  "start": 247,
+  "book": "janis3",
+  "end": 254
+ },
+ "17": {
+  "part": "II",
+  "title": "Basics Of Plastic Surgery: Wound Closure",
+  "start": 255,
+  "book": "janis3",
+  "end": 269
+ },
+ "18": {
+  "part": "II",
+  "title": "Scars and Scar Management",
+  "start": 270,
+  "book": "janis3",
+  "end": 277
+ },
+ "19": {
+  "part": "II",
+  "title": "Skin Grafting",
+  "start": 278,
+  "book": "janis3",
+  "end": 285
+ },
+ "20": {
+  "part": "II",
+  "title": "Basal Cell Carcinoma, Squamous Cell Carcinoma, and Melanoma",
+  "start": 286,
+  "book": "janis3",
+  "end": 307
+ },
+ "21": {
+  "part": "II",
+  "title": "Burns",
+  "start": 308,
+  "book": "janis3",
+  "end": 322
+ },
+ "22": {
+  "part": "II",
+  "title": "Vascular Anomalies",
+  "start": 323,
+  "book": "janis3",
+  "end": 332
+ },
+ "23": {
+  "part": "II",
+  "title": "Congenital Melanocytic Nevi",
+  "start": 333,
+  "book": "janis3",
+  "end": 338
+ },
+ "24": {
+  "part": "III",
+  "title": "Head and Neck Embryology",
+  "start": 341,
+  "book": "janis3",
+  "end": 346
+ },
+ "25": {
+  "part": "III",
+  "title": "Surgical Treatment Of Migraine Headaches",
+  "start": 347,
+  "book": "janis3",
+  "end": 360
+ },
+ "26": {
+  "part": "III",
+  "title": "Craniosynostosis",
+  "start": 361,
+  "book": "janis3",
+  "end": 377
+ },
+ "27": {
+  "part": "III",
+  "title": "Craniofacial Clefts",
+  "start": 378,
+  "book": "janis3",
+  "end": 388
+ },
+ "28": {
+  "part": "III",
+  "title": "Distraction Osteogenesis",
+  "start": 389,
+  "book": "janis3",
+  "end": 394
+ },
+ "29": {
+  "part": "III",
+  "title": "Cleft Lip",
+  "start": 395,
+  "book": "janis3",
+  "end": 407
+ },
+ "30": {
+  "part": "III",
+  "title": "Cleft Palate",
+  "start": 408,
+  "book": "janis3",
+  "end": 420
+ },
+ "31": {
+  "part": "III",
+  "title": "Velopharyngeal Dysfunction",
+  "start": 421,
+  "book": "janis3",
+  "end": 431
+ },
+ "32": {
+  "part": "III",
+  "title": "Microtia",
+  "start": 432,
+  "book": "janis3",
+  "end": 446
+ },
+ "33": {
+  "part": "III",
+  "title": "Prominent Ear",
+  "start": 447,
+  "book": "janis3",
+  "end": 461
+ },
+ "34": {
+  "part": "III",
+  "title": "Facial Soft Tissue Trauma",
+  "start": 462,
+  "book": "janis3",
+  "end": 475
+ },
+ "35": {
+  "part": "III",
+  "title": "Facial Skeletal Trauma",
+  "start": 476,
+  "book": "janis3",
+  "end": 503
+ },
+ "36": {
+  "part": "III",
+  "title": "Mandibular Fractures",
+  "start": 504,
+  "book": "janis3",
+  "end": 517
+ },
+ "37": {
+  "part": "III",
+  "title": "Basic Oral Surgery",
+  "start": 518,
+  "book": "janis3",
+  "end": 536
+ },
+ "38": {
+  "part": "III",
+  "title": "Principles of Head and Neck Cancer: Staging and Management",
+  "start": 537,
+  "book": "janis3",
+  "end": 548
+ },
+ "39": {
+  "part": "III",
+  "title": "Scalp and Calvarial Reconstruction",
+  "start": 549,
+  "book": "janis3",
+  "end": 561
+ },
+ "40": {
+  "part": "III",
+  "title": "Eyelid Reconstruction",
+  "start": 562,
+  "book": "janis3",
+  "end": 579
+ },
+ "41": {
+  "part": "III",
+  "title": "Nasal Reconstruction",
+  "start": 580,
+  "book": "janis3",
+  "end": 599
+ },
+ "42": {
+  "part": "III",
+  "title": "Cheek Reconstruction",
+  "start": 600,
+  "book": "janis3",
+  "end": 608
+ },
+ "43": {
+  "part": "III",
+  "title": "Ear Reconstruction",
+  "start": 609,
+  "book": "janis3",
+  "end": 621
+ },
+ "44": {
+  "part": "III",
+  "title": "Lip Reconstruction",
+  "start": 622,
+  "book": "janis3",
+  "end": 636
+ },
+ "45": {
+  "part": "III",
+  "title": "Mandibular Reconstruction",
+  "start": 637,
+  "book": "janis3",
+  "end": 646
+ },
+ "46": {
+  "part": "III",
+  "title": "Pharyngeal And Esophageal Reconstruction",
+  "start": 647,
+  "book": "janis3",
+  "end": 665
+ },
+ "47": {
+  "part": "III",
+  "title": "Facial Reanimation",
+  "start": 666,
+  "book": "janis3",
+  "end": 687
+ },
+ "48": {
+  "part": "III",
+  "title": "Face Transplantation",
+  "start": 688,
+  "book": "janis3",
+  "end": 696
+ },
+ "49": {
+  "part": "IV",
+  "title": "Breast Anatomy and Embryology",
+  "start": 699,
+  "book": "janis3",
+  "end": 709
+ },
+ "50": {
+  "part": "IV",
+  "title": "Congenital Breast Deformities",
+  "start": 710,
+  "book": "janis3",
+  "end": 717
+ },
+ "51": {
+  "part": "IV",
+  "title": "Breast Augmentation",
+  "start": 718,
+  "book": "janis3",
+  "end": 741
+ },
+ "52": {
+  "part": "IV",
+  "title": "Mastopexy",
+  "start": 742,
+  "book": "janis3",
+  "end": 759
+ },
+ "53": {
+  "part": "IV",
+  "title": "Augmentation-Mastopexy",
+  "start": 760,
+  "book": "janis3",
+  "end": 766
+ },
+ "54": {
+  "part": "IV",
+  "title": "Breast Reduction",
+  "start": 767,
+  "book": "janis3",
+  "end": 784
+ },
+ "55": {
+  "part": "IV",
+  "title": "Gynecomastia",
+  "start": 785,
+  "book": "janis3",
+  "end": 794
+ },
+ "56": {
+  "part": "IV",
+  "title": "Breast Cancer",
+  "start": 795,
+  "book": "janis3",
+  "end": 808
+ },
+ "57": {
+  "part": "IV",
+  "title": "Autologous Breast Reconstruction",
+  "start": 809,
+  "book": "janis3",
+  "end": 825
+ },
+ "58": {
+  "part": "IV",
+  "title": "Implant-Based Breast Reconstruction",
+  "start": 826,
+  "book": "janis3",
+  "end": 836
+ },
+ "59": {
+  "part": "IV",
+  "title": "Secondary Breast Reconstruction",
+  "start": 837,
+  "book": "janis3",
+  "end": 843
+ },
+ "60": {
+  "part": "IV",
+  "title": "Nipple-Areolar Reconstruction",
+  "start": 844,
+  "book": "janis3",
+  "end": 858
+ },
+ "61": {
+  "part": "V",
+  "title": "Chest Wall Reconstruction",
+  "start": 861,
+  "book": "janis3",
+  "end": 876
+ },
+ "62": {
+  "part": "V",
+  "title": "Abdominal Wall Reconstruction",
+  "start": 877,
+  "book": "janis3",
+  "end": 894
+ },
+ "63": {
+  "part": "V",
+  "title": "Posterior Trunk Reconstruction",
+  "start": 895,
+  "book": "janis3",
+  "end": 903
+ },
+ "64": {
+  "part": "V",
+  "title": "Perineal Reconstruction",
+  "start": 904,
+  "book": "janis3",
+  "end": 911
+ },
+ "65": {
+  "part": "V",
+  "title": "Genitourinary Reconstruction",
+  "start": 912,
+  "book": "janis3",
+  "end": 921
+ },
+ "66": {
+  "part": "V",
+  "title": "Pressure Sores",
+  "start": 922,
+  "book": "janis3",
+  "end": 933
+ },
+ "67": {
+  "part": "V",
+  "title": "Lower Extremity Reconstruction",
+  "start": 934,
+  "book": "janis3",
+  "end": 953
+ },
+ "68": {
+  "part": "V",
+  "title": "Foot Ulcers",
+  "start": 954,
+  "book": "janis3",
+  "end": 973
+ },
+ "69": {
+  "part": "V",
+  "title": "Lymphedema",
+  "start": 974,
+  "book": "janis3",
+  "end": 988
+ },
+ "70": {
+  "part": "VI",
+  "title": "Hand Anatomy and Biomechanics",
+  "start": 991,
+  "book": "janis3",
+  "end": 1006
+ },
+ "71": {
+  "part": "VI",
+  "title": "Basic Hand Examination",
+  "start": 1007,
+  "book": "janis3",
+  "end": 1019
+ },
+ "72": {
+  "part": "VI",
+  "title": "Congenital Hand Anomalies",
+  "start": 1020,
+  "book": "janis3",
+  "end": 1045
+ },
+ "73": {
+  "part": "VI",
+  "title": "Carpal Bone Fractures",
+  "start": 1046,
+  "book": "janis3",
+  "end": 1056
+ },
+ "74": {
+  "part": "VI",
+  "title": "Carpal Instability and Dislocations",
+  "start": 1057,
+  "book": "janis3",
+  "end": 1083
+ },
+ "75": {
+  "part": "VI",
+  "title": "Distal Radius Fractures",
+  "start": 1084,
+  "book": "janis3",
+  "end": 1099
+ },
+ "76": {
+  "part": "VI",
+  "title": "Metacarpal And Phalangeal Fractures",
+  "start": 1100,
+  "book": "janis3",
+  "end": 1119
+ },
+ "77": {
+  "part": "VI",
+  "title": "Phalangeal Dislocations",
+  "start": 1120,
+  "book": "janis3",
+  "end": 1128
+ },
+ "78": {
+  "part": "VI",
+  "title": "Fingertip Injuries",
+  "start": 1129,
+  "book": "janis3",
+  "end": 1145
+ },
+ "79": {
+  "part": "VI",
+  "title": "Nail Bed Injuries",
+  "start": 1146,
+  "book": "janis3",
+  "end": 1155
+ },
+ "80": {
+  "part": "VI",
+  "title": "Flexor Tendon Injuries",
+  "start": 1156,
+  "book": "janis3",
+  "end": 1173
+ },
+ "81": {
+  "part": "VI",
+  "title": "Extensor Tendon Injuries",
+  "start": 1174,
+  "book": "janis3",
+  "end": 1184
+ },
+ "82": {
+  "part": "VI",
+  "title": "Tendon Transfers",
+  "start": 1185,
+  "book": "janis3",
+  "end": 1194
+ },
+ "83": {
+  "part": "VI",
+  "title": "Nerve Transfers",
+  "start": 1195,
+  "book": "janis3",
+  "end": 1206
+ },
+ "84": {
+  "part": "VI",
+  "title": "Hand and Finger Amputations",
+  "start": 1207,
+  "book": "janis3",
+  "end": 1214
+ },
+ "85": {
+  "part": "VI",
+  "title": "Replantation",
+  "start": 1215,
+  "book": "janis3",
+  "end": 1230
+ },
+ "86": {
+  "part": "VI",
+  "title": "Hand Transplantation",
+  "start": 1231,
+  "book": "janis3",
+  "end": 1240
+ },
+ "87": {
+  "part": "VI",
+  "title": "Targeted Muscle Reinnervation",
+  "start": 1241,
+  "book": "janis3",
+  "end": 1247
+ },
+ "88": {
+  "part": "VI",
+  "title": "Hand Rehabilitation",
+  "start": 1248,
+  "book": "janis3",
+  "end": 1261
+ },
+ "89": {
+  "part": "VI",
+  "title": "Thumb Reconstruction",
+  "start": 1262,
+  "book": "janis3",
+  "end": 1277
+ },
+ "90": {
+  "part": "VI",
+  "title": "Soft-Tissue Coverage Of The Hand And Upper",
+  "start": 1278,
+  "book": "janis3",
+  "end": 1291
+ },
+ "91": {
+  "part": "VI",
+  "title": "Compartment Syndrome",
+  "start": 1292,
+  "book": "janis3",
+  "end": 1303
+ },
+ "92": {
+  "part": "VI",
+  "title": "Upper Extremity Compression Syndromes",
+  "start": 1304,
+  "book": "janis3",
+  "end": 1318
+ },
+ "93": {
+  "part": "VI",
+  "title": "Brachial Plexus",
+  "start": 1319,
+  "book": "janis3",
+  "end": 1334
+ },
+ "94": {
+  "part": "VI",
+  "title": "Nerve Injuries",
+  "start": 1335,
+  "book": "janis3",
+  "end": 1347
+ },
+ "95": {
+  "part": "VI",
+  "title": "Hand Infections",
+  "start": 1348,
+  "book": "janis3",
+  "end": 1368
+ },
+ "96": {
+  "part": "VI",
+  "title": "Benign And Malignant Masses Of The Hand",
+  "start": 1369,
+  "book": "janis3",
+  "end": 1385
+ },
+ "97": {
+  "part": "VI",
+  "title": "Dupuytren’s Disease",
+  "start": 1386,
+  "book": "janis3",
+  "end": 1394
+ },
+ "98": {
+  "part": "VI",
+  "title": "Rheumatoid Arthritis",
+  "start": 1395,
+  "book": "janis3",
+  "end": 1408
+ },
+ "99": {
+  "part": "VI",
+  "title": "Osteoarthritis",
+  "start": 1409,
+  "book": "janis3",
+  "end": 1420
+ },
+ "100": {
+  "part": "VI",
+  "title": "Vascular Disorders of the Upper",
+  "start": 1421,
+  "book": "janis3",
+  "end": 1446
+ },
+ "101": {
+  "part": "VII",
+  "title": "Aesthetic Facial Anatomy",
+  "start": 1449,
+  "book": "janis3",
+  "end": 1466
+ },
+ "102": {
+  "part": "VII",
+  "title": "Facial Analysis",
+  "start": 1467,
+  "book": "janis3",
+  "end": 1478
+ },
+ "103": {
+  "part": "VII",
+  "title": "Basics of Skin Care",
+  "start": 1479,
+  "book": "janis3",
+  "end": 1487
+ },
+ "104": {
+  "part": "VII",
+  "title": "Neurotoxins",
+  "start": 1488,
+  "book": "janis3",
+  "end": 1499
+ },
+ "105": {
+  "part": "VII",
+  "title": "Soft-Tissue Fillers",
+  "start": 1500,
+  "book": "janis3",
+  "end": 1507
+ },
+ "106": {
+  "part": "VII",
+  "title": "Chemical Peels",
+  "start": 1508,
+  "book": "janis3",
+  "end": 1517
+ },
+ "107": {
+  "part": "VII",
+  "title": "Fat Grafting",
+  "start": 1518,
+  "book": "janis3",
+  "end": 1531
+ },
+ "108": {
+  "part": "VII",
+  "title": "Hair Transplantation",
+  "start": 1532,
+  "book": "janis3",
+  "end": 1544
+ },
+ "109": {
+  "part": "VII",
+  "title": "Brow Lift",
+  "start": 1545,
+  "book": "janis3",
+  "end": 1556
+ },
+ "110": {
+  "part": "VII",
+  "title": "Blepharoplasty",
+  "start": 1557,
+  "book": "janis3",
+  "end": 1577
+ },
+ "111": {
+  "part": "VII",
+  "title": "Blepharoptosis",
+  "start": 1578,
+  "book": "janis3",
+  "end": 1591
+ },
+ "112": {
+  "part": "VII",
+  "title": "Face Lift",
+  "start": 1592,
+  "book": "janis3",
+  "end": 1611
+ },
+ "113": {
+  "part": "VII",
+  "title": "Neck Lift",
+  "start": 1612,
+  "book": "janis3",
+  "end": 1633
+ },
+ "114": {
+  "part": "VII",
+  "title": "Perioral Rejuvenation",
+  "start": 1634,
+  "book": "janis3",
+  "end": 1643
+ },
+ "115": {
+  "part": "VII",
+  "title": "Rhinoplasty",
+  "start": 1644,
+  "book": "janis3",
+  "end": 1673
+ },
+ "116": {
+  "part": "VII",
+  "title": "Secondary Rhinoplasty",
+  "start": 1674,
+  "book": "janis3",
+  "end": 1681
+ },
+ "117": {
+  "part": "VII",
+  "title": "Genioplasty",
+  "start": 1682,
+  "book": "janis3",
+  "end": 1694
+ },
+ "118": {
+  "part": "VII",
+  "title": "Liposuction",
+  "start": 1695,
+  "book": "janis3",
+  "end": 1706
+ },
+ "119": {
+  "part": "VII",
+  "title": "Brachioplasty",
+  "start": 1707,
+  "book": "janis3",
+  "end": 1720
+ },
+ "120": {
+  "part": "VII",
+  "title": "Abdominoplasty",
+  "start": 1721,
+  "book": "janis3",
+  "end": 1740
+ },
+ "121": {
+  "part": "VII",
+  "title": "Medial Thigh Lift",
+  "start": 1741,
+  "book": "janis3",
+  "end": 1746
+ },
+ "122": {
+  "part": "VII",
+  "title": "Body Contouring in the Massive-Weight-Loss Patient",
+  "start": 1747,
+  "book": "janis3",
+  "end": 1764
+ },
+ "123": {
+  "part": "VII",
+  "title": "Buttock Augmentation",
+  "start": 1765,
+  "book": "janis3",
+  "end": 1776
+ },
+ "124": {
+  "part": "VII",
+  "title": "Male Aesthetic Plastic Surgery",
+  "start": 1777,
+  "book": "janis3",
+  "end": 1791
+ },
+ "125": {
+  "part": "VII",
+  "title": "Female Aesthetic Genital Plastic",
+  "start": 1792,
+  "book": "janis3",
+  "end": 1804
+ },
+ "126": {
+  "part": "VII",
+  "title": "Gender Affirmation Surgery",
+  "start": 1805,
+  "book": "janis3",
+  "end": 1826
+ },
+ "127": {
+  "part": "VII",
+  "title": "Noninvasive Body Contouring",
+  "start": 1827,
+  "book": "janis3",
+  "end": 1833
+ }
+}

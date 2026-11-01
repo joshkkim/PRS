@@ -1,0 +1,118 @@
+522
+CHAPTER 30 •  Melanoma
+This is particularly where the UVR exposure is high, most 
+notably in Australia and New Zealand, but also in regions 
+with lower UVR exposure from which people often spend 
+vacations in higher UVR regions and therefore have intermit-
+tent high doses, which is known to be a signiﬁcant risk factor 
+for melanoma. These increased SIRs for melanoma now place 
+it amongst the top six cancers in many Western countries.1,2
+Increased awareness of melanoma has led to substan-
+tial efforts to encourage sun safety through public health 
+campaigns that appear to be taking effect in Australia, New 
+Zealand, and the US, where the SIR has now plateaued, unlike 
+many European countries where it is still increasing rapidly.3
+With increased awareness has also come an increased 
+detection of thin melanomas, which carry a better prognosis 
+than thick ones. Accordingly, melanoma-speciﬁc mortality 
+rates are remaining stable in most countries.
+Surgical excision of a primary melanoma remains the ﬁrst 
+line for curative treatment and is effective in around 80% 
+of cases. Furthermore, sentinel lymph node biopsy (SLNB) 
+is increasingly recognized as an important tool for accurate 
+staging of patients with higher-risk melanomas. Such accurate 
+staging is needed for prognostication and, increasingly, for 
+selecting appropriate patients for adjuvant systemic therapy. 
+The advent of these systemic therapies means that patients 
+at high risk of recurrence and those with regional or distant 
+recurrence now have effective treatment options available. 
+More effective systemic therapy has led to a paradigm shift 
+in the way melanoma is managed over the period from 2010 
+to 2020.
+Clinical evaluation – dermoscopy and 
+confocal
+The appearance of melanomas is extremely varied, hence 
+they are known as the “great masqueraders”. As such, a low 
+threshold for suspicion for melanoma is required when assess-
+ing any skin lesion even if it is not pigmented, as some mela-
+nomas are amelanotic. Important in assessing a skin lesion is 
+the history, particularly focusing on risk factors for melanoma 
+that include any recent change in the lesion and how long 
+it has been there, any bleeding, any previous melanomas or 
+non-melanoma skin cancers, where the patient has spent most 
+of their life, episodes of signiﬁcant sunburn, use of solariums, 
+immunosuppression (due to disease or medications), and any 
+family history of cancer (particularly melanoma).
+The “ABCDE” screening tool has been shown to have a 
+sensitivity of 73% and speciﬁcity of 78% for melanomas when 
+used by dermatologists (Table 30.1) to assess melanocytic 
+lesions.4,5 This diagnostic accuracy can be increased further 
+using dermoscopy to a sensitivity of 90%, whilst maintaining 
+speciﬁcity. Furthermore, dermoscopy can reduce the benign 
+to malignant biopsy rate by up to 64%.6,7 A dermatoscope 
+provides 10–16 times magniﬁcation and typically a polarized 
+light source, however it requires training and experience to 
+be effective. A commonly used algorithm for dermatoscopic 
+assessment of a lesion is the “two-step approach”, which 
+ﬁrst aims to classify a lesion as melanocytic or not in origin. 
+For lesions that are thought to be melanocytic, the presence 
+or absence of various features is then assessed (Algorithm 
+30.1) to determine whether the lesion is benign or possibly 
+malignant. Commonly encountered non-melanocytic lesions 
+include dermatoﬁbroma, seborrheic keratosis, basal cell car-
+cinoma (which may be pigmented), squamous cell carcinoma, 
+and haemangioma.
+A newer technology that is also proving useful for mela-
+nocytic lesions is re"ectance confocal microscopy (RCM), 
+which uses a near-infrared LASER beam to image the skin in 
+vivo at near histological resolution. The ﬁeld of view is very 
+small, up to 8 × 8 mm with a ﬁxed ring system or 1 × 1 mm 
+using a handheld system. However, the imaging has a “slice” 
+thickness of 3–5 µm and the ability to visualize structures up 
+to 350 µm in depth.8 This permits visualization of the epider-
+mis in most areas of skin down to below the dermoepider-
+mal junction, which typically lies at a depth of around 100 µm 
+(Fig. 30.1). The sensitivity and speciﬁcity with which it can 
+diagnose melanoma is 91–100% and 68–91%, respectively.9 
+Since RCM can detect very small amounts of melanin,10 it 
+is also useful for detecting amelanotic lesions, especially on 
+the face11 and also delineating the margins of lentigo maligna 
+preoperatively.12 Unfortunately, the availability of RCM is 
+very limited at present due to the training required to use it 
+effectively.
+Benign melanocytic lesions
+Melanocytic nevi
+The name nevus derives from the Latin word for birth-
+mark and is most associated with melanocytic hamartomas, 
+although non-melanocytic hamartomas such as sebaceous 
+nevi also exist. Some nevi are present at birth and so termed 
+“congenital nevi”, however the majority are “acquired nevi” 
+that develop later in life. Melanocytic nevi represent clonal 
+proliferations of benign melanocytes.
+Congenital nevi
+Congenital melanocytic nevi (CMN) are often classiﬁed 
+according to their projected adult size as small (<1.5 cm), 
+medium (1.5–20 cm) and giant (>20 cm). They occur in approx-
+imately 1% of the population, however, the vast majority of 
+these are small,13 with the prevalence of giant lesions being 
+approximately 1/20,000 (0.005%) live births.14 The appearance 
+of CMN is often irregular pigmentation with hyperpigmented 
+papules and sometimes hair. The lesions are often deep and 
+typically larger than acquired nevi but may be indistinguish-
+able both clinically and histologically if small. Small nevi are 
+round or ovoid in shape, symmetrical, slightly raised, and tan 
+to brown in color. The risk of malignant transformation of a 
+small congenital nevus has been found to be overall very low, 
+while it is around 2% for giant ones.14 Importantly, the risk has 
+Table 30.1 “ABCDE” rule
+A
+Asymmetrical lesion
+B
+Border irregular
+C
+Color – multiple/variegated
+D
+Diameter >6 mm
+E
+Evolution – history of change
+ 

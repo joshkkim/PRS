@@ -1,0 +1,41 @@
+## review_prs p62 size 612x783
+  img 135,60,471,246
+  img 113,540,253,717
+  img 256,540,378,717
+  img 380,540,493,717
+  txt 111,251,497,321: Fig. 6.1 Normal sutures and fontanels. Posterior and lateral views of a three-dimensional computed tomog- raphy scan of a newborn. (A) Posterior view of the skull demonstrating the posterior fontanel (blue), and the sagittal and the paired lambdoid sutures (white lines). The sagittal suture contains an incidental wormian bone. (B) Right lateral view demonstrating the mastoidal fontanel posteriorly, the sphenoidal fontanel anteri- orly, and at the vertex the anterior fontanel (blue), which is only partially seen. The right coronal, squamosal, and right lambdoid sutures are patent (white lines).
+  txt 48,342,251,379: TABLE 6.1 Cephalic Index Based on Maximal Cranial Length and Maximal Cranial Width
+  txt 111,721,497,751: Fig. 6.2 Fusing sutures. Three-dimensional computed tomography: (A) normal suture, (B) fusing suture that has lost its architecture, and (C) bone bridging of a fused suture. (Reprinted from Kirmi O, Lo SJ, Johnson D, et al. Craniosynostosis: a radiological and surgical perspective. Semin Ultrasound CT MR. 2009;30(6):492–512.)
+## review_prs p63 size 612x783
+  img 121,44,228,152
+  img 33,107,140,215
+  img 207,110,314,218
+  img 35,216,142,324
+  img 208,216,315,324
+  img 123,259,231,368
+  txt 48,372,302,402: Fig. 6.3 Characteristic skull shape depending on sutural involvement in craniosynostosis. (Reprinted from Neligan PC, Losee J, eds. Plastic Surgery. 3rd ed. Elsevier; 2013:726–748.)
+  txt 54,555,559,569: TABLE 6.2 Skull Deformity in Craniosynostosis and Operative Techniques Used for Correction
+## review_prs p64 size 612x783
+  img 192,148,222,179
+  img 167,155,193,183
+  img 221,201,256,227
+  txt 111,313,497,343: Fig. 6.4 Vertex views. (A) Right-sided deformational plagiocephaly exhibiting a parallelogram head shape. (B) Right-sided lambdoid craniosynostosis exhibiting a trapezoid-like head shape. (Reprinted from Zitelli BJ, McIntire SC, Nowalk AJ, eds. Atlas of Pediatric Physical Diagnosis. 6th ed. Elsevier; 2012: 889–912.)
+## review_prs p65 size 612x783
+  img 89,60,281,262
+  img 291,60,529,262
+  img 140,316,272,512
+  img 282,316,478,512
+  img 113,557,235,706
+  txt 117,516,503,536: Fig. 6.6 Pfeiffer syndrome. (A) Lateral view. (B) Great toe anomalies. (Reprinted from Zitelli BJ, McIntire SC, Nowalk AJ, eds. Atlas of Pediatric Physical Diagnosis. 6th ed. Elsevier; 2012: 889–912.)
+  txt 117,266,503,296: Fig. 6.5 Apert syndrome. (A) Lateral view of a child with Apert syndrome. (B) Syndactyly of the hand. (Reprinted from Zitelli BJ, McIntire SC, Nowalk AJ, eds. Atlas of Pediatric Physical Diagnosis. 6th ed. Elsevier; 2012: 889–912.)
+  txt 48,710,302,740: Fig. 6.7 Crouzon syndrome. Frontal view. (Reprinted from Zitelli BJ, McIntire SC, Nowalk AJ, eds. Atlas of Pediatric Physical Diagnosis. 6th ed. Elsevier; 2012: 889–912.)
+## review_prs p66 size 612x783
+  img 107,56,297,296
+  img 303,61,494,302
+  img 107,311,297,551
+  img 303,315,494,555
+  txt 111,571,497,641: Fig. 6.8 Pruzansky classiﬁcation of the mandibular deformity, as modiﬁed by Kaban et al. (A) Type I: man- dibular deﬁciency is only mild. (B) Type IIA: condyle and ramus are small, but condyle and glenoid fossa are anatomically oriented. Note that a ﬂattened condyle can be hinged on a ﬂat, often hypoplastic, infratemporal surface, and the coronoid process may be absent. (C) Type IIB: similar to type IIA except that the vertical or superoinferior plane of the condyle ramus is medially displaced. There is no functioning glenoid fossa. (D) Type III: absence of the ramus, condyle, and coronoid pro
+## review_prs p68 size 612x783
+  img 117,57,298,283
+  img 308,60,489,254
+  txt 111,258,497,318: Fig. 6.9 (A) A 7-year-old boy with Treacher Collins syndrome presenting with severe coloboma of the lower eyelids, hypoplastic maxilla, and underprojected and narrow maxilla. There is bilateral microtia and macrosto- mia. The mandible shows severe hypoplasia, including at the menton. (B) Three-dimensional computed to- mography scan showing absence of the zygoma and malar bone and lack of inferolateral orbital ﬂoor. The mandible has a very short ascending ramus, and the posterior aspect of the maxilla is also very short verti- cally. (Reprinted from Neligan PC, Losee J, eds. Plastic Surgery. 3r

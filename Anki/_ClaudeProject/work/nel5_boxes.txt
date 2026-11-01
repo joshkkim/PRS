@@ -1,0 +1,287 @@
+## p54 612x782
+  imgs 45,60,333,223
+  imgs 46,473,334,625
+  cap 345,394,576,451: Figure 1.1 Breast augmentation in the submuscular pockets with the same volume but different shape implants. A
+  cap 345,579,576,628: Figure 1.2 Breast augmentation in the submuscular pockets with the same volume but different shape implants. A
+## p55 612x782
+  imgs 312,60,564,249
+  imgs 37,60,289,357
+  cap 37,361,296,410: Figure 1.3 A typical preoperative visit with the patient involves computer analysis discussing and documenting
+  cap 309,253,569,311: Figure 1.4 This patient underwent bilateral mastectomies with skin sparing on the right and nipple sparing on 
+## p56 612x782
+  imgs 45,465,333,743
+  cap 345,706,574,745: Figure 1.5 The chest wall anatomy inﬂuences the platform upon which the implant sits. This can inﬂuence asymme
+## p57 612x782
+  imgs 37,60,518,221
+  imgs 37,253,289,429
+  cap 37,225,478,236: Figure 1.6 The breasts can have a high (A), medium (B) and low (C) footprint. This greatly inﬂuences the impla
+  cap 37,433,142,444: Figure 1.7 Breast measurements.
+## p58 612x782
+  imgs 45,60,510,169
+  imgs 45,204,526,411
+  imgs 45,457,526,615
+  cap 45,415,567,435: Figure 1.9 This patient presents with a challenging anatomy. She has a wide X but a short Y and a short lower 
+  cap 45,173,401,183: Figure 1.8 Pinch tests of the breast measuring the upper pole (A), medial (B) and lateral thickness (C) of the
+  cap 45,619,446,630: Figure 1.10 This patient has a medium footprint, which allows for more ﬂexibility in implant selection in term
+## p59 612x782
+  imgs 37,60,289,249
+  imgs 37,319,289,494
+  cap 37,253,286,283: Figure 1.11 Patient tries implant sizers preoperatively to determine the Z of the implant. The surgeon can the
+  cap 37,499,295,528: Figure 1.12 A tear-shaped implant and soft gel (non-form–stable) round implant side by side. Note that in the 
+## p60 612x782
+  imgs 45,60,526,229
+  imgs 45,285,426,465
+  cap 45,233,571,253: Figure 1.13 Subpectoral augmentation with round gel implant complicated by double-bubble deformity and inferio
+  cap 45,490,575,519: Figure 1.14 Superﬁcial fascial system; sagittal view. The corpus mammae is bounded by two layers of fascia and
+## p61 612x782
+  imgs 98,59,220,153
+  imgs 310,60,562,232
+  imgs 98,247,220,341
+  imgs 36,491,279,676
+  cap 36,408,289,476: Figure 1.15 Superﬁcial fascial system: anterior and posterior lamina surround the corpus mammae, which can be 
+  cap 36,680,286,748: Figure 1.16 Superﬁcial fascial system; transverse section. The anterior and posterior lamina connect to the de
+  cap 309,236,566,265: Figure 1.17 Typical preoperative surgical planning that the authors create with the patient during the preoper
+## p62 612x782
+  imgs 45,229,298,434
+  imgs 45,518,441,716
+  cap 45,438,304,496: Figure 1.18 (Left) Implant placement in a patient with a short crease-to-areola distance is suboptimal if the 
+  cap 321,134,545,155: Table 1.1 Guidelines for lowering IMF for textured implants (Randquist)
+  cap 321,332,540,342: Table 1.2 Guidelines for lowering IMF for smooth implants
+  cap 45,720,559,740: Figure 1.19 Surgical marking for IMF incision. The new IMF and hence the incision site is determined by measur
+## p63 612x782
+  imgs 37,60,289,259
+  cap 37,263,295,321: Figure 1.20 Surgical marking for breast augmentation. The X and Y of the implant are marked on the skin. Note 
+## p67 612x782
+  imgs 148,59,330,301
+  imgs 336,59,472,301
+  imgs 94,331,255,547
+  imgs 320,358,572,547
+  cap 45,305,184,316: Figure 2.1 (A,B) Fourth-generation implant.
+  cap 45,552,522,562: Figure 2.2 Anatomical textured device. Figure 2.3 The differing shapes of anatomical and round implants.
+## p68 612x782
+  imgs 330,484,546,708
+  cap 309,450,562,460: Figure 2.4 The differing projection points between round and anatomical implants.
+  cap 309,712,553,732: Figure 2.5 Projection point of round implant above the nipple–areolar complex resulting in a downward-facing n
+## p69 612x782
+  imgs 76,551,304,721
+  cap 45,725,575,745: Figure 2.6 (A) Anatomical implant that is too large for the footplate of the breast resulting in implant disto
+## p71 612x782
+  imgs 106,59,332,282
+  cap 45,522,569,542: Figure 2.8 (A,B) Amastia frontal view and oblique views, respectively. (C,D) Postop frontal and oblique views 
+## p72 612x782
+  imgs 37,60,397,333
+  cap 409,549,561,607: Figure 2.9 (A) Pre-op complex asymmetry in which height, width and projection all differ from one breast to th
+## p73 612x782
+  imgs 100,60,315,285
+  cap 45,513,572,533: Figure 2.10 (A,B) Pre-op frontal and oblique images of breast with constricted and extremely short lower pole.
+## p74 612x782
+  imgs 92,59,310,275
+  imgs 320,281,512,526
+  cap 37,530,541,549: Figure 2.11 (A,B) Previous breast augmentation, poor outcome with visible non-form stable round implants. (C,D
+## p75 612x782
+  imgs 110,60,316,276
+  imgs 131,308,307,544
+  imgs 314,308,491,544
+  cap 45,280,359,290: Figure 2.12. (A,B) Pre- and postop image of high proﬁle round implant to give a full non-natural look.
+  cap 46,548,340,558: Figure 2.13 (A,B) Ruptured cohesive gel – ‘gummy bear’ implants with minimal silicone ‘spill’.
+## p77 612x782
+  imgs 50,60,171,276
+  cap 45,280,296,300: Figure 2.14 (A,B) B-Lite implant cut in half demonstrating the different white gel appearance and extreme cohe
+## p78 612x782
+  imgs 40,60,292,249
+  cap 37,253,282,263: Figure 2.15 Array of implants with different surfaces from nano to polyurethane.
+  cap 313,64,544,74: Table 2.1 ISO classiﬁcation of implants by surface roughness
+  cap 313,219,551,241: Table 2.2 Jones and Deva classiﬁcation of implants by surface area
+## p88 612x782
+  imgs 292,59,520,232
+  imgs 84,238,309,405
+  cap 37,410,535,429: Figure 3.4 (A) Assessment of “concave” chest posture. (B) Assessment of “neutral” chest posture. (C) Assessmen
+## p91 612x782
+  cap 45,273,346,283: Figure 3.6 ABC protocol for implant selection. (Dr. Charles Randquist, personal recommendation.)
+## p92 612x782
+  imgs 85,496,518,730
+  cap 308,430,560,460: Figure 3.7 Randquist guideline for IMF positioning with texture implants. While patient is standing, measure w
+  cap 36,734,374,745: Figure 3.8 Ideal positioning of IMF incisions for textured implants. (Images courtesy of Dr. Charles Randquist
+## p94 612x782
+  imgs 45,314,232,455
+  cap 37,605,542,616: Figure 3.10 (A–D) The golden ratio in breast augmentation results. (A: clinical observations of Dr. Charles Ra
+  cap 37,715,289,744: Figure 3.11 Randquist guideline for IMF positioning with smooth implants. While patient is standing, measure w
+## p95 612x782
+  imgs 152,60,469,209
+  imgs 172,244,448,404
+  imgs 172,410,448,566
+  cap 45,213,383,224: Figure 3.12 Ideal positioning of IMF incisions for smooth implants. (Image courtesy of Dr. Charles Randquist.)
+  cap 45,570,375,580: Figure 3.13 (A,B) Breast augmentation using smooth implants. (Images courtesy of Dr. Charles Randquist.)
+## p97 612x782
+  imgs 130,59,490,236
+  imgs 297,277,556,428
+  imgs 319,469,571,652
+  cap 45,433,325,443: Figure 3.16 (A,B) Nipple and incision shields. (Images courtesy of Dr. Charles Randquist.)
+  cap 316,657,570,676: Figure 3.17 Administration of local anesthetic with adrenaline. (Image courtesy of Dr. Charles Randquist.)
+  cap 45,241,285,251: Figure 3.15 Draping of the patient. (Image courtesy of Dr. Charles Randquist.)
+## p99 612x782
+  imgs 320,486,574,725
+  cap 318,729,573,759: Figure 3.18 Release and thinning out of pectoralis major, minimizing muscle animation. Muscle and fascia relea
+## p100 612x782
+  imgs 121,565,481,730
+  cap 36,734,425,744: Figure 3.19 Antibiotic solution used for textured or secondary breast augmentation. (Images courtesy of Dr. Ch
+## p102 612x782
+  imgs 47,60,299,256
+  cap 37,466,331,476: Figure 3.20 (A–C) Augmentation for breast aplasia. (Images courtesy of Dr. Charles Randquist.)
+## p127 612x782
+  imgs 100,89,294,400
+  imgs 74,410,246,538
+  imgs 198,580,259,712
+  imgs 328,581,401,714
+  cap 37,542,171,552: Figure 5.1 (A, B) Breast vascular anatomy.
+  cap 36,718,172,728: Figure 5.2 Regnault classiﬁcation of ptosis.
+## p129 612x782
+  imgs 37,59,155,191
+  imgs 173,59,291,191
+  imgs 37,203,155,335
+  imgs 173,204,291,335
+  imgs 37,347,155,479
+  imgs 173,347,291,479
+  imgs 37,491,155,623
+  cap 37,639,293,678: Figure 5.3 Types of mastopexy incisions. Redrawn after Spring MA, Macias LH, Nadeau M, Stevens WG. Secondary a
+## p131 612x782
+  imgs 310,122,566,315
+  imgs 310,512,566,705
+  cap 309,709,566,729: Figure 5.4 (A) Periareolar and mastopexy lines are incised. (B) The skin around the areola is de-epithelialize
+## p132 612x782
+  imgs 53,59,309,252
+  imgs 52,294,308,487
+  cap 45,257,562,276: Figure 5.5 (A) Parenchyma is released sharply with a 10 blade around the areola in U-conﬁguration. (B) Parench
+  cap 45,491,553,511: Figure 5.6 (A) Pocket creation via a vertical incision. Note: A cuff of parenchyma is left intact caudally – t
+## p133 612x782
+  imgs 310,59,566,252
+  imgs 37,59,294,252
+  imgs 37,448,294,641
+  cap 37,645,290,684: Figure 5.7 (A-C) Pocket closure begins with a running suture 2-0 vicryl suture starting deep inferior parenchy
+  cap 309,451,553,470: Figure 5.8 (A, B) Limited ﬂap undermining is performed – just enough to take tension of the skin and allow for
+## p134 612x782
+  imgs 45,59,574,464
+  cap 45,654,302,702: Figure 5.9 (A-C) Nipple–areolar complex adjustments. If the areola is not a perfect circle once the skin is br
+## p136 612x782
+  imgs 46,60,303,252
+  imgs 46,452,303,644
+  cap 316,589,574,646: Figure 5.11 Intraoperative view of circumareolar mastopexy. (A) The areola is partially inset evenly prior to 
+## p137 612x782
+  imgs 37,59,293,231
+  imgs 37,427,293,619
+  cap 37,624,297,700: Figure 5.12 (A) This woman presented with widened areolas and pseudoptosis following breast augmentation 6 yea
+## p143 612x782
+  imgs 48,59,300,228
+  cap 37,419,560,439: Figure 6.1 (A–C) Characteristic breast presentation in massive weight loss patients.2 (Reproduced from Pu LLQ,
+## p145 612x782
+  imgs 54,571,300,721
+  cap 37,725,567,745: Figure 6.2 (A, B) Extended Wise pattern markings used in the mastopexy with dermal suspension, parenchymal res
+## p146 612x782
+  imgs 394,59,555,256
+  imgs 66,65,226,256
+  imgs 397,305,552,458
+  imgs 146,462,308,654
+  cap 45,658,574,716: Figure 6.3 Illustrative description of the mastopexy with dermal suspension, parenchymal reshaping and selecti
+## p155 612x782
+  imgs 76,60,545,372
+  cap 45,716,526,726: Figure 7.1 (A) Before and after photo of grade III capsular contracture treatment. (B) Intra-operative photo o
+## p156 612x782
+  imgs 46,60,298,230
+  imgs 305,62,558,230
+  imgs 46,237,298,405
+  imgs 305,237,558,405
+  imgs 93,444,514,584
+  cap 37,409,560,429: Figure 7.2 (A) Inferior malposition revealing the double-bubble on the left breast. (B) Lateral stretch deform
+  cap 37,734,557,754: Figure 7.3 (A) Before and after of symmastia treatment. (B) Intra-operative photo showing planned ADM placemen
+## p158 612x782
+  imgs 41,211,293,400
+  imgs 301,211,553,400
+  imgs 41,407,293,743
+  imgs 301,407,554,596
+  cap 304,697,558,745: Figure 7.4 (A) NAC ischemia on post-op day 1. No pinprick bleeding noted. (B) NAC stiches removed, and pedicle
+## p159 612x782
+  imgs 320,417,573,585
+  imgs 50,543,303,711
+  cap 48,715,303,744: Figure 7.5 Delayed hematoma noted after mastopexy. Swelling of right breast extending into the upper pole. Bru
+  cap 317,590,576,609: Figure 7.6 Bottomed-out breast with glandular ptosis. The IMF to nipple distance is long and can be corrected 
+## p160 612x782
+  imgs 312,267,564,436
+  imgs 40,523,292,712
+  cap 37,716,291,746: Figure 7.7 Intra-op tailor-tacking of the breast to conﬁrm ﬁnal NAC placement and mastopexy resection. Patient
+  cap 309,611,568,631: Figure 7.8 (A) Recurrent ptosis after augmentation mastopexy. (B) Post-op result of revision mastopexy to trea
+## p161 612x782
+  imgs 65,60,557,387
+  cap 46,391,417,402: Figure 7.9 Before and after photo of a waterfall deformity with dual-plane conversion to allow expansion of th
+## p223 612x782
+  imgs 48,119,300,320
+  imgs 48,534,300,720
+  cap 45,725,278,744: Figure 10.1 (A) En bloc capsulectomy. (B) Total capsulectomy. (C) Partial capsulectomy.
+## p224 612x782
+  imgs 81,59,523,504
+  cap 37,508,568,538: Figure 10.2 (A) Where breast implant illness (BII) patients obtain their medical information: (66%) social med
+## p228 612x782
+  imgs 317,58,576,253
+  imgs 318,554,575,720
+  cap 317,447,571,524: Figure 11.1 (A) Wright Giemsa staining from a malignant effusion of breast implant-associated anaplastic large
+  cap 317,724,574,744: Figure 11.2 Scanning electron micrograph (300× magniﬁcation) demonstrating aggregates of lymphoma cells cluste
+## p230 612x782
+  imgs 142,568,479,741
+  cap 45,745,420,756: Figure 11.3 Proposed hypothesis for the genesis of breast implant-associated anaplastic large cell lymphoma (B
+## p234 612x782
+  cap 45,709,570,729: Figure 11.4 Survival curves according to Ann Arbor stage. (A) Event-free survival, (B) overall survival. (From
+## p235 612x782
+  imgs 121,322,481,676
+  cap 37,681,565,729: Figure 11.5 Breast implant-associated anaplastic large cell lymphoma (BIA-ALCL) staging system: this TNM (tumo
+## p237 612x782
+  cap 36,319,566,348: Figure 11.6 Survival curves according to breast implant-associated anaplastic large cell lymphoma (BIA-ALCL) T
+  cap 40,370,475,380: Table 11.1 MD Anderson Cancer Center TNM staging for breast implant-associated anaplastic large cell lymphoma
+## p238 612x782
+  imgs 70,367,550,525
+  cap 45,320,560,339: Figure 11.7 Survival curves according to treatment approaches. (A) Event-free survival, (B) overall survival. 
+  cap 45,529,568,587: Figure 11.8 Late-onset BIA-ALCL 6 years after implant removal. Patient was a 48-year-old woman who presented w
+## p239 612x782
+  imgs 473,59,542,372
+  imgs 61,59,268,268
+  cap 37,375,560,405: Figure 11.9 Appearance of macrotextured breast implants and capsule appearance. (A) A benign capsule and textu
+## p255 612x782
+  cap 313,370,485,381: Table 13.1 Comparison of imaging modalities
+## p256 612x782
+  imgs 326,323,567,509
+  imgs 326,544,567,717
+  cap 50,64,207,74: Table 13.2 Assessment of implant rupture
+  cap 317,514,453,524: Figure 13.1 Intact smooth silicone implant.
+  cap 318,721,455,732: Figure 13.2 Intact textured silicone implant.
+## p257 612x782
+  imgs 312,59,564,249
+  imgs 39,59,291,279
+  imgs 40,328,292,478
+  cap 36,283,289,303: Figure 13.3 Ruptured smooth implant with thick capsular contracture surrounding the implant.
+  cap 37,482,241,493: Figure 13.4 Fluid collection surrounding a macrotextured implant.
+  cap 309,253,565,273: Figure 13.5 High resolution ultrasound-guided transversus abdominis plane (TAP) block for abdominoplasty pain 
+## p258 612x782
+  imgs 80,478,269,730
+  cap 45,732,528,745: Figure 13.6 Portable high resolution ultrasound system. Algorithm for high resolution ultrasound primary breas
+## p260 612x782
+  imgs 75,59,559,240
+  cap 45,449,553,469: Figure 13.8 (A-C) HRUS showing a ruptured textured implant with a collapsed shell into the body of the implant
+## p261 612x782
+  imgs 67,326,551,525
+  cap 37,735,494,745: Figure 13.9 (A) Intact textured implant on HRUS. (B) Implant and capsule following total capsulectomy. (C) Int
+## p262 612x782
+  imgs 320,59,572,375
+  imgs 48,59,300,248
+  imgs 51,502,297,688
+  cap 45,692,300,731: Figure 13.11 (A,B) High resolution ultrasound images of her right breast showing the implant shell collapsed d
+  cap 317,277,565,316: Figure 13.12 Repeat ultrasound 6 weeks later, showing no reaccumulation of ﬂuid with the implant shell approxi
+  cap 45,253,264,272: Figure 13.10 Preoperative photo of a patient 19 years following breast augmentation with swelling of her right
+## p263 612x782
+  cap 37,321,568,351: Figure 13.13 (A,B) Outcomes of ﬁrst 1104 breast revision patients taken to surgery to conﬁrm implant status. T
+## p269 612x782
+  imgs 320,377,572,626
+  cap 317,633,478,644: Figure 14.2 Demonstration of a total capsulectomy.
+## p270 612x782
+  imgs 62,528,542,720
+  cap 37,725,566,744: Figure 14.3 Saline implant deﬂation prior to explantation or implant exchange can be a powerful maneuver to al
+## p271 612x782
+  imgs 70,60,550,265
+  cap 45,269,570,279: Figure 14.4 Appearance of the breast 7 months after removal of implants and capsule preservation demonstrating

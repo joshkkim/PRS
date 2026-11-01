@@ -1,0 +1,218 @@
+### Op Tech ch. P5-07: Hernia Repair With Open Component Separation (PDF pp.3769-3785, optech3)
+<<p.3769>>
+Section II: Reconstruction of the Abdominal Wall
+7Hernia Repair With Open
+CHAPTER
+Component Separation
+Ibrahim Khansa and Jeffrey E. Janis
+DEFINITION
+■ Traditional component separation, now termed “anterior component separation,” involves separating the external oblique muscle from the remaining components of the abdominal wall.
+■ This requires two steps:
+■ Incision of the external oblique aponeurosis
+■ Delamination of the external oblique muscle from the underlying internal oblique muscle
+■ A third step (optional) is entry into and development of the retrorectus space.
+■ “Posterior component separation,” also known as a transversus abdominis release (TAR), is another type of component separation. It requires two steps:
+■ Entering and developing the retrorectus space
+■ Transection of the posterior lamella of the internal oblique and transversus abdominis
+■ Delamination of the transversus abdominis and transversalis fascia
+ANATOMY
+■ The layers of the lateral abdominal wall, from superficial to deep, are the external oblique, internal oblique, and transversus abdominis muscles, transversalis fascia, and peritoneum.
+■ The segmental intercostal nerves to the abdominal wall musculature travel in
+<<p.3770>> the layer between the internal oblique and transversus abdominis muscles.
+■ Vascular perforators to the abdominal wall skin emerge from the deep epigastric vessels.
+■ They are arranged into a medial and a lateral row.
+■ The medial row is dominant, especially the periumbilical perforators.
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ Assess if any indications for urgent surgery are present.
+■ Bowel obstruction
+■ Incarceration/strangulation
+■ Infected mesh
+■ Assess effect of hernia on the patient.
+■ Ability to carry out activities of daily living
+■ Pain at hernia site
+■ Difficulty with defecation
+■ On physical examination, look for:
+■ Peritoneal signs
+■ Reducibility of hernia
+■ Edges of fascial defect
+■ All scars on the abdomen (which will affect vascularity)
+■ Presence of skin graft
+■ Presence of a fistula
+■ Presence of an ostomy
+IMAGING
+■ CT scan of the abdomen is useful to delineate:
+■ The size, extent, and borders of the fascial defect
+■ Whether component separation has been performed previously
+■ The integrity of the musculofascial components (may have been previously resected)
+■ An estimate of the loss of domain
+■ Presence and position of prior mesh, if applicable
+■ The thickness of soft tissue between the hernia (sac) and overlying skin
+SURGICAL MANAGEMENT
+Preoperative Planning
+<<p.3771>>
+■ Assess suitability of the patient for major surgery.
+■ Smokers and tobacco users should completely abstain for at least 4 weeks preoperatively and 4 weeks postoperatively.1,2
+■ Nutrition should be optimized before surgery (prealbumin greater than 15 mg/dL, albumin greater than 3.25 g/dL).2,3
+■ Diabetes should be well controlled (HbA1c ≤ 7.4%).2
+■ Body mass index should be 42 or less, and preferably less than 40.2
+■ After hernia dissection and lysis of adhesions, assess whether component separation is needed:
+■ Apply Kocher clamps on the medial edge of the rectus complex on each side.
+■ Attempt to simulate midline reapproximation of the rectus complexes by bringing the two sides toward each other.
+• If too much tension is present, which may result in fascial cheese wiring or inability to obtain primary musculofascial reapproximation, start with unilateral component separation and reassess.
+• If still there is too much tension after unilateral component separation, perform bilateral component separation.
+Positioning
+■ Supine with arms abducted 90 degrees and all pressure points padded
+Approaches
+■ Multiple approaches are possible for component separation.
+■ Anterior component separation through the hernia defect itself:
+• Open
+• Minimally invasive
+■ Anterior component separation through separate lateral incisions: Endoscopic
+■ Posterior component separation: Transversus abdominis release (TAR)
+TECHNIQUES
+■ Open Anterior Component Separation
+■ Identify the medial rectus reflection on each side.
+■ Using Bovie electrocautery, dissect from medial to lateral just above the
+<<p.3772>> anterior rectus sheath along the anterior rectus fascia. Multiple vascular perforators may be encountered depending on the extent of the dissection.
+■ In the classic open anterior component separation, these perforators are sacrificed and wide skin flaps are developed.
+■ In more modern perforator-sparing anterior component separation approaches, they are identified and preserved or remain undissected by limited undermining and preservation of composite tissue to decrease complication rates.
+■ Identify the semilunar line either by palpating the lateral rectus complex margin between your fingers (intraperitoneal) and thumb (extraperitoneal) or by displacing the rectus muscle laterally.
+■ This latter maneuver, described by the senior author as the “tube of toothpaste maneuver” (TECH FIG 1A), accentuates the indentation of the semilunar line, making it more visible.4
+■ Once the semilunar line is fully exposed, make an incision in the external oblique aponeurosis 2 cm lateral to the semilunar line (TECH FIG 1B).
+■ Enter the plane between the external oblique and internal oblique muscles.
+This plane is identified by the presence of an avascular layer between the two muscles.
+<<p.3773>>
+TECH FIG 1 • A. “Tube of toothpaste” maneuver: the rectus complex is displaced laterally in order to accentuate the linea semilunaris. B. Marking of the external oblique aponeurotomy in classic “Ramirez- style” open anterior component separation. C.
+Elevation of the external oblique muscle off the underlying internal oblique muscle in an areolar, avascular plane, up to the midaxillary line in classic
+“Ramirez-style” open anterior component separation.
+D. Closure of the anterior rectus sheath after bilateral classic “Ramirez-style” open anterior component separation. Note the degree of medial advancement obtained.
+■ Using a blunt dissection instrument (such as a plastic Yankauer suction), bluntly dissect the plane superiorly and inferiorly. Then use Bovie
+<<p.3774>> electrocautery to continue the external oblique aponeurotomy from the iliac crest inferiorly to 6 cm above the costal margin superiorly.
+■ Superiorly, the aponeurosis is more muscular, and care must be taken to obtain adequate hemostasis as the muscle is incised.
+■ Apply two Allis clamps to the medial edge of the cut external oblique muscle, and lift it off the underlying internal oblique muscle.
+■ Place a wide malleable on the internal oblique to push it posteriorly, and use
+Bovie electrocautery or a spreader-dissector to dissect the plane between the external and internal oblique muscles from medial to lateral (TECH FIG
+1C).
+■ This plane should be dissected laterally until sufficient release is performed, varying between the anterior axillary line and posterior axillary line, if needed.
+■ Near the posterior axillary line, the vascular pedicle to the external oblique muscle will be encountered along its undersurface and should be preserved.
+■ This technique allows advancement of 5, 10, and 3 cm in the epigastric, waistline, and suprapubic areas, respectively, on each side (TECH FIG 1D).5
+■ If needed, the retrorectus space can be entered by incising along the medial rectus reflection, identifying the rectus muscle, and keeping the anterior rectus sheath and muscle together as a complex, as well as dissecting the space between the muscle and the posterior sheath.
+■ Segmental neurovascular bundles (which enter laterally) should be visualized and preserved.
+■ This maneuver theoretically adds 2 cm to the amount of possible advancement in addition to the numbers listed above.5
+■ After hernia repair is complete by primarily reapproximating the musculofascia, a closed suction drain should be placed into the space developed between the external and internal oblique muscles.
+■ Tension-free closure should be performed in layers with absorbable sutures:
+■ Three-point sutures incorporating each side of Scarpa fascia and the underlying closed anterior rectus fascia
+■ Deep dermal sutures
+■ Running subcuticular suture
+■ Open anterior component separation requires widely undermined skin flaps, which can lead to seroma formation. The risk of seroma can be decreased by:
+■ Closed suction drain placement in the midline, as well as at the external
+<<p.3775>> oblique aponeurotomy site
+■ Progressive tension sutures between the underside of Scarpa fascia and the anterior rectus sheath
+■ Spraying fibrin glue
+■ Minimally Invasive Anterior Component
+Separation6 (Video 1)
+00:00 / 00:00
+Video p5-c007
+■ Identify the rectus complex on each side.
+■ Using Bovie electrocautery, create a 5-cm-wide tunnel from medial to lateral just superficial to the anterior rectus sheath, located about 4 to 5 cm inferior to the costal margin.
+■ This tunnel is meant to spare most vascular perforators to the abdominal wall, especially the periumbilical perforators, by preserving composite tissue.
+■ Continue medial to lateral dissection within the subcutaneous tunnel until 2 cm lateral to the semilunar line.
+■ The semilunar line can be identified using the same “tube of toothpaste” techniques described above4 (see TECH FIG 1A).
+■ Once the semilunar line is identified, make a limited incision in the external oblique aponeurosis 2 cm lateral to the semilunar line.
+■ Enter the plane between the external oblique and internal oblique muscles.
+<<p.3776>>
+This plane is identified by the presence of a fatty avascular layer.
+■ Using a blunt dissection instrument (such as a plastic Yankauer suction), bluntly dissect the plane superiorly and inferiorly.
+■ Now that the trajectory of the anticipated external oblique aponeurotomy is known by transposing the plastic Yankauer suction tip anteriorly, dissect a precise, narrow vertical subcutaneous tunnel overlying the planned location of the external oblique aponeurotomy (2 cm lateral to the semilunar line).
+■ This is made with a combination of a narrow Deaver retractor, Bovie electrocautery, and spreader-dissector.
+■ Then use Bovie electrocautery to continue the external oblique aponeurotomy under direct visualization from the iliac crest inferiorly to 6 cm above the costal margin superiorly.
+■ Superiorly, the aponeurosis is more muscular, and care must be taken to obtain adequate hemostasis as the muscle is cut.
+■ Apply two Allis clamps to the medial edge of the cut external oblique muscle, and lift it off the underlying internal oblique muscle.
+■ Place a wide malleable on the internal oblique to push it posterior, and use
+Bovie electrocautery or a spreader-dissector to dissect the plane between the external and internal oblique muscles from medial to lateral.
+■ This plane should be dissected laterally, as needed, to anywhere between the anterior and posterior axillary lines.
+■ Near the posterior axillary line, the vascular pedicle to the external oblique muscle will be encountered along its undersurface and should be preserved.
+■ If needed, the retrorectus space can be entered by incising along the medial rectus reflection, identifying the rectus muscle, and keeping the anterior rectus sheath and muscle together as a complex, dissecting the space between the muscle and the posterior sheath.
+■ Segmental neurovascular bundles (which enter laterally) should be visualized and preserved.
+■ This maneuver theoretically adds 2 cm to the amount of possible advancement in addition to the numbers listed above.
+■ After hernia repair is complete by primarily reapproximating the musculofascia, a closed suction drain should be placed into the space developed between the external and internal obliques.
+<<p.3777>>
+■ Endoscopic Anterior Component Separation
+Through a Separate Incision7
+■ Make a 1-cm vertical incision 5 cm medial to the anterior superior iliac spine, and dissect down to the anterior rectus sheath (TECH FIG 2A).
+■ Create a vertical subcutaneous tunnel over the midaxillary line, using the
+Spacemaker balloon (Snowden Pencer, Franklin Lakes, NJ) (TECH FIG
+2B).
+■ Use the port to insert a 10-mm, 30-degree, angled laparoscope (TECH FIG
+2C).
+■ Under direct endoscopic vision, make a 0.5-cm incision 2 cm below the costal margin and another 0.5-cm incision 3 cm superomedial to the original incision.
+■ Use the additional ports to insert laparoscopic cautery and forceps.
+■ Retract the external oblique muscle laterally while performing an external oblique aponeurotomy 1 to 2 cm lateral to the semilunar line.
+■ Then dissect in the plane just deep to the external oblique muscle from medial to lateral (TECH FIG 2D).
+■ Modifications of this technique have also been described, with the use of laparoscopic instruments.8
+<<p.3778>>
+TECH FIG 2 • Endoscopic anterior component separation, as described by Lowe et al.7
+■ Transversus Abdominis Release9,10
+■ Identify the medial edge of the rectus complex on each side.
+■ Use Bovie electrocautery to incise the medial rectus reflection to enter the retrorectus space (TECH FIG 3A).
+■ Note any small pre-existing rents in the medial aspect of the posterior rectus sheath through which the fibers of the rectus muscle are visible. If present, these constitute an ideal entry point into the retrorectus space.
+■ Apply a Kocher or Babcock clamp to the anterior rectus sheath/rectus muscle complex and retract it anteriorly and laterally while retracting the
+<<p.3779>> posterior rectus sheath posteriorly and medially.
+■ Using a combination of blunt dissection (Kittner) and Bovie electrocautery, or with a spreader-dissector, dissect on top of the posterior rectus sheath from medial to lateral, developing the space by elevating the rectus muscle and underlying fat.
+■ The deep inferior epigastric vessels must be protected during this dissection.
+■ The retrorectus fat must be elevated with the muscle, leaving behind the shiny white posterior rectus sheath. This facilitates protection of the deep inferior epigastric vessels.
+■ Continue this dissection laterally until the semilunar line is encountered.
+Segmental intercostal nerves to the rectus muscle will be visible and should be preserved. Blunt dissection can be performed around the nerves.
+<<p.3780>>
+TECH FIG 3 • A. Transverse abdominis release steps: (1) enter retrorectus space. (2) Elevate rectus abdominis muscle and fat off the posterior rectus sheath. (3) Incise posterior leaflet of internal oblique aponeurosis medial to the intercostal nerves. (4)
+Transect transversus abdominis muscle. (5) Dissect extraperitoneal plane deep to transversus abdominis muscle. B. Dissection plane in posterior component separation. C. Transection of transversus abdominis muscle fibers in transversus abdominis release (TAR)
+<<p.3781>> or “posterior component separation.” D. Extended retromuscular plane after TAR. Note the degree of medial advancement obtained.
+■ Dissect this retrorectus plane superiorly up to the costal margin (or even posterior to it) and inferiorly to the pubic bone.
+■ Care must be taken inferior to the arcuate line, as the posterior rectus sheath consists of only the transversalis fascia at this point and is very thin.
+■ Starting as superior as possible, and 0.5 cm medial to the intercostal nerves to the rectus muscle, incise the posterior lamella of the internal oblique aponeurosis. This will demonstrate the transverse muscular fibers of the transversus abdominis muscle (TECH FIG 3B).
+■ Using a right angle clamp, spread the fibers of the transversus abdominis muscle to separate them from the underlying fascia.
+■ Then, using Bovie electrocautery, incise the transversus abdominis muscle.
+Make sure the transversalis fascia and peritoneum are not injured. A saline- moistened bowel towel protector is also helpful.
+■ Continue this dissection from superior to inferior until the full length of the transversus abdominis muscle is incised.
+■ Apply two Allis clamps to the cut edge of the transversus abdominis muscle and enter the underlying avascular plane. This plane can be dissected from medial to lateral using a combination of blunt dissection (Kittner) and cautery (TECH FIG 3C).
+■ The dissection can be taken superior to the dome of the diaphragm, inferiorly to the pubic bone and Cooper ligaments, and laterally to the psoas muscles.
+■ The posterior component separation allows advancement of 4 to 8 cm on each side (TECH FIG 3D).9
+PEARLS AND PITFALLS
+Techniques ■ Anterior component separation is only complete after the external oblique muscle has been completely elevated off the underlying internal oblique muscle laterally to the level of the anterior axillary,
+<<p.3782>> midaxillary, or posterior axillary line, depending on the patient.
+External oblique aponeurotomy alone does not constitute component separation.
+■ Minimally invasive techniques for anterior component separation have been proven to have lower rates of wound healing problems compared to techniques with wide undermining.
+■ When dissecting the retrorectus space, the fatty layer should be elevated with the rectus muscle, leaving behind the white posterior rectus sheath. This is very important to protect the deep inferior epigastric vessels from iatrogenic injury.
+■ When performing a posterior component separation/TAR, start as superiorly as possible (where the transversus abdominis has the most muscle fibers and is easier to identify) and proceed inferiorly.
+Visualization ■ When performing minimally invasive component separation, adequate visualization can only be obtained if the surgeons wear a headlight or use a lighted retractor.
+Outcomes ■ Even in cases in which fascial reapproximation is not possible despite component separation, and where a bridged mesh repair is therefore necessary, the defect size should be reduced using component separation, as this has been shown to reduce recurrence rates.11
+■ Mesh decreases recurrence rates in all cases and should be used in defects larger than 4 cm.
+POSTOPERATIVE CARE
+■ DVT prophylaxis: Patients should ambulate the evening of surgery and then at least 5 times daily thereafter.2
+■ Pulmonary toilet: Patients should use incentive spirometry 10 times every hour while awake.2
+■ Analgesia: The use of neuraxial blocks, intraoperative local anesthetic infiltration in the transversus abdominis plane, and postoperative use of nonopioid analgesics (gabapentin, celecoxib, ibuprofen, acetaminophen) reduce narcotic requirements, which improves mental status and pulmonary function and accelerates return of bowel function.
+OUTCOMES
+■ Minimally invasive techniques of component separation have lower rates of wound healing problems than techniques with wide undermining.
+■ Ghali et al. compared minimally invasive technique to traditional component
+<<p.3783>> separation and found lower rates of skin dehiscence (11% vs 28%), seroma (2% vs 6%), abdominal bulge (4% vs 14%), and hernia recurrence (4% vs
+8%).12
+■ Saulis et al. compared minimally invasive technique to traditional component separation and found lower rates of wound necrosis/infection (2% vs 20%).13
+■ Lowe et al. compared minimally invasive technique to traditional component separation and found lower rates of wound infection (0% vs 40%) and dehiscence (0% vs 43%).7
+■ In cases in which fascia cannot be reapproximated and a bridged mesh repair is planned, component separation should still be performed to reduce the defect size.11
+COMPLICATIONS
+■ Surgical complications
+■ Surgical site occurrences
+• Cellulitis
+• Abscess
+• Hematoma
+• Seroma
+• Dehiscence/necrosis
+• Fistula
+■ Hernia recurrence
+■ Bulge
+■ Abdominal compartment syndrome
+• Suspect is intraoperative peak airway pressure increases by 12 mm Hg or more above baseline6 or if intraoperative plateau pressure increases by 6 cm
+H2O (4.4 mm Hg) or more.14
+■ Medical complications
+■ Pulmonary (atelectasis, pneumonia, reintubation)
+■ Urologic(urinary tract infection)

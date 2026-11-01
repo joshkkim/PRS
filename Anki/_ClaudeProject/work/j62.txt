@@ -1,0 +1,422 @@
+### Janis ch. 62: Abdominal Wall Reconstruction (PDF pp.877-894, janis3)
+<<p.877>>
+62. Abdominal Wall Reconstruction
+Ibrahim Khansa, Jeﬀrey E. Janis
+ANATOMY
+Must take anatomy into account to avoid denervation and devascularization of abdominal wall1
+■ Borders of the anterior/anterolateral abdominal wall include:
+• Superiorly: Xiphoid process and costal cartilage of ribs 7 and 12
+• Interiorly: Pubic tubercle and inguinal ligament
+• Laterally: Midaxillary line
+■ Layers of the abdominal wall from superﬁcial to deep
+1. Skin and subcutaneous fat
+2. Superﬁcial fascia
+▶ Composed of two distinct layers:
+♦ Camper’s fascia (superﬁcial, areolar)
+♦ Scarpa’s fascia (Deeper than Camper’s fascia and more ﬁbrous)
+○ Part of the superﬁcial fascial system
+3. Myofascial complex
+▶ Five paired muscles connected by a fascial lattice:
+♦ Rectus abdominis
+○ Origin: Pubic ramus
+○ Insertion: Xiphoid process and ribs ﬁve to seven
+○ Orientation: Muscle ﬁbers run vertically
+○ Three tendinous inscriptions traverse the muscle at the level of the umbilicus, xiphoid, and a point halfway between the two
+♦ External oblique
+○ Origin: Lower eight ribs
+○ Insertion: Linea alba through external oblique aponeurosis
+○ Orientation: Muscle ﬁbers run inferomedially
+♦ Internal oblique
+○ Origin: Thoracolumbar fascia, iliac crest, and inguinal ligament
+○ Insertion: Costal margin and linea alba, through internal oblique aponeurosis
+○ Orientation: Muscle ﬁbers run superomedially
+♦ Transversus abdominis
+○ Origin: Costal cartilages of ribs 6–12, thoracolumbar fascia, anterior iliac crest, and inguinal ligament
+○ Insertion: Linea alba through transversus aponeurosis
+○ Orientation: Muscle ﬁbers run horizontally
+♦ Pyramidalis
+○ Functionally insigniﬁcant triangular muscle
+○ Not present in everyone
+845
+<<p.878>>
+Fascial interface
+▶
+Linea alba
+♦
+○ Midline decussation of anterior rectus sheath
+○ Course: Runs vertically from the xiphoid process to the pubis
+♦ Linea semilunaris
+○ Fascial adherence that deﬁnes the lateral border of the rectus muscle
+♦ Rectus sheath
+○ Composition diﬀers above and below the arcuate line, which is located craniocaudally at the level of the anterior superior iliac spines
+○ Above the arcuate line:
+Anterior rectus sheath: External oblique aponeurosis and anterior lamella/leaﬂet of the internal oblique aponeurosis
+Posterior rectus sheath: Posterior lamella/leaﬂet of the internal oblique aponeurosis, transversus abdominis aponeurosis, and transversalis fascia
+○ Below the arcuate line:
+Anterior rectus sheath: Aponeuroses of the external and internal obliques and transversus abdominis
+Posterior rectus sheath: Transversalis fascia only
+4. Transversalis fascia
+5. Intraperitoneal fat
+6. Parietal peritoneum
+■ Vasculature
+• Best classiﬁed by Huger zones2 (Fig. 62.1):
+▶ Zone I: Area that extends between the xiphoid and pubic symphysis, bordered by the lateral edges of the rectus muscles
+♦ The area is supplied by the superior epigastric vessel (from internal mammary) and deep inferior epigastric vessel (medial branch from external iliac), which collateralize within the middle third of the rectus, near the umbilicus (choke vessels)
+♦ Deep inferior epigastric vessels are more dominant and provide large number of perforators arranged in medial and lateral rows
+♦ Most perforators arise within 3 cm of the umbilicus3
+♦ Medial row is dominant and can perfuse a greater extent of the contralateral hemiabdomen
+♦ These perforators are preserved in minimally invasive components separation
+▶ Zone II: Overlaps inferior aspect of zone I, bordered superiorly by a line connecting the right and left anterior superior iliac crests, and interiorly by the pubic symphysis and paired groin creases
+♦ Supplied by deep inferior epigastric artery (DIEA) perforators, as well as three arteries that originate from the common femoral artery and travel in superﬁcial plane (from lateral to medial):
+○ o Superﬁcial circumﬂex femoral artery
+○ o Superﬁcial inferior epigastric artery
+○ o External pudendal artery
+<<p.879>>
+Deep superior epigastric artery
+Zone I
+Eleventh posterior intercostal artery
+Superficial inferior
+Zone III epigastric artery
+Superficial circumflex femoral artery
+Zone II Deep inferior epigastric artery
+Femoral artery
+External pudendal artery
+Fig. 62.1 Huger zones.
+Zone III: Area superior to zone II and lateral to the lateral border of the
+▶ rectus abdominis
+♦ Supplied by both thoracic intercostal perforators originating from
+T7–T12, as well as the ﬁrst lumbar neurovascular pedicle
+♦ Robust vascularity in this zone can adequately supply the entire abdominal wall if zone I and II blood supply should become compromised (as in abdominoplasty)
+■ Innervation
+• Ventral rami of T7 through L4 supply motor and cutaneous innervation to the abdominal wall
+• Anterolateral abdominal wall is supplied by nerves that travel deep to internal oblique muscle and superﬁcial to transversus abdominis muscle
+▶ Knowledge of this anatomy is essential when performing components separations
+• Rectus abdominis is supplied by nerves that course medially (in the same plane) before piercing the posterior rectus sheath
+• Iliohypogastric and ilioinguinal supply hypogastrium, branch between the oblique muscles, where they are vulnerable to injury during components separation
+<<p.880>>
+ETIOLOGY AND RISK FACTORS
+■ Genetic factors:
+• Impaired collagen metabolism/expression4
+• Aberrant tissue protease metabolism
+■ Iatrogenic
+• Failure of laparotomy incisions (in absence of other risk factors, incidence of primary failure rates of laparotomy incisions is 11%)5,6
+■ Tumor resection
+■ Traumatic
+■ Infection
+■ Congenital
+• Gastroschisis
+• Omphalocele
+• Umbilical hernias
+PREOPERATIVE PATIENT EVALUATION
+■ Two main types of complications to take into account:
+• Surgical site occurrences (SSOs)
+▶ Include infection (cellulitis, abscess, mesh infection), hematoma, seroma, dehiscence, delayed wound healing7
+▶ Comorbidities associated with increased SSO rates8,9:
+♦ Tobacco use: Causes vasoconstriction, vascular endothelial injury, and platelet aggregation10
+○ One cigarette reduces cutaneous blood ﬂow by up to 40%11
+♦ Poorly controlled serum glucose: Hyperglycemia causes protein dysfunction via glycosylation12
+○ Any instance of hyperglycemia (≥ 200 mg/dL) doubles risk of infection in cardiothoracic surgery13
+○ Any instance of preoperative or postoperative hyperglycemia triples risk of dehiscence after closure of lower extremity wounds14
+○ Risk of infection increases by 30% for every 40 mg/dL rise in serum glucose above 110 mg/dL15
+TIP: No elective surgery if hemoglobin A1c ≥7.5. Keep serum glucose <200 mg/ dL perioperatively.16,17
+♦ Chronic obstructive pulmonary disease (COPD) (11.5-fold increased risk of infection)9
+♦ Coronary artery disease
+♦ Poor nutrition: Preoperative serum albumin levels <2.0 leads to 10-fold increase in infection9
+○ Low serum albumin is the most powerful predictor of 30-day postoperative mortality18 (cut-oﬀ is 3.25 g/dL)19
+TIP: No elective surgery if serum albumin is <3.25 g/dL, or if prealbumin is <15 mg/dL.16,17
+♦ Obesity: Signiﬁcant SSO increase when body mass index (BMI) >3220
+♦ Advanced age
+<<p.881>>
+♦Immunosuppression
+♦Chronic corticosteroid use9
+♦ Prolonged operative time of over 4 hours (19-fold increase in infection)9
+▶ Classiﬁcation schemes stratify patients’ risk of SSO based on preoperative patient characteristics
+♦ Ventral Hernia Working Group (VHWG) grading system21:
+○ Does not take into account hernia size, degree of complexity, proposed method of repair, or the risk of recurrence
+○ Grade 1 (low risk): Includes patients with no history of wound contamination/infection, and no comorbidities
+○ Grade 2 (comorbid): Includes patients with comorbidities for increased risk of SSOs (smoking, obesity, diabetes, immunosuppression, COPD) but without infection/contamination
+○ Grade 3 (potentially contaminated): Includes patients with evidence of wound contamination (previous wound infection, presence of a stoma, violation of the gastrointestinal tract)
+○ Grade 4 (infected): Actively infected patients (infected mesh, septic dehiscence)
+♦ Kanters et al19 published the ﬁrst validated and predictive grading system, which is a modiﬁcation of the VHWG grading system (Box 62.1):
+○ Number of grades becomes 3
+○ Patients with prior wound infection move from grade 3 to grade 2
+○ All patients with a clean-contaminated, contaminated, or dirty wound are combined into grade 3, with common Centers for Disease
+Control and Prevention (CDC) nomenclature
+Grade 1 Grade 2 Grade 3
+Low Risk Comorbid Contaminated
+Low risk of complications Smoker A. Clean-contaminated
+No history of wound infection Obese B. Contaminated
+COPD C. Dirty
+Diabeted mellitus
+History of wound infection
+Surgical site occurrence: 14% Surgical site occurrence: 27% Surgical site occurrence: 46%
+Box 62.1 Kanters’ hernia grading system.
+• Hernia recurrence
+▶ Risk factors
+♦ Repeat hernia surgery (risk of reoperation at 5 years is 24% after the ﬁrst hernia operation, 35% after the second operation, and 39% after the third operation)22
+♦ Obesity: Risk of recurrence increases 10% for every unit increase in
+BMI.23,24 Risk of recurrence becomes prohibitive with BMI ≥4216
+♦ Surgical technique
+○ Bites for fascial closure should be no more than 5–8 mm wide25
+○ Use long-lasting absorbable suture in running fashion26,27
+♦ Infection increases rates of hernia recurrence by 4.3-fold28
+<<p.882>>
+■ Patient history
+• Medical comorbidities
+• Surgical history (including dates, techniques, and materials used during prior repairs)
+• Medications
+• Social history (including tobacco, alcohol, and drug use)
+• Radiation
+■ Physical examination
+• Acute versus chronic defect
+• Anatomic tissues involved (skin/subcutaneous tissue, musculofascial, or both)
+• Width and location of defect
+• Scars
+• Wound contamination
+• Presence of ostomy
+• Presence of enterocutaneous ﬁstula
+▶ Must be adequately controlled before deﬁnitive reconstruction
+▶ Often associated with electrolyte imbalances and nutritional deﬁciencies
+■ Laboratory testing
+• Albumin/prealbumin
+• Hemoglobin A1c, if diabetic
+• Electrolytes (particularly if ﬁstula or open wound is present)
+■ Imaging
+• Computed tomography (CT)
+▶ Aids in evaluation of the size and extent of the defect
+▶ Useful assessment tool of adjacent muscles, which may be required in reconstruction
+• Fistulogram
+PREOPERATIVE PATIENT OPTIMIZATION29
+■ Stop all tobacco products for at least 4 weeks preoperatively and 4 weeks postoperatively
+• Tobacco cessation restores normal tissue perfusion after 1 hour, reduces platelet aggregation after 2 weeks, and reduces endothelial dysfunction after 4 weeks10
+■ Improve nutritional status: Preoperative nutritional repletion of malnourished patients reduces complications by 2.5-fold, sepsis by 6-fold, and mortality by
+5-fold30
+■ Control blood glucose
+■ Weight loss
+■ Reduce bioburden (if unable to manage successfully, a staged reconstruction is optimal, with serial debridements as necessary before deﬁnitive reconstruction)
+TIMING OF RECONSTRUCTION
+IMMEDIATE VERSUS DELAYED
+■ Indications for staging or delayed repair include:
+• Patient instability
+• Injuries not yet fully declared
+• Active infection or inability to reduce bioburden in contaminated wounds
+<<p.883>>
+GOALS OF RECONSTRUCTION
+■ Prevention of visceral eventration, which can lead to incarceration, strangulation, obstruction, perforation, peritonitis, and death31
+■ Reconstruction of dynamic muscle support by avoiding denervation
+• Dynamic repair resists strain better than adynamic repair, and improves bowel and respiratory functions32
+• Dynamic repair is obtained by approximating innervated musculofascial in the midline
+• Adynamic repair consists of use of interposition mesh bridge or denervated musculofascial
+▶ Risk of hernia recurrence is much higher with adynamic repair33
+■ Reinforce the musculofascial repair, if appropriate
+■ Cover with well-vascularized skin and subcutaneous tissue
+RECONSTRUCTIVE LADDER34
+■ Defects involving skin and subcutaneous tissue only
+• Healing by secondary intention (with or without negative pressure wound therapy)
+•Tissue expansion35
+•Skin graft
+•Local ﬂap
+•Regional ﬂap
+▶ Rectus femoris
+▶ Tensor fascia lata
+▶ Anterolateral thigh
+♦ If unable to reach epigastrium, tunnel under rectus femoris, or transfer as free ﬂap
+■ Defects involving musculofascial only
+• Temporizing maneuvers
+▶ Negative pressure wound therapy36
+▶ Polyglactin absorbable mesh
+• Skin graft
+• Interposition mesh bridge
+▶ High recurrence and bulge rates
+• Primary fascial reapproximation
+▶ Much lower recurrence and bulge rates
+▶ Reinforcement of fascial repair with mesh reduces hernia recurrence rate by
+50%28
+• Components separation
+▶ Anterior components separation
+♦ Original concept published by Young in 196137
+♦ Popularized by Ramirez et al in 199038
+♦ Involves division of the external oblique aponeurosis, separation of external oblique from internal oblique, with or without separation of rectus abdominis muscle from posterior rectus sheath
+<<p.884>>
+♦ Advancement for each hemi-abdomen (add 2 cm per side if separation of rectus abdominis muscle from posterior rectus sheath is also performed)39
+○ Epigastrium: 5 cm
+○ Umbilicus: 10 cm
+○ Suprapubic: 3 cm
+♦ Traditional components separation sacriﬁces most vascular perforators from the epigastric system, resulting in high rates of wound healing problems40
+♦ Perforator-sparing techniques decrease risk of dehiscence and seroma41
+○ Saulis et al: Access semilunar line from the midline through two subcutaneous tunnels, one superior and one inferior, sparing periumbilical perforators42
+○ Butler et al: Access semilunar line from the midline through one narrow tunnel below costal margin (Fig. 62.2)43
+○ Lowe et al: Access semilunar line through a separate lateral incision, and use endoscopic instruments to incise external oblique aponeurosis44
+Horizontal Vertical subcutaneous tunnel subcutaneous tunnel
+Midline defect Fig. 62.2 Horizontal and vertical subcutaneous
+Semilunar line access tunnels for minimally invasive anterior components separation.
+Rectus External abdominis oblique muscle muscle
+▶ Posterior components separation (transversus abdominis release) (Fig. 62.3)
+♦ Provides 8–12 cm of excursion per side45
+♦ Starts with retrorectus dissection, medial to intercostal nerves to the rectus muscle; posterior lamella of internal oblique aponeurosis is incised
+♦ Transversus abdominis muscle is then encountered and divided
+♦ Dissection is performed from medial to lateral between transversus abdominis muscle and transversalis fascia
+♦ Advantages of posterior components separation include preservation of the neurovascular supply to the rectus abdominis muscle, creation of large space for retromuscular mesh, and avoidance of subcutaneous dead space
+CAUTION: Separation of both anterior and posterior components cannot be performed on the same side.
+<<p.885>>
+Anterior rectus
+Linea semilunaris sheath
+Deep inferior Subcutaneous epigastric Skin tissue
+External oblique aponeurosis artery and veins Linea alba
+Intercostal Internal oblique nerves to aponeurosis rectus Rectus abdominus abdominus
+1
+External oblique 2 Posterior
+3 rectus
+Internal 4 sheath oblique
+Transversus 5 Periosteum abdominus Transversalis fascia
+Fig. 62.3 Technique for posterior components separation. 1: Entry into the retrorectus plane. 2: Dissection in the retrorectus plane with caution for the deep inferior epigastric vessels. 3: Incision of the posterior leaﬂet of the internal oblique aponeurosis medial to the intercostal motor nerves to the rectus muscle. 4: Dissection through the transversus abdominis muscle. 5: Dissection just deep to the transversus abdominis muscle and superﬁcial to the transversalis fascia.
+• Regional ﬂap
+Fascia of anterolateral thigh ﬂap can be used for fascial repair (usually in
+▶ addition to mesh reinforcement)46,47
+■ Defects involving skin, subcutaneous tissue, and musculofascial
+• Use a combination of the above techniques
+REINFORCEMENT MATERIALS
+■ Prosthetic materials48,49
+• Characteristics include:
+▶ Pore size: Aﬀects ﬁbrovascular ingrowth, tensile strength, and intensity of foreign body reaction while allowing ﬂuid drainage
+♦ Type I prosthetics: Macroporous materials
+♦ Type II: Uniformly microporous
+♦ Type III: Macroporous materials with multiﬁlamentous or microporous components
+♦ Type IV: Biomaterials with submicronic pore size (i.e., Silastic sheeting)
+▶ Number and composition of ﬁbers: Helps determine interstice size and material strength
+• Polyglactin 910 (Vicryl) or polyglycolic acid (Dexon)
+▶ Absorbable meshed alloplastic material
+▶ Provides excellent temporary coverage and support
+▶ Eventually result in hernia because of lack of permanence
+• Polypropylene
+▶ Nonabsorbable meshed alloplastic material
+▶ Microporous or macroporous
+▶ Lightweight, midweight, or heavyweight
+▶ Durable and strong
+▶ Promotes ﬁbrous ingrowth through its interstices
+▶ Can extrude, especially if thin soft tissue coverage
+<<p.886>>
+▶ Can cause enterocutaneous ﬁstulas, especially if not placed under mild tension (bowel erosion caused by folds)
+▶ Long-term disadvantages include stiﬀness with age that results in decreased abdominal wall pliability
+• Expanded polytetraﬂuoroethylene (ePTFE) (Gore-Tex)
+▶ Nonabsorbable, nonmeshed alloplastic sheet
+▶ Allows no ﬁbrous ingrowth (not meshed) and therefore does not incorporate (it encapsulates)
+▶ Easier removal
+▶ Soft and pliable
+▶ Causes fewer adhesions
+▶ Less adherent to bacteria
+▶ Does not allow egress of ﬂuid
+TIP: When using prosthetic mesh as an intraperitoneal underlay, omentum should be interposed between the bowel and the mesh.
+TIP: The mesh should be placed ﬂat, tightly, and without wrinkles.
+■ Prosthetic composite materials
+• Newer composite prosthetics combine absorbable and nonabsorbable materials or nonabsorbable materials with tissue-separating barrier materials to help reduce complications and better duplicate the physiology of the native abdominal wall
+• Vypro l/lI (Ethicon, Somerville, NJ)
+▶ Polypropylene with polyglactin-absorbable material used to improve handling and initial strength
+• Ultrapro (Ethicon)
+▶ Polypropylene with poliglecaprone 25-absorbable material used to withstand increased abdominal pressures and improve handling while leaving less foreign body material
+• Proceed (Ethicon)
+▶ Polypropylene composite with oxidized, regenerated cellulose for tissue separation
+• Supramesh (Genzyme, Framingham, MA)
+▶ Macroporous polypropylene-coated with bioresorbable sodium hyaluronate and carboxymethylcellulose, which aids in improving tissue separation
+• Bard Composix (Davol, a Bard Company, Warwick, RI)
+▶ Macroporous polyproylene bonded to ePFTE to allow ﬁbrous ingrowth
+• Macroporous polyester with polylactic acid microgrips (ProGrip; Covidien,
+Dublin, Ireland)
+▶ Resorbable microgrips adhere strongly to tissue50
+▶ Does not require suture ﬁxation
+▶ Ideal for retromuscular plane
+■ Biologic materials51,52
+• Human, porcine, and bovine acellular dermal matrices (ADMs) of various sizes and thicknesses are now commonly employed
+• General consensus is that they are best used in contaminated wounds in which prosthetic mesh should be avoided (although not FDA-approved for this purpose, so oﬀ-label use requiring appropriate informed consent)
+<<p.887>>
+• All undergo decellularization (reduces foreign body response)
+• Some are then dehydrated: It extends shelf-life, makes them easier to handle, and reduces extensibility
+• A few varieties then undergo artiﬁcial chemical cross-linking: It helps to control enzymatic degradation of the graft
+• Advantages:
+Host tissue remodeling: Incorporates into surrounding tissues by ingrowth
+▶ of ﬁbrocollagenous tissue and blood vessels while it degrades
+▶ Resist infection: Thought to be better suited for use in contaminated wounds. Mesh exposure can be managed with local wound care (as opposed to removal)
+▶ Produce fewer visceral adhesions compared with prosthetics, allowing their placement directly onto bowel
+• Disadvantages:
+▶ High cost
+▶ Propensity to stretch with time
+• In a systematic review of biologic meshes published by Janis et al,53 rates of hernia recurrence when using ADMs varied widely (from 0 to 80%), with the highest rates occurring when ADM was used as a bridging technique
+• At present, no clear data exist to support the superiority of one material in VHR
+• Acellular human dermis (AlloDerm; LifeCell, Branchburg, NJ)
+▶ Noncross-linked, freeze-dried cadaveric dermis
+▶ Very high rate of bulge and hernia recurrence when used as an interposition bridge54,55
+• Acellular bovine dermis (SurgiMend; TEI Biosciences, Boston, MA)
+▶ Noncross-linked fetal bovine dermal collagen (reported to have higher proportion of type III collagen)
+▶ Requires rehydration before use (approximately 60 seconds in normal saline solution)
+• Noncross-linked acellular porcine dermis (Strattice; LifeCell. XenMatrix; Davol
+Inc, Warwick, RI)
+▶ Noncross-linked porcine dermis
+▶ Requires rehydration before use (approximately 2 minutes in normal saline solution)
+• Cross-linked acellular porcine dermis (Permacol; Covidien, Mansﬁeld, MA)
+▶ Undergoes chemical cross-linking, which inhibits degradation but reduces revascularization
+▶ Ready to use when opened
+• Porcine small intestine mucosa (Surgisis Biodesign; Cook Surgical,
+Bloomington, IN)
+▶ Requires rehydration before use
+■ Mesh choice
+• Recommendations of the VHWG regarding the choice of repair material in the repair of incisional ventral hernias, based on hernia grade21:
+▶ Grade 1: Choice of repair material based on surgeon’s preference and patient factors
+▶ Grade 2: Increased risk of SSO suggests additive risk in use of synthetic repair materials and a potential advantage for appropriate biologic reinforcement
+<<p.888>>
+Grade 3: Synthetic repair material generally not recommended; potential
+▶ advantage for biologic repair material
+▶ Grade 4: Synthetic repair material not recommended; biologic repair material should be considered (or staged approach)
+■ Mesh position55,56
+• Regardless of mesh position, need at least 3–5 cm of overlap between material and fascia
+• Intraperitoneal underlay: Deep to the fascial repair (Fig. 62.4)
+▶ Mesh is forced to adhere to the undersurface of the abdominal wall through intra-abdominal pressure (Law of LaPlace)
+▶ Use percutaneous, transfascial sutures for mesh ﬁxation to avoid skin undermining17
+A
+B
+C
+Fig. 62.4 A, Mesh placement in overlay position. B, Mesh placement in intraperitoneal underlay position. C, Mesh placement in retrorectus position. (Reproduced from Losken A,
+Janis JE. Advances in Abdominal Wall Reconstruction.New York: Thieme Medical, 2013.)
+<<p.889>>
+• Retrorectus: Ideal plane that protects the mesh from outside environment, and protects intra-abdominal contents from mesh (Fig. 62.4)
+▶ Use percutaneous, transfascial sutures for mesh ﬁxation to avoid skin undermining17
+▶ Ideal plane for the use of self-gripping mesh50
+• Overlay: Superﬁcial to the primary repair or fascial edges57 (Fig. 62.4)
+▶ High rate of seroma
+▶ Mesh at risk of exposure in case of wound healing problems
+• Interpositional bridge: Sutured as a bridge between the fascial edges of the hernia defect (Fig. 62.5)
+▶ High rate of recurrence and bulge54,58
+Rectus abdominis muscle
+Skin/ Subcutaneous tissues
+Mesh
+Peritoneum
+Fig. 62.5 Mesh placement as interpositional bridge. (Reproduced from Losken A, Janis JE.
+Advances in Abdominal Wall Reconstruction. New York: Thieme Medical, 2013.)
+SKIN AND SUBCUTANEOUS TISSUE MANAGEMENT
+■ Resect any undermined skin with marginal blood supply (without causing undue tension on closure)59
+■ Depending on pattern of skin excess, may need vertical panniculectomy, ﬂeur-de- lis panniculectomy, or Mercedes panniculectomy54,60
+■ Place progressive tension sutures to reduce tension on skin closure, and to lower risk of seroma61,62
+POSTOPERATIVE CARE
+■ Abdominal binder to provide comfort62
+• Not shown to lower seroma or recurrence rates63–65
+■ Sequential compression devices and early ambulation (evening of operation) to reduce risk of venous thromboembolism64,66
+■ Epidural analgesia and multimodal analgesia to optimize patient comfort, decrease narcotic usage, and reduce pulmonary and other complications67
+■ Aggressive respiratory care and incentive spirometry starting in postoperative care unit64,68,69
+■ Avoidance of strenuous activities or heavy lifting
+■ Strip closed-suction drains frequently, and maintain them until output is ≤20 cc/ day for two consecutive days with the patient ambulatory70
+<<p.890>>
+COMPLICATIONS
+■ Surgical-site occurrences
+■ Recurrence
+■ Cardiac, pulmonary, or other end-organ dysfunction
+■ Enterocutaneous ﬁstula
+■ Abdominal compartment syndrome
+• Can be predicted intraoperatively if peak airway pressure increases by
+≥12 cm H2O from baseline, or if plateau pressure increases by ≥4.4 cm H2O from baseline17,71
+■ Recurrence
+KEY POINTS
+☑ Preoperative patient optimization, wound bed preparation, and risk stratiﬁcation maximize surgical outcomes.
+☑ Primary fascial reapproximation with reinforcement is crucial to successful hernia repair.
+☑ Delayed reconstruction is advised in the setting of gross contamination.
+☑ Patients at risk of infection should undergo fascial reinforcement with biologic materials.
+☑ Components separation and newer technical adjuncts/variants are highly useful to achieve primary facial closure.
+☑ Care should be taken to minimize skin undermining in order to preserve vascularity and avoid dead space.

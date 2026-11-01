@@ -1,0 +1,115 @@
+### Op Tech ch. P7-45: Lymphaticovenous Anastomosis (PDF pp.6059-6070, optech3)
+<<p.6059>>
+Section VI: Lymphedema
+45 Lymphaticovenous
+CHAPTER
+Anastomosis
+Ann-Charlott Docherty Skogh and Martin Halle
+DEFINITION
+■ Lower extremity lymphedema can either be primary, occurring as a structural or anatomical birth defect, or secondary following surgery and/or radiotherapy, trauma, infection, and other causes.
+■ Chronic lymphedema is a progressive condition where tissue remodeling lead to fibrosis and fat deposition if not treated adequately.
+■ Lymphedema can be severely disabling and affect the patient’s daily life with difficulties in range of motion, fitting into normal clothing, and can also cause psychological distress.
+ANATOMY
+■ The lymphatic system is composed of collecting vessels and lymph nodes.
+■ The lymphatic system of the lower extremities includes a superficial and a deep system divided by the muscle fascia-aponeurosis. Perforating lymphatic vessels interconnect both systems.
+■ The superficial system includes the interfascial and epifascial subsystems, where the latter is the most superficial one, located between the skin and the saphenous fascia (FIG 1).
+<<p.6060>>
+FIG 1 • A. The lymphatic vessels of the lower limb drain into the inguinal and pelvic system and proximally to cisterna chyli. B. The sub- and intradermal lymph capillaries drain into deeper lymphatic collectors located below the dermis.
+PATHOGENESIS
+■ Lymphedema can be primary, occurring as a structural or anatomical birth defect in which genetics seem to play a major role. Secondary lymphedema may occur after surgery and/or radiotherapy, trauma, infection, and other causes. Lymphatic filariasis following infection of invading pathogens is globally the most common cause of secondary lymphedema.1
+■ The transport capacity of lymphatic drainage may be reduced by damage that further affects the homeostasis of the interstitium, including both the cellular and extracellular compartments.
+<<p.6061>>
+■ Lymphostasis with fluid accumulation in the tissues leads to inflammation and subsequent tissue remodeling of skin and subcutaneous tissues with fibrosis and fat deposition.
+NATURAL HISTORY
+■ Untreated lymphedema tends to deteriorate with time, leading to fibrosis and fat deposition that occur at later stages. Inflammatory changes make the patient susceptible to recurrent episodes of erysipelas and cellulitis.
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ Initially, there is a phase with reduced transport capacity without clinical swelling.
+■ Stage 1 lymphedema includes pitting edema that subsides with limb elevation, whereas elevation is not effective in stage 2, when fibrosis of the tissues may already be seen.
+■ Stage 3 includes increasing volume of the extremity with congestive dermatitis, trophic skin, and fat deposition.2
+■ A pitting test shall be performed with pressure applied to the affected area (ideally over the tibial bone) for at least 60 seconds with the examiners fingers.
+The absence of pitting confirms tissue remodeling and fat deposition, where lymphaticovenular anastomoses may be less successful and suction-assisted lipectomy shall be considered.3
+IMAGING
+■ Imaging methods for lymphedema include radionuclide lymphoscintigraphy, indocyanine green (ICG) lymphography, and magnetic resonance lymphangiography.
+■ Lymphoscintigraphy can indicate the location of lymph collectors, but does not provide information about specific areas of occlusion.2
+■ ICG lymphography, on the other hand, visualizes real-time superficial lymph flow without radiation exposure.4
+<<p.6062>>
+00:00 / 00:00
+Video p7-c045
+■ ICG lymphographic patterns are categorized from normal linear pattern (stage
+0) to abnormal dermal backflow patterns; splash (stage I), stardust (stages II–
+IV), and diffuse stardust (stage V) patterns with lymphedema progression of the lower extremity5 (FIG 2).
+DIFFERENTIAL DIAGNOSIS
+■ Venous insufficiency
+■ Deep vein thrombosis
+■ Thrombophlebitis
+■ Erysipelas
+■ Renal failure
+■ Cardiac failure
+■ Neurofibromatosis
+■ Lymphangioma
+■ Others
+<<p.6063>>
+FIG 2 • A. Right leg lymphedema. B,C. ICG images illustrating different flow patterns. Linear pattern (D), stardust pattern (E), and diffuse pattern as described by
+Narushima M, Yamamoto T, Ogata F, et al.
+NONOPERATIVE MANAGEMENT
+■ Decongestive physiotherapy and compression garments have been the most common nonsurgical treatment methods in reducing edema volumes, although they are not curative.
+SURGICAL MANAGEMENT
+■ Surgical treatment of lymphedema includes debulking surgery, suction- assisted lipectomy, vascularized lymph node transfer, and lymphaticovenular, lymphaticovenous, and lymphatico-lymphatic anastomosis.6
+■ Suction-assisted lipectomy is usually performed for late lymphedema, when edematous tissues has remodeled to adipose tissue, without remaining signs of pitting edema. However, there is still a lack of consensus whether vascularized lymph node transfer or lymphaticovenous anastomosis is the primary choice in pitting lymphedema.
+■ Surgical treatment of lymphedema with lymphaticovenular anastomosis has recently gained popularity due to better imaging systems together with recent technical advances in supramicrosurgery, including high magnification
+<<p.6064>> operative microscopes and supramicrosurgical instruments.7,8
+Preoperative Planning
+■ Positive pitting test is of paramount importance for the prognosis, because the absence of pitting may reveal a certain degree of irreversibility of the lymphedema.
+■ Lymphoscintigraphy facilitates confirmation of the diagnosis.
+■ ICG lymphography is commonly performed using a photodynamic eye (PDE) camera (Hamamatsu Photonics, K.K, Hamamatsu, Japan), ideally in an outpatient setting for patient selection and subsequently repeated perioperatively.
+■ Preoperative markings of linear flow as well as dermal backflow areas, based on ICG imaging, facilitate selection of anatomical sites for multiple LVAs.
+Positioning
+■ The patient is usually positioned supine or in a unilateral “frog-leg” position for better access to medial structures, depending on results from preoperative
+ICG imaging.
+Approach
+■ The procedure may be performed under local anesthesia, whereas general anesthesia is recommended if any movement during surgery is to be avoided.
+■ The use of two or three microscopes can facilitate the performance of multiple anastomoses.
+TECHNIQUES
+■ Lymphaticovenous Anastomosis
+■ A volume of 0.3 to 1.0 mL ICG (Pulsion Medical Systems SE, Feldkirchen,
+Germany, 5 mg/mL) is injected intradermally into the first web space of the affected leg to locate lymphatic vessels suitable for anastomosis (TECH FIG
+1A,B). Similarly, the technique can be used for upper extremity lymphedema, performed with intradermal injection into the first and fourth web space.
+■ A linear flow pattern segment confirmed by ICG lymphangiography is
+<<p.6065>> chosen (TECH FIG 1C,D).
+■ A 15- to 30-mm incision transverse to the selected lymph vessel is performed into the deep layer of dermis. The remaining thickness of the dermis is gently dissected under meticulous hemostasis, avoiding injury to the subdermal lymphatic vessels and venules (TECH FIG 1E).
+■ If lymphatic vessels are difficult to locate, a complementary injection of 0.3- to 1.0-mL patent blue (Patentblau, Guerbet, Germany V, 25 mg/mL) can be administered intradermally, a few centimeters distal to the skin incision.
+■ Suitable subdermal venules (around 0.5 mm in diameter) are explored adjacent to the chosen lymphatic vessel (TECH FIG 1F).
+■ Preparation and alignment of vessels (TECH FIG 1G,H).
+■ A stent using 6-0 nylon suture that is placed into the lumen of the vessels may be used to facilitate anastomosis of the vessels, which range from 0.3 to
+0.8 mm (TECH FIG 1I,J).
+■ Patent blue or ICG lymphography can be used to confirm patency of LVA (TECH FIG 1K).
+■ The venules of choice may differ in diameter compared to the lymphatic vessels, where different types of anastomoses may be applied. The first choice is an end-to-end anastomosis. If a Y-shaped venule is available, both afferent and efferent lymphatic flow can be diverted into the same venule9 (TECH FIG 1L–P).
+TECH FIG 1 • A. Injection of indocyanine green into the first web space of the foot. B. ICG staining of lymphatic vessels in the foot as seen with PDE camera. C. Markings on the skin of the leg after injection of ICG. D. ICG staining of linear lymphatic vessels in the leg as seen with PDE camera. E.
+<<p.6066>>
+Incision of the skin showing subdermal venule (V) and lymphatic vessel (L). F. Preparation of venule (V) and lymphatic vessel (L) stained with patent blue. G.
+Preparation of venule (V) and lymphatic vessel (L) stained with patent blue with background to facilitate anastomosis. H. Aligning of vessels before suturing. I.
+Stent using 6-0 nylon suture to prevent back wall stitches. J. End-to-end lymphaticovenular anastomosis with 12-0 nylon sutures. Vessels with luminal diameter of approximately 0.5 mm. K.
+Lymphatic flow over anastomosis as shown by patent blue staining in lymphatic vessel and venule. L.
+Different types of lymphaticovenous anastomoses according to Narushima et al.9 (V) Venule or vein, (L) lymphatic vessel. M. Preparation of Y-shaped vein and lymphatic vessel. N,O. Coaptation of vein and lymphatic vessel with antegrade and (P) retrograde flow.
+<<p.6067>>
+<<p.6068>>
+PEARLS AND PITFALLS
+■ Choose small venules to avoid venous backflow.
+■ Tension-free anastomosis is of great importance due to the low-flow nature of lymphatic vessels and venules.
+■ Perioperative antibiotics are indicated due to long surgery time and an increased risk for erysipelas in lymphedema patients.
+■ The dorsum of the foot and lower leg are usually good locations to perform LVAs in the lower extremity. The lymphatic vessels are usually easy to find after examination with ICG, complemented with patent blue if necessary. The upper extremity presents a similar pattern, where it is easier to find suitable vessels on the dorsum of the hand and in the forearm compared to the upper arm.
+■ LVAs may be more difficult to perform in the thigh area due to the greater width of the epifascial compartment.
+<<p.6069>>
+POSTOPERATIVE CARE
+■ Low molecular weight heparin is indicated the first postoperative week due to immobilization during surgery.
+■ Postoperatively, the leg is kept slightly elevated at night and a low-pressure bandage is applied the day after surgery to avoid interstitial swelling.
+■ Postop day 1, the patient is allowed to ambulate with full weight bearing with a low-pressure bandage applied (about 30 mm Hg), but with reduced physical activity.
+■ Normal physical activity can be resumed after 3 weeks.
+OUTCOMES
+■ Several case reports of successful treatment of lower extremity lymphedema with LVAs are available, and multiple LVAs seem to be favorable.10
+■ Reduced number of episodes of erysipelas after LVAs has been reported.11
+■ The outcome of lower extremity LVAs has been less investigated as compared to upper extremity LVAs, and data from prospective, controlled studies are scarce.
+COMPLICATIONS
+■ Infections may occur in the postoperative period and shall be treated with antibiotics.
+■ Temporary local redness can occur due to venous backflow into the anastomosis.
+■ Deterioration of the lymphedema is a very rare complication, but can occur, after LVA surgery.

@@ -1,0 +1,71 @@
+## grabb9 p770 size 612x792
+  img 102,75,510,419
+  txt 101,427,510,439: FIGURE 26.1 CT images of a normal newborn cranium with widely patent
+## grabb9 p772 size 612x792
+  img 102,75,510,349
+  txt 101,357,510,370: FIGURE 26.3 Classification and causes of craniosynostosis in a prospectively
+## grabb9 p773 size 612x792
+  img 102,75,510,259
+  txt 101,267,510,279: FIGURE 26.4. Three-dimensional reconstruction of a patient at 8 years of age
+## grabb9 p774 size 612x792
+  img 102,75,510,416
+  txt 101,424,510,454: FIGURE 26.5 Before (left) and after (right) three-dimensional CT reconstructions of a patient shunted at 11 months of age. Note the postshunt CT
+## grabb9 p776 size 612x792
+  img 102,404,510,592
+  txt 101,600,510,613: FIGURE 26.6. Fundoscopy showing normal optic nerve (left) and papilledema
+## grabb9 p777 size 612x792
+  img 102,124,510,305
+  txt 101,313,510,326: FIGURE 26.7 Axial CT scan image (right) and intraoperative (left) appearance
+## grabb9 p781 size 612x792
+  img 102,75,510,247
+  txt 101,255,511,284: FIGURE 26.8. A and B. Harvest of particulate graft from the endocortical surface of the frontal bones.
+## grabb9 p782 size 612x792
+  img 102,75,510,533
+  txt 101,541,510,587: FIGURE 26.9. A. Three-dimensional CT reconstruction of a patient with sagittal craniosynostosis. B. Intraoperative markings, positioning, and technique for removal of the sagittal suture. C. Postoperative CT.
+## grabb9 p783 size 612x792
+  img 102,75,510,315
+  txt 101,323,510,336: FIGURE 26.10. Anteroposterior and lateral views of a spring-medicated
+## grabb9 p784 size 612x792
+  img 102,75,510,268
+  img 102,345,510,601
+  txt 101,276,510,306: FIGURE 26.11. A and B. Exposure of the entire cranium in the supine position. A. Lateral view. B. Top view.
+  txt 101,609,511,639: FIGURE 26.12. Preoperative (A) and immediate postoperative (B) pictures of a patient with sagittal craniosynostosis who underwent cranial vault reconstruction.
+## grabb9 p785 size 612x792
+  img 102,75,510,293
+  txt 101,301,510,331: FIGURE 26.13 Three-dimensional reconstruction showing the cuts and expansion for reconstruction of sagittal craniosynostosis.
+## grabb9 p786 size 612x792
+  img 102,75,510,226
+  txt 101,234,510,263: FIGURE 26.14. Three-dimensional reconstruction of a patient with metopic craniosynostosis.
+## grabb9 p787 size 612x792
+  img 102,75,510,210
+  txt 101,218,511,247: FIGURE 26.15. Patient with metopic craniosynostosis. A. Preoperative. B. Intraoperative exposure. C. Immediate postoperative.
+## grabb9 p789 size 612x792
+  img 102,75,510,484
+  txt 101,492,511,556: FIGURE 26.17 Preoperative three-dimensional CT reconstructions of a patient with left unilateral coronal craniosynostosis. Top: Preoperative images showing left frontal retrusion and orbital-facial asymmetry. Bottom: One year following endoscopic suturectomy and helmet therapy.
+## grabb9 p790 size 612x792
+  img 102,229,510,560
+  txt 101,568,508,581: FIGURE 26.18. Posterior view of a patient with right lambdoid craniosynostosis.
+## grabb9 p791 size 612x792
+  img 102,75,510,252
+  txt 101,260,510,290: FIGURE 26.19 Patient with left unilateral lambdoid craniosynostosis. Frontal (left) and posterior (right) three-dimensional CT scan reconstructions.
+## grabb9 p793 size 612x792
+  img 102,75,510,304
+  txt 101,312,510,341: FIGURE 26.20 Right posterior deformational plagiocephaly. Vertex (A) and posterior (B) views.
+## grabb9 p794 size 612x792
+  img 102,75,510,443
+  txt 101,451,395,464: FIGURE 26.21 Patient with deformational brachycephaly.
+## grabb9 p795 size 612x792
+  img 132,75,477,567
+  txt 101,575,502,587: FIGURE 26.22. Left-sided tangential flattening (deformational scaphocephaly).
+## grabb9 p796 size 612x792
+  img 102,401,510,594
+  txt 101,602,511,700: FIGURE 26.23 How plagiocephaly develops. Head position preference, almost invariably caused by congenital muscular torticollis, causes decreased head growth in the area of contact with the sleep surface and increased growth in areas where there is no contact. Over time, this displacement of cranial volume leads to cranial flattening and asymmetry affecting the face, ears, and forehead. (Illustrated by Esperanza Mantilla-Rivas, MD.)
+## grabb9 p798 size 612x792
+  img 102,435,510,646
+  txt 101,654,510,684: FIGURE 26.25. Patient with deformational plagiocephaly (A) after correction with an alternative sleep surface (B) .
+## grabb9 p799 size 612x792
+  img 102,407,510,683
+  txt 101,691,324,704: FIGURE 26.26 Patient with cranial orthotic.
+## grabb9 p801 size 612x792
+  img 200,75,410,567
+  txt 101,575,510,622: FIGURE 26.27 Teenager with untreated right deformational plagiocephaly. Top (left) and posterior (right) views. Note that the asymmetry is virtually impossible to visualize from a posterior view.

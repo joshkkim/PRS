@@ -1,0 +1,68 @@
+greens8:13:13.1 greens8 535 314,56,574,322 body=8.5 n=1
+greens8:13:13.2 greens8 535 314,404,574,646 body=8.5 n=1
+greens8:13:13.3 greens8 536 0,0,561,394 body=9.0 n=530
+greens8:13:13.4 greens8 537 46,56,572,271 body=9.0 n=3
+greens8:13:13.5 greens8 538 308,70,551,259 body=9.0 n=1
+greens8:13:13.6 greens8 540 0,0,88,43 body=9.0 n=1
+greens8:13:13.7 greens8 541 113,56,505,296 body=9.0 n=4
+greens8:13:13.8 greens8 541 46,389,302,496 body=9.0 n=1
+greens8:13:13.9 greens8 542 87,56,520,525 body=9.0 n=187
+greens8:13:13.10 greens8 543 167,0,612,347 body=9.0 n=256
+greens8:13:13.11 greens8 544 92,56,514,307 body=9.0 n=2
+greens8:13:13.12 greens8 544 39,109,584,523 body=9.0 n=27
+greens8:13:13.13 greens8 545 138,56,480,338 body=9.0 n=1
+greens8:13:13.14 greens8 546 0,0,88,43 body=9.0 n=1
+greens8:13:13.15 greens8 549 59,56,289,278 body=9.0 n=1
+greens8:13:13.16 greens8 550 46,56,560,179 body=9.0 n=3
+greens8:13:13.17 greens8 551 53,56,565,502 body=9.0 n=3
+greens8:13:13.18 greens8 552 78,300,315,560 body=8.0 n=1
+greens8:13:13.19 greens8 552 0,0,519,541 body=8.0 n=2
+greens8:13:13.20 greens8 553 47,56,571,445 body=9.0 n=4
+greens8:13:13.21 greens8 554 137,56,469,301 body=9.0 n=2
+greens8:13:13.22 greens8 555 340,56,548,308 body=9.0 n=1
+greens8:13:13.23 greens8 556 107,56,499,263 body=9.0 n=2
+greens8:13:13.24 greens8 556 323,319,553,548 body=9.0 n=1
+greens8:13:13.25 greens8 557 44,56,304,435 body=9.0 n=2
+greens8:13:13.26 greens8 558 43,56,563,265 body=9.0 n=4
+greens8:13:13.27 greens8 561 154,56,464,536 body=9.0 n=2
+greens8:13:13.28 greens8 562 107,56,499,373 body=9.0 n=4
+greens8:13:13.29 greens8 563 152,0,612,375 body=9.0 n=176
+greens8:13:13.30 greens8 563 113,65,507,571 body=9.0 n=262
+greens8:13:13.31 greens8 565 NOCAP
+greens8:13:13.32 greens8 566 52,56,555,421 body=9.0 n=8
+greens8:13:13.33 greens8 567 44,56,304,313 body=9.0 n=1
+greens8:13:13.34 greens8 567 NOCAP
+greens8:13:13.35 greens8 568 60,56,546,541 body=8.0 n=6
+greens8:13:13.36 greens8 570 NOCAP
+greens8:13:13.37 greens8 570 NOCAP
+greens8:13:13.38 greens8 570 NOCAP
+greens8:13:13.39 greens8 573 52,56,566,454 body=9.0 n=5
+greens8:13:13.40 greens8 574 58,56,548,665 body=8.0 n=7
+greens8:13:13.41 greens8 576 314,56,461,256 body=9.0 n=1
+greens8:13:13.42 greens8 578 299,56,475,205 body=9.0 n=1
+greens8:13:13.43 greens8 579 137,56,248,223 body=9.0 n=1
+greens8:13:13.44 greens8 579 80,279,298,488 body=9.0 n=1
+greens8:13:13.45 greens8 580 107,56,499,473 body=9.0 n=4
+greens8:13:13.46 greens8 581 145,0,612,234 body=9.0 n=57
+greens8:13:13.47 greens8 582 47,56,559,277 body=9.0 n=3
+greens8:13:13.48 greens8 584 NOCAP
+greens8:13:13.49 greens8 584 112,324,494,536 body=9.0 n=2
+greens8:13:13.50 greens8 586 NOCAP
+greens8:13:13.51 greens8 587 92,56,256,289 body=9.0 n=1
+greens8:13:13.52 greens8 588 152,56,256,283 body=9.0 n=1
+greens8:13:13.53 greens8 589 128,56,490,492 body=9.0 n=4
+greens8:13:13.54 greens8 590 152,56,454,311 body=9.0 n=2
+greens8:13:13.55 greens8 592 53,56,283,496 body=9.0 n=3
+greens8:13:13.56 greens8 593 113,56,505,448 body=9.0 n=4
+greens8:13:13.57 greens8 593 399,380,413,410 body=9.0 n=2
+greens8:13:13.58 greens8 594 50,56,556,266 body=9.0 n=3
+greens8:13:13.59 greens8 596 25,56,494,395 body=9.0 n=5
+greens8:13:13.60 greens8 596 NOIMG cap=Rect(42.0, 625.5563354492188, 296.2453308105469, 685.2202758789062)
+greens8:13:13.61 greens8 597 58,500,560,681 body=9.0 n=3
+greens8:13:13.62 greens8 598 324,56,552,471 body=9.0 n=2
+greens8:13:13.63 greens8 599 124,56,494,275 body=9.0 n=2
+greens8:13:13.64 greens8 599 314,320,574,556 body=9.0 n=1
+greens8:13:13.65 greens8 600 57,59,399,265 body=9.0 n=2
+greens8:13:13.66 greens8 601 122,56,496,458 body=9.0 n=2
+greens8:13:13.67 greens8 602 75,56,261,317 body=9.0 n=1
+greens8:13:13.68 greens8 602 75,384,261,638 body=9.0 n=1

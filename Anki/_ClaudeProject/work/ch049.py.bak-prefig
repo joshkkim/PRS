@@ -1,0 +1,33 @@
+import sys, os; sys.path.insert(0, os.path.expanduser("~/mnt/Anki/_ClaudeProject/scripts")); import upd
+SOURCES = ["Gap-check of the existing 219-note set against the fat grafting items in the ISE Skin, fat and cartilage, Cosmetic liposuction and abdominoplasty, Cosmetic facelift, Breast augmentation, Breast reconstruction, Eyelid and Lymphedema decks (2010-2024), and the Hoppe in-service review: Skin, fat and cartilage grafting"]
+I = " [ASPS in-service rationale]"; H = " [Hoppe in-service review]"
+XT = {}
+BR = "!!PSU::Board.Recall::Fat.Grafting"
+
+NEW = [
+dict(t="In Parry-Romberg syndrome, free tissue transfer waits until the disease has {{c1::stabilized}}, whereas fat grafting can begin while it is still active.",
+     x="fat grafting needs more procedures",
+     a="Free tissue transfer performed once the disease has stabilized has been shown to be a highly satisfactory correction. However, in recent years, fat grafting has become a more utilized option. Although more procedures are required, it can begin in younger patients even if the disease is still active."+I+"<br>In Perry-Romberg, only perform free tissue transfer once stabilized, prior to that -> fat grafting"+H, tags=[BR]),
+dict(t="The most common adverse outcome of fat grafting for progressive facial atrophy is {{c1::inadequate correction}} after a single procedure.",
+     a="Complication rates of fat grafting are low, especially when compared with complications of free tissue transfer for reconstruction of facial deformities. The most common adverse outcome of fat grafting is likely to be inadequate correction with a single-stage procedure."+I, tags=[BR]),
+dict(t="The most frequent mammographic finding after fat transfer breast augmentation is bilateral scattered {{c1::microcalcifications}}, followed by oil cysts.",
+     x="microcalcifications are a late evolution of fat necrosis, usually absent on early postoperative screening",
+     a="The most frequent mammographic finding in the breast parenchyma after augmentation mammaplasty with fat transfer is bilateral scattered microcalcifications followed by radiolucent oil cysts with or without microcalcification. Microcalcifications represent an evolution in the mammographic appearance of fat necrosis and are usually not present in early postoperative screening."+I, tags=[BR]),
+dict(t="Compared with fat grafting, gluteal silicone implants carry more perioperative complications, most commonly {{c1::wound dehiscence}}.",
+     x="wound dehiscence 9.6%, seroma 4.6%, infection 1.9%, hematoma 0.6%<br>more complications with subfascial than intramuscular or submuscular placement",
+     a="The use of silicone implants confers a greater risk for perioperative complications than fat grafting alone. The most common complication is wound dehiscence, which has been reported to occur in 9.6% of patients. Complications are more common after subfascial placement than after intra- or submuscular placement. Seroma, infection, and hematoma occur in 4.6, 1.9, and 0.6% of patients, respectively."+I, tags=[BR]),
+]
+
+UPD = {
+ "m2Ka8SXEv9": dict(add=dict(a="The most common complication of fat injection remains to be the resorption of the grafted fat, ranging from 30 to 70%."+I), tags_add=[BR]),
+ "j+Z4ZHT1Mp": dict(add=dict(a="Highest risk for blindness during fat injection is in the glabella"+H)),
+ "sW2fdgQZtx": dict(add=dict(a="Delivery of overly large amounts of fat into inadequate substrate can lead to inadequate revascularization and fat necrosis."+I+"<br>Injecting fat in too large of volumes will lead to localized fat necrosis"+H), tags_add=[BR]),
+ "bQUR3FahAx": dict(add=dict(a="Placement of the graft in multiple small aliquots increases the availability for vascularity, and creating a lattice-like framework when depositing the grafts avoids large-volume deposits. Placement of the grafts in a few large-volume deposits is avoided to minimize fat necrosis and creation of fatty oil cysts."+I), tags_add=[BR]),
+ "36zpcMgB99": dict(add=dict(a="Surgical technique recommendations for minimizing fatal pulmonary embolism include avoiding injecting into the muscle, using a single-hole cannula greater than 4.1 mm in diameter, avoiding downward angulation of the cannula, and only injecting when the cannula is in motion."+I)),
+}
+DUP_OK = []
+NOTES = [
+ "Gap-check only: the chapter already had 219 notes, 57 of them in-service pearls taken from the examination syllabi. Thirty fat grafting items across seven in-service decks were checked against the whole collection; four facts were missing.",
+ "Gluteal implant complications were filed here, as the alternative to gluteal fat grafting, because the fact was not carded under chapter 75.",
+ "No figures added: none of the new cards is in a figure-required category.",
+]

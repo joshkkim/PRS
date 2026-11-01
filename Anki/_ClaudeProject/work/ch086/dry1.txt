@@ -1,0 +1,20 @@
+figures: {'scope': ['grabb 86', 'janis 76', 'janis 77'], 'figures': 27, 'on_card': 23, 'omitted': 3, 'open': 1, 'existing_without_image': 46}
+tables: {'scope': ['grabb 86', 'janis 76', 'janis 77'], 'tables': 3, 'on_card': 3, 'omitted': 0, 'open': 0}
+ch086: NEW 50 (stem median 112, max 155) | UPDATED 110 (text-changed 0) | FAILS 10 | WARN 4
+UPD Vmn10hS8dW sub: '<b>Table 86.3. Acceptable angulation for metacarpal fractures (degrees).</b><br><table border="1" cellpadding="3" style="border-collapse:collapse;"><tbody><tr><th>Digit</th><th>Neck</th><th>Shaft</th></tr><tr><td>Index</td><td>10</td><td>10</td></tr><tr><td>Middle</td><td>20</td><td>20</td></tr><tr><td>Ring</td><td>30-40</td><td>30</td></tr><tr><td>Small</td><td>50-60</td><td>40</td></tr></tbody></table>' not found in field g
+NEW#1 D1 no figure on the card (textbook, then web, then generated - section 7.0; last resort Needs.Figure + a NOTES line): The fixation construct that gives absolute stability and primary bone healing without callus is the lag screw.
+NEW#3 D1 no figure on the card (textbook, then web, then generated - section 7.0; last resort Needs.Figure + a NOTES line): A pulseless but well-perfused hand after reduction of a pediatric supracondylar fracture is managed by observation.
+NEW#10 D1 no figure on the card (textbook, then web, then generated - section 7.0; last resort Needs.Figure + a NOTES line): A dorsal thumb MCP dislocation is reduced by gentle hyperextension with direct pressure on the dorsal base of the proximal phalanx.
+NEW#11 D1 no figure on the card (textbook, then web, then generated - section 7.0; last resort Needs.Figure + a NOTES line): In a complete thumb UCL tear, the adductor aponeurosis can become interposed between the ligament and the bone.
+NEW#12 D1 no figure on the card (textbook, then web, then generated - section 7.0; last resort Needs.Figure + a NOTES line): PIP joint arthrodesis angles from the index to the small finger are 40, 45, 50, and 55 degrees.
+NEW#13 D1 no figure on the card (textbook, then web, then generated - section 7.0; last resort Needs.Figure + a NOTES line): MCP joint arthrodesis angles are 15 degrees for the thumb and 25, 30, 35, and 40 degrees from the index to the small finger.
+NEW#14 D1 no figure on the card (textbook, then web, then generated - section 7.0; last resort Needs.Figure + a NOTES line): In a jersey finger with a bony fragment, the fragment is held in place by the A4 pulley.
+NEW#15 D1 no figure on the card (textbook, then web, then generated - section 7.0; last resort Needs.Figure + a NOTES line): A thumb UCL injury with under 30 to 35 degrees of laxity under load is treated with 4 weeks of immobilization.
+FIG open janis3:76:76.15 p1117: Hook-plate ﬁxation. (Adapted
+NEW#16 sim 0.76 vs Vmn10hS8dW: Acceptable angulation for a metacarpal neck fracture is 20° in the middle finger and 30-40° in the ring finger.
+       existing: acceptable angulation for a metacarpal neck fracture of the small finger is 5060
+NEW#17 sim 0.74 vs nQdqXm+ttB: Acceptable angulation for a metacarpal shaft fracture is 10° in the index finger and 20° in the middle finger.
+       existing: acceptable angulation for a metacarpal neck fracture of the index finger is only 10
+NEW#18 sim 0.72 vs Vmn10hS8dW: Acceptable angulation for a metacarpal shaft fracture is 30° in the ring finger and 40° in the small finger.
+       existing: acceptable angulation for a metacarpal neck fracture of the small finger is 5060
+FIG 46 existing chapter notes still have no image (rerun: attach one or tag Needs.Figure): IQj/tB9X9j Dd2rCUdfoI +ShQyJg/u3 Ue1FCi9lu+ 8PhD9DjXsY WKpgkqYaEk YDfCCrtc/m DUSoVoS1ZQ 06Q0iTQyMs M98uFAnEV5 ddacZqSoHS lrwRxhFkbo kixWjBCddP cBauPLnsSS FmxwlyDDDt yrYGH71R6i uujDGThYS2 LG9R/WQ+Uk q0tXGOuOR/ 9TgwvoEKvx CDiiLtDi1h wyrGC6mgmb MIvTtRbhql GvlaT4ZHLH ie5h5OcfJP kFQN7C3oIj VjLNktuP07 HFK1FsM++O FCFGjWa5uE l8pvvO6Gnz iQ6ybxPJdJ cOqkjtDnNw 0MrfPN6VU0 B6rdJc8qwq lb3bXEKmr5 iI/6RIZeWn A7aSzWvTPd JkgQK3Rm0f Njc9P0859F 84nEuC+iMt

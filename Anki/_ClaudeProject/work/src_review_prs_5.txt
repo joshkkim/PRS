@@ -1,0 +1,297 @@
+### Review of PRS ch. 5: Craniofacial Trauma (PDF pp.53-60, review_prs)
+<<p.53>>
+SECTION 1 Craniofacial, Head, and Neck
+5
+Craniofacial Trauma
+Donald W. Buck II, M.D. FACS
+5. Presence of facial laceration warrants thorough facial nerve exami-
+GENERAL ANATOMY nation
+1. Facial buttresses: provide structural support to the facial skeleton. • Ask the patient to elevate their brow, close eyes, smile, evert the
+Stability of buttresses is critical for maintenance of skeletal integrity, lower lip, and purse lips facial width and height, and balance of forces (Fig. 5.1). • Intact facial nerve motor function on exam obviates the need
+• Vertical buttresses (four) for facial nerve exploration
+• Nasomaxillary 6. Presence of cheek laceration warrants evaluation for concomitant
+• Zygomaticomaxillary parotid duct (Stensen duct) injury
+• Pterygomaxillary • The course of the parotid duct (approximately 5 cm in length)
+• Mandibular ramus and condyle loosely follows a line drawn from the lower margin of the
+• Horizontal buttresses (four) concha to midway between the red margin of the upper lip
+• Supraorbital rim and the ala of the nose
+• Infraorbital rim (upper transverse maxillary) • The papilla of the duct can be found within the mucosa of the
+• Nasal floor and maxillary alveolus cheek at the level of the second maxillary molar
+• Mandibular arch • Diagnosis of parotid duct injury
+2. Scalp layers • Cannulation of the intraoral papilla and subsequent saline (or
+• Skin methylene blue) flush: presence of fluid rush or methylene blue
+• Subcutaneous fat within the laceration during the flush is consistent with injury
+• Galea aponeurosis • Treatment of parotid duct injuries
+• Loose areolar tissue • Distal duct injuries can be treated with silastic stenting or
+• Layer at which traumatic avulsion injury occurs intraoral drainage
+• Pericranium • Proximal duct injuries can be treated with direct repair over a stent or ligation (if repair is impossible)
+• Ligation often leads to atrophy of the parotid gland but
+PREOPERATIVE CONSIDERATIONS can also result in sialocele formation
+1. Airway, breathing, circulation (ABC), and trauma resuscitation • Complications following duct repair include sialocele or
+2. In high-energy injuries (e.g., motor vehicle collisions, “whiplash” cutaneous fistula injuries, facial injury from relatively fixed object), concomitant • Diagnosis of these complications can be confirmed by cervical spine injury should be ruled out measuring aspirate for amylase (!1000 U/L)
+• Reported incidence of 5% to 15% • Initial treatment of these complications is conservative:
+3. Operating room airway control is important when planning fixation pressure dressings, repeated aspirations, limited oral intake, of fractures and medication to reduce salivary flow
+• In the setting of nasal, midface, and mandibular fractures, • Most complications resolve within 2–3 weeks tracheostomy should be considered 7. Presence of laceration or injury near medial canthus warrants
+• For mandible fractures, nasotracheal intubation is preferred concomitant evaluation for canalicular injury
+• Nasotracheal intubation is contraindicated in the presence • Patency investigation of the lacrimal system typically involves a of concomitant basilar skull fracture Jones test:
+4. Increased patient age (!65 years) has impact on risk of morbidity, • Jones I: evaluates lacrimal flow under normal physiologic mortality, and associated injuries conditions
+• Elderly patients noted to have longer hospital length of stay, • Fluorescein dye placed in the conjunctival sac and cot- greater need for assistance upon discharge, more severe injuries ton-tipped applicator is placed into the inferior nasal including higher likelihood of limb and spine fractures, and a meatus near the nasolacrimal ostium. The cotton-tipped much higher mortality applicator is inspected for fluorescein at 2 and 5 minutes
+39
+<<p.54>>
+40 SECTION 1 Craniofacial, Head, and Neck
+A B
+Fig. 5.1 (A) Horizontal and (B) vertical facial buttresses. (Reprinted from Goldenberg DC, Alonso N, Ferreira
+MC. Chapter 48: Facial trauma. In: Guyuron B, Eriksson E, Persing JA, et al., eds. Plastic Surgery: Indications and Practice. Philadelphia Elsevier; 2009:619–644.)
+• Fluorescein present at inferior meatus: patent cana- 3. Injury pattern, nasofrontal duct (or NFOT) function, and presence licular system (positive test) or absence of cerebrospinal fluid (CSF) leak dictates general man-
+• Fluorescein not present at inferior meatus (negative agement algorithms (Fig. 5.2). test): move on to Jones II • Associated with high risk of intracranial injury (45%–65%)
+• Jones II: residual fluorescein is flushed from the conjunctival 4. Isolated anterior table fractures sac with clear saline to see if there is reflux of fluorescein • Nondisplaced (patent nasofrontal duct): no operative treat-
+• Fluorescein-stained saline present at inferior meatus: ment warranted unless cosmetic concerns; consider antibiotic suggests patency of upper lacrimal system (positive test) prophylaxis
+• Unstained saline recovered from the nose: indicates no • Displaced: open reduction and internal fixation (ORIF) for entry of fluorescein into the lacrimal sac implying partial improved contour obstruction of puncta, or canaliculi (negative test) • Fracture with involvement of the nasofrontal duct: obliteration
+• Treatment of canalicular interruption: placement of silicone of the nasofrontal duct and sinus stent for 3–6 months 5. Posterior table fractures
+• Nondisplaced posterior table fractures: no operative fixation warranted; antibiotic prophylaxis, observation for CSF leak
+FRONTAL SINUS AND FRONTAL BONE FRACTURES • Displacement of fractures by 1 table width or greater: many advo-
+1. Frontal sinus development cate for cranialization of the sinus (removal of posterior table and
+• Absent at birth sinus mucosa) with obliteration of the nasofrontal duct
+• Begins to develop at age 2 • Significant displacement of both the anterior and posterior
+• Appears on radiographs near age 7 tables: cranialization of the sinus with obliteration of the naso-
+• Fully developed at age 15 frontal duct
+2. Frontal sinus anatomy • Fracture with involvement of the nasofrontal duct: obliteration
+• Anterior “table” of the nasofrontal duct and cranialization depending on the
+• Forms part of the forehead, brow, and glabella degree of comminution and/or displacement
+• Most resistant facial bone to fracture 6. Nasofrontal duct injury
+• Thickness or width can range from 4 to 12 mm • Warrants operative treatment with removal of sinus mucosa
+• Posterior “table” and duct obliteration. If posterior table is also involved, see
+• Adjacent to the dura and cranial fossa recommendations above for general cranialization indications
+• Thickness or width can range from 0.1 to 4.8 mm • Obliteration can be accomplished with vascularized soft-tissue
+• Nasofrontal duct (also known as frontonasal duct or nasofrontal (e.g., pericranium) flaps, cancellous bone, muscle, fat, and/or outflow tract [NFOT]) synthetic bone cements
+<<p.55>>
+CHAPTER 5 Craniofacial Trauma 41
+• Typically occurs in patients with untreated frontal sinus
+Frontal Sinus Fracture fractures with missed nasofrontal duct injury
+• Can also develop after treatment/obliteration of the sinus secondary to retained sinus mucosa
+7. CSF leak
+• Greater risk leak with posterior table fractures displaced ! 1 ta-
+1. Cranialization Criteria ble width because of higher risk for associated dural tear a. Severe posterior wall fx
+• Diagnosis b. CSF leak >1-2 weeks c. Craniotomy o/w indicated • Clear appearing fluid
+• Positive beta-2 transferrin test (“send out test”); most reliable
+• “Halo” sign
+• Place a drop of fluid on filter paper. The CSF fluid will
+Yes No diffuse faster than blood and give the appearance of a
+“halo” around a center stain.
+• Elevated glucose on fluid chemistry
+• CSF rhinorrhea is caused by a fracture of the cribriform plate
+Cranialization with underlying dural injury
+• Treatment options
+• Observation with head elevation ! 30 degrees, bed rest, and antibiotics
+• If CSF leak lasts ! 4 days, a lumbar drain can be placed
+2. Obliteration Criteria • If CSF leak lasts ! 7–10 days, despite lumbar drainage, pro- a. NFOT obstruction suspected ceed to craniotomy, dural repair, and treatment of frontal b. Severe medial sinus fx sinus injury (obliteration vs. cranialization) c. Severe sinus floor fx d. Severe ethmoid fx
+ORBITAL FRACTURES
+1. Commonly occur after assault, falls, or motor vehicle collisions.
+The maxillary bone is the most commonly affected bone in isolated
+Yes No orbital fractures
+2. A direct blow to the orbit typically results in force transmission and dissipation of the acute increase in intraorbital pressure through the
+Obliteration weak points within the orbital framework (e.g., lamina papyracea, medial orbital wall, orbital floor; Fig. 5.3)
+3. In the trauma setting, orbital fractures are often associated with concomitant zygoma and midface and nasal fractures
+4. Fractures of the orbit require careful examination to rule out en- trapment of extraocular muscles, direct trauma to the globe, and/
+3. Reconstruction Criteria or optic nerve injury a. Severely displaced anterior table fracture • An ophthalmology exam is generally warranted for all orbital b. Comminuted fx fractures
+• Entrapment of the inferior rectus requires emergent operative treatment, especially in the pediatric population
+• Delayed repair of entrapment in the pediatric population
+Yes No (typically ! 72 hours) can result in permanent visual deficit
+Reconstruction: Observation
+ORIF/mesh
+Frontal
+Fig. 5.2 Frontal Sinus Fracture Treatment Algorithm. CSF, cerebrospinal
+Roof fluid; fx, fracture; NFOT, nasofrontal outflow tract; ORIF, open reduction and internal fixation; o/w, otherwise. (Reprinted from Echo A, Troy JS, Hollier LH. Medial
+Frontal sinus fractures. Semin Plast Surg. 2010;24(4):375–382.) Sphenoid wall
+Lacrimal Lateral wall
+Maxilla Floor
+• Pericranium and cancellous bone are preferred
+• Free fat and muscle grafts are associated with high rates of Zygoma Ethmoid necrosis and resorption Fig. 5.3 Surgical Anatomy of the Orbits. (Reprinted from Goldenberg
+• Mucocele DC, Alonso N, Ferreira MC. Chapter 48: Facial trauma. In: Guyuron B,
+• Sterile fluid-filled cyst Eriksson E, Persing JA, et al., eds. Plastic Surgery: Indications and Prac-
+• Can become infected (mucopyocele) tice. 1st ed. Elsevier; 2009:619–644.)
+<<p.56>>
+42 SECTION 1 Craniofacial, Head, and Neck
+5. Fractures of the orbital rim can be repaired with titanium plates • Diagnosis: cerebral angiogram
+6. Orbital floor reconstruction can be performed with titanium mesh • Treatment: embolization plates, porous polyethylene mesh plates (e.g., Stryker MEDPOR), 8. Approaches and/or autogenous bone grafts • Transconjunctival
+• Forced duction testing should be performed at the conclusion • No external scar of fixation to rule out entrapment or restriction of the orbital • Can use pre- or postseptal dissection to orbital floor contents by the reconstruction • Can be extended medially (transcaruncular) or laterally (lateral
+7. Preoperative considerations canthotomy)
+• Absolute indication for orbital floor repair: floor defect ! 50% • Transcaruncular approach allows access to the medial of the floor, entrapment of inferior rectus muscle, enophthal- orbital wall mos ! 2 mm • Approach is through the medial conjunctiva, be-
+• Entrapment with vagal symptoms including nausea, vomiting, tween the orbital septum and Horner’s muscle, to the and bradycardia (oculocardiac reflex) requires emergent op- periosteum of the posterior lacrimal crest erative fracture repair • Subciliary
+• Entrapment of inferior rectus with minimal displace- • Well-hidden scar ment on computed tomography is a “trapdoor” fracture • Potential for ectropion
+• The inferior rectus and inferior oblique muscle are the • Subtarsal (midlid) most common extraocular muscles to be entrapped • Potential for scar visibility
+• Enophthalmos is caused by an increase in orbital volume. It • Potential for ectropion may not be evident in the acute period due to periorbital • Rim incision edema • Poorest cosmesis but best exposure for entire infe-
+• Diplopia in the absence of bony displacement or entrapment rior orbital rim can be observed (often due to edema) and repair can be per- • Lateral brow formed at a later time if indicated • For access to lateral orbital rim and zygomatico-
+• Traumatic optic neuropathy has been reported in 2% to 5% of frontal (ZF) suture patients with severe facial trauma 9. Complications
+• Marcus Gunn (MG) pupil: abnormal pupil dilation in the • Vertical dystopia: abnormal vertical position of the globe within presence of light the orbit
+• Indicative of optic nerve injury anterior to the optic • In the acute period, it warrants evaluation of hardware place- chiasm ment and likely return to the operating room for hardware
+• Diagnosed by “swinging flashlight test” repositioning
+• A flashlight is moved back and forth from eye to eye, • Enophthalmos: posterior displacement of the globe within the and the pupillary response is observed orbit
+• The normal response for light in one eye is con- • If this occurs in the acute period, it may be treated by reposi- striction of both pupils, and dilation of both eyes tioning hardware. In the chronic setting, orbital reconstruction when the light is taken away (consensual light with osteotomies is required reflex) • Chemosis: edema of the conjunctiva
+• In an abnormal response (MG pupil), light in the • Ectropion: eversion of the lid unaffected eye will cause constriction of both • Most common with cutaneous lower lid approaches (e.g., pupils, but light in the affected eye will not result subciliary) in pupil constriction • Acute treatment: lid massage and lubricating eye drops
+• Symptoms: vision complaints with diminished color per- • If there is no improvement after 6 months, consider operative ception repair techniques with lamellar release and replacement (e.g.,
+• Most common etiologies: shear force injury, fracture frag- scar release and skin grafting for anterior lamella cicatrix) ment impingement, thrombosis of retinal artery, and retinal detachment
+ISOLATED NASAL FRACTURES
+• Emergent ophthalmology consult warranted with the following symptoms on presentation: 1. One of the most common fractures of the facial skeleton
+• Blindness, hyphema, blurred vision, eye pain, globe rupture, 2. Often presents with a forceful blow to the nose, with deviation, or retrobulbar hematoma pain, and swelling
+• Hyphema: the presence of blood in the anterior chamber 3. Septal fracture and hematoma can occur of the eye • Septal hematoma is an emergency and should be drained imme-
+• Retrobulbar hematoma/orbital hemorrhage: bleeding diately with postdrainage quilting sutures, packing, antibiotics, posterior to septum, resulting in elevated intraocular and follow-up pressure, pain, and loss of vision • Untreated septal hematoma can result in nasal airway obstruc-
+• Requires urgent (bedside) lateral canthotomy/cantholysis tion, infection, septal perforation, and loss of dorsal support or to relieve pressure saddle nose deformity
+• Posttraumatic carotid-cavernous fistula: abnormal fistula that 4. Closed reduction is often performed using a butter knife and an can form between the internal carotid artery and cavernous outward directed force sinus after a basilar skull fracture • Often delayed for 3 to 5 days in the setting of swelling
+• Symptoms: pulsatile proptosis, ocular and orbital erythema, • Should not include nasal osteotomies because of risk for nasal chemosis, diplopia, headaches, and visual loss collapse and airway obstruction
+<<p.57>>
+CHAPTER 5 Craniofacial Trauma 43
+Type I Type II Type III 2. Zygoma anatomy
+• Inferior orbital rim
+• ZF suture
+• Zygomaticomaxillary buttress
+• Zygomaticotemporal suture (arch)
+• Zygomaticosphenoid junction (fusion with greater wing of the sphenoid to form lateral orbital wall)
+• Zygomaticus major and minor
+• Masseter
+3. Physical signs depend on the location and degree of fracture.
+• Malar flattening and increased facial width
+• Secondary to lateral displacement of the zygomatic arch
+Fig. 5.4 Classification of Naso-Orbital Ethmoid Fractures According • Contour irregularity/indentation to Markowitz and Manson. (Reprinted from Goldenberg DC, Alonso N,
+• Enophthalmos
+Ferreira MC. Chapter 48: Facial trauma. In: Guyuron B, Eriksson E,
+• Suggests an orbital component to the zygoma fracture (orbital
+Persing JA, et al., eds. Plastic Surgery: Indications and Practice.
+Philadelphia: Elsevier; 2009:619–644.) floor and lateral orbital wall)
+• Downward canthal tilt
+• Secondary to lateral rotation and inferior displacement of the zygoma, thereby disrupting the lateral canthal attachment to the lateral orbit (Whitnall’s tubercle)
+NASO-ORBITAL ETHMOID FRACTURES
+• Reduced mandibular motion
+1. The naso-orbital ethmoid (NOE) complex involves the sinuses • Secondary to obstruction of the mandibular condyle from a (frontal, ethmoid), medial orbital bones, frontal bone, and nasal zygomatic arch fracture or poor zygomaticus major and bones minor and/or masseter function
+2. NOE fractures involve disruption of all NOE complex structures 4. Treatment recommendations
+• Degree of injury and/or comminution often determines necessary • In general, three points of fixation are required for stability repair techniques • Miniplates are effective in providing fixation of fractures
+3. Physical signs • Exposure of the zygoma can involve intraoral (gingivobuccal
+• Telecanthus: abnormal distance between medial canthi second- sulcus), orbital/lid (transconjunctival, subciliary, midlid, lateral ary to medial canthal tendon (MCT) disruption (can be bony, brow, existing laceration), and scalp (coronal, Gilles) incisions ligamentous, or both) • Gingivobuccal sulcus: exposure of zygomaticomaxillary
+• Deep nasofrontal angle or midface retrusion buttress
+• Epiphora from occluded puncta • Orbital/lid: exposure of ZF suture, inferior orbital rim,
+• Upturning of the nasal tip secondary to lack of nasal bone zygomaticosphenoid region support • Coronal: exposure of zygomatic arch, zygomaticotemporal
+4. Markowitz and Manson classification of NOE fractures (Fig. 5.4) suture, zygomaticosphenoid region
+• Type I: large central fragment • Isolated zygomatic arch fracture
+• Type II: comminution of central fragment but MCT insertion • Nondisplaced: observation intact • Displaced: Gilles reduction
+• Type III: extensive comminution of segment with disruption of • For Gilles approach, incision is placed in the hair-bearing
+MCT insertion portion of temporal region and extends down through
+5. Treatment recommendations the deep temporal fascia to expose the temporalis muscle.
+• Goal: fixation of fractures to achieve NOE complex stability and Elevator is then passed bluntly in this plane to reduce the restore MCT position arch fracture
+• Requires coronal incision for exposure • “Tripod” or “tetrapod” fracture
+• Type I fractures may be repaired via fracture fixation only • Requires fixation of at least three of four parts for stability
+• Type II and III fractures will likely require ORIF, possible bone and to prevent rotation grafting, and transnasal wiring of the MCT • Inferior orbital rim
+• The MCT should be positioned posterior and superior to • ZF suture lacrimal fossa or anterior lacrimal crest with slight overcor- • Zygomaticomaxillary buttress rection • Zygomaticotemporal suture
+6. Exploration of the lacrimal system not indicated in absence of • Proper alignment and reduction of the lateral orbital wall/ obvious injury to ducts (i.e., lacerations) zygomaticosphenoid suture is most important to reduce
+• Epiphora is common following ORIF of NOE fractures. Most the risk of postoperative enophthalmos and/or malar flat- will resolve after 6 months. If epiphora persists after 6 months, tening a Jones test is warranted to evaluate the lacrimal system • Reduction of the zygomatic arch is critical in reestablishing facial width
+ZYGOMA AND ZYGOMATICOMAXILLARY COMPLEX 5. Postoperative complications
+• Malar flattening
+FRACTURES
+• Temporal hollowing
+1. The zygoma is a tetrapod-shaped bone that is important in provid- • Often secondary to atrophy of fat; can be treated with fat ing midface stability and in establishing facial width and height grafting
+<<p.58>>
+44 SECTION 1 Craniofacial, Head, and Neck
+• Enophthalmos
+• Malocclusion
+• Can be treated with a LeFort I osteotomy procedure
+MIDFACE/MAXILLARY FRACTURES
+1. Midface fractures often involve the facial buttresses resulting in instability, malocclusion, midface retrusion, and occasionally orbital injury
+2. Isolated, single buttress, nondisplaced fractures can be managed conservatively; however, most midface fractures require operative reduction and fixation at the buttresses (e.g., zygomaticomaxillary and nasomaxillary buttresses)
+3. Fractures to the midface classically follow particular fracture patterns as described by Rene LeFort (LeFort fracture patterns)
+• For a true LeFort fracture, the pterygoid plates must also be A fractured (Fig. 5.5)
+4. Approaches to the maxilla
+• Orbital approach (e.g., transconjunctival, subtarsal, subciliary for orbital components, and/or lateral brow for LeFort III patterns through the ZF suture)
+• Upper gingivobuccal sulcus (for zygomaticomaxillary and naso- maxillary buttresses)
+• Coronal (for LeFort III fractures involving the zygomatic arch or LeFort II fractures with an associated NOE component)
+5. LeFort fractures are often misnamed as “panfacial” fractures. In reality, panfacial fractures involve fractures of the frontal bone, midface, and mandible
+• Classic descriptions for the repair of panfacial fractures include
+“bottom up,” “top down,” and “outside in”
+• Regardless of technique, important considerations include es- B tablishing proper facial width and height, restoring premorbid occlusion, and working from stable to unstable
+6. Primary bone grafting of the buttresses in the setting of bone gaps
+! 5 mm to 1 cm is recommended
+• Common bone graft donor sites include iliac crest, rib, and split calvarium
+7. Repair of midface fractures often requires placement of maxillo- mandibular fixation (MMF) before fracture fixation to ensure proper occlusion postoperatively
+8. Complications
+• Malocclusion
+• Enophthalmos
+• Diplopia
+• Nonunion/malunion
+C
+MANDIBLE FRACTURES Fig. 5.5 (A) Le Fort I fracture. (B) Le Fort II fracture. (C) Le Fort III frac-
+1. Mandible fractures are extremely common and can occur after assault, ture. (Reprinted from Fonseca RJ, Walker RV, Betts NJ et al., eds. Oral motor vehicle collisions, and falls and Maxillofacial Trauma. 3rd ed. Elsevier; 2005: 645–646.)
+• Concomitant cervical spine injury can commonly occur with mandible fractures (up to 10%)
+2. Mandible fractures often result in gross malocclusion and displace- posterior body. It functions to close the lower jaw. The masseter can ment as a result of external muscular forces acting on the segments cause displacement of unfavorable angle and/or body fractures
+• Lateral pterygoid originates on the lateral side of the lateral 3. Fractures are classified according to their location and presence or pterygoid plate and functions to open and protrude the lower absence of teeth on either side of the fracture fragment jaw. The lateral pterygoid causes medial and anterior displace- • Class I fracture: fracture with teeth on either side of the fracture ment of a fractured condyle line (e.g., symphysis, parasymphysis, body)
+• Medial pterygoid originates on the medial side of the lateral • Class II fracture: teeth present only on one side of the fracture pterygoid plate and functions to close the lower jaw line (e.g., posterior body, angle)
+• Masseter originates on the zygomatic arch and maxilla and inserts • Class III fracture: no teeth on either side of the fracture line onto the inferior border of the mandibular ramus, angle, and (e.g., ramus, condyle) (Figs. 5.6 and 5.7)
+<<p.59>>
+CHAPTER 5 Craniofacial Trauma 45
+•External approach (e.g., Risdon—submandibular; retroman- dibular)
+Condyle • Indicated for condylar fractures requiring fixation, commi-
+Coronoid nuted fractures requiring large reconstruction plate fixation, and fracture repair in the edentulous patient with an atrophic mandible
+Third
+• To avoid injury to the marginal mandibular nerve, the sub- molar Ramus mandibular/Risdon approach requires an incision 2 cm below the mandibular border, division of the platysma, and dissection between the superficial layer of the deep cervical fascia and the submandibular gland. Once in this plane, the dissection can be safely performed superiorly to the man-
+Alveolar process dibular border
+Angle 6. Indications for ORIF of class I and II mandible fractures (e.g., sym-
+Canine root physis to angle)
+Mental foramen Body • Displacement or unfavorable fractures
+Parasymphysis • Malocclusion
+Fig. 5.6 Classification of Mandibular Fractures. (Reprinted from Ne- • Comminution with instability ligan PC, Buck DW. Core Procedures in Plastic Surgery. Philadelphia: • Multiple fractures (e.g., parasymphyseal fracture with contralateral
+Elsevier; 2013:91–109.) angle fracture)
+7. Indications for ORIF of condylar fractures
+• Displacement of the condyle into the middle cranial fossa
+• Inability to establish proper occlusion with closed reduction
+4. Failure to treat mandible fractures appropriately can lead to gross • Lateral extracapsular displacement of the condyle malocclusion, ankylosis of the temporomandibular joint (TMJ), • Invasion by foreign body precluding reduction and/or significant functional deficit • Bilateral condylar fractures with anterior open bite and loss of
+• The normal interincisal opening in adults is approximately 4–5 cm posterior facial height
+• Premorbid occlusion should be reestablished based on wear 8. General operative techniques facets • Rigid fixation typically requires an inferior border plate to coun-
+• It is imperative to ensure that the condyles are seated within the teract compression forces and a superior plate to counteract glenoid fossa during reduction and fixation to prevent postop- tension forces erative malocclusion • Large reconstruction plates can be used in comminuted frac-
+• Repair of mandible fractures requires placement of MMF during tures along the inferior border to provide stability. These are fracture reduction and fixation often used in conjunction with locking screws to compensate
+• At the conclusion of fracture repair, MMF should be released for any discrepancies between the bone and plate contact. They temporarily to ensure adequate opening and closing of the are also useful in reconstruction of mandible fractures of the mandible with reestablishment of premorbid occlusion edentulous patient
+• If occlusion is incorrect at this stage, the plates should be • A plate along the oblique ridge (“Champy plate”) can be used removed and reduction/fixation should be corrected for fixation of simple angle fractures
+• For some nondisplaced or favorable mandible fractures, treatment • In comminuted fractures of the atrophic mandible, periosteal with MMF alone is possible stripping of the bone fragments should be avoided to limit the
+5. Approaches to the mandible potential for resorption
+• Intraoral approach (e.g., gingivobuccal sulcus for symphysis, • The vascular supply to the condyle occurs from three sources: a parasymphysis, mandibular body, and angle fractures) branch of the inferior alveolar artery within the medullary canal
+Type I Type I I Type III
+Fig. 5.7 Classification of Mandibular Fractures According to the Presence of Teeth. (Reprinted from Guyuron
+B, Eriksson E, Persing JA, et al., eds. Plastic Surgery: Indications and Practice. 1st ed. Elsevier; 2009:619–644.)
+<<p.60>>
+46 SECTION 1 Craniofacial, Head, and Neck of the condylar neck (most significant source), the TMJ capsule, BALLISTIC INJURIES TO THE FACE and branches from the lateral pterygoid
+• Understanding this anatomy is important when approach- 1. Result in complex bone and soft-tissue injuries ing condylar fractures. The fracture itself could have dis- 2. Management requires initiation of standard advanced trauma life rupted or diminished the medullary supply, thus care must support measures, including ABC and airway protection be taken during ORIF procedures to minimize stripping of • Assess and establish airway, stabilize cervical spine, control soft-tissue attachments, and avoid entering the TMJ to bleeding, and perform secondary survey preserve blood flow to the condyle 3. Once the patient is stable, the general approach to ballistic injuries
+9. Indications for tooth extraction in the setting of mandible fractures is immediate reconstruction and soft-tissue closure with serial
+• The tooth is preventing proper reduction of the fracture second-look procedures at 48-hour intervals to remove subsequent
+• Presence of periapical infection necrotic tissue and bone
+• Presence of dental caries 4. Bony deficits and soft-tissue injuries should be addressed individually
+• Fracture of, or injury to, the tooth root 5. Complex reconstructions (e.g., free fibula flap reconstruction of
+10. Complications the mandible) are generally performed at a later date once the
+• Malocclusion patient has stabilized and the initial inflammatory response from
+• If noted early, it should be aggressively corrected with the injury has resolved hardware removal, re-reduction, and fixation
+• Infection
+• Should be treated with operative washout. Hardware SUGGESTED READINGS generally requires removal if it is loose or unstable
+• Hardware exposure Barber, H.D., Bahram, R., Woodbury, S.C., et al., 2005. Chapter 18: Mandibular
+• If exposure occurs after fracture healing, hardware can be fractures. In: Fonseca, R.J., Walker, R.V., Betts, N.J., et al. (Eds.), Oral and
+Maxillofacial Trauma. 2nd ed. Elsevier, Philadelphia, pp. 479–522. removed and wounds allowed to heal secondarily
+Chuang, S.K., Dodson, T.B., 2005. Chapter 23: Evaluation and management of
+• Malunion or nonunion frontal sinus injuries. In: Fonseca, R.J., Walker, R.V., Betts, N.J., et al. (Eds.),
+• May require osteotomies and/or bone grafting, typically via Oral and Maxillofacial Trauma. 2nd ed. Elsevier, Philadelphia, pp. 721–736. external approach Echo, A., Troy, J.S., Hollier, L.H., 2010. Frontal sinus fractures. Semin. Plast.
+Surg. 24 (4), 375–382.
+PEDIATRIC FRACTURES Ellis, E., 2005. Chapter 14: Advances in maxillofacial trauma surgery. In:
+Fonseca, R.J., Walker, R.V., Betts, N.J., et al. (Eds.), Oral and Maxillofacial
+1. Mandible fractures are the most common facial fracture in the Trauma, 2nd ed. Elsevier, Philadelphia, pp. 329-376. pediatric population. Ellis, E., 2005. Chapter 20: Fractures of the zygomatic complex and arch. In:
+• Fractures heal quickly in pediatric patients; thus MMF is Fonseca, R.J., Walker, R.V., Betts, N.J., et al. (Eds.), Oral and Maxillofacial
+Trauma, 2nd ed. Elsevier, Philadelphia, pp. 569–624. generally recommended only for 2 weeks to reduce the risk
+Freeman, M.B., Harshbarger, R.J., 2010. Chapter 44: Fractures of the frontal of ankylosis sinus. In: Weinzweig, J. (Ed.), Plastic Surgery Secrets Plus, 2nd ed. Mosby ,
+• MMF can be established with circummandibular, circumorbital, Philadelphia, pp. 291–294. and/or circumpiriform wires in children with mixed dentition Goldenberg, D.C., Alonso, N., Ferreira, M.C., 2009. Chapter 48: Facial trauma. and/or absent dentition to reduce the risk for injury to develop- In: Guyuron, B., Eriksson, E., Persing, J.A., et al. (Eds.), Plastic Surgery: ing teeth. In children with stable dentition, arch bars and/or Indications and Practice, 1st ed. Elsevier, Philadelphia, pp. 619–644. monocortical screws can be used Indresano, A.T., Beckley, M.L., 2005. Chapter 24: Nasal fractures. In: Fonseca,
+• Fixation can be performed with titanium hardware or “absorb- R.J., Walker, R.V., Betts, N.J., et al. (Eds.), Oral and Maxillofacial Trauma, able” hardware 2nd ed. Elsevier, Philadelphia, pp. 737–750.
+• Some surgeons recommend removal of titanium hard- Kendell, B.D., Frost, D.E., 2005. Applied surgical anatomy of the head and neck. In: Fonseca, R.J., Walker, R.V., Betts, N.J., et al. (Eds.), Oral and ware after fracture healing to limit potential effects on
+Maxillofacial Trauma, 2nd ed. Elsevier, Philadelphia, pp. 281–328. growth
+Losee, J.E., Smith, D.M., 2013. Chapter 31: Pediatric facial fractures. In: Neligan,
+• The condyle is a major growth center for the mandible. Fractures P.C. (Ed.), Plastic Surgery, 3rd ed. Elsevier, St. Louis, pp. 671–685. in this area can lead to growth disturbances Morin, R.J., Burke, R., Wolfe, S.A., 2010. Chapter 48: Fractures of the maxilla. In:
+• Bilateral condyle fractures require fixation of at least one Weinzweig, J. (Ed.), Plastic Surgery Secrets Plus, 2nd ed. Mosby, Philadelphia, side to reestablish posterior facial height pp. 316–319.
+2. Pediatric fractures of the orbital floor can lead to inferior rectus Neligan, P.C., Buck, D.W., 2013. Chapter 6: Facial injuries. In: Neligan, P.C., entrapment (“trapdoor” fracture) Buck, D.W. (Eds.), Core Procedures in Plastic Surgery. Elsevier, St. Louis,
+• Patients may present with severe eye pain, restricted upward pp. 91–109. gaze, and oculocardiac reflex (nausea, vomiting, bradycardia, Rodriguez, E.D., Dorafshar, A.H., Manson, P.N., 2013. Chapter 3: Facial fractures.
+In: Neligan, P.C., Rodriguez, E.D. (Eds.), Plastic Surgery, Vol. 3, 3rd ed. Else- and/or syncope) vier, St. Louis, pp. 49–88.
+• Requires emergent operative reduction and orbital floor recon-
+Salin, M.B., Smith, B.M., 2005. Chapter 21: Diagnosis and treatment of midface struction fractures. In: Fonseca, R.J., Walker, R.V., Betts, N.J., et al. (Eds.), Oral and
+3. Fractures to the superior orbital rim and/or orbital roof can cause Maxillofacial Trauma, 2nd ed. Elsevier, Philadeliphia, pp. 643–692. underlying injury to the dura and result in dysoptia and/or a Sharabi, S.E., Koshy, J.C., Thornton, J.F., et al., 2011. Facial fractures. Plast.
+“growing skull fracture” Reconstr. Surg. 127 (2), 25e–34e.
+• Requires reduction and dural repair where indicated Tollefson, T.T., Frontal sinus fractures. In: Meyers, A.D. emedicine.com. Available at: !http://emedicine.medscape.com/article/869430-overview." Accessed
+March 20, 2021.

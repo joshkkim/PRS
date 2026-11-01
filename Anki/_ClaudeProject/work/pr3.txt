@@ -1,0 +1,867 @@
+### Primus Manus ch. 3: Forearm  (PDF pp.55-75, primus)
+<<p.55>>
+                       3               Forearm
+
+
+                      3.1             Forearm Osteology (Figs. 3.1-1
+                                      and 3.1-2)
+               • The radius and ulna are stabilized by their articulations at the elbow and wrist and
+                 by the interosseous ligament complex (IOLC)/interosseous membrane (IOM).
+               • The IOLC serves several functions:
+                 • A stabilizing ligamentous interconnection between radius and ulna (longitudinal
+                   and transverse forces)
+                 • Facilitates load transfer between radius and ulna
+                 • Supports forearm pronation and supination
+                 • Musculotendinous origin (see Sections 3.2 and 3.3)
+               • The IOM originates on the radius and inserts on the ulna.
+               • The volar IOLC is comprised of three fiber groups (proximal to distal):
+                 • Proximal band
+                   • Also termed the oblique ligament
+                   • Originates in same region as IOL origin and courses proximally to insert
+                     approximately 9.5 cm distal to distal tip of olecranon
+                   • Oriented 28° to ulnar axis
+                   • 4 mm in width
+
+
+
+
+               FIGURE 3.1-1 Anteroposterior radiograph
+               of the forearm. The biceps tuberosity (bt) is   FIGURE 3.1-2 Lateral radiograph of the
+               identified.                                     forearm.
+                                                                                                  47
+
+
+
+14669_ch03.indd 47                                                                                 7/6/10 9:45:05 PM
+<<p.56>>
+           48        CHAPTER 3 • FOREARM
+
+
+               • IOL proper (central ligament)
+                 • Width: 3.5 cm (measured along central forearm axis) or 2.6 cm (measured per-
+                   pendicular to fiber orientation)
+                 • Thickness: approximately 1 mm
+                 • Originates approximately 7.7 cm distal to radial head and inserts into ulna ap-
+                   proximately 13.7 cm distal to olecranon tip
+                 • Inserts into ulna at an approximately 21° orientation to longitudinal axis of forearm
+               • Accessory bands
+                 • Varies in number from 1 to 5
+                 • Distal to IOL proper, with similar fiber orientation
+
+           ■ Clinical Correlate: In the absence of the radial head, the central ligament/band of
+           the interosseous membrane is the primary stabilizer preventing proximal migration of
+           the radius.
+           ■ Clinical Correlate: In ulnar neutral variance, axial load through the wrist is distrib-
+           uted 80% through radiocarpal joint and 20% to ulna. The IOM serves to redistribute
+           the axial forces such that, at the elbow, forces are measured 60% at the radiocapitellar
+           joint and 40% at the ulnohumeral joint.
+           ■ Clinical Correlate: An Essex–Lopresti injury involves a proximal radius fracture and
+           concomitant soft tissue disruptions of the IOM and TFCC. Failure to recognize this
+           injury may lead to longitudinal forearm dissociation.
+
+
+           RECOMMENDED READING
+           Green J, Zelouf DS. Forearm instability. J Hand Surg. 2009;34A:953–961.
+           Hotchkiss RN, An KA, Sowa DT, et al. An anatomic and mechanical study of the interosseous
+              membrane of the forearm: pathomechanics of proximal migration of the radius. J Hand Surg.
+              1989;14A:256–261.
+           Marcotte AL, Osterman AL. Longitudinal radioulnar dissociation: identification and treatment of
+              acute and chronic injuries. Hand Clin. 2007;23:195–208.
+           Skahan JR 3rd, Palmer AK, Werner FW, et al. The interosseous membrane of the forearm:
+              anatomy and function. J Hand Surg. 1997;22A:981–985.
+
+
+
+                     3.2          Dorsal Forearm
+           • Musculature may be considered in three groups:
+
+           Muscle           Origin                          Insertion                   Innervation
+
+           Mobile wad of three
+           BR            Upper supracondylar                Radial styloid              Radial nerve
+                         ridge
+           ECRL          Lower supracondylar                Radial base index           Radial nerve
+                         ridge                              metacarpal
+           ECRB          Lateral epicondyle,                Radial base long            SBRN (25%) ⫹
+                         elbow capsule, annular             metacarpal                  PIN (45%),
+                         ligament                                                       radial nerve
+                                                                                        (30%)
+                                                                                             (continued)
+
+
+
+
+14669_ch03.indd 48                                                                                           7/6/10 9:45:06 PM
+<<p.57>>
+                                                                         3.2 • DORSAL FOREARM         49
+
+
+               Muscle         Origin                         Insertion                 Innervation
+
+               Superficial extensor muscles
+               Anconeus       Postlateral epicondyle         Lateral–dorsal            Radial nerve
+                                                             ulna
+               ECU           Most medial common              Ulnar base small          PIN
+                             extensor, superior              metacarpal
+                             ulnar border
+               EDM           Common extensor                 Small extensor            PIN
+                             origin                          apparatus
+               EDC           Common extensor                 Digital extensor          PIN
+                             origin                          apparatus
+               Deep extensor muscles
+               Supinator     Lateral epicondyle,             Anterior                  PIN
+                             annular ligament, lateral       proximal
+                             ulnar collateral ligament,      radius
+                             crista supinatoris
+               APL           Radius                          Thumb metacarpal,         PIN
+                                                             base, trapezium,
+                                                             thenar muscle
+                                                             (varies)
+               EPB            Interosseous                   Varies: thumb             PIN
+                              membrane ± radius              proximal phalanx,
+                                                             extensor hood
+               EPL            Ulna                           Thumb distal              PIN
+                                                             phalanx
+               EIP            Ulna ⫹ interosseous            Index extensor            PIN
+                              membrane                       apparatus
+
+
+
+               FOREARM (Figs. 3.2-1 and 3.2-2)
+               Extensor Carpi Radialis Brevis
+               • Often, no definite separation between ECRB and extensor digitorum communis (EDC)
+                 tendon origin at the osseotendinous junction
+
+               Anconeus
+               • Action: elbow extensor ⫹ forearm pronator
+               • The arterial supply to the anconeus is based on three pedicles: (1) recurrent posterior
+                 interosseous artery; (2) medial collateral artery; (3) posterior branch of the radial
+                 collateral artery.
+               • Nerve to the anconeus–branch of radial nerve that arises in the midbrachium and
+                 runs within the substance of the medial head of the triceps muscle
+
+               ■ Clinical Correlate: The anconeus muscle may be used as a rotational flap for local
+               tissue reconstruction. Typically, the medial collateral artery is used as a vascular
+               pedicle.
+
+
+
+
+14669_ch03.indd 49                                                                                    7/6/10 9:45:06 PM
+<<p.58>>
+           50        CHAPTER 3 • FOREARM
+
+
+
+
+           FIGURE 3.2-1 Lateral view of the right elbow demonstrating the extensor origin. The mobile wad of
+           three originates from the lateral supracondylar ridge of the humerus and includes the brachioradialis
+           (BR) and the extensor carpi radialis longus and brevis (ECRL and ECRB). The ECRB is deep to the ECRL
+           and common extensors at the elbow and is not visualized proximally. The ECRB is identified from the
+           ECRL by markers (**). The extensor digitorum communis (EDC) and extensor carpi ulnaris (ECU)
+           originate at the lateral epicondyle/condyle as part of the common extensor origin. The sail-shaped an-
+           coneus muscle originates at the lateral epicondyle and has a broad insertion into the posterior proximal
+           ulna. The surgical interval between the anconeus and the ECU is known as the Kocher interval.
+
+
+
+
+           FIGURE 3.2-2 The extensor forearm (right) following resection of the central portion of the mobile
+           wad and exposure of the deep muscular structures of the dorsal forearm by ulnar reflection of the
+           extensor digitorum communis (EDC) muscle. The brachioradialis (1), extensor carpi radialis longus
+           (2), and extensor carpi radialis brevis (3) muscles originate at the lateral supracondylar ridge of the
+           distal humerus. The ECRL has been elevated to expose the deeper tendinous origin of the ECRB. The
+           supinator (Sup) origin includes a superficial head (lateral epicondyle and lateral ulnar collateral liga-
+           ment) and a deep head (crista supinatoris of ulna and annular ligament); the supinator inserts into
+           the anterior surface of the proximal radius. The posterior interosseous nerve (**) courses distally be-
+           tween the superficial and deep heads of the supinator before arborizing to send three motor branches
+           to the ECU, EDM, and EDC, and two motor branches to the APL, EPL, EPB, and EIP. The abductor
+           pollicis longus (APL) origin is identified at the dorsal radius, ulna, and interosseous membrane. The
+           extensor pollicis brevis (EPB) that joins the APL within the first dorsal extensor compartment at
+           the wrist originates from the dorsal surfaces of the radius and interosseous membrane. The exten-
+           sor pollicis longus (EPL) and extensor indicis proprius (EIP) originate from the dorsal aspect of the
+           interosseous membrane and dorsal mid-diaphyseal ulna.
+
+
+
+
+14669_ch03.indd 50                                                                                                     7/6/10 9:45:06 PM
+<<p.59>>
+                                                                                  3.2 • DORSAL FOREARM             51
+
+               Supinator
+               • The arcade of Frohse, approximately 5 cm distal to the lateral epicondyle, is mem-
+                 branous in approximately 68%, and tendinous in 32%, although a tendinous arcade
+                 has been described in as high as 87%.
+               • Innervated by one to six branches from the PIN
+
+               WRIST (Figs. 3.2-3 to 3.2-6)
+               • The extensor retinaculum is a 2-cm-wide fibrous band that acts as a pulley to restrict
+                 tendon bowstringing and to maximize biomechanical efficiency for digital and wrist
+                 extension.
+               • The extensor retinaculum attaches radially at the distal radius and has a complex
+                 attachment ulnarly into the pisiform, flexor carpi ulnaris, small metacarpal, piso-
+                 metacarpal ligament, and the abductor digiti minimi muscle.
+               • At the wrist, there are six synovial, dorsal fibro-osseous compartments beneath the
+                 extensor retinaculum.
+
+
+               FIRST EXTENSOR COMPARTMENT (APL ⫹ EPB)
+               (Figs. 3.2-7 and 3.2-8)
+               • APL is palmar and radial to EPB.
+               • APL may have one or multiple slips; most common: two slips (⬃70%).
+               • APL accessory insertion into opponens ⫾ APB ⫾ trapezium
+               • Typically, EPB has one slip; may be within own subcompartment (⬃30%).
+               • First dorsal extensor tendons cross those of the second compartment ⬃7 cm proxi-
+                 mal to the wrist crease.
+
+
+
+
+               FIGURE 3.2-3 Axial view of the right distal radius articular surface and TFCC after soft tissue
+               removal. The extensor retinaculum and the vertical septa have been preserved to appreciate the sec-
+               ond to sixth extensor compartments at the level of the wrist. Note that the fifth extensor compartment
+               (extensor digitorum minimi/quinti) overlies the distal radioulnar joint (SF, scaphoid fossa; LF, lunate
+               fossa; 2, second extensor compartment containing ECRL and ECRB; 3, third extensor compartment
+               with EPL; 4, fourth extensor compartment with EDC and EIP; 5, fifth extensor compartment with
+               EDM/EDQ; 6, sixth extensor compartment with ECU).
+
+
+
+
+14669_ch03.indd 51                                                                                                 7/6/10 9:45:18 PM
+<<p.60>>
+           52        CHAPTER 3 • FOREARM
+
+
+
+
+           FIGURE 3.2-4 Dorsal view of the right distal forearm and wrist. The muscle of the first dorsal extensor
+           compartment is seen crossing the extensor carpi radialis brevis (2B) and longus (2A) tendons from ulnar to
+           radial in the distal forearm. The extensor retinaculum serves as the roof for the underlying extensor com-
+           partments: (1) tendons not visualized, abductor pollicis longus (APL) and extensor pollicis brevis (EPB);
+           (2) extensor carpi radialis longus (ECRL) (2A) and extensor carpi radialis brevis (ECRB) (2B); (3) extensor
+           pollicis longus (EPL); (4) extensor digitorum communis (EDC) and extensor indicis proprius (EIP)—EIP not
+           seen, located deep and ulnar to EDC to index finger; (5) extensor digiti minimi (EDM)—also referred to as
+           the extensor digitorum quinti (EDQ); (6) extensor carpi ulnaris (ECU)—visualized proximal to the ER.
+
+
+
+
+           FIGURE 3.2-5 End-on view of the extensor compartments at the level of the distal extensor reti-
+           naculum (left wrist) with the wrist held in flexion. The extensor pollicis longus tendon (3) crosses the
+           extensor carpi radialis brevis (2B) and longus (2L) as it courses distal to Lister’s tubercle at the distal
+           radius. The extensor digitorum communis and extensor indicis proprius (EIP) tendons make up the
+           fourth dorsal compartment (4); typically, the EIP muscle belly extends most distally. The extensor
+           digiti minimi (5) is located dorsal to the distal radioulnar joint (DRUJ).
+
+
+
+
+14669_ch03.indd 52                                                                                                       7/6/10 9:45:24 PM
+<<p.61>>
+                                                                                    3.2 • DORSAL FOREARM             53
+
+
+
+
+               FIGURE 3.2-6 Midsagittal aspect of the left radial wrist (top of figure is dorsal), demonstrating an
+               exposure of the first dorsal extensor compartment during a de Quervain’s release. The extensor reti-
+               naculum (ER) has been incised to reveal the extensor pollicis brevis (EPB) tendon that is dorsal to the
+               abductor pollicis longus (APL) tendon. In this case, it is important to note that as the EPB courses dis-
+               tally within the first extensor compartment, it enters into its own subcompartment (**) that needs to be
+               decompressed, also.
+
+
+
+
+               FIGURE 3.2-7 Lateral view of the pronated left forearm and wrist demonstrating the first (1),
+               second (2), and third (3) dorsal extensor compartments of the wrist. The compartmentalization
+               of the extensor tendons is created by osteofascial compartments, including the extensor retinacu-
+               lum (ER) that spans from the radius to the ulna. The first compartment (1), which contains the
+               abductor pollicis longus (APL) and extensor pollicis brevis (EPB) tendons, is identified as it runs
+               superficial to the second compartment (2), from ulnar to radial, coursing distally to the thumb.
+               In the third dorsal compartment (3), the extensor pollicis longus (EPL) passes superficial to the
+               ECRL and ECRB (2).
+
+
+
+
+14669_ch03.indd 53                                                                                                   7/6/10 9:45:34 PM
+<<p.62>>
+           54        CHAPTER 3 • FOREARM
+
+
+
+
+           FIGURE 3.2-8 Close-up view of the first dorsal extensor compartment at the radial wrist following
+           division of the extensor retinaculum (ER). The multiple tendon slips of the abductor pollicis longus
+           (APL) are located volar and radial to the single tendon of the extensor pollicis brevis (EPB **). The
+           APL is seen here as it inserts into the base of the thumb metacarpal (1a) and into the fascia overlying
+           the thenar musculature (1b). The EPB may or may not be subcompartmentalized within the first
+           compartment. The second (2) and third (3) extensor compartments are identified.
+
+
+           ■ Clinical Correlate: de Quervain’s stenosing tenovaginitis/tenosynovitis involves the
+           tendons of the first dorsal compartment. A separate compartment, or subcompartment,
+           containing the EPB tendon may be found during surgical treatment.
+
+           SECOND EXTENSOR COMPARTMENT (ECRL ⴙ ECRB)
+
+           ■ Clinical Correlate: Pain at the site of the first extensor compartment as it passes
+           dorsal to the second extensor compartment is referred to as “intersection syndrome.”
+           Patients may have locally associated swelling and crepitance. Palpation of this area has
+           been said to produce a sensation akin to “footprints on freshly packed snow.”
+           ■ Clinically Relevant Anatomical Variation: The extensor carpi radialis indicis may
+           be found in up to 10%—it arises between the ECRB and ECRL.
+
+           THIRD EXTENSOR COMPARTMENT (EPL) (Fig. 3.2-9)
+           • The EPL originates on the ulna and angles 45° in the radial direction as it courses
+             distal to Lister’s tubercle.
+           • The EPL serves to extend and retropulse the thumb (i.e., lift the thumb off of a flat
+             surface when the palm is placed flat against the surface) and to adduct the thumb,
+             based on its force vector.
+
+           FOURTH EXTENSOR COMPARTMENT (EDC ⴙ EIP)
+           • EIP origin is deep to EDC; its muscle belly extends more distally than the other
+             extensors.
+           • EIP is located ulnar to the index EDC in most cases.
+
+
+
+
+14669_ch03.indd 54                                                                                                   7/6/10 9:45:44 PM
+<<p.63>>
+                                                                                  3.2 • DORSAL FOREARM            55
+
+
+
+
+               FIGURE 3.2-9 An example of one of the many extensor tendon anomalies in this dorsal exposure
+               of a left wrist. The extensor pollicis longus (3) has been exposed within the third extensor compart-
+               ment, prior to coursing around Lister’s tubercle and heading radially toward the thumb, superficial to
+               the second extensor compartment (2). An anomalous, accessory EPL tendon (*) is noted in its own
+               subcompartment, superficial to the EPL proper.
+
+
+
+
+               • Typically, the long and ring fingers are extended by a single EDC tendon.
+               • Most commonly, there are two EDM tendons and no EDC to the small finger (⬃55%).
+                 The next most common variant is one EDM ⫹ one EDC to the small finger.
+               • Over the hand, the EDC tendons are interconnected by a series of fascial struc-
+                 tures called juncture tendinae. The juncture tendinae become more substantial
+                 ulnarly.
+
+               ■ Clinically Relevant Anatomical Variation: The extensor digitorum brevis manus
+               (EDBM) may present as a dorsal wrist mass, and should be considered in the differen-
+               tial diagnosis of a dorsal wrist mass. The EDBM (incidence 1% to 3%) originates from
+               the dorsal wrist capsule within the fourth dorsal extensor compartment and has a vari-
+               able insertion, including to the extensor hood of the index or long fingers.
+
+
+               FIFTH EXTENSOR COMPARTMENT (EDM)
+               • Fibrous compartment overlies DRUJ
+
+
+
+               SIXTH EXTENSOR COMPARTMENT (ECU) (Fig. 3.2-10)
+               • Stabilized by the extensor retinaculum and a subcompartment, the linea jugata.
+                 Failure may lead to ECU subluxation.
+
+
+
+
+14669_ch03.indd 55                                                                                                7/6/10 9:45:50 PM
+<<p.64>>
+           56        CHAPTER 3 • FOREARM
+
+
+
+
+           FIGURE 3.2-10 Dorsal view of the right hand demonstrating the most common variation of the
+           extrinsic extensor anatomy distal to the extensor retinaculum (ER). In this example, there are tendon
+           slips to the index, long, and ring fingers from the extensor digitorum communis (D); however, the
+           small finger has no EDC but has two tendon slips from the extensor digiti minimi (M). The extensor
+           indicis proprius (I) tendon is ulnar to the EDC tendon; this is similar to the ulnar orientation of the
+           EDM tendon when the EDC contributes a tendon to the small finger. The juncturae tendinae are noted
+           between the long–ring and ring–small extrinsic tendons (*).
+
+
+
+
+           RECOMMENDED READING
+           Albright J, Linburg R. Common variations of the radial wrist extensors. J Hand Surg.
+               1978;3:134–138.
+           Bearn JG. The history of the ideas on the function of the biceps brachii muscle as a supinator.
+               Med Hist. 1963;7:32–42.
+           Branovacki G, Hanson M, Cash R, et al. The innervations pattern of the radial nerve at the elbow
+               and in the forearm. J Hand Surg Br. 1998;23:167–169.
+           Briggs CA, Elliott BG. Lateral epicondylitis: a review of structures associated with tennis elbow.
+               Anat Clin. 1985;7:149–153.
+           Dahners LE, Wood FM. Anconeus epitrochlearis, a rare cause of cubital tunnel syndrome: a case
+               report. J Hand Surg. 1984;9A:579–580.
+           Debouck C, Rooze M. The arcade of Frohse: an anatomic study. Surg Radiol Anat.
+               1995;17:245–248.
+           el-Badawi MG, Butt MM, al-Zuhair AG, et al. Extensor tendons of the fingers: arrangement and
+               variations. Clin Anat. 1995;8:391–398.
+           Freehafer AA, Peckham PH, Keith MW, et al. The brachioradialis: anatomy, properties, and
+               value for tendon transfer in the tetraplegic. J Hand Surg. 1988;13A:99–104.
+           Gonzalez MH, Gray T, Ortinau E, et al. The extensor tendons to the little finger: an anatomic
+               study. J Hand Surg. 1995;20:844–847.
+           Gonzalez MH, Sohlberg R, Brown A, et al. The first dorsal compartment: an anatomic study.
+               J Hand Surg. 1995;20:657–660.
+           Gonzalez MH, Weinzweig N, Kay T, et al. Anatomy of the extensor tendons to the index finger.
+               J Hand Surg. 1996;21A:988–991.
+
+
+
+
+14669_ch03.indd 56                                                                                                   7/6/10 9:45:57 PM
+<<p.65>>
+                                                      3.3 • ANTECUBITAL FOSSA AND VOLAR FOREARM                 57
+
+               Greenbaum B, Itamura J, Vangsness CT, et al. Extensor carpi radialis brevis. An anatomical
+                   analysis of its origin. J Bone Joint Surg Br. 1999;81:926–929.
+               Grundberg AB, Reagan DS. Pathologic anatomy of the forearm: intersection syndrome. J Hand
+                   Surg. 1985;10:299–302.
+               Guillot M, Escande G, Chazal J, et al. The anconeus muscle. Anatomical and electromyographic
+                   study. Bull Assoc Anat (Nancy). 1984;68:337–343.
+               Hirai Y, Yoshida K, Yamanaka K, et al. An anatomic study of the extensor tendons of the human
+                   hand. J Hand Surg. 2001;26A:1009–1015.
+               Jackson WT, Viegas SF, Coon TM, et al. Anatomical variations in the first extensor compartment
+                   of the wrist. A clinical and anatomical study. J Bone Joint Surg. 1986;68A:923–926.
+               Leslie BM, Ericson WB, Morehead JR. Incidence of a septum within the first dorsal compartment
+                   of the wrist. J Hand Surg. 1990;15A:88–91.
+               Ozturk A, Kutlu C, Taskara N, et al. Anatomic and morphometric study of the arcade of Frohse
+                   in cadavers. Surg Radiol Anat. 2005;27:171–175.
+               Pevny T, Rayan GM, Egle D. Ligamentous and tendinous support of the pisiform, anatomic and
+                   biomechanical study. J Hand Surg. 1995;20A:299–304.
+               Rodriguez-Niedenfuhr M, Vazquez T, Golano P, et al. Extensor digitorum brevis manus: ana-
+                   tomical, radiological and clinical relevance. A review. Clin Anat. 2002;15:286–292.
+               Schmidt CC, Kohut GN, Greenberg JA, et al. The anconeus muscle flap: its anatomy and clinical
+                   application. J Hand Surg. 1999;24A:359–369.
+               Spinner M. The arcade of Frohse and its relationship to posterior interosseous nerve paralysis.
+                   J Bone Joint Surg. 1968;50B:809–812.
+               Spinner M, Kaplan EB. Extensor carpi ulnaris. Its relationship to the stability of the distal radio-
+                   ulnar joint. Clin Orthop Relat Res. 1970;68:124–129.
+               Taleisnik J, Gelberman RH, Miller BW, et al. The extensor retinaculum of the wrist. J Hand Surg.
+                   1984;9:495–701.
+               Tan ST, Smith PJ. Anomalous extensor muscles of the hand: a review. J Hand Surg.
+                   1999;24A:449–455.
+               Thomas SJ, Yakin DE, Parry BR, et al. The anatomical relationship between the posterior in-
+                   terosseous nerve and the supinator muscle. J Hand Surg. 2000;25A:936–941.
+               von Oudenaarde E. Structure and function of the abductor pollicis longus muscle. J Anat.
+                   1991;174:221–227.
+               von Schroeder HP, Botte MJ. The extensor medii proprius and anomalous extensor tendons to
+                   the long finger. J Hand Surg. 1991;16A:1141–1145.
+               von Schroeder HP, Botte MJ. Anatomy of the extensor tendons of the fingers: variations and
+                   multiplicity. J Hand Surg. 1995;20:27–34.
+               von Schroeder HP, Botte MJ, Gellman H. Anatomy of the juncturae tendinum of the hand. J
+                   Hand Surg. 1990;15A:595–602.
+               Wehbe MA. Anatomy of the extensor mechanism of the hand and wrist. Hand Clin.
+                   1995;11:361–366.
+               Witt J, Pess G, Gelberman RH. Treatment of de Quervain tenosynovitis. J Bone Joint Surg.
+                   1991;73:219–222.
+
+
+
+                      3.3              Antecubital Fossa and Volar Forearm
+               ANTECUBITAL FOSSA (Figs. 3.3-1 to 3.3-3)
+               • Borders
+                 • Roof: lacertus fibrosus
+                 • Floor: brachialis muscle; supinator muscle laterally
+                 • Ulnar border: pronator teres muscle
+                 • Radial border: brachioradialis muscle
+                 • Proximal border: interepicondylar line of the distal humerus
+
+
+
+
+14669_ch03.indd 57                                                                                              7/6/10 9:45:59 PM
+<<p.66>>
+           58        CHAPTER 3 • FOREARM
+
+
+
+
+           FIGURE 3.3-1 View of the antecubital fossa of the left elbow. Neurovascular and muscular relation-
+           ships are well defined in this example. The lateral antebrachial cutaneous nerve (LABCN ⬎) that pro-
+           vides sensation to the ulnar forearm descends along the lateral border of the biceps brachii muscle,
+           piercing the brachial fascia at approximately the level of the interepicondylar line of the elbow. The
+           radial nerve (RN) courses deep within the biceps–brachioradialis (BR) muscular interval. The biceps,
+           which is superficial to the underlying brachialis muscle, remains lateral to the median nerve (MN)
+           and the brachial artery (BA); the median nerve remains medial to the brachial artery as they descend
+           into the forearm deep to the lacertus fibrosus (lf) or bicipital aponeurosis, a fascial division of the
+           biceps muscle that courses medially and superficial to the flexor–pronator muscular origin to insert
+           into the antebrachial fascia. The pronator teres muscle (P) originates as a superficial head (medial
+           supracondylar ridge and medial epicondyle) and deep head (medial border of coronoid, distal to the
+           sublime tubercle). The biceps tendon proper (b) inserts into the radial tuberosity of the proximal ra-
+           dius. The ulnar nerve (UN) is visualized through a window of excised medial intermuscular septum;
+           the ulnar nerve remains in the posterior compartment of the brachium prior to entering the cubital
+           tunnel at the elbow.
+
+
+
+           • Structures on roof
+             • Medial antebrachial cutaneous nerve (MABCN)
+               • Anterior branch passes 2 to 3 cm lateral to medial epicondyle.
+               • Posterior branch crosses ulnar nerve anywhere from 6 cm proximal to 4 cm dis-
+                 tal to medial epicondyle.
+
+           ■ Clinical Correlate: Injury to the MABCN during surgical dissection, such as for
+           operative treatment of cubital tunnel syndrome, may place the patient at risk for devel-
+           oping chronic regional pain syndrome (CRPS 2).
+
+             • Median basilic vein
+             • Lateral antebrachial cutaneous nerve (LABCN)
+               • Terminal portion of musculocutaneous nerve
+               • Becomes subcutaneous after passing between the biceps brachii and the bra-
+                 chialis muscular interval
+               • Provides independent sensation to a 1- to 2-in.-wide patch of skin on the volar
+                 lateral distal forearm and thumb
+             • Cephalic vein
+           • Contents of the antecubital fossa (medial to lateral)
+             • Anterior ulnar recurrent artery
+
+
+
+
+14669_ch03.indd 58                                                                                                   7/6/10 9:45:59 PM
+<<p.67>>
+                                                      3.3 • ANTECUBITAL FOSSA AND VOLAR FOREARM                59
+
+
+
+
+               FIGURE 3.3-2 View of the antecubital fossa of the left elbow following resection of the flexor
+               digitorum superficialis and pronator teres muscles and the median nerve. The brachial artery (BA)
+               that lies superficial to the brachialis muscle and medial to the biceps brachii muscle commonly
+               divides into the radial artery and ulnar artery (UA), although many variations of this arterial
+               branching have been described. The radial recurrent artery (rr and **), which has variable origins
+               also, is identified branching from the brachial artery proximal to the ulnar artery. It is observed
+               here in proximity to the radial nerve (RN) and its terminal branches, the superficial branch of the
+               radial nerve (SBRN) and the posterior interosseous nerve (PIN). The recurrent radial artery is an
+               important source of vascular supply to the brachioradialis muscle (BR). The anatomical course
+               of the ulnar artery may be appreciated here; the ulnar artery (UA) lies deep to the pronator teres
+               muscle and courses distally and ulnarward on the volar surface of the flexor digitorum profundus
+               (FDP) muscle (deep flexor).
+
+
+
+
+                     • Median nerve
+                       • Lies medial to the brachial artery and superficial to the brachialis muscle
+                       • Typically enters forearm between the humeral and ulnar heads of the pronator
+                         teres
+                     • Brachial artery
+                       • Lies lateral to the medial nerve superficial to the brachialis muscle
+                       • Bifurcates into radial and ulnar arteries
+                     • Biceps tendon
+                       • Inserts onto the bicipital tuberosity (proximal radius)
+                       • Lacertus fibrosus is the fibrous extension of the biceps tendon that fans medially
+                         and inserts into the fascia of pronator teres. It provides additional insertion of
+                         biceps tendon.
+                     • Radial recurrent artery
+                     • Radial nerve
+                       • Becomes anterior in the arm approximately 10 cm proximal to the lateral
+                         epicondyle
+                       • Runs directly over the radiocapitellar joint
+                       • Divides into the SBRN and PIN
+
+
+
+
+14669_ch03.indd 59                                                                                             7/6/10 9:46:07 PM
+<<p.68>>
+           60        CHAPTER 3 • FOREARM
+
+
+
+
+           FIGURE 3.3-3 View of the antecubital fossa with retraction of the brachioradialis muscle (top)
+           and pronator teres muscle (PT). Note that the median nerve has been displaced medially, away from
+           the brachial artery with this retraction. The posterior interosseous nerve (PIN>) is identified as it
+           enters the supinator muscle in the proximal forearm. The brachial artery (BA) bifurcates into the
+           radial artery (ra) and ulnar artery (ua). In this example, the recurrent radial artery (cut) originates
+           from the radial artery (^). The ulnar artery is traced distally, deep to the pronator teres and median
+           nerve. The median nerve (mn) courses between the deep (dh) and superficial heads of the pronator
+           teres (PT) muscle. The anterior interosseous nerve (**) branches from the median nerve to supply
+           motor innervation to the flexor digitorum profundus (index and long), the flexor pollicis longus, and
+           the pronator quadratus muscles. The median nerve (mn) continues distally in the FDS–FDP interval,
+           commonly contained within the FDS epimysium, although it has been described to run within the
+           FDS muscle substance.
+
+
+
+
+           VOLAR FOREARM (Fig. 3.3-4)
+           • Musculature may be considered in two groups:
+
+           Muscle                  Origin                       Insertion                     Innervation
+
+           Superficial layer (all cross elbow joint)
+           Pronator teres       Superficial head:               Midlateral radius             Median nerve
+                                distal 1 cm of
+                                supracondylar
+                                ridge ⫹ medial
+                                epicondyle
+                                Deep head:                      Distal to sublime
+                                medial coronoid                 tubercle
+           FCR                  Medial                          Index ⫹ long                  Median nerve
+                                epicondyle                      metacarpal bases
+           PL                   Medial                          Palmar                        Median nerve
+                                epicondyle                      aponeurosis
+                                                                                                    (continued)
+
+
+
+
+14669_ch03.indd 60                                                                                                   7/6/10 9:46:13 PM
+<<p.69>>
+                                                        3.3 • ANTECUBITAL FOSSA AND VOLAR FOREARM                   61
+
+
+               Muscle                  Origin                   Insertion                          Innervation
+
+               FDS                Medial epicondyle, Base of P2                                    Median nerve
+                                  sublime tubercle,    (fingers)
+                                  anterior radius
+               FCU                Humeral head:        Pisiform,                                   Ulnar nerve
+                                  medial epicondyle pisohamate-ligament,
+                                  Ulnar head:          Pisometacarpal ligament
+                                  posteromedial ulna
+               Deep layer (do not cross elbow joint) (Fig. 3.3-5)
+               FDP                Anterior ⫹           Base of P3                                  AIN and ulnar
+                                  medial ulna,         (fingers)                                   nerve
+                                  interosseous
+                                  membrane
+               FPL                Anterior radius,     Base of thumb                               AIN
+                                  interosseous         P2
+                                  membrane
+               Pronator           Distal ulna          Volar radius                                AIN
+               quadratus
+
+
+
+
+               FIGURE 3.3-4 The volar forearm demonstrates the orientation and relationships of the superfi-
+               cial musculature. The pronator teres (PT), flexor carpi radialis (FCR), and palmaris longus course
+               obliquely and are superficial to the common origin of the flexor digitorum superficialis (FDS). The
+               vascular relationships are demonstrated as the brachial artery (BA) divides into the radial artery (ra)
+               and the ulnar artery (u); the radial artery remains superficial to the pronator teres and the flexor mus-
+               culature while the ulnar artery descends deep to the pronator teres muscle.
+
+
+
+
+14669_ch03.indd 61                                                                                                   7/6/10 9:46:19 PM
+<<p.70>>
+           62        CHAPTER 3 • FOREARM
+
+
+
+
+           FIGURE 3.3-5 Similar dissection of the volar forearm as Figure 3.3-4; however, the superficial
+           flexors (FCR, palmaris, FDS) have been removed. The course of the ulnar artery (ua), deep to the
+           pronator teres (PT) and deep to the median nerve (mn), is followed distally as it heads medially
+           over the volar surface of the flexor digitorum profundus muscle (FDP) to meet the ulnar nerve in
+           the midforearm. The ulnar artery remains radial/lateral to the ulnar nerve throughout the forearm.
+           The anterior interosseous nerve is identified (*). Note the dorsal insertion of the pronator teres along
+           the mid-diaphysis of the radius.
+
+
+
+
+           VOLAR FOREARM (Figs. 3.3-6 to 3.3-8)
+           Pronator Teres
+           • Deep (ulnar) head of pronator teres may be absent in ⬃6%.
+           • Ligament of Struthers, when present, forms an accessory humeral origin.
+           • Deep head of the pronator teres separates the ulnar artery (deep to the deep muscu-
+             lar head) from the median nerve (superficial to deep head).
+
+           Flexor Carpi Radialis
+           • Musculotendinous junction begins 12 to 17 cm proximal to volar wrist crease
+           • The tendon enters a fibro-osseous tunnel at the proximal aspect of the trapezium
+             and courses dorsally to insert into (1) trapezial tuberosity (small tendinous slip);
+             (2) index metacarpal base (80% of substance); and (3) long metacarpal base (20%
+             of substance).
+           • The tendon is separated from the carpal tunnel by a fibrous septum; the distal
+             portion of the septum is a pivot point around which the FPL courses toward the
+             thumb.
+
+           Palmaris Longus
+           • Palmaris longus may be absent in ⬃15% (unilateral) and 7% (bilateral).
+
+           Flexor Digitorium Superficialis and Profundus
+           • The two FDS heads (ulnohumeral and radial) form a broad, arching origin of the
+             FDS that may be primarily tendinous (75%) or muscular (25%) and may be a site of
+             median nerve compression.
+           • The median nerve courses distally between the FDS and FDP: commonly within the
+             FDS epimysium, and occasionally within the FDS substance.
+
+
+
+
+14669_ch03.indd 62                                                                                                    7/6/10 9:46:25 PM
+<<p.71>>
+                                                        3.3 • ANTECUBITAL FOSSA AND VOLAR FOREARM                   63
+
+
+
+
+               FIGURE 3.3-6 Deep flexor forearm after resection of the FCR and FDS muscles. The flexor
+               digitorum profundus (FDP) muscle bellies have been elevated (index—top; long/ring/small—
+               bottom) revealing the anatomical course of the anterior interosseous nerve (**), through the
+               FDP muscle substance and dorsal to the pronator quadratus (PQ) muscle at the distal forearm.
+               Branches of the AIN to the FDP muscle are appreciated. The relationship of the radial artery (ra)
+               to the superficial flexors (cut) and the relationship of the ulnar nerve (UN) and artery (ua) are
+               demonstrated.
+
+
+
+
+               FIGURE 3.3-7 Relationship of the radial artery (RA) and its deep branch (db>) and palmar branch
+               (pb) to the structures of the volar and radial wrist. The radial artery is immediately volar and ulnar
+               to the brachioradialis tendon and to the first dorsal extensor compartment tendons (APL, abductor
+               pollicis longus; *, extensor pollicis brevis). Note the intimate relationship of the palmar branch of the
+               radial artery (pb) to the volar surface of the distal flexor carpi radialis tendon (FCR). The deep branch
+               of the radial artery (db) passes deep to the first dorsal extensor compartment tendons at the level of
+               the radial snuffbox of the wrist. The median nerve (mn) is noted ulnar to the FCR tendon and radial
+               to the FDS muscle before entering the carpal tunnel at the leading edge of the transverse carpal liga-
+               ment (TCL).
+
+
+
+
+14669_ch03.indd 63                                                                                                   7/6/10 9:46:30 PM
+<<p.72>>
+           64        CHAPTER 3 • FOREARM
+
+
+
+
+           FIGURE 3.3-8 An example of the anomalous musculotendinous anatomy of the forearm. The ten-
+           dinous interconnection (**) between the flexor digitorum profundus (FDP) to the index finger and
+           the flexor pollicis longus (FPL) has been described (Linburg–Comstock interconnection) and may be
+           present unilaterally in 25% to 30% and bilaterally in 5% to 15%. PT, pronator teres.
+
+
+
+
+           • Independent active FDS function to the small finger is absent in up to 75%.
+           • At the wrist, the long and ring finger FDS tendons are volar to those of the index and
+             small fingers.
+
+           Flexor Carpi Ulnaris
+           • The flexor carpi ulnaris is the most ulnar tendon at the volar wrist, with muscle fi-
+             bers extending distally to the level of its insertion.
+
+           Pronator Quadratus
+           • A distinct muscular compartment within the volar forearm
+
+           ■ Clinical Correlate: The pronator quadratus muscle may be an independent compart-
+           ment within the volar forearm, at risk for elevated tissue pressures and compartment
+           syndrome.
+
+           ■ Clinical Relevant Anatomical Variants:
+               1. The anconeus epitrochlearis muscle (incidence 11%) overlying the cubital tunnel
+                  at the elbow may be a cause of compressive neuropathy of the ulnar nerve at the
+                  elbow (cubital tunnel syndrome). The muscle originates at the medial epicondyle
+                  and inserts into the olecranon.
+               2. The flexor pollicis longus (FPL) may have an accessory head, originating from the
+                  proximal ulna or medial epicondyle (Gantzer’s muscle).
+               3. A tendinous interconnection (Linburg–Comstock) between the index FDP and
+                  FPL may be present in the forearm (25% to 30% unilateral; 5% to 15% bilat-
+                  eral), resulting in an interdependence of tendon excursion between the two
+                  tendons.
+
+
+
+
+14669_ch03.indd 64                                                                                             7/6/10 9:46:41 PM
+<<p.73>>
+                                                     3.3 • ANTECUBITAL FOSSA AND VOLAR FOREARM              65
+
+                     4. The palmar profundus muscle arises from the radius at the proximal FPL origin
+                        and inserts into the transverse carpal ligament.
+                     5. The flexor carpi radialis brevis muscle originates from the radius at the proximal
+                        FPL origin and merges with the FCR in the distal forearm.
+
+
+               RECOMMENDED READING
+               al-Qattan MM. Gantzer’s muscle. An anatomical study of the accessory head of the flexor pollicis
+                   longus muscle. J Hand Surg Br. 1996;21:269–270.
+               Armenta E, Fisher J. Anatomy of the flexor pollicis longus vinculum system. J Hand Surg.
+                   1984;9A:210–212.
+               Azar CA, Culver JE, Fleegler EJ. Blood supply of the flexor pollicis longus tendon. J Hand Surg.
+                   1983;8A:471–475.
+               Beaton LE, Anson BJ. The relation of the median nerve to the pronator teres muscle. Anat Rec.
+                   1939;75:23–26.
+               Bishop AT, Gabel G, Carmichael SW. Flexor carpi radialis tendinitis. Part I: operative anatomy.
+                   J Bone Joint Surg. 1994;76A:1009–1014.
+               Bourne MH, Wood MB, Carmichael SW. Locating the lateral antebrachial cutaneous nerve.
+                   J Hand Surg. 1987;12A:697–699.
+               Grechenig W, Clement H, Egner S, et al. Musculotendinous junction of the flexor carpi ulnaris
+                   muscle. An anatomical study. Surg Radiol Anat. 2000;22:255–260.
+               Hergenroeder PT, Gelberman RH, Akeson WH. The vascularity of the flexor pollicis longus ten-
+                   don. Clin Orthop Relat Res. 1982;162:298–303.
+               Linburg RM, Comstock BE. Anomalous tendon slips from the flexor pollicis longus to the flexor
+                   digitorum profundus. J Hand Surg. 1979;4:79–83.
+               Nebot-Cegarra J, Perez-Berruezo J, Reina de la Torre F. Variations of the pronator teres
+                   muscle: predispositional role to median nerve entrapment. Arch Anat Histol Embryol.
+                   1991;74:35–45.
+               Nigro RO. Anatomy of the flexor retinaculum of the wrist and the flexor carpi radialis tunnel.
+                   Hand Clin. 2001;17:61–64.
+               Reimann AF, Daseler EH, Anson BJ, et al. The palmaris longus muscle and tendon: a study of
+                   1600 extremities. Anat Rec. 1944;89:495.
+               Schmidt HM. Clinical anatomy of the m. flexor carpi radialis tendon sheath. Acta Morphol Neerl
+                   Scand. 1987;25:17–28.
+               Sotereanos DG, McCarthy DM, Towers JD, et al. The pronator quadratus: a distinct forearm
+                   space? J Hand Surg. 1995;20A:496–499.
+               Tubbs RS, Marshall T, Loukas M, et al. The sublime bridge: anatomy and implications in median
+                   nerve entrapment. J Neurosurg. 2009.
+
+
+
+
+14669_ch03.indd 65                                                                                          7/6/10 9:46:48 PM
+<<p.74>>
+           66        CHAPTER 3 • FOREARM
+
+
+
+                     3.4            Cross-Sectional Anatomy
+                                    of the Forearm
+
+
+
+
+           FIGURE 3.4-1 Cross-section illustration of the forearm, proximal to the biceps tuberosity.
+
+
+
+
+           FIGURE 3.4-2 Cross-section illustration of the forearm at the origin of the anterior interosseous nerve.
+
+
+
+
+14669_ch03.indd 66                                                                                                    7/6/10 9:46:48 PM
+<<p.75>>
+                                                  3.4 • CROSS-SECTIONAL ANATOMY OF THE FOREARM   67
+
+
+
+
+               FIGURE 3.4-3 Cross-section illustration of the middle 1/3 forearm.
+
+
+
+
+               FIGURE 3.4-4 Cross-section illustration of the distal forearm.
+
+
+
+
+14669_ch03.indd 67                                                                               7/6/10 9:47:09 PM

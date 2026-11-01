@@ -1,0 +1,458 @@
+### Janis ch. 52: Mastopexy (PDF pp.742-759, janis3)
+<<p.742>>
+52. Mastopexy
+Joshua A. Lemmon, Ryan C. Jeﬀerson
+EPIDEMIOLOGY1
+■ The 2018 Plastic Surgery Statistics Report found that over 109,638 mastopexies were done in the United States
+■ Compared to the year 2017, this is up 4%, and up 108% compared to the year 2000
+■ In 2019, 13,050 Mastopexies were performed in the massive weight loss population, this is down by 15% since 2018
+■ There has been a trend toward younger demographics in recent years
+TERMINOLOGY
+PTOSIS
+■ Ptosis from Greek, meaning “falling”
+■ Describes descended breast parenchyma
+MASTOPEXY2
+■ Often referred to as breast lift
+■ Surgical procedure designed to correct breast ptosis without a signiﬁcant reduction in volume
+■ Indicated in women who desire improved breast contour without a volume change1
+■ Accomplished by altering the skin envelope and redistributing parenchyma
+■ Patients with inadequate volume may require augmentation in addition to mastopexy to separately address volume deﬁciency
+HISTORICAL PERSPECTIVE AND REGIONAL DIFFERENCES3
+■ Historical perspective
+• History parallels developments in breast reduction surgery
+• The procedures mostly involved elevation of the breast mound using suspension techniques
+• Traditionally, mastopexy was performed using primarily skin excision techniques
+• Since the mid-1990s, emphasis has been on internal shaping of the parenchymal tissue as well
+• Classic skin excision patterns for mastopexy include:
+▶ Crescent
+▶ Periareolar
+▶ Circumvertical
+▶ Inverted-T designs
+• Internal shaping can be performed using various supportive materials or suturing of parenchymal pillars
+710
+<<p.743>>
+■ Regional diﬀerences
+• North America
+▶ American surgeons use the inferior pedicle more frequently
+▶ American surgeons use fascial sutures less often
+▶ North American procedures usually do not incorporate autoaugmentation
+• Latin America and Europe
+▶ Latin American and European surgeons prefer superior pedicles
+▶ Latin American and European surgeons use fascial sutures more often
+▶ Latin American surgeons use autoaugmentation more frequently
+ETIOLOGIC FACTORS, NATURAL CLINICAL HISTORY,
+AND CLASSIFICATION4,5
+ETIOLOGIC FACTORS
+Ptosis results when the parenchymal volume decreases and the skin envelope and supporting structures do not retract proportionally.
+■ Young patients
+• May have thin skin or excessive breast size
+■ Middle-aged patients
+• Postpartum changes from lactation or engorgement
+• Subsequent gland atrophy and laxity of skin
+• Supporting Cooper’s ligaments, dermal laxity, and ductal structures also stretched
+■ Postmenopausal patients
+• Factors such as atrophy, gravity, loss of skin elasticity from age, and weight gain all contribute
+• The breast assumes a lower position on the chest wall; youthful breast contour is lost
+■ Massive weight loss6
+■ Typical breast changes in the massive weight loss patient include:
+▶ Ptosis (often grade III) and deﬂation
+▶ Nipple-areola complex (NAC) medialization
+▶ Loss of lateral breast curvature
+▶ Lateral chest roll
+■ The Pittsburgh Rating Scale is a published and validated tool to help surgeons assess and classify massive weight loss changes to the breast
+REGNAULT CLASSIFICATION (Fig. 52.1)1,7,8
+Ptosis is described by the relative positions of the NAC and inframammary fold (IMF).
+■ Pseudoptosis or glandular ptosis
+• The NAC is above or at the level of the IMF, but most of the breast parenchyma has descended below the level of the fold
+• Nipple-to-inframammary fold (N-IMF) distance has increased
+■ Grade I ptosis (mild)
+• The NAC is at the level of the IMF
+■ Grade II ptosis (moderate)
+• The NAC is below the level of the IMF, but above the most dependent part of the breast parenchyma
+<<p.744>>
+A B C D
+Nipple Nipple
+Inframammary Inframammary fold fold
+Fig. 52.1 Regnault classiﬁcation of breast ptosis. A, Pseudoptosis. B, Grade I ptosis. C, Grade
+II ptosis. D, Grade III ptosis. (Adapted from Kirwan L. Augmentation of the ptotic breast: simultaneous periareolar mastopexy/breast augmentation. Aesthet Surg J 1999; 19:34–39.)
+■ Grade III ptosis (severe)
+• The NAC is well below the IMF, at the most dependent part of the breast parenchyma along the inferior contour of the breast
+PREOPERATIVE EVALUATION5,9
+INDICATION
+■ Unsatisfactory breast cosmesis secondary to ptosis
+HISTORY
+■ Age
+■ Breast history: Lactation, pregnancy changes, size changes with weight loss or gain, tumors, previous procedures, family history of breast cancer, recent mammogram
+■ Important to ask about breast symptoms such as back pain, shoulder pain, bra strap grooving, intertrigo, etc
+▶ If patient is experiencing such symptoms, they may be a better candidate for a breast reduction instead of mastopexy
+MEASUREMENTS
+■ Sternal notch-to-nipple distance: Allows detection of asymmetry in nipple position
+■ N-IMF distance: Measures redundancy of the lower pole skin envelope
+■ Intermammary distance
+■ Classiﬁcation of ptosis severity (see previous section)
+OTHER CONSIDERATIONS
+■ Skin quality: Presence of striae reﬂects inelastic quality of aﬀected skin
+■ Parenchymal quality: Parenchyma is fatty, ﬁbrous, or glandular
+■ Areolar shape and size: Areolae are often stretched, large, and asymmetrical
+■ It is important to recognize and discuss existing asymmetries that may be uncorrectable by breast surgery (postural, spinal curvature, chest wall deformities, etc.)
+<<p.745>>
+■ Preoperative mammography should be completed as recommended by latest oncologic guidelines
+■ If augmentation is considered, the patient must also be educated on the associated risks such as capsular contracture, malposition, and need for periodic replacement
+PHOTOGRAPHS
+■ Obtain anteroposterior (AP), lateral, oblique, and birds-eye photographs
+PATIENT EXPECTATIONS
+■ Breast shape
+• Patients often present for mastopexy with complaints of upper pole deﬁciency
+■ Breast size
+• Mastopexy techniques combine small amounts of parenchymal resection and redistribution with reduction of the skin envelope; this can result in reduced breast size
+• Many patients seek restoration of upper pole fullness, which may necessitate simultaneous placement of an implant (see Chapter 53, Augmentation-
+Mastopexy)
+▶ This is because there is no mastopexy technique that reliably leads to signiﬁcantly increased upper poll fullness in the long term
+■ Scar position
+• Mastopexy procedures trade scars for improved contour
+• Inform patients in detail, preoperatively, about scar placement, anticipated size, and quality
+■ Other considerations
+• Thorough patient education regarding procedural complications, use of drains, and recurrence of ptosis are essential components of preoperative preparation
+• Honest discussion of expectations is critical to maximize satisfaction
+GOALS OF MASTOPEXY SURGERY2
+■ Reliable nipple-areolar transposition to an aesthetic position on the breast mound
+■ Obtain pleasing breast shape
+■ Reduce the skin envelope
+■ Maintain breast volume (or add volume in the case of augmentation-mastopexy)
+■ Achieve breast symmetry
+■ Produce optimal scar quality: Short-scar techniques preferred when possible
+TIP: Breast shape should not be compromised to reduce scar burden.
+MASTOPEXY TECHNIQUES2,10,11
+■ There are numerous techniques described for mastopexy; however, most options are variations of the following:
+• Periareolar techniques
+• Vertical scar techniques
+• Inverted-T techniques
+<<p.746>>
+■ Management of the parenchyma has become an area of interest with adjunctive techniques described to improve cosmesis and improve durability
+• Most of these techniques are accomplished through a vertical or inverted-T incision
+• These techniques range from simple suture ﬁxation of parenchyma to creation and repositioning of multiple parenchymal ﬂaps for parenchymal redistribution
+▶ The adjunctive use of nonautologous material has also been described to improve result longevity.12 It conceptually serves as an “internal bra” to support attenuated ligamentous structures of the breast and decrease reliance upon the skin envelope alone to maintain results
+▶ Use of mesh in mastopexy has gone through an evolution from nonresorbable synthetics, to acellular dermal matrices, to the more recent generation of slowly resorbing textiles
+▶ First-generation materials served as proof of concept but failed to gain popularity over concern of placing permanent foreign bodies in the subcutaneous tissues
+▶ Second-generation acellular dermal matrices have been well described in the realm of breast reconstruction, but have been largely cost prohibitive in the context of elective breast surgery
+▶ Third-generation, slowly resorbing textiles (i.e., poly-4 hydroxybutyrate, or P4HB) show promise but lack long-term data to support their use at this time
+• There are no controlled studies to prove superiority of one technique over another and results are often surgeon speciﬁc based on individual experience and preferences
+PERIAREOLAR TECHNIQUES
+■ General
+• Incisions are made and closed around the areola
+• Scars are therefore camouﬂaged at the areola–skin junction
+■ Patient selection
+• The technique is useful for grade I and II ptosis, or in patients with nipple asymmetry with little skin redundancy
+• Skin quality should be reasonable without striae, and parenchyma should be
+ﬁbrous or glandular
+■ Techniques13
+• Crescent mastopexy
+▶ Ideal when repositioning of the nipple is the only goal
+▶ A crescent excision is performed in the direction of desired nipple movement
+• Simple periareolar de-epithelialization and closure
+▶ Breast parenchyma is not repositioned; therefore, this is only useful in mild ptosis
+▶ This technique allows nipple repositioning
+▶ Limited elliptical techniques can elevate the NAC by approximately 1–2 cm.5
+• Benelli technique9,14 (Fig. 52.2)
+▶ This periareolar technique is used for patients with larger degrees of breast ptosis
+<<p.747>>
+A
+A B
+A Fig. 52.2 Benelli
+C D periareolar mastopexy.
+C D Markings, undermining, and parenchymal coning.
+B (Adapted from Benelli
+B
+L. A new periareolar mammaplasty: the round block technique. Aesthet
+Plast Surg 1990; 14:99,
+C D and Grotting JC, Chen SM.
+Control and precision in mastopexy. In: Nahai F, ed. The Art of Aesthetic
+Surgery: Principles &
+Techniques, 2nd ed. St
+Louis: Quality Medical
+Publishing, 2011.)
+Technique allows parenchymal repositioning
+▶
+Areolar sizers are used to mark a new areolar diameter, and a wider ellipse
+▶ is marked to reposition NAC and resect redundant skin envelope
+▶ Undermining separates the breast gland from overlying skin
+▶ Breast parenchyma is incised, leaving the NAC on a superior pedicle
+▶ Medial and lateral parenchymal ﬂaps are mobilized and crossed or invaginated at midline, narrowing breast width and coning the breast shape
+▶ Periareolar incision is closed in purse-string fashion with permanent sutures
+▶ With the Benelli technique, augmentation is only safe in the submuscular plane due to disruption of the parenchymal contribution of blood supply to the NAC
+• Goés technique
+▶ Modiﬁcation of the Benelli technique in which periareolar mastopexy is augmented with mesh
+▶ It adds a wedge excision to the breast parenchyma superior to NAC
+▶ The new parenchymal edges are then re-united before placement of mesh over the entire breast parenchyma
+▶ The mesh is tacked to the chest wall with sutures
+▶ In the Goés technique, augmentation is only safe secondarily and in the submuscular plane
+• Other periareolar techniques
+▶ Variations of the previous technique include use of mesh to support parenchyma15 or use of breast implant to reduce amount of skin resection required7,16
+■ Advantages
+• Short scar
+• Scar camouﬂaged at border of areola
+<<p.748>>
+■ Disadvantages
+• Scar and areolar widening occur frequently
+• Both breast and nipple projection can be ﬂattened
+• Purse-string closure results in skin pleating that takes several months to resolve, and may be permanent
+• There is potential for changes in nipple sensibility when circumferential dermal incisions are made
+• High rates of revision and patient and physician dissatisfaction are reported
+TIP: If periareolar purse-string suture remains palpable, it can be removed with simple oﬃce-based procedure after 6 weeks.
+VERTICAL SCAR TECHNIQUES
+■ General
+• Vertical mastopexy techniques are variations of vertical reduction mammaplasty techniques
+• Incisions are closed around the areola and inferiorly toward the IMF
+• Techniques rely on parenchymal support interiorly to narrow and cone the breast
+■ Patient selection
+• Techniques can be applied to patients with all degrees of ptosis
+■ Techniques
+• Vertical mastopexy without undermining (Lassus)17 (Fig. 52.3)
+▶ Skin is incised as shown in Fig. 52.418
+▶ Inferior, ptotic skin, fat, and gland are resected en bloc, and the nipple is transposed superiorly without undermining
+▶ Medial and lateral breast pillars are closed
+Fig. 52.3 Vertical mastopexy without undermining. Inferior skin, fat, and gland are resected en bloc. The nipple is transposed to the desired position, followed by vertical closure of the medial and lateral breast pillars. (Adapted from Lassus C. A 30-year experience with vertical mammaplasty. Plast Reconstr Surg 1996; 97:373–380.)
+<<p.749>>
+Fig. 52.4 Vertical scar mastopexy techniques of Lassus (left), Lejour (center), and
+Hammond (right). (Adapted from Rohrich RJ, Thornton JF, Jakubietz RG, et al. The limited scar mastopexy: current concepts and approaches to correct breast ptosis. Plast Reconstr
+Surg 2004; 114:1622–1630.)
+• Vertical mastopexy with undermining and liposuction (Lejour)19
+Skin is incised as shown in Fig. 52.418
+▶
+Liposuction is performed in larger breasts to reduce parenchymal volume
+▶ and mobilize superior dermal–parenchymal pedicle
+▶ Inferior skin, fat, and gland are resected
+▶ Wide undermining is performed, and medial and lateral breast pillars are closed inferiorly
+▶ Skin is closed in a single vertical line; redundant skin remains as ﬁne wrinkles between inferior sutures
+• Short-scar periareolar inferior-pedicle reduction (SPAIR) mammaplasty/mastopexy (Hammond)20
+▶ Skin is incised as shown in Fig. 52.418
+▶ NAC is transposed to desired location based on an inferior pedicle
+▶ Nipple is transposed and supported with parenchymal suspension sutures
+▶ Inferior skin is tailor-tacked to create desired contour and closed in a vertical pattern
+▶ Technique not typically employed when augmentation is planned
+• Medial pedicle vertical mammaplasty/mastopexy (Hall-Findlay)21
+▶ Medial or superomedial pedicle is designed to carry the NAC
+▶ Lateral and inferior tissues are removed or repositioned superiorly
+▶ Nipple is transposed to desired position
+▶ Breast pillars are closed inferiorly to provide parenchymal support
+▶ Skin is closed in vertical fashion
+▶ Redundant skin is gathered along vertical closure
+▶ This technique can raise the IMF; therefore, incision should not extend below the native IMF
+▶ Closure can also take the form of a J scar22
+▶ The technique can be combined with both subglandular and submuscular augmentation as the contribution from the medial perforators is left intact
+■ Modiﬁcations
+• Inferior chest wall-based ﬂap23
+▶ Vertical mastopexy technique is performed, but inferior dermoglandular
+ﬂap is tunneled superiorly under a sling of pectoralis major muscle to secure it in place
+<<p.750>>
+The technique is designed to restore upper pole fullness and increase breast
+▶ projection
+■ Advantages
+• Limited vertical scar is achieved without horizontal IMF incision
+• Inferior parenchymal closure provides additional support to limit recurrent ptosis
+■ Disadvantages
+• Immediate postoperative result often displays pronounced upper pole fullness that settles over time
+• Inferior skin redundancy occasionally does not retract, requiring horizontal excision later
+TIP: To limit redundancy in inferior pole skin, the vertical closure is brought obliquely laterally (creating a J shape). This eliminates excessive inferior skin redundancy and prevents a medial horizontal scar.
+INVERTED -T SCAR TECHNIQUES
+■ General
+• Incisions are closed around the areola, vertically to the vertical limbs, and horizontally to the IMF
+■ Patient selection
+• Inverted-T used for severe ptosis
+• Consider mastopexy in patients with very poor skin quality and fatty parenchyma
+■ Principles
+• Frequently, Wise-pattern skin incision technique is used because this breast reduction technique is popular
+• Other skin excision patterns attempt to reduce the length of the horizontal scar18 (Fig. 52.5)
+Fig. 52.5 Skin incision patterns for inverted-T mastopexy techniques. (Adapted from
+Rohrich RJ, Thornton JF, Jakubietz RG, et al. The limited scar mastopexy: current concepts and approaches to correct breast ptosis. Plast Reconstr Surg 2004; 114:1622–1630.)
+<<p.751>>
+• Parenchymal resection is indicated for breast hypertrophy
+• In most mastopexy patients, parenchymal support is obtained by inferior closure of the medial and lateral breast pillars
+• The inferior parenchyma is repositioned superiorly to restore superior pole fullness or used to support the inferior pole of the breast
+▶ Tunneled under a pectoralis sling23
+▶ Folded under superior pedicle and secured to pectoralis fascia24
+▶ Folded over to create supportive sling for lower pole25
+TIP: In traditional inverted-T mastopexy techniques, breast shape is maintained solely by the skin envelope. Modern variations rely heavily on parenchymal support to lend longevity to the result.
+■ Advantages
+• Surgeons are familiar with technique because of widespread use in reduction techniques26
+• Results are predictable
+■ Disadvantages
+• Scar burden —greatest of all mastopexy techniques
+• Recurrent ptosis probable if parenchymal support not used
+• Potential for skin necrosis at the T-junction, as seen in reduction mammoplasty
+POSTOPERATIVE CARE
+■ Drains, if used, are typically removed within the ﬁrst 1–3 days postoperatively
+■ Postoperative pain is treated with oral analgesics
+■ A supportive brassiere is required for 6 weeks postoperatively to ensure full support during the healing process
+■ Scar treatment begins 3 weeks postoperatively using the surgeon’s preferred technique
+■ Scar revisions, when necessary, are performed 1 year after initial surgery
+COMPLICATIONS5,9
+HEMATOMA
+■ Hematoma is relatively infrequent
+■ Patients should avoid using aspirin and antiplatelet medications for 10 days preoperatively
+■ Tight hematomas require urgent reoperation for evacuation, hemostasis, and closure
+INFECTION
+■ Uncommon problem
+■ Perioperative antibiotics used routinely to reduce risk of infection27
+WOUND HEALING PROBLEMS
+■ Mostly present in inverted-T procedures
+■ More common among smokers: Mastopexy not performed on active smokers for this reason28,29
+<<p.752>>
+NIPPLE AND BREAST ASYMMETRY
+■ Inform patients preoperatively that perfect breast symmetry never will be achieved
+■ Large asymmetries in nipple position, areolar size, and breast shape require revision surgery
+■ High-riding nipple is a complication that is best avoided rather than addressed secondarily
+SCAR DEFORMITIES
+■ Periareolar scar widening, and medial horizontal IMF scars are the source of frequent patient dissatisfaction
+■ Scar revisions can be performed 1 year after initial surgery
+RECURRENT PTOSIS
+■ Gravity and aging continue to aﬀect the breast after mastopexy
+■ Inferior parenchymal (not dermal) support is thought to decrease the likelihood of recurrent ptosis
+■ Mastopexy is a temporary solution, and some deformity usually recurs in the long term5
+SPECIAL CONSIDERATIONS
+AUGMENTATION-MASTOPEXY
+■ Loss of upper pole fullness with breast ptosis leads many surgeons to advocate placement of subglandular or subpectoral breast implants at the time of mastopexy.5,7,9
+■ Unfortunately, augmentation and mastopexy techniques work against each other.30
+• Mastopexy is designed to reposition the nipple, reshape the breast without tension to limit scarring, and reduce the size of the redundant skin envelope
+• Augmentation increases the size of the skin envelope, the mass of the breast (subjecting it more to the force of gravity), and the tension of wound closure
+■ Surgeons should consider staging augmentation and mastopexy in patients with moderate or severe ptosis
+■ Augmentation-mastopexy is discussed separately in Chapter 53
+MASTOPEXY AFTER EXPLANTATION
+■ Many patients with previously placed silicone gel implants seek explantation for various reasons, including rupture, fear of rupture, and capsular contracture
+■ Often these patients beneﬁt from simultaneous breast-contouring procedures at the time of capsulectomy and implant exchange31
+• Pre-explantation ptosis is rarely corrected without formal mastopexy
+• Good candidates are nonsmokers with mild to moderate ptosis, and adequate soft tissue coverage (>4 cm) over the implant
+• Mastopexy should be staged at least 3 months after explantation in patients with sparse soft tissue coverage, severe ptosis, smokers, and in patients requiring >4 cm of nipple elevation
+TIP: Avoid mastopexy in all smokers.
+<<p.753>>
+■ Choice of mastopexy technique depends on preoperative classiﬁcation of ptosis31 (Table 52.1)
+Table 52.1 Breast Contouring at Time of Explantation and Choice of Technique
+Ptosis Type Characteristics Technique
+Pseudoptosis • Adequate volume Inframammary fold wedge excision
+• Good nipple position
+• Nipple to inframammary fold: 6 cm
+Grade I • Nipple repositioned <2 cm Periareolar mastopexy
+• Areola: <50 mm diameter Vertical mastopexy
+Grade II • Nipple repositioned 2–4 cm Wise-pattern mastopexy
+Grade III • Nipple repositioned >4 cm Delayed mastopexy
+• <4 cm breast thickness (3 months, smoker)
+HIGH-RIDING NIPPLE32,33
+■ Creation of a high-riding nipple is a dreaded complication for the patient after mastopexy
+■ It is very diﬃcult for the patient to camouﬂage and surgical options for correction are limited
+■ There are three grades of nipple elevation as described by Colwell and May:32
+• Grade 1: Pseudoelevation
+• Grade 2: Mild elevation
+• Grade 3: Severe elevation
+■ Nipple elevation can also be measured in relation to the vertical footprint of the breast as described by Spear et al33
+■ Treatment options include inferior pole remodeling, skin excision, transposition of the nipple, implant placement, and tissue expansion of the upper pole to increase absolute sternal notch–nipple distance in extreme cases
+MASSIVE WEIGHT LOSS (MWL) MASTOPEXY
+■ The number of MWL surgeries is growing, leading to an increased number of mastopexies
+■ Advantages of this procedure include elimination of axillary fat roll, autoaugmentation of breast using lateral fat roll tissue, control of skin envelope, and parenchymal shaping
+■ However, scars are often long. To obtain proper shape, intraoperative tailoring is frequently necessary, which can lengthen operative time
+■ Patients with deﬂated breasts who desire upper pole contour may require an implant in conjunction with mastopexy
+■ Breast characteristics of MWL patients34 (Fig. 52.6)
+• Poor shape, projection, and skin elasticity
+• Extreme ptosis and loss of volume
+• Flattening of breast against chest wall
+• Nipples distorted, ptotic, and often inferomedially translocated
+<<p.754>>
+Fig. 52.6 Breast appearance after massive weight loss. (From Rubin JP, Toy J. Mastopexy and breast reduction in massive-weight-loss patients. In: Nahai F, ed. The Art of Aesthetic
+Surgery: Principles & Techniques, 2nd ed. St Louis: Quality Medical Publishing, 2011.)
+■ Goals of reshaping surgery
+• Use available breast tissue while maintaining ability to recruit additional volume
+• Correct nipple position
+• Reshape skin envelope without relying on it for support
+• Eliminate lateral roll
+• Create a deﬁned lateral breast curvature
+■ Treatment principles
+• MWL mastopexy can be tailored, based on breast shape, volume loss, and grade of ptosis
+• Rubin and Toy have graded these deformities34:
+▶ Severity grade 1 (ptosis grade I or II or severe macromastia)
+♦ Traditional mastopexy (preferably vertical technique) or
+♦ Standard breast reduction techniques or
+♦ Implant augmentation with or without elevation of nipple through mastopexy scars
+▶ Severity grade 2 (ptosis grade III, moderate volume loss, or constricted breast)
+♦ Traditional mastopexy (often requiring Wise pattern)
+♦ Consider implant augmentation to accompany mastopexy
+▶ Severity grade 3 (severe lateral roll and/or severe volume loss with loose skin)
+♦ Parenchymal reshaping techniques with dermal suspension
+♦ Consider autoaugmentation (see below)
+♦ Avoid implant augmentation if existing volume will create a reasonable result
+■ Dermal suspension autoaugmentation-mastopexy35
+• For patients with suﬃcient parenchymal volume, severe ptosis, and lateral skin fold
+• Surgical technique34 (Figs. 52.7–52.9)
+1. Mark the patient with a Wise pattern, encompassing the lateral roll of tissue
+2. De-epithelialize the entire Wise-pattern area
+3. Deglove the breast parenchyma
+<<p.755>>
+Fig. 52.7 Wise-pattern markings. Shading indicates areas to be de-epithelialized. (From Rubin JP, Toy J. Mastopexy and breast reduction in massive-weight-loss patients.
+In: Nahai F, ed. The Art of Aesthetic Surgery:
+Principles & Techniques, 2nd ed. St Louis:
+Quality Medical Publishing, 2011.)
+Undermined area
+1-1.5 cm thick flap
+Pectoralis major fascia
+Central dermal extension
+Medial dermal flap elevated and mobilized
+Lateral dermal flap elevated and mobilized
+Fig. 52.8 Medial and lateral areas of breast are rotated to create the appropriate shape.
+Lateral flap fixated to rib periosteum and plication initiated
+Central dermal extension suspended to rib periosteum
+2
+3 Fig. 52.9 The breast
+Medial flap fixated to rib periosteum is anchored to rib periosteum, and gland is reshaped.
+Fourth rib
+Dashed lines indicate areas to be plicated
+<<p.756>>
+4. Elevate the medial and lateral parenchymal ﬂaps
+5. Suspend the dermal edge of ﬂaps to rib periosteum
+6. Plicate the dermis to shape the breast
+7. Place sutures along the lateral edge of the breast to deﬁne its curvature
+8. Redrape the skin
+9. Release any dermis that is tethering the nipple
+10. Close the skin
+TUBEROUS BREAST DEFORMITY36
+■ Deﬁnition
+• Spectrum of deformity with variable severity36
+• Deﬁcient breast development in vertical and horizontal dimensions
+▶ Constricted (narrowed) breast base
+▶ High IMF
+▶ Breast parenchyma herniation into the areola resulting in disproportionately large areola
+■ At consultation, these patients often seek mastopexy or augmentation
+TIP: It is essential to identify and counsel these patients. They are often unaware of their anatomic abnormalities and that typical mastopexy techniques are not adequate.
+Treatment goals36
+• Expand breast circumference
+• Expand skin envelope in the lower pole
+• Release constriction at the breast–areola junction
+• Lower the IMF
+• Increase breast volume (when appropriate)
+• Reduce areolar size and correct herniation
+• Correct nipple location and breast ptosis
+■ Treatment options30
+• Periareolar mastopexy techniques are used to reduce areolar size and reposition the NAC on the breast mound
+• The breast parenchyma usually requires modiﬁcation with inferior pole radial scoring, mobilization, or division
+• Augmentation with permanent implants or expandable permanent implants is usually required to restore parenchymal volume
+TIP: Tissue expansion is necessary if there is severe inferior pole skin deﬁciency.
+OUTCOMES OF MASTOPEXY3
+■ Long-term nipple position
+• Ahmad and Lista37 reviewed 1700 vertical scar procedures and evaluated measurements over time to determine position of the NAC
+▶ Compared with preoperative markings, the NAC was 1.3 cm higher on postoperative day 5 and 1 cm higher at 4 years
+<<p.757>>
+▶ Distance from the IMF to the inferior border of the NAC did not lengthen over time, and pseudoptosis did not occur
+• Swanson3 reviewed 82 publications on mastopexy and reduction and various assessments on measurements such as breast projection, upper pole projection, nipple level, and breast convexity
+▶ Techniques reviewed included inverted-T (with superior/medial, central, and inferior pedicles), vertical, periareolar, inframammary, and lateral
+▶ Breast projection and upper pole projection were not increased signiﬁcantly by any of the mastopexy or reduction procedures
+▶ Nipple over-elevation was common (41.9%), and teardrop areola deformity (53.8%) was signiﬁcantly higher in patients with open nipple placement techniques
+▶ Methods to increase upper pole fullness or projection, such as fascial sutures and autoaugmentation, generally did not maintain shape in the long term5
+SURVEY COMPARISON OF VARIOUS TECHNIQUES
+■ Based on a survey of board-certiﬁed plastic surgeons, periareolar techniques had highest rate of surgeon dissatisfaction38 and the highest rate of revision
+■ Although most popular, the inverted-T group reported a signiﬁcantly greater frequency of bottoming out (p = 0.043) and excess scarring along the IMF (p =
+0.001) compared with the short-scar and periareolar groups
+KEY POINTS
+☑ Classiﬁcation of breast ptosis is determined by the nipple-areola position relative to the IMF.
+☑ Modern mastopexy techniques rely on inferior parenchymal support to elevate the gland on the chest wall and limit recurrent ptosis.
+☑ Mild ptosis can be corrected with periareolar techniques alone.
+☑ Moderate and severe ptosis require vertical, or vertical and horizontal, skin excision.
+☑ Mastopexy and augmentation procedures have conﬂicting properties and should be combined cautiously.
+☑ In MWL patients, longer scars may be needed to improve shape.
+☑ It is important to identify patients with tuberous breast deformities because speciﬁc techniques are required for treatment.

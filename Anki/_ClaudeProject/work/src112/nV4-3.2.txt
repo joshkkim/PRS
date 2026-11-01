@@ -1,0 +1,242 @@
+### Neligan V4 ch. V4-3.2: Imaging modalities for diagnosis and treatment of lymphedema (PDF pp.135-150, neligan5_4)
+<<p.135>>
+SECTION I • Lower Extremity Surgery
+Imaging modalities for diagnosis
+3.2 and treatment of lymphedema
+Balazs Mohos and Chieh-Han John Tzou
+Access video content for this chapter online at Elsevier eBooks+
+We assessed their features and set up an algorithm to pro-
+Introduction vide clinicians with insights to apply imaging to lymphedema patients efficiently.
+The development of microsurgical instruments and surgical methods has led to an advanced curative lymphedema treat- ment.1,2 Reductive procedures (direct excision, liposuction) Lymphoscintigraphy and physiologic reconstructive methods, such as lymphove- nous anastomosis (LVA), vascularized lymph node, vessel Lymphoscintigraphy (LS) is the gold standard imaging or system transfer (VLNT, VLVT, LYST), and lymph node– method in diagnosing and staging lymphedema. It locates venous anastomosis (LNVA) are now available.3–9 As the lymph nodes efficiently and enables the assessment of lym- therapeutic palette broadened, there has become an appar- phatic function qualitatively and quantitatively. ent demand for efficient preoperative and intra-operative imaging modalities. Technique
+Imaging of the lymphatic system confirms the diagnosis of lymphedema and can reveal its cause. Various imaging tech- The basic technique in LS is nuclear medicine modality: a niques are used for staging and assessing the prognosis of radioisotope is injected into the healthy and affected limbs, lymphedema and for setting up a treatment plan. Recent stud- and its distribution and pooling are traced by subsequent ies have revealed that the International Society of Lymphology imaging (Fig. 3.2.1). Even though this method has commonly (ISL) stage does not correlate with quality of life (QoL), limb been performed for seven decades, it lacks a universally volume difference, indocyanine green (ICG) stage, and bio- standardized protocol. Several types of technetium-99m- impedance spectroscopy findings. Therefore, a staging system labeled (99mTc) compounds with different pharmacokinet- based solely on physical examination to describe the severity ics are used.13–18 The technetium isotope emits gamma rays, of lymphedema should be re-evaluated.10–12 Imaging modal- which penetrate deep tissue layers. The injection is mostly ities may provide a reproducible, quantitative, more compa- introduced into the hands or feet web spaces. Varying injec- rable staging system, which is more helpful in diagnosis and tion sites, dosages, and volumes are described.19 Intradermal treatment. Moreover, they can support intra-operative deci- administration is preferred for rapid uptake and finer image sion-making during lymphedema surgery and be helpful in definition, although the subdermal and subfascial introduc- postoperative care and follow-up. tion of the radiotracer is also described.16,20 With subfascial
+The complexity of the lymphatic system makes it more introduction, abnormalities of deep lymphatic pathways can challenging to identify lymph vessels than to detect blood be detected.20 Active or passive movement is used to acceler- vessels. The caliber of lymph collectors is smaller, and the ate the absorption of the radioisotope from the interstitium lymphatic system is structured as a blind-ended complex into the lymph vessels and forward it through the lymphatic with one-way transport. Lymph vessels contain few cells collectors. A set of static images are captured with a gamma only and carry mainly clear fluid, which makes visualization camera, and the dynamic distribution of the radiotracer can difficult. be investigated. Acquisition times can be different in each
+In this chapter, we present and interpret the commonly per- center. In case the lymphatic system is functioning well, formed imaging modalities in diagnosis and treatment. Every proximal lymph nodes and later the liver may light up on imaging procedure has distinct capabilities and drawbacks. the whole-body lymphoscintigraphic images.
+
+<<p.136>>
+Lymphoscintigraphy 79
+A B
+Figure 3.2.1 Anteroposterior transmission scintigraphy scan with a large field-of-view detector of the lower extremities after isotope administration and 20 minutes of walking. (A) Shows an anterior view; red arrows indicate the injection sites. Isotope uptake is depicted in popliteal (light green arrow) and inguinal (deep green arrows) lymph nodes.
+A reduced tracer accumulation can be observed on the affected right side. (B) Posterior view.
+Diagnosis and staging diagnosis of lymphedema, but it is also feasible to deduce the etiology, such as lymphatic aplasia, hypoplasia, or
+Quantitative or semiquantitative LS interpretations can be hyperplasia.19 made about lymphatic function: the lymphatic transport index (TI) is calculated considering the parameters observed on LS Applications in lymphatic surgery images. TI values range between 0 (optimal) and 45 (com- promised lymph flow).21 The lymphatic clearance (LC) can For specific indications, LS can be used for planning lymphatic quantify lymphatic insufficiency, which can be obtained by surgery. LS is obtained to reveal functional lymph nodes by measuring the reduction rate of radioactivity levels on the detecting the location of isotope accumulation. Functional injection site, taking into account the radioactive decay of the lymph nodes can indicate either the optimal lymph vessels isotope itself. Similarly, the uptake rate (UR) of the radioactive for efferent lymph vessel anastomosis (ELVA) or lymph node– tracer in proximal lymph nodes can be objectively measured venous anastomosis (LNVA). It is advisable to assess the lym- after a specific time period (Fig. 3.2.2). Comparing radioac- phatic function (and disclose the presence of lymph nodes) tivity levels in the proximal regions between the healthy and in the donor site of the vascularized lymph node transfer affected sides provides another numerical rate to define the (VLNT), particularly in patients with primary lymphedema. severity of lymphedema.22 Radioactive tracers are used for reverse lymphatic mapping
+Qualitative LS evaluation and staging: for these assess- in patients with lymph node transplantation to avoid donor ments, isotope distribution is observed in lymph nodes site morbidity. Proximal accumulation of the isotope in the and vessels on each side.23 A lymphatic obstruction causes lymphedematous limb indicates some degree of remaining abnormal lymph flow into the dermis, represented as function, which should be preserved with careful, meticulous dermal backflow on lymphoscintigraphic images. In spe- preparation during scar release or preparing the recipient site cific primary lymphedema cases, LS not only confirms the for lymphatic tissue transfer.
+
+<<p.137>>
+80 SECTION I CHAPTER 3.2 • Imaging modalities for diagnosis and treatment of lymphedema
+Figure 3.2.2 Quantitative evaluation based on the lymphoscintigraphy scan. (Inguinal area after isotope administration and 20 minutes of walking.) Isotope uptake rate in the inguinal lymph nodes is calculated on the healthy (double arrow) and affected (single arrow) sides. cpm, counts per minute.
+Limitations There is no radiation exposure involved, and it can be per- formed in the clinic. It is a practical and cost-efficient method
+Although LS has gained many applications, it has draw- that provides a baseline evaluation. backs. According to some recent publications, its sensitivity and accuracy in diagnosis and staging are questionable.12,24
+Patients are exposed to ionizing radiation: 99mTc has a short
+Technique half-life (6 hours), but as long as it is not excreted entirely, Indocyanine green (ICG), a fluorescent dye, was developed to radioactivity can damage cells. Producing and processing iso- measure cardiac output (not influenced by changes in blood topes are expensive, as is the LS equipment, which is large oxygen saturation) and has been used to investigate liver and heavy. Compared to current technologies, LS images are function and visualize vascular anomalies in the brain or the poorly defined (spatial resolution: ~1.5 cm) and may not give choroid plexus in the eye.27,28 It is approved in an aqueous sufficient information on the lymph vessels and nodes. Other solution for intravenous administration only. For lymphogra- emerging imaging modalities may gradually be replacing LS phy, it has to be introduced intradermally as an off-label use. in some indications. Pharmacokinetically, it binds preferentially to HDL and LDL lipoproteins.29,30 Bonded ICG molecules undergo a selective lymphatic uptake, and they emit near-infrared (NIR) light
+Near-infrared fluorescent imaging upon excitation by a laser light source. A NIR camera is used for visualizing the real-time lymph flow. It detects the initial
+Near-infrared fluorescent (NIRF) imaging or ICG lymphog- lymphatic network and lymph vessels only up to a limited raphy in lymphatic imaging is the mainstay diagnostic tool depth (1–2 cm).15,31,32 Resolution (typically in μm) depends on in many centers and has found widespread application.25,26 the depth and device.
+
+<<p.138>>
+Near-infrared fluorescent imaging 81
+ICG can be injected into multiple sites in or around the in the early phase and turn into splash (dilated lymphatics), lymphedema areas, commonly into the second and fourth stardust (lymph extravasation), and diffuse (profuse extrav- interdigital spaces of the extremities. A fill-and-flush drain- asated lymph) patterns at the late phase (Figs. 3.2.4, 3.2.5). It age technique or active movement is used to promote is possible to expose a few superficial veins, as dark shades lymph flow.33 The early distribution of ICG is observed right crossing over lymph vessels or dermal backflow patterns – after the injection. The late plateau phase can be evaluated enhanced visualization of veins after subdermal administra- between 2 and 18 hours later, depending on lymphatic trans- tion of ICG (Fig. 3.2.6). The size and the blood flow of the port and centers.34 Functional lymph vessels are represented vein cannot be measured. as linear patterns (Fig. 3.2.3). Areas of disrupted lymph drainage are depicted as dermal backflow patterns, which Diagnosis and staging are further classified.35 They are shown as reticular patterns
+ICG lymphography has become the gold-standard for diag- nosing lymphedema in some institutions.36,37 Its sensitiv- ity reveals compromised lymph flow even at early stages, enabling timely treatment and improved outcomes after physiologic reconstructive procedures. ICG staging utilizes the dermal backflow patterns to describe the pathophysi- ologic changes.35 Because these interpretations are qualita- tive, they cannot be standardized. It has been reported that the Lymphedema Life Impact Scale (LLIS) does not correlate well with the ICG staging system; therefore, levels of disabil- ity caused by lymphedema cannot be predicted based on the
+ICG staging.12 Quantitative evaluation of lymphatic function is also feasible by assigning transit times of ICG dye, and con- tractility of lymph vessels.38
+Applications in lymphatic surgery
+ICG lymphography yields valuable information in the plan- ning of lymphatic surgeries. Linear patterns indicating can-
+Figure 3.2.3 IGC lymphography demonstrates a functional lymph vessel as a linear didate lymph vessels for LVA surgeries are revealed in the pattern (white arrows) draining the injection sites (red arrows). early phase after injection (Video 3.2.1 ). These patterns are
+A B
+Figure 3.2.4 ICG lymphography patterns in the early phase after injection: (A) linear; (B) reticular.
+
+<<p.139>>
+82 SECTION I CHAPTER 3.2 • Imaging modalities for diagnosis and treatment of lymphedema
+A B C
+Figure 3.2.5 Shows ICG lymphography patterns in the late phase: (A) splash; (B) stardust; (C) diffuse.
+Figure 3.2.6 ICG lymphography of the dorsum of the foot shows a linear pattern, crossed over by shades (blue arrows), suggesting the presence of superficial veins.
+Figure 3.2.7 IGC lymphography indicates the optimal spot for LVA reconstruction (yellow arrow) in the pretibial region, where the linear pattern (white arrows) ends up in a dermal backflow pattern (DB). frequently outshone by dermal backflow patterns in the late phase. Our approach is to favorably position LVA sites at the border of linear and dermal backflow patterns, or on the over- for LVAs. For efficient LVA surgery planning, it is advisable to lapping regions of early ICG and late dermal backflow patterns use ICG in complement with other imaging methods.31,32 (Fig. 3.2.7). Congestion is usually suspected proximal to the lin- Intra-operative ICG imaging can be carried out through ear pattern. We recommend preserving lymph vessels showing microscope-integrated NIRF imaging. It accelerates dissection flow into the axilla or inguinal lymph nodes and not using them of lymph vessels containing ICG and ensures the patency of
+
+<<p.140>>
+Ultrasonography 83
+A
+B
+Figure 3.2.8 (A) LVA under microscope. (B) Microscope-integrated NIRF imaging confirms the patency of the anastomosis. (Blue arrow indicates the vein, green arrow indicates the lymph vessel.) the anastomosis (Fig. 3.2.8 and Video 3.2.2 ). Intra-operative injection site. With its self-quenching, low quantum-yield, and
+ICG angiography can support free vascularized lymphatic poor stability, the physical attributes of ICG are suboptimal.40 tissue transplantation by providing information on flap per- An improved dye would further enhance the significance of fusion. ICG lymphography is suitable for postoperative fol- NIRF imaging in lymphedema applications. low-up as well; lymphatic remodeling or the patency of LVAs might be investigated.26
+Ultrasonography
+Limitations
+Ultrasound imaging is a noncontrast imaging technique
+ICG lymphography has various drawbacks. First of all, the widely used to exclude venous diseases that might be the limited imaging depth mainly reveals superficial lymph col- cause of postsurgical lymphedema. Lymph vessels can be lectors only. The commercially available ICG probes contain detected with high- and ultra-high frequency linear probes sodium iodide, as they should not be used in patients with (18–70 MHz). It is an easily reproducible method, providing thyroid tumors or hyperactivity. Cautious use is required data on lymphatic anatomy, function, and abnormalities. in dialysis patients and ones with iodide intolerance.27 (However, there is no scientific evidence of the existence of Technique allergic reaction – especially anaphylaxis – against iodine.)39
+As a consequence of being a contrast-based method, ICG lym- High-frequency linear probes (18–24 MHz) are generally phography cannot detect lymph vessels not connected to the used to localize lymph vessels. They can distinguish lymph
+
+<<p.141>>
+84 SECTION I CHAPTER 3.2 • Imaging modalities for diagnosis and treatment of lymphedema vessels from superficial veins and nerves (Table 3.2.1). Lymph ultrasound probes (48 and 70 MHz) have a correspondingly vessels appear as hypoechoic, intermittent, spicular mis- smaller wavelength and deliver better image quality with a shapen structures on ultrasound images (Fig. 3.2.9). Adjacent precise assessment of lymphatic condition and function (res- veins can be visualized (Fig. 3.2.10). Ultra-high-frequency olution as fine as 50–30 μm). Wall thickness of the lymph ves- sels and the presence of lymphatic valves can be observed.
+The peristaltic movement of lymph collectors can be inves-
+Table 3.2.1 High frequency ultrasound (HF-US) clinical tip – tigated, and contraction frequency and strength (amplitude) distinguishing lymph vessels, veins, and nerves can be recorded (Video 3.2.3 ).
+Lymph vessels Veins Nerves
+• Hypoechoic • Color Doppler • Honeycomb
+Diagnosis lumen signals from structure: Venous diseases, such as varicose veins in the lower extremity
+• Intermittent within the lumen hypoechoic or obstruction caused by scarring or thrombosis, may contrib- (course) when the limb is spots embedded ute to limb swelling and can hinder the efficacy of any lymph-
+• Misshapen (no pressed distally in a hyperechoic edema treatments if not cured. Possible venous pathology can round shape of • Collapse if background be ruled out by ultrasound imaging, which is advisable before cross-section) compressed • Straight course physiologic reconstructive procedures. A significant num-
+• Round/oval shape • Round/oval shape ber of extremity lymphedema patients (ranging from 4.6% to 15.4%) are proved to have concomitant venous outflow abnormalities.12,41,42
+Ultrasound is feasible for monitoring the tissue composi- tion and the dermal thickness of the lymphedematous limb (Fig. 3.2.11). Ultrasound elastography can be used to evaluate tissue stiffness quantitatively.43
+Applications in LVA procedures
+A principal area of application of ultrasound imaging is in the planning of LVA surgery (Fig. 3.2.12). High-frequency ultra- sound is superior to NIRF imaging in locating lymph vessels amenable for LVAs.32,44,45 The lymph vessel morphology on
+B-mode images relates to their histological features.46 Among the normal-, ectasis-, contraction-, sclerosis-type lymph ves- sels (NECST histological classification), the ectasis type is the easiest to find with ultrasound.47 When selecting ectasis-type lymphatics for LVA surgery, the postoperative lymphedema reduction is likelier.47,48
+Ultrasonography is utilized not only for choosing the right lymph vessels, but also for finding the most appropri- ate locations: fluid and solid predominant regions can be
+Figure 3.2.9 Shows a lymph vessel on an ultrasound image at a frequency of 30 MHz. assessed. Since physiologic reconstructive procedures aim to
+A B
+Figure 3.2.10 (A) A lymph vessel (green arrow) and a nearby venule (blue arrow), observed with UHF-US at a frequency of 30 MHz. (B) On the same spot, color Doppler mode is activated to confirm the venule, indicated by blue color.
+
+<<p.142>>
+Magnetic resonance imaging 85
+A
+B
+Figure 3.2.11 Ultrasound images demonstrating fat and fluid composition of excess limb volume. (A) Lymphedema region with profound fibroadipose deposition. (B) Lymphedema region with marked lymph accumulation. (Adapted with permission from Mohos B, Czedik-Eysenberg M, Steinbacher J, Tinhofer I, Meng S, Tzou CHJ. Long- term use of ultrasound for locating optimal LVA sites: a descriptive data analysis. J Reconstr Microsurg. 2022;38(3):238–244.) reduce fluid excess, targeted LVAs can be performed or free lymph vessel flaps. It enables a safe flap design (with a central lymphatic tissue transplanted into locations of pronounced pedicle) and flap elevation.49 fluid accumulation. High-frequency ultrasound screening for recipient venules (with competent valves and compara- Limitations ble diameter to the lymph vessel) is advisable before LVA operations to avoid dissection of lymph vessels without pos- The limitation of ultra-high-frequency ultrasonography is that sible venous anastomosis. It has been reported that supra- the image depth is only up to 23.5 mm for 48 MHz and 10 mm fascial veins with a small diameter are less likely to present for 70 MHz probes. Lymphatic mapping with ultrasound blood reflux after dissection and are better candidates for requires a steep learning curve, and the examination is rather anastomosis.48 time-consuming. The findings are highly dependent on the examiner’s experience.
+Applications in free lymphatic tissue transplantation Magnetic resonance imaging
+High-frequency ultrasound is useful in lymphatic tissue trans- High-resolution magnetic resonance lymphangiography plantation, as it accurately identifies flap and pedicle anatomy (MRL) is a noninvasive method that delivers detailed infor- while measuring blood flow velocity. It is particularly rec- mation about the morphology of the lymphatic system and ommended when harvesting thin flaps, such as vascularized describes the functional properties simultaneously.
+
+<<p.143>>
+86 SECTION I CHAPTER 3.2 • Imaging modalities for diagnosis and treatment of lymphedema
+Technique but different MR techniques are commonly applied to resolve this issue. On dynamic sequences, the clearance of lymphatic
+In the first step, a T2-weighted sequence is frequently enhancement is slower than the venous one and can be used acquired in magnetic resonance (MR) lymphedema imaging as the basis of distinction. Another solution is to perform to determine the severity and extent of the disease, acquire two sequences individually in succession while introducing the a 3D volumetry, and assess fat hypertrophy and fluid accu- same contrast agent intradermally and intravenously. Last but mulation. In the second step, a gadolinium-based MR con- not least, the dark-blood technique can be performed: an iron- trast agent is introduced intradermally, and a fat-suppressed based contrast agent is administered intravenously, while the
+T1-weighted 3D spoiled gradient-echo sequence is generally gadolinium-based one is injected intradermally. The iron- obtained to visualize lymph vessels, nodal basins, and blood based contrast agent selectively suppresses venous enhance- vasculature.50 ment51 (Fig. 3.2.13).
+Due to both venous and lymphatic uptake of low-molec- ular-weighted (<1 kDa) gadolinium-based contrast agents, a Diagnosis and lymphedema evaluation venous enhancement also occurs, making it difficult to distin- guish between lymph vessels and veins.40,50 Unique anatom- MRL confirms the diagnosis of lymphedema based on direct ical properties of lymph vessels make them distinguishable, and indirect characteristic findings by depicting lymph flow obstruction and measuring fat and fluid excess. Additionally, it diagnoses recurrent tumor, occult bony, soft-tissue metas- tasis, and lymphangiosarcoma, and it reveals venous pathol- ogy. 3D volumetry allows precise, objective measurement and evaluation.
+Applications in lymphatic surgery
+MRL provides supportive information for lymphatic surgery by depicting lymphedema areas with different tissue compo- sitions (Fig. 3.2.14). It indicates whether the area of interest is fluid or solid (fat, fibrosis) predominant within each lymph- edematous limb. Hence the most appropriate procedures can be chosen accordingly: debulking for patients with severe tis- sue fibrosis and fat deposition, or physiologic reconstructive techniques for patients with significant fluid excess.52 MRL delineates the optimal spot for lymphatic reconstruction, since it visualizes where lymphedema has the greatest exten- sion and locates lymph flow disruption.
+MRL can be utilized for mapping functional lymph vessels and nearby venules for LVA procedures. Individual lymph collectors are visualized regardless of their depth;
+Figure 3.2.12 Preoperative markings with the sole use of ultrasound of the lymph vessel (dark green arrows) and the vein (dark blue arrows) match the intra-operative thus, lymph vessels leading to proximal lymph nodes can finding. (Light green and light blue arrows indicate the exposed lymph vessel and be saved. MRL delivers meaningful data for planning free vein, respectively.) lymphatic tissue transfer. It reveals the vascular anatomy and
+A B
+Figure 3.2.13 (A) Coronal section of lower extremity magnetic resonance angiography shows both lymph vessels and veins on a lymphedema patient. (B) The same patient after the IV injection of iron-based contrast agent (Feraheme), suppressing the venous signal so that only lymphatic channels are apparent in the left leg. Uptake in the right (healthy) limb is not detected because of the faster transport in the normal limb. (Reproduced with permission from Neligan PC, Kung TA, Maki JH. MR lymphangiography in the treatment of lymphedema. J Surg Oncol. 2017;115(1):18–22.)
+
+<<p.144>>
+Further imaging modalities 87
+A B C
+Figure 3.2.14 Coronal section of lower limb MRL reveals different tissue compositions on lymphedema patients. (A) Fluid-predominant lymphedema with a continuous stripe of fluid (orange arrows) between the fat and muscle fascia. (B) Slight fluid accumulation laterally with well-defined fat hypertrophy throughout the lower limb. (C) Marked fluid excess is observed laterally, and mild fat accumulation is primarily present in the medial calf. (Adapted with permission from Dayan JH, Wiser I, Verma R, et al. Regional patterns of fluid and fat accumulation in patients with lower extremity lymphedema using magnetic resonance angiography. Plast Reconstr Surg. 2020;145(2):555–563.) the diameter of donor vessels and evaluates the quantity be measured; venous outflow occlusion and incidental malig- of donor-site lymph nodes. On the recipient site, it visu- nancies can be revealed. It is useful for ultrathin VLVT in alizes the recipient vessels, the venous outflow, and the finding superficial branch perforators; however, it delivers still-functioning lymphatics that need to be avoided during no information regarding the vascular perfusion capacity and operation. lymphatic flow.37
+Limitations Bioimpedance spectroscopy
+Even though MRL has many applications in diagnosing and Bioimpedance spectroscopy is a noninvasive, rapid, highly treating lymphedema, it has drawbacks and limitations. sensitive, and specific in-office test, which is reliable in the
+There is an uncertainty of its daily routine use due to its early stages of lymphedema. The L-dex score is utilized to affordability, given the fact that the device and the examina- define the severity of the disease.53 This value represents the tion are expensive. MRL is contraindicated for patients with extracellular fluid volume difference in the lymphedematous contrast allergy, severe kidney disease, or metal implants. limb compared to the healthy side. Changes in patient prepa-
+It requires an extensive exposure time, which might be ration, sweating, the use of compression garments, and dif- uncomfortable for certain patients. The possible toxicity of ferences in room temperature and humidity can influence the
+Gd-based contrast agents has prevented the clinical use of measurement. Standardization is required for patient prepa- the macromolecular-based MR contrast media; the ones cur- ration before bioimpedance spectroscopy.12 rently approved for human use have low molecular weight and correspondingly low lymphatic specificity.40 MRL shows Laser tomography only lymph vessels absorbing and draining the contrast agent from the injection sites. Laser tomography (LT) has recently gained applications in lymphedema imaging, particularly in LVA procedures, where it is used for intra-operative evaluation of lymphatic vessels.
+Microscope-integrated LT has an extremely high resolution
+Further imaging modalities (<4 μm) with a low penetration (2.5 mm). It depicts wall thick- ness, diameter, and the number of the lumen of lymph ves-
+Computed tomography angiography sels after skin incision, just before dissection. It enables lymph vessels with double lumen to be anastomosed precisely. It
+In lymphedema management, computed tomography angi- can reveal lymphatic valves in almost half of cases (44.7%), ography (CTA) is used primarily in preparing lymphatic so the surgeon can avoid damaging them during dissection. tissue transfer. The position of perforator vessels and the Immediate feedback on the anastomosis can be obtained54 course of the pedicle can be visualized, and their caliber can (Fig. 3.2.15).
+
+<<p.145>>
+88 SECTION I CHAPTER 3.2 • Imaging modalities for diagnosis and treatment of lymphedema
+Figure 3.2.15 Lymphatic valves (yellow arrows) are depicted as winding lines on the cross-sectional images obtained with microscope-integrated laser tomography. (Reprinted with permission from Hayashi A, Yoshimatsu H, Visconti G, et al. Intraoperative real-time visualization of the lymphatic vessels using microscope-integrated laser tomography. J Reconstr Microsurg. 2021;37(5):427–435.)
+Photoacoustic imaging and protocols for imaging modality selection in diagnos- ing, staging, and therapy planning in Algorithm 3.2.1 and
+Photoacoustic imaging (PAI) is an emerging modality, visual- Table 3.2.2. izing light-absorbing particles. It can yield extremely sharp, real-time images of lymph and blood vasculature. The inves- tigated area is illuminated with a short-pulsed light, where Diagnosis optical absorption produces heat, leading to thermoelastic LS is widely used as the gold standard for establishing the expansion; the latter in turn generates ultrasound waves, diagnosis, although ICG lymphography (evaluated in the late detectable by transducers. PAI is greatly adaptable in terms of phase after ICG administration) is proven to be superior, par- spatial resolution (ranging from nm to mm) and depth pene- ticularly in the early stages of lymphedema.12,36 MRL diagno- tration (ranging from μm to cm). Photoacoustic tomography ses lymphedema sensitively but is rarely chosen as a first step (PAT) reconstructs deeper objects at a lower resolution, and because of availability and affordability. photoacoustic microscopy (PAM) aims to image shallower structures at micron-scale resolution. Light-absorbing mate- rials, such as hemoglobin, melanin, and ICG are captured. Treatment plan
+Although the low quantum yield of ICG is a drawback in
+NIRF lymphography, it is favorable in photoacoustic imaging, The findings are further assessed with either US or MRL to since absorbed light generates more heat. Lymph vessels con- select the most suitable therapy according to the stage and taining ICG can be detected up to the depth of around 2.5 cm. limb consistency. First, venous pathology has to be evaluated
+This promising technique supplies essential information for and treated, if present. Patients with severe fibrosis and fat
+LVA procedures40,55,56 (Fig. 3.2.16). deposition benefit mainly from debulking procedures, and patients with severe fluid accumulation require physiologic reconstruction. Since tissue composition can vary within each
+Imaging modality selection algorithm lymphedematous limb, some patients may need both types of operations: liposuction on the solid predominant regions and
+We summarize and present the most suitable imaging LVA or free lymphatic tissue transfer on the excessive fluid options for each application based on the current practices areas.
+
+<<p.146>>
+Imaging modality selection algorithm 89
+A B
+C D
+Figure 3.2.16 (A,B) Photoacoustic lymphangiography of the medial side of the lower limb on a healthy patient. (C,D) The exact settings on a lymphedema patient. Dermal backflow can be detected. (A,C) Blood and lymph vessels are visualized simultaneously. (B,D) Only lymphatics are apparent. (Reprinted with permission from Kajita H, Oh A,
+Urano M, et al. Photoacoustic lymphangiography. J Surg Oncol. 2020;121(1):48–50.)
+Imaging modalities for LVA procedures lymphography and laser tomography reduce operation time and can improve postoperative results.
+Lymphatic mapping is done preoperatively with ICG, US, or
+MRL. Multiple lymphosome ICG lymphography (evaluated in the early phase) reveals some functional lymph vessels for Imaging modalities for free lymphatic tissue
+LVA. However, with the sole use of ICG lymphography, a sig- nificant number of candidate lymph vessels may remain con- transfer cealed by dermal backflow and massive fibrosis.31,32,44 Thus, When embarking on free lymphatic tissue transfer, a CTA
+US or MRL can complement ICG to visualize the deep lym- or US is often used to clear vascular anatomy. The donor phatic collectors. Intra-operative microscope-integrated ICG pedicle of ultra-thin VLVT is detected favorably with the
+
+<<p.147>>
+90 SECTION I CHAPTER 3.2 • Imaging modalities for diagnosis and treatment of lymphedema
+Algorithm 3.2.1
+Susp. peripheral lymphedema
+Diagnosis? Lymphoscintigraphy ICG lymphangiography MRL
+Venous pathology? US MRL
+Limb consistency? US MRL
+Candidate lymph vessels HFUS/UHFUS MRL with adjacent veins? + ICG lymphangiography + ICG lymphangiography
+The flowchart shows the proposed algorithm for imaging modality selection prior to lymphatic surgery. HFUS, high-frequency ultrasound; ICG, indocyanine green; MRL, magnetic resonance lymphangiography; UHFUS, ultra-high-frequency ultrasound; US, ultrasound.
+Table 3.2.2 Frequently used imaging modalities for diagnosis and treatment of lymphedema
+Advantages Limitations Applications
+LS (lymphoscintigraphy) • (Semi)quantitative and • Low resolution (~1.5 cm) • Diagnosis qualitative assessment • Exposure to ionizing radiation • Staging
+• Deep penetration (even • High costs of producing and • Planning of ELVA, LNVA subfascial) processing isotope • Reverse lymphatic mapping
+• Accessible in many centers • Poor sensitivity
+• Large equipment
+• Contrast based
+NIRF imaging (near-infrared • Available for in-office use or in • Limited depth penetration • Diagnosis (sensitive) fluorescent imaging or ICG the OR (1–2 cm) • Staging lymphography) • Real-time data • No information on the veins • Planning of LVA
+• Cost-efficient • Suboptimal attributes of ICG • Intra-operative help for LVA,
+• High resolution (~μm) dye ELVA, LNVA, and flaps
+• Reveals few veins • Contrast based • Reverse lymphatic mapping
+HF- & UHF-US (high- • Noncontrast modality • Weak depth penetration of • Exclude venous pathology and ultra-high-frequency • Feasible for in-office use, UHF-US (1–2.35 cm) • Planning of LVA, ELVA, LNVA ultrasound) portability • Steep learning curve • Planning of VLNT, VLVT, LYST
+• Reveals and evaluates venules • High inter-examiner variability for LVA procedures • Time-consuming
+• Monitors tissue composition
+• High resolution (up to
+50–30 µm)
+• Shows lymphatic peristalsis
+• Real-time data
+MRL (magnetic resonance • Visualizes tissue composition • High costs • Diagnosis lymphangiography) • Shows lymphatic vessels and • Not universally available • Other diagnoses (venous veins regardless of depth • Contrast based pathology, recurrent tumor,
+• Accurate volumetric information • Simultaneous venous metastasis, lymphangiosarcoma) enhancement • Planning of LVA, ELVA, LNVA
+• The dark-blood technique • Planning of VLNT, VLVT, LYST requires two contrast agents
+• Not real-time
+ELVA, efferent lymph vessel anastomosis; HF-US, high-frequency ultrasound; LNVA, lymphovenous anastomosis; LS, lymphoscintigraphy; LVA, lymphovenous anastomosis;
+LYST, lymphatic system transfer; MRL, magnetic resonance; NIRF, near infrared fluorescence; UHF-US, ultra-high-frequency ultrasound; VLNT, vascularized lymph node transfer; VLVT, vascularized lymph vessel transfer.
+
+<<p.148>>
+Conclusion 91 high-frequency US because of its superior resolution and sensitivity. The recipient site can be chosen according to Conclusion the anatomy of recipient vessels or the fluid predomi- nant regions on the limb, observed with US or MRL. For Proper patient selection, lymph vessel selection, and donor
+VLNT, intra-operative reverse lymphatic mapping is rec- site selection are fundamentals for successful physiologic ommended to reduce the risk of donor-site lymphedema. reconstructive lymphatic surgery. Imaging modalities pro-
+Reverse lymphatic mapping is done with a gamma cam- vide meaningful information, but no one modality is a stand- era but is also achievable with NIRF imaging or isosul- alone solution. Each method has unique features and conveys fan blue dye. Flap perfusion can be observed with ICG unique information. Therefore, these methods have to be indi- angiography. cated, acquired, and interpreted accordingly.
+Access the reference list online at Elsevier eBooks+
+
+<<p.149>>
+References 91.e1
+REFERENCES 22. Kim P, Lee JK, Lim OK, Park HK, Park KD. Quantitative lymphoscintigraphy to predict the possibility of lymphedema development after breast cancer surgery: retrospective clinical
+1. Hong JP, Song S, Suh HSP. Supermicrosurgery: principles and study. Ann Rehabil Med. 2017;41(6):1065–1075. applications. J Surg Oncol. 2018;118(5):832–839.
+23. Pappalardo M, Cheng MH. Lymphoscintigraphy for the diagnosis
+2. Chang DW, Masia J, Garza R, Skoracki R, Neligan PC. of extremity lymphedema: current controversies regarding protocol,
+Lymphedema. Plast Reconstr Surg. 2016;138(3):209S–218S. interpretation, and clinical application. J Surg Oncol. 2020;
+3. Tinhofer IE, Meng S, Steinbacher J, et al. The surgical anatomy of 121(1):37–47. the vascularized lateral thoracic artery lymph node flap—a cadaver
+24. Maclellan RA, Zurakowski D, Voss S, Greene AK. Correlation study. J Surg Oncol. 2017;116(8):1062–1068. between lymphedema disease severity and lymphoscintigraphic
+4. Tzou CH, Meng S, Ines T, et al. Surgical anatomy of the findings: a clinical-radiologic study. J Am Coll Surgeons. 2017;225(3): vascularized submental lymph node flap: anatomic study of 366–370. correlation of submental artery perforators and quantity of
+25. Steinbacher J, Tzou CH. Surgical aspects of the use of lymphovenous submental lymph node. J Surg Oncol. 2017;115(1):54–59. anastomoses and vascularized lymph node transfer for lymphedema
+5. Steinbacher J, Tinhofer IE, Meng S, et al. The surgical anatomy of treatment [Chirurgische Aspekte bei der Behandlung des the supraclavicular lymph node flap: a basis for the free Lymphödems mittels lymphovenöser Anastomosen und vascularized lymph node transfer. J Surg Oncol. 2017;115(1):60–62. vaskularisiertem Lymphknotentransfer]. Lymph Forsch. 2019;23(1):
+6. Chen WF, McNurlen M, Ding J, Bowen M. Vascularized lymph 41–44. vessel transfer for extremity lymphedema – is transfer of lymph 26. Coriddi M, Mehrara B, Skoracki R, Singhal D, Dayan JH. Immediate node still necessary? Int Microsurg J. 2019;3(3):1–7. lymphatic reconstruction: technical points and literature review. Plast
+7. Koshima I, Narushima M, Mihara M, et al. Lymphadiposal flaps Reconstr Surg Global Open. 2021;9(2):e3431. and lymphaticovenular anastomoses for severe leg edema: 27. Staurenghi G, Bottoni F, Giani A. Clinical applications of diagnostic functional reconstruction for lymph drainage system. J Reconstr indocyanine green angiography. 5th ed. Retina. Vol 1 London:
+Microsurg. 2016;32(1):50–55. Elsevier; 2013:51–81.
+8. Pak CS, Suh HP, Kwon JG, Cho MJ, Hong JP. Lymph node to vein 28. Marchese E, della Pepa GM, la Rocca G, et al. Application of anastomosis (LNVA) for lower extremity lymphedema. J Plast indocyanine green video angiography in vascular neurosurgery. J
+Reconstr Aesthet Surg. 2021;74(9):2059–2067. Neurosurg Sci. 2019;63(6):656–660.
+9. Yoshimatsu H, Visconti G, Karakawa R, Hayashi A. Lymphatic 29. Yoneya S, Saito T, Komatsu Y, Koyama I, Takahashi K, Duvoll- system transfer for lymphedema treatment: transferring the lymph Young J. Binding properties of indocyanine green in human blood. nodes with their lymphatic vessels. Plast Reconstr Surg Global Open. Invest Ophthalmol Vis Sci. 1998;39(7):1286–1290.
+2020;8(4):e2721.
+30. Baker KJ, Bradley E. Binding of sulfobromophthalein (BSP) sodium
+10. Lee TS, Morris CM, Czerniec SA, Mangion AJ. Does lymphedema and indocyanine green (ICG) by plasma α1 lipoproteins. Proc Soc severity affect quality of life? Simple question. Challenging Exper Biol Med. 1966;122(4):957–963. answers. Lymphat Res Biol. 2018;16(1):85–91.
+31. Pons G, Clavero JA, Alomar X, Rodríguez-Bauza E, Tom LK, Masia J.
+11. Garza RM, Ooi ASH, Falk J, Chang DW. The relationship between Preoperative planning of lymphaticovenous anastomosis: the use of clinical and indocyanine green staging in lymphedema. Lymphat magnetic resonance lymphangiography as a complement to
+Res Biol. 2019;17(3):329–333. indocyanine green lymphography. J Plast Reconstr Aesthet Surg. 2019;
+12. Wiser I, Mehrara BJ, Coriddi M, et al. Preoperative assessment of 72(6):884–891. upper extremity secondary lymphedema. Cancers. 2020;12(1):135. 32. Czedik-Eysenberg M, Steinbacher J, Obermayer B, et al. Exclusive
+13. Cintolesi V, Stanton AWB, Bains SK, et al. Constitutively enhanced use of ultrasound for locating optimal LVA sites—A descriptive lymphatic pumping in the upper limbs of women who later data analysis. J Surg Oncol. 2020;121(1):51–56. develop breast cancer-related lymphedema. Lymphat Res Biol. 33. Belgrado JP, Vandermeeren L, Vankerckhove S, et al. Near-infrared
+2016;14(2):50–61. fluorescence lymphatic imaging to reconsider occlusion pressure of
+14. Walker LA. Localization of radioactive colloids in lymph nodes. J superficial lymphatic collectors in upper extremities of healthy
+Laboratory Clin Med. 1950;36(3):440–449. volunteers. Lymphat Res Biol. 2016;14(2):70–77.
+15. Pappalardo M, Lin C, Ho OA, Kuo CF, Lin CY, Cheng MH. Staging 34. Yamamoto T, Narushima M, Koshima I. Lymphatic vessel diameter and clinical correlations of lymphoscintigraphy for unilateral in female pelvic cancer-related lower extremity lymphedematous gynecological cancer–related lymphedema. J Surg Oncol. limbs. J Surg Oncol. 2018;117(6):1157–1163.
+2020;121(3):422–434. 35. Yamamoto T, Yamamoto N, Doi K, et al. Indocyanine green-enhanced
+16. O’Mahony S, Solanki CK, Barber RW, Mortimer PS, Purushotham lymphography for upper extremity lymphedema: a novel severity
+AD, Peters AM. Imaging of lymphatic vessels in breast cancer- staging system using dermal backflow patterns. Plast Reconstr Surg. related lymphedema: intradermal versus subcutaneous injection of 2011;128(4):941–947.
+99mTc-immunoglobulin. Am J Roentgenol. 2006;186(5):1349–1355. 36. Mihara M, Hara H, Araki J, et al. Indocyanine Green (ICG)
+17. Wei L, Chen F, Zhang X, et al. 99mTc-dextran lymphoscintigraphy lymphography is superior to lymphoscintigraphy for diagnostic can detect sentinel lymph node in breast cancer patients. Exp Ther imaging of early lymphedema of the upper limbs. PLoS ONE.
+Med. 2015;9(1):112–116. 2012;7(6):1–9.
+18. Murphy BL, Woodwick AR, Murphy KM, et al. 99mTc-tilmanocept 37. Masià J, Pons G, Rodríguez-Bauzà E. Surgical management of versus 99mTc-sulfur colloid in lymphoscintigraphy: sentinel lymph breast cancer-related lymphedema. 4th ed. In: Neligan PC, node identification and patient-reported pain. J Nucl Med Technol. Nahabedian MY, eds. Plastic Surgery. Vol. V: Elsevier; 2018.
+2019;47(4):300–304. 38. Granoff MD, Johnson AR, Lee BT, Padera TP, Bouta EM, Singhal D.
+19. Congress I. The diagnosis and treatment of peripheral A novel approach to quantifying lymphatic contractility during lymphedema: 2020 consensus document of the international society indocyanine green lymphangiography. Plast Reconstr Surg. 2019; of lymphology. Lymphology. 2020;53(1):3–19. 144(5):1197–1201.
+20. Campisi CC, Ryan M, Villa G, et al. Rationale for study of the deep 39. Krohne TU. Ein medizinischer Mythos mit Risiken für den subfascial lymphatic vessels during lymphoscintigraphy for the ophthalmologischen Patienten. Ophthalmologe. 2016;113(12): diagnosis of peripheral lymphedema. Clin Nucl Med. 2019;44(2): 1023–1028.
+91–98. 40. Polomska AK, Proulx ST. Imaging technology of the lymphatic
+21. Kleinhans E, Baumeister RGH, Hahn D, Siuda S, Büll U, Moser E. system. Adv Drug Deliv Rev. 2021;170:294–311.
+Evaluation of transport kinetics in lymphoscintigraphy: follow-up 41. Szuba A, Razavi M, Rockson SG. Diagnosis and treatment of study in patients with transplanted lymphatic vessels. Eur J Nucl concomitant venous obstruction in patients with secondary
+Med. 1985;10(7–8):349–352. lymphedema. J Vasc Intervent Radiol. 2002;13(8):799–803.
+
+<<p.150>>
+91.e2 SECTION I CHAPTER 3.2 • Imaging modalities for diagnosis and treatment of lymphedema
+42. Sachanandani NS. Lymphedema and concomitant venous comorbidity 49. Cho MJ, Kwon JG, Pak CJ, Suh HP, Hong JP. The role of duplex in the extremity: comprehensive evaluation, management strategy, and ultrasound in microsurgical reconstruction: review and technical outcomes. J Surg Oncol. 2018;118(6):941–952. considerations. J Reconstr Microsurg. 2020;36(7):514–521.
+43. Lee YL, Huang YL, Chu SY, et al. Characterization of limb 50. Mitsumori LM, McDonald ES, Neligan PC, Maki JH. Peripheral lymphedema using the statistical analysis of ultrasound magnetic resonance lymphangiography: techniques and backscattering. Quantitative Imaging Med Surg. 2020;10(1):48–56. applications. Techniques Vasc Intervent Radiol. 2016;19(4):
+44. Hayashi A, Yamamoto T, Yoshimatsu H, et al. Ultrasound 262–272. visualization of the lymphatic vessels in the lower leg. Microsurgery. 51. Neligan PC, Kung TA, Maki JH. MR lymphangiography in the
+2016;36(5):397–401. treatment of lymphedema. J Surg Oncol. 2017;115(1):18–22.
+45. Mohos B, Czedik-Eysenberg M, Steinbacher J, Tinhofer I, Meng S, 52. Dayan JH, Wiser I, Verma R, et al. Regional patterns of fluid and fat
+Tzou CHJ. Long-term use of ultrasound for locating optimal LVA accumulation in patients with lower extremity lymphedema using sites: a descriptive data analysis. J Reconstr Microsurg. 2022;38(3): magnetic resonance angiography. Plast Reconstr Surg. 2020;145(2):
+238–244. 555–563.
+46. Bianchi A, Visconti G, Hayashi A, et al. Ultra-high frequency 53. Fu MR, Cleland CM, Guth AA, et al. L-dex ratio in detecting breast ultrasound imaging of lymphatic channels correlates with their cancer-related lymphedema: reliability, sensitivity, and specificity. histological features: a step forward in lymphatic surgery. J Plast Lymphology. 2013;46(2):85–96.
+Reconstr Aesthet Surg. 2020;73(9):1622–1629. 54. Hayashi A, Yoshimatsu H, Visconti G, et al. Intraoperative real-time
+47. Mihara M, Hara H, Kawakami Y. Ultrasonography for classifying visualization of the lymphatic vessels using microscope-integrated lymphatic sclerosis types and deciding optimal sites for lymphatic- laser tomography. J Reconstr Microsurg. 2021;37(5):427–435. venous anastomosis in patients with lymphoedema. J Plast Reconstr 55. Giacalone G, Yamamoto T, Belva F, Hayashi A. Bedside 3D
+Aesthet Surg. 2018;71(9):1274–1281. visualization of lymphatic vessels with a handheld multispectral
+48. Visconti G, Salgarello M, Hayashi A. The recipient venule in optoacoustic tomography device. J Clin Med. 2020;9(3):815. supermicrosurgical lymphaticovenular anastomosis: flow dynamic 56. Kajita H, Oh A, Urano M, et al. Photoacoustic lymphangiography. classification and correlation with surgical outcomes. J Reconstr J Surg Oncol. 2020;121(1):48–50.
+Microsurg. 2018;34(8):581–589.
+

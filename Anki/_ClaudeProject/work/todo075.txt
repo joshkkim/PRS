@@ -1,0 +1,393 @@
+# ch 75: 116 notes, 64 without an image
+cK?K~-Hc$8	A	i2	t0	Ideal liposuction candidates have excess fatty tissue deposits with minimal skin {{c1::excess}} and good skin {{c1::tone}}.
+|!1EE4)Mn	A	i2	t0	Large-volume liposuction is defined as over {{c1::5}} liters of lipoaspirate.
+G>x+>tE2l1	A	i2	t0	Adipose tissue exists in a {{c1::superficial::superficial/deep}} layer beneath the {{c2::dermis}} and a {{c1::deep::superficial/deep}} layer beneath t
+H?s{$Ymia{	A	i2	t0	Liposuction is liberally performed in the {{c2::deep}} layer and more cautiously in the {{c2::superficial}} layer to help avoid {{c1::contour irregula
+HSHMCHGNYC	A	i3	t0	{{c1::Zones of adherence}} are areas susceptible to contour irregularities with liposuction and are largely avoided.
+m(Gw4utV}E	A	i3	t0	Zones of adherence with liposuction are the {{c1::lateral gluteal depression}}, {{c1::gluteal crease}}, {{c2::distal-posterior thigh}}, {{c2::mid-medi
+nuDE#mW2zj	H	i2	t2	Tumescence in liposuction comes in four flavors: {{c1::dry, wet, superwet, or tumescent}}.
+s^I2w>~6F<	H	i2	t2	Wet infiltrate has an infiltration volume of {{c1::200-300 mL}} per area.
+b[7p|Uk2tD	H	i2	t2	Superwet infiltrate has an infiltrate to aspirate ratio of {{c1::1 to 1}}.
+p0;G-5Kyq(	H	i2	t2	Tumescent infiltrate has an infiltrate to aspirate ratio of {{c1::2-3 to 1}}.
+zSl;u)!M.V	H	i2	t2	The estimated blood loss as a percentage of aspirate in dry technique is {{c1::20-40}}%.
+x!qaBH,x+0	H	i2	t2	The estimated blood loss as a percentage of aspirate in wet technique is {{c1::25}}%.
+t59%(uHnY`	H	i2	t2	The estimated blood loss as a percentage of aspirate in superwet technique is {{c1::1-4}}%.
+r_)NMMy0O,	H	i2	t2	The estimated blood loss as a percentage of aspirate in tumescent technique is {{c1::1}}%.
+}jGxIlwOw	H	i2	t1	In ultrasound- or laser-assisted liposuction, application of ultrasonic or laser energy {{c1::emulsifies::action}} fat.
+ybAr4,Eh{U	H	i2	t1	In ultrasound- or laser-assisted liposuction, application of ultrasonic or laser energy may break up {{c2::fibrous tissue}} and facilitate smoother {{
+N5%PLa*<`q	H	i2	t1	In ultrasound- or laser-assisted liposuction, application of ultrasonic or laser energy theoretically may stimulate the skin to {{c1::retract}}.
+l)YdP;DttZ	H	i2	t1	In a three-step approach to liposuction, the first step is to {{c1::separate}} the fatty tissue by passing a cannula or tip without {{c2::suction}}.
+j<e#y?ME){	H	i2	t1	In a three-step approach to liposuction, the second step is to use {{c1::traditional or power-assisted liposuction}}.
+yv}=N|H^iu	H	i2	t1	In a three-step approach to liposuction, the third step is {{c1::fat equalization}}, performed without {{c2::suction}}.
+F2dDvl=r+S	A	i2	t1	The most common complications related to liposuction include {{c1::contour irregularity}} and {{c1::insufficient adipose removal}}.
+xhc-k;@G[=	H	i2	t1	Large-volume liposuction can lead to {{c1::intravascular volume loss}} with {{c2::hypotension::symptom}} and {{c2::tachycardia::symptom}} if adequate 
+wQb;dlINYx	A	i3	t2	{{c2::Tumescent}} anesthesia typically injects {{c3::high}}-volume {{c4::dilute}}, {{c4::local}} anesthetic solutions containing {{c1::epinephrine}} t
+I}6FX<W#zS	A	i3	t2	Tumescent anesthesia is usually infiltrated in {{c1::adipose}} and {{c1::subcutaneous}} tissues, which act as {{c2::reservoirs}} for the agents, resul
+H}e9l;1CCK	A	i2	t1	The American Society for Dermatologic Surgery Guidelines of Care for Liposuction recommend a maximal safe dosage of lidocaine in the tumescent solutio
+qM!X=$OGHB	A	i3	t2	Tumescent injection to sites above the clavicle typically demonstrates peak plasma concentrations {{c1::6}} hours after administration.
+kf+q/;<fF&	A	i2	t1	Tumescent injection may have peak plasma concentrations {{c1::10-14}} hours after administration.
+s3s0TOk7dU	H	i2	t1	Blood supply of the abdominal wall in Zone {{c1::I}} derives from the {{c2::deep superior and deep inferior epigastric}} arteries.
+j3@xbYk5g/	H	i2	t1	Blood supply of the abdominal wall in Zone {{c1::II}} derives from the {{c2::superficial and deep circumflex iliac}} arteries.
+IX?!Bejr}y	H	i2	t1	Blood supply of the abdominal wall in Zone {{c1::III}} derives from the {{c2::intercostal, subcostal, and lumbar}} arteries.
+iq`-u6%EMi	A	i2	t1	Following abdominoplasty, the vascular perfusion is primarily through zone {{c1::III}}.
+dCMu(/4h8q	H	i2	t1	The umbilicus blood supply arises from the {{c1::subdermal plexus}}, {{c1::ligamentum teres remnant}}, and perforators from the {{c1::deep inferior ep
+NRPJ[X<nY3	A	i2	t1	The {{c2::lateral femoral cutaneous}} nerve is the most commonly injured nerve in abdominoplasty, with subsequent numbness or pain along the {{c1::ant
+B=7Wzrd;Eb	H	i2	t1	{{c1::Redraping}} is the process of repositioning or recontouring existing tissues over a defect or anatomical region after underlying structures have
+wZF)K-lx?K	H	i3	t1	Blood supply of the abdominal wall can be divided into three {{c1::Huger's::eponymous}} vascular zones.
+tCVHE33mkN	A	i2	t0	{{c1::Fischer and Fischer}} (1975) developed modern liposuction with {{c2::metal cannulas}}.
+KIgWJvwNA2	A	i2	t0	{{c1::Illouz}} (1977) popularized liposuction with better {{c2::suction equipment}} for Fischer cannulas.
+kjDWYSce7P	A	i2	t1	{{c1::Klein}} (1993) described {{c2::tumescent}} infiltration of the harvest site for hemostasis and local anesthesia.
+NGXLygOAro	A	i1	t0	Adipocyte {{c1::alpha-2}} receptors, located in diet-resistant areas such as the lateral thighs, buttocks, and abdomen, {{c2::block}} lipolysis.
+xXRkar5fCT	A	i3	t0	Liposuction zones of adherence: distal {{c1::iliotibial tract}}, {{c1::gluteal crease}}, lateral gluteal depression, mid medial thigh, distal posterio
+bnMwphSa/D	A	i3	t2	The {{c1::wet}} technique uses a 1:1 ratio of infiltrate to fat harvest, the {{c2::superwet}} technique 3:1.
+ybJ5sZMvyr	A	i3	t2	The {{c1::superwet}} technique instills 1 mL of wetting solution per 1 mL of anticipated lipoaspirate.
+tixUvpQeJY	A	i3	t1	Liposuction without wetting solution (the {{c1::dry}} technique) was associated with estimated blood loss of up to {{c2::45%}} of the aspirate.
+6yr9AJW/yX	A	i3	t2	The tumescent technique was developed by {{c1::Klein}} to reduce blood loss and pain, and infiltrates wetting solution {{c2::without a set ratio}}.
+hAwom+XrzG	A	i3	t1	The {{c1::tumescent}} technique is preferred for large-volume fat grafting and where {{c2::lipocontouring}} of the donor site is a desired secondary b
+zIQAXa7Sm/	A	i3	t0	Donor site contour irregularities are minimized by the {{c1::S.A.F.E.}} technique: {{c2::Separation}}, Aspiration, and Fat equalization.
+LUiDNZWh+n	A	i4	t1	The most common donor site complication of fat grafting is {{c1::contour irregularity}}, caused by {{c2::uneven suctioning}} within an area.
+YZ5DbrpdXj	A	i1	t1	Fat embolism triad after liposuction: {{c1::respiratory distress}}, {{c1::cerebral dysfunction}}, {{c1::petechial rash}}, at {{c2::24 to 72 hours}}.
+kpDFdrM5Ui	A	i0	t0	Liposuction has little ability to {{c1::tighten skin}} and no effect on muscle laxity.
+IvwRpa22b8	A	i0	t0	Before abdominal liposuction the abdominal wall is examined for {{c1::hernias}}, to avoid cannula entry into the peritoneal cavity.
+rprT4v6nR2	A	i1	t0	The zone of adherence that is completely avoided in liposuction to preserve buttock shape is the {{c1::gluteal crease}}.
+MNiJ9x41co	A	i1	t0	During liposuction of the outer thigh, the zone of adherence that must be respected is the {{c1::lateral gluteal depression}}.
+i/G04xUfjY	A	i0	t0	The superficial abdominal fat layer lies 1 to 2 mm below the dermis and is {{c1::dense with numerous septations}}, whereas the deep layer is loose and
+DmN4Yigy3B	A	i0	t0	Large-volume liposuction is typically performed in a {{c1::hospital}} setting, with possible overnight monitoring.
+KM0HUbNMfe	A	i0	t0	With superwet or tumescent technique, blood loss is about {{c1::1%}} of the lipoaspirate volume.
+CwUT73pEvP	A	i0	t0	The liposuction endpoint is judged by palpation, visualization, and change of the lipoaspirate to a {{c1::bloodier}} color.
+fCFtG/MrsL	A	i0	t0	The most serious complications of liposuction are {{c1::venous thromboembolism}} and cannula injury to the {{c2::peritoneal organs}}.
+ac3Tv9WCQL	A	i0	t0	The leading cause of death after liposuction is {{c1::pulmonary embolism}}.
+nV6ZJwzgRg	A	i0	t0	Death after isolated liposuction is about 1 in 47,000 and rises to about {{c1::1 in 3,300}} when combined with abdominoplasty.
+wNSR+qlQ5O	A	i0	t0	Contour irregularity, the most common complication of liposuction, occurs in about {{c1::20%}} of cases.
+6Yn6KjfbrA	A	i0	t0	Mortality of fat embolism syndrome after liposuction is about {{c1::10 to 15%}}.
+HHWL8SK8Yl	A	i0	t0	Only about {{c1::10 to 30%}} of the local anesthetic in wetting solution is removed in the lipoaspirate.
+iM6YEJ0KRZ	A	i0	t0	In large-volume liposuction, lidocaine toxicity risk is lowered by reducing the lidocaine concentration or by using the {{c1::superwet}} technique.
+8jdTVKuEZG	A	i0	t0	The pressure and rate of infusion of wetting solution {{c1::do not}} affect the rate of lidocaine absorption.
+cjdGbJSuR9	A	i0	t0	The main advantage of ultrasound-assisted over suction-assisted liposuction is less {{c1::surgeon fatigue}}.
+B0oh65MoLB	A	i0	t0	Ultrasound-assisted liposuction carries a higher risk of {{c1::seroma}}, {{c1::thermal injury}} and neurapraxia.
+AJsR5iNaOs	A	i0	t0	In a randomized trial, the only measured benefit of laser-assisted over suction-assisted liposuction was less {{c1::postoperative pain}}.
+wwrHCAT+Ka	A	i0	t0	By Poiseuille's law, flow through a liposuction cannula is proportional to the radius to the {{c1::fourth}} power.
+gnmh5Lg+Fy	A	i0	t0	After liposuction or abdominoplasty, fat {{c1::does not}} reaccumulate in untreated areas if the patient stays calorically neutral.
+VRMLoJfV5t	A	i0	t0	Cryolipolysis destroys adipocytes by cold-induced {{c1::apoptosis}}, with damaged cells cleared within about 3 months.
+CLUo5fE0Fs	A	i0	t0	The most common complication of cryolipolysis is {{c1::hypoesthesia}} of the treated area, which resolves within 6 months.
+hjkk2KkNmW	A	i0	t0	Localized fat hypertrophy in an area treated months earlier with cryolipolysis is {{c1::paradoxical adipose hyperplasia}}.
+S1z/deXas1	A	i0	t0	Risk factors for paradoxical adipose hyperplasia include {{c1::male}} sex, a {{c2::large}} applicator, Hispanic background and abdominal treatment.
+Pu41IL3jb9	A	i0	t0	Paradoxical adipose hyperplasia is treated with {{c1::power-assisted liposuction}} after waiting {{c2::6 to 9 months}} for the area to soften.
+zkbhNxlqbC	A	i0	t0	Liposuction of the {{c1::central supraumbilical}} abdominoplasty flap is most likely to cause skin necrosis.
+8O7LWuNYMa	A	i0	t0	A preexisting {{c1::right subcostal}} scar is the incision most likely to cause wound healing problems in abdominoplasty.
+23BKxN4z4z	A	i0	t0	Skin necrosis after abdominoplasty is most common in the {{c1::suprapubic}} region.
+bkOLD5a0mj	A	i0	t0	The lateral femoral cutaneous nerve passes through the inguinal ligament about {{c1::1 cm medial}} to the anterior superior iliac spine.
+HlT6gf1uV7	A	i0	t0	Ilioinguinal nerve injury in abdominoplasty causes numbness of the {{c1::medial thigh}} and the scrotum or labia.
+qc5AYbWvva	A	i0	t0	Iliohypogastric nerve injury in abdominoplasty causes numbness or pain along the {{c1::inguinal crease}} and lateral gluteal region.
+vw03sv5+bW	A	i0	t0	Suspected nerve injury after abdominoplasty is confirmed with a diagnostic {{c1::local anesthetic nerve block}}.
+3yX6pQ1RSm	A	i0	t0	After abdominoplasty, sensation is most decreased in the {{c1::infraumbilical}} region of the flap.
+xNs7QAfwUu	A	i0	t0	The lower abdominoplasty incision is marked {{c1::5 to 7 cm}} cephalad to the vulvar commissure.
+qjUF0iXsS6	A	i0	t0	Combined body contouring procedures are typically limited to about {{c1::7 hours}} of operative time.
+7+rzM7/1kr	A	i0	t0	A {{c1::mini}} abdominoplasty suits lower abdominal skin excess with minimal upper abdominal excess and minimal abdominal wall deformity.
+89e5uILPO9	A	i0	t0	An {{c1::umbilical float}} abdominoplasty suits mild to moderate skin excess with full-length rectus diastasis.
+g6RSoP/c9+	A	i0	t0	In an umbilical float abdominoplasty, at least {{c1::8 cm}} of skin is left between the base of the umbilicus and the incision.
+tiNR41Unhk	A	i0	t0	In traditional abdominoplasty, undermining extends to the xiphoid and rib cage, leaving some {{c1::fat on the fascia}} to help prevent seroma.
+8eLD0goRio	A	i1	t0	Rectus diastasis plication marks are placed {{c1::lateral}} to the medial rectus border, to also correct stretch of the muscle itself.
+y31uSRtpea	A	i0	t0	In lipoabdominoplasty, undermining is limited to the {{c1::central upper abdomen}} to preserve the skin blood supply.
+eAfoI6qW9p	A	i0	t0	A {{c1::fleur-de-lis}} abdominoplasty adds a vertical ellipse excision and suits a double pannus of the upper and lower abdomen.
+7Jhhz3V0RF	A	i0	t0	The most common complication of abdominoplasty is {{c1::seroma}}.
+/zks5vIkzv	A	i0	t0	A ballottable fluid collection after abdominoplasty is first treated with {{c1::needle aspiration}}.
+403VIovnKk	A	i0	t0	Risk factors for seroma after abdominoplasty include BMI of 30 or more, concomitant {{c1::liposuction}} and large skin resections.
+4jbKtKA892	A	i0	t0	A seroma that persists after repeated aspiration is treated with a percutaneous drain or {{c1::doxycycline}} sclerosis.
+3LKpOhsLot	A	i0	t0	The most serious complications of abdominoplasty are {{c1::pulmonary embolism}} and fat embolus.
+cHJF2svxiI	A	i0	t0	In accredited ambulatory surgery facilities, the procedure most often associated with death from pulmonary embolism is {{c1::abdominoplasty}}.
+oKY7fD3tue	A	i0	t0	The average risk of venous thromboembolism after abdominoplasty is about {{c1::1%}}.
+KedympieTH	A	i0	t0	On the 2005 Caprini scale, a family history of thrombosis or a personal history of venous thromboembolism scores {{c1::3}} points.
+u4UNSdYcNg	A	i0	t0	On the 2005 Caprini scale, major surgery longer than {{c1::45 minutes}} scores 2 points.
+kVD9i7ftjS	A	i0	t0	Maintaining intraoperative {{c1::normothermia}} reduces surgical site infection and bleeding in body contouring.
+aGF4Uar3nv	A	i0	t0	Abdominoplasty alone has a major complication rate of about {{c1::3%}}, which rises with each combined procedure.
+IW8QyIwkNG	A	i0	t0	A belt lipectomy combines an abdominoplasty, a {{c1::lateral thigh lift}} and a {{c1::buttock lift}} to treat circumferential skin excess.
+9Xxg1VDRiM	A	i0	t0	Before a belt lipectomy, weight should be stable for {{c1::3 to 6 months}}, with BMI typically below 37 to 38.
+frqjymk1dF	A	i0	t0	Body contouring is delayed until at least {{c1::12 to 18 months}} after bariatric surgery.
+KYWQVY271N	A	i0	t0	The most common nutrient deficiency after massive weight loss is {{c1::iron}}, and it is corrected before body contouring.
+2n0YKvjeKc	A	i0	t0	Confusion and lethargy after bariatric surgery or body contouring suggest {{c1::thiamine}} deficiency, which can progress to Wernicke encephalopathy.
+FNgneRZfSF	A	i0	t0	Massive weight loss patients need at least {{c1::60 to 100 g}} of protein daily to avoid delayed wound healing.
+GuAONdtfF7	A	i0	t0	Weight loss by {{c1::gastric bypass}} is associated with more complications after body contouring than other weight loss methods.
+4K+g1z7KZd	A	i0	t0	In body contouring patients, {{c1::male}} sex is an independent risk factor for hematoma and seroma.
+XG/PVbtYna	A	i0	t0	Because a lower body lift flattens the buttocks, central tissue may be preserved for gluteal {{c1::autoaugmentation}}.
+rs5ewEWQsO	A	i1	t0	In a lower body lift, release of the {{c1::lateral gluteal depression}} zone of adherence best allows advancement of the flaps.
+slicuMzN3b	A	i0	t0	After a lower body lift, drains are removed when output falls below {{c1::30 mL}} per day.
+ArW1BgmdCG	A	i0	t0	Medicare criteria for panniculectomy include a pannus hanging below the {{c1::pubis}} and intertrigo persisting for {{c2::3 months}} despite therapy.
+/hdyeHPHau	A	i0	t0	The nerve most often injured in brachioplasty is the {{c1::medial antebrachial cutaneous}} nerve.
+JegcF0xliu	A	i0	t0	In brachioplasty the medial antebrachial cutaneous nerve is protected by leaving a {{c1::1 cm}} cuff of fat on the deep fascia.
+
+# chapter 75 Liposuction Abdominoplasty Lipectomy | PENDING | notes 116 | no image 64 | scope figures 233, open 227 | tables open 27 of 28
+scope: grabb 75, janis 118, janis 120, janis 122, michigan 33, neligan V2-25.1, neligan V2-25.2, neligan V2-25.3, neligan V2-26, neligan V2-27, neligan V2-28, neligan V2-29, neligan V2-31, neligan V2-32, neligan V2-33, neligan V2-34, review_prs 30, prs_essentials 19, optech P5-12, optech P5-13, optech P5-14, optech P5-15, optech P5-16
+## grabb9:75
+  grabb9:75:75.2	p2555	This patient is marked for abdominal
+  grabb9:75:75.3	p2562	An abdominoplasty lower incision is
+  grabb9:75:75.4	p2565	The abdominal undermining is carried to
+  grabb9:75:75.6	p2567	The rectus diastasis correction is complete
+  grabb9:75:75.7	p2569	This patient had breast ptosis and excess
+  grabb9:75:75.8	p2572	This patient had massive weight loss (A).
+## janis3:118
+  janis3:118:118.1	p1695	Diﬀerences in subcutaneous tissues in various areas of the body.
+  janis3:118:118.2	p1696	Zones of adherence. (From Nahai F, ed. The Art of Aesthetic Surgery: Principles
+  janis3:118:118.3	p1697	Example of diﬀerent styles of
+  janis3:118:118.4	p1698	Markings. Circled X’s are over zones
+  janis3:118:118.5	p1700	Incisions for buttocks and medial thighs.
+  janis3:118:118.8	p1705	Simultaneous fat grafting to accentuate musculature.
+## janis3:120
+  janis3:120:120.1	p1721	Layers of fat. (SFS, superﬁcial fascial system.) (From Aly AS, ed. Body Contouring
+  janis3:120:120.2	p1722	Huger vascular zones.
+  janis3:120:120.3	p1723	Lateral femoral cutaneous
+  janis3:120:120.4	p1724	Blood supply to the umbilicus. (From Nahai F, ed. The Art of Aesthetic Surgery:
+  janis3:120:120.5	p1726	The classic “diver’s test” demonstrating the extent of abdominal wall laxity.
+  janis3:120:120.6	p1730	Plication sutures
+  janis3:120:120.7	p1731	A, B Progressive tension sutures.
+  janis3:120:120.8	p1732	Central (selective undermining) of abdominoplasty ﬂap. (Adapted from Heller
+  janis3:120:120.9	p1733	Mini-abdominoplasty. A, Skin elevated and skin cut out. B, Musculofascial
+  janis3:120:120.11	p1735	Reverse abdominoplasty.
+  janis3:120:120.12	p1737	Caprini’s risk assessment model.
+## janis3:122
+  janis3:122:122.1	p1748	Restrictive procedures. (A, From Aly A. Body Contouring After Massive Weight
+  janis3:122:122.2	p1752	Truncal
+  janis3:122:122.3	p1752	Markings for ﬂeur-de-lis abdominoplasty.
+  janis3:122:122.4	p1753	Markings for belt lipectomy. A, The midline is marked initially. The horizontal
+  janis3:122:122.5	p1755	Medial thighs. (From Aly A. Body Contouring
+  janis3:122:122.6	p1756	Skin avulsion technique. (From Aly A. Body
+  janis3:122:122.7	p1759	Breast reconstruction in massive-weight-loss patients. (From Nahai F, ed. The
+  janis3:122:122.8	p1760	Surgical approach
+## michigan2:33
+  michigan2:33:33.1	p354	Cross-tunneling technique.
+  michigan2:33:33.2	p356	Blood supply to the abdominal wall and Huger Zones.
+  michigan2:33:33.3	p359	General markings for panniculectomy with vertical wedge resection (Fleur-de-lis
+  michigan2:33:33.4	p362	Brachioplasty technique. Example of preoperative brachioplasty markings (left) and
+## neligan5_2:V2-25.2
+  neligan5_2:V2-25.2:25.2.3	p889	Patient examples of three types of patients (I–III): first six images, patient type I; second six images, pati
+  neligan5_2:V2-25.2:25.2.4	p891	Patients committed to a healthy lifestyle are more likely to be satisfied with the result of liposuction. (Fro
+  neligan5_2:V2-25.2:25.2.5	p892	Patient examination in front of a mirror.
+  neligan5_2:V2-25.2:25.2.6	p892	Patient examination in the supine position confirming integrity of the
+  neligan5_2:V2-25.2:25.2.7	p893	Computer imaging aids in preoperative discussion with the patient.
+  neligan5_2:V2-25.2:25.2.8	p893	Patient has been marked prior to surgery. Markings demonstrate the
+  neligan5_2:V2-25.2:25.2.9	p895	The patient in the prone position. A large
+  neligan5_2:V2-25.2:25.2.10	p898	The intraoperative data sheet records: essential information from the operative procedure.
+  neligan5_2:V2-25.2:25.2.11	p899	Ultrasound-assisted liposuction: superficial to deep.
+  neligan5_2:V2-25.2:25.2.12	p899	Ultrasound-assisted liposuction: deep to superficial.
+  neligan5_2:V2-25.2:25.2.13	p900	The Liposonix (Bausch & Lomb, New Delhi, India) ultrasonic liposuction machine.
+  neligan5_2:V2-25.2:25.2.14	p900	The VASER system (Solta Medical, Bothell, WA, USA). (Han X,
+  neligan5_2:V2-25.2:25.2.15	p903	Patient with back rolls.
+  neligan5_2:V2-25.2:25.2.16	p903	Patient in position for suction of back rolls.
+  neligan5_2:V2-25.2:25.2.17	p904	Difference in configuration of the (A) female and (B) male hip region.
+  neligan5_2:V2-25.2:25.2.18	p905	The violin deformity may require fat grafting to the zone of depression in addition to liposuction of the surr
+  neligan5_2:V2-25.2:25.2.19	p906	Masculinization of the female
+  neligan5_2:V2-25.2:25.2.20	p907	Computed tomography scan showing a cannula injury to the
+## neligan5_2:V2-25.3
+  neligan5_2:V2-25.3:25.3.1	p915	(A–D) Examples of contour deformities from liposuction. (© 2017 Simeon Wall Jr.)
+  neligan5_2:V2-25.3:25.3.2	p916	(A,B) Examples of fibrotic and scarred areas after thermal liposuction. (© 2017 Simeon Wall Jr.)
+  neligan5_2:V2-25.3:25.3.3	p916	(A,B) Examples of extensive subcutaneous scar tissue after liposuction of the abdomen. (© 2017 Simeon Wall Jr.
+  neligan5_2:V2-25.3:25.3.4	p917	Process of repeat liposuction with thermal devices. RF,
+  neligan5_2:V2-25.3:25.3.5	p918	Example of preoperative marking. (© 2017 Simeon Wall Jr.)
+  neligan5_2:V2-25.3:25.3.6	p920	Liposuction of protuberant areas, avoiding areas
+  neligan5_2:V2-25.3:25.3.7	p921	(A,C,E) A 30-year-old female with history of multiple rounds of liposuction, including suction-assisted liposu
+  neligan5_2:V2-25.3:25.3.8	p921	(A–C)Stage 1: SAFELipo of circumferential trunk and chest – 4.5 L. (D–F) Stage 2: superficial SAFELipo of abdo
+  neligan5_2:V2-25.3:25.3.9	p921	A 48-year-old female with history of prior suction-assisted liposuction of circumferential trunk, thighs, and 
+  neligan5_2:V2-25.3:25.3.10	p921	A 52-year-old female with a history of suction-assisted liposuction of circumferential trunk and thighs ×3, wi
+## neligan5_2:V2-27
+  neligan5_2:V2-27:27.1	p929	The abdominoplasty system
+  neligan5_2:V2-27:27.2	p932	The Miami beach chair position. Significant operating room bed flexion
+  neligan5_2:V2-27:27.3	p940	Nerve entrapment associated with abdominoplasty.
+  neligan5_2:V2-27:27.4	p940	Topical locations for nerve injuries. (After Dr. S. McKinnon.)
+  neligan5_2:V2-27:27.5	p944	A 43-year-old woman (gravida 1, para 1) rejecting a full abdominoplasty who underwent 9500 cc of abdomen, flan
+  neligan5_2:V2-27:27.6	p945	(A–C) Preoperative; (D–F) postoperative. A 73-year old woman who declined an abdominoplasty and underwent 6500
+  neligan5_2:V2-27:27.7	p946	(A1-C1) 56 year old woman preoperative,
+  neligan5_2:V2-27:27.8	p947	A 38-year-old woman before
+  neligan5_2:V2-27:27.9	p947	A 52-year-old woman (gravida 2,
+  neligan5_2:V2-27:27.10	p948	Modified abdominoplasty in a 36-year-
+  neligan5_2:V2-27:27.11	p950	Before and after type III modified
+  neligan5_2:V2-27:27.12	p950	(Above) Preoperative. (Below) Postoperative. A 39-year-old woman (gravida 2, para 2) undergoing modified (lowe
+  neligan5_2:V2-27:27.13	p951	Three alternatives to a full abdominoplasty (green) that avoid
+  neligan5_2:V2-27:27.14	p952	A 55-year-old woman undergoing a 270°
+  neligan5_2:V2-27:27.15	p953	(A) Situations when patients who have had
+  neligan5_2:V2-27:27.16	p955	A 44-year-old woman concerned with persistent abdominal size (A1–C1), following a secondary abdominoplasty wit
+  neligan5_2:V2-27:27.17	p956	A 67-year-old woman who had
+  neligan5_2:V2-27:27.18	p957	A 45-year-old woman requesting a tertiary abdominoplasty after a
+  neligan5_2:V2-27:27.19	p958	Female aesthetic units. Females are considered
+  neligan5_2:V2-27:27.20	p958	Male aesthetic units. Males are considered
+  neligan5_2:V2-27:27.21	p959	An umbilical hernia in abdominoplasty patients can be repaired with
+  neligan5_2:V2-27:27.22	p959	The hernia is prepared for repair. Resection to the hernia is
+  neligan5_2:V2-27:27.23	p959	Improving the waistline in abdominoplasty patients.
+  neligan5_2:V2-27:27.24	p960	A 42-year-old woman (A) preoperatively and (B) following an abdominoplasty with improved narrowing of the wais
+  neligan5_2:V2-27:27.25	p960	(A) A 36-year-old woman (gravida 1, para 1) before abdominoplasty. (B) The same patient 1 year after abdominop
+  neligan5_2:V2-27:27.26	p961	In patients who have rectus muscle repair. It is done to the full extent feasible. It is not advised in patien
+  neligan5_2:V2-27:27.27	p961	At 6 months following a full abdominoplasty, all dimensions of
+  neligan5_2:V2-27:27.28	p962	A 68-year-old man with a preponderance of visceral fat who is not considered a good candidate for abdominal co
+  neligan5_2:V2-27:27.29	p962	A 51-year-old man not considered an ideal candidate for abdominoplasty because his condition is predominantly 
+  neligan5_2:V2-27:27.30	p963	The Matarasso maneuver. Grasping the tissue from umbilicus to
+  neligan5_2:V2-27:27.31	p963	Surgical markings are made confining
+  neligan5_2:V2-27:27.32	p964	The upper flap is undermined in an inverted “V” pattern (zone of
+  neligan5_2:V2-27:27.34	p964	The Huger blood zones (I–III) supply in the unoperated abdomen
+  neligan5_2:V2-27:27.33	p964	Suction areas (SA) 1through 4. Suction area 4 is the pannus that
+  neligan5_2:V2-27:27.35	p965	Abdominal wall blood supply superimposed on the areas of
+  neligan5_2:V2-27:27.36	p965	Rectus muscle after repair in an
+  neligan5_2:V2-27:27.37	p966	When combining breast surgery with abdominoplasty, it is popularly referred to as a “Mommy Makeover”. This is 
+  neligan5_2:V2-27:27.38	p967	(Above) Preoperative. (Below) Postoperative. A 31-year-old woman (gravida 2, para 2) undergoing breast augment
+  neligan5_2:V2-27:27.39	p968	(Above) Preoperative. (Below) Postoperative. A 35-year-old woman (gravida 4, para 4) who underwent liposuction
+  neligan5_2:V2-27:27.40	p969	(Above) Preoperative. (Below) Postoperative. A 39-year-old woman (gravida 3, para 2) who underwent lipoabdomin
+  neligan5_2:V2-27:27.41	p970	(Above) A 35-year-old woman (gravida 4, para 4) before suction lipectomy of the arms, back rolls, breast augme
+## neligan5_2:V2-28
+  neligan5_2:V2-28:28.1	p979	Zone 1 – light green: liposuction traditional; zone 2 – dark green:
+  neligan5_2:V2-28:28.3	p980	Height of the medial horizontal line above the vulvar notch, between 7
+  neligan5_2:V2-28:28.2	p980	Lighting positioned above the patient to promote the effect of lights
+  neligan5_2:V2-28:28.4	p980	Contour of the inguinal folds.
+  neligan5_2:V2-28:28.6	p981	Demarcation in back liposuction.
+  neligan5_2:V2-28:28.7	p981	Pillet position (hyperextended).
+  neligan5_2:V2-28:28.5	p981	(A,B) Point B1 meets B2, as well as C1 meets C2.
+  neligan5_2:V2-28:28.8	p982	Alba line liposuction, between the xiphoid process and point A.
+  neligan5_2:V2-28:28.9	p982	Deep and superficial liposuction of the semilunar lines.
+  neligan5_2:V2-28:28.12	p982	Subcostal lozenge liposuction and highlight of the first upper
+  neligan5_2:V2-28:28.10	p982	Definition of the semilunar lines (negative areas).
+  neligan5_2:V2-28:28.14	p983	Tunnel undermining between the edges of internal rectus abdominis
+  neligan5_2:V2-28:28.13	p983	Preservation of Scarpa’s fascia.
+  neligan5_2:V2-28:28.16	p984	Star-shapped omphaloplasty.
+  neligan5_2:V2-28:28.17	p984	Shape in the new navel, technique in a star-shapped omphaloplasty.
+  neligan5_2:V2-28:28.18	p985	(A) Preoperative and (B) 8 months postoperative.
+  neligan5_2:V2-28:28.19	p986	(A) Preoperative and (B) 1 year postoperative.
+  neligan5_2:V2-28:28.20	p986	(A) Preoperative and (B) 4 months postoperative.
+  neligan5_2:V2-28:28.21	p986	(A) Preoperative and (B) 4 months postoperative.
+  neligan5_2:V2-28:28.22	p987	(A) Preoperative and (B) 1 year postoperative.
+## neligan5_2:V2-31
+  neligan5_2:V2-31:31.1	p999	The zones of adherence of the trunk. Note the inferomedial descent of tissues that occurs with aging and/or we
+  neligan5_2:V2-31:31.2	p1000	The figure demonstrates the typical shape of the lower trunk after
+  neligan5_2:V2-31:31.3	p1000	This patient is typical of the “20–30 pounds overweight” group. Note the generalized circumferential lipodystr
+  neligan5_2:V2-31:31.4	p1001	This patient presented in her mid-30s with a desire to improve her abdominal contour but also desired the best
+  neligan5_2:V2-31:31.5	p1002	A patient in her 60s is shown before and after a belt lipectomy. Patients in this age group often do not attai
+  neligan5_2:V2-31:31.6	p1003	Six massive weight loss patients are shown at presentation after weight stabilization. Note the significant am
+  neligan5_2:V2-31:31.7	p1004	Two patients demonstrating the two
+  neligan5_2:V2-31:31.8	p1004	The “translation of pull” is demonstrated in this figure. The patient in the middle picture is demonstrating t
+  neligan5_2:V2-31:31.9	p1005	Six massive weight loss patients demonstrating the variety in shape and size of their presenting panniculi.
+  neligan5_2:V2-31:31.10	p1006	The variety in shape and size of the buttocks is demonstrated in these six massive weight loss patients. The a
+  neligan5_2:V2-31:31.11	p1007	Six different massive weight loss patients demonstrating the variety of back roll presentations. The mid to lo
+  neligan5_2:V2-31:31.12	p1008	Overall, the scar in a lower bodylift type II is more inferiorly placed than in a belt lipectomy. Anteriorly, 
+  neligan5_2:V2-31:31.13	p1009	The black arrows indicate the amount of tension that will be created
+  neligan5_2:V2-31:31.14	p1010	In a patient with circumferential deformities above and below the proposed area of excision, there is a need t
+  neligan5_2:V2-31:31.15	p1011	Note in this massive weight loss patient the improvements attained by a traditional abdominoplasty are limited
+  neligan5_2:V2-31:31.16	p1012	The horizontal mark of the mons pubis. Note the mons pubis is
+  neligan5_2:V2-31:31.17	p1012	The mark from the lateral edge of the mons pubis to the anterior
+  neligan5_2:V2-31:31.19	p1013	Marking the extent of central midline of the back excision is done
+  neligan5_2:V2-31:31.18	p1013	The superior lateral mark should be marked without much angulation,
+  neligan5_2:V2-31:31.20	p1013	The inferior posterior mark is made in a smooth shallow “S”-shaped
+  neligan5_2:V2-31:31.21	p1014	The posterior superior mark is made by lifting the inferior mark at a
+  neligan5_2:V2-31:31.23	p1015	Three-point fixation sutures that are utilized to create inversion of the
+  neligan5_2:V2-31:31.22	p1015	All infraumbilical elevations are performed at, or just deep to,
+  neligan5_2:V2-31:31.24	p1016	The pattern of quilting sutures utilized by the authors.
+  neligan5_2:V2-31:31.25	p1017	The authors prefer the lateral decubitus position
+  neligan5_2:V2-31:31.26	p1017	The level of elevation of the inferiorly
+  neligan5_2:V2-31:31.27	p1018	Preoperative (above) and postoperative (below) photographs of a patient who presented with a BMI >35, a group 
+  neligan5_2:V2-31:31.28	p1019	Pre- (above) and postoperative photographs (below) of another group I patient who presented in the high BMI ra
+  neligan5_2:V2-31:31.29	p1020	A patient belonging to group II, who presented with a BMI between 30 and 35. The patient is shown prior to sur
+  neligan5_2:V2-31:31.30	p1021	Group II patient, BMI 30–35, before (above) and after belt lipectomy/bodylift (below). Note the patient subseq
+  neligan5_2:V2-31:31.31	p1022	Group III patient, BMI <30, before (above) and after belt lipectomy/bodylift (below). Note that group III pati
+  neligan5_2:V2-31:31.32	p1023	Group III patient, BMI <30, before (above) and after belt lipectomy/bodylift (below). Note the greater overall
+  neligan5_2:V2-31:31.33	p1024	This figure demonstrates the most common approach that the authors utilize when a “chevron” cholecystectomy sc
+## neligan5_2:V2-32
+  neligan5_2:V2-32:32.1	p1028	Preoperative photo series of a future bodylift patient.
+  neligan5_2:V2-32:32.2	p1029	Patients with group 1 (A), group 2 (B), and group 3 (C) gluteal deformity showing the three different types of
+  neligan5_2:V2-32:32.3	p1032	Superficial lobular fat separated by the superficial fascia from the deep
+  neligan5_2:V2-32:32.4	p1032	Bodylift markings showing the future scar line in red.
+  neligan5_2:V2-32:32.5	p1034	Marking of the posterior vectors is necessary to avoid a “tent-like” appearance of the back after the bodylift
+  neligan5_2:V2-32:32.6	p1034	Temporary dressing of the lateral wounds with Opsite film allows an
+  neligan5_2:V2-32:32.8	p1036	Schematic (above) and intraoperative (below) presentation of the gluteal autoaugmentation (transposition-glute
+  neligan5_2:V2-32:32.9	p1037	Preparation above Scarpa’s fascia on lower abdomen to preserve
+  neligan5_2:V2-32:32.10	p1037	Rectus plication in a crosswise technique treating vertical and
+  neligan5_2:V2-32:32.11	p1037	The Scarpa lift: this can add extra contouring on the anterior and lateral thigh when Scarpa’s fascia is stron
+  neligan5_2:V2-32:32.12	p1039	Comparison of a straight scar (A) to an arch-shaped scar (B) on the
+  neligan5_2:V2-32:32.13	p1040	Results. (1A–D) 34-year-old patient after 66-kg weight loss due to sleeve gastrectomy, before and 3 months aft
+## neligan5_2:V2-33
+  neligan5_2:V2-33:33.1	p1043	The desired level of the scar is marked at the level of the gluteal apex.
+  neligan5_2:V2-33:33.2	p1043	Bimanual pinch is used to estimate and mark the extent of skin
+  neligan5_2:V2-33:33.3	p1043	The area of intended augmentation is marked within the resection
+  neligan5_2:V2-33:33.4	p1044	The complete markings are shown, with realignment marks drawn in
+  neligan5_2:V2-33:33.5	p1044	In the operating room, towel clamps are used to check the markings
+  neligan5_2:V2-33:33.7	p1044	The purse-string suture is placed in the superficial fascial system
+  neligan5_2:V2-33:33.8	p1045	The gluteoplasty mounds are secured to a central remnant of
+  neligan5_2:V2-33:33.9	p1045	Undermining of the buttock soft tissue is done inferiorly to create a
+  neligan5_2:V2-33:33.12	p1046	(A,B) A 60-year-old female who has experienced buttock ptosis and deflation with aging. She is not a weight lo
+  neligan5_2:V2-33:33.13	p1047	(A,B) A 47-year-old female with weight loss and complaints of buttock ptosis. (C,D) At 1 year and 3 months aft
+  neligan5_2:V2-33:33.14	p1048	(A,B) A 34-year-old female with complaints of loose skin and flat buttocks. (C,D) At 18 months following butto
+## neligan5_2:V2-34
+  neligan5_2:V2-34:34.1	p1051	(A–F) Circumferential bodylift/excisional buttock lift and buttock flattening.
+  neligan5_2:V2-34:34.2	p1051	(A–C) Skeletal changes after massive weight loss.
+  neligan5_2:V2-34:34.3	p1052	Implant position and gluteal point of maximal projection.
+  neligan5_2:V2-34:34.4	p1053	Island gluteal flaps: (A–D) Centeno – island flap; (E,F) Hunstad – purse-string flap;
+  neligan5_2:V2-34:34.5	p1055	Incremental gluteal flaps: (A) Pascal; (B) Raposa–Amaral; (C) Koller.
+  neligan5_2:V2-34:34.6	p1056	Transpositional gluteal flaps: (A–E) Centeno – moustache flap; (F) Sozer – split gluteal turnover flap; (G,H) 
+  neligan5_2:V2-34:34.7	p1057	Centeno – gluteal aesthetic unit classification.
+  neligan5_2:V2-34:34.8	p1057	Mendieta – buttock shape classification.
+  neligan5_2:V2-34:34.9	p1057	(A,B) Mendieta – gluteus maximus and pelvic height evaluation.
+  neligan5_2:V2-34:34.10	p1058	(A–H) Incision placement and buttock lengthening/shortening. (E–H) Gluteal flattening effects of circumferenti
+  neligan5_2:V2-34:34.11	p1061	Aggregate retrospective circumferential bodylift (CBL) vs. CBL/
+  neligan5_2:V2-34:34.12	p1062	(A–L) Circumferential bodylift/autologous gluteal autoaugmentation island flap results.
+  neligan5_2:V2-34:34.13	p1062	(A–L) Circumferential bodylift/autologous gluteal autoaugmentation moustache flap results.
+## review_prs:30
+  review_prs:30:30.1	p324	Abdominal nerves. (Reprinted from Neligan PC, Buck DW, eds. Core Procedures in Plastic Surgery.
+  review_prs:30:30.2	p324	Lateral femoral cutaneous nerve. (Reprinted from Waldman
+  review_prs:30:30.3	p326	(A) Sagittal view of arm anatomy. (B) Distal portion of arm, highlighting nerves, arteries, veins, and
+  review_prs:30:30.4	p327	Femoral triangle with femoral artery, vein, and nerve with
+## optech3:P5-12
+  optech3:P5-12:1	p3866	The abdominolipoplasty system of classification
+  optech3:P5-12:2	p3867	The Miami beach chair position. The surgeon
+  optech3:P5-12:T1	p3871	A. The abdominal blood supply before
+  optech3:P5-12:T2	p3874	A. The upper flap is pulled down to the
+  optech3:P5-12:T3	p3875	The rectus fascia has been plicated in
+  optech3:P5-12:3	p3877	Preoperative (A,B) and postoperative (C,D)
+## optech3:P5-13
+  optech3:P5-13:1	p3881	Physical exam should include inspection as well
+  optech3:P5-13:2	p3882	CT scan can help delineate the extent of a
+  optech3:P5-13:3	p3884	The umbilicus should be assessed. In this case,
+  optech3:P5-13:T1	p3886	A. The lateral extent of the incision can
+  optech3:P5-13:T2	p3887	The fat superficial to Scarpa fascia is
+  optech3:P5-13:T3	p3888	A. The umbilicus is marked in its natural
+  optech3:P5-13:T4	p3890	A. The fully dissected flap. B–D. If there
+  optech3:P5-13:4	p3893	Preoperative (left) and postoperative (right)
+## optech3:P5-14
+  optech3:P5-14:1	p3897	A. Presence of hernia on CT scan. B.
+  optech3:P5-14:2	p3898	A,B. Morbidly obese panniculectomy. Patient is
+  optech3:P5-14:T1	p3900	Hoyer lift is employed for retraction.
+  optech3:P5-14:T2	p3901	A. Closure of the skin. Note the
+## optech3:P5-15
+  optech3:P5-15:1	p3906	A. The 10 gluteal aesthetic units are shown. The
+  optech3:P5-15:2	p3908	Prone positioning helps provide the best access
+  optech3:P5-15:T1	p3911	A. The patient is marked while standing.
+  optech3:P5-15:T2	p3915	A. Autologous gluteal augmentation flap
+## optech3:P5-16
+  optech3:P5-16:1	p3921	The superficial fascial system between the
+  optech3:P5-16:2	p3921	Blood supply to the abdomen.
+  optech3:P5-16:3	p3923	Pinch test to evaluate buttock projection for
+  optech3:P5-16:T1	p3925	A. Transposition of ASIS to posterior
+  optech3:P5-16:T2	p3926	A,B. Patient in the prone position with
+  optech3:P5-16:T3	p3928	A. Patient now in supine position. Dog-
+  optech3:P5-16:T4	p3928	A. Anterior, posterior (B), and lateral
+  optech3:P5-16:4	p3929	Preoperative (A–C) and postoperative (D–F)
+  table grabb9:75:tbl75.2
+  table janis3:118:tbl118.1
+  table janis3:118:tbl118.2
+  table janis3:118:tbl118.3
+  table janis3:120:tbl120.1
+  table janis3:122:tbl122.1
+  table janis3:122:tbl122.2
+  table janis3:122:tbl122.3
+  table janis3:122:tbl122.4
+  table janis3:122:tbl122.5
+  table janis3:122:tbl122.6
+  table neligan5_2:V2-25.2:tbl25.2.1
+  table neligan5_2:V2-25.2:tbl25.2.2
+  table neligan5_2:V2-25.2:tbl25.2.3
+  table neligan5_2:V2-25.2:tbl25.2.4
+  table neligan5_2:V2-25.2:tbl25.2.5
+  table neligan5_2:V2-25.2:tbl25.2.6
+  table neligan5_2:V2-27:tbl27.1
+  table neligan5_2:V2-27:tbl27.2
+  table neligan5_2:V2-27:tbl27.3
+  table neligan5_2:V2-27:tbl27.4
+  table neligan5_2:V2-27:tbl27.5
+  table neligan5_2:V2-27:tbl27.6
+  table neligan5_2:V2-27:tbl27.7
+  table neligan5_2:V2-28:tbl28.1
+  table neligan5_2:V2-34:tbl34.1
+  table prs_essentials:19:tbl1

@@ -1,0 +1,84 @@
+2178
+PART VIII Other Disorders of the Upper Extremity
+TABLE 58.2 Tumor, Node, and Metastatic Staging
+TUMOR CHARACTERISTICS
+T Category
+Thickness
+Ulceration Statusa
+Tis (melanoma in situ)
+Not applicable
+Not applicable
+T1
+T1a
+T1b
+≤1.0 mm
+<0.8 mm
+<0.8 mm
+0.8–1.0 mm
+Unknown or unspeciﬁed
+Without ulceration
+With ulceration
+With or without ulceration
+T2
+T2a
+T2b
+>1.0–2.0 mm
+>1.0–2.0 mm
+>1.0–2.0 mm
+Unknown or unspeciﬁed
+Without ulceration
+With ulceration
+T3
+T3a
+T3b
+>2.0–4.0 mm
+>2.0–4.0 mm
+>2.0–4.0 mm
+Unknown or unspeciﬁed
+Without ulceration
+With ulceration
+T4
+T4a
+T4b
+>4.0 mm
+>4.0 mm
+>4.0 mm
+Unknown or unspeciﬁed
+Without ulceration
+With ulceration
+REGIONAL LYMPH NODE CHARACTERISTICS
+N Category
+Number of Nodes
+Clinically Detectable/Microsatellite Instability (MSI)
+N1
+0–1 node
+A: Clinically occult, no MSI
+B: Clinically detected, no MSI
+C: 0 Nodes, MSI present
+N2
+1–3 nodes
+A: 2–3 Nodes clinically occult, no MSI
+B: 2–3 Nodes clinically detected, no MSI
+C: 1 Node clinical or occult, MSI present
+N3
+>1 node
+A: >3 Nodes, all clinically occult, no MSI
+B: >3 Nodes, ≥1 clinically detected or matted, no MSI
+C: >1 Node clinical or occult, MSI present
+DISTANT METASTASIS CHARACTERISTICS
+M Category
+Site
+Serum Lactate Dehydrogenase (LDH)
+M1a- d
+Skin/subcutaneous/nodule (a); lung (b);  
+other visceral (c); brain (d)
+Not assessed
+M1a- d(0)
+Skin/subcutaneous/nodule (a); lung (b);  
+other visceral (c); brain (d)
+Normal
+M1a- d(1)
+Skin/subcutaneous/nodule (a); lung (b);  
+other visceral (c); brain (d)
+Elevated
+a The presence of ulceration on histopathology upstages the tumor to Tb compared with a nonulcerated melanoma (Ta).48

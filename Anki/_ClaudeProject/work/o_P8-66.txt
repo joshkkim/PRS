@@ -1,0 +1,208 @@
+### Op Tech ch. P8-66: Management of the Open Abdomen (PDF pp.7165-7183, optech3)
+<<p.7165>>
+66 Management of the Open
+CHAPTER
+Abdomen
+Alexander F. Mericli and Charles E. Butler
+DEFINITION
+■ The phrase “open abdomen” is used to describe a defect in the abdominal wall that exposes the viscera.
+■ There are several challenging clinical scenarios that can necessitate leaving the abdominal cavity opened or that can result in an open abdomen (FIG 1):
+■ Damage control laparotomy after trauma
+■ Excessive visceral edema as seen in severe abdominal sepsis
+■ Following a decompressive laparotomy for management of abdominal compartment syndrome
+■ Strategies involving a planned relaparotomy (second look for intestinal ischemia)
+■ Staged abdominal wall reconstruction after fascial dehiscence and evisceration
+■ The central tenant of open abdomen management is the construction of a temporary abdominal closure until definitive abdominal wall reconstruction can be performed.
+■ When one is confronted with a clinical situation that requires an open abdomen or results in an opened abdomen, there is a number of reasons why it may be prudent to stage the abdominal reconstruction with a temporary abdominal closure:
+■ Decreases tension on the musculofascial abdominal wall and prevents abdominal compartment syndrome
+■ Reduces risk of evisceration
+■ Facilitates regaining access to the abdominal cavity
+■ Reduces lateral retraction of the skin, subcutaneous tissue, muscle and fascia
+<<p.7166>>
+■ Ideally, it facilitates a delayed primary abdominal wall closure.
+ANATOMY
+■ The abdominal wall is a layered structure consisting of muscle and fascia.
+FIG 1 • Various clinical scenarios commonly managed using the technique of temporary open abdomen. From left to right: open abdomen after postsurgical evisceration; multiple enterocutaneous fistulae; open abdomen associated with abdominal sepsis; open abdomen after damage control laparotomy. © Charles
+E. Butler, MD.
+■ The paired rectus abdominis muscles comprise the central portion, ensheathed in the fascia of the anterior and posterior rectus sheaths.
+■ The rectus muscles are flanked on either side by the oblique family of muscles: the external oblique, followed by the internal oblique, followed by the transversus abdominis.
+■ Above the arcuate line (approximately at the level of the anterior superior iliac spine), the anterior rectus sheath is made up by contributions from the external oblique aponeurosis and internal oblique; the posterior rectus sheath is made up by the internal oblique, transversus, and transversalis fascia.
+■ Below the arcuate line, there is no posterior sheath, only transversalis fascia is below the rectus muscle (FIG 2).
+PATHOGENESIS
+■ The scientific rationale for the creation and maintenance of an open abdomen is centered on the phenomenon of intestinal edema and decreasing the impact of the inflammatory cascade.
+<<p.7167>>
+■ The intestine is a highly vascularized structure with a rich network of arteries, veins, capillaries, and lymphatic vessels. In pathologic states, such as after an abdominal trauma, after abdominal surgery, or in abdominal sepsis, a decrease in clearance of fluid from the extracellular space can result in swelling of the intestinal wall several times the normal diameter, potentially interfering with perfusion of the bowel.
+■ Multiple inflammatory cells are present within the bowel wall and peritoneal membrane.
+■ In the postsurgical abdomen, the trauma abdomen, and in abdominal sepsis, there is a profound local inflammatory response, which quickly progresses to systemic inflammatory response syndrome (SIRS), which can easily contribute to multiple organ dysfunction syndrome (MODS).
+<<p.7168>>
+FIG 2 • Cross-sectional anatomy of the abdominal wall superior and inferior to the arcuate line.
+■ Premature closure of the abdomen can exacerbate the inflammatory response and accelerate these syndromes as well as contribute to abdominal compartment syndrome.1
+■ Utilizing the open abdomen technique is associated with survival rates up to
+80% after abdominal trauma, severe intra-abdominal sepsis, and acute evisceration.2–5
+Abdominal Compartment Syndrome
+■ Abdominal compartment syndrome is a syndrome of uncontrolled intra- abdominal hypertension. Any factor that raises intra-abdominal pressure can contribute to abdominal compartment syndrome, including free blood and clots, bowel edema, vascular congestion, excessive crystalloid resuscitation, intraperitoneal packing, and nonsurgical bleeding, acidosis, hypothermia, and postoperative ileus.
+■ Normal intra-abdominal pressure is 0 to 5 mm Hg and can easily be quantified by measuring bladder pressure.
+■ Abdominal compartment syndrome is defined as a sustained bladder pressure of 20 mmHg or greater with dysfunction of 1 or more organ systems (ie, heart, lungs, kidneys, neurologic, etc.) OR a sustained bladder pressure of greater than 25 mmHg without organ dysfunction.
+■ Once diagnosed, emergent abdominal decompression is indicated. Typically, organ function returns to normal after decompression, but a mortality rate of
+50% has been recorded, secondary to ongoing MODS.6
+NATURAL HISTORY
+■ There are numerous physiologic changes that accompany an open abdomen.
+These changes are not insignificant and can contribute to substantial morbidity; however, the potential for morbidity of an intentional open abdomen is outweighed by the possible complications that could ensue, should the abdomen be closed prematurely.
+■ Fluid balance
+■ A significant amount of peritoneal fluid is lost through an open abdomen, typically 1 L/h for a 70 kg person.
+<<p.7169>>
+■ If a closed suction system is used as part of the temporary abdominal closure, such as negative pressure therapy, then this fluid loss can be quantified and therefore accurately replaced.
+■ Maintenance of normothermia
+■ The large cutaneous defect oftentimes present with an open abdomen impairs the body’s thermoregulatory system.
+■ The loss of peritoneal fluid exacerbates heat loss through convection.
+■ Frequent temperature monitoring, forced air warming blankets, and a warmed room are all techniques that can be employed to counteract this effect.
+■ Protein loss
+■ Peritoneal fluid is protein rich, with 2 g protein/L.7 This must be replaced through diet or enteral feeds in order to maintain nitrogen balance.
+■ Fistula
+■ With the open abdomen, the bowel is at risk for injury. Patients with a fresh bowel anastomosis are at greatest risk.8
+■ Whenever possible, the viscera should be covered by the omentum for an additional layer of protection.
+FIG 3 • Anterior and lateral views of a patient with abdominal loss of domain. The rectus and oblique muscles have retracted laterally overtime. The exposed viscera is skin grafted in anticipation of delayed abdominal wall reconstruction. © Charles E. Butler, MD.
+■ Loss of domain
+■ The creation of an open abdomen places the patient at risk for losing
+<<p.7170>> abdominal domain as the musculofascial abdominal wall retracts laterally over time (FIG 3).
+■ Methods of temporary abdominal closure are designed to prevent this situation by keeping the fascia as medial as possible.
+PATIENT HISTORY AND PHYSICAL FINDINGS
+■ Although it is most commonly the decision of the general or trauma surgeon, it is helpful for the plastic surgeon to understand the factors that are involved in deciding whether a patient should be managed with an open abdomen.
+■ Trauma/damage control
+■ Preoperative predictors: penetrating torso trauma with hypotension, need for resuscitative thoracotomy, blunt abdominal trauma with intraperitoneal hemorrhage, and hypotension
+■ Intraoperative predictors: development of a coagulopathy, intraoperative exsanguination requiring greater than 10 units of packed red blood cells, pH less than 7.2, base deficit greater than −6 in patients older than 55 years or greater than −15 in patients younger than 55 years, temperature less than
+34°C, and/or estimated blood loss greater than 4 L2.
+■ Abdominal compartment syndrome
+■ Patients with sustained intra-abdominal pressure greater than 20 mm Hg with onset of new organ dysfunction
+■ Patients with acutely increased intra-abdominal pressures greater than 25 mm
+Hg without acute organ dysfunction should be considered for prophylactic decompression.
+■ Patients at high risk for development of abdominal compartment syndrome: those requiring greater than 15 L crystalloid or 10 units of packed red blood cells, patients with increased peak inspiratory pressures greater than 40 mm
+Hg upon fascial closure.2
+■ Planned relaparotomy
+■ Management of intestinal ischemia potentially requiring repeat bowel resections
+■ Severe abdominal sepsis necessitating repeated debridements, such as in pancreatic necrosis or intra-abdominal abscesses
+■ Acute postoperative evisceration
+■ Fascial dehiscence in the acute or subacute postoperative period can result in evisceration. Given that this often occurs during the inflammatory stage of wound healing, visceral edema and friable, inflamed abdominal wall soft
+<<p.7171>> tissue may preclude immediate fascial reapproximation.
+IMAGING
+■ Computed tomographic imaging of the abdomen and pelvis are imperative for surgical planning and preoperative evaluation. FIG 4 demonstrates images from a patient with an open abdomen and associated lateral musculofascial retraction (loss of domain) (left) as well as a patient with an incisional ventral hernia after laparotomy (right).
+SURGICAL MANAGEMENT
+■ A variety of surgical techniques for temporary abdominal closure are available, ranging from a skin-only closure to the more sophisticated ABThera
+System (KCI, San Antonio, TX).
+■ The ideal temporary closure contains the viscera, minimizes skin maceration and damage to the underlying bowel or fascia, and facilitates durable fascial reapproximation. Although there are advantages and disadvantages to each technique (Table 1), the method of temporary abdominal closure is largely dependent upon surgeon preference.
+Preoperative Planning
+■ Preoperatively, a full history should be obtained and physical exam should be performed.
+■ A basic laboratory panel should be obtained and preoperative CT scan should be performed.
+FIG 4 • Computed tomography images from a patient with an open abdomen and associated lateral
+<<p.7172>> musculofascial retraction (loss of domain) (left) as well as a patient with an incisional ventral hernia after laparotomy (right).
+Table 1 Temporary Abdominal Closure Techniques
+Materials/Technique Advantages Disadvantages
+Skin-only Suture; staples Inexpensive; 100% hernia closure fast; minimizes rate; high risk of fluid and heat evisceration; risk loss of abdominal compartment syndrome
+Silo technique “Bogota” bag; 3 L IV Inexpensive; Risk of bag; suture; drains; visualization of evisceration; loss bag secured to edges intra-abdominal of domain; poor of fascia to contain contents; fluid viscera within “silo” minimizes fluid management and heat loss
+Absorbable Polyglactin 910 mesh, Absorbable, can 100% ventral synthetic mesh suture; mesh placed apply skin graft hernia rate; risk as bridge between once granulation of fascial edges tissue forms enterocutaneous over mesh fistula and evisceration
+Bioprosthetic Acellular dermal Incorporates; Expensive; mesh matrix; mesh placed low risk of extremely high as bridge between infection or ventral hernia fascial edges extrusion in rate at 5 years if contaminated used in bridging settings; can be format skin grafted once granulation tissue forms
+Nonabsorbable Polypropylene; Extends the life Fascial trauma; synthetic mesh polytetrafluoroethylene span of the adhesions; patch; patch anchored temporary enterocutaneous to fascia laterally and abdominal fistula formation; serial plication of the closure; compartment
+<<p.7173>> patch at the midline inexpensive; syndrome progressively limits loss of possible if medializes the fascial domain plication too edges aggressive
+Patch Wittmann patch Limits loss of Requires multiple (Starsurgical, Inc., domain; high fascial
+Burlington, WI); two rate of primary manipulations; pieces of mesh fascial requires special approximated to approximation; equipment; lateral fascial edges, allows for adhesions can two pieces latch onto extended open occur to each other similar to abdomen undersurface of
+Velcro; mesh is mesh sequentially tightened
+Vacuum pack Nonadherent sheet Inexpensive; Poor control of closure placed over bowel, ability to monitor domain; followed by surgical fluid losses; theoretical towels, drains, and temperature potential for iodoform-impregnated control massive occlusive dressing; exsanguination. wall suction Enterocutaneous fistula formation
+Commercial V.A.C. Therapy (KCI, Plastic-encased Theoretical negative San Antonio, TX) sponge potential for pressure designed to be massive system placed in exsanguination. contact with the Enterocutaneous viscera; fistula formation; prevents expensive adhesions; fluid management; temperature control; minimizes visceral edema; high rate of success with primary fascial reapproximation if used in
+<<p.7174>> conjunction with fascial retention sutures
+TECHNIQUES
+■ Fascial Closure Techniques
+■ Fascial closure techniques use an interposition graft material sutured to the abdominal fascia to bridge the laparotomy defect.
+■ These techniques can utilize absorbable synthetic materials such as polyglactin 910 mesh, bioprosthetic mesh such as Strattice (Acelity, Inc.),
+Surgimend (TEI biosciences, Inc.), or nonabsorbable synthetic materials such as the Wittmann Patch (Starsurgical, Inc.), expanded polytetrafluoroethylene, or polypropylene mesh.
+■ Initially, the mesh material should be loose in order to allow for visceral edema.
+■ As the edema resolves, the mesh is either serially excised, plicated, or advanced (Wittmann patch) to facilitate fascial approximation during reexploration.
+■ Typically, the patient is taken to the operating room every 48 hours for repeated washouts, reexplorations, and mesh tightening until the fascia can be reapproximated primarily.
+■ These techniques provide a mechanism to limit or reverse the loss of domain that occurs with an open abdomen. Therefore, fascial closure techniques should be considered when the open abdomen is likely to be prolonged greater than 1 week.
+■ Fascial closure techniques do require suturing to the abdominal fascia, which may increase the risk of fascial injury.
+Fascial Approximation Anticipated During Present Hospital
+Admission
+■ Fascial closure technique if the possibility of fascial approximation is anticipated during hospital admission: Wittmann Patch (Starsurgical, Inc.)
+■ Intraperitoneal drains are placed.
+<<p.7175>>
+■ Patch sutured to fascial edges on either side of laparotomy.
+■ Material has hooks and eyes similar to Velcro, which facilitates repeated openings and reclosures (TECH FIG 1).
+TECH FIG 1 • Artistic rendition of the Wittmann patch for management of the temporary open abdomen in situations where fascial approximation is anticipated during present hospital admission. Note the hooks and loops on the opposing pieces of mesh allowing sequential fascial medialization.
+■ The rate of primary closure for this method is 78% to 100%.9
+■ The rate of fistula is 2%.9
+Delayed Fascial Approximation Anticipated
+■ Fascial closure technique if fascial approximation is likely not possible during initial hospital admission: bridged polyglactin 910 mesh or bridged
+<<p.7176>> bioprosthetic mesh
+■ Intraperitoneal drains are placed.
+■ Mesh is fixed to the fascial using polydioxanone sutures, bridging the fascial defect (TECH FIG 2A).
+■ The mesh is covered with a moist dressing and changed twice daily.
+■ The mesh is evaluated for redundancy on a daily basis; if redundancy is present, the pleating is plicated in the midline at the bedside with running absorbable suture.
+■ If the fascial edges are able to be approximated to within 2 to 4 cm of each other before the formation of granulation tissue overlying the mesh, then the patient is returned to the OR for delayed primary fascial reapproximation.
+TECH FIG 2 • A. Abdominal wall closure with bilateral component separation and bridged bioprosthetic mesh. B–D. Series of photographs demonstrating temporary abdominal closure with a split-thickness skin graft. From left to right: Due to visceral edema, fascial approximation is not possible. A bridging mesh is placed and granulation tissue forms over the mesh.
+Skin grafts are placed over the mesh and granulation tissue. © Charles E. Butler, MD.
+■ If granulation tissue forms over the mesh before fascial reapproximation is possible, then a skin graft is applied and delayed reconstruction is planned for 6 to 12 months following the injury (TECH FIG 2B–D).
+■ In this scenario, bioprosthetic mesh may have several advantages over polyglactin 910, including a greater tensile strength and structural support
+<<p.7177>> of the abdominal wall comparatively. The disadvantages include expense and difficulty to plicate at the bedside. Therefore, if a biologic is used, it should be inset with sufficient tension. Similarly, it too can be skin grafted once granulation tissue has formed.
+Negative Pressure Wound Therapy for Temporary Abdominal
+Closure
+■ Negative pressure stimulates cell division, angiogenesis, and cell proliferation.10,11
+■ Negative pressure for temporary abdominal closure was first described by
+Barker and colleagues.12 They described a system in which a fenestrated plastic draped was placed in contact with the viscera, followed by surgical towels and drains; this middle layer was then covered by a bioocclusive adhesive sheet (Ioban). The drains were then connected to the wall suction at −150 mm Hg. Using this system, the authors achieved a primary fascial reapproximation rate of 55.4%. Fistula rate was 4.5%. The authors describe that within 7 to 10 days, the bowel would adhere to the abdominal wall, preventing primary reapproximation. Therefore, if definitive abdominal wall closure could not be achieved within 7 to 10, then the bowel should be skin grafted and definitive closure planned for 6 to 12 months.
+■ There are now several commercially available options for negative pressure management of the open abdomen. The most studied and popular system is the VAC System by KCI, Inc. (San Antonio, TX).
+■ The VAC System consists of an inner plastic-encased sponge designed to be in direct contact with the viscera. The plastic interface protects the bowel, prevents adhesion formation, and is perforated to allow drainage of peritoneal fluid.
+■ Next, a macroporous polyurethane sponge is then applied over the inner layer and is in direct contact with the overlying fascia and subcutaneous tissues.
+■ Fascial retention sutures can then be placed, if desired, to further medialize the fascial edges.
+■ The entire construct is then covered with an occlusive dressing and the machine is set to −125 mm Hg (TECH FIG 3).
+■ The patient is returned to the operative room every 2 to 3 days for irrigation, debridement, negative pressure dressing change, and further fascial medialization.
+<<p.7178>>
+■ Primary fascial closure rates using this system average 67%9 but can achieve 100% with the adjunctive use of fascial retention sutures.13
+■ Fistula rate is 2.9%.
+TECH FIG 3 • Negative pressure therapy for management of the open abdomen. A sterile fenestrated plastic drape is placed over the exposed viscera, followed by a macroporous sponge, and covered with an occlusive plastic dressing. © Charles
+E. Butler, MD.
+PEARLS AND PITFALLS
+Physiologic rationale ■ Premature closure of the abdomen can exacerbate the for temporary inflammatory response and accelerate SIRS and MODS abdominal closure? as well as contribute to abdominal compartment syndrome
+■ Utilizing the open abdomen technique is associated with survival rates up to 80% after abdominal trauma, severe intra-abdominal sepsis, and acute evisceration
+When to consider ■ Laparotomy for intra-abdominal trauma temporary abdominal ■ Abdominal compartment syndrome closure? ■ Abdominal sepsis
+■ Planned relaparotomy
+<<p.7179>>
+■ Acute evisceration
+What are the two main ■ Progressive fascial closure techniques methods of temporary ■ Negative pressure wound therapy abdominal closure?
+Postoperative care ■ Intensive fluid management due to insensible losses associated with open abdomen
+■ Nutrition and protein intake
+■ Return to the operating room every other day for repeat debridement, dressing change, and integral fascial advancement
+POSTOPERATIVE CARE
+■ Because of the physiologic derangement that is associated with the clinical conditions necessitating an open abdomen, these patients often require intensive care.
+■ Postoperatively, the focus should be on resuscitation, fluid and electrolyte management, and nutrition. There is a multitude of information available on these topics, a review of which is outside the scope of this chapter.
+■ Time interval for repeated debridements
+■ Regardless of the technique of temporary abdominal closure, the patient is typically returned to the operating room every 2 or 3 days.
+■ There are no data to support a specific interval, and every clinical situation is different.
+■ A shorter interval between episodes of general anesthesia may be physiologically challenging for the patient, whereas a longer period will allow for the formation of intestinal adhesions, increasing the risk for enteral injury.
+■ Nutrition
+■ Assuming there are no contraindications (enteral anastomosis, ileus), enteral nutrition can and should continue during the period of open abdomen and temporary abdominal closure.
+■ Because of the necessary repeated trips to the operating room, it can be difficult to meet nutritional requirements; therefore, a combination of both enteral and parenteral nutrition is prudent.
+■ Neuromuscular blockade
+<<p.7180>>
+■ A short course of neuromuscular blockade may decrease fascial edge retraction and be a useful adjunct to negative pressure devices.
+■ In one study, 192 open abdomen patients were divided into two groups: one receiving a continuous infusion of a neuromuscular blocker for greater than
+24 hours and one receiving standard care.
+■ The patients receiving the neuromuscular blockade were more likely to achieve primary fascial closure by 7 days (93% vs 83% P < .024) and had no increase in pneumonia.14
+■ Antibiotics
+■ There is no evidence for prophylactic administration of antibiotics in patients with open abdomens other than the typical perioperative prophylactic antibiotic dosing.
+■ Antibiotic use and duration should be determined by the treatment appropriate for the primary abdominal pathology (ie, abdominal sepsis, abscess, etc.).
+■ Sedation and analgesia
+■ There are no studies regarding optimal pain control or sedation in patients with an open abdomen.
+■ Epidural anesthesia has been shown to reduce intra-abdominal pressure and pain control in patients with open abdomen due to abdominal compartment syndrome.15
+OUTCOMES
+■ Once the indication for open abdomen has resolved, a delayed primary abdominal wall reconstruction should be performed as soon as possible.
+■ Delayed primary closure of the abdominal wall is most possible if performed within 8 days of initial open abdomen.16,17 A recent study of the damage control population demonstrated that delayed primary abdominal closure is only possible in 65% of patients.9
+■ If negative pressure temporary closure is combined with fascial retention sutures, a 100% primary repair rate can be achieved.13
+■ In situations where delayed primary abdominal closure cannot be obtained, a bridged biologic or synthetic absorbable mesh repair is performed, followed by skin grafting over the mesh once granulation tissue has formed. This controlled ventral hernia is then repaired 6 to 12 months later.18
+■ In certain clinical scenarios, the iatrogenic creation of a ventral hernia with
+<<p.7181>> skin graft coverage is not in the patient’s best interest. For instance, in the oncologic population, a durable soft tissue reconstruction must be established expeditiously so that the patient can proceed with adjuvant radiation and chemotherapy.
+■ In these situations, adjunctive abdominal wall reconstruction techniques can oftentimes be employed to achieve primary fascial reapproximation in the acute setting.
+■ These techniques are covered in other chapters and include component separation, the use of inlay mesh, and various autologous flaps.
+COMPLICATIONS
+■ The open abdomen leads to fluid and electrolyte derangements that must be actively monitored and corrected. The prolonged open abdomen, bowel fistulization, and loss of abdominal domain can complicate management. The main goal of temporary abdominal closure is fluid management and minimizing the loss of domain.
+■ Methods of temporary abdominal closure are associated with a bowel fistulization rate of 2% to 4.5%. Factors that increase the likelihood of fistula are abdominal sepsis, bowel anastomosis, and negative pressure therapy in direct continuity with a new bowel anastomosis.
+■ If using a “fascial closure technique,” primary fascial approximation should be achieved within 7 to 12 days; otherwise, the formation of intestinal adhesions may necessitate a delayed closure approach at a later date.
+■ If using a modern negative pressure technique, such as the ABThera System, primary fascial approximation can be achieved over a longer period of time, up to 30 days.
+■ Temporary abdominal closure techniques result in primary fascial approximation in 65% to 100% of patients. In the 35% of patients where primary fascial approximation is not possible, then either a delayed closure approach is taken (skin grafting followed by abdominal closure at a later date after the resolution of inflammation), an adjunctive abdominal reconstruction technique is utilized (component separation, flap), or some combination of both.

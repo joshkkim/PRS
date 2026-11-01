@@ -1,0 +1,294 @@
+## optech3 p1183 size 612x792
+  img 104,72,540,395
+  txt 104,405,503,580: TECH FIG 1 • A, B. Preferred incision line is placed posteriorly toward the occiput below hair whorl to maximize skull exposure and minimize scar visibility postoperatively. C. Elevation of scalp flap in subgaleal plane with preservation of superficial temporal vessels. D. Subperiosteal dissection 1 cm above the orbital rim border to preserve neurovascular bundle of supraorbital and supratrochlear vessels. E. Temporalis reflected to the level of pterion (arrow).
+## optech3 p1184 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1185 size 612x792
+  img 133,72,476,300
+  txt 104,310,484,387: TECH FIG 2 • Location of bur holes relative to fused suture (temporalis muscle). Placement of bur hole posterior to coronal suture (arrow) is to prevent worsened temporal hollowness.
+## optech3 p1186 size 612x792
+  img 104,72,540,575
+  txt 104,585,498,700: TECH FIG 3 • Supraorbital rim osteotomy. A. Orbital roof osteotomy starts laterally, with adequate distance (10–15 mm) from the rim to account for a potentially thin supraorbital foramen. B. Lateral osteotomy (dashed line) is carried medially sequentially along orbital roof. Careful attention is paid so as to avoid
+## optech3 p1187 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1190 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 104,77,504,446: TECH FIG 4 • A. Resorbable plate for anterior bony fixation of FOA. B. The plates can be molded using a hot water bath to the desired convexity as needed. The top plate is convexed molded for metopic craniosynostosis. The bottom plate remains straight for coronal craniosynostosis. C. A bony ledge is created by resection of squamous temporal bone with a rongeur, creating a groove to interdigitate with the posterior cup of the absorbable plate. D. Angling the orbital rim forward, the cup of the plate is placed into the notch to test length, curvature, and interdigitation with supporting upper bo
+## optech3 p1191 size 612x792
+  img 152,318,456,556
+  txt 104,566,499,662: TECH FIG 5 • The absorbable plate is fixed anteriorly with a resorbable screw (arrow). The posterior plate is cupped into bony groove created with overlying ledge to support the posterior cup of the absorbable plate (yellow line).
+## optech3 p1192 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1202 size 612x792
+  img 101,245,531,462
+  txt 101,472,508,510: FIG 1 • Female infant with right unicoronal synostosis at 1.5 months of age.
+## optech3 p1203 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1205 size 612x792
+  img 104,109,540,482
+  txt 104,491,490,587: TECH FIG 1 • A. Osteotomies for unicoronal synostosis correction using distraction osteogenesis. B. Radial orbital roof osteotomies and vertical perforating osteotomies. C. Unicoronal suturectomy. D. Frontal bone radial osteotomies.
+## optech3 p1206 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1207 size 612x792
+  img 104,178,540,564
+  txt 104,573,504,670: TECH FIG 2 • A. Osteotomies for metopic synostosis correction using distraction osteogenesis. Markings for the site of metopic suturectomy (B) and pterional window (C). D,E. Coronally oriented osteotomies and an interpositional bone graft are placed.
+## optech3 p1208 size 612x792
+  img 166,309,442,590
+  txt 104,600,497,716: TECH FIG 3 • When fixating distractors for correction of metopic synostosis, confirm that the vector of distraction does not narrow the forehead. Distractors should be parallel to one another in the sagittal plane, as seen in this bird’s-eye view of a postoperative 3D CT scan.
+## optech3 p1209 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1211 size 612x792
+  img 101,72,540,217
+  txt 101,226,497,264: FIG 3 • A. Postoperative periorbital aesthetics. B,C. At age 26 months, 21 months after surgical correction.
+## optech3 p1212 size 612x792
+  img 101,72,540,626
+  txt 101,636,510,713: FIG 4 • Girl with metopic synostosis. Preoperative photographs (A–C) and CT scans (D–F) at 8 months of age. Postoperative photographs (G–I) and 3D CT scans (J–L) at 25 months of age (17 months postoperatively).
+## optech3 p1213 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1216 size 612x792
+  img 162,72,450,391
+  txt 101,401,505,478: FIG 1 • Aerial view of infant’s skull showing calvarial bones (paired frontals, paired parietals, single occipital) and sutures (metopic, paired coronals, sagittal, paired lambdoids).
+## optech3 p1217 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 101,629,482,687: FIG 2 • Aerial view of two forms of right posterior flattening: right posterior deformational forces (A) vs right unilateral lambdoid craniosynostosis (B).
+## optech3 p1218 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1219 size 612x792
+  img 101,72,540,374
+  txt 101,384,487,422: FIG 3 • Schematic of cranial width, cranial AP length, and cranial diagonals.
+## optech3 p1220 size 612x792
+  img 125,72,487,434
+  txt 101,444,446,482: FIG 4 • Posterior skull anatomy showing cranial landmarks and underlying venous sinuses.
+## optech3 p1221 size 612x792
+  img 161,382,451,653
+  txt 101,663,492,701: FIG 5 • Posterior coronal view of 3D CT scan of infant with right unilateral lambdoid craniosynostosis, who
+## optech3 p1222 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1223 size 612x792
+  img 101,130,540,330
+  txt 101,340,496,417: FIG 6 • Prone positioning on a well-padded horseshoe with foam protecting the periorbital regions, with bilateral coronal incision markings above the hairline that extend postauricularly.
+## optech3 p1224 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1227 size 612x792
+  img 139,72,470,592
+  txt 104,602,499,698: TECH FIG 1 • Inverse transpositions rotate each bone segment upside-down 180 degrees (inverting bone 1 and bone 2), to balance the protrusive and flattened sides. In this example, this is used in conjunction with AP transposition (switching AP positions of 1 and 2).
+## optech3 p1228 size 612x792
+  img 104,325,540,688
+  txt 104,698,499,717: TECH FIG 2 • AP transposition of segments A (vertex)
+## optech3 p1229 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1230 size 612x792
+  img 104,72,540,487
+  txt 104,497,499,632: TECH FIG 3 • A. Occipital bandeau harvested from the vertex and neoocciput harvested with Marchac template from the side with more parietal prominence. B. Neoocciput and bandeau fixated to create new posterior extent of the cranium. C. Remaining bone segments can be recontoured as bone grafts to fill in the donor defect.
+## optech3 p1231 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1232 size 612x792
+  img 104,72,540,612
+  txt 104,622,496,718: TECH FIG 4 • A. For syndromic associated turricephaly, lateral wedge osteotomies can allow downfracture to lower the vertex; note skull base vertical barrel staves to widen occiput. B. For unilateral disease with minimal contralateral changes,
+## optech3 p1233 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1241 size 612x792
+  img 101,72,540,548
+  txt 101,557,511,712: FIG 1 • CT scan images of a 4-month-old patient with pansynostosis and turribrachycephaly undergoing staged posterior and anterior cranial vault expansion. A. Prior to posterior vault distraction, the circumferential posterior osteotomy is bridged by paired parallel internal distraction devices. Note the preoperative posterior calvarial thumbprinting. B. At the end of activation at a rate of 1 mm/day, the posterior vault has
+## optech3 p1242 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1243 size 612x792
+  img 101,332,513,576
+  txt 101,586,506,702: FIG 2 • A patient with Apert syndrome prior to posterior vault distraction. A. A circular defect (arrow) in the posterior calvarium was suggestive of anomalous transcranial venous drainage. B. The communication between scalp and transverse sinus was confirmed on sagittal view (arrow) and on MRI with contrast. To avoid
+## optech3 p1244 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1245 size 612x792
+  img 101,162,540,329
+  txt 101,339,494,436: FIG 3 • A. The patient’s face and forehead are protected with foam padding to avoid any pressure on the globes. B. The neck is supported in a neutral position with the head level with the heart in order to minimize the risk of venous air embolism.
+## optech3 p1246 size 612x792
+  img 191,269,418,513
+  txt 104,523,494,697: TECH FIG 1 • The inferior portion of the circumferential osteotomy for posterior vault distraction should go as close to the skull base as possible. This will achieve maximum volume expansion and place the osteotomy below the torcula of the sinuses. In many syndromic patients, there is a midline bone invagination at the junction of the skull base (arrow) that needs to be carefully dissected to avoid violation of the dura.
+## optech3 p1247 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1248 size 612x792
+  img 104,72,540,418
+  txt 104,427,502,718: TECH FIG 2 • Transparent CT scan images of a patient immediately after circumferential osteotomy and placement of distraction devices. A. On the lateral view, the devices (in red) are seen parallel to each other and the vector is planned to avoid a step-off deformity as the vertex osteotomy is opened. B. Seen on the vertex view, a second pair of devices was needed in this patient to achieve even opening of the osteotomy. All four devices are parallel to the tangent of the widest part of the skull where the osteotomy is located. C. Intraoperative vertex view. Straight elevators can be placed ag
+## optech3 p1249 size 612x792
+  img 197,276,412,520
+  txt 104,529,504,684: TECH FIG 3 • The extension arms of the distraction arms exit percutaneously away from the coronal incision. They can exit either anterior or posterior depending on the patient. Posterior exit was chosen for this patient to avoid the non–hair-bearing forehead. The extension arms can be detached in the clinic once the activation is complete so that no percutaneous wounds exist during the consolidation period.
+## optech3 p1250 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1255 size 612x792
+  img 101,519,540,676
+  txt 101,685,491,704: FIG 1 • Preoperative views: frontal (A), left profile (B),
+## optech3 p1256 size 612x792
+  img 150,111,462,540
+  txt 101,550,511,646: FIG 2 • Preoperative skull shape, in comparison with the goal of surgery (normalization of skull shape), as shown in purple. Goals are to widen at the posterior side, shorten in anteroposterior dimension, smooth the forehead, and make the occipital bone round.
+## optech3 p1257 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1258 size 612x792
+  img 142,109,467,325
+  txt 104,335,497,374: TECH FIG 1 • The child is placed in a supine position, and the skin is marked for a zigzag incision.
+## optech3 p1259 size 612x792
+  img 104,72,540,451
+  txt 104,461,492,538: TECH FIG 2 • A. Design of anterior-based pericranial flap. B. Anterior pericranial flap is raised based on temporal muscle. C. The view of exposed skull, prior to total cranial vault remodeling.
+## optech3 p1260 size 612x792
+  img 104,256,540,449
+  img 173,467,436,684
+  txt 104,694,456,713: TECH FIG 3 • A. The new bandeau is designed,
+## optech3 p1261 size 612x792
+  img 104,420,540,691
+## optech3 p1262 size 612x792
+  img 150,72,458,289
+  txt 104,299,497,434: TECH FIG 4 • A. Tessier bone bender is used to change the arc of bandeau. B. The original forehead is narrow, and contracted, compared with the expanded bandeau. The comparison between (C) a preremodeled bandeau and (D) a postremodeled bandeau. E. The view of expanded forehead and new bandeau.
+## optech3 p1263 size 612x792
+  img 104,163,540,373
+  txt 104,383,497,479: TECH FIG 5 • The skull base is widened by creating bone flaps. A. A bone flap is created on both sides in the temporoparietal region. B. The bone flaps are posteriorly based and expanded laterally to match the expanded forehead.
+## optech3 p1264 size 612x792
+  img 104,72,540,627
+  txt 104,637,493,714: TECH FIG 6 • A. The new bandeau and remodeled forehead are placed back in the remodeled skull. B. Posteriorly, the new remodeled occipital bone has been shortened and widened and is fixed in place. C.
+## optech3 p1265 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1267 size 612x792
+  img 101,72,540,234
+  txt 101,244,475,282: FIG 3 • Six months postoperative views: frontal (A), profile (B), and overhead (C).
+## optech3 p1268 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1269 size 612x792
+  img 101,290,540,583
+  txt 101,593,489,651: FIG 1 • A. Cranial sutures. B. Most common types of craniosynostosis and their associated shape change. (© WFBHS Plastic Surgery Collection.)
+## optech3 p1270 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1273 size 612x792
+  img 177,421,435,665
+  txt 101,675,503,713: FIG 3 • Sphinx positioning with appropriate padding. (© WFBHS Plastic Surgery Collection.)
+## optech3 p1274 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1275 size 612x792
+  img 104,283,540,420
+  img 104,546,540,667
+  txt 85,73,494,106: FIG 2A,B). ■ If significant frontal bossing is present, the child will need a stronger
+  txt 104,429,495,526: TECH FIG 1 • A. S-shaped incision used for the open technique. B. Sagittal suture is exposed with minimal periosteal stripping. C. A 1-cm strip craniectomy removing the sagittal suture is performed. (© WFBHS Plastic Surgery Collection.)
+  txt 104,676,501,714: TECH FIG 2 • A,B. Springs are selected and placed in the calvarial defect. C. Springs are secured at point of
+## optech3 p1276 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+  txt 76,544,523,578: FIG 3E). ■ If there were no intraoperative concerns, the patient can be discharged from
+## optech3 p1277 size 612x792
+  img 104,72,534,252
+  img 104,271,540,396
+  txt 104,405,495,541: TECH FIG 3 • A. Local anesthetic is injected over the four footplates and previous incision for spring removal. B. Small incisions are made over the footplates. C,D The footplates are rotated out and the spring brought through the small individual incisions. E. The incisions are closed with absorbable sutures. (© WFBHS Plastic Surgery Collection.)
+## optech3 p1278 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1280 size 612x792
+  img 104,291,540,567
+  txt 104,77,504,271: TECH FIG 4 • A. Patient is positioned prone in the sphinx position with planned incision marked. B. W- shaped incision is incised with a no. 15 blade. C. The lighted retractor is used to visualize and give exposure of the sagittal suture. D. The endoscope is used to assist in freeing the dura from the overlying suture. E. Hemostasis is assured with use of a hemostatic agent. F. The suture is removed using a combination of bone scissors and rongeurs. (© WFBHS Plastic Surgery Collection.)
+  txt 104,577,489,693: TECH FIG 5 • A. Springs are inserted through the W incision. B. Springs are secured to cranial bone with 4-0 Vicryl suture at overlap site. C. Scalp is closed in layers with absorbable suture. D. Protective head wrap is applied for 24 hours. (© WFBHS Plastic Surgery Collection.)
+## optech3 p1281 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1283 size 612x792
+  img 101,72,540,208
+  txt 101,217,510,275: FIG 4 • Laser scan in use (A) and resultant scans (B, C) used for postoperative shape monitoring. (© WFBHS Plastic Surgery Collection.)
+## optech3 p1284 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1286 size 612x792
+  img 101,72,540,358
+  txt 101,367,505,425: FIG 1 • Anatomy of normal skull bones and suture (left) and premature fusion of sagittal suture with resultant scaphocephaly (right).
+## optech3 p1287 size 612x792
+  img 101,72,515,433
+  txt 101,443,510,540: FIG 2 • CT scan with 3D reconstruction of the head demonstrating premature fusion of the sagittal suture with scaphocephaly with expanded anteroposterior dimension, narrowed bitemporal distance, sagittal ridge, frontal bossing, and occipital bullet.
+## optech3 p1288 size 612x792
+  img 204,266,408,537
+  txt 101,547,473,566: FIG 3 • Prone positioning with horseshoe headrest.
+## optech3 p1289 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1291 size 612x792
+  img 104,72,540,645
+  txt 104,654,503,712: TECH FIG 1 • A,B. Intraoperative markings of the skull with complete osteotomies made at the coronal, sagittal, and lambdoid sutures and incomplete
+## optech3 p1292 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1293 size 612x792
+  img 199,72,540,371
+  txt 199,379,503,413: FIG 4 • Dynamics of transparietal posterior vault distraction.
+## optech3 p1294 size 612x792
+  img 126,438,486,686
+  txt 101,696,485,715: FIG 5 • CT scan at full distraction after consolidation.
+## optech3 p1295 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1297 size 612x792
+  img 101,451,540,587
+  txt 101,597,511,712: FIG 1 • Francine Gourdin’s drawings of Dr. Tessier’s first Le Fort III procedure. A. Osteotomy lines. B. Anterior movement of the midface. C. Bone grafts in position to stabilize the advancement. (From Wolfe SA. A Man from Héríc: The Life and Work of Paul Tessier, MD, Father of Craniofacial Surgery. Miami, FL: Lulu Press;
+## optech3 p1298 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1299 size 612x792
+  img 101,72,540,510
+  txt 101,520,501,694: FIG 2 • Dr. Tessier’s drawings of the osteotomies (A) and subsequent advancement (B) for his Bo-Fort osteotomies. Notice the addition of the forehead component as compared to a traditional Le Fort III procedure. Dr. Tessier’s skull models showing his Bo- Fort osteotomies (C) and advancement (D) procedure. (From Wolfe SA. A Man from Héríc: The Life and Work of Paul Tessier, MD, Father of Craniofacial Surgery. Miami, FL: Lulu Press; 2011, with permission.)
+## optech3 p1300 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1301 size 612x792
+  img 119,72,493,506
+  txt 101,516,510,710: FIG 3 • These results show Dr. Tessier’s ability to treat a 2-year-old child with a traditional monobloc facial advancement and wire-only fixation for the osteosynthesis. A, C. Preoperatively, the patient has forehead retrusion, proptosis, and midface deficiency. B,D. Postoperatively, the degree of advancement of the alveolus and forehead is harmonious. (From Wolfe SA. A Man from Héríc: The Life and Work of Paul Tessier, MD, Father of Craniofacial Surgery. Miami, FL: Lulu Press; 2011, with permission.)
+## optech3 p1302 size 612x792
+  img 101,72,540,444
+  txt 101,454,508,589: FIG 4 • This patient underwent a monobloc facial advancement by Dr. Tessier around age 6. Postoperative pictures demonstrate normal facial features with a normal nasofrontal relationship. (From Wolfe SA. A Man from Héríc: The Life and Work of Paul Tessier, MD, Father of Craniofacial Surgery. Miami, FL: Lulu Press; 2011, with permission.)
+## optech3 p1303 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1304 size 612x792
+  img 172,126,437,316
+  txt 104,326,488,384: TECH FIG 1 • Normal eyelids cannot be retracted behind the globe. This retraction is referred to as the Tessier sign.
+## optech3 p1305 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1306 size 612x792
+  img 104,72,540,619
+  txt 104,629,499,705: TECH FIG 2 • A. The method of monobloc frontofacial advancement without distraction that we have used over the years is modified from Henry Kawamoto’s simplification of the Tessier/Ortiz Monasterio
+## optech3 p1307 size 612x792
+  img 104,286,540,454
+  img 104,473,540,652
+  txt 104,661,482,718: TECH FIG 3 • A. Intraoperative photo demonstrates the precision of the bone work in a monobloc advancement. B. The pericranial patch (not flap) is
+## optech3 p1308 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1309 size 612x792
+  img 104,72,540,343
+  img 104,508,540,642
+  txt 104,353,498,488: TECH FIG 4 • Monobloc frontofacial advancement (A) with facial bipartition (B) and fabrication of properly curved bandeau (C) from the posterior cranial vault. This procedure allows concomitant advancement of the face and forehead with hypertelorism correction. (Illustrations by Erin Wolfe and reproduced with permission.)
+## optech3 p1310 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1312 size 612x792
+  img 101,291,540,497
+  img 101,516,540,655
+  txt 101,77,508,271: FIG 5 • A1-A3. Frontal view of one of Dr. Tessier’s patients operated on in the mid-1960s is shown with early and 20-year postoperative results, demonstrating the long-term stability of the procedure. B1-B3. Profile views of the patient. A4 demonstrates a preoperative lateral cephalogram; B4 demonstrates a 20-year follow- up cephalogram. (From Wolfe SA. A Man from Héríc: The Life and Work of Paul Tessier, MD, Father of Craniofacial Surgery. Miami, FL: Lulu Press; 2011, with permission.)
+  txt 101,665,508,703: FIG 6 • This patient has Crouzon syndrome as well as a cleft lip repaired by Ralph Millard. He is shown
+## optech3 p1313 size 612x792
+  img 101,228,540,363
+  txt 101,372,511,469: FIG 7 • A. Preoperative view of a patient with Apert’s syndrome. B. In this postoperative result after monobloc advancement and facial bipartition, note the downward displacement of the lateral canthi. (Photographs by Jorge Insua.)
+## optech3 p1314 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1318 size 612x792
+  img 204,233,408,504
+  txt 101,514,433,552: FIG 1 • Significant exorbitism due to maxillary hypoplasia.
+## optech3 p1319 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1322 size 612x792
+  img 104,509,540,678
+  txt 104,688,497,707: TECH FIG 1 • A. Subperiosteal dissection of the orbit.
+## optech3 p1323 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1328 size 612x792
+  img 104,179,540,470
+  txt 104,479,490,556: TECH FIG 2 • A. Placement of Rowe disimpaction forceps. B. Use of osteotome to create septal osteotomy. C. Fixation of internal distraction devices. D,E. External distraction device in place.
+## optech3 p1329 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1394 size 612x792
+  img 101,162,539,379
+  txt 101,389,495,485: FIG 1 • Sutures and fontanelles of the skull. A. Met, metopic suture; L cor, left coronal suture; Sag, sagittal suture; L lamb, left lambdoid suture; A font, anterior fontanelle; P font, posterior fontanelle. B. S font, sphenoid fontanelle; M font, mastoid fontanelle.
+## optech3 p1395 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1398 size 612x792
+  img 202,72,410,289
+  txt 101,299,502,337: FIG 2 • A modified sphinx position is utilized to address sagittal craniosynostosis.
+## optech3 p1399 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1400 size 612x792
+  img 104,72,540,364
+  txt 104,374,498,704: TECH FIG 1 • A. Sagittal craniosynostosis. The anatomic anterior incision (Ant) is designed dorsal to the anterior fontanelle, and the dorsal incision (Dor) is designed anterior to the posterior fontanelle. B. The incision for metopic craniosynostosis is designed dorsal to the hairline (H) and anterior to the fontanelle (F). C. The incision placement for coronal craniosynostosis is perpendicular to the affected suture and lateral to the anterior fontanelle. If visualization of the suture is difficult, a second smaller incision may be made caudally to facilitate visualization and suturectomy. D
+## optech3 p1401 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)
+## optech3 p1403 size 612x792
+  img 104,72,540,271
+  txt 104,281,499,513: TECH FIG 2 • A. A craniotomy is developed to permit separation of the dura from the calvarium. B. The initial craniotomy is expanded to permit dural dissection and insertion of instruments. C. An endoscope with an irrigating sheath is inserted, followed by a suction dissector, to separate the dura from the overlying calvarium. D. Bone-cutting scissors are inserted under direct visualization and the fused suture is removed. E. The endoscopic retractor is inserted to allow visualization of the bone edges. A suction-monopolar cautery is introduced and used to obtain hemostasis.
+## optech3 p1404 size 612x792
+  (no raster image on this page: a vector figure, or the figure is on a neighbouring page, or the PDF has only the caption)

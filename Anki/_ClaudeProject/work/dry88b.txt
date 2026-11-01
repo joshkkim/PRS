@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/sessions/rcw-01furztondc95w3tdgchvffn/mnt/Anki/_ClaudeProject/scripts/upd.py", line 544, in <module>
+    elif c == "build": cmd_build(int(a[1]), dry="--dry" in a, force="--force" in a)
+  File "/sessions/rcw-01furztondc95w3tdgchvffn/mnt/Anki/_ClaudeProject/scripts/upd.py", line 258, in cmd_build
+    plan = load_plan(ch); ensure_work(); con = ro()
+  File "/sessions/rcw-01furztondc95w3tdgchvffn/mnt/Anki/_ClaudeProject/scripts/upd.py", line 254, in load_plan
+    sys.path.insert(0, PLANS); spec.loader.exec_module(m); return m
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/sessions/rcw-01furztondc95w3tdgchvffn/mnt/Anki/_ClaudeProject/chapters/plans/ch088.py", line 446, in <module>
+    exec(compile(open(os.path.expanduser("~/mnt/Anki/_ClaudeProject/chapters/plans/ch088_r2.py")).read(), "ch088_r2.py", "exec"))
+  File "ch088_r2.py", line 45, in <module>
+    assert _k not in "tx" and _W[_ix].startswith(_F[_ix]), (_g, _k)
+AssertionError: ('UTFzYddn2e', 'a')
+exit 1

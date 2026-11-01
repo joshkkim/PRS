@@ -1,0 +1,133 @@
+530
+CHAPTER 30 •  Melanoma
+by assessing for nerves at the periphery of the tumor, as its 
+presence within the main tumor mass does not count as neu-
+rotropism. Neurotropism is mostly found in association with 
+desmoplastic melanoma, however it can also be found with 
+other cutaneous histologic subtypes. Although neurotropism 
+does not appear to be an independent prognostic risk fac-
+tor for recurrence, it does increase the likelihood of close or 
+involved margins and in this situation can increase that risk of 
+recurrence.45 Such a situation may require additional surgery 
+to achieve adequate margins or adjuvant radiotherapy if fur-
+ther surgery is not feasible.43
+Lymphovascular invasion
+The presence of melanoma cells within the lumina of lym-
+phatics (lymphatic invasion) or blood vessels (vascular inva-
+sion) is collectively termed lymphovascular invasion (LVI). 
+This is generally regarded as being a poor prognostic factor, 
+though this association has not been consistent across all stud-
+ies.59–66 The identiﬁcation of LVI can be enhanced by staining 
+with vascular endothelial cell markers, e.g., CD31 or CD34, 
+and lymphatic endothelial cell markers, e.g., D2-40 or LYVE-1, 
+particularly when double labelling is employed to also iden-
+tify the tumor cells.67,68
+Tumor inﬁltrating lymphocytes (TILs)
+Lymphocytes that are found directly opposing or to have 
+inﬁltrated and disrupted nests of tumor cells are termed TILs. 
+The degree of inﬁltration varies from “absent’, present in focal 
+areas (“non-brisk”), to diffuse presence or presence along the 
+entire base (“brisk”). The ﬁnding of a brisk TIL inﬁltrate is 
+generally regarded as a good prognostic factor.69–73
+Follow-up and imaging
+Patients who have had a melanoma completely resected are at 
+risk both for recurrence and a lifelong ﬁve- to tenfold greater 
+risk than the general population of developing a new primary 
+melanoma.34 Since complete resection of recurrences is more 
+likely to be possible when the tumors are detected early, there 
+is a rationale for active follow-up. Similarly, since thinner mel-
+anomas carry a better prognosis than thicker ones, it would 
+also seem logical that earlier detection of a new primary is 
+likely to improve the outcome.
+Most recurrences become apparent within the ﬁrst 3 years 
+post diagnosis.74 However, thinner tumors are more likely 
+to recur later though less likely to do so.75 Consequently, if 
+follow-up for thin melanoma recurrence is planned then 
+it should be for a long time, but this will have a low yield 
+and therefore the cost-beneﬁt is perhaps questionable. 
+Furthermore, while clinical examination by a specialist is 
+likely to detect skin or subcutaneous tumor deposits at a small 
+size, this is less likely for lymph nodes and they are unlikely to 
+detect visceral metastases until they are large. Consequently, 
+imaging needs to be considered for more sensitive detection 
+of regional76 or distant metastases. However, there are signiﬁ-
+cant implications for cost, radiation exposure, and harm from 
+false-negative and false-positive results with routine surveil-
+lance imaging.
+The role of surveillance ultrasound imaging for senti-
+nel node-positive patients in lieu of performing a comple-
+tion lymphadenectomy has been demonstrated through the 
+DeCOG-SLT and MSLT-II trials.77,78 However, the reliability of 
+ultrasound is operator-dependent and may not be available to 
+all patients. Consequently, in such circumstances patients may 
+instead be recommended to have regular CT, though this has 
+not been prospectively studied.
+Since there is a lack of evidence for any particular regimen 
+of clinical follow-up or imaging, there are differences between 
+the various national guidelines that exist.79 However, the 
+National Comprehensive Cancer Network (NCCN) recom-
+mends at least yearly clinical history and physical examina-
+tion, together with advice on self-examination, sun protection 
+and avoidance. This should then be adjusted according to the 
+patient’s particular circumstances, including the total number 
+of nevi, presence of atypical nevi, number of primary melano-
+mas, and the number of ﬁrst-degree relatives who have had 
+melanomas. For SLNB-positive patients who have not had 
+a complete lymph node dissection (CLND), then ultrasound 
+scan (USS) should be offered 4-monthly for the ﬁrst 2 years 
+followed by 6-monthly to 5 years post diagnosis. Imaging 
+should not be routinely performed in stage I or IIA disease, 
+but has a role in stages IIB/C, III, and IV disease (Table 30.4). 
+Table 30.3 Clark’s levels for depth of melanoma invasion
+Clark’s level
+Anatomical depth of melanoma invasion
+I
+Conﬁned to the epidermis (melanoma in situ)
+II
+Into the papillary dermis, but do not ﬁll or expand 
+this layer
+III
+Fill or expand the papillary dermis and reach the 
+junction with the reticular dermis
+IV
+Into the reticular dermis
+V
+Into subcutaneous tissue
+Table 30.4 Summary of NCCN recommendations for imaging in 
+patients at diagnosis or resected with no evidence of residual 
+diseasea
+Stage (AJCC 
+8th Edition)
+Baseline imaging
+Surveillance 
+imaging
+0 (in situ)
+None
+None
+IA, IB, IIA
+None
+None
+IIB, IIC
+Consider cross-
+sectional
+Consider cross-
+sectional ± brain MRI 
+every 3–12 months 
+for 2 years followed 
+by every 6–12 months 
+until 5 years
+IIIAb
+Consider cross-
+sectional
+IIIB,b IIIC,b
+Cross-sectional ± 
+brain MRI
+IV
+Cross-sectional ± 
+brain MRI
+aCross-sectional imaging is either computed tomography (CT) or positron 
+emission tomography (PET)/CT (the latter may be more sensitive), with intravenous 
+contrast for the CT unless contraindicated.
+bConsider adding ultrasound of nodal basin if completion regional 
+lymphadenectomy not carried out.
+ 

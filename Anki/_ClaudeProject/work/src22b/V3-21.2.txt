@@ -1,0 +1,242 @@
+[p676] Table 21.1.1 Protocol for primary palatoplasty
+[p676] Preoperative Intraoperative Postoperative
+[p676] IV injection IV infusion IV injection IV injection Oral
+[p676] Ampicillin/sulbactam Dexmedetomidine Dexamethasone ×l Dexamethasone ×2 Acetaminophen
+[p676] 50 mg/kg ampicillin 0.5 mcg/kg 0.5 mg/kg 0.5 mg/kg 15 mg/kg
+[p676] Nerve block Ketorolac ×1 Ketorolac ×2 Ibuprofen
+[p676] 0.25% Bupivacaine 0.5 mg/kg 0.5 mg/kg 10 mg/kg
+[p676] suprazygomatic Acetaminophen ×1 Acetaminophen ×2 Roxicodone (PRN)
+[p676] maxillary nerve block 15 mg/kg 15 mg/kg 0.05 mg/kg
+[p676] Ketamine ×1 Morphine (PRN)
+[p676] 0.5 mg/kg 0.025 mg/kg
+[p676] found to decrease the incidence of postoperative airway distress and fever.29
+[p676] The use of arm restraints may provide a sense of comfort to the surgeon but may add postoperative stress to the patient and parent. A study investigated the incidence of complications after cleft surgery with one group in postoperative restraints and the other without.30 While there was a high risk of bias, there were no differences in early complications (i.e., infection, ﬁstula, dehiscence). While an American Cleft Palate–Craniofacial Association survey demonstrated that 92% of respondents implement feeding restrictions after palatoplasty, there are no standardized guidelines.31
+[p676] As with the other perioperative considerations, there is no consensus regarding postoperative feeding restrictions. Many centers instruct caregivers to limit intra-oral intake to clear and/or full liquids for a period of time, and then slowly advance the diet to normal.
+[p676] Complications
+[p676] Acute complications are those that occur perioperatively and during hospitalization and may prolong the hospital stay. These include adverse airway events, anesthesia-related problems, and dehiscence. Adverse airway events include airway obstruction, hypoxia, laryngobronchospasm, and reintubation. These events can be relatively common occurring in 23% of patients overall and are more common in syndromic
+[p676] Access the reference list online at Elsevier eBooks+
+[p676] 
+[p676] Complications 541
+[p676] patients, patients with jaw or tracheal anomalies, and patients with a history of difﬁcult airway.32 The breakdown of these adverse airway events is as follows: hypoventilation (10%), airway obstruction (8%), laryngobronchospasm (3%), and reintubation (5%). These events are associated with multiple intubation attempts, structural or functional airway anomaly, operation >160 min, narcotic dose >0.3 mg/kg, inexperienced anesthesia provider, and no paralytic reversal administration.33
+[p676] Oronasal ﬁstula is the primary delayed complication, often occurring within 6 months of surgery.34 A meta-analysis demonstrates that the rate of oronasal ﬁstula is 4.9%.35 Patients with a Veau IV cleft are signiﬁcantly more likely to develop an oronasal ﬁstula. When ﬁstulas do occur, they do so most often at the soft palate–hard palate junction (type III, Pittsburgh ﬁstula classiﬁcation system).
+[p676] Late complications are related to scarring and growth disturbances and occur years after surgery, often warranting surgical revision. Postsurgical scarring can lead to relative palatal shortening secondary to impaired growth velocity, leading to recurrent velopharyngeal insufﬁciency. Postsurgical scarring can also lead to maxillary growth restriction, midface hypoplasia, and malocclusion. Even as early as 7 years of age, subtle growth restriction of the upper lip, nose, and maxilla can be visible, which becomes more apparent by 11 years of age.36 Patient factors, cleft phenotype, number of surgeries, and surgical technique differentially impact the severity of restriction and the resultant need for secondary surgery.
+[p677] References
+[p677] 1. Rogers BO. History of cleft lip and palate treatment. In: Grabb WC,
+[p677] ed. Cleft Lip and Palate. Boston: Little, Brown and Company; 1971: 142–169. 2. Millard DR. Alveolar and Palatal Deformities. Cleft Craft: The Evolution
+[p677] of its Surgery. Boston: Little, Brown and Company; 1980. 3. Goldwyn RM. Bernhard Von Langenbeck. His life and legacy. Plast
+[p677] Reconstr Surg. 1969;44(3):248–254. 4. Veau V. La Division palatine. Paris: Masson; 1931. 5. Wallace AF. A history of the repair of cleft lip and palate in Britain
+[p677] before World War II. Ann Plast Surg. 1987;19:266–275. 6. Braithwaite F. Cleft palate repair. In: Gibson T, ed. Modern Trends in
+[p677] Plastic Surgery. London, Washington: Butterworths; 1964. 7. Hoopes JE, Dellon AL, Fabrikant JI, Soliman AH. The locus of
+[p677] levator veli palatini function as a measure of velopharyngeal incompetence. Plast Reconstr Surg. 1969;44(2):155–160. 8. Edgerton MT, Dellon AL. Surgical retrodisplacement of the levator
+[p677] veli palatini muscle. Plast Reconstr Surg. 1971;47(2):154–167. 9. Kriens OB. An anatomical approach to veloplasty. Plast Reconstr
+[p677] Surg. 1969;43(1):29–41. 10. Andrades P, Espinosa-de-Los-Monteros A, Shell 4th DH, et al.
+[p677] The importance of radical intravelar veloplasty during two-ﬂap palatoplasty. Plast Reconstr Surg. 2008;122(4):1121–1130. 11. Sommerlad BC, Henley M, Birch M, Harland K, Moiemen N,
+[p677] Boorman JG. Cleft palate re-repair--a clinical and radiographic study of 32 consecutive cases. Br J Plast Surg. 1994;47(6):406–410. 12. Furlow Jr LT. Cleft palate repair by double opposing Z-plasty. Plast
+[p677] Reconstr Surg. 1986;78(6):724–738. 13. Kirschner RE, Cabiling DS, Slemp AE, Siddiqi F, LaRossa DD,
+[p677] Losee JE. Repair of oronasal ﬁstulae with acellular dermal matrices. Plast Reconstr Surg. 2006;118(6):1431–1440. 14. Losee JE, Smith DM, Aﬁﬁ AM, et al. A successful algorithm for
+[p677] limiting postoperative ﬁstulae following palatal procedures in the patient with orofacial clefting. Plast Reconstr Surg. 2008;122(2):544–554. 15. Levi B, Kasten SJ, Buchman SR. Utilization of the buccal fat
+[p677] pad ﬂap for congenital cleft palate repair. Plast Reconstr Surg. 2009;123(3):1018–1021. 16. Mann RJ, Fisher DM. Bilateral buccal ﬂaps with double opposing
+[p677] Z-plasty for wider palatal clefts. Plast Reconstr Surg. 1997;100(5): 1139–1143; discussion 1144–1145. 17. Robertson AGN, McKeown DJ, Bello-Rojas G, et al. Use of buccal
+[p677] myomucosal ﬂap in secondary cleft palate repair. Plast Reconstr Surg. 2008;122(3):910–917. 18. Mann RJ, et al. The double opposing Z-plasty plus or minus buccal
+[p677] ﬂap approach for repair of cleft palate: a review of 505 consecutive cases. Plast Reconstr Surg. 2017;139(3):735e–744e. 19. Fara M. The musculature of cleft lip and palate. In: McCarthy JG,
+[p677] ed. Plastic Surgery. Philadelphia: WB Saunders; 1991:2598–2626. 20. Kirschner RE, LaRossa D. Cleft lip and palate. Otolaryngol Clin
+[p677] North Am. 2000;33(6):1191–1215. 21. Genisca AE, Frías JL, Broussard CS, et al. National Birth Defects
+[p677] Prevention Study. Orofacial clefts in the National Birth Defects
+[p677] 
+[p677] References 541.e1
+[p677] Prevention Study, 1997–2004. Am J Med Genet A. 2009;149A(6): 1149–1158. 22. Maarse W, Rozendaal AM, Pajkrt E, Vermeij-Keers C, Mink van
+[p677] der Molen AB, van den Boogaard MJ. A systematic review of associated structural and chromosomal defects in oral clefts: when is prenatal genetic analysis indicated? J Med Genet. 2012; 49(8):490–498. 23. Paradise JL. Middle ear problems associated with cleft palate.
+[p677] An internationally-oriented review. Cleft Palate J. 1975;12(00): 17–22. 24. Dhillon RS. The middle ear in cleft palate children pre and post
+[p677] palatal closure. J R Soc Med. 1988;81(12):710–713. 25. Rottgers SA, Camison L, Mai R, et al. Antibiotic use in primary
+[p677] palatoplasty: a survey of practice patterns, assessment of efﬁcacy, and proposed guidelines for use. Plast Reconstr Surg. 2016;137(2): 574–582. 26. Echaniz G, De Miguel M, Merritt G, et al. Bilateral suprazygomatic
+[p677] maxillary nerve blocks vs. infraorbital and palatine nerve blocks in cleft lip and palate repair: A double-blind, randomised study. Eur J Anaesthesiol. 2019;36(1):40–47. 27. Mansour RF, Abdelghany MS. Ultrasound-guided suprazygomatic
+[p677] maxillary nerve block in cleft palate surgery: The efﬁcacy of adding dexmedetomidine to bupivacaine. Egypt J Anaesth. 2021;37(1): 329–336. 28. Nour C, Ratsiu J, Singh N, et al. Analgesic effectiveness of
+[p677] acetaminophen for primary cleft palate repair in young children: a randomized placebo controlled trial. Paediatr Anaesth. 2014;24(6):574–581. 29. Senders CW, Di Mauro SM, Brodie HA, Emery BE, Sykes JM. The
+[p677] efﬁcacy of perioperative steroid therapy in pediatric primary palatoplasty. Cleft Palate Craniofac J. 1999;36(4):340–344. 30. Michelotti B, Long RE, Leber D, Samson T, Mackay D. Should
+[p677] surgeons use arm restraints after cleft surgery? Ann Plast Surg. 2012;69(4):387–388. 31. Katzel EB, Basile P, Koltz PF, Marcus JR, Girotto JA. Current
+[p677] surgical practices in cleft care: cleft palate repair techniques and postoperative care. Plast Reconstr Surg. 2009;124(3):899–906. 32. Jackson O, Basta M, Sonnad S, Stricker P, Larossa D, Fiadjoe J.
+[p677] Perioperative risk factors for adverse airway events in patients undergoing cleft palate repair. Cleft Palate Craniofac J. 2013;50(3):330–336. 33. Basta MN, Fiadjoe JE, Woo AS, Peeples KN, Jackson OA. Predicting
+[p677] adverse perioperative events in patients undergoing primary cleft palate repair. Cleft Palate Craniofac J. 2018;55(4):574–581. 34. Smith DM, Vecchione L, Jiang S, et al. The Pittsburgh Fistula
+[p677] Classiﬁcation System: a standardized scheme for the description of palatal ﬁstulas. Cleft Palate Craniofac J. 2007;44(6):590–594. 35. Bykowski MR, Naran S, Winger DG, Losee JE. The rate of oronasal
+[p677] ﬁstula following primary cleft palate surgery: a meta-analysis. Cleft Palate Craniofac J. 2015;52(4):e81–e87. 36. Moreira I, Suri S, Ross B, Tompson B, Fisher D, Lou W. Soft-tissue
+[p677] proﬁle growth in patients with repaired complete unilateral cleft lip and palate: A cephalometric comparison with normal controls at ages 7, 11, and 18 years. Am J Orthod Dentofacial Orthop. 2014;145(3): 341–358.
+[p678] SECTION I • Clefts
+[p678] Brian Sommerlad Straight line repair with intravelar veloplasty (IVVP) 21.2
+[p678] Access video content for this chapter online at Elsevier eBooks+
+[p678] Introduction
+[p678] The aim of cleft palate repair should be to produce the best possible speech and hearing outcomes but to minimize the detrimental effects of scarring on maxillary growth and function.
+[p678] Repair of the cleft palate requires an understanding of the normal cleft anatomy. The technique described in this chapter aims to correct the anteriorly orientated cleft muscles to as normal a position as possible, to minimize scarring of the hard palate which may impair maxillary growth, to reduce the burden of care for patient and family by reducing complications and the need for further surgery, and above all to aim to “do no harm”.
+[p678] The technique was ﬁrst reported in 2003 following 25 years of development and assessment and has evolved further.1
+[p678] The operation is most effectively performed under an operating microscope.2 The technique of muscle dissection, using the microscope, is shown in the ﬁgures and video which accompany this chapter (Video 21.2.1 ). The author’s outcomes, externally assessed, have been well documented.3
+[p678] Aims of surgery
+[p678] Minimizing the effect of surgery on growth
+[p678] A major factor responsible for restriction of maxillary growth in patients with clefts (particularly clefts of lip and palate) appears to be the amount of scarring of the hard palate. The aim, therefore, should be to minimize incisions and resulting scars in the hard palate.
+[p678] Maximizing function for speech and hearing
+[p678] Velopharyngeal closure depends primarily on the muscles of the soft palate and, most importantly, the levator veli palatini
+[p678] 
+[p678] (referred to as the levator in the remainder of this chapter). Retropositioning and reconstruction of the levator is the key to maximizing function for speech. There is growing evidence that this also reduces problems with hearing.
+[p678] Anatomy
+[p678] Anatomy of the normal
+[p678] In the normal palate the levator muscles are united in the midline in the middle 40% of the velum.4 The anterior third of the soft palate is primarily occupied by the palatal aponeurosis.
+[p678] Anatomy of the cleft palate
+[p678] In the cleft palate, the levators are anteriorly inserted into the margins of the cleft, but not into the back of the hard palate as is frequently stated. The palatopharyngeus does reach the posterior border of the hard palate. The aponeurosis is less extensive and the tensor tendon instead inserts into the lateral half of the back of the hard palate.
+[p678] The cleft palate has been shown to be shorter than the normal palate.
+[p678] Timing of the operation
+[p678] The author prefers to repair the cleft palate at the age of 6 months – at about the stage that most babies start babbling and producing consonant sounds. There is good evidence that delay beyond 12 months is detrimental to speech outcomes.
+[p678] In infants with clefts of lip and palate, the lip is repaired at 3 months with vomerine ﬂap closure of the hard palate at the time of lip repair, and repair of the soft palate at 6 months. At that procedure, a posteriorly based ﬂap of the neomucosa which forms on the vomer can be turned back to aid closure of the nasal layer in soft palate repair.
+[p679] In patients with bilateral clefts of lip and palate, in which the premaxilla is prominent, and where pre-surgical orthopedics and naso-alveolar molding are not performed, the ﬁrst operation involves an extended lip adhesion with vomerine ﬂap closure of the hard palate on one side and partial vomerine ﬂap closure on the other side – behind the pre-vomerine suture. This is followed by a second operation at 9 months to repair the soft palate, complete the vomerine closure anteriorly on the incomplete side, and to carry out deﬁnitive lip repair with muscle reconstruction, prolabial narrowing, sulcus deepening, and closed nasal correction.
+[p679] In patients with Robin sequence, the procedure is delayed if there are concerns about postoperative airway, but repaired by 12 months if it is felt safe to do so.
+[p679] Equipment
+[p679] Instruments
+[p679] Arguably, the most important instruments are a mouth gag5 that does not obstruct the view of the surgeon (as used in the operative illustrations in this chapter), a scalpel handle which is easy to rotate, and several sharp blades.
+[p679] Operating microscope
+[p679] Magniﬁcation and good lighting are essential. For 30 years, the author has, wherever possible, used the operating microscope for palate repair. It takes time and patience to learn to use the operating microscope but the surgeon is rewarded with a better view, a more comfortable operating position, less need to extend the patient’s neck, and the possibility of demonstrating the procedure on a screen and to record it.
+[p679] Preparation for surgery
+[p679] Anesthesia
+[p679] The anesthetist (like the surgeon) needs to be experienced in dealing with small children and skilled in the techniques involved in palate repair.
+[p679] Endotracheal tube
+[p679] The endotracheal tube should not obstruct the surgeon’s view and must not be compressed by the mouth gag. The RAE tube is particularly suitable.
+[p679] Throat pack
+[p679] A throat pack is used to prevent blood passing into the trachea and also into the stomach.
+[p679] Drugs
+[p679] Tranexamic acid, 10 mg per kg IV, is now given routinely at the commencement of the procedure to reduce bleeding. It can be repeated if necessary. Perioperative antibiotics are also given.
+[p679] 
+[p679] Surgical procedure 543
+[p679] Local anesthetic, including epinephrine, is injected into the margins of the cleft and into the muscles of the soft palate. The author uses 0.5% lignocaine with 1/200,000 epinephrine. Topical 1/1000 epinephrine is also very useful before and during muscle repair, and is applied on small soaked pledgets.
+[p679] Surgical procedure
+[p679] The procedure will be described and illustrated for a 7-monthold baby with a cleft of soft and posterior third of hard palate. It will be carried out without lateral releasing incisions. However, if lateral releasing incisions are necessary, limited von Langenbeck incisions, which do not extend posterior to the alveolus, are performed. The author never divides ﬂaps anteriorly (as in the two-ﬂap [Bardach] or push-back [Veau– Wardill–Kilner] procedures). This is to reduce scarring, potential impairment of maxillary growth, and to avoid anterior ﬁstulas which can be very difﬁcult to close.
+[p679] In patients who have had unilateral or bilateral lip repair with vomerine ﬂap reconstruction of the hard palate, posteriorly based ﬂaps of neomucosa which has formed on the vomer, are turned back to aid closure of the nasal layer. In the author’s experience, lateral releasing incisions are required in approximately 10% of all patients – most commonly in complete wide isolated clefts of the palate.
+[p679] Steps of the operation
+[p679] The mouth gag is inserted, with care not to damage the lips (Fig. 21.2.1).
+[p679] Ink is used to mark the junctions of the soft palate cleft at the junction of the oral and nasal mucosa – usually slightly on the oral side of the cleft margin. There is usually a difference in colour between the nasal and oral mucosa. The nasal layer is pinker or, in patients with dark skin, darker, than the oral mucosa. In an incomplete cleft such as the illustrated case, the incision extends forwards in the midline onto the hard palate (Fig. 21.2.2).
+[p679] Incisions are then performed. Anteriorly, the bone of the hard palate is reached and the oral mucoperiosteal ﬂaps are raised. This dissection then continues backwards to the back of the hard palate, where mucous glands are attached deeply (associated often with dimpling of the oral mucosa). The mucous glands are then elevated, with the oral mucosa, from the back of the hard palate and the palatal aponeurosis and
+[p679] Figure 21.2.1 The surgeon’s view of the cleft of the soft and posterior third of the hard palate, with the tongue blade at the top of the picture and the upper alveolus at the bottom.
+[p680] 544 CHAPTER 21.2 • Straight line repair with intravelar veloplasty (IVVP) SECTION I
+[p680] Figure 21.2.2 The markings for incisions.
+[p680] Figure 21.2.3 The appearance of the muscles after closure of the nasal myomucosal layer and with traction sutures on the oral mucosa. The anteriorly orientated muscle in the lower (anterior) part of the palate is the palatopharyngeus.
+[p680] tensor tendon to enter a plane between the oral mucosa and glands and the musculature (the palatopharyngeus). The dissection of the oral mucoperiosteum of the hard palate extends laterally to expose the greater palatine neurovascular bundle and, if necessary for mobilization, this is freed by careful incision of the periosteum, release of a tight structure behind the pedicle, and passing an instrument around the pedicle to elevate it.
+[p680] The dissection of the oral mucosa in the soft palate extends back to the uvula. The posterior third of the soft palate mainly contains mucous glands, and most of these are left on the nasal layer. The dissection extends laterally to the pterygoid hamulus.
+[p680] The nasal myomucosal layer is then sutured, beginning posteriorly at the uvula. Later muscle dissection is more effectively performed when there is a little tension on the nasal layer. Individual sutures are used (the author prefers 5-0 Monocryl; Ethicon, Inc.) with the needle being inserted close to the margin of mucosa but picking up more of the mucous glands, with the aim of producing eversion of the nasal layer.
+[p680] Traction sutures are then placed in the oral mucosa and dissection of the muscles begins (Fig. 21.2.3).
+[p680] Paramedian incisions are then made vertically downwards, beginning about 5 mm lateral to the midline posteriorly (leaving the mucous glands on the nasal layer) but moving closer to the midline anteriorly. This incision deepens until the nasal mucosal layer, with its thin vascular fascial layer, is exposed. It appears blue (Fig. 21.2.4).
+[p680] 
+[p680] Figure 21.2.4 The paramedian incision on the left, beginning to expose the nasal mucosa.
+[p680] Figure 21.2.5 Dissection between the musculature and the nasal layer with its vascular plexus.
+[p680] Figure 21.2.6 The divided anterior ﬁbers of palatopharyngeus and knife incision of the tendinous nasal component of the tensor palati.
+[p680] The dissection then continues laterally between the muscle and the nasal layer, preserving the nasal mucosa with its thin fascia, which contains a plexus of blood vessels. Fine ﬁbrous ﬁlaments are seen between the muscle and the nasal mucosa and these are divided by knife. This is usually a relatively bloodless plane. The nasal surface of the levator muscle – closely adherent to the nasal layer and covered by a ﬁne fascial sheath – can be seen (Fig. 21.2.5).
+[p680] Having separated the muscle from both oral and nasal layers and division of the anterior insertion of the palatopharyngeus, a transverse incision is then made through the nasal component of the tensor tendon just behind the back of the hard palate (Fig. 21.2.6).
+[p681] The tensor tendon is then divided from the hamulus in an anteroposterior direction. The more lateral part of the tensor tendon is left attached to the back of the hard palate. As this incision passes posteriorly, the layer becomes thinner and as this is carried out the muscle begins to displace backwards (Fig. 21.2.7).
+[p681] With a combination of sharp division and pushing with the scalpel blade, the muscle is further separated from the nasal layer and pushed back (Fig. 21.2.8).
+[p681] Using a blunt dissector, the palatopharyngeus ﬁbers are split, leaving some attached anteriorly in the region of the hamulus and tuberosity but some being displaced back with the levator muscle. The anterior and oral surface of the levator muscle is then clearly visible (Fig. 21.2.9).
+[p681] By knife dissection, the levator is further dissected from the nasal mucosa, preserving the thin fascial layer which surrounds it if possible (Fig. 21.2.10).
+[p681] Figure 21.2.7 Anteroposterior division of the tensor tendon medial to the pterygoid hamulus.
+[p681] Figure 21.2.8 A scalpel blade further dissecting the muscle from the nasal mucosa.
+[p681] Figure 21.2.9 A blunt dissector exposing the anterior surface of the levator, having split the palatopharyngeus.
+[p681] 
+[p681] Surgical procedure 545
+[p681] A constant neurovascular structure anterior to the levator can be preserved (Fig. 21.2.11).
+[p681] The procedure is repeated on the other side. It is very helpful for the surgeon to learn to be partially ambidextrous, as dissecting on the surgeon’s dominant side is more difﬁcult unless the nondominant hand is used. It is often helpful to move from one side of the dissection to the other, conﬁrming the anatomy and also allowing an epinephrine-soaked pledget to be placed and left for a few minutes if bleeding obstructs the view (Fig. 21.2.12).
+[p681] When both levators are conﬁrmed to be free from both nasal and oral layers and mobile, the muscle is then sutured. The
+[p681] Figure 21.2.10 Further separation of the levator – with its surrounding thin fascial layer.
+[p681] Figure 21.2.11 The levator retrodisplaced with a constant neurovascular structure preserved if possible.
+[p681] Figure 21.2.12 The appearance after the dissection of the muscle on both sides, showing the nasal mucosa with its vascular fascial layer, and midline closure primarily of mucous glands, which is intended to produce a convexity on the nasal surface of the velum.
+[p682] 546 CHAPTER 21.2 • Straight line repair with intravelar veloplasty (IVVP) SECTION I
+[p682] author has always used non-absorbable sutures (4-0 Ethilon) and the ﬁrst suture is placed posteriorly to orientate and prevent rotation of the muscle (Fig. 21.2.13).
+[p682] Three to four further muscle sutures are inserted (Fig. 21.2.14).
+[p682] At least two sutures are speciﬁcally inserted with good bites of the levator (Fig. 21.2.15).
+[p682] The last suture picks up the divided segment of the tensor palati tendon, with associated palatopharyngeus ﬁbers. The aim of this suture is to add strength to the repair (Fig. 21.2.16).
+[p682] The muscle is ﬁrmly united in the midline in the posterior half of the velum – further posteriorly than normal to compensate for the short cleft palate (Fig. 21.2.17).
+[p682] If accidental holes have not been made in the nasal layer, a cruciate incision is made laterally (avoiding blood vessels) on
+[p682] Figure 21.2.13 The ﬁrst posterior suture to be inserted in the muscle.
+[p682] Figure 21.2.14 Further muscle sutures, with the knot nasally.
+[p682] Figure 21.2.18 The twisted loop mattress suture, between oral and nasal layer and Figure 21.2.15 A suture in place through the levator on the left. in front of the repaired muscle, before tying.
+[p682] 
+[p682] each side, to allow drainage of blood and minimize the risks of hematoma and subsequent infection.
+[p682] Closure of the oral layer begins. The author uses 4-0 Monocryl for closure. The ﬁrst suture is a twisted loop mattress suture.6 This is a mattress suture inserted from the oral layer, picking up the mucous glands on the nasal layer in front of the repaired muscle. The aim of this suture is to close the dead space, to minimize hematoma formation, and to maintain the posterior position of the levator. The loop of the mattress suture is twisted and the needle passed through it (Fig. 21.2.18).
+[p682] Twisting the loop reduces the size of the loop (and therefore an area of possible necrosis) as it lies on the oral mucosa
+[p682] Figure 21.2.16 The last muscle suture through the detached tensor tendon with its associated palatopharyngeus ﬁbers.
+[p682] Figure 21.2.17 The reconstructed muscles and mainly the levator, in the posterior half of the velum.
+[p683] Figure 21.2.19 Completed closure of the oral mucosa.
+[p683] Figure 21.2.20 The suction test at the end of the procedure showing closure of the palate to the posterior pharyngeal wall when negative pressure is applied to the nasopharynx with a sucker in the nostril that is compressed by the surgeon.
+[p683] after tying. The loop mattress suture has been shown to halve the tension in the suture.7
+[p683] The suture behind the loop mattress suture picks up the muscle to occlude any dead space between oral layer and muscle. Sometimes a further loop mattress suture is inserted more anteriorly and a combination of simple, vertical mattress and twisted loop mattress sutures are used to close the remainder of the palate (Fig. 21.2.19).
+[p683] A suction test at the end of the procedure gives an idea of whether the palate is sufﬁciently long to achieve closure. This involves relaxing the mouth gag and putting a catheter in the nose while the nose is compressed. This either fails to produce closure of the palate to the posterior pharynx (suction test 0), produces closure with the addition of a little ﬁnger pressure on the soft palate (suction test 1), spontaneously produces closure (suction test 2), or that closure remains when the suction catheter is removed (suction test 3) (Fig. 21.2.20).
+[p683] A similar technique is used in repair of the submucous cleft palate except that the nasal myomucosal layer is intact.8 The same principles are also applied in palate re-repair9 with care to divide any midline scar.
+[p683] Postoperative management
+[p683] Airway
+[p683] The patient is extubated as early as possible when fully awake. Occasionally, if necessary, a nasopharyngeal airway is inserted – either at the end of the surgical procedure if airway
+[p683] 
+[p683] Outcomes 547
+[p683] difﬁculties are anticipated, or in the recovery room if airway difﬁculties become apparent despite the baby being fully awake. Careful postoperative management of oxygen saturation is essential.
+[p683] Feeding
+[p683] Feeding recommences as soon as the baby is fully awake, using whichever feeding method has been used before the operation. The ﬁrst bottle feed is with water, followed by milk.
+[p683] Arm splints
+[p683] Arm splints are not used. A prospective randomized trial showed no beneﬁt.10
+[p683] Antibiotics
+[p683] The author uses perioperative and postoperative antibiotics – usually Penicillin V in babies under the age of 12 months to reduce the risk of infection with hemolytic streptococcus.
+[p683] Outcomes
+[p683] The patient should be followed up until maturity, usually at two-yearly intervals.
+[p683] Speech
+[p683] Audit records are taken at 5, 10, 15, and 20 years if possible. The author’s outcomes at 5 years, externally assessed, have been reported.3 However, the author has shown that speech can become less satisfactory with growth and long-term follow-up is important.1
+[p683] Fistulas
+[p683] Using the techniques described, and minimizing hard palate releasing incisions, the author’s ﬁstula rate is approximately 10%. Most are pinhole or slit ﬁstulas at the junction of hard and soft palate. This could potentially be reduced by interpositional structures such as buccal fat or allografts (which the author has not used because of uncertainty about how these may affect mobility and function).
+[p683] Hearing
+[p683] There is increasing evidence that the radical muscle repair described improves Eustachian function and reduces the need for ventilation tubes.11 For this reason, ventilation tubes are not inserted at the time of palate repair.
+[p683] Maxillary growth
+[p683] Maxillary retrusion in patients with clefts is partly due to the underlying structure but can be made very much worse by inappropriate hard palate surgery. The technique described appears to reduce the need for orthognathic surgery. The use of the vomerine ﬂap at lip repair has been shown, at 10 and 15 years, not to impair maxillary growth.12 However, this ﬁnding needs to be conﬁrmed at the age of 20 years.
+[p684] 548 CHAPTER 21.2 • Straight line repair with intravelar veloplasty (IVVP) SECTION I
+[p684] Summary and key points
+[p684] The key points of the operation described are:
+[p684] Magniﬁcation – the microscope is strongly recommended
+[p684] Elevation of oral mucous glands from back of the hard
+[p684] palate
+[p684] Dissection of the oral mucosa from the palatopharyngeus
+[p684] Mobilization of the greater palatine neurovascular bundle
+[p684] Limited lateral releasing incisions are used if necessary
+[p684] Dissection is by knife – not scissors
+[p684] The nasal myomucosal layer is closed before the muscle
+[p684] dissection
+[p684] Paramedian incisions are made to leave mucous glands in
+[p684] the midline
+[p684] Dissection is performed in the plane between the nasal
+[p684] mucosa and levator
+[p684] Access the reference list online at Elsevier eBooks+
+[p684] 
+[p684] The nasal component of the tensor tendon is divided from
+[p684] hard palate and hamulus
+[p684] The palatopharyngeus is split to further expose the levator
+[p684] Non-absorbable sutures are used to unite the muscle –
+[p684] especially levator
+[p684] Drainage holes are made in the nasal layer – if not
+[p684] accidental – to avoid hematoma
+[p684] A twisted loop mattress suture is inserted to join the oral
+[p684] and nasal layer in front of the united muscle
+[p684] The technique has been shown by the author and others to produce good outcomes. However, there is a long learning curve. It is not suitable for the occasional operator. There is the potential for harm. It is better to carry out no muscle repair than to do irreversible damage.
+[p685] References
+[p685] 1. Sommerlad BC. A technique for palate repair. Plast Reconstr Surg.
+[p685] 2003;112:1542–1548. 2. Sommerlad BC. The use of the operating microscope in cleft palate
+[p685] repair and pharyngoplasty. Plast Reconstr Surg. 2003;112:1540–1541. 3. Baillie L, Sell D. Benchmarking speech, velopharyngeal function
+[p685] outcomes and surgical characteristics following the Sommerlad protocol and palate repair technique. Cleft Palate Craniofac J. 2020; 57:1197–1215. 4. Boorman JG, Sommerlad BC. Levator palati and palatal dimples
+[p685] their anatomy, relationship and clinical signiﬁcance. Br J Plast Surg. 1985;38:326–332. 5. Sommerlad BC, Mehendale FV. A modiﬁed gag for cleft palate
+[p685] repair. Br J Plast Surg. 2000;53:63–64. 6. Rees LS, Sommerlad BC. Twisted loop mattress suture. Ann R Coll
+[p685] Surg Engl. 2012;94:274. 7. Gault DT, Brain A, Sommerlad BC, Ferguson DJP. The loop
+[p685] mattress suture. Br J Surg. 1987;74:820–821.
+[p685] 
+[p685] References 548.e1
+[p685] 8. Sommerlad BC, Fenn C, Harland K, et al. Submucous cleft palate
+[p685] a system of grading and a review of a consecutive series of 40 submucous cleft palate repairs. Cleft Palate Craniofac J. 2004;41: 114–123. 9. Sommerlad BC, Mehendale FV, Birch MJ, Sell D, Hattee C, Harland
+[p685] K. Palate re-repair revisited. Cleft Palate Craniofac J. 2002;39:295–307. 10. Jigjinni V, Kangesu T, Sommerlad BC. Do babies require arm splints
+[p685] after cleft palate repair? Br J Plast Surg. 1993;46:681–685. 11. D’Andrea G, Maschi C, Salvodelli C, Caci H, Bailleux S. Otologic
+[p685] outcomes with two different surgical protocols in patients with a cleft palate. A retrospective study. Cleft Palate Craniofac J. 2018;55:1289–1295. 12. Hay N, Patel B, Haria P, Sommerlad B. Maxillary growth in cleft lip
+[p685] and palate patients, with and without vomerine ﬂap closure of the hard palate at the time of lip repair: A retrospective analysis of prospectively collected nonrandomised data, with 10-year cephalometric outcomes. Cleft Palate Craniofac J. 2018;55: 1205–1210.
+[p686] Introduction
+[p686] The double opposing Z-palatoplasty technique for soft palate repair was ﬁrst presented in the United States by Leonard Furlow at the Southeastern Society of Plastic Surgeons Annual Meeting in 1978. Dr. Furlow pioneered the technique in his own plastic surgery practice at the University of Florida in 1976.1 At that time, the standard of care for palate repair in most centers was either a combination of the von Langenbeck procedure with a V–Y pushback palatoplasty or a two-stage palate repair with early soft palate straight-line repair followed by repair of the hard palate at a later date.1 Dr. Furlow noted that only 50%–70% of patients undergoing von Langenbeck/V–Y pushback palatoplasty developed normal speech after palate repair. Believing the etiology of poor speech outcomes to be related to velar shortening, he proposed using mirror-image double opposing Z-plasties in order to lengthen the soft palate and reorient the levator muscles posteriorly, recreating the levator sling.1,2 Furlow’s technique from his sentinel article is illustrated in Fig. 21.3.1.
+[p686] When Dr. Furlow ﬁrst presented his new approach to palate repair at the Southeastern Society of Plastic Surgeons meeting, his presentation included only a small series of three patients and their short-term outcomes.2 Peter Randall, MD, from the Children’s Hospital of Philadelphia, was present at this meeting and believed the technique to be a promising and innovative way to approach palatoplasty. Dr. Randall began performing his palatoplasty using the Furlow double-opposing Z-plasty technique in 1979 and published his own outcomes in 106 patients in 1986, the same year that Leonard Furlow ﬁrst published his results in a smaller series of patients.1,3 Modiﬁcations proposed by Dr. Randall in his sentinel article included the addition of lateral relaxing incisions and vomer ﬂaps as needed for tension-free closure (Fig. 21.3.2) and the utilization of a posterior pharyngeal ﬂap in cases where the palate was deemed to be very short (Fig. 21.3.3). Preliminary speech outcomes in Dr. Randall’s
+[p686] 
+[p686] SECTION I • Clefts
+[p686] Jordan N. Halsey and Richard E. Kirschner Double opposing Z-palatoplasty 21.3
+[p686] Access video content for this chapter online at Elsevier eBooks+
+[p686] series were encouraging, and minimal postoperative complications were observed. Similarly, in Dr. Furlow’s series, 18 of his 22 patients demonstrated normal resonance postoperatively, and two had only mild velopharyngeal dysfunction on initial speech evaluation, further supporting the efﬁcacy of the Furlow palatoplasty in improving speech outcomes.
+[p686] Concurrent with Dr. Furlow’s presentation in 1978, Claus Walter and Hans-Henning Meisel of Germany published a very similar technique of velar repair in the Journal of Maxillofacial Surgery.4 Their technique varied from Furlow’s technique in that they advocated leaving the muscle attached to the nasal/oral mucosal ﬂaps and did not speciﬁcally retain the muscle within the posteriorly-based ﬂaps.4,5 Their original article noted adequate postoperative healing but did not report speech outcomes.4 Although Walter and Meisel’s technique was published around the same time as Dr. Furlow’s ﬁrst presentation of his technique, the double opposing Z-palatoplasty has been classically referred to as the “Furlow palatoplasty”.
+[p686] Relevant palatal anatomy (Fig. 21.3.4)
+[p686] The palate is composed of the primary and the secondary palate. The primary palate includes structures anterior to the incisive foramen, whereas the secondary palate includes the structures of the hard palate posterior to the incisive foramen along with those of the soft palate.6 The soft palate is composed of oral and nasal mucosa, the levator veli palatini (LVP) muscle, which forms a sling across the central portion of the velum in non-cleft patients,7 as well as the tensor veli palatini, palatoglossus, palatopharyngeus, and muculus uvulae. The levator muscle originates along the posterior aspect of the Eustachian tube, at the junction of the bony and cartilaginous segments; its insertion in non-cleft patients is the contralateral LVP at the palatal midline. Palatoglossus and palatopharyngeus are also present within the soft palate; the palatoglossus muscle originates along the dorsolateral tongue and fans out

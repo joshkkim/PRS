@@ -1,0 +1,1787 @@
+### Neligan V1 ch. V1-29: Benign and malignant nonmelanocytic tumors of the skin and soft tissue  (PDF pp.677-709, neligan5_1)
+<<p.677>>
+Benign and malignant nonmelanocytic
+                                            29
+tumors of the skin and soft tissue
+Rei Ogawa
+
+
+
+
+        Access video lecture content for this chapter online at Elsevier eBooks+
+
+
+
+
+ SYNOPSIS                                                                         In this chapter, all typical skin and skin-associated soft-tis-
+                                                                               sue tumors apart from malignant melanocytic tumors (malig-
+All typical skin and skin-associated soft-tissue tumors apart from malig-      nant melanoma) are described from the point of view of the
+nant melanocytic tumors are described from the point of view of the plastic    plastic surgeon (Video Lecture 29.1       ).
+surgeon. Topics covered include:
+ Diagnosis: inspection and palpation, dermoscopy, imaging
+ Pathologic diagnosis: TNM classification and clinical staging                    Diagnosis
+ Treatment modalities, including wide excision, lymph node dissection,
+    reconstructive surgery, radiation therapy, chemotherapy, laser therapy     Inspection and palpation
+ Benign cutaneous and soft-tissue tumors
+                                                                               The diagnosis of skin tumors starts with inspection and palpa-
+ Malignant cutaneous and soft-tissue tumors
+                                                                               tion. The following information should be recorded: the num-
+                                                                               ber of lesions (solitary or multiple), the shape of the lesions
+                                                                               (e.g., round, oval, polygonal, geographic, linear, annular), its
+                                                                               size, its elevation status (e.g., narrow-pedicled, wide-pedi-
+                                                                               cled, dome-like, hemispherical, flat elevated, umbilicated),
+Introduction                                                                   its surface status (e.g., smooth, rough, papillary, granular,
+                                                                               transudatory, xerophily, ulcerative, erosive, atrophic, lustrous,
+The skin consists of the epidermis, which is derived during                    necrotic), its color (e.g., normal, yellow, pale yellow, erythem-
+ontogeny from the superficial ectoderm, and the dermis,                        atous, blackish brown, black, blue, depigmented, pigmented,
+which is derived from the mesenchyme. Starting in the first                    hyperemic, livid), its hardness (e.g., soft, elastic soft, elastic
+3–4 weeks of human ontogeny, cells derived from the neural                     hard, hard, bone-like hard, fluctuating), its alignment (e.g.,
+crest migrate into the epidermis (Fig. 29.1) where they become                 localized, disseminated, centrifugal, systematized, singular,
+melanocytes and Schwann cells; the latter associate with                       symmetric, asymmetric, bilateral), its site, whether there are
+peripheral nerves in the skin. Later, the cutaneous append-                    any subjective symptoms (e.g., pain, itch, contracture sensa-
+ages develop. These include hair, which originates from                        tion, numbness, burning sensation, cold sensation), and the
+epidermal cells, and hair papillae, which are filled with mes-                 time course of the appearance of the lesion (e.g., acute, sub-
+enchyme; vessels and peripheral nerve endings also develop                     acute, chronic, temporary, recurrent). Color plays a particu-
+in the papillae. Other cutaneous appendages are the seba-                      larly important role in the diagnosis of skin lesions (Box 29.1).
+ceous glands, which are derived from the epithelial wall of                    The possibility of malignant tumors should be suspected at all
+the hair papillae, and the eccrine and apocrine sweat glands,                  times. If the shape, size, elevation status, or color of a lesion
+which are also epidermal in origin. There are also soft tissues                changes rapidly, a biopsy should be considered.
+that are associated with skin, namely fat, muscles, and blood
+vessels (all of which have a mesenchymal lineage) and nerves                   Dermoscopy
+(derived from neural crest cells). Thus, skin and skin-associ-
+ated soft-tissue tumors can be classified simply into those that               Dermoscopy is a specialized technique that employs a binocu-
+are of epithelial, cutaneous appendage, neural crest, and mes-                 lar microscope to observe the skin surface. It is useful for diag-
+enchymal origin (Fig. 29.2).                                                   nosing pigmented lesions and is necessary for differentially
+<<p.678>>
+                                                                                                                                                      Diagnosis                 491
+
+
+                                                                                                                                                             Surface ectoderm
+
+
+                                                                                                                                                             Neural tube
+                                                                                Neural crest cells
+
+
+
+                                                                                                                                                             Notocord
+
+                                                                    Melanocytes
+
+
+
+
+                                                                                        Enteric neural plexus                                     Digestive tract
+Figure 29.1 The human embryo at 3–4 weeks.
+
+
+                 Ectoderm
+                                                                                                                                             Stratum corneum
+              Mesenchyme
+
+
+                                 A                                                                                                           Stratum granulosum
+                 Periderm
+     Stratum germinativum
+
+
+                                                                                                                                             Stratum spinosum
+
+
+                                 B
+
+                                                                                                                                             Stratum germinativum
+      Stratum intermedium
+                                                                                                                                             Dermis
+
+
+                                                                                        D             Melanocyte
+
+
+                                 C
+
+Figure 29.2 Development of the skin. (A) The 5th week of fetal life. (B) The 7th week of fetal life. (C) The 4th month of fetal life. (D) At birth.
+
+diagnosing malignant melanoma and nevus. It is also required                                 20 mm, the standard ultrasound (3–10 MHz) should be used.
+for the diagnosis of seborrheic keratosis, basal cell carcinoma                              In such cases, computed tomography (CT) and magnetic res-
+(BCC), and vascular lesions. Marghoob et al.1 have recom-                                    onance imaging (MRI) can provide additional information.
+mended the use of a revised two-step diagnostic algorithm, in                                Ultrasound can be used to determine tumor thickness, its rela-
+which the first step is to differentiate melanocytic from non-                               tionship with adjacent structures, and the presence of lymph
+melanocytic pigmented lesions by using specific dermoscopic                                  node metastasis. A variety of ultrasound devices are suitable
+criteria. The second step is to differentiate between the var-                               for this purpose, including mechanical or electron scanning,
+ious nonmelanocytic lesions by using other specific dermo-                                   one-dimensional A-mode, two-dimensional B-mode, and
+scopic criteria (Algorithm. 29.1). The dermoscopic criteria that                             three-dimensional C-mode devices.
+are used to diagnose melanocytic lesions, seborrheic keratosis,                                 Doppler imaging using color Doppler imaging (CDI) or
+BCC, and vascular lesions are shown in Box 29.2.                                             power Doppler imaging is useful for the differential diagnosis
+                                                                                             of benign and malignant skin tumors, assessing inflamma-
+Ultrasound and Doppler imaging                                                               tory reactions, and detecting lymph node metastases. This is
+                                                                                             because 90% of malignant skin tumors exhibit a high blood
+To observe skin lesions, high-frequency ultrasound around                                    flow rate of 3–20 cm/s that is not observed in more than 95% of
+20–50 MHz is needed.2 However, if the lesion shows exten-                                    benign skin tumors. The resolution of power Doppler imaging
+sion perpendicular to the skin surface that exceeds a depth of                               is higher than that of CDI. M-mode and duplex (a combination
+<<p.679>>
+492                                       CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+
+ BOX 29.1 Typical skin tumor colors                                                BOX 29.2 Dermascopic criteria used to diagnose melanocytic lesions,
+                                                                                   seborrheic keratosis, basal cell carcinoma, and vascular lesions
+ Normal color
+ Epidermal origin (e.g., epidermoid cyst)                                          Criteria for melanocytic lesions
+ Mesenchymal origin (e.g., lipoma, soft fibroma, leiomyoma)                        Pigment network
+ Neural crest origin (e.g., schwannoma)                                            Negative network
+                                                                                   Aggregated globules
+ Yellow–pale yellow
+                                                                                   Streaks
+ Appendage origin (e.g., sebaceous nevus, xanthoma, milia)
+                                                                                   Homogeneous blue pigmentation
+ Erythematous                                                                      Pseudonetwork
+ Epidermal origin (e.g., inflammatory atheroma, squamous cell                      Parallel pattern
+     carcinoma)
+ Mesenchymal origin (e.g., keloid and hypertrophic scars, vascular                 Criteria for seborrheic keratosis
+     malformations, hemangioma, dermatofibrosarcoma protuberans,                   Multiple milia-like cysts
+     angiosarcoma)                                                                 Comedo-like openings
+ Blackish brown–black                                                              Light-brown fingerprint-like structures
+ Epidermal origin (e.g., basal cell carcinoma)                                     Fissures/ridges
+ Neural crest origin (e.g., pigmented nevus, melanoma)                             Criteria for basal cell carcinoma
+ Blue                                                                              Pigment network is absent, and one of:
+ Epidermal origin (e.g., epidermoid cyst)                                          Arborizing vessels
+ Neural crest origin (e.g., nevus of Ota, mongolian spot, blue nevus)              Leaf-like areas
+                                                                                   Large blue–gray ovoid nests
+                                                                                   Multiple blue–gray globules
+                                                                                   Spoke wheel areas
+ Algorithm 29.1
+                                                                                   Ulceration
+
+       Criteria for melanocytic lesion                        Pattern analysis     Criteria for vascular lesions
+                                          Yes                                      Red–blue lacunas
+                        No                                                         Red–bluish to red–black homogeneous areas
+                                                                                   Reproduced from the Consensus Net meeting on Dermoscopy. Available at http://
+                                                Seborrheic   Malignant melanoma    www.dermoscopy.org/consensus/.
+      Criteria for seborrheic keratosis
+                                          Yes    keratosis
+                                                             Clark’s nevus
+                        No                                   Unna nevus
+                                                             Miescher’s nevus
+                                                             Spitz/Reed nevus         CT detects metastatic lesions in the bone, lymph nodes, and
+              Criteria for BCC                    BCC        Congenital nevus     lungs better than MRI. Helical CT or multidetector low CT
+                                          Yes                Blue nevus           can generate three-dimensional and high-resolution images.
+                        No                                   Others
+                                                                                  Contrast-enhanced CT and CT angiography are useful for
+                                                                                  detecting malignant tumors, vascular regions, and adjacent
+                                                 Vascular                         vascular structures.
+        Criteria for vascular lesion
+                                          Yes     lesion
+                                                                                      MRI detects soft tissues better than CT. In general,
+                        No                                                        malignant tumors present with low-iso signal intensity on
+                                                                                  T2-weighted images (T2WI) and low-signal intensity on T1-
+ Two-step diagnosis using dermoscopy. BCC, Basal cell carcinoma.                  weighted images (T1WI), while benign tumors exhibit high
+                                                                                  signal intensity on T2WI and low signal intensity on T1WI.
+Modified from Consensus Net meeting on Dermoscopy. Available at http://www.       Magnetic resonance angiography is superior to MRI in deter-
+dermoscopy.org/consensus/.                                                        mining the nidus and exact nature of the collateral structures
+                                                                                  in hemangiomas and vascular malformations.
+of B- and M-mode) scanning are useful for observing heman-                            Angiography is an invasive imaging method that was fre-
+giomas or vascular malformations.                                                 quently used in the past to investigate vascular lesions. While
+                                                                                  it detects hemangiomas and vascular malformations readily,
+                                                                                  its use with pediatric patients requires general anesthesia.
+X-ray, CT, MRI, angiography, scintigraphy, and                                        Scintigraphy can be used for metastatic lesion screening.
+positron emission tomography (PET)                                                67
+                                                                                    Ga and 201TiCl are used in tumor- or inflammation-seeking
+                                                                                  scintigraphy, while 99Tc-MDP and 99mTc-HMDP are used in
+X-ray analysis is useful for detecting calcifying lesions such as                 bone scintigraphy. Scintigraphy suffers from low resolution,
+pilomatricoma and malignant tumors that have necrosis-in-                         and this makes it difficult to detect lesions that are less than
+duced calcifications. Moreover, bone deformation associated                       2 mm in diameter by this method.
+with malignant or nonmalignant tumor invasion into bones                              PET is also useful for detecting the metastatic lesions of
+can be observed by using X-rays.                                                  malignant skin tumors.3 2-deoxy-2-[18F] fluoro-d-glucose
+<<p.680>>
+                                                                                                             Treatment          493
+
+
+(FDG) PET (FDG-PET) has been used for the diagnosis and             The TNM clinical classification system and the
+staging of cancers and for monitoring treatment, particu-
+larly with regard to Hodgkin’s lymphoma, non-Hodgkin                pTNM pathologic classification system
+lymphoma, and lung cancer. PET can also sometimes detect
+many other types of solid tumors that occasionally show up          The TNM clinical classification5,6 applies only to malignant
+as very highly labeled lesions. FDG-PET is particularly use-        tumors (Figs. 29.3 & 29.4). T indicates the size of the tumor
+ful for searching for tumor metastasis, or for recurrence after     and whether it has invaded nearby tissue, N indicates
+the removal of a primary tumor that was known to be highly          whether regional lymph nodes are involved, and M indicates
+active. However, since PET can also detect inflammatory             the presence of distant metastasis. The TNM classification sys-
+lesions, it will be necessary to exclude the possibility that a     tem is based on clinical evidence acquired before definitive
+PET-detected apparent tumor is not an inflammatory, erosive,        treatment. Once intraoperative and surgical pathologic data
+or ulcered area.                                                    become available, the pathologic TMN (pTNM) classification
+                                                                    system can be used. The pT, pN, and pM categories corre-
+                                                                    spond to the T, N, and M categories.
+Pathologic diagnosis                                                   Regional lymph nodes are those that drain the site of the
+                                                                    primary tumor (Fig. 29.5). The pN assessment of the regional
+A definitive diagnosis requires a pathologic diagnosis.             lymph nodes requires that a sufficient number of lymph
+However, biopsies should only be performed for a clear pur-         nodes are removed for histologic examination (usually six or
+pose, such as for the differential diagnosis of benign tumors       more). If the examined lymph nodes are negative but fewer
+or to analyze the stage and grade of malignant tumors,              than six lymph nodes were resected, the pN classification is
+which would allow the area to be resected to be determined.         designated pN0.
+Moreover, biopsies should only take place after careful inspec-        Box 29.3 shows examples of the TNM classification system,
+tion, palpation, and imaging analyses. Depending on the pur-        namely the systems used for carcinoma of skin and eyelid.
+pose of a biopsy and the lesion characteristics, the surgeon can
+choose from a range of different biopsy techniques, includ-         Clinical staging
+ing punch, incisional, excisional, and mapping biopsies. In
+the case of incisional biopsies, normal skin should be excised      The TNM system5,6 is used to show the anatomical extent of
+together with early-stage lesions and the characteristic areas      malignant tumors. For purposes of tabulation and analysis, it
+of lesions (e.g., inflammatory, erosive, or ulcered areas).         is useful to condense these categories into stages (Table 29.1).
+    In the case of a possible malignant tumor, an excisional        To be consistent with the TNM system, carcinoma in situ is cat-
+biopsy is recommended to prevent malignant cell dissemi-            egorized as stage 0. In general, tumors that are localized to the
+nation into blood. However, surgeon judgment is needed to           organ of origin are categorized as stages I and II, while those
+determine the amount of normal skin that should be removed.         that exhibit extensive local spread, particularly to the regional
+In general, the normal skin margin of an excisional biopsy          lymph nodes, are classified as stage III. The tumors that have
+should be as minimal as possible, especially if the tumor is sus-   distant metastasis are classified as stage IV. For pathological
+pected to be benign. However, if the margins of an excisional       stage groups, if sufficient tissue has been removed for patho-
+biopsy of a malignant tumor are wide enough, such biopsies          logical examination to evaluate the highest T and N categor-
+could actually serve the same purpose as radical resections.        ies, M1 may be either clinical (cM1) or pathological (pM1).
+Such extensive excisional biopsies could also reduce the num-       However, if only a distant metastasis has had microscopic
+ber of operations that are needed to treat a tumor. Thus, if a      confirmation, the classification is pathological (pM1) and the
+low-grade malignant tumor (e.g., BCC) is suspected, an exci-        stage is pathological.
+sional biopsy that includes several millimeters of normal skin
+margin may be considered. For high-grade malignant tumors,
+excisional biopsies will often lead to a pathologic diagnosis
+that indicates the need for additional wide resection, radiation    Treatment
+therapy, and/or chemotherapy.
+    A way to detect lymph node metastasis that is increasingly      Wide excision
+being used is to perform sentinel node biopsy, which shows
+whether the cancer has spread to the very first lymph node.4        With regard to wide resection of malignant tumors of skin,
+If the sentinel lymph node does not contain cancer, it is highly    the horizontal and vertical margins vary depending on the
+likely that the cancer has not spread to any other area of the      type of tumor.7–9 Retrospective histopathologic studies have
+body. However, this technique is only of therapeutic value for      supported reductions in the horizontal margin in recent years.
+patients with positive nodes: for patients who have negative        The horizontal margins that are recommended for particular
+nodes, the possibility that the lymph node has undetectable         tumor types are listed in Box 29.4. In the case of malignant
+cancerous cells should be considered. In addition, there is no      soft-tissue tumors, the type of excision can vary with regard
+compelling evidence that the survival of patients who have          to the extent of the margins around the tumor: curative wide,
+a full lymph node dissection as a result of a positive senti-       wide, and marginal excisions indicate margins that are at
+nel lymph node biopsy is better than that of those patients         least 5 cm outside the tumor-reactive layer, 1–2 cm outside
+who do not have a full dissection until later in the disease,       the tumor-reactive layer, and within the tumor-reactive layer,
+when the lymph nodes can be felt by a physician. Thus, such         respectively. It is now considered that wide excision is appro-
+patients may be subjected unnecessarily to full dissection,         priate margin for soft tissue sarcoma. Moreover, Mohs micro-
+which is associated with lymphedema.                                graphic surgery, where tumors undergo histologic analysis
+<<p.681>>
+494                                      CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+     T – Primary tumor*
+     TX         Primary tumor cannot be assessed
+     T0         No evidence of primary tumor
+     Tis        Carcinoma in situ
+     T1         The greatest dimension of the tumor is 2 cm or less
+     T2         The greatest dimension of the tumor is more than 2 cm but less than 5 cm
+     T3         The greatest dimension of the tumor is more than 5 cm
+     T4         The tumor invades deep extradermal structures such as cartilage, skeletal muscle, or bone
+
+  Tis                                          pTis                                              T4                                                                             pT4
+                                                        Epithelium
+                                                        Papillary
+                                                        dermis
+
+                                                        Reticular
+                                                        dermis
+
+                                                                                 Cartilage,
+                                                        Subcutaneous       skeletal muscle,
+                                                        tissue                        bone
+
+
+
+
+                                 <2 cm                                                                                     >2–5 cm
+                                                                              >2–5 cm
+                                                                                                                                                                            >5 cm
+
+
+
+
+                    T1           pT1                                T2         pT2                            T2(5)           pT2(5)                           T3            pT3
+
+    * In the case of multiple simultaneous tumors, the tumor with the highest T category is used for the classification and the num ber of separate tumors is indicated in parentheses
+    (e.g., T2 (5)).
+Figure 29.3 The T factor of the TNM classification system, as described by the Union for International Cancer Control (UICC). (Modified from Brierley JD, Gospodarowicz MK,
+Wittekind C, eds. TNM Classification of Malignant Tumours (UICC: Union for International Cancer Control). 8th ed. Wiley–Blackwell; 2017; and Wittekind CF, Greene FL, Hutter
+RVP, et al., eds. TNM Atlas: Illustrated Guide to the TNM/pTNM Classification of Malignant Tumours. 5th ed. Springer; 2004.)
+
+
+during surgery in such a way that almost all of the surgical                                  which relate to the lateral and internal edges of the pectoralis
+margins can be examined for tumor extensions, can help to                                     minor muscle. Level I is the bottom level and lies below the
+obtain complete margin control during the removal of a skin                                   lower edge of the pectoralis minor muscle. Level II lies under-
+cancer and soft-tissue sarcoma.10                                                             neath the pectoralis minor muscle, while level III is above the
+                                                                                              pectoralis minor muscle. Structures that should be preserved
+Lymph node dissection                                                                         during axillary lymph node dissection are the pectoral nerves,
+                                                                                              the long thoracic nerve, the intercostobrachial nerves, the axil-
+Axillary lymph node dissection                                                                lary artery and veins, the thoracoacromial artery and veins,
+                                                                                              and the subscapular artery and veins.
+Since sentinel lymph node biopsy is now a widely practiced
+technique, there are fewer occasions where preventive axillary
+lymph node dissection is necessary. Metastatic squamous cell
+                                                                                              Inguinal lymph node dissection
+carcinoma (SCC) is an example of a malignant nonmelano-                                       Widespread use of sentinel lymph node dissection has
+cytic skin tumor that warrants axillary lymph node dissection.                                also reduced the frequency of inguinal lymph node dissec-
+Axillary lymph nodes can be classified into levels I, II, and III,                            tion. Representative indications for inguinal lymph node
+<<p.682>>
+                                                                                                                                             Treatment                495
+
+
+                             N – Regional lymph nodes                                  M – Distant metastasis
+                             NX        Regional lymph nodes cannot be assessed         MX          Distant metastasis cannot be assessed
+                             N0        No regional lymph node metastasis               M0          No distant metastasis
+                             N1        Regional lymph node metastasis                  M1          Distant metastasis
+
+
+         N = pN
+         M = pM
+                                                             M1
+                            N1
+                                                                                                                                           M1
+
+                                                                                               M1
+
+
+
+
+                                                                                                                                           Primary tumor
+
+
+                                                                                               M1
+                  Primary tumor
+
+
+
+
+    M1                                                        M1                                                       N1                                            N1
+                                                 N1                                                        M1
+
+
+
+                                                 Primary tumor                                              Primary tumor
+
+
+                                                   Primary tumor
+
+    M1                                           N1                                                                                                                  N1
+                                                                                                           N1          N1
+                                                              N1
+
+
+
+
+Figure 29.4 The N and M factors of the TNM classification system, as described by the Union for International Cancer Control (UICC). (Modified from Brierley JD,
+Gospodarowicz MK, Wittekind C, eds. TNM Classification of Malignant Tumours (UICC: Union for International Cancer Control). 8th ed. Wiley–Blackwell; 2017; and Wittekind CF,
+Greene FL, Hutter RVP, et al., eds. TNM Atlas: Illustrated Guide to the TNM/pTNM Classification of Malignant Tumours. 5th ed. Springer; 2004.)
+
+
+
+dissection are metastatic SCC and extramammary Paget’s                                  Reconstructive surgery
+disease (EMPD). Traditionally, the area of dissection is
+a triangle composed of the inguinal ligament, the inter-                                Reconstruction via skin grafting is a basic surgical technique
+nal edge of the sartorius muscle, and the internal edge of                              that is used to reconstruct the tissue defects that occur after
+the long adductor muscle. In the wide resection of ingui-                               tumor extirpation, that is also useful for early detection of local
+nal lymph nodes, the femoral vein is identified along with                              recurrence. The most ideal approach after tumor extirpation is
+the saphenous vein. After clamping the saphenous vein,                                  to suture the wound margins directly together. However, this
+the adductor longus muscle is identified and should be                                  can only be performed if the wound is not too big and the
+cleaned of all fatty nodal tissue by retracting the saphenous                           adjacent skin can be extended sufficiently. One concern with
+vein en bloc with the lymph nodes until the adductor canal                              this approach is that malignant cells may be left in the deep
+is reached.                                                                             margins of the wound. Recent developments in reconstructive
+<<p.683>>
+496                                     CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+ Unilateral tumors                                                          Tumors in the boundary zones
+ Head, neck            Ipsilateral preauricular, submandibular, cervical,   Between
+                        and supraclavicular lymph nodes                     Right / left midline
+
+ Thorax                Ipsilateral axillary lymph nodes                     Head and neck / thorax           Clavicula–acromion–upper shoulder blade edge
+
+ Upper limb            Ipsilateral epitrochlear and axillary lymph nodes    Thorax / upper limb              Shoulder–axilla–shoulder
+
+ Abdomen, loins,       Ipsilateral inguinal lymph nodes                     Thorax / abdomen, loins, and     Front: middle between the navel and the costal arch.
+  and buttocks                                                               buttocks                        Back: lower border of the thoracic vertebrae (midtransverse axis)
+
+ Lower limb            Ipsilateral popliteal and inguinal lymph nodes       Abdomen, loins, and buttocks /   Groin–trochanter–gluteal sulcus
+                                                                             lower limb
+ Anal margin and       Ipsilateral inguinal lymph nodes
+  perianal skin
+
+
+
+
+                                                                                                                                                     Parotid, preauricular
+                                                                                                                                                     and facial
+                                                                                                                                                    Submandibular
+      Axillary                                                                                                                                      (submaxillary)
+                                                                                                                                                    Lymph nodes overlying
+                                                                                                                                                    thyroid cartilage
+  Epitrochlear                                                                                                                                      Inferior deep jugular,
+                                                                                                                                                    prelaryngeal and
+                                                                                                                                                    paratracheal
+                                                                                                                                                    Auricular and occipital
+                                                                                                                                                    Superior deep jugular
+                                                                                                                                                    Spinal accessory
+      Inguinal                                                                                                                                      Supraclavicular
+                                                                                                                                                    Retropharyngeal
+
+
+
+
+              A                                                                   B
+
+Figure 29.5 (A,B) The regional lymph nodes, as described by the Union for International Cancer Control (UICC). (Modified from Brierley JD, Gospodarowicz MK, Wittekind
+C, eds. TNM Classification of Malignant Tumours (UICC: Union for International Cancer Control). 8th ed. Wiley–Blackwell; 2017; and Wittekind CF, Greene FL, Hutter RVP et al.,
+eds. TNM Atlas: Illustrated Guide to the TNM/pTNM Classification of Malignant Tumours. 5th ed. Springer; 2004.)
+
+
+techniques, including thin flap-based techniques and wound                                   Radiation therapy
+coverage materials, mean that plastic surgeons can now
+choose from a wide and rapidly evolving variety of primary                                   Malignant tumors vary in their sensitivity to radiation-in-
+and aesthetic secondary reconstruction methods. Given this                                   duced damage, which directly affects the success of radia-
+constantly altering medical (and social) environment, it is dif-                             tion therapy. For example, malignant melanomas are less
+ficult to develop up-to-date reconstructive algorithms, and                                  sensitive to radiation and are therefore rarely treated with
+indeed, previous algorithms such as the reconstructive lad-                                  radiation therapy. Malignant skin tumors that are relatively
+der, elevator, and triangle quickly lose favor. Consequently,                                sensitive to radiation and are therefore commonly treated
+the techniques that are chosen for primary and secondary                                     with radiation therapy include BCC,12 SCC,13 and Merkel
+reconstruction are largely determined on a case-by-case basis.                               cell carcinoma of the skin.14 Acute skin reactions to radi-
+However, one current and useful model is the reconstructive                                  ation therapy occur during the first 7–10 days after treat-
+matrix,11 which helps plastic surgeons to determine the best                                 ment and are characterized initially by erythema that then
+reconstructive solutions for their patients in the context of                                progresses to pigmentation, epilation, and desquamation;
+particular medical and socioeconomic environments by con-                                    this is particularly the case when higher doses are used.
+sidering aspects of surgical complexity, technological sophis-                               Subacute and late complications occur several weeks after
+tication, and patient surgical risk.                                                         radiation therapy and can progress for long periods of time.
+<<p.684>>
+                                                                                                                                 Treatment                 497
+
+
+
+ BOX 29.3 The TNM classification systems for skin and eyelid (Union for International Cancer Control)
+
+ Carcinoma of the skin (excluding eyelid, head and neck,                           T1a Not invading the tarsal plate or eyelid margin
+ perianal, vulva, and penis)                                                       T1b Invades tarsal plate or eyelid margin
+ TX  Primary tumor cannot be identified                                            T1c Involves full thickness of eyelid
+ T0  No evidence of primary tumor                                            T2    Tumor >10 mm, but 20 mm or less in greatest dimension
+ Tis Carcinoma in situ                                                             T2a Not invading the tarsal plate or eyelid margin
+ T1  Tumor >2 cm or less in greatest dimension                                     T2b Invades tarsal plate or eyelid margin
+ T2  Tumor > 2 cm and ≦4 cm in greatest dimension                                  T2c Involves full thickness of eyelid
+ T3  Tumor 4 cm in greatest dimension or minor bone erosion or               T3    Tumor >20 mm, but 30 mm or less in greatest dimension
+     perineural invasion or deep invasion
+                                                                                   T3a Not invading the tarsal plate or eyelid margin
+ T4a Tumor with gross cortical bone/marrow invasion
+                                                                                   T3b Invades tarsal plate or eyelid margin
+ T4b Tumor with axial skeleton invasion including foraminal
+                                                                                   T3c Involves full thickness of eyelid
+     involvement and/or vertebral foramen involvement to the
+     epidural space                                                          T4    Any eyelid tumor that invades adjacent ocular, or orbital, or
+                                                                                   fascial structures
+ NX Regional lymph nodes cannot be assessed
+                                                                                   T4a Tumor invades ocular or intraorbital structures
+ N0 No regional lymph node metastasis
+                                                                                   T4b Tumor invades (or erodes through) the bony walls of
+ N1 Metastasis in a single lymph node 3 cm or less in greatest
+                                                                                          orbit or extends to paranasal sinuses or invades the
+     dimension
+                                                                                          lacrimal sac/nasolacrimal duct or brain
+ N2 Metastasis in a single ipsilateral lymph node, more than 3 cm
+                                                                             NX    Regional lymph nodes cannot be assessed
+     but not more than 6 cm in greatest dimension or in multiple
+     ipsilateral nodes none more than 6 cm in greatest dimension             N0    No evidence of lymph node involvment
+ N3 Metastasis in a lymph node more than 6 cm in greatest dimension          N1    Metastasis in a single ipsilateral regional lymph node, 3 cm or
+                                                                                   less in greatest dimension
+ M0 No distant metastasis
+                                                                             N2    Metastasis in a single ipsilateral lymph node more than 3 cm in
+ M1 Distant metastatic disease
+                                                                                   greatest dimension or in bilateral or contralateral lymph nodes
+ Carcinoma of the skin of the eyelid                                         M0    No distant metastasis
+ TX    Primary tumor cannot be assessed                                      M1    Distant metastasis
+ T0    No evidence of primary tumor                                          Modified from Brierley JD, Gospodarowicz MK, Wittekind C, eds. TNM
+ Tis   Carcinoma in situ                                                     Classification of Malignant Tumours (UICC:Union for International Cancer Control),
+                                                                             8th ed. Wiley–Blackwell; 2017.
+ T1    Tumor 10 mm or less in greatest dimension
+
+
+
+These complications include scarring, permanent pigmen-                    characterized by neoplastic changes or malformations in
+tation, depigmentation, atrophy, telangiectasis, subcutane-                capillary vessels or their overgrowth, such as hemangio-
+ous fibrosis, and necrosis.                                                mas,19 vascular malformations,20 and keloid/hypertrophic
+                                                                           scars.21 Ruby and alexandrite lasers can be used to treat
+Chemotherapy                                                               superficial pigmented lesions whose colors range from
+                                                                           brown to black, while Q-switched ruby and alexandrite
+Chemotherapy can be either adjuvant or primary, and all                    lasers are useful for intradermal pigmented lesions such as
+chemotherapies can be administered either systemically or                  the nevus of Ota.22 CO2 lasers and erbium yttrium aluminum
+topically. Adjuvant chemotherapy is mainly used for malig-                 garnet (Er: YAG) lasers target the water contents of a lesion,23
+nant melanoma, while primary chemotherapy is indicated for                 which makes them suitable for lesions with various colors
+SCC,15 angiosarcoma,16 and EMPD.17 However, the radical che-               like seborrheic keratosis, telangiectatic granuloma, xan-
+motherapy that malignant skin tumors are generally treated                 thoma, and fibroma.
+with can sometimes be seen as neoadjuvant chemotherapy
+before surgery for advanced stage cancer. Single-agent chemo-              Others (including immunotherapy,
+therapies include peplomycin sulfate and CPT-1118 for SCC,
+pacitaxel for angiosarcoma, and docetaxel for angiosarcoma                 cryotherapy, electrocoagulation therapy,
+and EMPD. Multiagent chemotherapies includes cisplatin +                   and sclerotherapy)
+doxorubicin and cisplatin + 5-fluorouracil (5-FU) + bleomycin
+for SCC; mesna + doxorubicin + ifosfamide + dacarbazine for                At this stage, the only indication for immunotherapy is malig-
+angiosarcoma; and 5-FU + mitomycin C, 5-FU + carboplatin                   nant melanoma. Cryotherapy and electrocoagulation therapy
++ leucovorin, and 5-FU + carboplatin + mitomycin C + epiru-                induce the freezing and melting of the tumor tissues, which
+bicin + vincristine for EMPD.                                              results in their necrosis and/or apoptosis; these methods are
+                                                                           suitable for superficial benign or malignant tumors like seb-
+Laser therapy                                                              orrheic keratosis, fibroma, and BCC. Sclerotherapy, where a
+                                                                           sclerosant like ethanol, ethanolamine oleate, polidocanol, or
+Dye lasers or neodymium-doped yttrium aluminum gar-                        OK-432 is injected into affected vessels, can be used to treat
+net (Nd: YAG) lasers can be used for lesions that are                      vascular malformations. Promising technologies that may
+<<p.685>>
+498                                   CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+
+Table 29.1 Clinical staging (Union for International Cancer                           BOX 29.4 Recommended surgical margins of wide excisions of
+Control)                                                                              nonmelanocytic tumors of the skin and soft tissues
+Carcinoma of the skin (general staging system)
+                                                                                      Horizontal margin
+Stage 0                   Tis                          N0                M0           Basal cell carcinoma
+Stage I                   T1                           N0                M0               Low risk: 4 mm
+Stage II                  T2                           N0                M0               High risk: 5–10 mm
+                                                                                      Squamous cell carcinoma
+Stage III                 T3                           N0                M0
+                                                                                          Low risk: 4–6 mm
+                          T1, 2, 3                     N1                M0
+                                                                                          High risk: 10 mm
+Stage IVA                 T1, 2, 3                     N2, 3             M0           Merkel cell carcinoma
+                          T4                           Any T             M0               10–20 mm
+Stage IVB                 Any T                        Any N             M1           Sarcoma
+                                                                                          Low risk: 10 mm
+Carcinoma of the skin of the eyelid
+                                                                                          High risk: 20 mm
+Stage 0                   Tis                          N0                M0
+                                                                                      Vertical margin
+Stage IA                  T1                           N0                M0
+                                                                                      With fat layer
+Stage IB                  T2a                          N0                M0
+                                                                                      Tumors that are limited to the dermis
+Stage IIA                 T2b, T2c, T3                 N0                M0
+                                                                                      With deep fascia
+Stage IIB                 T4                           N0                M0           Tumors that extend into the fat layer
+Stage IIIA                Any T                        N1                M0           With skeletal muscle
+                                                                                      Tumors that extend into the deep fascia
+Stage IIIB                Any T                        N2                M0
+                                                                                      With the membranes of deeper structures such as cartilage or
+Stage IV                  Any T                        Any N             M1           bone
+Modified from Brierley JD, Gospodarowicz MK, Wittekind C, eds. TNM                    Tumors that extend into skeletal muscle
+Classification of Malignant Tumours (UICC:Union for International Cancer Control).    With deeper structures like cartilage or bone
+8th ed. Wiley–Blackwell; 2017.
+                                                                                      Tumors that extend into membranes of deeper structures like carti-
+                                                                                      lage or bone
+                                                                                      Others
+become useful in the near future include: hyperthermic infu-                          The margins of wide tumor excisions that occur in anatomically
+sion therapy, where the tumor is infused with a substance that                        complicated and special regions (e.g., eyelid, vulva, penis, finger/toe
+makes it more susceptible to locally applied heat; molecular                          tip, and ear) will vary on a case-by-case basis. This is also true for
+target therapy, which involves drugs or other substances that                         soft-tissue tumors. In general, at least one layer of barrier structure
+                                                                                      should be excised. For example, for tumors that are limited to the fat
+block the growth and spread of the tumor by interfering with                          layer, the deep fascia of skeletal muscle is considered as the barrier
+specific tumor growth and progression molecules; and gene                             structure and should be removed with the tumor upon wide excision.
+therapy and gene cell therapy, where genes are manipulated
+in target healthy cells (to enhance their cancer-fighting prop-
+erties) or in target cancer cells (to kill them or inhibit their
+growth).
+
+
+Benign cutaneous and soft-tissue
+tumors
+Benign epithelial-origin tumors
+Epidermal nevus (e.g., verrucous epidermal nevus
+and linear epidermal nevus)                                                          Figure 29.6 Epidermal nevus of the upper arm.
+This nevus is composed of skin cells that normally occur at
+the affected site but show hyperkeratosis and papillomatosis
+(Fig. 29.6). It can be considered to be a hamartoma, which                           body (termed systematized epidermal nevus); careful obser-
+is a benign focal, tumor-like malformation that is composed                          vation is necessary in these cases. Systematized epidermal
+of a mixture of the cells that characterize the tissue of its                        nevus often occurs together with abnormalities in other
+origin; such nodules grow at the same rate as the surround-                          organ systems. This condition is termed epidermal nevus
+ing tissues. The dermis below the epithelial nevus is usu-                           syndrome,24 and has been described as a sporadic neurocu-
+ally normal. Epithelial nevi sometimes exhibit a diffuse or                          taneous linkage of congenital ectodermal defects in the skin,
+extensive distribution that affects a large area of the patient’s                    brain, eyes, and/or skeleton. Laser therapy, cryotherapy,
+<<p.686>>
+                                                                                   Benign cutaneous and soft-tissue tumors       499
+
+
+
+
+Figure 29.7 Seborrheic keratosis on the temporal region.
+                                                                     Figure 29.8 Keratoacanthoma on the nose.
+
+electrocoagulation, surgical abrasion, and excision are suit-
+able for treating epithelial nevi. If abrasion therapy is used, it
+should be remembered that these lesions are usually limited
+to the epidermis; thus, to prevent heavy scarring, only the
+epidermis and the superficial layer of the dermis should be
+removed.
+
+Seborrheic keratosis (also known as senile wart)
+This is a benign skin growth that originates from the basal
+and squamous cells in the epidermis (Fig. 29.7). It should
+be differentiated from nevus cell nevus, senile keratosis,
+BCC, and malignant melanoma. The sign of Leser–Trélat,
+which is the dramatic, sudden appearance of multiple seb-
+orrheic keratoses, can be a paraneoplastic syndrome, namely
+an ominous sign of an internal malignancy.25 In such cases,
+not only do new lesions suddenly appear, pre-existing
+lesions also frequently increase in size and become symp-
+tomatic. This sign should not be overlooked and screen-
+ing for internal malignancy should be recommended to
+the patient. Laser therapy, cryotherapy, electrocoagulation,
+surgical abrasion, and excision are all suitable treat-
+ments for seborrheic keratosis. However, if the tumor
+invades the dermis, which can occur, surgical excision is
+                                                                     Figure 29.9 Epidermoid cyst with a central pore.
+recommended.
+
+Keratoacanthoma
+Keratoacanthoma has been a controversial entity for many             Epidermoid cyst (also known as epidermal cyst
+years, mainly because it closely resembles SCC26 (Fig. 29.8). It     and atheroma)
+grows rapidly and can sometimes self-heal. Upon histopathol-
+ogy, atypical squamous cells can be detected, which makes it         Epidermal cyst is a smooth, dome-shaped, freely movable,
+difficult to distinguish from SCC. For this reason, excisional       somewhat fluctuant subcutaneous swelling that is sometimes
+biopsy should be considered despite the fact that this lesion        attached to the skin by a central pore (Fig. 29.9). It is covered
+occasionally self-heals. If the lesion is on the nose and face,      with a stratified squamous epithelium that resembles the epi-
+Mohs micrographic surgery is particularly suitable since it          dermis or the follicular infundibulum; thus, there is a gran-
+facilitates good margin control along with minimal tissue            ular cell layer adjacent to the keratin-containing cyst lumen.
+removal.                                                             Epidermoid cysts can rupture spontaneously or be ruptured
+<<p.687>>
+ 500                           CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+
+
+                                                                            A
+
+
+
+
+Figure 29.10 Giant atheroma.
+
+
+by external mechanical forces. Extremely large epidermoid
+cysts, also known as giant atheromas (Fig. 29.10), should
+undergo pathology to rule out malignant change,27 although
+such changes are rare. Epidermoid cysts that exhibit inflam-
+mation or recur should be removed by simple excision. In the
+case of large cysts, the contents can be removed first, after
+which the cyst walls can be removed with minimal incision
+(Fig. 29.11). In cases where pus and blood are excreted, the
+surgeon should consider incising the cyst and draining it first,            B
+and then excising it completely 1–2 weeks later.
+
+Milia
+Milia are a smaller version of an epidermoid cyst (less than
+4 mm in diameter). They may derive from the outer root
+sheath of vellus follicles. There are primary and secondary
+milia.28 Primary milia include congenital milia, benign pri-
+mary milia of children and adults, milia en plaque, nodular
+grouped milia, multiple eruptive milia, nevus depigmentosus
+with milia, and genodermatosis-associated milia. Secondary
+milia are the disease-, medication-, and trauma-associated
+milia. Milia can be treated easily by making small holes in
+the surface with a needle or CO2 laser and then extruding the
+contents.
+
+                                                                             C
+Dermoid cyst
+A dermoid cyst is a congenital subcutaneous cyst that devel-        Figure 29.11 An epidermoid cyst (A) and the removal of the cyst with a minimal
+ops along the embryonic lines of closure (Fig. 29.12). It is most   incision (B,C).
+common on the head and neck area, particularly the supra-
+orbital region, brow, upper eyelid, glabella, and scalp. These
+cysts can be easily removed surgically, but care should be          Others
+taken not to injure the temporal branch of the facial nerve.        Rare benign epidermal-origin skin tumors include clear cell
+The cyst lumen contains keratin debris and hair shaft frag-         acanthoma, large cell acanthoma, acantholytic acanthoma,
+ments. Preoperative X-rays should be taken to distinguish it        warty dyskeratoma, traumatic inclusion cyst, human papil-
+from pilomatricoma on the head and neck region, especially          lomavirus-associated cyst, proliferating epidermal cyst, and
+in pediatric patients. Since it has been reported that der-         cutaneous keratocyst. The preoperative diagnosis of these
+moid cysts can exhibit malignant changes, complete surgical         tumors can be difficult, but many can be treated radically with
+removal is recommended.29                                           a simple excision and suture.
+<<p.688>>
+                                                                                               Benign cutaneous and soft-tissue tumors         501
+
+
+
+
+                                                                                  Figure 29.13 Nevus sebaceous on the scalp.
+
+
+
+
+         A
+
+
+
+
+                                                                                  Figure 29.14 Pilomatricoma on the upper eyelid.
+             B
+
+Figure 29.12 (A) Dermoid cyst on the supraorbital region; (B) the excised cyst.
+                                                                                  Pilomatricoma (also known as calcifying
+                                                                                  epithelioma and pilomatrixoma)
+Benign appendage-origin tumors
+                                                                                  This is a cystic nodule that tends to occur on the head and
+Nevus sebaceous                                                                   neck regions of young patients (Fig. 29.14). Multiple piloma-
+                                                                                  tricoma may be seen in a familial setting in patients who also
+Nevus sebaceous is a hamartoma rather than a neoplasm                             have myotonic dystrophy. A calcified region can be seen by
+(Fig. 29.13). It is essentially confined to the head and neck                     ultrasound, X-ray, CT, and MRI. This region will appear as
+regions, and can be found not only in the sebaceous gland                         a high-intensity signal on ultrasound, while on MRI it will
+but also in the epidermis, dermis, hair follicles, and sweat                      show up as a low-intensity signal on both T1WI and T2WI.
+glands. Consequently, it is also referred to as organoid nevus.                   Since malignant tumors sometimes have a calcified lesion that
+In appearance, it resembles an epidermal nevus. Since other                       is caused by necrosis, it is necessary to exclude this possibility
+tumors like BCC and trichilemmoma can arise from nevus                            when making a diagnosis of pilomatricoma. It is not associ-
+sebaceous over time,30 complete surgical excision is recom-                       ated with a clear capsule and thus should be excised carefully
+mended. If it is located in the hair, the hair stream should be                   and completely to prevent recurrence. Malignant pilomatri-
+carefully considered while performing the excision and sutur-                     coma has been reported,31 but there have been less convincing
+ing; moreover, dehairing caused by unnecessary buried or                          reports of the carcinomatous transformation of pre-existing
+dermal sutures should be avoided.                                                 benign pilomatricoma.
+<<p.689>>
+ 502                                   CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+
+Trichilemmal cyst                                                                      keratinization. It is thought to originate from a trichilemmal
+                                                                                       cyst and to have the potential for malignant transformation,
+This is a subcutaneous cyst that is derived from the outer root                        at which point it is termed a malignant proliferating trichi-
+sheath of the hair follicle and arises most frequently on the                          lemmal cyst.32
+hairy region on the head (Fig. 29.15). Clinically, it resembles an
+epidermoid cyst. Multiple cysts on the head are seen in 70%
+of cases. Complete excision is recommended. The conserva-
+                                                                                       Syringoma
+tive approach involves a small punch biopsy of the cyst that                           Syringoma is the result of intradermal eccrine proliferation
+allows the cyst cavity to be entered. The contents of the cyst                         that is malformative rather than neoplastic in most cases. It
+can then be emptied, leaving an empty cyst wall that can be                            occurs mainly on the eyelids and presents as a 1–2-mm nod-
+grasped with a forceps and pulled out of the small incision.                           ule. Since the main reason for treating syringoma is cosmetic,
+This method often results in a very small scar and very little,                        the tumor should be destroyed in such a way that there is
+if any, bleeding. Proliferating trichilemmal cyst is an uncom-                         minimal scarring and no recurrence. For this purpose, elec-
+mon lesion that is characterized histologically by trichilemmal                        trocoagulation, dermabrasion, CO2 lasers, Er:YAG lasers, and
+                                                                                       fractional photothermolysis33 can be used, although attention
+                                                                                       should be paid to preventing pigmentation and scarring.
+
+                                                                                       Apocrine cystadenoma (also known as apocrine
+                                                                                       cysthidroma)
+                                                                                       Apocrine cystadenoma is characterized by the dilatation of
+                                                                                       an apocrine duct and secondary proliferation of the ductal
+                                                                                       epithelium that is architecturally bland (Fig. 29.16). Apocrine
+                                                                                       cystadenomas appear most commonly as solitary, soft, dome-
+                                                                                       shaped, and translucent papules or nodules. They are located
+                                                                                       most frequently on the eyelids, especially the inner canthus.
+                                                                                       They grow slowly and usually persist indefinitely. They can be
+                                                                                       incised and drained, but electrosurgical destruction of the cyst
+                                                                                       wall is often needed to prevent recurrence. Punch, scissors,
+                                                                                       or elliptical excision can also remove these tumors. Multiple
+                                                                                       cystoadenomas can be treated with a CO2 laser. Trichloroacetic
+                                                                                       acid34 has also been used.
+
+                                                                                       Chondroid syringoma (also known as cutaneous
+                                                                                       mixed tumor)
+                                                                                       Chondroid syringoma derives from the sweat glands and is
+              A
+                                                                                       most frequently seen on the head and neck, where it pres-
+                                                                                       ents as an unexceptional dermal or subcutaneous nodule
+
+
+
+
+              B
+
+Figure 29.15 Solitary trichilemmal cyst on the scalp (A) and after its excision (B).   Figure 29.16 Apocrine cystadenoma on the earlobe.
+<<p.690>>
+                                                                                   Benign cutaneous and soft-tissue tumors            503
+
+
+
+
+Figure 29.17 Chondroid syringoma on the lower eyelid.                Figure 29.18 Steatocystoma multiplex on the trunk.
+
+
+(Fig. 29.17). The tumor consists of a gland-like epithelial com-
+ponent that is set in a chondromyxoid stromal component. It
+is believed that there are both eccrine and apocrine variants.
+Hirsch and Helwig proposed the following five histologic cri-
+teria for diagnosis: (1) nests of cuboidal or polygonal cells; (2)
+intercommunicating tubuloalveolar structures lined with two
+or more rows of cuboidal cells; (3) ductal structures composed
+of one or two rows of cuboidal cells; (4) occasional keratinous
+cyst; and (5) a matrix of varying composition. Since malignant
+forms have been reported, although they are rare, complete
+surgical excision is recommended.35
+
+Others
+Other benign appendage-origin tumors include steatocystoma
+multiplex (Fig. 29.18), trichofolliculoma, trichoepithelioma,
+poroma folliculare, trichilemmoma, sebaceous adenoma,
+eccrine nevus, and apocrine nevus. Moreover, hair follicles,
+sebaceous glands, and sweat glands (apocrine and eccrine
+glands) can undergo hyperplasia that results in a hamartoma;
+these skin appendages can also develop adenomas, benign              Figure 29.19 Lentigo simplex on the forearm.
+epitheliomas, and primordial epitheliomas.
+
+Benign neural crest-origin tumors                                    Lentigo simplex
+                                                                     Lentigo simplex is a black-brown pigmented nevus, 2–3 mm in
+Pigment cell nevus (also known as pigmented                          diameter. It is believed to be an acquired pigment cell nevus that
+                                                                     is at an early stage (Fig. 29.19). Its margins can be either jagged or
+nevus and nevus cell nevus)                                          smooth. It is the result of the proliferation of melanocytes in the
+These are acquired and congenital nevi that originate from           basal layer of epidermis. It is not induced by sun exposure and
+melanocytes. It has been suggested that healthy adults have          is not associated with systemic disease. The lesions are few in
+on average 5–10 nevi. Dome-like elevated nevi sometimes              number and may occur anywhere on the skin or mucous mem-
+bear hair. If an acquired nevus has a diameter of more than          branes. They usually first appear in early childhood around 3
+7 mm and it is still growing, the possibility of malignant mela-     years of age, but they can also be present at birth or develop
+noma should be considered. It seems now that malignant mel-          later. Cryosurgery, lasers,37 and simple excision can be tried.
+anomas do not originate from pigment cell nevus (except in
+the case of congenital giant nevus) but rather derive directly
+from epidermal melanocytes; this is known as the de novo car-
+                                                                     Acquired pigment cell nevus
+cinogenesis theory.36 There are five types of pigmented nevi,        Acquired pigment cell nevi are due to the proliferation of
+as follows.                                                          melanocytes and can be divided into three types according to
+<<p.691>>
+ 504                                 CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+
+
+                                                                          Figure 29.21 Medium-type congenital pigment cell nevus on the back.
+Figure 29.20 Intradermal nevus on the lower eyelid.
+
+
+the location of the melanocytes. In junction nevi, the melano-
+cytes are mainly located at the junction between the epidermis
+and dermis. In compound nevi, the melanocytes are located
+in the dermis as well as at the junction between the epidermis
+and dermis. In intradermal nevi (Fig. 29.20), the melanocytes
+are in the dermis only. Laser treatment is ineffective for mela-
+nocytes located in the deeper layer of dermis because these
+cells lack the melanin pigment. Thus, simple surgical excision
+is recommended to prevent recurrence. The nevus that has a
+depigmented area around it is called Sutton’s halo nevus.38
+
+Congenital pigment cell nevus
+The congenital pigment cell nevus is present at the time of birth
+and increases in size as the body grows, although its shape
+does not change. It is divided according to size into the small
+type (less than 1.5 cm in diameter), medium type (1.5–20 cm
+in diameter), and large or giant type (over 20 cm in diameter)
+(Fig. 29.21). Histology shows that the nevus cells tend to be dif-
+fusely distributed in the deep layer of the dermis. Careful obser-
+vation is needed because malignant melanomas can arise from
+giant congenital pigmented cell nevi.39 Nevi that present on
+both the upper and lower eyelids are called divided nevi, while
+hairy giant nevi are called animal-skin nevi (Fig. 29.22). Giant
+nevi should be removed and reconstructed by the serial excision
+                                                                          Figure 29.22 Animal-skin nevus.
+method, skin grafting, local flaps, or a combination of these.
+
+Dysplastic nevus (also known as Clark’s nevus and
+atypical mole)                                                            occurrence of malignant melanoma in one or more first- or
+                                                                          second-degree relatives, the presence of numerous (often >50)
+Clinically, dysplastic nevus resembles an early-stage malig-              melanocytic nevi, some of which are clinically atypical, and
+nant melanoma.40 It was initially thought to be a prodrome                the presence of certain histologic features in many of the asso-
+of malignant melanoma but is now suggested to be a type of                ciated nevi.
+acquired pigment cell nevus. Complete excision and patho-
+logic examination should be performed. The US National
+Institutes of Health Consensus Conference on the diagnosis
+                                                                          Juvenile melanoma (also known as Spitz nevus)
+and treatment of early melanoma defined the familial atypical             This is a dome-like nodule that is about 1 cm in diameter and
+mole and melanoma syndrome,41 the criteria for which are the              occurs on the face or legs of young patients (Fig. 29.23).42 The
+<<p.692>>
+                                                                                   Benign cutaneous and soft-tissue tumors                         505
+
+
+
+
+Figure 29.23 Spitz nevus on the cheek.                               Figure 29.24 Solitary nevus spilus on the knee.
+
+
+
+surface is smooth and sometimes exhibits telangiectasia. It
+may be nonpigmented or have a color that ranges from pink
+to orange-red. Some lesions are pigmented, especially those
+on the lower extremities. After its appearance, the lesion tends
+to grow rapidly and may reach a size of 1 cm within 6 months.
+After this rapid initial growth phase it tends to become static,
+although color changes may be observed. Bleeding and pru-
+ritus are rare. Complete excision and pathologic examination
+should be performed.
+
+Nevus spilus (also known as café-au-lait spot)
+This is a benign tumor of melanocytes that is characterized by
+the increased accumulation of melanin granules rather than
+the proliferation of melanocytes (Fig. 29.24). The whole nevus
+has a uniform café-au-lait color. The presence of six or more
+nevus spilus lesions that are greater than 5 mm in diameter
+in prepuberty and over 15 mm in diameter in postpuberty is
+indicative of neurofibromatosis type 1 (NF1), also known as          Figure 29.25 Nevus spilus on the thigh of patient with neurofibromatosis type 1.
+von Recklinghausen’s disease (Fig. 29.25). NF1 is caused by
+a mutation of the chromosome band 17q11.2, which encodes
+neurofibromin. Neurofibromatosis type 2 (NF2) patients rarely        within the patch, and, albeit rarely, with an accessory scro-
+have nevus spilus lesions and do not demonstrate the cutane-         tum in the genital region. In addition, it has been reported that
+ous neurofibromas that typically result in the early diagnosis       Becker melanosis lesional skin has significantly more andro-
+of NF1, although they may have cutaneous schwannomas that            gen receptors than the normal surrounding skin. Ruby lasers,
+resemble skin tags. Moreover, because symptoms from cranial          CO2 lasers, and Er:YAG lasers can be used to treat Becker’s
+nerve VIII schwannomas usually begin in the third decade of          melanosis.44
+life, patients with NF2 are typically diagnosed later in life than
+patients with NF1.43                                                 Nevus of Ota (also known as nevus fuscoceruleus
+                                                                     ophthalmomaxillaris and oculodermal
+Becker’s melanosis (also known as Becker’s                           melanocytosis)
+pigmented hairy nevus)                                               This is a blue nevus that arises from the first and second
+This lesion is characterized by the slight proliferation of mela-    branches of the trigeminal nerve (Fig. 29.26). It is common in
+nocytes in the basal layer of the epidermis, the increasing          Asians and rare in populations of European origin. Women
+accumulation of melanin granules, and the presence of hair.          are nearly five times more likely to be affected than men. It is
+It mainly occurs in males and develops at puberty, which             not congenital but appears during early infancy and puberty.45
+suggests that androgens may play a role in its development.          It is caused by the proliferation of melanocytes in the der-
+This is supported by the fact that it is associated with hyper-      mis. Bilateral nevus of Ota also exists: this is called acquired
+trichosis, the occasional development of acneiform lesions           bilateral nevus of Ota-like macules or late-onset dermal
+<<p.693>>
+506                          CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+
+
+                                                                    Figure 29.27 Nevus of Ito.
+
+
+
+
+Figure 29.26 Nevus of Ota.
+
+
+
+melanocytosis. It has been suggested that nevus of Ota may be
+derived from melanocytes that have not migrated completely
+from the neural crest to the epidermis during embryogenesis.
+The variable prevalence among different populations sug-
+gests a genetic influence, but familial cases of nevus of Ota are
+exceedingly rare. The two peak ages of onset in early infancy
+and early adolescence suggest that hormones are a factor in
+the development of this condition. Q-switched ruby or alex-
+andrite lasers have been used to treat nevus of Ota.46 After 4–8
+treatments, the degree of skin pigmentation is reduced dra-
+matically. Cryotherapy, dermabrasion, or peeling can also be
+used as a multimodal therapy on a case-by-case basis.
+
+Nevus of Ito
+This dermal melanocytosis can be considered as a subtype            Figure 29.28 Typical mongolian spot on an Asian infant.
+of nevus of Ota (Fig. 29.27). It occurs on the acromiodeltoid
+region.47 Its pathogenesis is unclear, but the fact that the der-
+mal melanocytes of the nevus of Ito are in close proximity          to the melanocytes that are deep in the skin. It usually pres-
+with nerve bundles suggests the nervous system may be a             ents as multiple spots or one large patch covering the lumbo-
+factor in its development. Recommended treatments are the           sacral area (lower back), buttocks, flanks, and/or shoulders
+same as those for nevus of Ota.                                     (Fig. 29.29). It results from the entrapment of melanocytes in
+                                                                    the dermis during their migration from the neural crest to
+Mongolian spot (also known as congenital dermal                     the epidermis during embryonic development.48 Treatment is
+melanocytosis)                                                      usually not necessary, but Q-switched alexandrite laser can be
+                                                                    used for severe cases.
+More than 90% of Native American, 80% of Asian, and 70%
+of Hispanic infants have this proliferative disorder of dermal
+melanocytes, which presents as bluish-gray spots on the sacral
+                                                                    Blue nevus
+and coccygeal region (Fig. 29.28). Fewer than 10% of infants of     Like the nevus of Ota and the mongolian spot, this is a der-
+European descent have mongolian spots. These spots disap-           mal melanocytosis. However, it involves more cells, which
+pear before the age of 10 years. The blue–gray color is due         means it has a nodular form. There are three types: common,
+<<p.694>>
+                                                                                   Benign cutaneous and soft-tissue tumors      507
+
+
+
+
+Figure 29.29 Atypical mongolian spot on the back.                     Figure 29.30 Schwannoma on the popliteal region.
+
+
+
+cellular, and combined.49 The cellular lesion is usually larger       or palisading bundles of spindled Schwann cells with blunt,
+than the common lesion and tends to invade the subcutane-             elongated nuclei. In each Verocay body, the long axes of the
+ous tissue. The combined lesion is a blue nevus that is com-          cells are all oriented toward the acellular area. Type B lacks
+bined with a pigment cell nevus or a juvenile melanoma. A             Verocay bodies and consists of a loose, myxomatous stroma
+biopsy should be performed to determine the proper diagno-            with fewer and more randomly arranged spindle cells.
+sis. For a solitary lesion, simple excision is usually curative.      Neither type appears to have neurites. Schwannomas are typ-
+There are rare cases of persistent blue nevi that manifest as         ically encapsulated and the associated peripheral nerve may
+satellite lesions around the original excision site. These must       be seen in the microscopic section. Occasionally, older lesions
+be distinguished from malignant blue nevus and re-excision            show degenerative changes such as hemorrhage, hemosiderin
+is recommended.                                                       deposition, mild chronic inflammatory cell infiltration, dense
+                                                                      fibrosis, and nuclear pleomorphism. Such ancient schwanno-
+                                                                      mas51 are benign but must be differentiated from neurofibro-
+Neuroma                                                               sarcoma and malignant schwannoma. Surgical removal is the
+Neuromas are hamartomas composed of peripheral nerve                  first choice of treatment.
+components, namely Schwann cells, fibroblasts, and axons;
+they arise as a result of ineffective, unregulated nerve regen-
+eration that leads to neurofiber hyperplasia. They are often
+                                                                      Neurofibroma
+the result of nerve injury, especially injuries sustained during      A neurofibroma is a benign tumor of the peripheral nerve
+surgery; both superficial (skin or subcutaneous fat) and              sheath. It is usually found in individuals with the genetically
+deep (e.g., cholecystectomy) surgery can induce neuromas.             inherited diseases NF1 and NF2, and can result in symp-
+Neuromas are often very painful. It should be noted that neu-         toms that range from physical disfiguration and pain to cog-
+roma is often used as a general term to describe any swell-           nitive disability (Figs. 29.31 & 29.32). Neurofibromas arise
+ing of a nerve; thus, it does not necessarily mean neoplastic         from Schwann cells but also incorporate many other types
+tumors. An example of this more general usage of the term is          of cells and structural elements, which makes it difficult to
+Morton’s neuroma, which is a mononeuropathy of the foot; to           identify and understand all the pathogenic mechanisms.
+avoid confusing it with a tumor, this condition is now often          Neurofibromas should be removed surgically or treated with
+referred to as Morton’s metatarsalgia.50 Surgical removal is the      a CO2 laser. However, once a plexiform neurofibroma52 has
+treatment of choice for neuromas.                                     undergone malignant transformation, radiation and chemo-
+                                                                      therapy can be used as adjuvant therapies.
+Schwannoma (also known as neurilemmoma)
+This is a benign proliferation of Schwann cells in the dermis
+                                                                      Others
+or subcutaneous tissues (Fig. 29.30). NF2 is associated with          Other benign neural crest-origin tumors include the granular
+multiple schwannomas. Pathology shows that there are two              cell tumor and rudimentary polydactyly. The latter often have
+basic histological types of schwannoma called Antoni types            normal Merkel cells in the basal portion of the epidermis in
+A and B. Type A is characterized by numerous Verocay bod-             addition to the proliferation of nerve fibers and encapsulated
+ies. These are acellular, eosinophilic areas that are oval, linear,   corpuscles. The proliferation of various neural components
+or serpiginous in shape and are surrounded by parallel-lying          may be the essential feature of this condition.
+<<p.695>>
+508                                  CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+
+
+Figure 29.31 Mild neurofibroma on a patient with neurofibromatosis type 1.     Figure 29.33 Sclerosing hemangioma.
+
+
+                                                                               endothelial cell proliferation can sometimes be observed in
+                                                                               both types, in which case a diagnosis of sclerosing hemangi-
+                                                                               oma is made (Fig. 29.33). Moreover, if the cellular components
+                                                                               are small and the tumor is composed of hyalinized collage-
+                                                                               nous fibers, it can be called a sclerotic fibroma. There are many
+                                                                               other special dermatofibroma forms, including hemosiderotic
+                                                                               histiocytoma, xanthomatous histiocytoma, atypical derma-
+                                                                               tofibroma, aneurysmal dermatofibroma, myxoid dermatofi-
+                                                                               broma, and keloidal dermatofibroma.53 Removal of the tumor
+                                                                               is not necessary unless diagnostic uncertainty exists or partic-
+                                                                               ularly troubling symptoms are present.
+
+                                                                               Xanthoma
+                                                                               Xanthoma is characterized by the aggregation of foamy his-
+                                                                               tiocytes that have phagocytized lipids (Fig. 29.34). The most
+                                                                               common xanthoma occurs on the upper eyelid and is often
+                                                                               associated with hyperlipidemia. Xanthomas are not always
+                                                                               associated with underlying hyperlipidemia but when they are,
+                                                                               it is necessary to diagnose and treat the underlying lipid disor-
+                                                                               ders to decrease the xanthoma size and reduce the risk of ath-
+Figure 29.32 Severe neurofibroma on a patient with neurofibromatosis type 1.   erosclerosis. Treatment of the hyperlipidemia initially entails
+                                                                               dietary changes and the use of lipid-lowering agents such as
+                                                                               statins, fibrates, bile acid-binding resins, probucol, or nico-
+                                                                               tinic acid. Eruptive xanthomas usually resolve within weeks
+Benign mesenchymal-origin tumors                                               of initiating systemic treatment, while tuberous xanthomas
+                                                                               usually resolve after a few months. However, tendinous xan-
+Dermatofibroma (also known as fibrous                                          thomas take years to resolve or may persist indefinitely. While
+                                                                               the main goal of therapy for hyperlipidemia is to reduce the
+histiocytoma)                                                                  risk of atherosclerotic cardiovascular disease, in patients with
+Dermatofibroma is a common cutaneous nodule that fre-                          severe hypertriglyceridemia the goal is to prevent pancreati-
+quently develops on the extremities (mostly the lower legs).                   tis. Surgery or locally destructive modalities, including lasers,
+It is usually asymptomatic, although pruritus and tenderness                   can be used for idiopathic or unresponsive xanthomas.54
+are not uncommon. It is characterized by the proliferation in
+the dermis of both fibroblasts and other cell types, includ-
+ing histiocytes (skin macrophages) and vascular endothelial
+                                                                               Juvenile xanthogranuloma
+cells. It can be divided into the cellular type, which is mainly               This is a single or multiple dome-like tumor that occurs on
+characterized by histiocyte proliferation, and the fibrous type,               the head and neck region, the body, or the limbs of young
+which predominantly shows fibroblast proliferation. Strong                     patients (Fig. 29.35). Approximately 35% of cases of juvenile
+<<p.696>>
+                                                                                   Benign cutaneous and soft-tissue tumors           509
+
+
+
+
+Figure 29.34 Xanthoma on the upper eyelid.                           Figure 29.36 Touton giant cell in a juvenile xanthogranuloma.
+
+
+
+
+Figure 29.35 An adult-onset juvenile xanthogranuloma on the elbow.   Figure 29.37 Acrochordon.
+
+
+
+xanthogranuloma occur at birth, with as many as 70% of cases         (Fig. 29.38), which is a large fibroma over 10 mm in diameter
+occurring in the first year. Most juvenile xanthogranulomas          that has a narrow pedicle; and (3) any but (1) and (2). The
+resolve by the age of 5 years. Despite the term “juvenile” in the    color can vary between normal skin color and brownish-red.
+disease name, 10% of cases manifest in adulthood. Histologic         Small, pedunculated soft fibromas can be removed with
+analysis can reveal the presence of Touton giant cells               curved or serrated blade scissors, while larger skin tags may
+(Fig. 29.36). This tumor can be associated with NF1, Niemann–        simply require excision. For small, soft fibromas, aluminum
+Pick disease, urticaria pigmentosa, and juvenile chronic             chloride applied prior to removal will decrease the amount
+myelomonocytic leukemia.55 The lesions can be excised for            of bleeding, which is usually minor anyway. Anesthesia
+diagnostic and cosmetic reasons.                                     prior to electrodesiccation is another option. Other methods
+                                                                     of removal include cryotherapy and ligation with a suture
+                                                                     or a copper wire; however, freezing of the surrounding skin
+Soft fibroma                                                         during liquid nitrogen cryotherapy may result in dyschro-
+There are three types of soft fibroma: (1) acrochordon (also         mic lesions. Taking hold of the acrochordon with forceps and
+known as a skin tag) (Fig. 29.37), which occurs on the neck and      applying cryotherapy to the forceps may provide superior
+axilla and increases after middle age; (2) fibroma pendulum56        results.
+<<p.697>>
+510                              CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+
+
+                                                                       Figure 29.39 Typical keloids on the anterior chest of an Asian patient.
+
+
+
+
+Figure 29.38 Fibroma pendulum.
+
+
+
+Keloid and hypertrophic scars
+These scars are caused by the hyperproduction of collagen due
+to abnormal and prolonged cutaneous wound healing. It has
+been suggested that mechanical forces such as skin-stretching
+tension and mechanotransduction signaling pathways are
+associated with their generation and growth.57 The differen-
+tial diagnosis of keloids (Fig. 29.39) and hypertrophic scars
+(Fig. 29.40) remains difficult; indeed, it is possible that they are
+manifestations of a fibroproliferative disorder of the skin58 that
+expresses a continuum of features. Nevertheless, for simplic-
+ity in clinical situations, the terms “hypertrophic scars” and
+“keloids” can still be used: hypertrophic scars are considered
+to be those that improve naturally and gradually, although
+the full maturation process may take up to 2–5 years, whereas
+keloids are considered to be those that rarely resolve naturally.
+To prevent the development of these scars and to treat them,           Figure 29.40 Typical hypertrophic scars on the thigh of an Asian patient.
+multimodal therapy21 that includes steroid ointment/tape/
+injection, taping fixation, silicone gel sheeting, surgery, radia-
+tion,59 cryotherapy, laser, and 5-FU is recommended.                   Complete surgical excision with the capsule is advocated to
+                                                                       prevent local recurrence.
+Lipoma
+Lipoma is the most common of the mesenchymal soft-tissue
+                                                                       Leiomyoma
+tumors (Figs. 29.41 & 29.42). There are many subtypes, includ-         Cutaneous or subcutaneous leiomyoma is a tumor that is
+ing lipoblastoma, angiolipoma, spindle cell lipoma, pleomor-           derived from smooth muscles in the skin, including the
+phic lipoma, and hibernoma. It was shown recently that these           arrector muscle of hair and vascular smooth muscle.61
+adipocellular tumors are characterized by specific chromo-             These tumors are localized and are associated with pain.
+some and gene abnormalities and that these abnormalities               Leiomyomas can be categorized into four types: (1) mul-
+can be used for diagnosis. Lipomas can be classified accord-           tiple piloleiomyoma; (2) solitary piloleiomyoma; (3) angi-
+ing to their location into entities such as intramuscular and          oleiomyoma; and (4) genital leiomyoma. Angioleiomyomas
+intermuscular lipoma. Systemic lipoma is termed lipomatosis            and genital leiomyomas usually occur as solitary lesions.
+(Fig. 29.43). Diffuse lipomatosis sometimes affects the limbs,         In contrast, piloleiomyomas may be solitary or multiple;
+head and neck, and intestinal tract. Lipomatosis on the fin-           in the latter case, there may be thousands of lesions. This
+ger results in megadactyly. Multiple symmetric lipomatosis60           is because the arrector pili muscle from which piloleio-
+mainly occurs on the upper body (Fig. 29.44). Steroid-induced          myomas originate has multiple points of insertion, such
+lipomatosis can be a side-effect of corticosteroid administra-         as those located proximal to the hair follicle, those located
+tion. A rapidly growing lipoma should be examined carefully            distal to the multiple attachment points within the papil-
+to eliminate the possibility that it is actually a liposarcoma.        lary and reticular dermis, and those located in the basement
+<<p.698>>
+                                                                                       Benign cutaneous and soft-tissue tumors                       511
+
+
+
+
+                                                                                  A
+
+         A
+
+
+
+
+         B
+
+Figure 29.41 Lipoma on the nape (A) and the lesion after excision (B).
+                                                                                  B
+
+                                                                         Figure 29.43 Multiple lipomatosis (A) and the lesions after excision (B).
+
+
+
+
+                                                                         Figure 29.44 Multiple symmetric lipomatosis.
+
+
+Figure 29.42 Lipoma on the face.
+                                                                         Rhabdomyoma
+membrane. Piloleiomyomas can emerge from each of                         Rhabdomyoma is a benign tumor of striated muscle. It is
+these insertion points, thus occurring as multiple tumors.               most commonly associated with the heart and tongue but can
+Angioleiomyoma often occurs on the distal area of the                    also occasionally occur as a superficial mesenchymal tumor.
+limbs, especially under the knee in women. In contrast,                  There are adult, fetal, and genital types. The adult-onset type
+angiolipoma commonly occurs on the head in men and is                    often occurs on the head and neck area, whereas the fetal
+often not associated with pain. Surgical excision or ablation            type often occurs on the postauricular area of children under the
+of the leiomyoma may be helpful for some symptomatic                     age of 3 years. Patients with adult rhabdomyoma should have
+individuals.                                                             surgical resection of head and neck lesions, especially those
+<<p.699>>
+512                           CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+lesions that compress or displace the tongue, or protrude and
+partially obstruct the pharynx or larynx. Fetal rhabdomyomas are
+usually located in the subcutaneous tissues.62 In most instances,
+they can be excised without much difficulty. Local excision is the
+treatment of choice for genital rhabdomyomas.
+
+Osteochondrogenic tumors
+Chondromas and osteochondromas often occur in adults on
+the hand and foot. Osteochondromas are sometimes associ-
+ated with calcification. Osteomas are composed of mature
+bone but can be considered to be reactive outgrowths.
+Osteoma cutis63 refers to the presence of bone within the
+skin in the absence of a pre-existing or associated lesion, as
+opposed to secondary types of cutaneous ossification that are
+the result of metaplastic reactions to inflammation, trauma,
+and neoplastic processes. Osteoma cutis can be removed by                         A
+excision or laser resurfacing that ablates the overlying skin.
+Myositis ossificans, panniculitis ossificans, and fibrodysplasia
+ossificans progressiva are also reactive ossifications. Exostosis
+is also considered to be a reactive osteochondrogenic disorder
+(Fig. 29.45). This often occurs on the cranial and subungual
+regions. Exostosis can be removed easily by a chisel and ham-
+mer, and its recurrence is rare.
+
+Accessory auricle (also known as nevus
+cartilagines)
+This congenital nevus arises from the area between the tra-
+gus and the lateral neck (Fig. 29.46). Nevi that are near the ear
+are largely composed of cartilage, while nevi that are distant
+from the ear are mainly composed of hair follicles. Multiple
+accessory auricles64 are sometimes associated with hemifacial
+microsomia. Surgical removal may be possible. If so, sufficient
+skin and cartilage should be removed so that flat and linear
+scars are the result rather than a dog-ear deformity.
+
+Granuloma                                                                    B
+
+Granulomas can be broadly classified as infectious (Fig. 29.47)      Figure 29.45 Exostosis on the frontal bone (A) and the excised specimen (B).
+and noninfectious. Almost all noninfectious granulomas are
+foreign-body granulomas; some of these are associated with a
+type IV allergy. There are a number of causes of foreign-body
+granuloma. These can be divided into endogenous causes
+such as uric acid salt, cholesterol, and sebum production, and
+exogenous causes such as materials injected for aesthetic sur-
+gery65 (Fig. 29.48), vaccines, surgical sutures, and materials
+implanted by trauma (Fig. 29.49). Small pyogenic granulomas
+(telangiectatic granulomas) and foreign-body granulomas can
+be removed by surgery, but this may not be possible for large
+and multiple granulomas. In this case, systemic or local cor-
+ticosteroid administration to reduce inflammation should be
+considered.
+
+Glomus tumor
+Glomus tumors arise from the arterial portion of the glomus
+body, or the Sucquet–Hoyer canal, which is an arteriovenous
+anastomosis in the dermis that participates in temperature
+regulation. Patients with solitary glomus tumors usually have
+paroxysmal pain that can be severe and exacerbated by pres-
+sure or temperature changes, especially cold. Multiple glomus        Figure 29.46 Accessory auricle.
+<<p.700>>
+                                                                               Benign cutaneous and soft-tissue tumors                      513
+
+
+
+
+                                                                          A
+
+
+
+
+Figure 29.47 Pyogenic granuloma on the back.
+
+
+
+
+                                                                          B
+
+                                                                  Figure 29.49 Foreign-body granuloma caused by the implantation of a large wood
+                                                                  splinter (A) and view of the patient just after surgery (B).
+
+                                                                  Capillary malformation
+                                                                  Hemangioma simplex
+                                                                  This is the result of the abnormal development or differentia-
+                                                                  tion of capillary vessels in the dermis.67 According to its loca-
+                                                                  tion, it can be classified into three types: (1) portwine stain (face,
+                                                                  limbs, and upper body) (Figs. 29.50 & 29.51); (2) salmon patch
+                                                                  (medial forehead, glabella, nasal tip, and upper lip); and (3)
+                                                                  nevus Unna (nape). Portwine stains are sometimes associated
+                                                                  with Sturge–Weber syndrome (face) and Klippel–Trenaunay
+                                                                  syndrome (limb). Patients with solitary hemangioma simplex,
+                                                                  regardless of whether they have these syndromes, should be
+Figure 29.48 Foreign-body granuloma caused by a nasal implant.    subjected to brain examinations. Of the three types, only the
+                                                                  salmon patch can disappear within a year after birth. A dye
+                                                                  laser or Nd:YAG laser can be used to treat these lesions.
+tumors can also be painful but are less common; the pain is
+also usually not severe. Two features that are useful for diag-   Strawberry hemangioma
+nosing glomus tumors, particularly solitary painful glomus        This tumor is derived from the endothelial cells of capillary
+tumors (especially those under a nail), are the Hildreth sign,    vessels in the skin. It arises around 3–4 weeks after birth and
+which is the disappearance of pain after a tourniquet is placed   its growth peaks at 6–7 months of age (Figs. 29.52 & 29.53).
+on the proximal arm, and the Love test, where pain is elic-       After this growth period, the volume rarely decreases natu-
+ited by pressing the skin overlying the tumor with the tip of a   rally, although the color can become less livid spontaneously.
+pencil. The treatment of choice for solitary glomus tumors is     Consequently, laser treatments with, for example, dye or
+surgical excision. For multiple glomus tumors,66 excision may     Nd:YAG lasers should be performed at an early stage to pre-
+be more difficult because of their poor circumscription and       vent the capillaries from proliferating further.68 On a case-by-
+the large number of lesions. In this case, excision should be     case basis, surgical excision, steroid injection, and compression
+limited to symptomatic lesions.                                   therapy may also be suitable.
+<<p.701>>
+514                                   CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+
+
+Figure 29.50 Portwine stain on the face of an infant.                      Figure 29.52 Strawberry hemangioma on the frontal head of an infant.
+
+
+
+
+                                                                           Figure 29.53 Strawberry hemangioma on the trunk.
+
+
+                                                                           Arteriovenous fistula and arteriovenous
+Figure 29.51 Portwine stain on the face of an adult.                       malformation (AVM)
+                                                                           Arteriovenous fistula and AVM are high-flow pulsating
+                                                                           lesions with an arteriovenous shunt; they are either acquired
+Venous malformation                                                        because of trauma or are congenital (Fig. 29.55). CDI is use-
+A representative type of venous malformation is a cavernous                ful for detecting the blood flow in the tumor. Patients with
+hemangioma, which is a blood-storing lesion with a low blood               Parkes–Weber syndrome who have a huge limb AVM some-
+flow (Fig. 29.54). Histology shows the absence of endothelial              times exhibit congestive heart failure. The Schobinger classifi-
+cell proliferation. It is seen in Klippel–Trenaunay syndrome,              cation allows AVMs to be classified into four clinical stages: (I)
+which is characterized by various malformations, including                 quiescence; (II) expansion; (III) destruction; and (IV) decom-
+capillary malformation and bony and soft-tissue hypertrophy.               pensation. Patients with heart failure are considered to have
+Venous malformation is best treated with sclerosing therapy,               stage IV AVMs. Surgical removal is the first choice of treat-
+where sclerosing agents like absolute ethanol, polidocanol,                ment but is often hampered by the diffuse distribution of the
+sodium tetradecyl sulfate, or ethanolamine oleate are injected             vessels and the specific anatomy in the affected region (e.g.,
+into the lesion under ultrasound or digital subtraction angio-             the local presence of a facial nerve). Incomplete resection
+graphy guidance.69                                                         results in the rapid regrowth of the remaining lesion. In cases
+<<p.702>>
+                                                                                    Malignant cutaneous and soft-tissue tumors      515
+
+
+
+
+Figure 29.54 Cavernous hemangioma on the lower lip.                       Figure 29.56 Mucous cyst of the oral mucosa.
+
+
+
+
+                                                                          Malignant cutaneous and soft-tissue
+                                                                          tumors
+                                                                          Malignant epithelial-origin tumors
+                                                                          Actinic keratosis
+                                                                          Actinic keratosis is an intraepidermal early-stage SCC
+                                                                          caused by long-term exposure to ulraviolet light (Fig. 29.57).
+                                                                          It is mostly seen in the elderly, especially fair-skinned peo-
+Figure 29.55 Congenital mild arteriovenous malformation on the forearm.   ple who have been highly exposed to the sun. The areas that
+                                                                          bear the lesions are those that have been most exposed. Over
+                                                                          time, actinic keratoses develop into invasive SCC. They are
+where surgical removal is difficult, embolosclerosing therapy             epidermal lesions that are characterized by aggregates of
+can be used as a palliative therapy.70                                    atypical, pleomorphic keratinocytes at the basal layer that
+                                                                          may extend upwards to involve the granular and cornified
+                                                                          layers. Cutaneous horns72 sometimes occur in association
+Lymphatic malformation                                                    with a hyperkeratotic actinic keratosis. Surgical removal is
+There are two main types of lymphatic malformation: lymph-                recommended but cryosurgery, CO2 lasers, 5-FU ointment,
+angioma and cystic hygroma. Clinically, lymphatic malfor-                 and chemical peeling may also be useful for selected cases.
+mation can be classified into macrocyst (cystic hygroma and
+lymphangioma cystoides), microcyst (lymphangioma sim-
+plex), and combined (cavernous lymphangioma) types. The
+                                                                          Bowen’s disease
+microcysts can be removed surgically, while the macrocysts                Bowen’s disease is an intraepidermal carcinoma since it is a
+and combined types should be treated by surgery or sclero-                malignant tumor of keratinocytes. It can progress to invasive
+therapy using OK-43271 or absolute ethanol on a case-by-case              SCC. If the invasion is deep, it is termed Bowen’s carcinoma;
+basis.                                                                    this carcinoma can metastasize. The diagnosis of Bowen’s dis-
+                                                                          ease is often delayed because the lesion is asymptomatic and
+                                                                          early skin changes may be subtle and overlap with the clinical
+Others                                                                    features of many conditions, including tinea corporis, num-
+There are many other benign mesenchymal-origin tumors.                    mular eczema, seborrheic keratosis, Paget’s disease, super-
+These include giant cell tumor, histiocystoma, reticulohis-               ficial BCC, actinic keratosis, and psoriasis. A classic feature
+tiocystoma, fibroxanthoma, desmoid tumor, mucous cyst of                  of the clinical history is the presentation of a nonsteroid-re-
+the oral mucosa (Fig. 29.56), cutaneous myxoma, Langerhans                sponsive dermatosis. Surgical removal is recommended but
+cell histiocytosis, Kimura disease, plasmacytosis, and                    cryosurgery, CO2 lasers, 5-FU ointment, and imiquimode 5%
+mastocytosis.                                                             cream73 may also be suitable for selected cases.
+<<p.703>>
+ 516                                   CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+
+
+Figure 29.57 Actinic keratosis on the cheek of an elderly patient.
+
+
+
+
+                                                                            Figure 29.59 Squamous cell carcinoma on the sole that has arisen from traumatic
+                                                                            scars.
+
+
+
+
+Figure 29.58 Squamous cell carcinoma on the cheek of an elderly patient.
+
+Squamous cell carcinoma
+SCC is a common cutaneous malignancy that often presents
+as an elevated, indurated lesion with varying degrees of ulcer-
+ation and crusting (Fig. 29.58). SCC can arise on any site but
+is most common in damaged skin such as actinically dam-
+aged skin, postburn scars (Marjolin’s ulcer), traumatic scars
+(Fig. 29.59), stasis ulcers, chronic radiation dermatitis, lupus
+erythematosus lesions, lichen planus on the oral mucosa,
+and human papillomavirus infection lesions. One type of
+SCC is verrucous carcinoma. Since SCC can resemble BCC,                     Figure 29.60 Advanced squamous cell carcinoma on the face that shows necrosis
+it is important to make a differential diagnosis. One notable               and infection.
+characteristic of SCC is the bad smell caused by the macerated
+keratin and bacterially infected necrotic tissues (Fig. 29.60).
+SCC should be removed by surgery. Mohs micrographic sur-
+gery74 is frequently used to remove SCCs. Radiotherapy given
+as external-beam radiotherapy or as brachytherapy (internal                 because it can invade surrounding tissues and cause signifi-
+radiotherapy) can also be used.                                             cant destruction and disfigurement. It most commonly affects
+                                                                            the head and neck, and cosmetic disfigurement is not uncom-
+                                                                            mon. It can be classified into 10 types75 (Box 29.5). It should be
+Basal cell carcinoma                                                        removed by surgery. Mohs micrographic surgery is frequently
+BCC is the most common type of skin cancer (Fig. 29.61). It                 utilized. However, for selected cases of superficial BCC, CO2
+rarely metastasizes and kills, but is still considered malignant            lasers or cryosurgery can be used.
+<<p.704>>
+                                                                                           Malignant cutaneous and soft-tissue tumors          517
+
+
+
+
+                                                                                 Figure 29.62 Meibomian gland carcinoma on the upper eyelid.
+
+
+Figure 29.61 Basal cell carcinoma on the scalp.
+
+
+ BOX 29.5 Histological classification of basal cell carcinoma (BCC)
+
+  1. Multifocal superficial BCC (superficial multicentric)
+  2. Nodular BCC (solid, adenoid cystic)
+  3. Infiltrating BCC
+     3.1. Nonsclerosing
+     3.2. Sclerosing (desmoplastic, morpheic)
+  4. Fibroepithelial BCC
+  5. BCC with adnexal differentiation
+                                                                                 Figure 29.63 Malignant trichilemmal cyst.
+     5.1. BCC with follicular differentiation
+     5.2. BCC with eccrine differentiation
+  6. Basosquamous carcinoma                                                      Trichilemmal carcinomas are malignant tumors of these cells.
+  7. Keratotic BCC                                                               They include malignant trichilemmoma, malignant pilo-
+  8. Pigmented BCC                                                               matricoma, and malignant proliferating trichilemmal cyst
+  9. BCC in basal cell nevus syndrome                                            (Fig. 29.63). The latter is thought to be derived from prolifer-
+ 10. Micronodular BCC                                                            ating trichilemmal cyst,32 while malignant pilomatrichoma is
+                                                                                 believed to be derived from pilomatricoma. Clinically, these
+ Reproduced from LeBoit PE, Burg G, Weedon D, et al., eds. World Health          tumors present as pale tan or reddish papules, indurated
+ Organization Classification of Tumors. Pathology and Genetics of Skin Tumors.
+ Lyon: IARC Press; 2006: 10–33.                                                  plaques, or nodules. Wide excision should be performed as a
+                                                                                 radical therapy.
+
+Malignant appendage-origin tumors                                                Sweat gland carcinoma
+                                                                                 There are many types of eccrine and apocrine carcinomas.
+Sebaceous carcinoma                                                              These malignant primary cutaneous tumors exhibit glandular
+Meibomian gland carcinoma (Fig. 29.62), Zeis gland carcinoma,                    and/or ductal features that are thought to reflect their origin
+and Montgomery’s gland carcinoma are all sebaceous carcino-                      as eccrine or apocrine ducts and/or glands. The diagnosis of
+mas. These carcinomas often exhibit erosion and ulceration. A                    sweat gland carcinoma requires that the tumor shows sweat
+wide excision with a normal skin margin exceeding 5 mm is                        gland features, as shown by extracellular ductal or intracy-
+recommended. Lymph node dissection should be considered                          toplasmic lumen formation. This can be indicated by resis-
+in T4 cases because of the high rate of lymph node metasta-                      tance to diastase, staining with periodic acid–Schiff stain,
+sis associated with sebaceous carcinomas. Chemotherapy and                       and immunohistochemical positivity for epithelial mem-
+radiation therapy may also be useful.76                                          brane antigen and carcinoembryonic antigen. The presence
+                                                                                 of S100 protein may also indicate sweat gland differentiation.
+                                                                                 Conventional surgical excision has been associated with high
+Trichilemmal carcinoma                                                           recurrence rates but Mohs micrographic surgery is helpful.77
+The outer hair root sheath consists of cells with clear vacuo-                   These carcinomas should be treated according to the guide-
+lated cytoplasm due to the presence of abundant glycogen.                        lines for SCC.
+<<p.705>>
+518                                CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+
+
+Figure 29.64 Mapping biopsy for extramammary Paget’s disease.           Figure 29.65 Merkel cell carcinoma on the eyelid.
+
+
+Extramammary Paget’s disease
+Paget’s disease is an adenocarcinoma that is limited to the epi-
+dermis. Since mammary Paget’s disease is sometimes associ-
+ated with invasive breast cancer, it can be considered as an
+intraepidermal proliferating breast carcinoma. In contrast,
+EMPD is only occasionally associated with an underlying
+invasive malignancy. It is usually found in the vulva, penis,
+and axilla. Since its invasive speed is relatively high, it can be
+difficult to detect early, especially if the lesion has been treated
+as eczema. Mohs micrographic surgery78 or mapping biopsy
+is helpful for determining the normal skin margin for wide
+excision (Fig. 29.64). Sentinel lymph node biopsy is also useful
+for deciding whether to remove the lymph nodes.
+
+Merkel cell carcinoma
+Merkel cell carcinoma is a rare and highly aggressive cancer
+where malignant cancer cells develop on or just beneath the
+skin and in hair follicles (Fig. 29.65). The majority of Merkel
+cell carcinomas appear to be caused by the newly discovered
+Merkel cell polyomavirus. It occurs most often on the face,             Figure 29.66 Dermatofibrosarcoma protuberans on the abdomen.
+head, and neck, and usually appears as firm and painless
+nodules or tumors. A normal skin margin of 1–2 cm is needed
+for wide excision. Moreover, since this tumor tends to metas-           treatment with corticosteroids. They metastasize rarely, but
+tasize to lymph nodes, lymph node dissection and adjuvant               distant metastasis to the lung can result from local recurrence.
+radiation therapy may have to be implemented.79 Distant                 Radical resection should include a normal skin margin of
+metastasis cases should also receive chemotherapy.79                    5 cm. Mohs micrographic surgery with continuous histologi-
+                                                                        cal margin control is needed to reduce local recurrence rates.80
+Malignant mesenchymal-origin tumors                                     Adjuvant chemotherapy and radiation therapy may be useful.
+
+Dermatofibrosarcoma protuberans (DFSP)                                  Pleomorphic undifferentiated sarcoma (PUS)
+DFSP is also called giant cell fibroblastoma. Over 90% of DFSP          There are four types of MFH (which is more recently being
+tumors have the chromosomal translocation t(17;22) that fuses           classified as pleomorphic undifferentiated sarcoma81): (1)
+the collagen gene COL1A1 with the platelet-derived growth               storiform-pleomorphic type; (2) myxoid type; (3) giant cell
+factor gene. Typically, DFSP occurs as multiple or solitary             type; and (4) inflammatory type. Moreover, atypical fibrox-
+tumors that have a red color, hemispherical elevation, and              anthoma is considered to be a superficial type (Fig. 29.67).
+papillary vessels on the surface (Fig. 29.66). They have a keloi-       Despite being called histiocytomas, these tumors are not
+dal appearance, which has sometimes led to misdiagnosis and             believed to be derived from histiocytes. In fact, it is currently
+<<p.706>>
+                                                                             Malignant cutaneous and soft-tissue tumors   519
+
+
+
+
+Figure 29.67 Malignant fibrous histiocytoma on the axilla.         Figure 29.68 Liposarcoma on the thigh.
+
+being argued on the basis of immunohistochemistry and elec-
+tron microscopic observations82 that most of the storiform
+pleomorphic-type should be reclassified as liposarcomas,
+leiomyosarcomas, or rhabdomyosarcomas. Radical therapy
+involving wide excision is needed. Adjuvant chemotherapy
+and radiation therapy may also be useful.
+
+Liposarcoma
+Liposarcoma is derived from the fat cells in deep soft
+tissues such as inside the thigh or the retroperitoneum
+(Fig. 29.68). They are generally large and bulky tumors with
+multiple smaller satellites located outside the main tumor.
+Diagnosis requires the detection of lipoblasts, which usu-
+ally have an abundant, clear, multivacuolated cytoplasm and
+an acentric, darkly staining, vacuole-compressed nucleus.
+Dedifferentiated liposarcomas exhibit a dedifferentiated area
+in the tumor that sometimes results in osseous metaplasia.83
+Radical therapy involving wide excision is needed. Adjuvant
+chemotherapy and radiation therapy may be useful.
+
+Leiomyosarcoma                                                     Figure 29.69 Leiomyosarcoma on the face.
+This rare malignancy mainly occurs on the limbs of mid-
+dle-aged and older patients (Fig. 29.69). It can be very unpre-
+dictable as it can remain dormant for long periods of time         tract. Its three most common forms are embryonal rhabdo-
+and recur after years. It is generally not very responsive to      myosarcoma, alveolar rhabdomyosarcoma, and pleomor-
+chemotherapy or radiation. However, neoadjuvant or adju-           phic rhabdomyosarcoma. Embryonal rhabdomyosarcoma is
+vant chemotherapies,84 or radiation, are recommended.              more common in younger children, where the cancer cells
+                                                                   resemble those of a typical 6–8-week embryo. Alveolar
+                                                                   rhabdomyosarcoma occurs more commonly in older chil-
+Rhabdomyosarcoma                                                   dren and teenagers, and the cells resemble those of a typ-
+Rhabdomyosarcoma is thought to arise from skeletal mus-            ical 10–12-week embryo. Pleomorphic rhabdomyosarcoma
+cle progenitors and occurs in many anatomic locations.             is a rare sarcoma that occurs most often in older patients.
+Sometimes it is found attached to muscle tissue or wrapped         Radical therapy involving wide excision is needed. There is
+around intestines. Mostly it occurs in areas that naturally lack   also evidence that rhabdomyosarcomas are the target of host
+skeletal muscle, such as the head, neck, and genitourinary         immune responses.85
+<<p.707>>
+520                                 CHAPTER 29 • Nonmelanocytic tumors of the skin and soft tissue
+
+
+
+
+Figure 29.70 Computed tomography of an osteosarcoma on the frontal bone.
+
+
+Osteosarcoma
+This aggressive cancerous neoplasm arises from primi-
+tive transformed cells of mesenchymal origin that exhibit
+osteoblastic differentiation and produce malignant osteoids                Figure 29.71 Angiosarcoma on the axilla.
+(Fig. 29.70). Complete radical surgical en bloc resection is the
+treatment of choice.86 Some recent studies have suggested that
+osteoclast inhibitors such as alendronate and pamidronate                  of neoplasia of superficial vessel tissues such as those in the
+may improve the quality of life by reducing osteolysis, which              skin is generally better because the risk of malignancy is
+decreases the pain as well as the risk of pathological fractures.          lower; moreover, these tumors are generally more accessible
+                                                                           to treatment.
+Chondrosarcoma
+At presentation, nearly all chondrosarcoma patients appear to
+                                                                           Kaposi’s sarcoma
+be in good health as this form of cancer usually does not affect           Kaposi’s sarcoma is caused by the Kaposi’s sarcoma-associ-
+the whole body. Indeed, the patients are generally not aware               ated herpesvirus (KSHV), also known as human herpesvirus
+of the growing tumor until there is a noticeable lump or pain.             8. It became widely known after its frequent appearance in
+An earlier diagnosis is generally accidental, such as when a               acquired immune deficiency syndrome (AIDS) patients was
+patient undergoes testing for another problem. Occasionally,               noted in the 1980s. Although the viral cause of this cancer was
+the first symptom will be a broken bone at the cancerous site.             discovered in 1994, this causal link remains poorly understood
+Therefore, broken bones due to mild trauma warrant further                 by the general populace, including by the groups that are at
+investigation, even though there are many conditions that can              particular risk of contracting KSHV. Kaposi’s sarcoma lesions
+lead to weak bones and this form of cancer is not a common                 present as red, purple, brown, or black nodules or blotches
+cause of such breaks. Chemotherapy or traditional radiother-               that are usually papular (i.e., palpable or raised). They are
+apy is not very effective for most chondrosarcomas, although               typically found on the skin but can often spread elsewhere,
+proton beam radiation therapy is showing promise with                      especially to the mouth, gastrointestinal tract, and respiratory
+regard to local tumor control.87 Complete surgical ablation                tract. Their growth can range from very slow to explosively
+is the most effective treatment but can be difficult to achieve.           fast, and they are associated with significant mortality and
+Proton beam radiation can facilitate the surgical removal of               morbidity. Radiation therapy, cryotherapy, and chemother-
+chondrosarcomas in awkward locations.                                      apy may be useful. Surgery is not the primary choice of treat-
+                                                                           ment, although it may be useful as supportive therapy. Highly
+                                                                           active antiretroviral therapy should be combined with these
+Angiosarcoma                                                               therapies.89
+Angiosarcoma is the common name for malignant neo-
+plasms of endothelial cells (Fig. 29.71) but it is replaced with
+the terms lymphangiosarcoma and hemangiosarcoma when
+                                                                           Others
+more clinical precision is required. Haemangiosarcomas and                 Other malignant mesenchymal-origin tumors include epi-
+lymphangiosarcomas of the skin are not uncommon. Given                     thelioid sarcoma, synovial sarcoma, extraskeletal Ewing’s
+the location of angiosarcomas, metastasis to distant sites                 sarcoma, histiocytic sarcoma, and Langerhans cell sarcoma.
+occurs often. Surgery, radiation therapy, chemotherapy, and                In general, treatment consists of induction chemotherapy,
+immunotherapy using interleukin-288 should be used, but the                wide surgical excision, and then maintenance chemotherapy.
+prognosis of these tumors is poor. However, the prognosis                  Multiagent chemotherapy has improved survival rates.
+
+
+       Access the reference list online at            Elsevier eBooks+
+<<p.708>>
+                                                                                                                         References           520.e1
+
+
+
+References                                                                     and 1064 nm system. Photodermatol Photoimmunol Photomed.
+                                                                               2009;25:283–284.
+ 1. Marghoob AA, Braun R. Proposal for a revised 2-step algorithm for      21. Ogawa R. The most current algorithms for the treatment and
+    the classification of lesions of the skin using dermoscopy. Arch           prevention of hypertrophic scars and keloids. Plast Reconstr Surg.
+    Dermatol. 2010;146:426–428.                                                2010;125:557–568. The author presents an algorithm for the treatment
+ 2. Jemec GB, Gniadecka M, Ulrich J. Ultrasound in dermatology. Part
+                                                                               of hypertrophic scars and keloids based on a review of the literature.
+    I. High frequency ultrasound. Eur J Dermatol. 2000;10:492–497.
+                                                                               Differential diagnosis and prevention are also addressed.
+    Basic ultrasound terminology and mechanics are discussed. A            22. Chan HH, Kono T. Nevus of Ota: clinical aspects and management.
+    discussion of applications of this technology to dermatologic              Skinmed. 2003;2:89–96.
+    diagnosis is offered.                                                  23. Airan LE, Hruza G. Current lasers in skin resurfacing. Facial Plast
+ 3. Blumer SL, Scalcione LR, Ring BN, et al. Cutaneous and                     Surg Clin. North Am. 2002;10:87–101.
+    subcutaneous imaging on FDG-PET: benign and malignant                  24. Sugarman JL. Epidermal nevus syndromes. Semin Cutan Med Surg.
+    findings. Clin Nucl Med. 2009;34:675–683. This atlas-style article         2007;26:221–230.
+    describes the appearance of cutaneous and subcutaneous lesions         25. Noiles K, Vender R. Are all seborrheic keratoses benign? Review of
+    on FDG-PET. The authors stress that, with clinical correlation,            the typical lesion and its variants. J Cutan Med Surg.
+    FDG-PET can be a useful diagnostic adjunct for these lesions.              2008;12:203–210.
+ 4. Wilson LL. Sentinel lymph node biopsy from the vantage point of        26. Schwartz RA. Keratoacanthoma: a clinico-pathologic enigma.
+    an oncologic surgeon. Clin Dermatol. 2009;27:594–596.                      Dermatol Surg. 2004;30:326–333. discussion 333.
+ 5. Brierley JD, Gospodarowicz MK, Wittekind C, eds. TNM                   27. Chiu MY, Ho ST. Squamous cell carcinoma arising from an
+    Classification of Malignant Tumours (UICC:Union for International          epidermal cyst. Hong Kong Med J. 2007;13:482–484.
+    Cancer Control). 8th ed. Hoboken, NJ: Wiley–Blackwell; 2017.
+                                                                           28. Berk DR, Bayliss SJ. Milia: a review and classification. J Am Acad
+ 6. Wittekind CF, Greene FL, Hutter RVP, et al. TNM Atlas: Illustrated         Dermatol. 2008;59:1050–1063.
+    Guide to the TNM/pTNM Classification of Malignant Tumours. 5th ed.
+                                                                           29. Stephenson GC, Ironside JW. Squamous cell carcinoma arising in a
+    Berlin-Heidelberg: Springer; 2004.
+                                                                               subcutaneous dermoid cyst. Postgrad Med J. 1991;67:84–86.
+ 7. National Comprehensive Cancer Network. NCNN Clinical Practice
+                                                                           30. Turner CD, Shea CR, Rosoff PM. Basal cell carcinoma originating
+    Guidelines in Oncology: Basal and Squamous Cell Skin Cancers.
+                                                                               from a nevus sebaceus on the scalp of a 7-year-old boy. J Pediatr
+    v.2., 2014.
+                                                                               Hematol Oncol. 2001;23:247–249.
+ 8. National Comprehensive Cancer Network. NCNN Clinical Practice
+                                                                           31. Sassmannshausen J, Chaffins M. Pilomatrix carcinoma: a report of a
+    Guidelines in Oncology: Merkel Cell Carcinoma. v.2., 2013.
+                                                                               case arising from a previously excised pilomatrixoma and a review
+ 9. Kawaguchi N, Ahmed AR, Matsumoto S, et al. The concept of                  of the literature. J Am Acad Dermatol. 2001;44(Suppl):358–361.
+    curative margin in surgery for bone and soft tissue sarcoma. Clin
+                                                                           32. Satyaprakash AK, Sheehan DJ, Sangüeza OP. Proliferating
+    Orthop Relat Res. 2004;419:165–172.
+                                                                               trichilemmal tumors: a review of the literature. Dermatol Surg.
+10. Tierney EP, Hanke CW. Cost effectiveness of Mohs micrographic              2007;33:1102–1108.
+    surgery: review of the literature. J Drugs Dermatol. 2009;8:914–922.
+                                                                           33. Akita H, Takasu E, Washimi Y, et al. Syringoma of the face treated
+    This review compares the efficacy of Mohs micrographic surgery
+                                                                               with fractional photothermolysis. J Cosmet Laser Ther.
+    (MMS) to alternative treatment modalities for nonmelanoma skin
+                                                                               2009;11:216–219.
+    cancer in terms of cost, initial cure rate, and recurrence rate. The
+    authors conclude that MMS is superior in terms of these metrics.       34. Shimizu A, Tamura A, Ishikawa O. Multiple apocrine
+                                                                               hidrocystomas of the eyelids treated with trichloroacetic acid.
+11. Erba P, Ogawa R, Vyas R, et al. The Reconstructive Matrix – a new
+                                                                               Eur J Dermatol. 2009;19:398–399.
+    paradigm in reconstructive plastic surgery. Plast Reconstr Surg.
+    2010;126:492–498. The “reconstructive ladder” is a classic             35. Agrawal A, Kumar A, Sinha AK, et al. Chondroid syringoma.
+    paradigm in which the simplest effective treatment modality for a          Singapore Med J. 2008;49:e33–e34.
+    given defect is identified as the most appropriate. The authors        36. Kumasaka MY, Yajima I, Hossain K, et al. A novel mouse model for
+    offer the “reconstructive matrix” as a new treatment model that            de novo melanoma. Cancer Res. 2010;70:24–29.
+    accounts for socioeconomic issues as well as evolving medical          37. Chan HH, Fung WK, Ying SY, et al. An in vivo trial comparing the
+    knowledge and technology in determining the optimal                        use of different types of 532 nm Nd:YAG lasers in the treatment of
+    reconstructive option for a given patient and defect.                      facial lentigines in Oriental patients. Dermatol Surg. 2000;26:743–749.
+12. Bath FJ, Bong J, Perkins W, et al. Interventions for basal cell        38. Bozzola E, Giacchero R, Barberi S, et al. Sutton’s nevus and growth
+    carcinoma of the skin. Cochrane Database Syst Rev.                         hormone therapy. Minerva Pediatr. 2004;56:349–351.
+    2003(2):CD003412.
+                                                                           39. Jen M, Murphy M, Grant-Kels JM. Childhood melanoma. Clin
+13. Lansbury L, Leonardi-Bee J, Perkins W, et al. Interventions for            Dermatol. 2009;27:529–536.
+    non-metastatic squamous cell carcinoma of the skin. Cochrane
+                                                                           40. Arumi-Uria M. Dysplastic nevus: the eye of the hurricane. J Cutan
+    Database Syst Rev. 2010;4:CD007869.
+                                                                               Pathol. 2008;35(Suppl 2):16–19.
+14. Rockville Merkel Cell Carcinoma Group Merkel cell carcinoma:
+                                                                           41. The US National Institutes of Health Consensus Conference on the
+    recent progress and current priorities on etiology, pathogenesis,
+                                                                               diagnosis and treatment of early melanoma. Available at: http://
+    and clinical management. J Clin Oncol. 2009;27(24):4021–4026.
+                                                                               consensus.nih.gov/1992/1992Melanoma088html.htm.
+15. Weinberg AS, Ogle CA, Shim EK. Metastatic cutaneous squamous
+                                                                           42. Lyon VB. The Spitz nevus: review and update. Clin Plast Surg.
+    cell carcinoma: an update. Dermatol Surg. 2007;33:885–899.
+                                                                               2010;37:21–33.
+16. Mendenhall WM, Mendenhall CM, Werning JW, et al. Cutaneous
+                                                                           43. Gerber PA, Antal AS, Neumann NJ, et al. Neurofibromatosis. Eur J
+    angiosarcoma. Am J Clin Oncol. 2006;29:524–528.
+                                                                               Med Res. 2009;14:102–105.
+17. Ye JN, Rhew DC, Yip F, et al. Extramammary Paget’s disease
+                                                                           44. Tse Y, Levine VJ, McClain SA, et al. The removal of cutaneous
+    resistant to surgery and imiquimod monotherapy but responsive to
+                                                                               pigmented lesions with the Q-switched ruby laser and the
+    imiquimod combination topical chemotherapy with 5-fluorouracil
+                                                                               Q-switched neodymium: yttrium-aluminum-garnet laser. A
+    and retinoic acid: a case report. Cutis. 2006;77:245–250.
+                                                                               comparative study. J Dermatol Surg Oncol. 1994;20:795–800.
+18. Rothenberg ML. CPT-11: an original spectrum of clinical activity.
+                                                                           45. Sinha S, Cohen PJ, Schwartz RA. Nevus of Ota in children. Cutis.
+    Semin Oncol. 1996;23(Suppl 3):21–26.
+                                                                               2008;82:25–29.
+19. Al Buainian H, Verhaeghe E, Dierckxsens L, et al. Early treatment
+                                                                           46. Watanabe S, Takahashi H. Treatment of nevus of Ota with the
+    of hemangiomas with lasers. A review. Dermatology.
+                                                                               Q-switched ruby laser. N Engl J Med. 1994;331:1745–1750.
+    2003;206:370–373.
+                                                                           47. Ito M. Studies on melanin XXII. Nevus fuscocaeruleus acromio-
+20. Pereyra-Rodríguez JJ, Boixeda P, Pérez-Carmona L, et al. Successful
+                                                                               deltoideus. Tohoko J Exper Med. 1954;60:10.
+    treatment of large venous malformation with dual wavelength 595
+<<p.709>>
+520.e2                            CHAPTER 29 • Benign and malignant nonmelanocytic tumors of the skin and soft tissue
+
+
+48. Snow TM. Mongolian spots in the newborn: do they mean                    70. Lee BB, Lardeo J, Neville R. Arterio-venous malformation: how
+    anything? Neonatal Netw. 2005;24:31–33.                                      much do we know? Phlebology. 2009;24:193–200.
+49. González-Cámpora R, Galera-Davidson H, Vázquez-Ramírez FJ,               71. Poldervaart MT, Breugem CC, Speleman L, et al. Treatment of
+    et al. Blue nevus: classical types and new related entities. A               lymphatic malformations with OK-432 (Picibanil): review of the
+    differential diagnostic review. Pathol Res Pract. 1994;190:627–635.          literature. J Craniofac Surg. 2009;20:1159–1162.
+50. Hassouna H, Singh D. Morton’s metatarsalgia: pathogenesis,               72. Fernandes NF, Sinha S, Lambert WC, et al. Cutaneous horn: a
+    aetiology and current management. Acta Orthop Belg.                          potentially malignant entity. Acta Dermatovenerol Alp Panonica
+    2005;71:646–655.                                                             Adriat. 2009;18:189–193.
+51. Subhashraj K, Balanand S, Pajaniammalle S. Ancient schwannoma            73. van Egmond S, Hoedemaker C, Sinclair R. Successful treatment of
+    arising from mental nerve. A case report and review. Med Oral Patol          perianal Bowen’s disease with imiquimod. Int J Dermatol.
+    Oral Cir Bucal. 2009;14:E12–E14.                                             2007;46:318–319.
+52. Packer RJ, Gutmann DH, Rubenstein A, et al. Plexiform                    74. Thosani MK, Marghoob A, Chen CS. Current progress of
+    neurofibromas in NF1: toward biologic-based therapy. Neurology.              immunostains in Mohs micrographic surgery: a review. Dermatol
+    2002;58:1461–1470.                                                           Surg. 2008;34:1621–1636.
+53. Kuo TT, Hu S, Chan HL. Keloidal dermatofibroma: report of 10             75. LeBoit PE, Burg G, Weedon D, eds. World Health Organization
+    cases of a new variant. Am J Surg Pathol. 1998;22:564–568.                   Classification of Tumors. Pathology and Genetics of Skin Tumors. Lyon:
+54. Karsai S, Schmitt L, Raulin C. Is Q-switched neodymium-doped                 IARC Press; 2006:10–33.
+    yttrium aluminium garnet laser an effective approach to treat            76. Shields JA, Demirci H, Marr BP, et al. Sebaceous carcinoma of the
+    xanthelasma palpebrarum? Results from a clinical study of 76                 eyelids: personal experience with 60 cases. Ophthalmology.
+    cases. Dermatol Surg. 2009;35:1962–1969.                                     2004;111:2151–2157.
+55. Rotte JJ, de Vaan GA, Koopman RJ. Juvenile xanthogranuloma and           77. Wildemore JK, Lee JB, Humphreys TR. Mohs surgery for malignant
+    acute leukemia: a case report. Med Pediatr Oncol. 1994;23:57–59.             eccrine neoplasms. Dermatol Surg. 2004;30:1574–1579.
+56. Duggan N. Fibroma pendulum. Br J Surg. 1947;34:321.                      78. Stranahan D, Cherpelis BS, Glass LF, et al. Immunohistochemical
+57. Akaishi S, Ogawa R, Hyakusoku H. Visual and pathologic analyses              stains in Mohs surgery: a review. Dermatol Surg. 2009;35:1023–1034.
+    of keloid growth patterns. Ann Plast Surg. 2010;64:80–82.                79. Zhan FQ, Packianathan VS, Zeitouni NC. Merkel cell carcinoma: a
+58. Huang C, Ogawa R. Fibroproliferative disorders and their                     review of current advances. J Natl Compr Canc Netw.
+    mechanobiology. Connect Tissue Res. 2012;53(3):187–196.                      2009;7:333–339.
+59. Ogawa R, Yoshitatsu S, Yoshida K, et al. Is radiation therapy for        80. Lemm D, Mügge LO, Mentzel T, et al. Current treatment options in
+    keloids acceptable? The risk of radiation-induced carcinogenesis.            dermatofibrosarcoma protuberans. J Cancer Res Clin Oncol.
+    Plast Reconstr Surg. 2009;124:1196–1201.                                     2009;135:653–665.
+60. Meningaud JP, Pitak-Arnnop P, Bertrand JC. Multiple symmetric            81. Dei Tos AP. Classification of pleomorphic sarcomas: where are we
+    lipomatosis: case report and review of the literature. J Oral                now? Histopathology. 2006;48(1):51–62.
+    Maxillofac Surg. 2007;65:1365–1369.                                      82. Al-Agha OM, Igbokwe AA. Malignant fibrous histiocytoma:
+61. Dalainas I. Vascular smooth muscle tumors: review of the literature.         between the past and the present. Arch Pathol Lab Med.
+    Int J Surg. 2008;6:157–163.                                                  2008;132:1030–1035.
+62. Walsh SN, Hurt MA. Cutaneous fetal rhabdomyoma: a case report            83. Okuda I, Ubara Y, Okuda C, et al. A large calcified retroperitoneal
+    and historical review of the literature. Am J Surg Pathol.                   mass in a patient with chronic renal failure: liposarcoma with
+    2008;32:485–491.                                                             ossification. Clin Exp Nephrol. 2010;14:185–189.
+63. Cohen AD, Chetov T, Cagnano E, et al. Treatment of multiple              84. Jain A, Sajeevan KV, Babu KG, et al. Chemotherapy in adult soft
+    miliary osteoma cutis of the face with local application of tretinoin        tissue sarcoma. Indian J Cancer. 2009;46:274–287.
+    (all-trans-retinoic acid): a case report and review of the literature.   85. Chatterjee JS, Powell AP, Chatterjee D. Pleomorphic
+    J Dermatol Treat. 2001;12:171–173.                                           rhabdomyosarcoma of the diaphragm. J Natl Med Assoc.
+64. Lam J, Dohil M. Multiple accessory tragi and hemifacial                      2005;97:95–98.
+    microsomia. Pediatr Dermatol. 2007;24:657–658.                           86. Pellitteri PK, Ferlito A, Bradley PJ, et al. Management of sarcomas
+65. Kawahara S, Hyakusoku H, Ogawa R, et al. Clinical imaging                    of the head and neck in adults. Oral Oncol. 2003;39:2–12.
+    diagnosis of implant materials for breast augmentation. Ann Plast        87. Nguyen QN, Chang EL. Emerging role of proton beam radiation
+    Surg. 2006;57:6–12.                                                          therapy for chordoma and chondrosarcoma of the skull base. Curr
+66. D’Acri AM, Ramos-e-Silva M, Basílio-de-Oliveira C, et al. Multiple           Oncol Rep. 2008;10:338–343.
+    glomus tumors: recognition and diagnosis. Skinmed. 2002;1:94–98.         88. Fukushima K, Dejima K, Koike S, et al. A case of angiosarcoma of
+67. Fishman SJ, Mulliken JB. Hemangiomas and vascular                            the nasal cavity successfully treated with recombinant interleukin-2.
+    malformations of infancy and childhood. Pediatr Clin North Am.               Otolaryngol Head Neck Surg. 2006;134:886–887.
+    1993;40:1177–1200.                                                       89. Martellotta F, Berretta M, Vaccher E, et al. AIDS-related Kaposi’s
+68. Hunzeker CM, Geronemus RG. Treatment of superficial infantile                sarcoma: state of the art and therapeutic strategies. Curr HIV Res.
+    hemangiomas of the eyelid using the 595-nm pulsed dye laser.                 2009;7:634–638.
+    Dermatol Surg. 2010;36:590–597.
+69. Li L, Zeng XQ, Li YH. Digital subtraction angiography-guided
+    foam sclerotherapy of peripheral venous malformations. Am J
+    Roentgenol. 2010;194:W439–W444.

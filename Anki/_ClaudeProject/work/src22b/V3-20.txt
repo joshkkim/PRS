@@ -1,0 +1,448 @@
+[p651] 520 CHAPTER 20 • Repair of bilateral cleft lip SECTION I
+[p651] obvious with growth. Symmetry is the one advantage a bilateral cleft lip has over its unilateral counterpart. 2. Secure muscular continuity. Construction of a complete
+[p651] oral ring permits normal labial function, eliminates lateral bulges, and minimizes philtral distortion and interalar widening. 3. Design the philtral ﬂap of proper size and shape. The
+[p651] philtrum rapidly elongates and widens, particularly at the columellar–labial junction. 4. Construct the median tubercle using lateral vermilion–
+[p651] mucosal elements. There is no white roll in the prolabium. Retained vermilion lacks normal coloration and fails to grow to full height. 5. Position the slumped/splayed lower lateral cartilages and
+[p651] sculpt excess soft tissue in the nasal tip and columella. These maneuvers are necessary to establish normal nasal projection and columellar length/width.
+[p651] Principles 1–4 required deﬁnition, interpretation, and conﬁrmation. Principle 5, primary correction of the nasal deformity, is a fundamental change in surgical strategy. The so-called “absent columella” is an illusion; nearby labial tissue need not be recruited to build it. “The columella is in the nose” became the battle cry of the senior author. The columella can be exposed by anatomic positioning and ﬁxation of the lower lateral cartilages and sculpting expanded skin in the soft triangles and upper columella.4
+[p651] Third and fourth dimensions
+[p651] Analogous to a sculptor working in marble, the surgeon must construct three-dimensional nasolabial features in ﬂesh. Unlike sculpture in stone, the repaired bilateral lip and nasal deformity change with time – there will be normal growth, as well as abnormal alterations of these features. The nasolabial stigmata are attributable to the three-dimensional primary repair and the subsequent fourth-dimensional distortions.
+[p651] Farkas and colleagues used direct anthropometry to document the normal patterns of nasolabial growth in Caucasians from age 1 to 18 years.5 Fast-growing nasolabial features attain more than 75% of adult dimensions by age 5 years. For example, nasal height and width develop early, reaching a mean of 77% and 87% of adult size, respectively, by this age. All labial landmarks grow rapidly, reaching approximately 90% of adult proportions by age 5 years. In contrast, tip protrusion and columellar length are slow-growing features; they reach a mean of only two-thirds of adult size by 5 years of age. These differences in nasolabial growth explain the well-recognized nasal deformities and labial misproportions of a repaired bilateral cleft lip. The fast-growing features become overly long or too wide, particularly the interalar and philtral width. In an early study of a small number of patients, it was determined that from time of initial closure to age 5 years, the philtrum widened by a factor of 2.5 at the top and expanded twofold between the peaks of Cupid’s bow.3 In contrast, nasal tip protrusion and columellar length remain abnormally short following conventional bilateral labial repair.
+[p651] Applying a posteriori reasoning, the nasolabial features programmed for rapid growth in early childhood must be crafted on a small scale; slow-growing features should be made slightly larger than the normal dimensions for an infant. Construction of the median tubercle is the exception. This normally fast-growing feature reaches 87% of adult height by
+[p651] 
+[p651] age 5 years, but after bilateral cleft lip repair, the tubercle lags behind. Therefore, it must be fashioned to be as full as possible, anticipating insufﬁcient growth.2,6,7 Central incisal show is also an unpredictable factor in the fourth dimension. Despite the surgeon’s effort to craft a full median tubercle, augmentation may be necessary after eruption of the permanent central incisors and after the maxilla is in normal sagittal position.
+[p651] Presentation
+[p651] The prevalence of bilateral labial clefting in fetal life is different from the postnatal occurrence. Many fetuses with a cleft are nonviable because of other anomalies (cardiac, neurological, renal, or skeletal), aneuploidy, and spontaneous loss (terathanasia). At birth, only 10% of neonates with a cleft lip/ palate have associated anomalies; the frequency is higher in neonates with isolated cleft palate.
+[p651] Infants with bilateral cleft lip/palate are more likely to be syndromic; the most common disorders are van der Woude, CHARGE, and ectodermal dysplasias. Early diagnosis of a syndrome is critical because it may impact the sequence of surgical management.
+[p651] In the senior author’s practice, bilateral cleft lip comprises one-third of all cleft types. Bilateral cleft lip presents in three major anatomic forms: bilateral symmetric complete (50%); bilateral symmetric incomplete (25%); and bilateral asymmetric (complete/incomplete) (25%).45 The extent of the palatal cleft usually corresponds to the severity of the labial clefts. Bilateral complete cleft of the primary palate (lip and alveolus) is almost always associated with a bilateral complete cleft of the secondary palate. Bilateral symmetric incomplete cleft lip is typically seen with minor or absent notching of the alveolar ridge and an intact secondary palate. There is more variation in palatal clefting in the asymmetric bilateral forms: the palate can be either bilateral complete or unilateral complete on the major side.
+[p651] Terminology for the contralateral bilateral asymmetric cleft lip requires further reﬁnement. In general, the term “incomplete” cleft lip usually denotes that there is cutaneous continuity between the medial (nasomedial process) and the lateral (maxillary process). Incomplete cleft lip presents in a spectrum. At the severe end, a thin cutaneous band some would argue constitutes a “complete” cleft lip. At the other end of the spectrum are the lesser-forms of incomplete cleft lip. Yuzuriha and Mulliken classiﬁed and deﬁned these as minor-form, microform, and mini-microform as determined by the degree of disruption at the vermilion–cutaneous junction.46
+[p651] Minor-form cleft lip extends 3–5 mm above the normal
+[p651] Cupid’s bow peak, 50% or less of the normal cutaneous labial height. Other features are: deﬁcient vermilion on medial side of the cleft; cutaneous groove and muscular depression; hypoplastic median tubercle; and minor nasal deformity.
+[p651] Microform cleft lip is characterized by a notched
+[p651] vermilion–cutaneous junction with an elevated Cupid’s bow peak less than 3 mm above normal. The other features are the same as in a minor-form, but less obvious. Nasal deformities include: small depression of the sill, slightly slumped alar genu, and 1–2 mm lateral displacement (and often under-rotation) of the alar base.
+[p651] Access the Historical Perspective section online at Elsevier eBooks+
+[p652] Historical perspective
+[p652] The premaxilla
+[p652] The projecting premaxilla has long been the stumbling block to closure of the bilateral complete cleft lip. From the Renaissance until the early twentieth century, aggressive surgeons would resect the protruding intermaxillary bone, either shifting cutaneous prolabium upward to elongate the columella or excising it altogether. To retrude the premaxilla, Simon introduced the technique of paring the edges of the prolabium and constructing bilateral labial adhesions. His method is the source of the dubious eponym “Simonart’s bands”.8 Premaxillary “set-back” by vomerine resection was described in the nineteenth century and continued to be practiced well into the twentieth century by Veau,9 Brown, McDowell and Byars,1 Browne,10 Cronin,11 and Monroe.12 The history of this procedure is detailed by Millard in Vol. II of Cleft Craft.13
+[p652] Desault in the late eighteenth century described the use of compressive linen bandages to force the premaxilla backward. These clumsy headcaps and compressive contrivances presaged the development of passive (removable) and later active (ﬁxed) dentofacial orthopedics in the latter half of the twentieth century.
+[p652] Labial closure
+[p652] Techniques for labial repair of the bilateral deformity were adapted from those used for the more common unilateral cleft lip. Textbooks and articles well into the mid-twentieth century recommended staged bilateral repair: one side of the cleft (usually the widest) and then the other side. Conspicuous asymmetry was the predictable result. Surgeons believed that the diminutive prolabial element lacked the potential for full growth, and, therefore, had to be lengthened. Thus, various techniques employing rectangular lateral labial ﬂaps inserted beneath the cutaneous prolabium were described by König, Hagedorn and Mirault, and later by Barsky.13 Insertion of cutaneous lip below the prolabial ﬂap resulted in an unnaturally long lip; this iatrogenic deformity was not well appreciated until the mid-twentieth century. Alternatively, triangular ﬂaps from the lateral labial elements were interdigitated into the prolabial segment to increase philtral height.1,14–18 LeMesurier transposed bilateral quadrilateral ﬂaps below the prolabium; however, later he utilized the entire prolabium without interdigitating ﬂaps.19 All these methods resulted in curious geometric labial scars (which were often asymmetrical, especially if one side was closed ﬁrst), a vertically long lip, and a tight lip from side to side. In time, surgeons began to recognize that the philtrum has a remarkable capacity for vertical growth once it is attached to the lateral labial elements.20–22 Minor variations on a straight-line type (Veau III) labial closure became the standard design.11,23 Although this method diminished elongation of the central lip, the result was typically an abnormally wide, shield- or keystone-shaped philtrum. This was attributed to a failure to attain muscular continuity and to properly design the philtral ﬂap in expectation of growth, especially in the transverse dimension.3
+[p652] How to form the median tubercle is a longstanding dispute. The alternatives are to preserve the prolabial vermilion (resulting in a scar on each side of the median tubercle), retain
+[p652] 
+[p652] Historical perspective 520.e1
+[p652] a tiny strip of central vermilion, or excise it completely and build the tubercle from lateral vermilion–mucosal ﬂaps. If the prolabial vermilion–mucosa is conserved, the free margins of the lateral labial elements tend to hang like swags, ﬂanking a deﬁcient median tubercle that is covered by a thin strip of vermilion and exposed chapped mucosa (“whistling lip deformity”). In proﬁle, the upper lip is ﬂat or convex, lacking a pout. The abnormal contour is further accentuated by an everted lower lip and weak chin. This “cleft lip lower lip deformity” is caused by the child’s struggle to obtain bilabial closure over a protrusive, retroclined, and vertically elongated premaxilla.24
+[p652] Muscular closure
+[p652] Little attention was given to closure of the orbicularis oris muscle until the middle half of the twentieth century; the early advocates were Schultz,20 Browne,10 and Glover and Newcomb.25 Manchester held to the traditional belief that joining muscle from the lateral elements across the midline would inhibit premaxillary growth.26 He sutured the orbicularis oris muscle to the central subcutaneous tissue to minimize tension on the premaxilla. Without muscular continuity, a bulge appears on each side of the lip whenever the child puckers. Primary muscular closure is necessary to minimize fourth-dimensional distortions, especially lateral drift of the alar bases and widening of the philtrum. Perhaps equally important, the child is unhappy about being unable to whistle.
+[p652] With increasing attention to muscular closure in the unilateral deformity, reports began to underscore the importance of orbicularis oris repair in bilateral clefts.13,27–31
+[p652] Nasal inattention
+[p652] Surgeons focused on closure of the bilateral labial cleft and postponed correction of the nasal deformity. Possibly, they were fearful of risking the philtral blood supply or there was concern that manipulation of the nasal cartilages would interfere with growth. The most likely reason was that the short (“absent”) columella was intimidating. Surgeons conceded to the complexity of the bilateral nasal deformity.
+[p652] Bilateral labial closure produces and accentuates the bilateral cleft lip nasal deformity. The nasal tip is overly broad. The medial crura are pulled into an inferoposterior position; this further dislocates the splayed alar domes and causes the genua to buckle (“recurvatum” deformity) and the alae nasi to ﬂare (“cat’s knees” deformity). The caudal margin of the drooping lower lateral cartilages protrudes into the lateral vestibules producing an oblique ridge or web. Without amends for the vertically long lateral labial elements and normal muscular attachments to the alar bases, an unnatural elevation of the alae nasi occurs, becoming more pronounced when the child smiles.32 In short, conventional bilateral labial repair worsens the nasal deformity. Furthermore, the deformed and displaced lower lateral cartilages are difﬁcult to correct secondarily.3
+[p652] Secondary nasal correction
+[p652] Numerous secondary procedures were devised to elongate the “short columella”.33 The two major technical strategies curiously were published in 1958. The ﬁrst in print, the Cronin method, involves rotating bipedicled strap ﬂaps from
+[p653] 520.e2 SECTION I CHAPTER 20 • Repair of bilateral cleft lip
+[p653] the nostril sills.34 This procedure results in modest columellar length, and a tendency for loss of the initial gain in height. The second method is the forked ﬂap procedure, devised and popularized by Millard.13,35 There are two variations on the forked ﬂap theme. For infants with a wide prolabium, the tines of the forked ﬂap are transposed directly into the columella or banked below the sills and “cashed in” later in early childhood. Alternatively, if the prolabium is relatively narrow, Millard preferred three-stage columellar lengthening: (1) bilateral labial adhesions to expand the prolabium; (2) elevating, rotating, and banking the tines while narrowing the philtrum (around age 18 months); (3) retrieval of the prolabial prongs and elevation, along with the medial crura, to lengthen the columella (at age 2 years).
+[p653] Millard’s forked ﬂap, like all secondary procedures, causes tertiary distortions that are characteristic of the particular technique.4 Most secondary methods introduce a nexus of scars across the columellar–labial junction. This causes a transverse nasolabial crease that deepens with smiling and is difﬁcult to surgically correct. Secondary recruitment of tines from each side of the philtrum in an older child usually results in thickened and wide philtral scars. The circumferential philtral scar causes a bulge rather than a dimple. Even in skilled hands, the forked ﬂap procedure results in an unusual-appearing nose: (1) rectangular columella with a broad base and absent waist; (2) sharp columellar–labial angle; (3) abnormally elongated/enlarged nostrils; (4) columellar over-elongation with a disproportionate ratio of nostril length to nasal tip; and (5) downward drift of the columellar base.4,36,37 The medial crura becomes unnaturally positioned in the nasal tip, resulting in a slight break at the columellar–lobular junction. Thus, some surgeons began to wonder whether labial skin belongs in the columella, while others questioned whether the columella was deﬁcient at all. About this time, nasal correction during repair of unilateral cleft lip was becoming more credible. Maybe it would be possible to correct the nasal deformity along with the bilateral labial closure?
+[p653] Primary repair of the bilateral cleft lip nasal deformity
+[p653] Nasal dissection of stillborn infants with bilateral labial clefting revealed that the alar domes and middle crura are splayed and subluxed from their normal moorings to the upper lateral cartilages.32 The columella only appears short because of the malpositioned lower lateral cartilages. Moreover, the investing domal skin is expanded; there is no reason to bring in more tissue. Broadbent and Woolf described a case of primary medial advancement of the alar domes combined with excision of skin from the broad nasal tip.38 But it was McComb who led the advance toward primary columellar elongation. Initially, he tried elevating a forked ﬂap, followed by second-stage labial closure.39 He published an assessment 11 years later, including measurements of columellar growth.40 By this time, however, he was disenchanted with the strategy and presented a new two-stage technique for columellar construction using the tissue in the splayed nasal tip for repair –
+[p653] 
+[p653] without a forked ﬂap.37 In the ﬁrst stage, an external incision (“ﬂying bird”) opened the nasal tip in order to appose and suspend the splayed genua. His tip incision, which extended almost to the columellar base, was closed V-to-Y fashion, thus shifting the alar margin into the tip and lengthening the upper columella. Long bilateral labial adhesions were part of his ﬁrst operation; one month later, the lip was reentered for deﬁnitive repair. The columellae looked near normal in McComb’s longitudinal assessment at 4 years,41 and equally good at 18–19 years, although the slight depression caused by the nasal tip scar is noticeable.42
+[p653] The senior author was also focused on early positioning of the lower lateral cartilages. Overly inﬂuenced by Millard’s teachings, he banked the tines of the forked ﬂap below the sills during bilateral labial repair. The second stage was a critical departure from Millard, transposing the banked tines intranasally to allow the genua and medial crura to ascend. A vertical nasal tip incision was used to appose the domes, and the lateral crura were suspended to the upper laterals through bilateral rim incisions. Anthropometric measurements in these children showed that nasal length, tip protrusion, and columellar length were within normal limits.4 But the interalar dimension was overly wide, the mid-columella was broad, and the upper lip was too long. The alar domes often buckled slightly, and there were two instances of nostril stenosis related to the intranasal transposition of the tines. By 1987, it had become obvious that prolabial tines were unnecessary, and the vertical incision in the nasal tip was also abandoned. Primary columellar lengthening and normal nasal tip projection were achieved solely by apposition of the genua, elevation and ﬁxation of the lower lateral cartilages to the ipsilateral upper lateral cartilages, and the sculpting of tissue from the soft triangles and upper portion of the columella.4,32
+[p653] Other surgeons were also on the trail to primary repair of the primary palate. Trott and Mohan were working in Malaysia, where socioeconomic factors made multistaged bilateral cleft lip repair impractical. They devised a single-stage nasolabial repair using an open rhinoplastic exposure of the dislocated lower lateral cartilages.43 The prolabial–columellar ﬂap survives on the paired columellar arteries and is dissected on the ventral surface of the medial–middle crura. Cutting and associates described another variation on the open-tip approach following pre-surgical stretching to elongate the columella and nasal lining.44 The Cutting prolabial–columellar ﬂap is incised along the membranous septum, leaving the medial– middle crura in the ﬂap; the genua and medial crura are apposed by transﬁxion mattress sutures.
+[p653] McComb offered a delightful anatomic explanation for the diminutive columella: “… it has been unzipped and its component parts lie within the broad nasal tip”.37 The old techniques that involved secondary recruitment of prolabial skin into the columella were wrong. The lower lateral cartilages should be placed and ﬁxed in anatomic position followed by trimming and redraping the soft tissues of the nasal tip. No longer would columellae be overly elongated with (often hair-bearing) labial skin, nor would the nasolabial junction be transgressed by a scar that encircled the philtrum.
+[p654] Mini-microform cleft lip is distinguished by a disruption
+[p654] of the white roll (vermilion–cutaneous junction) without elevation of the Cupid’s bow peak with usually a notch at the free mucosal margin. Muscular depression (particularly below the nostril sill) is variable, as is the cleft nasal deformity. This detailed subcategorization of the contralateral side in an asymmetrical bilateral cleft lip is important because the extent of vermilion–cutaneous disjunction determines the operative strategy. Synchronous bilateral nasolabial repair is indicated for a contralateral incomplete cleft lip, including a minor-form. Correction of a contralateral microform or mini-microform is usually deferred until closure on the greater side. The type of contralateral (lesser-form) cleft lip not only guides the primary repair, but it also foretells what revisions are likely to be necessary (Fig. 20.1).45
+[p654] Preoperative dentofacial orthopedics
+[p654] Alignment of the three maxillary elements sets the skeletal stage for synchronous bilateral nasolabial repair. After retrusion and centralization of the premaxilla, the philtral ﬂap can be designed in proper proportions, the nasal tip cartilages can be anatomically positioned, and the alveolar clefts can be closed, which stabilizes the maxillary arch and usually eliminates oronasal ﬁstulas. Furthermore, premaxillary retropositioning minimizes the nasolabial distortions that occur during the rapid growth of early childhood.
+[p654] There are two dentofacial orthopedic strategies: passive and active. A passive molding plate is retained by undercuts and maintains the transverse width of the maxillary segments. An external force is needed to retract the premaxilla, such as adhesive tape from cheek to cheek or an elastic band attached to a headcap. Bilateral labial adhesions have been tried since the mid-nineteenth century; however, they often dehisce because of tension and the absence of prolabial muscle. Cutting and Grayson and colleagues popularized a more sophisticated version of a passive plate and taping called “nasoalveolar molding” (NAM).44,47,48 Their plate produces differential pressure on the maxillary segments by selective
+[p654] A B C
+[p654] Figure 20.1 Examples of asymmetrical bilateral cleft lip with a contralateral lesser-form. (A) Left complete and right minor-form. (B) Left complete and right microform. (C) Left incomplete and right mini-microform.
+[p654] 
+[p654] Preoperative dentofacial orthopedics 521
+[p654] reduction on the inner surfaces and addition of soft acrylic on the outer surfaces. After the alveolar gap is reduced to 5 mm, nasal molding begins. The nostrils are pushed upward by a bilobed acrylic nubbin on stainless steel prongs that are attached to the palatal plate. Denture material is added across the nasolabial junction and a vertical tape is placed from prolabium to appliance, to give a downward counterforce to the upward force applied to the nasal tips that stretch the columella. The premaxilla is gradually retracted by serial application of tape across the outrigger to the cheeks or to the labia. The parents change these tapes daily. The apparatus must be adjusted weekly to modify the alveolar molding plate so as to narrow the maxillary segments. Although usually effective, NAM is labor-intensive and slow. It does not expand the maxillary elements. Unless there is adequate space in the arch, the premaxilla will abut the labial surface of the segments.
+[p654] Complications with NAM include inﬂammation of the oral and nasal mucosa, blistering of the cheeks, trouble in feeding the infant, and difﬁculty in centralizing a badly torqued premaxilla. The skin of the columellar–labial junction can ulcerate if the horizontal prolabial band is too tight. Another potential risk is that the molding plate could become dislodged and obstruct the airway (infants are obligatory nasal breathers until about age 3 months). Because of this possibility, a 5 mm diameter hole is placed in the center of the molding plate.49
+[p654] The active-type dentofacial orthopedic device in current use is based on the prototypic design by Georgiade and associates,50 later reﬁned and popularized by Millard and Latham.51 The Latham appliance is constructed from a plaster cast of the upper jaw taken in the ofﬁce. In the past, the appliance was fabricated in London, ON, Canada. A local skilled prosthetist can also fabricate the custom device. The appliance is pinned to the maxillary shelves with the infant under general anesthesia. An elastic chain on each side is connected to a transvomerine wire that is looped under a roller in the posterior–superior section of the appliance and attached to cleats at the anterior edges of the maxillary plate. The parents turn the ratcheted screw daily to expand the anterior palatal segments. Visits are necessary at 1, 3, and 5 weeks to assure appropriate ﬁt and to adjust the bilateral elastic chains that retrocline the premaxilla. The process normally takes 6–8 weeks. The Latham appliance is effective in correcting premaxillary position in the sagittal
+[p655] 522 CHAPTER 20 • Repair of bilateral cleft lip SECTION I
+[p655] A
+[p655] DB DC
+[p655] Figure 20.2 (A) Latham appliance. (B) Prior to insertion of device. (C) Six weeks following dentofacial orthopedic manipulation.
+[p655] plane; the movement is more retroclination than retroposition. The appliance can also rectify premaxillary rotation through differential traction, although there is little effect on vertical position (Fig. 20.2).
+[p655] The merits of passive versus active dentofacial orthopedics continue to be debated by their proponents. Critics of active premaxillary orthopedics argue it causes midfacial retrusion.52,53 Adherents demonstrated no difference beyond expected inhibition of vertical and forward maxillary growth in children with repaired bilateral cleft lip/palate followed through the age of the mixed dentition.54 The possible deleterious effect of alveolar gingivoperiosteoplasty is also controversial.
+[p655] Traditional treatment protocols place undue emphasis on efforts to minimize inhibition of midfacial growth. Some degree of maxillary retrusion is an unavoidable consequence of closure of the cleft lip and cleft palate or both. The ﬁrst priorities should be nasolabial appearance and speech. Midfacial retrusion is predictably corrected by maxillary advancement
+[p655] 
+[p655] with the additional aesthetic beneﬁts to nasal, labial, and malar projection.
+[p655] Operative techniques
+[p655] Repair of a bilateral cleft lip and correction of the nasal deformity should be the ﬁrst case in the morning, and probably the only operation for that day. The surgeon must work slowly and deliberately, taking as much time as necessary, without distractions such as scheduled meetings, patients waiting in the clinic, and other obligations.
+[p655] The technical details for repair of a bilateral complete cleft lip and nasal deformity are given below, followed by modiﬁcations used for the major anatomic variants of bilateral cleft lip. The reader will note that descriptions of the procedures do not follow the usual sequence of marking, dissection, and closure. Instead, the operative steps are portrayed as they proceed, which often requires turning attention from the lip to the
+[p656] prn
+[p656] c
+[p656] sn
+[p656] al
+[p656] cphs
+[p656] cphi ls
+[p656] sto
+[p656] Figure 20.3 Markings for synchronous repair of bilateral cleft lip and nasal deformity. Open circles denote tattooed dots. Anthropometric points: pronasale (prn); highest point of columella nasi (c); subnasale (sn); ala nasi (al); crista philtri superior (cphs); crista philtri inferior (cphi); labiale superius (ls); stomion (sto).
+[p656] nose, then back to the lip, and ending with the ﬁnal touches to the nose. Some leeway in the sequence of the operation is possible, but in general this is not advisable until considerable experience is gained in these procedures.
+[p656] Bilateral cleft, complete cleft lip, and palate
+[p656] Markings
+[p656] A sharpened toothpick is used for drawing and the ink is brilliant green dye (tincture) rather than methylene blue dye (aqueous). The anatomic points are designated using the standard anthropometric initialisms (see Fig. 20.3).6 With the nostrils held upward with a double-ball retractor, ﬁrst draw the philtral ﬂap. Its dimensions are determined by the child’s age at repair (usually 5–6 months), and less so by ethnicity. Set the length of the philtral ﬂap (sn–ls) at 6–7 mm (normal male 11.4 ± 1.3 mm at 6–12 months); usually it is the same as the height of the cutaneous prolabium. If the prolabial element is overly long, the philtral ﬂap can be shortened slightly. The width of the philtral ﬂap is set at 2 mm at the columellar–labial junction (cphs–cphs) and 3.5–4 mm between the proposed Cupid’s bow peaks (cphi–cphi) (normal male 6.7 ± 1.0 mm at 6–12 months). The sides of the philtral ﬂap are drawn slightly concave in anticipation of slight bowing with growth. Flanking ﬂaps are included; these are de-epithelialized and will come to lie beneath the lateral labial ﬂaps in an effort to simulate philtral columns. Flanking ﬂaps also add width and increase the vascularity of the philtral ﬂap.
+[p656] The proposed Cupid’s bow peaks are carefully noted on the lateral labial elements and marked just atop the white roll above the vermilion–cutaneous junction. Locate these points so that there is medial extension of white roll to form the handle of the Cupid’s bow and sufﬁcient vermilion height to construct the median tubercle and raphe. Draw curvilinear lines at the juncture of the alar bases and lateral labial elements. Measure anthropometric dimensions and record before proceeding. Lidocaine with epinephrine is injected into the nose
+[p656] 
+[p656] Operative techniques 523
+[p656] Figure 20.4 Lateral labial elements dissected off maxilla in supraperiosteal plane, extending over the malar eminences.
+[p656] and labial segments, and after the conventional 5–7 minutes of waiting time, tattoo the critical points, including the vermilion–mucosal junctions, with tincture of brilliant green dye (Fig. 20.3).
+[p656] Labial dissection
+[p656] First, lightly score all labial lines. De-epithelialize the philtral ﬂanking ﬂaps, discard the extra prolabial skin, and elevate the philtral ﬂap (below the subcutaneous layers), approximating the anterior nasal spine. Leave ﬁbrous attachments to maintain the columellar–labial angle. Disjoin the lateral labial elements from the alar bases, and free the basilar ﬂaps from the piriform attachments by incision along the lower section of the vestibular cutaneo-mucosal junction.
+[p656] Extend the mucosal incisions distally along the gingivolabial sulcus to the premolar region. With a double hook on the muscular layer, widely dissect the lateral labial elements off the maxillae in the supraperiosteal plane. The nondominant ring ﬁnger is held on the infra-orbital rim (to protect the globe) as the dissection is further extended over the malar eminence (Fig. 20.4). Extensive release of the lateral labial segments is a critical maneuver so as to minimize tension at the muscular and cutaneous closure. Dissect the muscular layers in the subdermal and submucosal plane for 1 cm or a little farther if necessary (Fig. 20.5).
+[p656] Alveolar closure
+[p656] Release the lateral nasal mucosal ﬂaps from beneath the inferior turbinate, elevate the medial nasal mucosal ﬂaps from the premaxilla, and close the nasal ﬂoors. The premaxillary mucosal incisions are extended on each side and vertical incisions
+[p657] 524 CHAPTER 20 • Repair of bilateral cleft lip SECTION I
+[p657] are made in the facing gingiva of the lesser segments. Often digital pressure on the premaxilla is necessary to permit posterior and anterior alveolar gingivoperiosteal closure.
+[p657] Advance the alar base ﬂaps medially and join the inner edge to the anterior edge of the constructed nasal ﬂoor. Trim the thin strip of vermilion off the premaxillary mucosa and secure remaining mucosal ﬂange high to the premaxillary periosteum to construct the posterior side of the central gingivolabial sulcus (Fig. 20.6).
+[p657] Labial closure
+[p657] It is critical to emphasize advancement of the lateral labial elements during closure of the sulci. A back-cut is made at the distal end of the sulcal incision, and each sulcus is closed while the labial ﬂap is being pulled mesially with a double hook. The advanced lateral labial mucosa forms the anterior wall of the central gingivolabial sulcus.
+[p657] Appose the orbicular bundles (end-to-end), inferiorly to superiorly, using simple polydioxanone sutures. Prior to
+[p657] Trim the C-ﬂap on each side of the columellar base to 3–5 mm in length (Fig. 20.10A). Advance the alar bases medially, while rotating endonasally, and suturing side to end to the C-ﬂaps. Next, trim the tip of the alar base ﬂaps and close the sills. Place a “cinch suture” of polypropylene through the dermis of each alar base, passed under the philtral ﬂap, and tie to narrow the interalar dimension (al–al) to less than 25 mm (normal male 26 ± 1.4 mm at 6–12 months). The premaxillary sutures placed earlier are brought above the muscular layer, inserted through the alar bases (near the “cinch suture”), and tied. These sutures Figure 20.5 Dissection of orbicularis oris muscle bundles in subdermal and submucosal planes.
+[p657] A B
+[p657] Figure 20.6 (A) After completion of gingivoperiosteoplasty, redundant premaxillary vermilion is trimmed. (B) Remaining premaxillary mucosal ﬂange sutured to periosteum forming posterior wall of anterior gingivolabial sulcus.
+[p657] 
+[p657] completion of the muscular closure, a polydioxanone suture is placed on each side of the premaxilla and left untied. Suspend the uppermost muscular elements to the periosteum of the anterior nasal spine with a polypropylene suture (Fig. 20.7A).
+[p657] Construction of the median tubercle begins with placement of a ﬁne chromic suture, about 3 mm medial to the tattooed lateral Cupid’s bow peak-point, joining the white-roll–vermilion–mucosal ﬂaps in the midline (Fig. 20.7B). The excess vermilion–mucosa is successively trimmed on each side, and the ﬂaps are accurately aligned to form the median raphe. There is a natural inclination to save too much of the vermilion–mucosal ﬂaps, resulting in a furrowed raphe. Attention is next focused on nasal repair before insetting the philtral ﬂap.
+[p657] Nasal dissection and positioning the lower lateral cartilages
+[p657] Expose the slumped/splayed lower lateral cartilages through bilateral rim incisions (“semi-open” approach). Excise ﬁbrofatty tissue off the anterior surface of and between the cartilages, while your assistant places a cotton-tipped applicator on the mucosal underside for elevation. Continue dissection across the dorsal septum to expose the upper lateral cartilages (Fig. 20.8).
+[p657] With direct visualization, place a horizontal mattress suture of 4-0 polydioxanone (P2 reverse cutting needle, Ethicon, Somerville, NJ) between the genua and leave untied. Insert another mattress suture through the dorsal septum and then through the drooped lateral crus. Often it is necessary to place another suspension suture through the upper and lower lateral cartilages. Intranasal cotton-tipped applicators to support the genua and tent the nostrils facilitates inserting and tying these sutures (Fig. 20.9).
+[p658] A B
+[p658] Figure 20.7 (A) Apposition of orbicularis oris from inferior to superior; uppermost suture placed through periosteum of anterior nasal spine. (B) Lateral white-roll–vermilion– mucosal ﬂaps trimmed to construct median tubercle and Cupid’s bow.
+[p658] Figure 20.8 Lower lateral cartilages exposed through rim incisions. Cotton-tipped applicator elevates nostril and helps display genua.
+[p658] simulate the depressor alae nasi and also: (1) form the cymal shape of the sills; (2) prevent alar elevation with smiling; (3) minimize postoperative nasal widening (Fig. 20.10B).
+[p658] Final touches
+[p658] Insert the tip of the philtral ﬂap into the handle of Cupid’s bow. The leading edge of the lateral labial ﬂaps need not be trimmed before apposition to the philtral ﬂap. A little extra lateral labial tissue helps to simulate the columns. There should be no tension at the philtral closure, which is done with ﬁne, interrupted dermal and percutaneous sutures. Trim the cephalic margin of the labial ﬂaps, corresponding to the position and conﬁguration of the sills (Fig. 20.11). Closure of the labial ﬂaps to the sills proceeds laterally to medially.
+[p658] After anatomic positioning of the lower lateral cartilages, redundant domal skin in the soft triangles and in the upper columella becomes obvious. Excise this extra skin in a crescentic fashion from the leading edge of the rim incisions and extending inferiorly along each side of the columella (see Fig. 20.11).
+[p658] 
+[p658] Technical modiﬁcations for bilateral variations 525
+[p658] This resection narrows the nasal tip, deﬁnes and tapers the mid-columella, and elongates the nostrils. Apposition of the genua also accentuates the extra lining (oblique webbing) in the lateral vestibules. Lenticular excision on the cutaneous side of the intercartilaginous junction ﬂattens this lateral vestibular ridge (see Fig. 20.11, inset).
+[p658] Immediately document the postoperative nasolabial anthropometry and place in the child’s record (Fig. 20.12).6 The constructed columella (sn–c) is usually 5–6 mm, (normal male 4.7 ± 0.8 mm at 5 months). After the measurements, wrap a strip of ¼-inch Xeroform gauze around 19-gauge silicone tubing; cut and insert a 1-cm segment into each nostril. These vented “stents” are removed after 48 hours. Prolonged nostril splinting is difﬁcult to maintain, likely to damage the sills, and probably unnecessary.
+[p658] Postoperative care
+[p658] Tape a Logan bow to the cheeks: (1) to protect the labial repair and (2) to hold an iced-saline sponge over the wound for 24 hours postoperatively. The infant is discharged from the hospital on the second postoperative day. Instruct the parents in suture-line care and how to keep the nostrils clean. Remove the percutaneous sutures 6 days postoperatively under general anesthesia using mask induction and insufﬂation. Trim a ½-inch transverse Steri-Strip (3 M Health Care, St. Paul, MN) and place over the healing labial incisions; change the tape as needed for 6 weeks. Thereafter, the parents are instructed to perform digital massage (with Pedi-Mederma, Merz North America, Raleigh, NC) for several months and counseled about the importance of applying sunblock ointment (Fig. 20.13).
+[p658] Technical modiﬁcations for bilateral variations
+[p658] Late presentation of bilateral complete cleft lip/palate
+[p658] Dentofacial orthopedics may not be available or practical in emerging countries. Even in developed nations, a child with
+[p659] 526 CHAPTER 20 • Repair of bilateral cleft lip SECTION I
+[p659] B A
+[p659] A B
+[p659] Figure 20.10 (A) Columellar ﬂaps shortened and alar bases trimmed. Note bilateral sutures in premaxillary periosteum below alar bases – inserted prior to completion of muscular closure. (B) Alar base ﬂaps rotated endonasally and secured (side-to-end) to C-ﬂaps. Interalar distance narrowed with cinch suture. Right premaxillary suture to alar base is tied – note cymal-shaped conﬁguration (depression) of lateral sill.
+[p659] bilateral complete cleft lip/palate can present in late infancy, and by that age, the premaxilla is rigid and preoperative manipulation is not possible. Rather than attempt labial closure over a protrusive premaxilla, consider ostectomy and setback. There are two alternatives: (1) premaxillary set-back and nasolabial repair or (2) premaxillary set-back and palatoplasty. With careful attention to mucosal blood supply, premaxillary retropositioning can be done safely along with bilateral nasolabial closure. Another uncommon indication for set-back is partially successful dentofacial orthopedic preparation. Caution: After the mucosal incisions and elevation for gingivoperiosteoplasties and for resection of the premaxillary neck, only a bilateral narrow isthmus of septal mucosa nourishes the premaxilla. The second alternative, premaxillary set-back, gingivoperiosteoplasties, and palatoplasty, is the safer procedure. Consider this if the child is nearing age 1 year or older
+[p659] 
+[p659] Figure 20.9 Positioning dislocated and splayed lower lateral cartilages. (A) Apposition of genua with interdomal mattress suture. (B) Suspension over ipsilateral upper lateral cartilage with intercartilaginous mattress sutures.
+[p659] when speech is the ﬁrst priority. Bilateral nasolabial repair on a solid maxillary foundation is scheduled later.
+[p659] Primary premaxillary retropositioning is likely to accentuate midfacial retrusion; however, nasolabial appearance and speech take precedence. The majority of children with bilateral complete cleft lip/palate will need maxillary advancement.
+[p659] Binderoid bilateral complete cleft lip/palate
+[p659] Nasal features in this rare bilateral variant are: orbital hypotelorism, hypoplastic bony/cartilaginous elements (including short septum and absent anterior nasal spine), and conical columella. Labial features are: hypoplastic prolabium/premaxilla (with a single incisor) and thin vermilion in the lateral labial segments.55 The ﬂoppy premaxilla usually precludes an attempt at dentofacial orthopedic manipulation; furthermore,
+[p660] prn
+[p660] c
+[p660] sn
+[p660] al
+[p660] cphs
+[p660] cphi
+[p660] ls
+[p660] sto
+[p660] Figure 20.12 Completed bilateral complete cleft lip/nasal repair. Pronasale (prn); highest point of columella nasi (c); subnasale (sn); ala nasi (al); crista philtri superior (cphs); crista philtri inferior (cphi); labiale superius (ls); stomion (sto).
+[p660] it is often unnecessary because the premaxilla is mobile and not procumbent.
+[p660] Synchronous nasolabial repair is accomplished as described above, but with some slight differences. Sometimes the premaxilla is so small that alveolar gingivoperiosteoplasties cannot be accomplished during labial closure. If necessary, a passive palatal plate can be used to maintain anterior maxillary width following nasolabial closure. The philtral ﬂap need not be drawn overly small in either height or width; it will expand very little with growth. The interalar dimension is narrowed to slightly below age-matched normal because it will widen. Although the lower lateral cartilages are hypoplastic, they can be dissected, positioned, and secured (Fig. 20.14).
+[p660] Secondary procedures are likely in a patient with the binderoid variant. These include: dermal grafts to augment the
+[p660] 
+[p660] Technical modiﬁcations for bilateral variations 527
+[p660] Figure 20.11 Crescentic excision of expanded domal skin and lining extended into upper columella. Cyma-shaped resection of superior margin of lateral labial elements ﬁts curve of the alar base and sill. Lenticular excision of lateral vestibular web (inset).
+[p660] median tubercle and to widen the tapered columella; cartilage grafts to the nasal tip; maxillary advancement along with augmentation of the prenasal fossae; and a costochondral graft to build up the nasal dorsum and project the tip.55
+[p660] Bilateral complete cleft lip and intact secondary palate
+[p660] Bilateral complete cleft lip/alveolus with intact secondary palate is another rare form. The premaxilla is solid, thus obviating dentofacial orthopedics. If the premaxilla is not severely protrusive, synchronous nasolabial repair and closure of the posterior premaxillary cleft may be possible. If this strategy is chosen, alveolar gingivoperiosteoplasties are delayed in order to preserve premaxillary blood supply. But if the premaxilla is procumbent, consider a ﬁrst-stage premaxillary ostectomy and set-back, along with closure of the alveolar clefts, and repair of the defect at the anterior edge of the hard palate. Bilateral nasolabial repair can be done safely at the second stage later in infancy. The alternative plan is premaxillary set-back, bilateral nasolabial repair, and closure of the posterior premaxillary–palatal defect, leaving the facing edges of the alveolar clefts intact (to maintain blood supply to the premaxilla). The third strategy is premaxillary set-back, gingivoperiosteoplasties, nasolabial repair, and delayed closure of the premaxillary–palatal cleft (the latter is technically difﬁcult). Midfacial retrusion is unlikely following primary premaxillary set-back because the secondary palate is intact (Fig. 20.15).
+[p660] Bilateral incomplete cleft lip
+[p660] One-quarter of all double labial clefts are incomplete and most are symmetrical.45 Of all the bilateral variants, this is the most easily repaired. The design and execution are the same as for the bilateral complete form, including adjustments based on expected nasolabial changes with growth. Two technical considerations need to be underscored. The ﬁrst relates to construction of the median tubercle. Usually, the tubercle
+[p661] 528 CHAPTER 20 • Repair of bilateral cleft lip SECTION I
+[p661] A B C
+[p661] D E
+[p661] Figure 20.13 (A) Bilateral complete cleft lip/palate. (B) Following synchronous nasolabial repair at age 6 months. (C–E) At 4 months postoperative. Note columella/tip projection, hint of a philtral dimple, and normal columellar–labial angle.
+[p661] is formed with lateral white-roll–vermilion–mucosal ﬂaps. In the rare instance of a bilateral lesser-form (<50% of cutaneous labial height) and a prominent central white roll, the prolabial vermilion–mucosa may be utilized as the central segment. The next consideration is columellar length. Measure sn–c. If the length is normal for the infant’s age and the lower lateral cartilages are in normal position, it is unnecessary to position the cartilages and sculpt the tip. Also measure interalar width (al–al). Interalar narrowing is always needed as this dimension is overly wide and will increase with growth. If the columella is short and the alar domes are splayed, the lower laterals are apposed through the semi-open approach (Fig. 20.16).
+[p661] Bilateral asymmetric (complete/incomplete) cleft lip
+[p661] Symmetry – the ﬁrst principle of bilateral labial repair – is foremost in mind when planning and executing closure of an
+[p661] 
+[p661] Immediate postoperative anthropometry documents undercorrected fast-growing features and overcorrected slow-growing features compared with normal values
+[p661] Patient (7 months)
+[p661] Normal (6–12 months)
+[p661] Intra-operative
+[p661] n–sn 20.0a 26.9 ± 1.6
+[p661] al–al 24.5 25.4 ± 1.5
+[p661] sn–prn 10.5 9.7 ± 0.8
+[p661] sn–c 6.0a 4.7 ± 0.8
+[p661] cphs–cphs 1.5 NA
+[p661] cphi–cphi 4.5a 6.5 ± 1.1
+[p661] sn–ls 5.5a 10.7 ± 1.1
+[p661] sn–sto 11.2a 16.0 ± 0.8
+[p661] ls–sto 6.2 5.3 ± 1.4
+[p661] Normal values expressed as norm ± SD. aValues outside SD. SD, standard deviation; NA, not available.
+[p661] asymmetrical variant. An algorithm for timing and techniques for repair of asymmetrical bilateral cleft lip is shown in Fig. 20.17. If both greater and lesser side clefts are incomplete or the lesser side is a minor-form, synchronous bilateral repair is indicated. If the greater side is incomplete and the contralateral side is microform or mini-microform, ﬁrst repair the incomplete side.
+[p661] If the greater side is a complete cleft, begin with unilateral dentofacial orthopedics, followed by nasolabial adhesion and alveolar gingivoperiosteoplasty. This sequence converts the greater side from a complete to an incomplete cleft, thus leveling the surgical ﬁeld, and clarifying the options for the next stage. If the contralateral (lesser side) cleft lip is a minor-form or a severe incomplete, the second stage is simultaneous bilateral nasolabial repair. Technical maneuvers on the complete side must be exaggerated because the distortions and tensions are greater than on the incomplete side. Even if the lower lateral cartilage is in near-normal position on the incomplete side, use bilateral rim incisions and overcorrect the cartilage
+[p662] A B C
+[p662] D E F
+[p662] Figure 20.14 (A) Female infant with binderoid bilateral complete cleft lip/palate. (B) Floppy, deviated, diminutive premaxilla centralized by Latham device. (C) After synchronous repair. Note thin vermilion in lateral labial elements. Midline tip incision no longer used. (D–F) Appearance at age 5 years.
+[p662] on the complete side. There may be inequality of vermilion height at the junction forming the median raphe. This can be adjusted by a vermilion unilimb Z-plasty, usually with the triangular ﬂap designed on the lesser side vermilion (Fig. 20.18).
+[p662] If the contralateral side is a microform cleft, it is also best ﬁrst to narrow the complete side by preoperative dentofacial orthopedics and repair it either in one stage or two (after preliminary nasolabial adhesion) with alveolar gingivoperiosteoplasty. Observe the contralateral microform when designing the arc and position of the medial incision for rotation-advancement repair. Try to limit the incision at the columellar base and advancement of the lateral labial element so that the philtral suture line will match the conﬁguration of the contralateral microform. After the scar has remodeled, the contralateral microform is corrected using the double unilimb Z-plastic technique, including muscular apposition and dermal graft to augment the philtral ridge, and nasal correction.56 If the position of the contralateral microform cannot be matched by rotation-advancement on the greater side, synchronous bilateral repair is the best strategy to attain mirror-image symmetry.
+[p662] 
+[p662] Outcomes 529
+[p662] If the lesser side cleft is mini-microform, this can often be corrected by vertical lenticular excision, along with repair on the greater side, although nothing is lost by waiting. Nasolabial asymmetries between the greater and lesser sides can best be judged when the child is older. Augmentation of the median tubercle is almost always necessary. If the Cupid’s bow peak is too high on the repaired greater side, lower it (by unilimb Z-plasty) rather than adjust the mini-microform. Sometimes, a minor asymmetry of the nasal tip needs correction. Often a contralateral mini-microform cleft does not require attention.45
+[p662] Outcomes
+[p662] The cleft surgeon’s responsibility does not end with completion of nasolabial repair. Periodically assess the outcomes and, if possible, continue to do so until skeletal growth is complete. Only then can the surgeon understand changes in the fourth dimension, learn from these observations, and apply this knowledge to the next infant with bilateral cleft lip.
+[p663] 530 CHAPTER 20 • Repair of bilateral cleft lip SECTION I
+[p663] A B C
+[p663] D E F
+[p663] Intra-operative anthropometry: slow-growing nasal protrusion and columella were crafted larger than normal but just within 1 SD
+[p663] Patient (6 months)
+[p663] Intra-operative
+[p663] n–sn 21.0a 26.9 ± 1.6
+[p663] al–al 24.5 25.4 ± 1.5
+[p663] sn–prn 10.5 9.7 ± 0.8
+[p663] sn–c 5.0 4.7 ± 0.8
+[p663] cphs–cphs 2.1 NA
+[p663] cphi–cphi 4.5a 6.5 ± 1.1
+[p663] sn–ls 5.5a 10.7 ± 1.1
+[p663] sn–sto 13.0a 16.0 ± 0.8
+[p663] ls–sto 7.0a 5.3 ± 1.4
+[p663] Normal values expressed as norm ± SD. aValues outside SD. SD, standard deviation; NA, not available.
+[p663] Figure 20.15 (A) Female infant with bilateral complete cleft lip/alveolus (van der Woude syndrome). (B) Intact secondary palate. (C) Markings for synchronous repair at age 6 months. (D) Following premaxillary set-back, alveolar gingivoperiosteoplasties and nasolabial repair. Palato-premaxillary defect closed and lower labial sinuses excised in second stage. (E,F) Appearance at age 2 years.
+[p663] 
+[p663] Normal (6–12 months)
+[p664] A B C
+[p664] D E
+[p664] Figure 20.16 (A) Bilateral symmetrical incomplete cleft lip. (B) Markings for synchronous closure at age 6 months. (C) Following nasolabial repair. (D,E) Appearance at age 1.5 years.
+[p664] Photography
+[p664] Preoperative photographs are necessary for documentation. Images are unacceptable if taken when the child is on the operating table with the endotracheal tube in place. The surgeon must ﬁnd the time and have the patience to take preoperative frontal, submental, and lateral views of the infant. Intra-operative photographs taken after cutaneous markings and immediately after the repair are also useful. The standard angle for the submental view should align the nasal tip on a line sighted halfway between the medial canthi and eyebrows. The submental photograph is essential for assessment of nasal conﬁguration and symmetry. Images must be taken periodically during childhood, as well as before and after adolescent growth.
+[p664] Standardized photographs can be used for panel-assessment of repaired bilateral cleft lip.57 Although visual-perceptive analysis using a predetermined rating scale can be reliable, it is clumsy, time-consuming, and subjective.
+[p664] 
+[p664] Outcomes 531
+[p664] Intra-operative anthropometry: fast-growing features made smaller and slow-growing dimensions made larger than normal age/ sex-matched values
+[p664] Patient (6 months)
+[p664] Normal (6–12 months)
+[p664] Intra-operative
+[p664] n–sn 20.0a 27.0 ± 1.7
+[p664] al–al 24.5a 26.5 ± 1.4
+[p664] sn–prn 12.3a 9.1 ± 1.2
+[p664] sn–c 6.0a 4.3 ± 0.9
+[p664] cphs–cphs 2.0 NA
+[p664] cphi–cphi 5.0a 6.7 ± 1.0
+[p664] sn–ls 7.0a 11.4 ± 1.3
+[p664] sn–sto 14.5 15.8 ± 1.5
+[p664] ls–sto 7.0a 4.4 ± 1.0
+[p664] Normal values expressed as norm ± SD. aValues outside SD. SD, standard deviation; NA, not available.
+[p664] Revision rate
+[p664] Most surgeons keep a mental tally of the kinds of revisions that are necessary after cleft lip repairs. Documenting the types of secondary corrections guides the cleft surgeon to technical alterations during subsequent primary procedures. The surgeon’s goal is to minimize the number of revisions. For a repaired bilateral deformity, the cutaneous lip should never need to be reopened. The nasal cartilages may require repositioning, the mucosal free margin often must be adjusted, and, sometimes, nasal width has to be narrowed.
+[p664] Symmetry is the one major advantage of a bilateral complete cleft lip as compared to a unilateral complete cleft lip. Any nasolabial asymmetry following closure and further distortions with growth will become increasingly obvious before the child attends school. These asymmetries remain relatively unchanged during childhood, but they often become magniﬁed during adolescence. The kindergarten age is a good time to assess the child for revision.
+[p665] 532 CHAPTER 20 • Repair of bilateral cleft lip SECTION I
+[p665] Greater side Lesser side
+[p665] Incomplete Complete DFO Labial adhesion and GPP
+[p665] Minor-form
+[p665] Synchronous bilateral nasolabial repair Incomplete
+[p665] Complete DFO Labial adhesion and GPP
+[p665] Microform
+[p665] Incomplete Lesser side: delayed double unilimb Z-plasty
+[p665] Complete DFO Labial adhesion and GPP
+[p665] Mini-microform
+[p665] Incomplete
+[p665] Figure 20.17 Algorithm for correction of asymmetrical bilateral cleft lip (complete/incomplete) and contralateral incomplete or lesser-form cleft. DFO, dentofacial orthopedics; GPP, gingivoperiosteoplasty. (Modiﬁed from Yuzuriha S, Oh AK, Mulliken JB. Asymmetrical bilateral cleft lip: complete or incomplete and contralateral lesser defect (minor-form, microform, or mini-microform). Plast Reconstr Surg .2008;122:1494–1504.)
+[p665] In a study of 50 consecutive non-syndromic children (median age 5.4 years), the revision rate was 33% for those with bilateral complete cleft lip/palate as compared to 12% for those with bilateral complete cleft lip/alveolus and intact secondary palate.58 The most common labial revision was resuspension of prolapsed anterior gingivolabial mucosa. This problem has since been solved by trimming prolabial vermilion and securing the remaining mucosa to the premaxillary periosteum. Augmentation of a weak median tubercle with a dermis–fat graft is also common; this is usually done at the time of alveolar bone grafting (age 9–11 years). Using the posterior iliac donor site, a thick dermis–fat graft is easily taken along with harvest of cancellous bone.59
+[p665] 
+[p665] Type of repair
+[p665] Rotation-advancement
+[p665] Rotation-advancement
+[p665] Lesser side: immediate/delayed lenticular labial excision and nasal correction
+[p665] The most frequent nasal distortion in this early series was disproportionate widening of the interalar dimension; however, this rarely required correction during childhood. None of the children in this study required a secondary “columellar lengthening” or revision for an abnormally wide or long philtrum.
+[p665] Given preoperative asymmetry, the revision rate for asymmetrical bilateral cleft lip would be expected to differ slightly from that for the more common symmetrical complete forms. Indeed, our study showed the rate of nasolabial revision correlated with the degree of preoperative asymmetry between the greater and lesser sides.45 The lowest frequency of nasolabial revision was in the contralateral minor-form subgroup because symmetry is more likely achieved by synchronous
+[p666] A B
+[p666] C D
+[p666] Figure 20.18 (A) Asymmetrical bilateral cleft lip: right complete and left incomplete. (B) Bilateral complete cleft of secondary palate, submental view. (C,D) Age 6 years following ﬁrst-stage right labial adhesion/gingivoperiosteoplasty and second-stage synchronous nasolabial repair.
+[p666] bilateral correction. In contrast, the highest frequency of nasal and labial revision (usually on the greater side) was in the contralateral mini-microform subgroup. This outcome is predictable because the nearly normal conﬁguration of a mini-microform makes it more difﬁcult to attain primary symmetry. Conceptually, the complete/mini-microform type of bilateral cleft lip approaches the unilateral complete cleft lip deformity. In all of the contralateral lesser-forms, the most common labial deformity is a thin median tubercle, accentuated by a full mucosal free margin on the greater side. This deﬁciency of the tubercle can be explained by insufﬁcient mesodermal contribution from the lesser side.
+[p666] Reassessment of the frequency and types of nasolabial revisions must be undertaken after skeletal maturity. We analyzed the frequency of Le Fort I osteotomy and maxillary
+[p666] 
+[p666] Outcomes 533
+[p666] advancement in the major forms of bilateral cleft lip: 50% for bilateral incomplete or bilateral asymmetrical complete/ incomplete and 75% for bilateral complete cleft lip/palate.60 The high rate of maxillary advancement in our unit reﬂects our preference for operative correction for all patients with midfacial retrusion whatever the occlusal relationship. Le Fort I advancement is often combined with alloplastic onlay to the malar eminences to give a normal convex facial proﬁle. Attempts to compensate for a small degree of maxillary retrusion at the dental level results in a relatively ﬂat facial proﬁle.
+[p666] The need for secondary nasolabial correction is based on subjective criteria, determined by the surgeon’s opinion and often made in agreement with the family and the older patient. Cephalometry has long been used by dental specialists to document skeletal growth in children with repaired
+[p667] 534 CHAPTER 20 • Repair of bilateral cleft lip SECTION I
+[p667] A B C
+[p667] D
+[p667] E
+[p667] Figure 20.19 (A) Bilateral complete cleft lip/palate. (B) Submental view following closure. (C–E) Appearance at age 8 years. Note nasal protrusion and columellar length are longer than normal; nasal width and Cupid’s bow width are above normal.
+[p667] cleft lip/palate. Similar quantitative methodology is needed to permit assessment of nasolabial appearance during childhood and adolescence.
+[p667] Direct anthropometry
+[p667] Farkas was the ﬁrst to apply medical anthropometry to children with repaired bilateral cleft lip.61 His reference book is invaluable.62 It contains normative values for 28 nasal and 18 labial linear/angular measurements in a North American Caucasian population from birth (0–5 months and 6–12 months) and each year up to age 18. Direct anthropometry requires training, practice, and patience. The tools are a sliding Vernier caliper and a Castroviejo caliper. Locating the soft-tissue landmarks and measuring nasolabial dimensions are easily accomplished in a child older than 5 years, but difﬁcult to impossible in a younger child. Intra-operative anthropometry is used to assess severity of the deformity prior to the procedure and immediately after repair as a record of baseline nasolabial dimensions.6 In an analysis of 46 consecutive
+[p667] 
+[p667] Intra-operative anthropometry: note overcorrected nasal protrusion and columellar length; nasal width is narrower than normal
+[p667] Intra-operative Postoperative
+[p667] Normal (6–12 months)
+[p667] Patient (6 months)
+[p667] Patient (8 years)
+[p667] Normal (8 years)
+[p667] n–sn 22.0a 27.0 ± 1.7 44.0 42.1 ± 2.4
+[p667] al–al 26.0 26.5 ± 1.4 36.0a 29.8 ± 1.5
+[p667] sn–prn 15.0a 9.1 ± 1.2 17.7a 15.9 ± 1.3
+[p667] sn–c 7.0a 4.3 ± 0.9 10.5a 8.0 ± 1.1
+[p667] cphs–cphs 2.0 NA 7.7 NA
+[p667] cphi–cphi 4.0a 6.7 ± 1.0 10.4a 8.8 ± 1.1
+[p667] sn–ls 7.5a 11.4 ± 1.3 9.0a 14.0 ± 2.2
+[p667] sn–sto 16.5 15.8 ± 1.5 16.0a 19.7 ± 1.8
+[p667] ls–sto 7.0a 4.4 ± 1.0 7.8 8.0 ± 1.2
+[p667] Normal values expressed as norm ± SD. aValues outside SD. SD, standard deviation; NA, not available.
+[p667] repairs of bilateral complete cleft lip, intra-operative anthropometry conﬁrmed the strategy of design in three dimensions in anticipation of the fourth dimension. All fast-growing nasolabial features were set smaller than age and sex-matched normal infants. The only exception was central vermilion– mucosal height (median tubercle) that purposely was made overly full (on average 155% of normal). The slow-growing features – nasal protrusion and columellar height – were also constructed longer than normal, 130% and 167%, respectively.
+[p667] Direct anthropometry is repeated as the child grows and compared to normal values based on sex and age. In a retrospective longitudinal analysis of repaired bilateral cleft lip patients, serial anthropometric measurements were made in 66 Caucasian patients between the ages of 6 months and 15 years and compared to Farkas’s normal values.63 Serial inter-medial canthal distance (en–en) was initially overly wide but diminished during growth to within two standard deviations above the mean. Interalar width (al–al) was created narrow and hovered in the high normal range throughout adolescence. Columellar height (sn–c) and nasal projection (sn–prn) were constructed slightly long and
+[p668] A B C
+[p668] D E
+[p668] paralleled normal growth. Philtral height (sn–ls) was used to its full extent during repair and remained slightly short into late adolescence. The lower philtral width (cphi–cphi) was narrowed during repair, grew to within normal range in early childhood, and did not overly widen. Normative anthropometric values for lower philtral width (cphi–cphi) are given in the Farkas text, but columella–labial junction (cphs–cphs) was not assessed. Kim and Mulliken provided normal values for the missing cphs–cphs anthropometric datapoint with measurements of 454 nonsyndromic Caucasians age 1 year to adulthood.63 The upper philtral width (cphs–cphs) was crafted small and stayed below and paralleled cphi–cphi growth. The median tubercle (ls–sto) was designed excessively full and slowly normalized, but it often required secondary augmentation with a dermis–fat graft. An example of an 8-year-old boy with repaired bilateral complete cleft lip/palate is shown in Fig. 20.19 with intra-operative and postoperative anthropometry.
+[p668] Serial direct anthropometry in 32/48 patients with repaired bilateral incomplete cleft lip was compared to Farkas’s normative values.64 Females, African Americans, and Asians were excluded because of their small numbers, leaving 22 Caucasian males in the long-term study. Nasal measurements demonstrated: interalar dimension (al–al) widened in early childhood and followed line of normal growth thereafter; nasal tip protrusion (sn–prn) grew in parallel above the normal line; columellar height (sn–c) crossed the normal line in early childhood and remained slightly below into adulthood. Labial measurements
+[p668] 
+[p668] Outcomes 535
+[p668] Figure 20.20 (A) Infant with bilateral symmetric incomplete cleft lip. (B,C) Age 3 years following synchronous nasolabial repair. (D,E) Age 15.5 years.
+[p668] showed: Cupid’s bow width (cphi–cphi) was normal into late adolescence; upper philtral width (cphs–cphs) remained below the normal line; philtral height (sn–ls) stayed below the normal line; median tubercle (ls–sto) grew slowly, sometimes dropping below the normal line during adolescence; total labial height (sn–sto) closely approximated Farkas’s normal line throughout childhood and adolescence (Fig. 20.20).
+[p668] Normative anthropometric measures are needed for the major ethnic groups. Farkas’s book, in addition to Caucasian norms, includes data from Singapore for three age groups: 6 and 12 years (taken in school children) and 18 years (taken in army recruits and university students).62 Indian anthropometry from infancy to adulthood is also available.65 Kim and colleagues measured six nasolabial features in normal Korean children age 5 years and younger, and compared the mean values to 30 children who had a modiﬁed “Mulliken repair” for three variants of bilateral cleft lip.66 They found all nasolabial features were within two standard deviations of normal. Nasal tip protrusion and columellar length were below, whereas nasal width was slightly above, in normal age-matched Korean noses.
+[p668] Indirect anthropometry
+[p668] Photogrammetry
+[p668] Photogrammetry is the original type of indirect anthropometry. It eliminates any inaccuracies introduced in trying to measure
+[p669] 536 CHAPTER 20 • Repair of bilateral cleft lip SECTION I
+[p669] A
+[p669] Direct intra-operative anthropometric data on patient shown in Fig. 20.18 (age 6 months)
+[p669] Patient (6 months)
+[p669] Normal (6–12 months)
+[p669] Intra-operative
+[p669] n–sn 23.0a 26.9 ! 1.6
+[p669] al–al 24.0a 25.4 ! 1.5
+[p669] sn–prn 12.3a 9.7 ! 0.8
+[p669] sn–c 6.0a 4.7 ! 0.8
+[p669] cphs–cphs 2.0 NA
+[p669] cphi–cphi 4.0a 6.5 ! 1.1
+[p669] sn–ls 6.8a 10.7 ! 1.1
+[p669] sn–sto 13.4a 16.0 ! 0.8
+[p669] ls–sto 6.5 5.3 ! 1.4
+[p669] Normal values expressed as norm ! SD. aValues outside SD. SD, standard deviation; NA, not available.
+[p669] Intra-operative patient (5 months)
+[p669] Postoperative Patient (15 years)
+[p669] 26 42 44.1!3.4
+[p669] al–al
+[p669] 4 7.5 9.8!1.6
+[p669] sn–c
+[p669] cphs–cphs
+[p669] 2 7
+[p669] 4.3 11 13.0!2.1
+[p669] cphi–cphi
+[p669] 16.4!2.0 7.5 10
+[p669] sn–Is
+[p669] 17.2 23.8 26.1!2.5
+[p669] sn–sto
+[p669] 9.7 13.2 13.6!2.1
+[p669] Is–sto
+[p669] C
+[p669] Figure 20.21 Three-dimensional photogrammetry (Vectra 3D imaging system). Anthropometric points located on frontal and submental images. (A–B) Patient shown in Fig. 20.18. (C) Patient shown in Fig. 20.20.
+[p669] the lip and nose in a frightened or ﬁdgety child. However, measurements on two-dimensional photographs likely introduce errors due to magniﬁcation, variation in lighting, angulation, head position, and subject-to-camera distance. The magniﬁcation factor can be eliminated by including a standard metric in the photograph. Photogrammetry can only be used for linear measurements of certain nasolabial features, as well as for proportions and angles.67 Examples of photogrammetric assessment in 15 patients with bilateral complete cleft lip repaired by the
+[p669] 
+[p669] B
+[p669] Indirect anthropometry (3D photogrammetry) at age 6 years (same patient as shown in Fig. 20.18). Note changes in fast- and slow-growing features
+[p669] Postoperative Patient (6 years) Normal (6 years)
+[p669] n–sn 37.6 39.3 ! 2.7
+[p669] al–al 26.5 27.5 ! 1.3
+[p669] sn–prn 15.8a 14.5 ! 1.2
+[p669] sn–c L, 7.0; R, 6.4 7.5 ! 1.0
+[p669] cphs–cphs 3.2 NA
+[p669] cphi–cphi 6.7a 8.4 ! 1.3
+[p669] sn–ls 11.5a 12.6 ! 1.3
+[p669] sn–sto 20.3a 18.7 ! 1.7
+[p669] ls–sto 9.7 8.0 ! 1.1
+[p669] Normal values expressed as norm ! SD. aValues outside SD. SD, standard deviation; NA, not available.
+[p669] African-American Normal (Farkas) (Young adults)
+[p669] NA
+[p669] operative techniques described herein are found in a study by Kohout and colleagues.68 The ratio of columellar length (sn–c) to nasal tip protrusion (sn–prn), the two slow-growing dimensions, was 0.47 ± 0.08, close to the normal of 0.53 ± 0.02 at a mean age of 2 years. Rottgers and colleagues employed photogrammetry to analyze the columellar–labial angle in 85 bilateral cleft patients (64 complete and 21 incomplete clefts) over an average follow-up interval of 10 years.69 The angle in bilateral complete clefts was greater than in incomplete forms. While the angle narrowed with
+[p670] time in both groups, it remained greater than Farkas’s normative values. Possible explanations for this improvement in columellar–labial angle include growth of the anterior–caudal septum, increasing obliquity of the lip, or gradual maxillary retrusion.
+[p670] Liou and colleagues employed basilar photogrammetry to assess 22 young children with repaired bilateral complete cleft lip using the NAM protocol.70 They determined that columellar length decreased in the ﬁrst and second years postoperatively, then started to increase in the third year, but still lagged behind the normal length by 1.9 mm, whereas all other nasal dimensions increased signiﬁcantly. Lee and coworkers also used photogrammetry to assess children who had undergone the NAM protocol and primary “retrograde” nasal correction.71 They noted that columellar length was slightly less, but not statistically different, from a control group of children at an average age of 3 years.
+[p670] Morovic and Cutting adapted some elements of primary nasal correction described herein and used photogrammetry with intermedial canthal distance as the scaling standard.72 In 25 children, they calculated near-normal columellar length and tip projection, but nasal width, columellar width, and nasolabial angles were signiﬁcantly greater than the control values.
+[p670] Three-dimensional photogrammetry
+[p670] Three-dimensional photogrammetry is the most advanced way to quantitatively assess nasolabial appearance. Several
+[p670] Access the reference list online at Elsevier eBooks+
+[p670] 
+[p670] Conclusion 537
+[p670] systems are currently available, most commonly 3dMDface (3dMD, Atlanta, GA) and Vectra (Canﬁeld Imaging Systems, Fairﬁeld, NJ). The validity and reliability of these systems have been documented.73,74 Synchronized high-resolution digital cameras capture images in milliseconds. Software algorithms merge the different overlapping images into a single three-dimensional image that can be viewed, turned in any direction, and analyzed on a computer. Standard anthropometric points are easily located after the image is appropriately maneuvered and the nasolabial dimensions are recorded (Fig. 20.21). Furthermore, the digital images can be manipulated to calculate soft-tissue projection and produce a numeric value for mirror-image symmetry of the nose or lip.
+[p670] Conclusion
+[p670] Every year, a cleft lip/palate team will treat only a few children born with a bilateral deformity or a variant. Every infant with this defect deserves a cleft surgeon who has the requisite patience, precision, and passion to undertake the ﬁrst operation. Indeed, the primary procedure is the major determinant of the child’s appearance and ability to communicate. The cleft surgeon also has the obligation to care for and assess these children well into adulthood – this requires singular commitment.
+[p671] References
+[p671] 1. Brown JB, McDowell F, Byars LT. Double clefts of the lip. Surg
+[p671] Gynecol Obstet. 1947;85:20–29. 2. Mulliken JB. Bilateral cleft lip. Clin Plast Surg. 2004;31:209–220. 3. Mulliken JB. Principles and techniques of bilateral complete cleft
+[p671] lip repair. Plast Reconstr Surg. 1985;75:477–486. 4. Mulliken JB. Bilateral complete cleft lip and nasal deformity: An
+[p671] anthropometric analysis of staged to synchronous repair. Plast Reconstr Surg. 1995;96:9–23. 5. Farkas LG, Posnick JC, Hreczko TM, et%al. Growth patterns of the
+[p671] nasolabial region: A morphometric study. Cleft Palate Craniofac J. 1992;29:318–324. 6. Mulliken JB, Burvin R, Farkas LG. Repair of bilateral complete cleft
+[p671] lip: Intraoperative nasolabial anthropometry. Plast Reconstr Surg. 2001;107:307–314. 7. Mulliken JB. Primary repair of bilateral cleft lip and nasal
+[p671] deformity. Plast Reconstr Surg. 2001;108:181–194. 8. Gibson T. Gustav Simon (1824–1876): Simonart (s)(z) of the band?
+[p671] Br J Plast Surg. 1977;30:255–260. 9. Veau V. Operative treatment of complete double harelip. Ann Surg.
+[p671] 1922;76:143–156. 10. Browne D. Hare lip. Ann R Coll Surg Engl. 1949;5:169–187. 11. Cronin TD. Surgery of the double cleft lip and protruding
+[p671] premaxilla. Plast Reconstr Surg. 1957;19:389–400. 12. Monroe CW. Recession of the premaxilla in bilateral cleft lip and
+[p671] palate: A follow-up study. Plast Reconstr Surg. 1965;35:512–530. 13. Millard DR. Jr. Cleft Craft: The Evolution of Its Surgery. Vol. II.
+[p671] Boston, MA: Little, Brown; 1977. 14. Marks KM, Trevaskis AE, Payne MJ. Bilateral cleft lip repair. Plast
+[p671] Reconstr Surg. 1957;19:401–408. 15. Bauer TB, Trusler HM, Tondra JM. Changing concepts in the
+[p671] management of bilateral cleft lip deformities. Plast Reconstr Surg. 1959;24:321–332. 16. Wynn SK. Lateral ﬂap cleft lip surgery technique. Plast Reconstr
+[p671] Surg. 1960;26:509–520. 17. Berkeley WT. The concepts of unilateral repair applied to bilateral
+[p671] clefts of lip and nose. Plast Reconstr Surg. 1961;27:505–519. 18. Skoog T. The management of the bilateral cleft of the primary
+[p671] palate (lip and alveolus): I. General considerations and soft tissue repair. Plast Reconstr Surg. 1965;35:34–44. 19. LeMesurier AB. Hare-Lips and their Treatment. Baltimore, MD:
+[p671] Williams & Wilkins; 1962:120–143. 20. Schultz LW. Bilateral cleft lips. Plast Reconstr Surg. 1946;1:338–343. 21. Vaughan HS. The importance of the premaxilla and the philtrum in
+[p671] bilateral cleft lip. Plast Reconstr Surg. 1946;1:240–248. 22. Adams WM, Adams LH. Misuse of the prolabium in the repair of
+[p671] bilateral cleft lip. Plast Reconstr Surg. 1953;12:225–232. 23. Broadbent TR, Woolf RM. Bilateral cleft lip repairs: Review of 160
+[p671] cases and description of present management. Plast Reconstr Surg. 1972;50:36–41. 24. Pensler JM, Mulliken JB. The cleft lip-lower lip deformity. Plast
+[p671] Reconstr Surg. 1988;82:602–608. 25. Glover DM, Newcomb MR. Bilateral cleft lip repair and the ﬂoating
+[p671] premaxilla. Plast Reconstr Surg. 1961;28:365–377. 26. Manchester WM. The repair of bilateral cleft lip and palate. Br J
+[p671] Surg. 1965;52:878–882. 27. Millard DR. Closure of bilateral cleft lip and elongation of
+[p671] columella by two operations in infancy. Plast Reconstr Surg. 1971;47:324–331. 28. Duffy MM. Restoration of orbicularis oris muscle continuity in the
+[p671] repair of the bilateral cleft lip. Br J Plast Surg. 1971;24:48–56. 29. Randall P, Whitaker LA, LaRossa D. The importance of muscle
+[p671] reconstruction in primary and secondary cleft lip repair. Plast Reconstr Surg. 1974;54:316–323. 30. Rehrmann A. Construction of the upper lip, columella and
+[p671] orbicularis muscle in bilateral clefts. J Maxillofac Surg. 1975;3:2–6.
+[p671] 
+[p671] References 537.e1
+[p671] 31. Noordhoff MS. Bilateral cleft lip reconstruction. Plast Reconstr Surg.
+[p671] 1986;78:45–54. 32. Mulliken JB. Correction of the bilateral cleft lip nasal deformity:
+[p671] Evolution of a surgical concept. Cleft Palate Craniofac J. 1992;29:540–545. 33. Cronin TD, Upton J. Lengthening of the short columella associated
+[p671] with bilateral cleft lip. Ann Plast Surg. 1978;1:75–95. 34. Cronin TD. Lengthening columella by use of skin from nasal ﬂoor
+[p671] and alae. Plast Reconstr Surg. 1958;21:417–426. 35. Millard DR. Jr. Columella lengthening by a forked ﬂap. Plast
+[p671] Reconstr Surg. 1958;22:454–457. 36. Pigott RW. Aesthetic considerations related to repair of the bilateral
+[p671] cleft lip nasal deformity. Br J Plast Surg. 1988;41:593–607. 37. McComb H. Primary repair of the bilateral cleft lip nose: A 15-year
+[p671] review and a new treatment plan. Plast Reconstr Surg. 1990;86:882–889. 38. Broadbent TR, Woolf RM. Cleft lip nasal deformity. Ann Plast Surg.
+[p671] 1984;12:216–234. 39. McComb H. Primary repair of the bilateral cleft lip nose. Br J Plast
+[p671] Surg. 1975;28:262–267. 40. McComb H. Primary repair of the bilateral cleft lip nose: A 10-year
+[p671] review. Plast Reconstr Surg. 1986;77:701–713. 41. McComb H. Primary repair of the bilateral cleft lip nose: A 4-year
+[p671] review. Plast Reconstr Surg. 1994;94:37–47. 42. McComb HK. Primary repair of the bilateral cleft lip nose: A
+[p671] long-term follow-up. Plast Reconstr Surg. 2009;124:1610–1615. 43. Trott JA, Mohan N. A preliminary report on one stage open tip
+[p671] rhinoplasty at the time of lip repair in bilateral cleft lip and palate: The Alor Setar experience. Br J Plast Surg. 1993;46:215–222. 44. Cutting CB, Grayson BH, Brecht L, et%al. Presurgical columellar
+[p671] elongation and primary retrograde nasal reconstruction in one-stage bilateral cleft lip and nose repair. Plast Reconstr Surg. 1998;101:630–639. 45. Yuzuriha S, Oh AK, Mulliken JB. Asymmetrical bilateral cleft lip:
+[p671] Complete or incomplete and contralateral lesser defect (minorform, microform, or mini-microform). Plast Reconstr Surg. 2008;122:1494–1504. 46. Yuzuriha S, Mulliken JB. Minor-form, microform, and mini
+[p671] microform cleft lip: Anatomical features, operative techniques, and revisions. Plast Reconstr Surg. 2008;122:1485–1493. 47. Grayson BH, Santiago P, Brecht LE, et%al. Presurgical naso-alveolar
+[p671] molding in patients with cleft lip and palate. Cleft Palate Craniofac J. 1999;36:486–498. 48. Grayson BH, Cutting CB. Presurgical nasoalveolar orthopedic
+[p671] molding in primary correction of the nose, lip, and alveolus of infants born with unilateral and bilateral clefts. Cleft Palate Craniofac J. 2001;3:193–198. 49. Grayson BH, Maull D. Nasoalveolar molding for infants born with
+[p671] clefts of the lip, alveolus, and palate. Clin Plast Surg. 2004;31: 149–158. 50. Georgiade NG, Mason R, Riefkohl R, et%al. Preoperative positioning
+[p671] of the protruding premaxilla in the bilateral cleft lip patient. Plast Reconstr Surg. 1989;83:32–38. 51. Millard DR Jr, Latham RA. Improved primary surgical and dental
+[p671] treatment of clefts. Plast Reconstr Surg. 1990;86:856–871. 52. Henkel K-O, Gundlach KKH. Analysis of primary gingivo
+[p671] periosteoplasty in alveolar cleft repair. Part I: facial growth. J Craniomaxillofac Surg. 1997;25:266–269. 53. Berkowitz S, Mejia M, Bystrik A. A comparison of the Latham–
+[p671] Millard procedure with those of a conservative treatment approach for dental occlusion and facial aesthetics in unilateral and bilateral complete cleft lip and palate: part I. Dental occlusion. Plast Reconstr Surg. 2004;113:1–18. 54. Bitter K. Repair of bilateral cleft lip, alveolus and palate. Part 3:
+[p671] follow-up criteria and late results. J Craniomaxillofac Surg. 2001;29: 49–55. 55. Mulliken JB, Burvin R, Padwa BL. Binderoid complete cleft lip/
+[p671] palate. Plast Reconstr Surg. 2003;111:1000–1010.
+[p672] 537.e2 CHAPTER 20 • Repair of bilateral cleft lip SECTION I
+[p672] 56. Mulliken JB. Unilimb Z-plastic repair of microform cleft lip. Plast
+[p672] Reconstr Surg. 2005;116:1623–1632. 57. Lo L-J, Wong F-H, Mardini S, et%al. Assessment of bilateral cleft lip
+[p672] nose deformity: A comparison of results as judged by cleft surgeons and laypersons. Plast Reconstr Surg. 2002;110:733–741. 58. Mulliken JB, Wu JK, Padwa BL. Repair of bilateral cleft lip: Review,
+[p672] revisions, and reﬂections. J Craniofac Surg.. 2003;14:609–620. 59. Steinbacher DM, Padwa BL, Mulliken JB. Simultaneous harvesting
+[p672] cancellous iliac bone for alveolar cleft closure and dermis for augmentation of the median tubercle. Cleft Palate Craniofac J. 2009;46:295–298. 60. Good PM, Mulliken JB, Padwa BL. Frequency of Le Fort I
+[p672] osteotomy after repaired cleft lip/palate or cleft palate. Cleft Palate Craniofac J. 2007;44:396–401. 61. Farkas LG, Lindsay WK. Morphology of the adult face following
+[p672] repair of bilateral cleft lip and palate in childhood. Plast Reconstr Surg. 1971;47:25–32. 62. Farkas LG, ed. Anthropometry of the Head and Face. 2nd ed. New
+[p672] York, NY: Raven Press; 1994. 63. Kim DC, Mulliken JB. Direct anthropometry of repaired bilateral
+[p672] complete cleft lip: a long-term assessment. Plast Reconstr Surg. 2017;140:326e–332e. 64. Mulliken JB, Kim DC. Repair of bilateral incomplete cleft lip:
+[p672] Techniques and outcomes. Plast Reconstr Surg. 2013;14:609–620. 65. Khandekar B, Srinivasan S, Mokal N, et%al. Anthropometric analysis
+[p672] of lip–nose complex in Indian population. Indian J Plast Surg. 2005;38:128–131. 66. Kim S-K, Lee J-H, Lee K-C, et%al. Mulliken method of bilateral cleft
+[p672] lip repair: anthropometric evaluation. Plast Reconstr Surg. 2005;116:1243–1251.
+[p672] 
+[p672] 67. Farkas LG, Bryson W, Klotz J. Is photogrammetry of the face
+[p672] reliable? Plast Reconstr Surg. 1980;66:346–355. 68. Kohout MP, Monasterio Aljaro L, Farkas LG, et%al. Photogrammetric
+[p672] comparison of two methods for synchronous repair of bilateral cleft lip and nasal deformity. Plast Reconstr Surg. 1998;102:1339–1349. 69. Rottgers SA, Lim SY, Hall AM, Zurakowski D, Mulliken JB.
+[p672] Longitudinal photogrammetric analysis of the columellar-labial angle following primary repair of bilateral cleft lip and nasal deformity. Plast Reconstr Surg. 2017;139:1190–1199. 70. Liou EJ-W, Subramanian M, Chen PK. Progressive changes of
+[p672] columella length and nasal growth after nasoalveolar molding in bilateral cleft patients: A 3 year follow-up study. Plast Reconstr Surg. 2007;109:642–648. 71. Lee CT, Garﬁnkle JS, Warren SM, et%al. Nasoalveolar molding
+[p672] improves appearance of children with bilateral cleft lip–cleft palate. Plast Reconstr Surg. 2008;122:1131–1137. 72. Morovic CG, Cutting C. Combining the Cutting and Mulliken
+[p672] methods for primary repair of the bilateral cleft lip nose. Plast Reconstr Surg. 2005;116:1613–1619. 73. Weinberg SM, Naidoo S, Govier DP, et%al. Anthropometric precision
+[p672] and accuracy of digital three-dimensional photogrammetry: Comparing the Genex and 3dMD imaging systems with one another and with direct anthropometry. J Craniofac Surg. 2006;17:477–483. 74. Wong JY, Oh AK, Ohta E, et%al. Validity and reliability of
+[p672] craniofacial anthropometric measurements of 3D digital photogrammetric images. Cleft Palate Craniofac J. 2008;45:232–239.

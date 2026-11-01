@@ -1,0 +1,4573 @@
+[
+{
+"guid": "w>7QliSow8",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::#3 Scalpel Handle, Cutting / Dissecting, Skin Incision, Holds blades 10, 11, 15}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "wR)BJ.m=1j",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::# 4 Scalpel Handle, Cutting / Dissecting, Incising tough tissue, Holds blade 20}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "F/39w=<{8*",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::# 7 Scalpel handle, Cutting / Dissecting, Precise Incisions, holds blades 10, 11, 15}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "qX}Ci9WJlh",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::45 / Mixter / Right Angle Clamp / Kantrowitz Thoracic Clamp, Clamping / Occluding, Occluding vessels, passing ligatures}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "MD4Zg~8+Ea",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Adson Dressing Forceps, Grasping / Holding, Delicate tissue, dressings}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "$K:}CDrjZ",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Allis Forcep, Grasping / Holding, Grasp organ or tissue that is to be removed}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "NEEh[SvI0e",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Army-Navy Retractor / US Army, Exposing / Retracting, Hand held wound retractor}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "KigG1hydsA",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Babcock Forcep, Grasping / Holdling, Grasping delicate tissue such as bowel, fallopian tubes or vas deferens}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "gQJ`{1GW,M",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Bakes Common Duct Dilators, Probing / Dilating, To explore or dilate the common bile duct}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "y9/=*/BTy_",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Brown Dressing Forceps, Grasping / Holding, Delicate tissue}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "AH?NjQ)6#h",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Diethrich Bulldog clamp, Clamping / Occluding, Temporary occlusion of small peripheral blood vessels}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "w78h^KhK?f",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Castroviejo Micro Scissors, Cutting / Dissecting, For fine, delicate tissues, micro surgery}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "uL1ciwh9ba",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Codman Scissors, Cutting / Dissecting, Small area dissection, such as hand surgery}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "HH~E<jF[u|",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Crile Hemostatic Clamp, Clamping / Occluding, Clamping vessels or tissue, tagging suture}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "x.^4oc([_;",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Curved Mayo Scissors, Cutting / Dissecting, Excising tough tissues such as bone or skin}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "c+zA0JUL-_",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Cushing Vein Retractor, Exposing / Retracting, Retracting blood vessels}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "Eb/0t%,D!K",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Davidson Scapula Retractor, Exposing / Retracting, Retracting the scapula during a thoracotomy}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "cc}F2gEAH+",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::DeBakey Tissue Forceps, Grasping / Holding, Grasping tissue, most popular \"pick-ups\"}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "Ls<2r;Q2w|",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Ferris Smith (Big ugly) Tissue Forceps, Grasping / Holding, Grasping tough tissue or bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "dsxOCK0_}T",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Forrester Ring Forceps, Grasping / Holding, Grasping tissue, holding a raytec to make a sponge stick}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "zFo};%jq8e",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Frazier Suction Tip, Suctioning / Aspirating, Used in small confined areas such as ENT and Neuro}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "xCxvyeGT.C",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Freer Elevator, Cutting / Dissecting, Elevating the septum, periostium, or plaque from vessel walls}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "i[ZaAmrbhR",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Gelpi retractor, Exposing / Retracting, Self retaining superficial wound retractor}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "n-vA/M[0U]",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Gemini Clamp, Clamping / Occluding, Occluding small delicate vessels or tissues}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "rJwsA`0$q:",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Graves Vaginal Speculum, Exposing / Retracting, Exposing the vaginal walls}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "fFiw[UMZ,d",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Green Retractor, Exposing / Retracting, Exposing superficial wounds, common in Thyroid surgery}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "i0y_a^SJQu",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Curved Halstead Hemostat ( Mosquito )/Snap/Stat, Clamping / Occluding, Occlusion of small delicate structures}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "k_Gd7x$yMl",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Heaney Needle Holder, Suturing, Approximating around curved tissues (used in OB GYN)}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "FC=.[HU#G7",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Heiss Spring Retractor, Exposing / Retracting, Retracting skin during hand surgery}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "HN>,[4_N-(",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Harrington (Sweat Heart) Retractor, Exposing / Retracting, Exposing deep abdominal wounds, commonly used to retract the liver}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "r.uJO0xb()",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Hulka Manipulator, Holding / Grasping, Grasping the cervix, cervical / uterine measurement}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "NP+G*$fa36",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Jorgenson Scissors, Cutting / Dissecting, Cutting heavy tissue, used in OB GYN}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "ick9jYb)Yn",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Kelley Hemostatic Clamp, Clamping / Occluding, Clamping vessels or tissues}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "N13x,nwt/9",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Kocker / Ochsner Forceps, Holding / Grasping, Grasping heavy tissue such as bone or fascia}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "bR(QX89~8s",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Leksell Rongeur , Cutting / Dissecting, Cutting or \"biting\" bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "o#x8Nv++P)",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Lewin Bone Clamp, Clamping / Occluding, Clamping of bone fragments}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "L|],q0nYFn",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Long Metz enbaum Scissors, Cutting / Dissecting, Cutting or dissecting of fine tissues deep in a wound}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "B[uAwM/zl}",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Malleable or Ribbon Retractor, Exposing / Retracting, To expose wound, bends to needed angles}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "A0emX1t[p}",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Mayo-Hegar Needle Driver , Suturing, Approximation of heavy tissues with heavy needles}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "D!|3]$I|N3",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1:: Metz enbaum Scissors, Cutting / Dissecting, To cut or dissect fine tissue, commonly used and comes in many lengths}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "DgSaWNWa[<",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::MGH or Lahey Forceps (Massachusetts General Hospital), Holding / Grasping, Grasping tissues to be excised, common in OB GYN and breast oncology}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "O.mf?.XTU<",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Parker or Sistrunk Retractor, Exposing / Retracting, Retracing superficial wounds}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "rEsTyuH|=k",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Pennington Forceps, Holding / Grasping, common in intestinal surgery and cesarean sections, *Not to be confused with Duvals!}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "i~IK/$irVJ",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Pool Suction with Guard, Atraumatic suction, used mostly in abdominal surgery (washing out the abdomen, won't pull on tissue)}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "P=E-$E>#$F",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Potts Smith Scissors, Cutting / Dissecting, Extending the incision of blood vessels, comes in many degrees}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "OGK->8PxF,",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Putti Bone Rasp, Cutting / Dissecting, Smoothing surface of bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "dsl[K]wpiS",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Straight Rankin Hemostatic Clamp, Clamping / Occluding, Occluding vessels or tissues}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "j4g<3@:>7g",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Rat Tooth Tissue Forceps, Grasping / Holding, To hold heavy to medium tissue, used in wound approximation}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "AXoz0U6v(f",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Richardson Retractors (Large versions typically referred to as Kelly Retractors), Exposing / Retracting, To retract wound, comes in many different blade s",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "t9dY/NQaNp",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Ruskin Rongeur, Cutting / Dissecting, Cutting or \"biting\" bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "Mi1]1^07j8",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Russian Tissue Forceps, Holding / Grasping, Grasping heavy tissue, common in cardio thoracic and OB GYN}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "Dg&.8M-d^A",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Schnidt-Tonsil Hemostat, Clamping / Occluding, Clamping tissue, holding a tonsil sponge, tie on a pass}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "BZT]=R>B^|",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Senn Retractor, Exposing / Retracing, Retracting skin, common in hand surgery}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "gjTcM}]Olv",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Sims Curette, Cutting / Dissecting, Scraping endocervical and endometrial tissues}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "KEh+MDlOdc",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Sims Uterine Sound, Accessory, Depth measurement of intrauterine cavity}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "gGYTbEzN;k",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Sternal Wire Twister, Suturing, Twisting sternal wires during approximation}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "n=-&0W2MR6",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Stille-Giertz Rib Shears, Cutting / Dissecting, To incise ribs during a thoracotomy}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "kf3N8P`eev",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Toothed Adson Tissue Forceps, Holding / Grasping, To hold skin edges either during initial skin incision or during skin approximation, very common forcep}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "i$|WwUuee|",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Vanderbilt (Vandi) Hemostatic clamp, Clamping / Occluding, To clamp medium tissues, tie on a pass, *Not to be confused with a Pean, Vandi's are more delic",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "i?|zEA`pL4",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Volkmann-Rake Retractor, Exposing / Retracting, To expose superficial wounds, comes in sharp and dull}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "ex%fNY2%BE",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Webster Tube Clamp, Clamping / Occluding, To occlude chest tubes or cardio bypass lines}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "lF[]>~E0tk",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Weitlaner Retractor, Exposing / Retracting, Exposing superficial wound, comes sharp and dull blades}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "r>RgI)R<w9",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Wire Scissors, Cutting / Dissecting, Cutting fine wire}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "DiX!J%/90:",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Yankauer with Tip, Suctioning blood or other fluids, and smoke plume.}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "FaY:_Y4/V",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Edna Towel Clamp / Non Perforating Towel Clip, To Secure Items to the Drapes}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "q!O1y-sLO-",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Backhaus Towel Clamp / Perforating towel clip, Accessory, Securing under layer of blue towels}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "xN#Y=8n}-J",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Rochester-Pean Clamp, \"Pean\", \"Long Kelly\", Clamping and Occluding, Heavy Tissues}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "O*H`}@1o&-",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Heaney Hysterectomy Forceps, Clamping and Occluding, Heavy Tissue}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "OPgKQ&l8Kk",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::DeBakey Vascular Clamp, Clamping and Occluding, Blood Vessels, Femoral Arteries}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "Pfan@I$:lf",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Glover Vascular Clamp, Clamping and Occluding, Blood vessels}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "fo6!St=X,Y",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Bozeman Dressing Forceps, Grasping and Holding, Applying Dressings or inserting vaginal packing}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "kv(ZQ9m~Z5",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Orthopedic Mallet}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "NJ<TPt-`fm",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Vienna Nasal Speculum, Retracting, Retracting nasal walls}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "IQG]dj*Jg3",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Balfour, Retracting, Self Retaining, Deep Abdominal Retraction}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "d8LLi[WIj^",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Auvard Guard Weighted Speculum, Retracting, Retracting vaginal floor}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "M+)@CQ}T)<",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Israel Retractor, Retractor, Hand Held, Retracting heavy tissue}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "j=SO:=@yZf",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Richardson-Eastman, Retracting, Hand Held, Exposing Wound}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "L*~H?;8dHt",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Bennett Tibial, Retracting, hand held, Retracting the Tibia}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "t8t?/jzOsp",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Foss Gallbladder, Retracting, hand held, Retracting the gallbladder}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "C9;yuB_7A*",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Deaver, Retracting, hand held, Deep wound retraction}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "la2[n<f37u",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Mayo Abdominal, Retraction, hand held, retracting abdominal wall}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "qRjIH;LkJ=",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Goelet, Retracting, hand held, Superficial wound exposure}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "yjkXFUM6Te",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Dingman Bone Hook, Retracting, hand held, Retracting bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "u64qm8q`*S",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Joseph Skin Hook, Retracting, hand held, Retracting skin}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "m7Vx8QZk52",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Guthrie Double Skin Hook, Retracting, hand held, Retracting skin}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "x5^]dRVmBS",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Chisel, Cutting & Dissecting, Slicing bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "O|=!yHAu%]",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Key Periosteal Elevator, Cutting & Dissecting, Removing periosteum from bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "D$SA{w2IC}",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Cobb Elevator, Cutting & Dissecting, Removing periosteum form bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "NC%?Mj9JP{",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Brun Bone Curette}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "xUIznBK%?q",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Thomas Curette (Blunt Curette), Cutting and Dissecting, Scraping endocervical and endometrial linings}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "hJUUxV9_TM",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Kevorkian Curette, Cutting and Dissecting, Obtaining endometrial or cervical tissue samples}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "G;y(3AW`:6",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Doyen Rib Rasp \"Pig Tails\", Cutting & Dissecting, Removing cartilage and tissue from bone (ribs)}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "HU>Tw41[~9",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Matson Rib Stripper and Elevator, Cutting and Dissecting, Removing cartilage and tissue from bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "d_E),myUCr",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Alexander Rasp, Cutting and Dissecting, Removing cartilage and tissue from bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "p<Gj_=&rOl",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Cushings Pituitary Rongeur, Cutting and Dissecting, Removing pieced of intervertebral disk or bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "o/u<t)C,!`",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1:: Kerrison Rongeur, Cutting and Dissecting, Removing pieced of intervertebral disk or bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "A?c.n3>2nQ",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Horsely Bone Cutter, Cutting and Dissecting, Cutting bone}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "s/s)+@&+sI",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Ruskin Rongeur, Cutting and Dissecting, Nibbling bone pieces}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "zyb*<HOCf<",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Bethune Rib Shears, Cutting and Dissecting, Cutting ribs}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "Qf%U{~a)~^",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Duval / Lovelace Forceps, Grasping and Holding, Grasping lung tissue}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "sYWdS.<qnU",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Braun Tenaculum, Grasping and Holding, Grasping and retracting the cervix}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "B?E{)kChKl",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Randal Stone Forceps, Grasping and Holding, Grasping gall stones or kidney stones}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "N3K9#z?E$U",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Sponge Stick}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "BdmFRCm2r,",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Clip Applier, Accessory, Holding and applying hemaclips to structures}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "y3iC/[V>L&",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Sims Uterine Sound, Probing and Dilating, Measuring the Depth of the intrauterine cavity}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "KJF#Wu5#2t",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Hank Dilators, Probing and Dilating, Dilating the cervical OS}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "y),pkNW(JM",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Hegar Dilators, Probing and Dilating, Dilating the cervical OS}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "MT>~zABklS",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Iris forceps, Grasping and Holding, Grasping very delicate tissues, Comes toothed and smooth}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "JZ*ce`io(.",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Jewlers Forceps, Grasping and Holding, Grasping very delicate tissues}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "hHH;Zl<I;8",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Bishop Harmon Forceps, Grasping and Holding, Grasping very delicate tissues}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "K(vqZD;#({",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Singley Forceps, Grasping and Holding, Grasping intestinal or lung tissue}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "N{]%zPW4}6",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Cushing Forceps \"Goldies\", Grasping and Holding, Grasping fine tissue}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "plRtncH[/w",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Bonney Forceps, Bonney and Ferris Smith are many times confused. They have the same purpose and are both called \"Big Uglies\"}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "s&#{VxoE-D",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Cushing Bayonet Forceps, Grasping fine tissue or packing nasal or ears}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "Jm(Iw=t^vO",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Gerald Forceps}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "pU$qqh}z8R",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Straight Mayo Scissors (Suture Scissors), To cut suture or dressings}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "LiJ,hv@s.j",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Stevens Tenotomy Scissors, Cutting fine tissue}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "r{wdTzCs0[",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Lister Bandage Scissors, To cut bandages, tubing, drapes, etc.}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "F1t3lgEn=`",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Utility Scissors, To cut items off of the surgical field. Should NOT be in sterile trays}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "LCeb(!Q7e[",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Iris Scissors, Cutting very delicate tissue, Comes straight or curved}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "H%MzAXM[/:",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Crile-Wood Needle Holder, For Medium Sized Needles, Comes in varying lengths}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "e?QH-5mAD#",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Webster Needle Holder}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "N4ylH:2p.h",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Ryder Needle Holder, Grasping, Holding, Suturing, For Delicate CV/CT Needles}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "eVF76<~Rrs",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Castroviejo Needle Holder, Grasping, Holding, Suturing, For Delicate CV/CT or Other Micro Needles, Jaws come straight or curved and in several sizes}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "t75a`:a`vh",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::#10 blade}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "cwfLL^E;-z",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Senn Retractor}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "v`9`~usx}A",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Bovie}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "tkZx~<T1:5",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::kidney basin}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "Q.62yR1W6d",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::11 blade}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "pZ5M=_le.S",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::15 blade}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "QCaH;s*XS&",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Alligator forceps}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "g^zR3zWs{%",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Bookwalter self-retaining retractor}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "E|&6g_uVM&",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Ioban}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "whpU-^x7YL",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Lap sponges}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "ws$JmgKE@Y",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Ray-tech sponges}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "JKzTyCO/B^",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Skin stapler}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "pI`5sGSZTu",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Tegaderm}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "O9TO.kD!/8",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Meyerding}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "j-5X2nHRbA",
+"ch": 78,
+"basis": "updated by the ch 78 run (not re-reviewed)",
+"text": "The modified {{c1::Allen}} test is used to test adequacy of collateral circulation of the hand.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VIII::(078)_Functional_Anatomy_Upper_Extremity"
+},
+{
+"guid": "i1I.]D`I1#",
+"ch": 11,
+"basis": "updated by the ch 11 run (not re-reviewed)",
+"text": "{{c1::Intravenous lipid emulsion}} therapy is the established standard treatment for local anesthetic systemic toxicity.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(011)_Principles_of_Local_Regional_Anaesthesia_Sedation"
+},
+{
+"guid": "nd.L@*abU/",
+"ch": 78,
+"basis": "read; Janis 81 -> Grabb 78 (crosswalk)",
+"text": "Which tendon(s) comprise the first (1 st ) extensor tendon compartment? {{c1:: Extensor pollicis brevis Abductor pollicis longus }}",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VIII::(078)_Functional_Anatomy_Upper_Extremity"
+},
+{
+"guid": "gD-I,>&^B;",
+"ch": 78,
+"basis": "read; Janis 81 -> Grabb 78 (crosswalk)",
+"text": "Which tendon(s) comprise the second (2 nd ) extensor tendon compartment? {{c1:: Extensor carpi radialis longus Extensor carpi radialis brevis }}",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VIII::(078)_Functional_Anatomy_Upper_Extremity"
+},
+{
+"guid": "i1Bx&6,?Yb",
+"ch": 78,
+"basis": "read; Janis 81 -> Grabb 78 (crosswalk)",
+"text": "Which tendon(s) comprise the third (3 rd ) extensor tendon compartment? {{c1::Extensor pollicis longus}}",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VIII::(078)_Functional_Anatomy_Upper_Extremity"
+},
+{
+"guid": "qT4x|n<^Zh",
+"ch": 78,
+"basis": "read; Janis 81 -> Grabb 78 (crosswalk)",
+"text": "Which tendon(s) comprise the fourth (4 th ) extensor tendon compartment? {{c1:: Extensor indicis Extensor digitorum }}",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VIII::(078)_Functional_Anatomy_Upper_Extremity"
+},
+{
+"guid": "Cs;Pa&9&/d",
+"ch": 78,
+"basis": "read; Janis 81 -> Grabb 78 (crosswalk)",
+"text": "Which tendon(s) comprise the fifth (5 th ) extensor tendon compartment? {{c1:: Extensor digiti minimi }}",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VIII::(078)_Functional_Anatomy_Upper_Extremity"
+},
+{
+"guid": "v,4AYc4TN9",
+"ch": 78,
+"basis": "read; Janis 81 -> Grabb 78 (crosswalk)",
+"text": "Which tendon(s) comprise the sixth (6 th ) extensor tendon compartment? {{c1:: Extensor carpi ulnaris }}",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VIII::(078)_Functional_Anatomy_Upper_Extremity"
+},
+{
+"guid": "pNV~V)*1?y",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "The three phases of wound healing are the {{c1::inflammatory::(1)}} phase, {{c1::fibroproliferative::(2)}} phase, and {{c1::maturation}}/{{c1::remodeling}} phas",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "M]-WbLaz;&",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "The inflammatory phase of wound healing occurs from {{c1::1 day}} to {{c1::6 days}} after insult.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "u)L5[(Za{E",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "The fibroproliferative phase of wound healing occurs from {{c1::4 days}} to {{c1::3 weeks}} after insult.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "c.eyC&4lAx",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "The maturation or remodeling phase of wound healing occurs from {{c1::3 weeks}} to {{c1::1 year}} after insult.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "e;Wxkq38U^",
+"ch": 2,
+"basis": "read; Janis 1 -> Grabb 2 (crosswalk)",
+"text": "During the inflammatory phase, injured vessels {{c1::constrict}} for {{c1::5-10::#-#}} minutes after injury.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "bKa-4gCB@[",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "During the inflammatory phase of wound healing, neutrophils infiltrate at {{c1::24-48 hours::time}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "QL?+K8FxZI",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "During the inflammatory phase of wound healing, macrophase infiltrate at {{c1::48-96 hours::time}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "jfQ%cLgs}?",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "During the inflammatory phase of wound healing, lymphocytes infiltrate at {{c1::5-7 days::time}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "Bi,<y*,Fh=",
+"ch": 2,
+"basis": "read; Janis 1 -> Grabb 2 (crosswalk)",
+"text": "During the inflammatory phase of wound healing, infiltration of {{c1::macrophages}} is critical to wound healing.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "m,,{m;?;6R",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Chronic wounds are hallmarked by {{c1::prolonged, unresolved inflammation}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "q0|uKIO|l1",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "The goal of debridement for chronic wounds is to remove {{c1::inflammatory mediators}} and {{c1::senescent cells}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "IFh;Bl[k!Q",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "The epidermal inclusion cyst is the {{c1::third}} most common tumor of the hand.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "et|}ILlqpl",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Epidermal inclusion cysts most common affect the {{c1::palms}} and {{c1::fingertips}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "G+V{^]oo9-",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Epidermal inclusion cysts are caused by penetrating injury that causes implantation of {{c1::epidermal}} cells in the {{c1::dermis}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "r)mTji;Z5.",
+"ch": 17,
+"basis": "read; Janis 96 -> Grabb 17 (crosswalk)",
+"text": "Epidermal cysts have a low recurrence rate if {{c1::excised completely}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "bk`hV?_bcf",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Hypertrophic scars are primarily type(s) {{c1::III}} collagen.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "h*+O{h.hG?",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Hypertrophic scars are characterized by abundant {{c1::myofibroblasts::cell type}} and extracellular {{c1::collagen}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "r*yqbg99<#",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Keloid scars are primarily type(s) {{c1::I and III}} collagen.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "PiPNll-WX@",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Keloid scars are characterized by hypocellular {{c1::collagen}} bundles without {{c1::myofibroblasts::cell type}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "E!Md]@pSUk",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Fibroblasts are the dominant cell at {{c1::7}} days.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "ciF|n8V.gt",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Fibroblasts have a high rate of collagen synthesis at {{c1::5 days::timeframe}} to {{c1::3 weeks}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "O+|15aI[r*",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "{{c1::Angiogenesis}} is the formation of new blood vessels from existing ones.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "s1snKWw0{~",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "{{c1::Vasculogenesis}} is the process of blood vessel formation de novo.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "CeiR?sNvG7",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "After {{c1::3\u20135::#-#}} weeks, equilibrium is reached between collagen breakdown and synthesis",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "ukJ)hF-k{-",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Type I and III collagen normally exist in a {{c1::4:1::#:#}} ratio.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "yG1K%[?3B,",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "The tensile strength during remodeling is {{c1::3}}% at {{c2::1 week}}, {{c1::30}}% at {{c2::3 weeks}}, and {{c1::80}}% at {{c2::3 months}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "ghn1*6}<>M",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Type {{c1::I}} collagen is the most abundant, dominant in the skin, tendon, and bone.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "mdT;R{D[AF",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Type {{c1::II}} collagen comprises cornea and hyaline cartilage.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "sj5aaBA_z:",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Type {{c1::III}} collagen comprises vessel and bowel walls, the uterus, and skin.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "lWuCH..&M-",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Type {{c1::IV}} collagen comprises basement membranes.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "i8|F`>f^qQ",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "The first stage of epithelialization is {{c1::mobilization}}, where contact inhibition is lost, and cells at the edge of wounds break contact with neighboring c",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "b!]rX;hj9F",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "The second stage of epithelialization is {{c1::migration}}, where cells move across the wound, meet cells from the other side, and reestablish contact inhibitio",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "B_EPVSn7)m",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "The third stage of epithelialization is {{c1::mitosis}}, where basal cells further back from the wound edge proliferation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "l2t}M^W3NN",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "The fourth stage of epithelialization is {{c1::differentiation}}, where epithelial layers are restablished after migration ceases.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "P,M7J)[9:9",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "{{c1::Myofibroblasts}} are specialized fibroblasts with contractile {{c2::cytoplasmic microfilaments}} and distinct cellular adhesion structures.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "bRhV9Y]i8h",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "{{c1::Myofibroblasts::Cell}} are implicated in Dupuytren\u2019s contracture.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "M5m8iea-zW",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "There is less secondary contraction when more {{c1::dermis}} is present in wound.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "mWkS#6L}J<",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Primary wound healing is closed within hours of creation by {{c1::reapproximating edges of wound}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "hlcAW&9#rG",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Secondary wound healing is when the wound is healed by {{c1::contraction and epithelization::2}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "vJ6Z$9pQ>|",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "When a subacute or chronic wound is converted to acute wound, then closed primarily, this is {{c1::delayed primary}} wound healing.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "Fbi+!4Kvhr",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "{{c1::Fitzpatrick}} skin type is a system for classifying human skin based on its ability to tan and its sensitivity to ultraviolet radiation",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "GG7gD%A$n|",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "{{c1::Ehlers-Danlos syndrome}} is due to COL5A1, COL5A2, or COL1A1 mutations and presents with hyperflexiblie joints, fragile skin, bruising, and aneurysms.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "JL,_1:CP22",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "{{c1::Progeria}} is due to an LMNA mutation, presenting with limited growth, full body alopecia, wrinkled skin, atherosclerosis, and distinct facial features.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "Bb^u_?F)?4",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "{{c1::Werner}} syndrome is due to a WRN mutation, presenting with gray hair, hoarse voice, thick skin, diabetes, atherosclerosis, and cataracts.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "M(TH2|XQb@",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "{{c1::Pseudoxanthoma elasticum}} is due to fragmentation and mineralization of elastic fibers, presenting with cutaneous laxity, yellow skin papules, and vision",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "Hc50>@:=2Z",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Pseudoxanthoma elasticum can be managed with surgical excision of {{c1::redundant skin folds}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "P=FlE_W)e;",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "{{c1::Cutis laxa}} is due to mutations in {{c2::elastic fibers}}, presenting with loose, wrinkled skin and hypermobile joints.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "i0gkQLqiC6",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Vitamin A may reverse delayed wound healing from {{c1::steroids}}, but does not affect {{c1::immunosuppression}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "lepC(Ds1c4",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Vitamin E in large doses inhibits {{c1::healing}} and may cause {{c1::dermatitis}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "Gtb.ZwpjO4",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Zinc deficiency causes impaired {{c1::epithelial}} and {{c1::fibroblast}} proliferation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "p2~<q$9`-_",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "In smokers, nicotine can {{c1::constrict::constrict/dilate}} blood vessels, increases platelet {{c1::adhesiveness}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "x*V3>Z71Ef",
+"ch": 2,
+"basis": "updated note, read: smoking cessation before elective surgery: wound healing (touched by 2 and 75)",
+"text": "Smoking cessation should occur {{c1::4}} weeks prior to any elective operation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "xdi9c8WZP#",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Chronic steroids thin the {{c1::dermis}}, making skin more susceptible to wounding, more di\ufb03cult for suture or grafting, and more easily damaged by adhesive use",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "L-kv.Ks31<",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Clinical infection can {{c1::lower::raise/lower}} oxygen tension.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "yyU#8Kn4l@",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Clinical infection can {{c1::lower::raise/lower}} pH.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "dXk<~3&eW4",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Clinical infection can {{c1::raise::raise/lower}} collagenase activity.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "qP<<?<ZU3%",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Clinical infection can {{c1::lowers::raise/lower}} epithelialization and angiogenesis.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "GW:3v{.Gv*",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "A negative culture does not rule out a {{c1::biofilm::bacterial structure}} infection.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "ir,8Gb]%yi",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Irradiated wounds demonstrate slower {{c1::epithelialization}} and decreased {{c1::tensile}} strength.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "y.Q-V-sGSu",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Hypertrophic scars have collagen oriented parallel to the {{c1::epidermal}} surface.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "pxon~?5O2k",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Hypertrophic scars are common in areas of {{c1::tension}} and {{c1::flexor}} surfaces.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "jG`99+`qP!",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Keloid scars require {{c1::multimodal}} therapy.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "H?jR%I-{}.",
+"ch": 2,
+"basis": "read; Janis 1 -> Grabb 2 (crosswalk)",
+"text": "Widened scars are due to tension {{c1::perpendicular}} to the wound and {{c1::mobility}} during the maturation phase.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "H&HS|bS2^p",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Fetal healing can be scarless in the first {{c1::two trimesters}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "D~t4qPk7P9",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Recommend a hemoglobin A1c below {{c1::7.5}}% prior to any elective operation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "Pdd6A)]GEd",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Hyperglycemia can result in {{c1::immune}} dysfunction, increasing rates of surgical site infections.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "m:Rzc*3X{i",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Tight blood glucose control with intensive insulin therapy and normoglycemia (<110 mg/dL) has shown absolute reduction in risk of hospital death by {{c1::3}} to",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "KUHBmw~OT<",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Hemoglobin A1c represents the average glucose over previous {{c1::120 days (3 months)}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "A9F5K{vn_A",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "The half-life of albumin is approximately {{c1::20 days}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "G&]u|`~!dl",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Albumin levels for mild malnutrition fall between {{c1::2.8}} and {{c1::3.5}} g/dL.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "N(wtnTp*ZW",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Albumin levels for moderate malnutrition fall between {{c1::2.1}} and {{c1::2.7}} g/dL.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "iD&r[6xy}x",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Albumin levels for severe malnutrition are less than {{c1::2.1}} g/dL.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "w+SJr9m5>(",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Preoperative serum {{c1::albumin}} level was the most important predictor of 30-day mortality",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "D4uO4FG=b}",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "The half-life of prealbumin is {{c1::3 days}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "FNNA(4e0Z(",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Prealbumin is also known as {{c1::transthyretin}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "G#t}fD6a*(",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Prealbumin follows the rule of fives, and normal levels are >{{c1::15}} mg/dL.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "s:jQs,(!$5",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Prealbumin follows the rule of fives, and mild deficient is <{{c1::15}} mg/dL.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "G2I@!d%:LI",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Prealbumin follows the rule of fives, and moderate deficiency is <{{c1::10}} mg/dL.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "cGvU{;@4~e",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Prealbumin follows the rule of fives, and severe deficiency is <{{c1::5}} mg/dL.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "r>w~w&>AR|",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Prealbumin is considered an {{c1::acute phase reactant}}, and is thus unreliable in infections, inflammation, or recent trauma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "u*7l0F45N.",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "For an ankle-brachial index, noncompressible vessels have a value >{{c1::1.2}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "O$c5jK`1w3",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "For an ankle-brachial index, normal vessels have a value from {{c1::0.9}} to {{c1::1.2}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "N+HeNr^Q=|",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "For an ankle-brachial index, mixed arterial and venous disease has a value from {{c1::0.5}} to {{c1::0.9}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "E(;x$y9lk;",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "For an ankle-brachial index, critical stenosis has a value <{{c1::0.5}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "b(wdo_A/Yg",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "For an ankle-brachial index, likely ischemic gangrene has a value <{{c1::0.2}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "iIRk)>&,F#",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Intraoperative cultures should be obtained with {{c1::clean}} instruments for accuracy.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "HrHG?:@P1+",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Negative pressure wound therapy increases local {{c1::blood flow}} and {{c1::granulation}} tissue.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "Oe&)t[$-7D",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Negative pressure therapy functions by inducing cellular {{c1::deformation}} that increases {{c1::mitotic}} activity.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "k`tWs<+q$r",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Negative pressure wound therapy removes {{c1::fluid exudates}} and potentially damaging {{c1::cytokines}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "Q:u5DR&=Xr",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Negative pressure wound therapy is not recommended if there are exposed {{c1::blood vessels}}",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "OAt@Gv41El",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Negative pressure wound therapy is not recommended if there is persistent or untreated {{c1::infection or osteomyelitis}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "r}):F!`ZAf",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Negative pressure wound therapy is not recommended if there are unexplored {{c1::fistulas}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "kPL.|LOd!)",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "{{c1::AlloDerm}} is comprised of {{c2::cadaveric human acellular dermis}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "tR(H10i-N!",
+"ch": 6,
+"basis": "updated note, read: Integra bilayer: skin substitutes (touched by 2 and 6)",
+"text": "Integra is composed of a bilayer of outer {{c1::silicone}} and inner {{c1::bovine collagen}} and glycosaminoglycan matrix.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(006)_Skin_Grafts_and_Substitutes"
+},
+{
+"guid": "M;6>EEkaUi",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Absorbable sutures lose at least 50% of their strength in {{c1::4 weeks}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "hncn{6VgMi",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Synthetic absorbable sutures are {{c1::hydrolytically}} broken down, and incur {{c1::less::more/less}} inflammation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "tZjD9/FYnM",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Natural absorbable sutures are {{c1::proteolytically}} broken down, and incur {{c1::more::more/less}} inflammation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "v]C<v-ZH0B",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Nonabsorbable sutures induce a {{c1::cell-mediated reaction}} until the suture becomes {{c1::encapsulated}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "h|Z*(Qe`*1",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "{{c1::Monofilament::Monofilament/Multifilament}} sutures slide through tissue with less frictional damage.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "Ny<E*A;iFc",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "{{c1::Monofilament::Monofilament/Multifilament}} sutures are less likely to harbor infective organisms.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "xhVk6gOtZH",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "{{c1::Multifilament::Monofilament/Multifilament}} sutures are stronger, more pliable, and less sensitive to crimping and crushing.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "opo;amWK6|",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Gut sutures are not purely classified as monofilament or multifilament sutures, but behave more like {{c1::monofilament}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "e2d5G+fI}6",
+"ch": 109,
+"basis": "read: rectus abdominis tendinous intersections: abdominal wall anatomy",
+"text": "The transverse lines on the rectus abdominis are called {{c1::tendinous intersections}} or {{c1::inscriptions}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.IX::(109)_Abdominal_Wall_Reconstruction"
+},
+{
+"guid": "L00/IWD%$?",
+"ch": 108,
+"basis": "read: manubriosternal joint (sternal angle): chest wall and sternum",
+"text": "The junction of the manubrium and and body of the sternum is called the {{c1::manubriosternal joint}} or {{c2::angle of Louis}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.IX::(108)_Reconstruction_Chest_Sternum_Posterior_Trunk"
+},
+{
+"guid": "Cv/:aSoknR",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Suture {{c1::extrusion}} without infection significantly increases with slow absorbing versus rapidly absorbing suture.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "wV6m/,dfd5",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Rapid absorbing barbed suture has {{c1::similar::worse/better/similar}} strength, safety, and complication profile as nonbarbed.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "v4f%>DKP4U",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Macroporous polypropylene mesh with a swaged needle is known as {{c1::mesh}} suture.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "wa+--W/A4a",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "The individual filaments of mesh suture are thinner than for a single suture of the same strength, increasing resistance to {{c1::infection}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "L6h>nm?4Fh",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Knot security is proportional to the coe\ufb03cient of {{c1::friction}} and the ability of the suture to {{c1::stretch}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "I,VO_;HF&2",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "More knot security means {{c1::fewer::more/fewer}} throws are necessary to tie a reliable knot.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "K!+H{53GHf",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Braided sutures generally have {{c1::better::better/worse}} knot security than monofilament sutures.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "k`u-#,.Lya",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "The force necessary to cause a knot to slip is knot {{c1::security}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "pwo5oA7H8;",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "The tendency of a suture to return to its original length after stretching is suture {{c1::elasticity}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "cc7aedF)&m",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Elastic sutures stretch in {{c1::edematous}} wounds, then return to their original size while maintaining tension.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "cw]:IU5eZu",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Inelastic sutures {{c1::cut}} through edematous tissues instead of bearing the added tension.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "l_]|MHu5ku",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "The tendency of a suture material to return to its original shape is suture {{c1::memory}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "x;89l~(];d",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Sutures with {{c1::more::more/less}} memory are less pliable and more di\ufb03cult to handle.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "zuWZX5]&oy",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "More memory leads to {{c1::less::more/less}} knot security.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "D&5Ty}Y@OY",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Fluid {{c1::absorption}} is the amount of fluid retained by a suture.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "ft*rj*0363",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "{{c1::Capillarity}} is the tendency of fluid to travel along the suture.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "xN%I#dw/Ak",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Capillarity correlates with {{c1::increased::increased/decreased}} adhesion of bacteria and infection.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "NJI`8El|;3",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Cutting needles have sharp edges along the length of the {{c1::needle tip}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "b/?3ZJfO2/",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "{{c1::Cutting}} needles are used for tougher tissues, and for suturing skin and dermis.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "rRcJT4pI6f",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Taper needles have a sharp {{c1::tip}} but no sharp {{c1::edge}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "msEWx;2~z>",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "{{c1::Taper}} needles cause tissue to spread around the needle instead of being cut by it.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "onGk6+`J+(",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Suture material is less likely to cut through tissue if the tract is made with a {{c1::taper}} needle.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "dMln3;^lC}",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Taper needles are typically used for {{c1::tendon}} and {{c1::deep tissue (fascial)}} closure.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "O8%d5sR)fT",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Most needles used in plastic surgery have a {{c1::three}}-eighths circle curvature.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "lhb&;JiJ>u",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Use permanent sutures on {{c1::taper}} needles for {{c2::fascia, tendon, or cartilage::3}} under tension.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "dph%^fB@Vs",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Use {{c1::absorbable}} sutures on {{c1::cutting}} needles for {{c2::subcutaneous, dermis, and skin::3}} closures.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "G(cdbhPD-x",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Antibacterial suture contains {{c1::triclosan}}, an antimicrobial that blocks fatty acid synthesis.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "sIAh=Z;_3%",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Wound infection {{c1::accelerates::accelerates/impairs}} the process of suture absorption.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "c37*fn%f?Y",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "{{c1::Monofilament}} sutures should be used for contaminated and infected wounds to prevent harboring bacteria in the suture material.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "C,PHYW[|_p",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "A \u201c{{c1::railroad track}}\u201d scar is the formation of {{c2::punctate}} scars and parallel rows of scar beneath them.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "yN[I?>xlI}",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "The punctate component of \"railroad track\" scars results from delayed {{c1::suture removal}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "tAeV85p;e]",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Punctate scars, such as in \"railroad track\" scars, from when epithelial cells that abut a skin suture form a {{c1::cylindrical cuff}} and grow {{c1::downward}} ",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "ckXL7@i%E-",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "In \"railroad track\" scars, the parallel rows result from {{c1::pressure necrosis}} of the skin and subcutaneous tissue beneath the external suture.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "o#+N=(Q|;I",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Stainless steel staples are {{c1::nonreactive::reactive/nonreactive}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "Cwu/%t77iB",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Stainless steel staples closure induces a {{c1::little::little/moderate/significant}} degree of ischemia.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "s_eNy_R;,]",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "{{c1::Stainless steel staples}} are faster than sutures without clinically significant di\ufb00erence in cosmetic result, infection, or ease of removal",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "z~CHHT{YxT",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Surgical skin glue is comprised of {{c1::cyanoacrylate}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "N/X7I^?F+}",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Cyanoacrylate is rapid and e\ufb00ective for well-aligned wounds under no {{c2::tension}}, but has imprecise {{c1::edge approximation}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "rij/4IoH=>",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Cyanoacrylate may be associated with increased {{c1::blistering}} compared to intradermal suture closure.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "N0FV|hb|;m",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "{{c1::Steri-strips}} are adhesive tape reinforced with hypoallergenic filaments of polyester for wound support.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "vn4#c#WMMT",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Does placement of steri-strips over intracuticular closure improve cosmesis? {{c1::No}}",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "nTF0=0#(R$",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "The {{c1::intrinsic vascularity}} of a flap is the most critical determinant of successful transfer and is therefore the most clinically valid method of classif",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "L%e1J$)*=!",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Septocutaneous}} perforators are found in the {{c2::fascial septa}} between muscles and are most abundant in {{c3::thin long muscles of the extremities}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "seg|{sh*QO",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Myocutaneous}} perforators pass perpendicularly through {{c2::muscles}} and are found most commonly in {{c3::broad flat muscles of the torso}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "vu3b$qPH-*",
+"ch": 4,
+"basis": "updated note, read: angiosome definition: flap design (touched by 4 and 108)",
+"text": "An {{c1::angiosome}} is a block of composite tissue, including skin and its underlying tissues, supplied by all perforators or branches of a source artery.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "JSQ5k^%oLE",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Choke}} vessels mediate blood flow between neighboring angiosomes.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "v]cN4X!C#t",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c2::Choke}} vessels can dilate to the caliber of a true anastomotic vessel after {{c1::surgical delay}} or with a decrease in {{c1::sympathetic::sympathetic/p",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "rmbz^dvw22",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "The {{c1::fasciocutaneous}} plexus is a communicating network of vascular plexuses fed by different configurations of inflow vessels.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "ood&up@Lm+",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "All skin flaps are based on the {{c1::fasciocutaneous plexus}}, which is supplied from perforating vessels that penetrate the deep fascia either directly or ind",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "gtGHqj)L<9",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "There are {{c1::six (6)}} distinct types of fascia perforators according to the Nakajima classification.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "yo=M+0*V)J",
+"ch": 4,
+"basis": "updated note, read: direct cutaneous vessels, Janis 4 basics of flaps (touched only by the 108 figure rerun)",
+"text": "{{c1::Direct cutaneous vessels}} develop where there are fewer muscles, penetrate the deep fascia, and run parallel to the surface of the skin.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "tfo]?M|wx!",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Direct septocutaneous vessels}} pass through intermuscular septa, enter the skin directly and obliquely from the arteries.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "lR*-+:4Z8w",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Direct cutaneous of muscle vessels}} distribute directly to the skin via the intramuscular space, branching off {{c2::outside::within/outside}} the muscle",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "v$`#es8SHi",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Perforating cutaneous branch of muscle vessels}} pass through the muscle to the skin to form the cutaneous branch, branching off {{c2::within::within/outs",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "osR1lxZ?pY",
+"ch": 4,
+"basis": "updated note, read: septocutaneous perforators, Janis 4 (touched only by the 108 figure rerun)",
+"text": "{{c1::Septocutaneous perforators}} arise directly and vertically to the skin from a {{c2::segmental}} artery via the intramuscular septum.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "IL.z/PR4MB",
+"ch": 4,
+"basis": "updated note, read: musculocutaneous perforators, Janis 4 (touched only by the 108 figure rerun)",
+"text": "{{c1::Musculocutaneous perforators}} perforate the muscle perpendicularly from the muscular artery and emerge above the {{c2::deep fascia}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "vw9TJt,YoR",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Valvular}} superficial and deep {{c1::cutaneous}} veins parallel the course of adjacent arteries, enabling venous drainage in the skin.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "n0oC_Yp6?=",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Avalvular oscillating}} veins permit bidirectional flow between adjacent venous territories in the skin.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "P]0@(2t&>a",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c2::Random flaps}} are based on the {{c3::subdermal plexus}} and are traditionally limited to {{c1::3}}:{{c1::1}} length-to-width ratios.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "g-5mF)&SSb",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "Random flaps are named for their method of {{c1::transfer}} and {{c1::shape}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "H(zoi~mJ=D",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Axial pattern}} flaps contain a single {{c2::direct cutaneous}} artery within the longitudinal axis of the flap",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "=O<$4K)Qw",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "Reverse-flow axial pattern flaps are axial flaps in which the {{c1::source vessel}} is divided proximally, and blood flows in a {{c2::retrograde}} fashion throu",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "vE~}>mW}fP",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Island}} flaps are axial pattern flaps raised on a pedicle devoid of skin to facilitate distant transfer.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "v=*lU:sxQ4",
+"ch": 4,
+"basis": "read; Janis 4, 5 -> Grabb 4 (crosswalk)",
+"text": "{{c2::Direct}} perforators pierce the {{c1::deep fascia}} without traversing any deeper structures.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "L&=x{F7F,6",
+"ch": 4,
+"basis": "read; Janis 4, 5 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Indirect}} perforators pass through deeper tissues, usually muscle or septum, before entering the deep fascia.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "pAu%Hp[t`(",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Perforator}} flaps consist of skin or subcutaneous fat supplied by isolated perforator vessel(s).",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "b:)?Q@R]~=",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Perforator flaps are usually named for their {{c1::nutrient vessel}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "yU[_I`)oU}",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "When multiple perforator flaps can be raised from a single vessel, then the flap is named for its {{c1::anatomic region}} or {{c1::muscle}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "ju8WjP`G0R",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "Type {{c1::I}} venous flaps are unipedicled or a pure flap with a single caudal vein as the only vascular conduit.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "mX8~7PlX.2",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "Type {{c1::II}} venous flaps are bipedicled \"flow-through\" flaps, with afferent and efferent veins.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "DF]~$ha?m>",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "Type {{c1::III}} venous flaps are arterialized through a proximal arteriovenous anastomosis and drained by a distal vein.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "x6d739Rw.3",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Intestinal flaps are primarily useful in {{c1::pharyngoesophageal}} reconstruction.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "*E0|(RGcf",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Compound}} flaps contain diverse tissue components such as bone, skin, fascia, and muscle that are incorporated into an interrelated unit to allow single-",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "GKjUr,INn{",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Compound flap with {{c1::solitary}} vascularization is a composite flap that incorporates multiple tissue components dependent on a single vascular supply.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "zWOvvj2&ot",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "A compound flap with two anatomically distinct vasculosomes, but joined by a physical barrier is a {{c1::Siamese}} flap.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "Oj`X5Dif.o",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "A compound flap with multiple or independent flaps each from an independent vascular supply that are conjoined by means of a larger source vessel are {{c1::conj",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "u!M/ZE6Vop",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Sequential}} flaps are independent flaps each with an independent vascular supply linked to each other, much as links on a chain.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "d.z=o+6dUn",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Supercharging}} is when an unrelated distant vascular source is anastomosed to a flap to augment circulation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "rZOSV*ur5-",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Turbocharging}} is when the terminus or a branch of the major pedicle to the flap is jointed to another minor pedicle.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "P<z6TM.aG%",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Prelamination}} is where a flap is altered by partial elevation, structural manipulation, and incorporation of other tissue layers.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "H,>m?s=U^k",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "The first-stage in prelamination involves partial {{c1::elevation}}, structural manipulation, and incorporation of other {{c2::tissue layers}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "r_gf.=fNq2",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "The second-stage in prelamination involves {{c1::transfer to the recipient site}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "v!QRbMI?bh",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Prefabrication}} is where a new dominant vascular pedicle is buried in the flap territory.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "hwOiJqI+|x",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Ischemia-induced reperfusion injury}} describes direct cytotoxic injury results from accumulation of oxygen-derived free radicals during flap ischemia.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "KbVe~h}vXa",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Skin and bone can usually tolerate ischemia for up to {{c1::3}} hours.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "NI;0W%vmyJ",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Flap delay}} is surgical interruption of a portion of the blood supply to a flap at a preliminary stage before transfer.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "oYzS5XJoKn",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Angiogenesis is stimulated by {{c1::low::low/high}} oxygen tension, lactate, VEGF, and PDGF-beta.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "n!7mTPf{<B",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "During the remodeling phase of a wound, glycosaminoglycans {{c1::decrease::decrease/increase}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "HQ{wLEnqp.",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "During the remodeling phase of a wound, water content of a wound {{c1::decreases::decreases/increases}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "M5C`{-`&o0",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "During the remodeling phase of a wound, vascularity and cellular population {{c1::decrease::decrease/increase}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "N32T}Tv^eE",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Chemotherapy has minimal effect on wound healing if delayed for {{c1::10}} to {{c1::14}} days after wound closure.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "s,!;$vL~Sp",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Warmth improves wound healing by increasing {{c1::tissue perfusion}} and enhancing {{c1::tensile strength}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "Fp?Z}q.dft",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "A moist wound environment speeds up {{c1::epithelialization}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "goguAd^<p^",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Fetal wounds in the first two trimesters heal without scarring due to absent {{c1::inflammation}} and {{c1::angiogenesis}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "jGn=5C!-~",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Fetal wounds in the first two trimesters are abundant in type {{c1::III}} collagen.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "h3jd3?wqD;",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Widened scars result from tension perpendicular to the wound and mobility during the {{c1::maturation}} phase.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "KZdG+]/s/(",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Mesh suture knots maintain {{c1::porosity}} after tying, which promotes {{c2::tissue incorporation}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "G*#1YP,gnq",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "A {{c1::controlled release needle}} detaches from the suture with directed force and compresses the suture only at the {{c2::outermost}} portion of the swage.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "RjL13L(`[F",
+"ch": 1,
+"basis": "read; Janis 3 -> Grabb 1 (crosswalk)",
+"text": "Of the absorbable sutures, only {{c1::Vicryl Rapide}} and {{c1::plain gut}} are absorbed fast enough to avoid punctate scar formation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(001)_Fundamental_Principles"
+},
+{
+"guid": "DxSf|=*T*/",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Alpha-adrenergic receptors mediate {{c1::vasoconstriction::vasoconstriction/vasodilation}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "MQLVRKy=M2",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Beta-adrenergic receptors mediate {{c1::vasodilation::vasoconstriction/vasodilation}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "C?>v]20uui",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Myogenic}} reflex triggers {{c4::vasoconstriction}} in response to distention of {{c2::isolated cutaneous vessels}} and maintains capillary flow at a cons",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "GjD^HYzF<4",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Local hypothermia acts directly on {{c1::smooth muscle}} in vessel walls to {{c1::reduce::increase/reduce}} flow.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "PfbsNXX4pY",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Elevating a skin flap leads to loss of {{c1::sympathetic}} innervation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "g=(:lp-`kg",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c2::Flap delay}} helps to increase the surviving length of a flap, improve {{c1::circulation}}, and diminish the insult of transfer.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "K&I9%16P)(",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "Flap delay possibly conditions tissues to ischemia, allowing it to survive on less {{c1::nutrient blood flow}} than normally needed.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "qxnxy:<6;.",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "Flap delay improves or increases {{c1::vascularity}} through dilation of {{c1::choke vessels}} connecting adjacent vascular territories.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "pn3Nk@aU*I",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "One mechanism of flap delay is sympathectomy, wherein there is a reduction of {{c1::sympathetic fibers}} at the {{c2::flap borders}}, increasing vasodilation an",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "o<DL3.s~l.",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "One mechanism of flap delay is vascular reorganization, where {{c1::choke vessels}} are converted to \"{{c2::true anastomosis}}\" permenantly within {{c3::3::#}} ",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": ")rt&R(ShO",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "One mechanism of flap delay is reactive hypermia, where an increased {{c1::adrenergic}} state in the initial delay operation minimizes the effect of higher {{c2",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "m_@L7%{!}6",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "One mechanism of flap delay is acclimatization to {{c1::hypoxia}}, wherein there is increased tolerance to ischemia.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "m4Da=3vVhY",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "One mechanism of flap delay is a nonspecific {{c1::inflammatory}} reaction to initial procedure.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "PsdWUucl*X",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "One mechanism of flap delay is a nonspecifc {{c1::inflammatory}} reaction to initial procedure.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "sCw*T~K)lk",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "With flap delay, most flaps can be divided safely at {{c1::10::#}} days to {{c1::3::#}} weeks.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "qVDJ=H6tv",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "With flap delay, blood flow to the area of delay reaches a maximum after {{c1::1::#}} week.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "L3a@]anT#,",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "{{c1::Tissue expansion}} is a form of delay that has histological features similar to incisional delay.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "sm!F(|Wzu#",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Complex reconstruction may be questionable in a patient with a limited {{c1::life}} expectancy or with {{c2::central nervous}} system dysfunction.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "f/NS7gd]D$",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Flap complications can be categorized as {{c1::technical, judgment, or patient management::3}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "xw-%.Rcc;%",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "One physical factor that improves flap survival is maintenance of a {{c1::moist environment}} along flap edges.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "z^C&j_oU^t",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Avoidance of local {{c1::hypothermia}} has been shown to improve flap survival.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "wlA=`b/0TU",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Low-molecular weight heparin (LMWH)}} has been shown to improve anastomotic patency while minimizing hemorrhage.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "r_EI,F^Vr+",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Flap salvage after microvascular thrombosis can be achieved using {{c1::thrombolytic agents}} .",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "v@qg,euhfT",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Medicinal leeches exert their effect by injecting {{c1::hirudin}} at the site of the bite.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "G=@S/}U[3g",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Hirudin}} is a naturally occurring anticoagulant that inhibits the conversion of {{c2::fibrinogen to fibrin}} .",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "xZilyLhnuW",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Medicinal leeches secrete {{c1::hyaluronidase}} , which facilitates the {{c2::spread of anticoagulant within tissues}} .",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "cQgp5@+Vl/",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Leeches secrete a {{c1::vasodilator}} , which contributes to {{c2::prolonged bleeding (up to 48 hours)}} .",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "g&>(w^(+q2",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "The {{c1::mechanical effect}} of leeches involves creating {{c2::physical channels}} through which {{c3::venous}} drainage can occur.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "Q[?UtqREME",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "A major infectious risk of leech therapy is bacterial infection from {{c1::Aeromonas hydrophila}} , a {{c2::gram-negative rod::staining and morphology}} .",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "OD-)L$!Y<b",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Non-infectious risks of leech therapy include {{c1::anaphylaxis}} , persistent {{c1::bleeding}} , and excessive {{c1::scarring}} .",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "lkx]mmO|ej",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Fluoroquinolones}} are the preferred antibiotics for prophylaxis against Aeromonas hydrophila .",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "A,pP=j1K@L",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Medicinal leeches, known as {{c1::Hirudo medicinalis}} , are associated with bacterial {{c2::Aeromonas hydrophila}} infection.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "s><p1Z?gm@",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Transdermal {{c1::nitroglycerin}} improves survival of axial flaps by enhancing {{c2::vascular perfusion}} .",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "L3Z&$jue(~",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Tissue oximetry uses {{c1::near-infrared spectroscopy}} to monitor flap viability.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "gl^uSaj@-#",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Compared to laser Doppler, tissue oximetry has {{c1::higher tissue penetration}} .",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "yYY_acYS+@",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Limitations of tissue oximetry include high cost and the need for an adequate {{c1::skin paddle}}",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "g<v%9kpu`L",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Venous insufficiency}} is the most common cause of flap failure.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "Hc[}`!NlS-",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Free tissue transfer salvage is most successful within the first {{c1::24 hours}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "d]VfxDxGo|",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Following free tissue transfer, what is the timing of monitoring should be undertaken? {{c1::Hourly for 24 hours, every 4 hours for 48 hours}}",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "DTTj8<w~,w",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Clinical observation}} remains the most e\ufb00ective method of flap monitoring.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "D2)8k[95Fw",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "{{c1::Bleeding from a stab wound}} is the most accurate clinical test for flap monitoring.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "JE$xJ6-cTn",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "On arterial occlusion, the skin color is {{c1::pale, mottled, bluish, or white}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "xAmmzLTzUa",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "On venous occlusion, the skin color is {{c1::cyanotic, bluish or dusky}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "F#|t2M-[x/",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "On arterial occlusion, the capillary refill is {{c1::sluggish}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "Adb8nL,7l=",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "On venous occlusion, the capillary refill is {{c1::brisker than normal}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "LK/w(uB33+",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "On arterial occlusion, the tissue turgor is {{c1::prunelike and decreased}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "bROHnnZby.",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "On venous occlusion, the tissue turgor is {{c1::tense, swollen, and increased}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "n-B`gJg1-J",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "On venous occlusion, dermal bleeding is {{c1::rapid with dark blood}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "Fa51Rp+,LJ",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "On arterial occlusion, dermal bleeding is {{c1::scant with dark blood}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "q8vDCKXCv:",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Surface temperature is useful for monitoring {{c1::extrinsic complications}}, but is inadequate for detecting {{c2::intrinsic flap failure}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "yjh%+C99=1",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "Tissue oximeter evaluates the oxygen content of hemoglobin in a particular tissue at a depth of approximately {{c1::10}} mm.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "C57#KfUnrC",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "For tissue oximetry, baseline tissue oxygen saturations vary from patient to patient and need to be determined {{c1::preoperatively}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "k@jd9,Wa9+",
+"ch": 4,
+"basis": "updated by the ch 4 run (not re-reviewed)",
+"text": "For tissue oximetry, tissue oxygen saturation below {{c1::30}}% or a rate of decrease greater than {{c1::20}}% in 30 minutes suggests vascular compromise.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "f6~O?`Sq3F",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::McCabe Dissecting Forceps}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "L];@/|%&q%",
+"ch": 10,
+"basis": "read; Janis 6 -> Grabb 10 (crosswalk)",
+"text": "In response to tissue expansion, muscle thickness {{c1::decreases}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(010)_Principles_Tissue_Expansion"
+},
+{
+"guid": "C7]Js|(8*+",
+"ch": null,
+"basis": "surgical instrument card: no Grabb chapter covers instruments",
+"text": "{{c1::Gourney Stille scissors}}",
+"tag": "!!PSU::Topics::Surgical.Instruments"
+},
+{
+"guid": "hXqBsF+ktK",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "The {{c1::Penn numbers}} describe ideal breast measurements.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "bI[xnUDe<^",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "The Penn number notch-to-nipple distance should be around {{c1::21}} centimeters.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "vV3c-8cqDk",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "The Penn number nipple-to-inframammary fold distance should be around {{c1::6.9}} centimeters.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "t7|f5O?nOZ",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "Hypermastia typically presents with {{c1::normal}} estrogen levels and {{c1::normal}} estrogen receptors.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "HsAugKrz}w",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "{{c1::Hypermastia}} typically occurs due to abnormal excessive growth in response to circulating estrogens",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "cIH*@|M5A[",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "Hypermastia is mostly attributed to increased {{c1::fibrous tissue and fat::tissue type}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "hbC<_MzO]B",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "{{c1::Juvenile (virginal) breast hypertrophy}} is a rare and incapacitating condition where an atypical, alarmingly rapid and continued breast growth occurs dur",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "mk^o5Lp^-n",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "The cause of juvenile (virginal) breast hypertrophy is typically {{c1::idiopathic}}, and endocrine studies are {{c1::normal}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "e8eJ(?N@Y<",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "Juvenile (virginal) breast hypertrophy primarily occurs in girls aged {{c1::11-14}} years.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "z~qT.ov]Nt",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "Juvenile (virginal) breast hypertrophy typically has onset with {{c1::first menses}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "ogR,rjt,#N",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "Juvenile (virginal) breast hypertrophy may recur with {{c2::pregnancy}} due to increased circulating {{c1::estrogens}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "EB{2nrU(tg",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "The treatment for recurrence of juvenile (virginal) breast hypertrophy is a {{c1::repeat reduction}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "F*)+etJ2*$",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "Health burden in symptomatic hypermastia is better defined by {{c1::symptoms}} rather than {{c1::volume}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "N<Ut{I_[=v",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "The ideal candidate for a no vertical scar pattern is a patient with {{c1::significant ptosis over 5 cm::specific measurement}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "A5wn,<7zpq",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "The nipple-areolar complex in a no vertical scar pattern is based on a {{c1::wide inferior}} pedicle.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "FeyP0P)/4~",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "In a no vertical scar pattern, most parenchymal resection occurs {{c1::laterally}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "Iq,&q`YH!.",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "The primary motivations for secondary breast reduction are {{c1::recurrence}} and {{c1::inadequate primary reduction}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "Efe^|.;T3o",
+"ch": 63,
+"basis": "read; Janis 54 -> Grabb 63 (crosswalk)",
+"text": "The pedicle for secondary breast reduction should ideally be {{c1::the same as the first reduction}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.VI::(063)_Breast_Reduction"
+},
+{
+"guid": "dK{~Em!OJo",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "Negative pressure wound therapy treats open wounds by {{c1::converting to closed, controlled wounds}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "liq$@,-y!s",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "Negative pressure wound therapy treats closed wounds by {{c1::splinting}} and {{c1::optimizing the wound-healing environment}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "h_u~E:g-+-",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "Excess fluids in wounds can compromise {{c1::microcirculation}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "wtS#StED=/",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "Negative-pressure wound therapy can exert {{c1::macrostrain}}, wherein negative pressure draws {{c2::wound edges}} closer together.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "l$ZU`e87zY",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "Negative-pressure wound therapy can exert {{c1::microstrain}}, wherein negative pressure induces {{c2::cellular microdeformations}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "l6t.?.]vCq",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "In negative-pressure wound therapy, the polyurethane foam is known as {{c1::black}} foam.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "bJJp8]9sMN",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "In negative-pressure wound therapy, the polyurethane foam is {{c1::hydrophobic::hydrophillic/hydrophobic}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "qbaa)3}Uq?",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "In negative-pressure wound therapy, the polyvinyl alcohol foam is {{c1::hydrophillic::hydrophillic/hydrophobic}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "wB:sih]mnX",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "In negative-pressure wound therapy, the polyvinyl alcohol foam is known as {{c1::white}} foam.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "cnvDHdQal[",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "In negative-pressure wound therapy, the polyvinyl alcohol foam is useful in areas of {{c1::rapid granulation tissue development}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "Kr6iP#z$>B",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "In negative-pressure wound therapy, recommended dressing changes are {{c1::three times per week::changes per time}} for noninfected wounds.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "f>}I%5%aZ;",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "If fluid is instilled in negative-pressure wound therapy, various fluids with antimicrobial activity carry the {{c2::same::same/better/worse}} efficacy as {{c1:",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "A$]?Pt[kvC",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "If fluid is instilled in negative-pressure wound therapy, the dwell time should range from {{c1::six to 20 minutes}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "oQ$m3/2d!v",
+"ch": 2,
+"basis": "updated by the ch 2 run (not re-reviewed)",
+"text": "Silver foam is {{c1::black foam impregnated with silver::composition}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "Ma#NyOFG#}",
+"ch": 4,
+"basis": "read; Janis 4 -> Grabb 4 (crosswalk)",
+"text": "Venous flaps are classified using the {{c1::Thatte and Thatte}} flap classification.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(004)_Principles_of_Flap_Design_and_Application"
+},
+{
+"guid": "Q.S*RPHG;:",
+"ch": 2,
+"basis": "read; Janis 10 -> Grabb 2 (crosswalk)",
+"text": "In negative-pressure wound therapy, the polyvinyl alcohol foam is useful in areas where {{c1::adherence to wound bed}} is not desirable.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.I::(002)_Basic_Science_of_Wound_Healing"
+},
+{
+"guid": "ow&*L/O!lo",
+"ch": 40,
+"basis": "read: modiolus anatomy: Grabb 40 p.1395",
+"text": "The modiolus is comprised of {{c1::orbicularis oris}}, {{c1::levator anguli oris}}, {{c1::depressor anguli oris}}, {{c1::zygomaticus major}}, {{c1::buccinator}}",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.IV::(040)_Reconstruction_of_Acquired_Lip_and_Cheek_Deformities"
+},
+{
+"guid": "/aLg7d7F6+",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Langerhans cells}}, macrophages, mast cells, and fibroblasts derive from {{c2::mesoderm}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "Tj2uUiCoH7",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "The papillary dermis contains terminal networks of {{c1::Meissner corpuscles}} and capillaries and intertwines with the epidermal {{c2::rete ridges}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "RDqsYOfJJU",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "The reticular dermis contains the roots of {{c1::hair}}, sebaceous glands, sweat glands, receptors, nails, and blood vessels.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "oyUhz8xt+M",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In adult skin the ratio of type I to type III collagen is {{c1::4:1}}, whereas in immature scar it is {{c2::2:1}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "O19UmeOcm6",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Elastin interdigitates with collagen, is important in skin recoil, and is composed of the protein {{c1::fibrillin}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "mErwrF5J3U",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Dermal ground substance is composed of {{c1::glycosaminoglycans}}, including hyaluronic acid and proteoglycans.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "8j74Psjwds",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "The dermal cell types are the {{c1::fibroblast}}, {{c1::macrophage}}, and {{c1::mast cell}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "vpjtLZRO1y",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Keratoacanthoma grows rapidly over {{c1::1 to 6 weeks}}, then regresses spontaneously over {{c2::2 to 12 months}}, healing with a scar.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "ltjY1ewdT+",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Keratoacanthoma progresses to squamous cell carcinoma in {{c1::5-10%}} of cases.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "q9mPFnmXRk",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "A positive {{c1::tent sign}} (stretching the overlying skin yields multiple peaks) suggests pilomatrixoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "3rtlm3LIPx",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Nevus sebaceous is a hairless, {{c1::yellowish}} plaque present at birth that becomes {{c2::verrucous and nodular}} at puberty.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "5IKw6QtEEC",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Nevus sebaceous results from mutations in the {{c1::RAS}} pathway.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "Z0RGyGlkhz",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Basal cell carcinoma is {{c1::four to five}} times more common than squamous cell carcinoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "tWDid+rygw",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "The ratio of basal cell carcinoma to squamous cell carcinoma to melanoma is about {{c1::40:10:1}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "QaLkxYBpJ2",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::95%}} of basal cell carcinomas occur between {{c2::40 and 79}} years of age.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "SePVXbn0ub",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Basal cell carcinoma is the most common malignancy of the {{c1::eyelid}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "SNWjSHsByC",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "More than {{c1::20%}} of the US population develops a skin cancer in their lifetime.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "uRIthbUVbn",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Basal cell carcinoma metastasis is rare, with an incidence under {{c1::0.1%}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "eAXGxX6EZI",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Vismodegib}} is a hedgehog pathway inhibitor used when all surgical and radiation options for advanced basal cell carcinoma are exhausted.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "d8gPKhEXuh",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Adverse events of vismodegib include {{c1::muscle spasm}}, {{c1::alopecia}}, {{c1::taste loss}}, weight loss, and fatigue.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "eoJu0/AcHC",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "More than {{c1::90%}} of basal cell carcinomas arise on the head and neck, where {{c2::pilosebaceous follicles}} are densest.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "m+ZsLvW2s6",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Nevoid basal cell syndrome ({{c1::Gorlin}} syndrome) is {{c2::autosomal dominant}} on chromosome 9q22.3-q31.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "rjHe07PSfR",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Gorlin syndrome features multiple basal cell carcinomas, {{c1::odontogenic keratocysts}}, {{c1::palmar and plantar pits}}, and {{c1::bifid ribs}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "BuRmSEWfJh",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Xeroderma pigmentosum is {{c1::autosomal recessive}} with impaired {{c2::DNA repair}}, UV intolerance, and multiple epithelial malignancies.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "i6BhhoPqhk",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Albinism is defective melanin synthesis from {{c1::tyrosine}}, with impaired {{c2::tyrosinase}} in type 1 and normal tyrosinase in type 2.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "AXzdAGT8Ca",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Transplant patients have a {{c1::13-fold}} higher 10-year incidence of nonmetastatic skin cancer than the general population.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "2YH04FkVby",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "An ulcerated nodular basal cell carcinoma with a central ulcer surrounded by a rolled border was historically called a {{c1::rodent ulcer}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "TSW9a5RWOf",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Histology of nodular basal cell carcinoma demonstrates {{c1::palisading}} nuclei.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "/YChDWrGn5",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Micronodular}} basal cell carcinoma (15%) shows small rounded tumor nodules the size of {{c2::hair bulbs}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "S4Aw70t+t/",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Infiltrative}} basal cell carcinoma (7%) is opaque yellow-white and blends with surrounding skin.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "nHJ+ziGrUw",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Pigmented}} basal cell carcinoma (6%) is often confused with {{c2::melanoma}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "6iKLF0XitD",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "High-risk, larger basal cell carcinomas of the trunk or extremities get {{c1::10 mm}} margins.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "sGq7sNfnh+",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Mohs cure rate for primary basal cell carcinoma is {{c1::99%}}, with significant tissue conservation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "1eOM+uQrBi",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Radiotherapy for basal cell carcinoma is reserved for patients over {{c1::60}} years, with a {{c2::92%}} primary-lesion cure rate.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "3KJRTsZi2o",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Imiquimod 5% cream for superficial basal cell carcinoma is applied {{c1::5 times per week for 6 weeks}} or longer, curing {{c2::80-90%}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "llqGULsbs6",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "5-Fluorouracil 5% for superficial basal cell carcinoma is applied {{c1::twice daily for 3 to 6 weeks}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "CaOdxxV1CS",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Curettage and electrodesiccation cure rates are {{c1::96-100%}} for basal cell tumors <2 mm, with an overall cure rate of {{c2::74%}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "f3WFcZzUBC",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Cryosurgery destroys malignant tissue by cooling tumor cells to {{c1::-40\u00b0C}} during repetitive {{c2::freeze-thaw}} cycles.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "RxmdCeF/rg",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Cryosurgery is not indicated for basal cell tumors deeper than {{c1::3 mm}} unless thermocouples are used to measure depth of freeze.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "9F+UTICCaT",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Photodynamic therapy uses light-activated photosensitizing drugs to create {{c1::oxygen free radicals}} that selectively destroy target cells.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "/1+2M3fE7Y",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::30-50%}} of basal cell carcinomas recur within {{c2::5 years}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "q4biigVKpu",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Squamous cell carcinoma is {{c1::20%}} of nonmelanoma skin cancer, about {{c2::700,000}} US cases annually.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "LguvCbBUuf",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Squamous cell carcinoma accounts for {{c1::60%}} of all tumors of the external ear.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "h3qpBZGcke",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Most squamous cell carcinoma-related deaths result from {{c1::ear}} lesions.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "wuOwKm9UDr",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Actinic {{c1::cheilitis}} is the aggressive form of actinic keratosis involving the lips.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "NheSyEQ2ut",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Bowen disease demonstrates {{c1::full-thickness}} cytologic atypia of keratinocytes with {{c2::normal}} basal cells.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "EuqwEqW0dx",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Leukoplakia}} is the most common premalignant lesion of oral mucosa, with malignant transformation in {{c2::15%}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "7uDyuwcOHQ",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Leukoplakia is a white plaque on stratified squamous epithelium that {{c1::cannot be wiped away}} and is associated with alcohol or tobacco irritation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "YQJA3Tge6D",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "A {{c1::cutaneous horn}} is a well-circumscribed hyperkeratotic cone requiring {{c2::excisional biopsy}} with careful evaluation of the lesion base.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "4jY5JkIHPy",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Verruca vulgaris}}, the common wart, is caused by {{c2::human papillomavirus}} and arises from the stratum granulosum.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "Qmg35xZkm/",
+"ch": 17,
+"basis": "updated note, read: malignant degeneration of burn scars, Janis 20 skin cancer (touched by 17 and 19)",
+"text": "Burn scars carry a {{c1::2%}} lifetime malignant degeneration potential.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "33vYIe7qiO",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Renal transplant}} patients have a {{c2::253-fold}} increased risk of squamous cell carcinoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "F91jSiTWkk",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In immunosuppressed transplant and AIDS patients the ratio of squamous cell carcinoma to basal cell carcinoma reverses to {{c1::2:1}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "qcpRX8T84b",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::PUVA}} (psoralen and ultraviolet A) therapy for psoriasis is a risk factor for squamous cell carcinoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "yQCJHjkMHP",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Verrucous}} squamous cell carcinoma is exophytic, slow growing, common on palms and soles, and less likely to metastasize.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "I5O+bupGl+",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Ulcerative}} squamous cell carcinoma is aggressive with raised borders and central ulceration, and commonly metastasizes to regional lymph nodes.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "RzkkWwOD+O",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Ulcerative squamous cell carcinoma with head and neck nodal spread has {{c1::under 50%}} 5-year survival.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "dyl63nmATK",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Subungual}} squamous cell carcinoma presents as erythema, swelling, and localized pain followed by nodularity and ulceration.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "6/n4t1d67s",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Squamous cell carcinoma {{c1::grade}} is the ratio of atypical pleomorphic and anaplastic cells to normal epithelium.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "6WOYUX2lRt",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Squamous cell carcinoma metastasizes from the primary in {{c1::2-5%}} on the trunk and {{c2::10-20%}} on the face or extremity.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "AxPNfp7Qe2",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Squamous cell carcinoma recurrence by differentiation: {{c1::7%}} well, {{c2::23%}} moderate, {{c3::28%}} poor.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "GKluPiAiOk",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "All recurrent squamous cell carcinomas should be considered to have {{c1::perineural invasion}} until proven otherwise.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "+s7qEfUFJL",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Squamous cell carcinomas that penetrate the dermis or are thicker than {{c1::8 mm}} are associated with high risk for death.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "67OJzTvpB9",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Risk of a second squamous cell carcinoma is about {{c1::18%}} at 3 years and {{c2::30%}} at 5 years.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "nwVlwnNSFq",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Distant metastasis of squamous cell carcinoma occurs by {{c1::hematogenous}} dissemination, most commonly to the lungs, liver, brain, skin, or bone.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "0mUl53XZ0W",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Squamous cell carcinoma under 2 cm, grade 1, low-risk site, depth to dermis: margins {{c1::over 4 mm}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "fup7xNZgz6",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Squamous cell carcinoma over 2 cm, grade 2 to 4, high-risk site, or into fat: {{c1::6 mm}} margins.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "4C4bm+fEU4",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Primary cutaneous squamous cell carcinoma 5-year recurrence is {{c1::3.1%}} after Mohs, {{c2::8.1%}} after excision, and {{c3::10%}} after radiotherapy.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "LzQx4LpSCr",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Mohs micrographic surgery cures {{c1::95%}} of primary squamous cell carcinomas.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "uoYodedZD2",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Primary radiotherapy cures {{c1::90%}} of squamous cell carcinomas.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "3VjBNQt+8/",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Imiquimod clears squamous cell carcinoma in situ initially in {{c1::70-100%}}, versus {{c2::27-93%}} for 5-fluorouracil.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "XVCqowvwO/",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Cetuximab}} produces tumor regression with low toxicity in unresectable cutaneous squamous cell carcinoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "LNKzA+Zwm9",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Elective lymph node dissection in squamous cell carcinoma is indicated for tumor extending to the {{c1::parotid capsule}} or a contiguous nodal drainage basin.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "dVV0zjYHPJ",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Squamous cell carcinoma favors the {{c1::lower lip}} and {{c2::upper eyelid}}, whereas basal cell carcinoma favors the upper lip and lower eyelid.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "hkZoFO7mxE",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Melanoma lifetime risk is {{c1::2.6%}} for whites, {{c2::0.1%}} for blacks, and {{c3::0.6%}} for Hispanics.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "1NC5qrr2LM",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Melanoma presents localized in {{c1::82-85%}}, regional in {{c2::10-13%}}, and distant in {{c3::2-5%}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "KbCMRVokTE",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Melanoma 5-year survival is {{c1::15-20%}} for distant disease and {{c2::20-78%}} for regional stage III disease.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "9bJckyk9et",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Melanoma risk is {{c1::10 to 20}} times higher for whites than blacks, but prognosis in darker skin is {{c2::worse}} because of delayed diagnosis.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "+gasfNUaJt",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Unlike most cancers, {{c1::higher}} socioeconomic status correlates with higher melanoma risk.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "J2btSffpv2",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "A positive family history is present in {{c1::10%}} of melanoma patients, raising risk up to {{c2::eight}} times.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "Kv/qc3JEq2",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "The lower extremity is the most common melanoma site in {{c1::females}}, whereas {{c2::males}} more often have head and trunk lesions.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "II4zDmJLFh",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "A previous melanoma confers a {{c1::3-5%}} chance of a second melanoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "eT5HVAzApG",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In the melanoma ABCDE criteria, D stands for diameter greater than {{c1::6 mm}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "1fIqRZjBJ6",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "The {{c1::ugly duckling}} sign is a nevus with unique appearance relative to the patient's other nevi.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "48qGBTSfg1",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Physical examination alone is only {{c1::60-80%}} sensitive for melanoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "jMDl25cISd",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "The {{c1::p16/CDKN2A}} tumor suppressor gene is mutated or deleted in the majority of melanoma cell lines.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "cyLdpqEbXE",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "The {{c1::MC1R}} gene is a pigmentation gene whose isoforms correlate with fair skin, poor tanning ability, and increased melanoma risk.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "YVm/Fd9i29",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Atypical mole syndrome, also called {{c1::B-K mole}} syndrome or familial atypical multiple-mole melanoma, carries a {{c2::10%}} risk of melanoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "B8ogzoLSG+",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Atypical mole syndrome: more than {{c1::100}} nevi of 6 to 15 mm, at least one {{c2::over 8 mm}}, and at least one atypical.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "SCpfGBdyp7",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "A {{c1::dysplastic nevus}} carries a {{c2::6-10%}} lifetime risk of malignant degeneration and is clinically indistinguishable from melanoma in situ.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "6FKJJgLAAB",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "A congenital nevus carries a {{c1::6%}} lifetime melanoma risk, depending on size.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "CxVX3mhhy9",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Malignant potential of a congenital nevus depends more on {{c1::histology}} than on size.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "UT1VIi5pE8",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Acquired melanocytic nevi typically appear at {{c1::6 to 12 months}} of age, are usually <5 mm, and increase in number through the {{c2::fourth}} decade.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "ypYHfzfP0t",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Lentigo maligna}} is also known as Hutchinson freckle, senile freckle, or circumscribed precancerous melanosis.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "JqroRumZrf",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Lentigo maligna gets {{c1::5-mm}} margins, though re-excision is often needed.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "9uGFTtraJ0",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Junctional}} nevi are flat, uniform-colored, smooth macular lesions on palms, soles, genitalia, and mucosa appearing around ages 4-12.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "yQaO9Qjt1L",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "A {{c1::halo}} nevus is a compound nevus surrounded by a depigmented ring of skin.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "ziSrfTuBtR",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "A {{c1::compound}} nevus contains both junctional and intradermal components.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "8kfm0YS1hu",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Intradermal}} nevi are raised pale papules entirely within the dermis, appearing in the second or third decade on the face and neck.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "qaPQ45qKIN",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "A {{c1::blue}} nevus is a blue-black lesion <5 mm that remains stable with time and has very rare degeneration potential.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "Svv1p09Lre",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Cutaneous {{c1::metastasis of malignant melanoma}} can resemble a blue nevus.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "NZpJ5bWuz6",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Spitz nevus}}, also called epithelioid and spindle-cell nevus, was formerly termed juvenile melanoma of children and young adults.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "XogSDUpvEA",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Spitz nevus is {{c1::not::is/is not}} a melanoma precursor, despite resembling melanoma even histologically.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "ZHnhvoRS63",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Spitz nevi have mutations in the {{c1::HRAS}} gene, distinct from the BRAF and NRAS mutations seen in melanoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "faxys5Hr8H",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Nevus of Ota}} is a blue-gray patch in the first and second {{c2::trigeminal}} divisions, seen in patients of Asian ancestry.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "9jq2hS0FKj",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Nevus of Ito}} occurs on the posterior shoulder in the posterior supraclavicular and lateral cutaneous brachial nerve territories.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "EqKruOEOEX",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Mongolian spots}}, or congenital dermal melanocytosis, are bluish-gray lumbosacral patches that typically disappear by {{c2::10 years}} of age.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "G20YjJ1Bts",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Nevus spilus}} appears at birth as a tan patch with speckled hyperpigmented macules and papules, commonly on the trunk.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "NJo+Wrwa0f",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Atypical (dysplastic)}} nevi appear after puberty as a central brown macule with an irregular {{c2::pink}} rim, most commonly on the trunk.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "FcheLyAvek",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Patients with dysplastic nevi and a family history of melanoma in a {{c1::first-degree relative}} are at high risk of melanoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "07Gjqq5w5I",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Dysplastic nevus syndrome (FAMMM) patients typically have at least {{c1::50}} melanocytic nevi, with mutations in {{c2::CDKN2A}} typical.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "6bj0q5xC/1",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Superficial spreading melanoma usually arises from a {{c1::preexisting nevus}} and has a long {{c2::radial}} growth phase before vertical growth.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "sixevALN8A",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Superficial spreading melanoma affects both genders equally at a median age of {{c1::50}} years, on the {{c2::upper back}} in men and lower legs in women.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "vMLrpLFOmT",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Nodular melanoma is the {{c1::most aggressive}} type and affects men {{c2::twice}} as often as women.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "mCvndXRDE1",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::5%}} of nodular melanomas are amelanotic, associated with poorer prognosis because of delayed diagnosis.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "aQTlEhQJiz",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Lentigo maligna melanoma is the {{c1::least aggressive}} subtype and the one most clearly tied to {{c2::sunlight}} exposure.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "ngxNTr62vJ",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Lentigo maligna melanoma is {{c1::10-15%}} of cutaneous melanomas, favors {{c2::women}}, median age {{c3::70}} years.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "k29n9Sp6qy",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In lentigo maligna, transition from radial to {{c1::vertical}} growth marks the transition to lentigo maligna melanoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "sKboV5aiC8",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Melanonychia}} is a linear pigmented streak in the nail that must be distinguished from acral lentiginous melanoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "i7RqJCKNvM",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Subungual melanoma is suggested by a nail band {{c1::over 3 mm}} or irregular, changing in size or color, on a {{c2::single}} finger.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "A9z8myVs1+",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Extension of subungual pigment onto the periungual skin is the {{c1::Hutchinson}} sign.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "d6hbFDp3VC",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Desmoplastic melanoma has a propensity for {{c1::perineural}} invasion and stains for {{c2::S-100}} protein.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "z5UOqnbrHl",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Mucosal}} melanoma is 2% of all cases, arises on mucosal surfaces, is usually large at diagnosis, and has a {{c2::poor}} prognosis.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "9SV+ZRKk0S",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Ocular}} melanoma is 2-5% of cases; vision interference leads to earlier diagnosis and {{c2::liver}} metastases are common.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "J7g5G7NTxs",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "The eye has {{c1::no lymphatic drainage}}, so ocular melanoma shows no nodal metastasis; treatment is by {{c2::enucleation}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "e8senX4D4Q",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Melanoma with an unknown primary represents {{c1::3%}} of melanomas, diagnosed by exclusion, most commonly presenting as {{c2::nodal metastases}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "om08+62ULK",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Breslow thickness}} measures tumor depth in millimeters, whereas {{c2::Clark level}} grades histologic invasion through skin layers.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "uaSpLqX3St",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Clark level {{c1::II}} is invasion of the papillary dermis, with {{c2::88%}} 5-year survival.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "eFbtA7gJBi",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Clark level {{c1::IV}} corresponds to invasion of the {{c2::reticular}} dermis, and level V to subcutaneous invasion.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "cCEasQ4WH0",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Melanoma 5-year survival is {{c1::89%}} for Breslow depth under 0.76 mm and {{c2::25%}} for depth over 3.99 mm.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "05Q1pkmHc0",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In AJCC melanoma T classification, {{c1::T1}} is <1.0 mm, {{c2::T2}} is 1.01 to 2.0 mm, T3 is 2.01 to 4.0 mm, and T4 is >4.0 mm.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "kbGv17c67I",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In AJCC 2010 melanoma staging, N1 is {{c1::one}} node, N2 is {{c2::two to three}} nodes, and N3 is {{c3::four or more}} nodes or matted nodes.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "dcxFOEQlz1",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In AJCC melanoma staging, {{c1::M1a}} is skin, subcutaneous, or distant nodal metastasis, {{c2::M1b}} is lung, and {{c3::M1c}} is other viscera.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "I7HQXVcAdc",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Melanoma distant-metastasis prognosis: skin and soft tissue ({{c1::best}}), lung ({{c2::intermediate}}), other viscera such as liver ({{c3::worst}}).",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "cq2Q5Cz8Mx",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Elevated {{c1::lactate dehydrogenase}} upstages melanoma skin or lung metastases to the worst-prognosis subgroup.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "FvSw3kMpoM",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In the AJCC 2010 melanoma staging, the {{c1::number}} of metastatic lymph nodes replaces the {{c2::size}} of lymph nodes in the N stage.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "AZai9uZ7g9",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Lymph node involvement}} or in-transit metastases outweigh every other melanoma prognostic factor.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "d9yOBQls7l",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Trunk}} melanomas generally carry a worse prognosis than extremity lesions.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "jmDw1s13MP",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Excisional biopsy is preferred for melanoma lesions under {{c1::1.5 cm}}, with {{c2::1- to 2-mm}} margins.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "C8AFIgvr2S",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Incisional biopsy of melanoma does {{c1::not}} increase risk of metastasis or affect patient survival.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "M2PtAtuEzl",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Do not {{c1::cauterize}} or freeze a melanoma specimen, as tissue destruction makes it impossible to evaluate thickness and margins.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "pzOrGODOF9",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Melanoma biopsy incisions on the extremity should be oriented {{c1::longitudinally}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "89xCuDOKn+",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Wide local excision for tissue diagnosis can {{c1::decrease the efficacy of future lymphatic mapping}} by disrupting local lymphatics.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "1DKSwFMIvX",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "A {{c1::5 to 7 mm}} punch biopsy is adequate for melanoma but may miss the thickest portion.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "lPMpynWl8A",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Full-thickness biopsy is {{c1::not::is/is not}} required in subungual melanoma, as it offers no prognostic information.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "x3czqsWq9j",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "For melanoma stages {{c1::I and II}}, CT, PET/CT, and MRI are generally not recommended unless evaluating specific symptoms.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "m4PVGvfALs",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "For melanoma stage {{c1::III}}, baseline imaging may include CT of chest and abdomen/pelvis and CT or MRI of the brain.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "F/DEjeb61S",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Melanoma wide local excision margins are {{c1::1 cm}} for lesions up to 1 mm and {{c2::2 cm}} for lesions 2 to 4 mm.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "d9tjskDJw3",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Melanoma excision depth should {{c1::not::should/should not}} include fascia, which raises metastatic risk without improving survival.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "aK48rZJQY/",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "For subungual melanoma, amputation is recommended proximal to the {{c1::distal interphalangeal}} joint, or the {{c2::interphalangeal}} joint of the thumb.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "UCfdmSI6VZ",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "If a melanoma patient is not a surgical candidate, topical {{c1::imiquimod}} or radiotherapy can be used for in situ disease or lentigo maligna.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "F0OEgjSdlv",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Sentinel lymph node biopsy is a {{c1::staging}} procedure, not a therapeutic treatment.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "bZDVnvBq/N",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Skip metastasis in sentinel lymph node biopsy for melanoma occurs in {{c1::0-2%}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "NqmsK7r7tO",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In the sentinel node theory, the sentinel node is the {{c1::first}} lymph node seeded by tumor cells, so its excision alone determines nodal status.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "tLnMCx5+mq",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Sentinel nodes are detected in {{c1::over 90-95%}} of melanoma patients.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "AqexfL16LL",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Preoperative melanoma nuclear imaging uses radiolabeled colloid {{c1::technetium-99}} injected {{c2::intradermally}} at the primary tumor.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "gNwg2P4X0w",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In sentinel node biopsy, {{c1::lymphazurin}} or {{c1::methylene blue}} dye is injected intradermally at the periphery of the primary tumor before excision.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "kd4IC6MpiV",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Blue dye injection during sentinel node biopsy may briefly interfere with {{c1::pulse-oximeter}} readings and carries a risk of {{c2::anaphylaxis}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "D4r1pj5tbp",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Sentinel node histologic analysis requires {{c1::permanent}} sections, because frozen sections cannot reliably differentiate normal from neoplastic melanocytes.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "vapQ3lLpZL",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "After excising the melanoma primary, {{c1::drapes, instruments, gowns, and gloves are changed}} before exploring the regional nodal basin.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "RB+cFZ0eqq",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Elective lymph node dissection has {{c1::no::a/no}} role in melanoma when sentinel biopsy is negative or nodes are nonpalpable.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "SrT3E2GTvG",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Therapeutic lymph node dissection is the only potential {{c1::cure}} for metastatic nodal melanoma, but prognosis is poor with clinically palpable nodes.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "uXN8kHf7BK",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Pelvic node dissection for inguinal melanoma nodes: {{c1::more than 3}} superficial nodes involved or a positive {{c2::Cloquet}} node.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "tNycjuq6ZO",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Ipilimumab}} is a monoclonal antibody that binds and blocks the immune checkpoint receptor {{c2::CTLA-4}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "QoA+aVY/8X",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Nivolumab}} and {{c1::pembrolizumab}} are anti-{{c2::PD-1}} antibodies that enhance T-cell activation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "J/eh/4VAWh",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Adjuvant {{c1::dabrafenib/trametinib}} is recommended for resected stage III or recurrent melanoma with a {{c2::BRAF V600}} mutation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "v76slzFtYU",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "The NCCN Melanoma Panel no longer recommends {{c1::interferon alfa}} for adjuvant treatment of cutaneous melanoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "F1aEBbdK8H",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "For melanoma in-transit disease, {{c1::resection}} is the mainstay of treatment.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "/hGrHi4jS2",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In isolated limb perfusion for melanoma, {{c1::melphalan}} remains the most widely used drug, often combined with actinomycin D or {{c2::TNF-alpha}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "GvpipA/kwN",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Melanoma chemotherapy agents such as {{c1::dacarbazine}} are generally palliative, with overall response rates under {{c2::20%}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "sr4RlAFVqK",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Imatinib}} is used for melanomas with {{c2::KIT}} mutations.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "UvXKmnMIYG",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Radiation is rarely primary treatment of cutaneous melanoma, except for {{c1::lentigo maligna}} or {{c1::desmoplastic}} melanoma, or unresectable close margins.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "ZlMj6bMSHh",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Adjuvant nodal-bed radiation in melanoma: {{c1::three or more}} positive nodes, a node {{c2::3 cm}} or larger, or extranodal extension.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "f7HCMf+YBT",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Local melanoma recurrence usually occurs within {{c1::5 cm}} of the original lesion within {{c2::3 to 5 years}}, usually from incomplete resection.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "KvMS2+5/C6",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "For melanoma stages {{c1::IA-IIA}}, surveillance is history, physical, and skin/nodal examination every 3 to 12 months for 5 years, then annually.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "gMZbMM05f/",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Routine imaging to screen for asymptomatic melanoma recurrence after {{c1::5 years}} is not recommended.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "nbFMJcEraN",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "The most common sites of melanoma recurrence are the {{c1::skin}} and {{c1::subcutaneous tissues}}, followed by {{c2::distant lymph nodes}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "wI61Sl0FG4",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Mean survival with disseminated melanoma is {{c1::6 months}}, with {{c2::respiratory failure}} and CNS complications the usual causes of death.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "ngaXLZQfte",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Re-excision}} is the primary treatment for local melanoma recurrence.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "kmHQgpdxHF",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Merkel cell polyomavirus has been implicated in {{c1::80%}} of Merkel cell carcinoma cases.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "gRPIm8iRJH",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Merkel cell carcinoma distribution is {{c1::50%}} head and neck, {{c2::40%}} extremities, and {{c3::10%}} trunk.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "pGKR1M5DnI",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Unlike melanoma, Merkel cell tumors {{c1::respond to radiotherapy}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "vKKSTU5iPb",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::90%}} of dermatofibrosarcoma protuberans tumors have the translocation {{c2::t(17;22)}} fusing COL1A1 with the platelet-derived growth factor gene.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "CdvqI4v4X9",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Dermatofibrosarcoma protuberans is most common on the {{c1::trunk}}, followed by the proximal extremities.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "w5Gh7PZDzE",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Sebaceous gland carcinoma}} is derived from adnexal epithelium of sebaceous glands; most are {{c2::periocular}} and resemble a chalazion.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "P+LwHfJVkO",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Verrucous carcinoma}} is a variant of squamous cell carcinoma requiring wide local excision with negative margins.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "r6M7L1tSCR",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Paget disease of the breast}} presents with eczematous skin changes of the nipple-areolar complex and is often associated with ipsilateral breast cancer.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "Tq2zetmvlt",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Extramammary Paget disease}} is intraepithelial carcinoma of the vulva, perianal, scrotal, or penile skin, with {{c2::7-40%}} associated malignancy.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "x37mC3RMUs",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Soft tissue sarcomas represent {{c1::1%}} of all malignancies in adults and {{c2::15%}} of those in children.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "zVUrJvulMO",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::50%}} of soft tissue sarcomas are located in the extremities.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "bqR+dAFZYk",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Radiation-associated sarcomas typically have a {{c1::10- to 20-year}} latency period after exposure.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "QYjGf2aS+Z",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Thorotrast}}, a thorium dioxide contrast agent used in the 1940s-50s, is linked with a high incidence of hepatic {{c2::angiosarcoma}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "UdokyupyNZ",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Neurofibromatosis (von Recklinghausen syndrome) carries a {{c1::5%}} lifetime risk of developing neurofibroma or {{c2::neurofibrosarcoma}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "FyVF1qKa6u",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Mutation in the {{c1::p53}} tumor suppressor gene causes {{c2::Li-Fraumeni}} syndrome, associated with a variety of sarcomas.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "FZ8Pd0WIKz",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Chronic lymphedema carries a {{c1::10- to 20-year}} latency for development of {{c2::lymphangiosarcoma}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "CSbShYiNBY",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Kaposi sarcoma}} is strongly associated with {{c2::HIV}} infection.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "NyNOXaMTjB",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Suspicious findings for extremity sarcoma include a mass {{c1::>5 cm}}, an enlarging or symptomatic mass, or a mass present for {{c2::>4 weeks}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "C3Awlx3uBa",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::MRI}} is the preferred imaging modality for extremity sarcoma, and {{c2::pulmonary}} metastases are the most common site of metastatic disease.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "U7rfx9c333",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In sarcoma, major {{c1::fascial planes}} typically act as barriers to local invasion, and a {{c2::pseudocapsule}} forms as the tumor compresses adjacent tissue.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "Xe1dOILRio",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "There is {{c1::no survival benefit}} of amputation compared with a limb-sparing procedure for extremity sarcoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "NTUGJEG820",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Radiation therapy is not indicated for {{c1::small (<5 cm), low-grade}} sarcomas because of excellent prognosis with wide local excision alone.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "4c3HGS8Z7h",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Fibrosarcoma}} is generally not sensitive to chemotherapy or radiation therapy.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "xagqCgSQS6",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::MSLT-1}} concluded that for intermediate-thickness melanoma, {{c2::sentinel node status}} was the most powerful predictor of outcome.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "Z4tfH1299F",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Melanoma risk in giant congenital melanocytic nevus ranges from {{c1::0.7-2.9%}}, compared with {{c2::0.6%}} in the general population.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "MtQMEjvhsI",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "A giant congenital nevus is one {{c1::20 cm}} or larger in an adult, or expected to reach that size at full growth.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "SLL6fTTeD2",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Lentigo maligna}} is the most common melanoma in situ, with about {{c2::5%}} lifetime risk of invasive progression.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "bjhptqoCMC",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Imiquimod is an immune response modifier that acts on toll-like receptor {{c1::7}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "jCJeBrTP9I",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "In acral lentiginous melanoma, the factor most pertinent in determining prognosis and 5-year survival is tumor {{c1::stage}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "4Dx/EEMfNO",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "{{c1::Multiple digit}} involvement of pigmented nail streaks suggests a {{c2::benign}} lesion rather than subungual melanoma.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "8/mOwi+k+/",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Subungual melanoma {{c1::in situ}} can be appropriately treated with wide local excision alone rather than amputation.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "fvfsEegcP/",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "For a 1.5-mm melanoma in a pregnant patient, the excision margin is {{c1::1 cm}}, and nonurgent surgery is best performed in the {{c2::second}} trimester.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "R2XfAz53I1",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "A 35-year-old with a 5-mm nonhealing facial wound present for two months warrants {{c1::immediate biopsy}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+},
+{
+"guid": "u4OkkPrlRl",
+"ch": 17,
+"basis": "updated by the ch 17 run (not re-reviewed)",
+"text": "Environmental factors increasing ultraviolet radiation exposure are {{c1::latitude}}, {{c1::altitude}}, {{c1::time of day}}, and {{c1::season}}.",
+"tag": "!!PSU::Resources::Grabbs.Smith::Part.II::(017)_Benign_and_Malignant_Dermatologic_Conditions"
+}
+]
