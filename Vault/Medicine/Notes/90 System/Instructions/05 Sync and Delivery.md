@@ -20,7 +20,12 @@ The vault lives in the git repo `joshkkim/prs` at `Vault/Medicine/`. The Mac cop
 - If the vault is also a git checkout, commit afterwards so the repo stays current
 
 ## No Claude tools available
-- Ask Claude for a zip of the changed `Notes/` folder; quit Obsidian, replace the folder, reopen
+- Ask Claude for an export zip (built by `tools/build_vault_export.sh`); quit Obsidian, replace `Notes/` and `.obsidian/` with the zip's, reopen
+- Notes created on the phone or Mac after the export was built: put them in `00 Inbox/` and run intake
+
+## Export Package
+- `tools/build_vault_export.sh` writes `Vault-Medicine-export-YYYY-MM-DD.zip` with `Notes/`, `.obsidian/` (minus workspace and cache files), `IMPORT.md`, and the two Claude skills
+- Works with or without Cowork: unzip over the vault folder, or point Cowork at the unzipped folder
 
 ## One Writer at a Time
 - Only one device runs git pull or replaces files; Obsidian Sync handles the rest

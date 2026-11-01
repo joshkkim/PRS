@@ -27,7 +27,7 @@ The user gives stream-of-consciousness notes (from rounds, the OR, clinic, readi
 4. **Find the home page** for each item: search file names and `aliases` across `10 Clinical/`. Prefer the most specific page (Procedure for a step, Consult for a bedside workflow, Pathology for diagnosis-level facts).
 5. **Place** it in the correct section per [[02 Page Standard]]
 	- Attending preference → `## Attending Preferences` → `### Dr. Name` → `#### YYYY-MM-DD` (date of the note) → bullet naming the step it changes. Create the attending or date heading if absent. Add the name to the `attendings` property.
-	- Clinical fact → the matching section, as a new bullet in style; cite the source if the user gave one, else tag `(intake YYYY-MM-DD)` and, if it is a specific number, protocol, or dose you cannot confirm in the textbooks, add `[verify]`
+	- Clinical fact → the matching section, as a new bullet in style; cite the source if the user gave one (footnote per [[04 Sourcing]]), else tag `(intake YYYY-MM-DD)` and, if it is a specific number, protocol, or dose you cannot confirm in the textbooks, add `[verify]`
 6. **No page yet?** Create it from the template with `status: stub`, in the right region folder, with Sources filled from the textbook chapter list ([[04 Sourcing]]). Put the item in its section. Link it from Related on the nearest existing pages, both ways.
 7. **Never rewrite existing content.** Add new bullets only. Do not reword, move, or delete what is there.
 8. **Conflicts:** if a new item contradicts the page, leave the page text and add a callout directly under the conflicting line:

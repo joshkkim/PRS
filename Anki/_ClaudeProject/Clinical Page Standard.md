@@ -23,7 +23,7 @@ As of **2026-11-01** the vault uses a new structure, page standard, and intake w
 
 In Cowork the vault mounts at `$HOME/mnt/Vault/Medicine/`; in a git checkout it is `Vault/Medicine/`.
 
-Checker: `python3 scripts/verify_page.py --all` (new standard). The pre-2026-11 checker is `scripts/verify_page.v1-old-standard.py`.
+Checkers: `python3 scripts/verify_page.py --all` (page standard) and `python3 scripts/audit_sources.py` (every cited book contributes a footnote). The pre-2026-11 checker is `scripts/verify_page.v1-old-standard.py`.
 
 Still in force from the old rules: accuracy above all (a blank beats a plausible falsehood); no PHI; supplement before creating; residents (`CK*`, `SEI*`, `AE*`, `GOOGE*`, `CF*`) are never Attending Preferences; Anki cards follow `Card Instructions`.
 

@@ -9,6 +9,6 @@ description: Integrate stream-of-consciousness clinical notes (rounds, OR, clini
 2. Read `Notes/90 System/Instructions/00 Vault Instructions.md` and `03 Note Intake.md` in full, plus `02 Page Standard.md` for section names.
 3. Save the raw notes to `Notes/00 Inbox/YYYY-MM-DD Intake.md` first.
 4. Follow `03 Note Intake.md` step by step: strip PHI, split into items, place each in the right page and section, attending preferences under `### Dr. Name` → `#### date`, stubs for new topics, conflict callouts instead of overwriting, bump `updated`, log in `Notes/90 System/Intake Log.md`.
-5. Run `python3 Anki/_ClaudeProject/scripts/verify_page.py` on every page touched; fix errors.
+5. Run `python3 Anki/_ClaudeProject/scripts/verify_page.py` and `audit_sources.py` on every page touched; fix errors.
 6. Move the raw note to `Notes/_Archive/Intake/`.
 7. Report: pages changed, stubs created, conflicts flagged, unplaced items.

@@ -37,4 +37,6 @@ Read Notes/90 System/Instructions/00 Vault Instructions.md, 02 Page Standard.md,
 ```
 
 ## Checker
-`python3 Anki/_ClaudeProject/scripts/verify_page.py --all` (or a path) checks properties, section order, and links. Run it before finishing.
+- `python3 Anki/_ClaudeProject/scripts/verify_page.py --all` (or a path): properties, section order, links, footnotes, filler phrases
+- `python3 Anki/_ClaudeProject/scripts/audit_sources.py` (or a path): every book in `source` contributes a footnote
+- Run both before finishing; both should report 0 errors

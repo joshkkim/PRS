@@ -29,7 +29,20 @@ Reader: a resident on a phone right before a case or consult. Most important inf
 
 **Paper:** Citation · Question · Design · Findings · Limitations · Takeaway · Related
 
-Use `####` for subsections, `#####` for a further level only when needed. Headers are 1–2 words where possible.
+Use `####` for subsections, `#####` for a further level only when needed.
+
+## Headings
+- 1–4 words, Title Case ("Closed vs Open", "Buccal Flaps: Stage 1", "Dr. Hoppe: Tip Protocol")
+- No subtitles or editorial clauses after a colon ("…: What the Evidence Supports")
+- Qualifiers, service phrases, sources, and attending names go on an italic line directly under the heading:
+```markdown
+##### Jahss Maneuver
+*Service phrases:* `PBJAHSSMANEUVER`, `KCBJAHSS`
+##### Cords
+*Source:* Grabb Table 98.1
+```
+- Renaming a heading breaks `[[Page#Heading]]` links: search for and update them
+- `#### High-Yield` may close Pitfalls (Procedure) or Pearls (Pathology): short exam-style facts only; granular detail belongs in Anki
 
 ## Steps
 - Numbered list; one short line per step, imperative ("Incise the TCL on its ulnar side")
@@ -47,6 +60,8 @@ Use `####` for subsections, `#####` for a further level only when needed. Header
 - Bold sparingly: only load-bearing terms; never a bolded lead-in on every bullet
 - Tables for parallel data (classifications, options, complications with presentation and management)
 - Callouts only for anatomy blocks (`> [!info]`), structures to protect (`> [!warning]`), and never-do lists (`> [!danger]`)
+- No footnotes inside a callout or a table cell heading row: put `*Sources:* [^a] [^b]` on its own line right after the callout or table
+- Pitfalls list only what is not already a ⚠ on a step; never restate the same fact in two sections of a page
 
 ## Attending Preferences
 ```markdown
@@ -76,5 +91,7 @@ Use `####` for subsections, `#####` for a further level only when needed. Header
 
 ## Sources
 - First, the textbook chapter list: `- Grabb 9e, Ch 82: Title` (see [[04 Sourcing]])
-- Then footnote definitions `[^key]: …` for cited statements; footnotes never inside callouts
+- Then footnote definitions `[^key]: …` for cited statements (key and format in [[04 Sourcing]]); footnotes never inside callouts
 - Every footnote reference resolves; every definition is used
+- **Every book in the `source` property contributes at least one footnoted statement on the page.** If a cited chapter has nothing relevant to the page, drop it from `source` and the chapter list
+- Unused but useful references: `#### Further Reading` at the end of Sources
