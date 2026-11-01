@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - hand/nerve
+long: "[[Cubital Tunnel Release (Procedure, Long Form)]]"
 ---
 ## Indications
 - Persistent cubital tunnel syndrome despite activity modification and night elbow-extension splinting (e.g., 3 months mild–moderate, 6 weeks severe) [verify: durations][^optech628]
@@ -110,6 +111,7 @@ tags:
 | Hematoma, elbow stiffness | | Hemostasis; therapy |
 
 ## Related
+- Long form: [[Cubital Tunnel Release (Procedure, Long Form)]]
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[Cubital Tunnel Syndrome (Pathology)]]
 - Procedures: [[Carpal Tunnel Release (Procedure)]]
 

@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[Extensor Tendon Repair (Procedure, Long Form)]]"
 ---
 ## Indications
 - Laceration **>50%** of the tendon, or complete, in zones II, IV, VI[^janis81]
@@ -117,6 +118,7 @@ tags:
 | Boutonnière or swan-neck | Late deformity | See linked pages |
 
 ## Related
+- Long form: [[Extensor Tendon Repair (Procedure, Long Form)]]
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Mallet Finger (Pathology)]] · [[Swan-Neck Deformity (Pathology)]]
 - Consults: [[Extensor Tendon Laceration (Consult)]]
 

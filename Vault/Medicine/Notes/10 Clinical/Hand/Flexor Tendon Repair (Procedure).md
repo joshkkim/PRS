@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[Flexor Tendon Repair (Procedure, Long Form)]]"
 ---
 ## Indications
 - Complete flexor laceration in any zone[^janis80]
@@ -131,6 +132,7 @@ tags:
 | Bowstringing | Prominence, weak flexion | Pulley reconstruction |
 
 ## Related
+- Long form: [[Flexor Tendon Repair (Procedure, Long Form)]]
 - Procedures: [[Digital Nerve Repair (Procedure)]] · [[Hand Splinting (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Flexor Tendon Laceration (Consult)]]
 
