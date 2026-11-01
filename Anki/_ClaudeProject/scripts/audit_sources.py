@@ -7,10 +7,19 @@ one footnote that is actually referenced in the page body.
   python3 Anki/_ClaudeProject/scripts/audit_sources.py            # summary by book
   python3 Anki/_ClaudeProject/scripts/audit_sources.py -v         # list each page
   python3 Anki/_ClaudeProject/scripts/audit_sources.py PAGE.md    # one page
+  python3 audit_sources.py --vault "/path/to/Medicine"             # any vault copy
 """
 import re, sys, pathlib, collections
-REPO = pathlib.Path(__file__).resolve().parents[3]
-ROOT = REPO / 'Vault/Medicine/Notes/10 Clinical'
+def find_root():
+    argv = sys.argv
+    if '--vault' in argv:
+        i = argv.index('--vault'); v = pathlib.Path(argv[i + 1]); del argv[i:i + 2]
+        return v / 'Notes/10 Clinical'
+    for d in [pathlib.Path.cwd(), *pathlib.Path.cwd().parents]:
+        for c in (d / 'Notes/10 Clinical', d / 'Vault/Medicine/Notes/10 Clinical'):
+            if c.is_dir(): return c
+    return pathlib.Path(__file__).resolve().parents[3] / 'Vault/Medicine/Notes/10 Clinical'
+ROOT = find_root()
 BOOKS = {'Grabb': r'grabb|gs\d|Grabb', 'Janis': r'janis|Essentials of Plastic', 'Neligan': r'neligan|Neligan',
          'Green': r"green|Green's", 'OpTech': r'optech|^ot\d|Operative Techniques', 'Flaps': r'flaps|Flaps and Reconstructive|Flaps &',
          'Michigan': r'michigan|Michigan', 'Dallas': r'dallas|Dallas', 'Ellis': r'ellis|Ellis'}

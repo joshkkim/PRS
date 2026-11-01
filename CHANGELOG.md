@@ -81,12 +81,45 @@ Free flap compromise (flap check) · Postoperative hematoma (breast, face) · Hi
 - Facial Trauma placeholder replaced: deck found on Drive (*Principles of Facial Trauma*, Songcharoen); unique pearls added with a footnote
 - `[verify]` flags: 202 open (search `[verify]` or open `80 Dashboards/Worklist`)
 
+## Phase 8: Full Textbook Coverage and Export
+#### Content From Every Cited Book
+- Rule: every book listed in a page's `source` must contribute at least one footnoted statement. Before: 489 page-book gaps (Neligan 140, Michigan 126, Op Tech 88, Grabb 62, Janis 51, Flaps 9, Green's 6, Ellis 4, Dallas 3). After: 15
+- 160 clinical pages gained ~1,180 sourced lines, placed in Pearls (Pathology), Pitfalls (Procedure), or Decision (Consult), one footnote per chapter (`neliganv2-12`, `optechp1-20`, `michigan34`, …)
+- Facts already on the page were skipped; disagreements between books are flagged inline (e.g. frontal sinus fracture force, giant nevus melanoma risk, nevus sebaceus BCC risk, macromastia definition, spring removal timing, safe-position MP angle)
+- The 15 remaining gaps are chapters that do not cover the page's topic (left listed; remove if you prefer):
+
+| Page | Book (chapter) |
+|---|---|
+| Accessory Tragus Excision | Janis 32, Neligan V3-4 |
+| Alveolar Bone Graft | Janis 30 |
+| Auricular Hematoma, Earlobe Repair | Neligan V3-4 |
+| Central Line Placement | Neligan V1-9 |
+| Line Removal | Neligan V1-9, Grabb 13 |
+| Distal Biceps Repair | Grabb 91 |
+| Gynecomastia | Michigan 36 |
+| Extravasation Injury | Michigan 55 |
+| Cyst Excision | Michigan 14 |
+| DermaClose Placement | Michigan 8 |
+| Abdominal Wall Reconstruction | Michigan 49 |
+| Inguinal Hernia Repair | Op Tech P5-07 |
+
+#### Instructions Updated
+- `02 Page Standard`: heading rules (1–4 words, qualifiers on an italic line), `#### High-Yield`, no footnotes in callouts, no repeated facts across sections, per-book coverage rule
+- `04 Sourcing`: footnote key table, inline source-conflict format, coverage check
+- `00 Vault Instructions`, `03 Note Intake`, `05 Sync and Delivery` (export section); both skills; `Anki/_ClaudeProject/Clinical Page Standard.md`
+- New checker: `Anki/_ClaudeProject/scripts/audit_sources.py` (`--vault PATH` works on any copy)
+
+#### Export
+- `tools/build_vault_export.sh [OUTDIR]` builds `Vault-Medicine-export-YYYY-MM-DD.zip`: `Notes/`, `.obsidian/` (minus workspace files), `IMPORT.md`, `CHANGELOG.md`, `Claude/skills/`, `Claude/checkers/`
+- `.smart-env/` is not included (Smart Connections rebuilds it); no API keys are stored in the plugin settings
+- Link check: 0 broken links or heading anchors in clinical pages; 61 unresolved links in research, admin, and career notes predate the reorganization (their targets never existed)
+
 ## Not Done Yet
-- Neligan content not yet added to: BIA-ALCL, Breast Hematoma, Capsular Contracture, Macromastia, Implant-Based Breast Reconstruction, Mastectomy, Fat Grafting, Neurotoxin, Filler Vascular Occlusion, Rhinoplasty (these cite Neligan in Sources and carry Janis, Grabb, and Op Tech content)
 - Correction to the Phase 1 report: `verify_page.py` did exist; my listing was truncated
+- 212 `[verify]` flags open
 
 ## Manual Steps
-1. **Bring the changes over** (pick one)
+1. **Bring the changes over** (pick one; the export zip's `IMPORT.md` has the same steps)
 	- Vault is the git checkout on your Mac: quit Obsidian on the Mac → `git fetch origin` → merge `claude/vault-reorg` into `main` (or open a PR) → `git pull` → reopen Obsidian. Let Obsidian Sync push to the phone; don't edit on the phone until it finishes
 	- Vault is a separate folder: quit Obsidian, zip the vault as a backup, replace its `Notes/` and `.obsidian/` with the repo's `Vault/Medicine/Notes/` and `.obsidian/`, reopen. Notes you created after you pushed: drop them in `00 Inbox` and run intake
 2. **Created dates (optional, before step 1):** on the Mac, `git show origin/claude/vault-reorg:tools/export_birthtimes.py > /tmp/eb.py && python3 /tmp/eb.py "<vault path>" > ~/birthtimes.json`; after step 1, `python3 tools/apply_created.py "<vault path>" ~/birthtimes.json`. Fills only empty `created` values. Obsidian Sync has likely reset file dates on the phone, so use the Mac
