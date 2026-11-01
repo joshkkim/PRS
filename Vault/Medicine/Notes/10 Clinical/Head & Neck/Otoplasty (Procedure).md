@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - ear
+long: "[[Otoplasty (Procedure, Long Form)]]"
 ---
 ## Indications
 - Prominent ear (~**5%** of Caucasians): underdeveloped **antihelical fold**, **conchal excess**, less often scaphal excess[^janis33]
@@ -103,6 +104,7 @@ tags:
 | Telephone or reverse telephone deformity | Uneven correction | Revision |
 
 ## Related
+- Long form: [[Otoplasty (Procedure, Long Form)]]
 - Pathology: [[Microtia (Pathology)]]
 - Procedures: [[Accessory Tragus Excision (Procedure)]] · [[Earlobe Repair (Procedure)]]
 - Consults: [[Auricular Hematoma (Consult)]]
