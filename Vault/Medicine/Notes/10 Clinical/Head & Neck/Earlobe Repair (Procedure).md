@@ -20,6 +20,7 @@ attendings:
 - Hoppe
 tags:
 - ear
+long: "[[Earlobe Repair (Procedure, Long Form)]]"
 ---
 ## Indications
 - Complete or partial earlobe cleft from chronic earring traction or acute avulsion; for appearance, or to allow re-piercing.
@@ -138,6 +139,7 @@ tags:
 > `OPNOTESPLITEARLOBE` is Dr. Hoppe's template and is already built into [[#Steps]].
 
 ## Related
+- Long form: [[Earlobe Repair (Procedure, Long Form)]]
 - Pathology: [[Keloid (Pathology)]] · [[Microtia (Pathology)]]
 - Procedures: [[Accessory Tragus Excision (Procedure)]] · [[Cyst Excision (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Otoplasty (Procedure)]]
 - Consults: [[Auricular Hematoma (Consult)]] · [[Facial Laceration (Consult)]]
