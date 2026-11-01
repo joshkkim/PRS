@@ -27,6 +27,7 @@ source:
 attendings: []
 tags:
 - aesthetic/face
+long: "[[Facelift (Procedure, Long Form)]]"
 ---
 ## Indications
 - Jowls, loss of jawline, midface descent, neck laxity and platysmal bands from facial aging (descent, deflation, retaining-ligament attenuation)[^janis112]
@@ -115,6 +116,7 @@ tags:
 | Pixie ear, hairline loss, hypertrophic scar | | Revision |
 
 ## Related
+- Long form: [[Facelift (Procedure, Long Form)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Brow Lift (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Filler Injection (Procedure)]] · [[Neurotoxin Injection (Procedure)]]
 
 ## Sources
