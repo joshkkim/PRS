@@ -64,13 +64,13 @@ Zurich Tongue Scheme criteria as summarized in StatPearls; Seiler et al. conclud
 - Bedside vs. OR: extensive lacerations, avulsions, or amputations may need **general anesthesia in the OR**; children may need **procedural sedation** or intranasal analgesia at the bedside.[^statpearls]
 - Partial amputation with unapproximable edges: may be left to remucosalize.[^janis34]
 - Single layer vs. layered: superficial → single layer of simple interrupted sutures; deep → buried layer to muscle first, to relieve tension and close dead space.[^statpearls][^janis34]
+- Lower-face exam: intraoral lacerations and broken, loose, or missing teeth; sublingual ecchymosis suggests a mandible fracture[^grabb35]
 
 #### Staffing Checklist
 - Size, depth, raised flap or segment, active bleeding
 - Airway status
 - Cooperation (child vs adult)
 - Plan: heal secondarily vs layered repair at bedside vs OR
-- Lower-face exam: intraoral lacerations and broken, loose, or missing teeth; sublingual ecchymosis suggests a mandible fracture[^grabb35]
 
 ## Procedure
 1. Secure airway and bleeding

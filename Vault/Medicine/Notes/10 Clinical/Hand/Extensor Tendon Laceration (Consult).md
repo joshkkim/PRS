@@ -55,6 +55,12 @@ tags:
 	- Open sagittal band: repair with **4-0 or 5-0**; immobilize 6 weeks[^janis81]
 - Zones VI–IX: core suture repair; zone VII involves retinaculum; VIII–IX may need OR for muscle-tendon junction
 - Bedside vs OR: clean, cooperative patient with a visible tendon end in zones I–VI → bedside; joint involvement, fight bite, proximal zones, multiple tendons → OR
+- Sagittal band: partial lacerations rarely sublux unless two-thirds is cut; buddy-tape stable ones; splint acute ruptures within 10–14 days[^neliganv6-10]
+- Relative motion splinting suits zones IV–VII (excursion falls from 12 mm to 6 mm)[^neliganv6-10]
+- Chronic sagittal band injury may need tendon or juncturae reconstruction to withstand full MCP flexion[^grabb90]
+- Clean extensor lacerations can be repaired in the ED; all flexor tendon injuries go to the OR[^michigan40]
+- Partial lacerations <60% of width can be left unrepaired[^michigan40]
+- Test every extensor with and without resistance; EIP absent in ~1%, multiple slips in ~16%; small-finger EDC often absent, double EDM in 80–90%[^optechp6-41]
 
 #### Staffing Checklist
 - Zone, digit, extension lag, Elson result
@@ -62,12 +68,6 @@ tags:
 - XR findings
 - Plan: bedside repair vs OR, splint position
 - Green's: relative motion orthosis (repaired finger 20° more extended than neighbors, 6 weeks) or dynamic splinting for zones 4–7; both beat static early, equal by 3–6 months[^greens5]
-- Sagittal band: partial lacerations rarely sublux unless two-thirds is cut; buddy-tape stable ones; splint acute ruptures within 10–14 days[^neliganv6-10]
-- Relative motion splinting suits zones IV–VII (excursion falls from 12 mm to 6 mm)[^neliganv6-10]
-- Chronic sagittal band injury may need tendon or juncturae reconstruction to withstand full MCP flexion[^grabb90]
-- Clean extensor lacerations can be repaired in the ED; all flexor tendon injuries go to the OR[^michigan40]
-- Partial lacerations <60% of width can be left unrepaired[^michigan40]
-- Test every extensor with and without resistance; EIP absent in ~1%, multiple slips in ~16%; small-finger EDC often absent, double EDM in 80–90%[^optechp6-41]
 
 ## Procedure
 #### Bedside Repair

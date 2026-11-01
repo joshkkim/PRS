@@ -185,13 +185,6 @@ These are the questions that make or break the consult. Get them **before** comm
 - Use two veins when you can. Dual venous outflow reduced overall complications by 73% (RR 0.269, P = 0.001) and any flap failure by 69% (RR 0.31, P = 0.010), with no increase in operative time (P = 0.664), in 219 lower-extremity trauma free flaps.[^stranix]
 - Get a venous duplex: if the deep system is thrombosed, plan superficial outflow (greater or lesser saphenous), or a mix.
 - Transpose a saphenous vein routinely to build in redundancy against a postoperative DVT.
-
-#### Staffing Checklist
-- What is exposed (bone, hardware, tendon, joint), wound size and location
-- Orthopedic plan: definitive fixation type and date
-- Inflow: pulses, Doppler, CTA if done
-- Gustilo type, contamination, debridements to date
-- Patient factors: smoking, diabetes, ambulatory status
 - If the limb cannot be salvaged, preserve maximal functional length with durable stump coverage for a prosthesis[^neliganv4-5]
 - Relative amputation indications: severe polytrauma, severe ipsilateral foot injury, an expected protracted course to coverage and tibial reconstruction[^neliganv4-5]
 - Thorough debridement is the most important step for any open fracture; soft tissue supplies early fracture blood flow[^janis67]
@@ -199,6 +192,13 @@ These are the questions that make or break the consult. Get them **before** comm
 - Debride all sequestrum; plate fixation needs early stable coverage because of periosteal stripping[^michigan51]
 - Protective sensation: 5.07 Semmes-Weinstein (10 g) monofilament[^michigan51]
 - Trauma is by far the commonest reason for lower extremity free flaps; choose the inflow vessel deliberately[^flaps13]
+
+#### Staffing Checklist
+- What is exposed (bone, hardware, tendon, joint), wound size and location
+- Orthopedic plan: definitive fixation type and date
+- Inflow: pulses, Doppler, CTA if done
+- Gustilo type, contamination, debridements to date
+- Patient factors: smoking, diabetes, ambulatory status
 
 ## Procedure
 #### Bedside: Coverage Consult

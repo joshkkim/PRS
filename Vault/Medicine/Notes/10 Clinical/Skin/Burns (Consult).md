@@ -70,13 +70,6 @@ tags:
 - Myoglobinuria (tea-colored urine): UOP **75–100 mL/h**[^janis21]
 - Escharotomy or fasciotomy: compartment pressure **>30 mmHg** or clinical findings; can occur below 30 with fracture or crush[^janis21]
 - Full-thickness burns: excise and graft within **7–10 days**[^janis21]
-
-#### Staffing Checklist
-- Mechanism, time, weight, TBSA by area and depth
-- Airway findings, COHb, intubation status
-- Fluids given and current UOP
-- Circumferential burns and perfusion
-- Transfer criteria met or not
 - Indeterminate pediatric burns: closed silver dressing (e.g., Mepilex Ag) and reassess at 48–72 h[^neliganv4-21]
 - Toxic shock syndrome can follow even minor pediatric burns: watch for fever, rash, hypotension[^neliganv4-21]
 - US burns: 93% thermal, 4% electrical, 3% chemical[^grabb18]
@@ -85,6 +78,13 @@ tags:
 - Burns can deepen over 72–96 h: wait for demarcation; aim for >80% graft take[^optechp7-49]
 - Tangential excision tumescent: 1 L crystalloid, 1 mL 1:1000 epinephrine, 30 mL 0.25% bupivacaine[^optechp7-49]
 - Chemical burns: water lavage 1–2 h for acids, longer for alkalis[^greens57]
+
+#### Staffing Checklist
+- Mechanism, time, weight, TBSA by area and depth
+- Airway findings, COHb, intubation status
+- Fluids given and current UOP
+- Circumferential burns and perfusion
+- Transfer criteria met or not
 
 ## Procedure
 #### Escharotomy

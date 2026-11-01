@@ -51,6 +51,11 @@ tags:
 - Clinical ACS → **fasciotomy now** (OR; bedside only if no OR is available and limb is at risk)
 - Equivocal → remove constriction, limb at heart level, serial checks every 1–2 h, measure pressures [verify: check interval per service]
 - Rhabdomyolysis: fluids, correct potassium, protect kidneys[^janis91]
+- Clinical signs alone predict compartment syndrome poorly (PPV ~21%; pressures ~29%, 2023 meta-analysis): all the P's need not be present[^grabb102]
+- Absolute pressure >30 mm Hg would have led to 43% unnecessary fasciotomies: use ΔP; exclude primary arterial and nerve injury[^grabb102]
+- Volar forearm fasciotomy should also release the carpal tunnel, angled across the wrist crease to avoid contracture[^michigan48]
+- Prophylactic fasciotomy after major limb replantation or revascularization; do not delay fasciotomy for studies when suspicion is high[^optechp6-02]
+- The old rule of no fasciotomy after 24 h (infection risk) is no longer absolute: decide on tissue viability[^greens51]
 
 #### Staffing Checklist
 - Limb, mechanism, time of onset, last normal exam
@@ -58,11 +63,6 @@ tags:
 - Pressures with diastolic BP if measured
 - CK, K, Cr
 - What has been removed or loosened
-- Clinical signs alone predict compartment syndrome poorly (PPV ~21%; pressures ~29%, 2023 meta-analysis): all the P's need not be present[^grabb102]
-- Absolute pressure >30 mm Hg would have led to 43% unnecessary fasciotomies: use ΔP; exclude primary arterial and nerve injury[^grabb102]
-- Volar forearm fasciotomy should also release the carpal tunnel, angled across the wrist crease to avoid contracture[^michigan48]
-- Prophylactic fasciotomy after major limb replantation or revascularization; do not delay fasciotomy for studies when suspicion is high[^optechp6-02]
-- The old rule of no fasciotomy after 24 h (infection risk) is no longer absolute: decide on tissue viability[^greens51]
 
 ## Procedure
 #### Pressure Measurement

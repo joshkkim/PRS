@@ -72,6 +72,12 @@ tags:
 - Bedside: reduce and splint; clinic in 1 week
 - OR (scheduled): failed reduction, malrotation, step-off, multiple or unstable fractures → [[Hand Fracture CRPP (Procedure)]] or [[Metacarpal Fracture Fixation (Procedure)]]
 - OR (urgent): open fracture with contamination, fight bite into joint
+- Metacarpal neck fractures are the most common metacarpal fracture, mostly the fifth (boxer's)[^neliganv6-7]
+- Rigid fixation is not always needed: the goal is reduction held stably enough to allow early motion[^neliganv6-7]
+- Fractures >10–14 days old have early callus: closed reduction becomes difficult[^grabb86]
+- Goal: painless motion with the lowest risk of posttraumatic arthritis[^grabb86]
+- Acceptable small-finger metacarpal shaft angulation ~40–45° (Michigan); thumb UCL laxity >45° or >15° vs the other side = complete rupture[^michigan39]
+- Bony mallet: <43% of the joint surface does not sublux, >52% does; the terminal tendon footprint is ~12 mm; most without volar subluxation are nonoperative[^optechp6-05]
 
 #### Staffing Checklist
 - Digit, bone, location, pattern, angulation in degrees, shortening
@@ -80,12 +86,6 @@ tags:
 - Reduction done and post-reduction alignment
 - 82% of hand and carpal fractures involve the metacarpals or phalanges; the distal phalanx is the most common (long finger)[^greens7]
 - Immobilize ≤3 weeks and leave the PIP free when possible: longer immobilization costs function[^greens7]
-- Metacarpal neck fractures are the most common metacarpal fracture, mostly the fifth (boxer's)[^neliganv6-7]
-- Rigid fixation is not always needed: the goal is reduction held stably enough to allow early motion[^neliganv6-7]
-- Fractures >10–14 days old have early callus: closed reduction becomes difficult[^grabb86]
-- Goal: painless motion with the lowest risk of posttraumatic arthritis[^grabb86]
-- Acceptable small-finger metacarpal shaft angulation ~40–45° (Michigan); thumb UCL laxity >45° or >15° vs the other side = complete rupture[^michigan39]
-- Bony mallet: <43% of the joint surface does not sublux, >52% does; the terminal tendon footprint is ~12 mm; most without volar subluxation are nonoperative[^optechp6-05]
 
 ## Procedure
 #### Reduction and Splint

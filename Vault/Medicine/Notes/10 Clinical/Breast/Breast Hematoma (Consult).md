@@ -50,14 +50,14 @@ tags:
 - Small, stable, non-tense collection after reduction or augmentation → observe with compression; recheck; late liquefied hematoma may be aspirated or drained [verify]
 - Hold anticoagulation as possible; reverse when appropriate with the primary team
 - Control blood pressure and emesis
+- Neligan: a very small hematoma may resolve; any substantial hematoma should be explored, evacuated, and drained[^neliganv5-7]
+- After breast reduction, hematoma occurs in 1.0–9.3%; recognize it early, since compression can compromise NAC perfusion[^grabb63]
 
 #### Staffing Checklist
 - Operation, POD, implant or flap type
 - Size trend, tension, skin and NAC status, drain output
 - Vitals, Hb trend, anticoagulants
 - OR booked; consent for evacuation, possible implant removal or exchange
-- Neligan: a very small hematoma may resolve; any substantial hematoma should be explored, evacuated, and drained[^neliganv5-7]
-- After breast reduction, hematoma occurs in 1.0–9.3%; recognize it early, since compression can compromise NAC perfusion[^grabb63]
 
 ## Procedure
 #### OR (Reference)

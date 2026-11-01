@@ -71,14 +71,14 @@ tags:
 | Open skull fracture / penetrating injury | Neurosurgery first; plastics closure coordinated |
 
 Tissue-loss rules per Grabb Ch. 35.[^grabb35] See [[Scalp Reconstruction (Procedure)|Scalp Reconstruction]] for flap design.
+- Exposed calvarium that cannot be closed primarily → vascularized local scalp flap first[^neliganv3-2]
+- Ice for the first 24 h unless there is ischemia or a skin flap; high suspicion for C-spine and other injuries in high-speed blunt trauma[^optechp3-02]
 
 #### Staffing Checklist
 - Length, depth, galea involvement, bleeding control so far
 - Skull fracture or penetrating injury excluded (exam or CT)
 - Tissue loss or avulsion
 - Plan: galeal closure, staples or sutures, OR if avulsion or large defect
-- Exposed calvarium that cannot be closed primarily → vascularized local scalp flap first[^neliganv3-2]
-- Ice for the first 24 h unless there is ischemia or a skin flap; high suspicion for C-spine and other injuries in high-speed blunt trauma[^optechp3-02]
 
 ## Procedure
 1. Control hemorrhage first in major trauma

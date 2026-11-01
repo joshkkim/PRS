@@ -32,7 +32,7 @@ for i in range(1,len(blocks),2):
         for a in ['## Attending Preferences','## Related']:
             if a in L: j=L.index(a); L[j:j]=[H,'']; break
     j=L.index(H)+1
-    while j<len(L) and not L[j].startswith('## '): j+=1
+    while j<len(L) and not L[j].startswith('## ') and L[j]!='#### Staffing Checklist': j+=1
     k=j
     while L[k-1].strip()=='': k-=1
     L[k:k]=lines; s='\n'.join(L)

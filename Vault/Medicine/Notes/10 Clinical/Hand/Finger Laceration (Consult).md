@@ -108,14 +108,14 @@ tags:
 - Michigan: repair if **>60%** of tendon width; leave it alone if less; repair may impair blood supply and create adhesions.[^michigan40]
 - Green's author: repair with core and circumferential suture if **>50%** of cross-sectional area; below 50%, repair or debride to prevent triggering.[^greens6]
 - Janis: >50% traditionally repaired, but lacerations up to **90%** of cross-sectional area withstand protected active motion; excise a small oblique flap that catches, and run an epitendinous suture on a larger one.[^janis80]
+- Neligan repair targets: core purchase 7–10 mm per end; vent the sheath and pulleys ≤1.5–2 cm over the middle phalanx[^neliganv6-9]
+- Two-strand repairs rupture in up to 17%; six-strand repairs reduce rupture[^neliganv6-9]
 
 #### Staffing Checklist
 - Digit, zone, volar or dorsal
 - Perfusion, 2PD, FDS, FDP, extensor function before local
 - XR for fracture or foreign body
 - Plan: bedside repair vs OR for tendon, nerve, or vessel injury
-- Neligan repair targets: core purchase 7–10 mm per end; vent the sheath and pulleys ≤1.5–2 cm over the middle phalanx[^neliganv6-9]
-- Two-strand repairs rupture in up to 17%; six-strand repairs reduce rupture[^neliganv6-9]
 
 ## Procedure
 #### Consent

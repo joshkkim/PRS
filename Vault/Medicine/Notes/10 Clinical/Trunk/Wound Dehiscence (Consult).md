@@ -76,6 +76,11 @@ tags:
 - Clean, superficial: local wound care or NPWT; delayed primary or secondary closure
 - Infected: open, debride, culture; antibiotics for cellulitis
 - Exposed mesh or hardware: depends on infection and material; usually OR
+- Deep sternal wound infection: negative cultures are not required before closure[^neliganv4-11]
+- Rigid sternal fixation (e.g., SternaLock: 1.6 mm plates, 2.4 mm locking screws) is an option for unstable sterna[^neliganv4-11]
+- ~20–25% of radiotherapy patients develop grade 3–4 skin injury: plan closures accordingly[^grabb2]
+- Venous wounds: multicomponent elastic compression (20–30 mm Hg, to knee or thigh) beats inelastic wraps[^grabb2]
+- Heavily contaminated or infected chest wounds (other than DSWI) may start with local wound care before flaps[^optechp5-01]
 
 #### Staffing Checklist
 - Operation, date, POD, surgeon team
@@ -83,11 +88,6 @@ tags:
 - CT findings, cultures, labs
 - Sepsis status, antibiotics
 - Proposed plan: bedside vs OR debridement, NPWT, flap options, IMA status
-- Deep sternal wound infection: negative cultures are not required before closure[^neliganv4-11]
-- Rigid sternal fixation (e.g., SternaLock: 1.6 mm plates, 2.4 mm locking screws) is an option for unstable sterna[^neliganv4-11]
-- ~20–25% of radiotherapy patients develop grade 3–4 skin injury: plan closures accordingly[^grabb2]
-- Venous wounds: multicomponent elastic compression (20–30 mm Hg, to knee or thigh) beats inelastic wraps[^grabb2]
-- Heavily contaminated or infected chest wounds (other than DSWI) may start with local wound care before flaps[^optechp5-01]
 
 ## Procedure
 #### Bedside Opening and Debridement

@@ -109,6 +109,7 @@ tags:
 | Intra-arterial drug injection | Severe acute ischemia: chemical endarteritis, crystal blockage, clotting, secondary vasospasm[^neligan28] | Anticoagulate, warm | As for thromboembolism; amputations after demarcation[^grabb100] |
 | Trauma | Hard signs | Exploration with vascular repair[^grabb100] | Repair or graft |
 | Upper extremity DVT | Swelling; **phlegmasia cerulea dolens** = severe pain, cyanosis, petechiae or purpura[^grabb100] | Anticoagulation, compression, therapy[^grabb100] | Lysis or surgery for subclavian or axillary vein thrombosis[^grabb100] |
+- Digital sympathectomy needs a reversible vasospastic component; at ≥23 months amputation was 26% in autoimmune vs 59% in atherosclerotic disease[^optechp6-54]
 
 #### Staffing Checklist
 - Limb, onset, ischemia time, mechanism (embolic, traumatic, iatrogenic line)
@@ -116,7 +117,6 @@ tags:
 - Who owns it here (vascular vs plastics) per local pathway
 - Anticoagulation status and contraindications
 - Imaging done or planned; compartments
-- Digital sympathectomy needs a reversible vasospastic component; at ≥23 months amputation was 26% in autoimmune vs 59% in atherosclerotic disease[^optechp6-54]
 
 ## Procedure
 1. Triage on the phone

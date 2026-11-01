@@ -60,6 +60,10 @@ tags:
 	- Primary repair contraindicated: gross contamination, human bite, active infection, no stable soft-tissue cover[^janis80]
 - OR (urgent): ischemic digit, spaghetti wrist, contamination needing washout
 - Small partial flap causing triggering: trim or repair at surgery[^janis80]
+- Multistrand core repair (6-strand) for early motion; two-strand repairs rupture in up to 17%[^neliganv6-9]
+- ~75% of people lack independent small-finger FDS function: test it, don't assume a laceration[^grabb89]
+- Repair partial lacerations >60% of width (prevents entrapment, late rupture, triggering); leave smaller ones[^michigan40]
+- Tourniquet on the upper arm (over biceps), not the forearm bellies; long, ring, and small FDP share a belly (quadriga)[^optechp6-37]
 
 #### Staffing Checklist
 - Zone, digit, which tendons (FDS, FDP, FPL) by exam
@@ -68,10 +72,6 @@ tags:
 - XR result
 - OR booking: WALANT vs GA, date
 - Green's: two-strand repairs may be too weak for early active motion; plan a multistrand core if the patient will start active protocols[^greens6]
-- Multistrand core repair (6-strand) for early motion; two-strand repairs rupture in up to 17%[^neliganv6-9]
-- ~75% of people lack independent small-finger FDS function: test it, don't assume a laceration[^grabb89]
-- Repair partial lacerations >60% of width (prevents entrapment, late rupture, triggering); leave smaller ones[^michigan40]
-- Tourniquet on the upper arm (over biceps), not the forearm bellies; long, ring, and small FDP share a belly (quadriga)[^optechp6-37]
 
 ## Procedure
 #### Bedside Care

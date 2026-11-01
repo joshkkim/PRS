@@ -61,6 +61,12 @@ tags:
 - Bedside: sharp debridement of slough and necrotic tissue; NPWT for stage III and some stage IV, or as a bridge to surgery[^janis66]
 - OR: large debridement, ostectomy, bone biopsy; flap closure when optimized (single-stage can match staged)[^janis66]
 - Not a candidate: comfort-directed wound care
+- Delay reconstruction until optimized; debride infected soft tissue and bone first[^neliganv4-16]
+- Mattresses lose pressure dispersion with the head of bed at ≥45°: limit prolonged elevation[^neliganv4-16]
+- Pressure above capillary pressure (~32 mm Hg) occludes the capillary bed → ischemia and necrosis[^grabb113]
+- Up to 76% of patients with pressure injury are malnourished; dehiscence is the most common early complication after flap reconstruction[^grabb113]
+- >60% of patients with pressure injuries are >70; TFL flap: distal limit ~10 cm above the popliteal fossa, width ~10 cm[^michigan50]
+- Leave the dressing 48 h; culture tissue or bone, not swabs (colonization)[^optechp5-29]
 
 #### Staffing Checklist
 - Location, stage, dimensions, bone exposure, infection signs
@@ -68,12 +74,6 @@ tags:
 - Continence, diversion, spasm control, mobility
 - Goals of care and surgical candidacy
 - Plan: bedside debridement now, optimization targets, OR timing
-- Delay reconstruction until optimized; debride infected soft tissue and bone first[^neliganv4-16]
-- Mattresses lose pressure dispersion with the head of bed at ≥45°: limit prolonged elevation[^neliganv4-16]
-- Pressure above capillary pressure (~32 mm Hg) occludes the capillary bed → ischemia and necrosis[^grabb113]
-- Up to 76% of patients with pressure injury are malnourished; dehiscence is the most common early complication after flap reconstruction[^grabb113]
-- >60% of patients with pressure injuries are >70; TFL flap: distal limit ~10 cm above the popliteal fossa, width ~10 cm[^michigan50]
-- Leave the dressing 48 h; culture tissue or bone, not swabs (colonization)[^optechp5-29]
 
 ## Procedure
 #### Bedside Debridement

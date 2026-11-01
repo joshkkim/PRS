@@ -66,6 +66,11 @@ tags:
 - Instability predictors (Lafontaine): dorsal angulation >20°, dorsal comminution, intra-articular involvement, associated ulna fracture, age >60; ≥3 → expect loss of position[^janis75]
 - Low-demand elderly: tolerate more deformity; function does not track films[^janis75]
 - Fixation choice: [[Distal Radius ORIF (Procedure)]], [[Hand Fracture CRPP (Procedure)]] (Kapandji)
+- Reduce displaced fractures before deciding on surgery; test DRUJ stability in every case[^neliganv6-8]
+- MRI negative predictive value for SL injury is only 72–94%: it cannot fully exclude it[^neliganv6-8]
+- Normal lateral: volar tilt ~11°, teardrop angle ~70°; note dorsal comminution[^michigan39]
+- Open distal radius fractures carry ~44% infection; pin-track infection is the most common after external fixation[^optechp6-23]
+- Median neuropathy can appear acutely, subacutely, or late regardless of treatment[^optechp6-23]
 
 #### Staffing Checklist
 - Mechanism, dominance, occupation
@@ -78,11 +83,6 @@ tags:
 - Sugar tong for 1–2 weeks, then short-arm cast 3–4 weeks; weekly films for **7–14 days** to catch collapse (operate if it collapses)[^greens15]
 - CT changes the decision or approach in nearly **50%** of intra-articular fractures; intercarpal ligament injury in 30–78% on arthroscopy[^greens15]
 - Nondisplaced fractures in a cast: thumb extensor rupture in up to **5%** [verify: Green's text reads EPB; classically EPL][^greens15]
-- Reduce displaced fractures before deciding on surgery; test DRUJ stability in every case[^neliganv6-8]
-- MRI negative predictive value for SL injury is only 72–94%: it cannot fully exclude it[^neliganv6-8]
-- Normal lateral: volar tilt ~11°, teardrop angle ~70°; note dorsal comminution[^michigan39]
-- Open distal radius fractures carry ~44% infection; pin-track infection is the most common after external fixation[^optechp6-23]
-- Median neuropathy can appear acutely, subacutely, or late regardless of treatment[^optechp6-23]
 
 ## Procedure
 #### Hematoma Block and Closed Reduction

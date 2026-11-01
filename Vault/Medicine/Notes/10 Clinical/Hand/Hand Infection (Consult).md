@@ -76,6 +76,13 @@ tags:
 *Sources:* [^janis95]
 - Human bites: cover **Eikenella**; cat and dog: cover **Pasteurella**[^janis95]
 - Local antibiogram and ID input override these defaults
+- Osteomyelitis is ~6% of hand infections; 70% involve a single bone, most often the distal phalanx[^neliganv6-15]
+- Parona space infections usually spread from flexor tenosynovitis via the radial and ulnar bursae[^neliganv6-15]
+- Pyogenic flexor tenosynovitis is 2.5–9.4% of surgical hand infections; *S. aureus* 43–64%, streptococci 15–20%[^grabb80]
+- Cultured paronychia: polymicrobial 49%, anaerobes 23%[^grabb80]
+- Avoid limited incisions for deep space infections: pus tracks between spaces; IV drug use, farm, bite, and immunocompromised infections are often polymicrobial[^michigan48]
+- Horseshoe abscess: thumb or small finger FTS spreads through Parona's space to the opposite sheath[^optechp6-04]
+- No improvement after 12–24 h of antibiotics → operate; avoid disturbing volar skin (sheath exposure)[^optechp6-04]
 
 #### Staffing Checklist
 - Diagnosis, Kanavel signs present, time since onset
@@ -87,13 +94,6 @@ tags:
 - Felons: 15–20% of hand infections; most recover in 3–4 weeks[^greens2]
 - FTS: sheath pressure >30 mm Hg in more than half; with subcutaneous purulence and ischemia, amputation **59%** and only 49% of TROM recovered[^greens2]
 - After FTS drainage: IV antibiotics 5–7 days (longer with bone), oral to 10–14 days if cultures are positive; **repeat I&D at 48 h** if Kanavel signs persist[^greens2]
-- Osteomyelitis is ~6% of hand infections; 70% involve a single bone, most often the distal phalanx[^neliganv6-15]
-- Parona space infections usually spread from flexor tenosynovitis via the radial and ulnar bursae[^neliganv6-15]
-- Pyogenic flexor tenosynovitis is 2.5–9.4% of surgical hand infections; *S. aureus* 43–64%, streptococci 15–20%[^grabb80]
-- Cultured paronychia: polymicrobial 49%, anaerobes 23%[^grabb80]
-- Avoid limited incisions for deep space infections: pus tracks between spaces; IV drug use, farm, bite, and immunocompromised infections are often polymicrobial[^michigan48]
-- Horseshoe abscess: thumb or small finger FTS spreads through Parona's space to the opposite sheath[^optechp6-04]
-- No improvement after 12–24 h of antibiotics → operate; avoid disturbing volar skin (sheath exposure)[^optechp6-04]
 
 ## Procedure
 #### FTS Irrigation (OR)

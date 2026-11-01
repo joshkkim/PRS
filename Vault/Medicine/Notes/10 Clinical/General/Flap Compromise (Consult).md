@@ -60,13 +60,6 @@ tags:
 - Still abnormal → **OR now** for re-exploration → [[Free Flap Take-Back (Procedure)]]
 - Venous congestion with perfect anastomoses: leeches with *Aeromonas* prophylaxis, or accept loss[^takeback]
 - Late (>1 week): rarely salvageable; plan debridement and an alternative[^takeback]
-
-#### Staffing Checklist
-- Flap, recipient vessels, POD, time of last normal check
-- Exam findings (table above) and Doppler
-- Vitals, Hb, urine output, temperature, pressors
-- Bedside maneuvers done
-- OR and anesthesia contacted; consent for re-exploration, vein graft, thrombolysis, possible flap loss
 - Vasospasm complicates 5–10% of microsurgical cases; prevent with warmth (core >36°C), volume, and analgesia[^neliganv1-25]
 - Topical heparin binds endothelium (half-life ~5 h): apply as soon as the vessels are divided[^neliganv1-25]
 - Smokers do not lose more free flaps but have ~50% more wound-healing problems; smoking after digital replant → 80–90% failure[^janis8]
@@ -74,6 +67,13 @@ tags:
 - Monitoring: hourly nursing checks for 24–48 h plus periodic surgeon checks[^michigan6]
 - Couplers come in 1–4 mm rings (vessels ~0.8–4.3 mm); loupes (3.5×) suffice for vessels >1 mm[^michigan6]
 - Flaps book protocol: topical heparin (10,000 U in 100 mL saline) and one systemic 5000 U IV dose at clamping; check the pedicle for twists and kinks[^flaps27]
+
+#### Staffing Checklist
+- Flap, recipient vessels, POD, time of last normal check
+- Exam findings (table above) and Doppler
+- Vitals, Hb, urine output, temperature, pressors
+- Bedside maneuvers done
+- OR and anesthesia contacted; consent for re-exploration, vein graft, thrombolysis, possible flap loss
 
 ## Procedure
 #### Bedside

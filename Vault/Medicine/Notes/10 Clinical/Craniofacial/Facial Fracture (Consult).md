@@ -95,6 +95,11 @@ tags:
 - Any fracture through a tooth-bearing segment = **open** → antibiotics, timely fixation[^janis36]
 - Goal: premorbid **occlusion**
 - Closed (MMF) vs ORIF per pattern; look for a second fracture (often contralateral condyle)[^janis36]
+- Children: 55% have associated injuries, 81% of them serious (cardiovascular, C-spine, abdominal)[^neliganv3-22]
+- Midface fractures are uncommon in children (~10%): prominent forehead and mandible protect it[^neliganv3-22]
+- Closed nasal reduction: rule out NOE; decongest and use topical anesthetic for an internal exam; missed septal hematoma or poor closed reduction leads to open reduction[^optechp2-59]
+- Posttraumatic nasal deformity needs revision rhinoplasty in 14–50% after acute management[^dallas45]
+- Approach choice: minimize facial nerve risk, respect the muscles of expression, hide incisions[^ellis1]
 
 #### Staffing Checklist
 - Mechanism, other injuries, airway status
@@ -102,11 +107,6 @@ tags:
 - CT findings by bone, with displacement
 - Lacerations and whether they were repaired
 - Plan: OR now vs scheduled vs clinic; antibiotics
-- Children: 55% have associated injuries, 81% of them serious (cardiovascular, C-spine, abdominal)[^neliganv3-22]
-- Midface fractures are uncommon in children (~10%): prominent forehead and mandible protect it[^neliganv3-22]
-- Closed nasal reduction: rule out NOE; decongest and use topical anesthetic for an internal exam; missed septal hematoma or poor closed reduction leads to open reduction[^optechp2-59]
-- Posttraumatic nasal deformity needs revision rhinoplasty in 14–50% after acute management[^dallas45]
-- Approach choice: minimize facial nerve risk, respect the muscles of expression, hide incisions[^ellis1]
 
 ## Procedure
 #### Septal Hematoma Drainage

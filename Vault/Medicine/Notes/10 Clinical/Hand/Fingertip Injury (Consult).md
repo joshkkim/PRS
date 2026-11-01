@@ -66,6 +66,11 @@ tags:
 	- Local flap: V-Y (Atasoy) for dorsal oblique or transverse, **Moberg** for thumb tip, cross-finger or [[Thenar Flap (Procedure)]] for large volar oblique[^janis78]
 	- Revision amputation needing more than bedside closure: [[Revision Amputation (Procedure)]]
 - Thumb: preserve length; consider replant or reconstruction before shortening
+- Subungual hematoma >50%: nail bed laceration in ~60% → repair if >50% or with a distal phalanx fracture[^neliganv6-6]
+- Semiocclusive film alone healed 200 fingertip injuries in 20–30 days; nail growth is abnormal for ~100 days[^neliganv6-6]
+- Subungual hematoma >50% of the nail: distal phalanx fracture in ~42%[^grabb81]
+- Dorsal digital artery perforator (DAP) flap: ellipse 1–2 cm long, 1 cm wide; advancement ≥12 mm risks abnormal sensation[^grabb81]
+- Get three views of the finger and the amputated part; cross-finger flap covers up to ~1.5 × 2.5 cm; tip sensitivity is the commonest complaint[^optechp6-45]
 
 #### Staffing Checklist
 - Level, orientation, defect size, exposed bone, nail involvement
@@ -76,11 +81,6 @@ tags:
 - Green's: skin-grafted tips were tender in 70% and hypersensitive more often than tips healed secondarily; prefer secondary intention when possible[^greens49]
 - **Hook nail** comes from pulling the nail bed over a shortened distal phalanx: trim the bed to the bony support or ablate the matrix[^greens49]
 - Revision amputation: **traction neurectomy** of both digital nerves; ray amputation costs ~28% of grip, but ~90% are happy with appearance[^greens49]
-- Subungual hematoma >50%: nail bed laceration in ~60% → repair if >50% or with a distal phalanx fracture[^neliganv6-6]
-- Semiocclusive film alone healed 200 fingertip injuries in 20–30 days; nail growth is abnormal for ~100 days[^neliganv6-6]
-- Subungual hematoma >50% of the nail: distal phalanx fracture in ~42%[^grabb81]
-- Dorsal digital artery perforator (DAP) flap: ellipse 1–2 cm long, 1 cm wide; advancement ≥12 mm risks abnormal sensation[^grabb81]
-- Get three views of the finger and the amputated part; cross-finger flap covers up to ~1.5 × 2.5 cm; tip sensitivity is the commonest complaint[^optechp6-45]
 
 ## Procedure
 #### Bedside Revision or Closure

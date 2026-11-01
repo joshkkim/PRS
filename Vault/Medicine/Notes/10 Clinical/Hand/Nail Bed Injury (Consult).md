@@ -47,14 +47,14 @@ tags:
 - **Tuft fracture:** protective splint only[^janis79]
 - Distal phalanx fracture with nail bed laceration: antibiotics[^michigan41]
 - OR: complex crush with large tissue loss, unstable fracture needing fixation, uncooperative child
+- Decompress an acutely painful subungual hematoma (trephination or nail removal)[^neliganv6-6]
+- Nail bed repair: the bed handles like wet tissue paper; use fine absorbable suture and minimal handling[^neliganv6-6]
+- Trephination works only within ~48 h, before the hematoma clots[^grabb81]
 
 #### Staffing Checklist
 - Plate and margin status, hematoma size, XR findings
 - Germinal matrix involvement
 - Plan: trephination vs repair vs graft
-- Decompress an acutely painful subungual hematoma (trephination or nail removal)[^neliganv6-6]
-- Nail bed repair: the bed handles like wet tissue paper; use fine absorbable suture and minimal handling[^neliganv6-6]
-- Trephination works only within ~48 h, before the hematoma clots[^grabb81]
 
 ## Procedure
 #### Trephination

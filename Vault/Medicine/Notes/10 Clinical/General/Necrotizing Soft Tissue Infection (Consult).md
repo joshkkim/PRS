@@ -57,6 +57,10 @@ tags:
 - Classification guides antibiotics, not the decision to operate[^michigan52]
 	- Type I polymicrobial (~80%)
 	- Type II monomicrobial: GAS, *C. perfringens* (spreads ~2 cm/h), MRSA, rarely *Vibrio*; fungal (Mucor) invades across planes
+- Impaired local immunity lets replicating bacteria spread locally and systemically: the rationale for early, complete debridement[^neliganv1-15]
+- Glucose >180 mg/dL raises infection risk; avoid hypoglycemia <70 mg/dL in critically ill patients[^janis2]
+- Each 40 mg/dL rise above 110 mg/dL raises SSI risk ~30%[^janis2]
+- Assess wound size and appearance, surrounding tissue, and skeletal stability at each debridement[^optechp7-23]
 
 #### Staffing Checklist
 - Vitals, pressors, lactate, LRINEC components
@@ -64,10 +68,6 @@ tags:
 - Imaging if done
 - Antibiotics started (time), resuscitation status
 - Anesthesia and OR notified; consent includes amputation and repeat debridements
-- Impaired local immunity lets replicating bacteria spread locally and systemically: the rationale for early, complete debridement[^neliganv1-15]
-- Glucose >180 mg/dL raises infection risk; avoid hypoglycemia <70 mg/dL in critically ill patients[^janis2]
-- Each 40 mg/dL rise above 110 mg/dL raises SSI risk ~30%[^janis2]
-- Assess wound size and appearance, surrounding tissue, and skeletal stability at each debridement[^optechp7-23]
 
 ## Procedure
 #### Bedside Finger Test

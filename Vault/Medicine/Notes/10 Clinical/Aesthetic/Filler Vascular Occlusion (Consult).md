@@ -47,6 +47,10 @@ tags:
 	- Hyperbaric oxygen
 - Non-HA filler: adjuncts only (no reversal agent)
 - Vision loss: emergent ophthalmology; retrobulbar or supraorbital hyaluronidase is described but unproven [verify]
+- Prevention: consent for high-risk areas must name arterial occlusion and blindness; antegrade injection and microcannulas are thought to lower intravascular risk[^neliganv2-8.2]
+- Glabella and nose are the classic sites of filler blindness (retrograde central retinal artery occlusion)[^grabb47]
+- Keep the needle moving: avoids a high-pressure bolus into a vessel[^grabb47]
+- Michigan: for an undesired result or suspected injection necrosis, inject hyaluronidase to dissolve the HA[^michigan32]
 
 #### Staffing Checklist
 - Product, site, volume, time since injection
@@ -54,10 +58,6 @@ tags:
 - Visual and neuro exam
 - Hyaluronidase given (dose, times); adjuncts started
 - Ophthalmology contacted (if any eye symptom)
-- Prevention: consent for high-risk areas must name arterial occlusion and blindness; antegrade injection and microcannulas are thought to lower intravascular risk[^neliganv2-8.2]
-- Glabella and nose are the classic sites of filler blindness (retrograde central retinal artery occlusion)[^grabb47]
-- Keep the needle moving: avoids a high-pressure bolus into a vessel[^grabb47]
-- Michigan: for an undesired result or suspected injection necrosis, inject hyaluronidase to dissolve the HA[^michigan32]
 
 ## Procedure
 #### Hyaluronidase Flooding

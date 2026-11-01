@@ -89,17 +89,17 @@ tags:
 | Bites | Aggressive irrigation → primary (loose) closure → amoxicillin–clavulanate (or fluoroquinolone); **tetanus toxoid after mammalian bites** | Bedside adults; **OR for infants and children** |
 
 **Healing by secondary intention** is useful only for **small defects in concave areas** (alar–cheek groove); elsewhere it gives an inferior result.[^janis34]
+- The goal is not just a healed wound: plan for scar orientation and subunits at the first repair[^neliganv3-10]
+- No smoking with any local facial flap[^neliganv3-10]
+- Cheek lacerations: check Stensen's duct (middle third of the line from tragus to oral commissure); avoid cautery in the scalp (cicatricial alopecia)[^michigan28]
+- Avulsed fragments <1.5 cm wide can be replaced as composite grafts within ~12 h[^optechp8-71]
+- Bites: amoxicillin-clavulanate for 7 days [verify: dosing]; OpTech gives one IV antibiotic dose in the ED for facial lacerations[^optechp8-71]
 
 #### Staffing Checklist
 - Location, length, depth, landmarks involved
 - Facial nerve, parotid duct, lacrimal system, globe, fracture ruled out (exam before local)
 - Contamination, tissue loss, bite
 - Plan: bedside repair (block, layers) vs OR, and why
-- The goal is not just a healed wound: plan for scar orientation and subunits at the first repair[^neliganv3-10]
-- No smoking with any local facial flap[^neliganv3-10]
-- Cheek lacerations: check Stensen's duct (middle third of the line from tragus to oral commissure); avoid cautery in the scalp (cicatricial alopecia)[^michigan28]
-- Avulsed fragments <1.5 cm wide can be replaced as composite grafts within ~12 h[^optechp8-71]
-- Bites: amoxicillin-clavulanate for 7 days [verify: dosing]; OpTech gives one IV antibiotic dose in the ED for facial lacerations[^optechp8-71]
 
 ## Procedure
 *Bedside layered repair of a facial laceration. Service procedure templates (`NHLACREPAIR`, `LEBLACREPAIR`, `GOOGEPROCEDURELAC`, `JMSLACREPAIR`) are folded into steps 3–4 and 9–10.*

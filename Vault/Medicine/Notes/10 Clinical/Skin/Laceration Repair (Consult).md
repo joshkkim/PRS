@@ -55,18 +55,18 @@ tags:
 - **Bites:** irrigate copiously; human and dog bites can be **loosely reapproximated**; **cat bites are not closed**[^janis17]
 - Delayed closure for heavily contaminated wounds outside the face and scalp
 - Facial wounds are not left open[^facelac]
-
-#### Staffing Checklist
-- Location, length, depth, structures injured, contamination
-- Exam before local documented
-- Tetanus and antibiotic status
-- Plan: layers, suture, dressing, removal date
 - Convert circular defects to ellipses (about 3:1) for direct closure[^neliganv3-10]
 - Pivot length loss: 45° ≈ 5%, 90° ≈ 15%, 180° ≈ 40%[^neliganv3-10]
 - Tissue adhesive: faster and good cosmesis but needs a tension-free closure and is not for mucosa[^michigan2]
 - Contaminated wounds: if closing, approximate loosely to let debris and fluid drain[^michigan2]
 - Repair lacerated facial nerve branches as soon as possible, within 72 h (distal stumps remain stimulable)[^optechp8-71]
 - IV option for bites: ampicillin-sulbactam 1.5 g every 6 h[^optechp8-71]
+
+#### Staffing Checklist
+- Location, length, depth, structures injured, contamination
+- Exam before local documented
+- Tetanus and antibiotic status
+- Plan: layers, suture, dressing, removal date
 
 ## Procedure
 1. Anesthetize first; irrigation and debridement are easier[^janis17]
