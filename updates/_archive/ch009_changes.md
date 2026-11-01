@@ -1,0 +1,378 @@
+# Chapter 9 - Management of Neuroma Pain: update log (2026-10-09)
+
+New cards: 4 | existing notes updated: 297 | text corrected: 0 | figures added: 96
+
+## Significant changes to existing cards (Text / Extra rewritten)
+
+none
+
+## Additive updates (source fields, figures, tags)
+
+- `PsbNdL5ISO` +Additional (tags: Peripheral.Nerve (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - {{c1::Stellate ganglion}} blocks relieve complex regional pain syndrome symptoms by reduci
+- `VhG0gapTSz` +Additional (tags: Peripheral.Nerve (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - The autonomic changes of complex regional pain syndrome are related to {{c1::C}} sensory f
+- `UTFzYddn2e` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - Prophylactic {{c1::vitamin C}} for up to {{c2::50 days}} reduces the risk of complex regio
+- `EXr}#_X6Ue` +Additional - The two classifications of nerve injury are the {{c1::Seddon}} and {{c1::Sunderland}} clas
+- `cF]Nq{dGz>` +Additional - A Sunderland classification {{c1::first}} degree is equivalent to a Seddon classification 
+- `kR,xm,CfKZ` +Additional - A Sunderland classification {{c1::second, third, and fourth}} degree is equivalent to a Se
+- `rxLa~Q&-p*` +Additional - A Sunderland classification {{c1::fifth and sixth}} degree is equivalent to a Seddon class
+- `wFLfKNt6Y[` +Additional - Sunderland classification {{c1::first}} degree nerve injuries involve the {{c2::myelin}}.
+- `fSXO?I!ur%` +Additional - Sunderland classification {{c1::second}} degree nerve injuries involve the {{c2::myelin an
+- `E:oF!}i5xw` +Additional - Sunderland classification {{c1::third}} degree nerve injuries involve the {{c2::myelin, ax
+- `JjU=QgJ}#v` +Additional - Sunderland classification {{c1::fourth}} degree nerve injuries involve the {{c2::myelin, a
+- `n/6dXDs<nh` +Additional - Sunderland classification {{c1::fifth}} degree nerve injuries involve the {{c2::myelin, ax
+- `Bw+/E{BX*~` +Additional - Sunderland classification {{c1::sixth}} degree nerve injuries involve the {{c2::myelin and
+- `KX22#V>^P_` +Additional - The loss of axon integrity spans Seddon classifications of {{c1::axonotmesis and neurotmes
+- `vTrC8llGHD` +Grabb, Additional - A {{c1::fourth}}-degree Sunderland injury, in which scar prevents regeneration, is also kn
+- `zqbgmD3O(d` +Grabb, Additional - A neuroma in continuity has partially disrupted {{c1::endoneurium and perineurium}} with i
+- `OeW`eM@i=~` +Janis, Additional - Loss of axon integrity leads to {{c1::Wallerian degeneration}}, followed by {{c2::axonal r
+- `jO9J]y/r>` +Janis, Additional - When nerves are deprived of signal or input, there is fragmentation, disintegration, and p
+- `v(P$8CrHXJ` +Janis, Additional - In empty endoneurial tubes following deprivation of signal to nerve, {{c1::Schwann cells}}
+- `D0N0B3=b@&` +Janis, Additional - Axons oftentimes do not find their {{c1::original endoneurial tube}}, which results in rei
+- `ff7Cz/5KLD` +Janis, Additional - After nerve injury the {{c1::distal::proximal/distal}} end undergoes Wallerian degeneratio
+- `byyo1RT8W1` +Janis, Additional - Schwann cells and macrophages organize the neural tube into {{c1::bands of Bungner}}, a sc
+- `c/deut9nb3` +Janis, Additional - In Wallerian degeneration, cytoplasmic {{c1::calcium}} increases and macrophages phagocyto
+- `LJB298Ym7U` +Janis, Additional - {{c1::Chromatolysis}} is the response at the proximal neuronal cell body to axotomy.
+- `qHTkSMrCXf` +Janis, Additional - In chromatolysis the neuronal {{c1::nucleus}} becomes {{c2::eccentrically}} located.
+- `vsfe3O7DTZ` +Janis, Additional - A {{c1::growth cone}} with numerous axonal sprouts forms {{c2::5 to 24 hours}} after nerve
+- `VKzPMjd1uG` +Janis, Additional - {{c1::Filopodia}} in the growth cone search for the correct distal stump by {{c2::contact 
+- `OJxcjZtU6i` +Janis, Additional - Approximately {{c1::50%}} of axonal sprouts make {{c2::incorrect}} connections after nerve
+- `NtE2tI71C5` +Janis, Additional - {{c1::Neurotropism}} is the chemotactic gradient from the distal target that attracts the 
+- `yyg7e2d1gA` +Janis, Additional - {{c1::Neurotrophism}} is the nutritional support given to axons connecting with the correc
+- `x3,7mIc1QK` +Janis, Additional (tags: (071)_Basic_Hand_Examination) - Clinically, axonal growth occurs at a rate of {{c1::1 to 3 mm}} per day and can be monitor
+- `lahTMDPvvp` +Janis, Additional (tags: (071)_Basic_Hand_Examination) - The Tinel sign should progress distally from the zone of injury at approximately {{c1::1 i
+- `ASkWI55/z5` +Janis, Additional (tags: (071)_Basic_Hand_Examination) - Failure of a Tinel sign to progress distally may indicate failed axon regeneration or form
+- `kxbsmzXTzl` +Janis, Additional (tags: (071)_Basic_Hand_Examination) - In a pure conduction block, a Tinel sign is {{c1::absent}} because axons remain intact and
+- `3Fp1QUOFmQ` +Grabb, Janis, Netter, Additional (tags: (094)_Nerve_Injuries) - The {{c1::perineurium}} is an extension of the {{c2::blood-nerve barrier}}, so its removal
+- `ezsH2w7B87` +Grabb, Janis, Netter, Additional (tags: (094)_Nerve_Injuries) - Nerve conduction velocity is determined by axon {{c1::diameter}} and the presence of {{c1:
+- `fs2BzbWvoC` +Grabb, Janis, Netter, Additional (tags: (094)_Nerve_Injuries) - A {{c1::fascicular group}} is a bundle of fascicles surrounded by {{c2::internal epineuriu
+- `td03AvjVmw` +Grabb, Janis, Netter, Additional (tags: (094)_Nerve_Injuries) - {{c1::Interfascicular branching}} means the axonal composition of a single fascicle varies
+- `BRiuKiJpOE` +Netter, Additional - Intrafascicular vessels within a peripheral nerve are {{c1::capillaries}}; arterioles and 
+- `eoEDIRV9Vm` +Janis, Additional - The {{c1::vasa nervorum}} enter the nerve segmentally and divide into longitudinal superfi
+- `JiYJEJ9ole` +Additional - The {{c1::Berrettini}} connection is a sensory communication between the ulnar and median 
+- `2+gESwQXHz` +Janis, Additional - {{c1::Double crush}} syndrome is when nerve entrapment at one location predisposes to clin
+- `Q5VgDH1X32` +Additional - Proximal nerve injuries fare worse because of a higher {{c1::connective tissue to nerve}} 
+- `Y5ApcQEgrH` +Janis, Additional (tags: (094)_Nerve_Injuries) - Nerve repair outcomes are better for {{c1::pure}} motor or sensory nerves than for {{c2::m
+- `d!o5_(%*P!` +Additional - Iatrogenic or traumatic nerve transection should be repaired within {{c1::24 to 72 hours}}
+- `sZEmweS9L~` +Additional - In cases with an unclear degree of nerve injury, {{c1::serial}} physical examinations, ima
+- `x&GK^?e{iw` +Additional - If there is no return of nerve function on examination or imaging within {{c1::three to si
+- `ky8dn8SHJA` +Additional - Primary nerve repair is ideal within the first {{c1::24 hours}} for direct end-to-end coap
+- `0NElJ5tEbj` +Additional - Primary nerve repair is performed within {{c1::5 to 7 days}}; delayed repair is any repair
+- `P0Z5bPkzrJ` +Additional - A closed nerve injury is followed with serial examinations for {{c1::10 to 12 weeks}} befo
+- `xY0LdVcwUo` +Additional - Operative exploration of a closed nerve injury is indicated at {{c1::3 months}} when there
+- `9bYRi9f/7N` +Additional - The distal end of a transected motor nerve stops responding to a nerve stimulator after {{
+- `f0W/vBnYC3` +Additional - Nerve repairs delayed more than {{c1::1 year}} achieve only {{c2::protective}} sensation.
+- `fi6/jXMtTl` +Additional - Factors improving nerve repair outcome are younger {{c1::age}}, {{c1::early}} repair, and 
+- `yF0y/53+ks` +Additional - Muscle denervation causes atrophy and interstitial fibrosis that is complete by {{c1::2 to
+- `5AHysoAqPZ` +Additional - Denervated muscles lose {{c1::1%}} of motor endplates per week.
+- `ytqAFg1QWO` +Additional - A minimum of {{c1::25%}} of motor endplates is required for functional muscle contraction.
+- `pytCkSYMmV` +Additional - Functional reinnervation of motor endplates is possible up to {{c1::18 months}} after inju
+- `142JVGrpuO` +Additional - Reinnervation of muscle should ideally be completed within {{c1::12 to 18 months}} of inju
+- `3IismRZ7I6` +Additional - Muscle function is ideally restored within {{c1::3 months}}, is still achievable within {{
+- `6uSbtC+DoP` +Additional - With prolonged denervation, Schwann cells in the {{c1::distal}} nerve segment undergo {{c2
+- `pgjSwxEG4+` +Additional - If exploration reveals severe contamination or a wide zone of injury, the nerve ends shoul
+- `8lK+9+7BmW` +Additional - Nerve repair outcomes are improved with younger age, specifically under {{c1::20 years}}.
+- `JNNtjgGtc9` +Additional - If motor recovery is poor by {{c1::6 months to 1 year}}, consider appropriate {{c2::tendon
+- `WnA6NLfVtx` +Additional - {{c1::Sensory}} recovery after nerve repair is often better than {{c2::motor}} recovery.
+- `YhPIJjpDA+` +Additional - Nerve conduction studies performed under {{c1::3 weeks}} after injury cannot distinguish n
+- `CYS58sEm+P` +Additional - Motor unit potentials on electromyography signify muscle {{c1::reinnervation}} but cannot 
+- `wuK/kkAEEo` +Additional - Fibrillations and positive sharp waves are not identifiable until {{c1::3 to 6 weeks}} aft
+- `2rncmiZJUS` +Additional - Approximately {{c1::2 weeks}} after acute axonal injury, {{c2::fibrillations}} and positiv
+- `DhAG3sIKYG` +Additional - Fibrillations and positive sharp waves {{c1::disappear}} after a period of {{c2::chronic}}
+- `RYJA19oLqO` +Additional - Small or absent {{c1::CMAP}} and {{c1::SNAP}} amplitudes indicate loss of motor and sensor
+- `kL9IEQmkdG` +Additional - A conduction block from {{c1::loss of myelin}} is indicated by slower conduction velocitie
+- `Co6R5WOA3b` +Additional (tags: (001)_Anesthesia (028)_Compression_Neuropathies) - In suspected brachial plexopathy or mononeuropathy, ultrasound was more sensitive than MRI
+- `AoZOHut7D3` +Additional (tags: (001)_Anesthesia) - Limitations of ultrasound for nerve imaging are the {{c1::experience}} required, {{c1::ope
+- `JlTUyrD2lp` +Janis, Additional (tags: (001)_Anesthesia (071)_Basic_Hand_Examination) - {{c1::Sonopalpation}} induces a Tinel sign using pressure from the ultrasound probe to loc
+- `0gxP2d5wvf` +Additional (tags: (001)_Anesthesia (028)_Compression_Neuropathies) - Ultrasound and MR neurography detect nerve pathology in the {{c1::acute}} phase, when elec
+- `8cOxBhSDId` +Additional (tags: (028)_Compression_Neuropathies) - Magnetic resonance neurography detects muscle denervation as early as {{c1::4 days}} post 
+- `YEAtQ/FTfh` +Additional (tags: (028)_Compression_Neuropathies) - Disadvantages of magnetic resonance neurography are limited {{c1::availability}}, long stu
+- `w6K417Q9pT` +Additional - On the Highet scale as modified by Dellon, {{c1::S3+}} adds discrimination within the auto
+- `rR9HjewGiP` +Additional - On the Highet scale, {{c1::S4}} is complete sensory recovery with two-point discrimination
+- `3mx8TjMSpA` +Additional - In the Highet motor scale applied to the hand, {{c1::proximal}} muscles are the extrinsics
+- `5nvzvjnXrB` +Additional - Medical Research Council grade {{c1::3}} is active movement against gravity.
+- `8bnZVo8xIr` +Additional - Medical Research Council grade {{c1::2}} is active movement with gravity {{c2::eliminated}
+- `JaQ7bSkcsM` +Grabb, Additional - The most important aspect of nerve repair is {{c1::coaptation without tension}} after debr
+- `UfYu0yVv9J` +Additional - When a nerve is stretched {{c1::5%–10%}}, blood flow is reduced by {{c2::50%}}.
+- `wQE7vu1B4U` +Additional - Nerve elongation greater than {{c1::11%}} results in {{c2::no blood flow}}.
+- `5SKDK++Z6J` +Grabb, Additional - Nerve ends are debrided sharply until {{c1::visible fascicles}} and {{c1::bleeding vasa ne
+- `nRiOYGCi5w` +Grabb, Janis, Additional (tags: (094)_Nerve_Injuries) - {{c1::Epineural}} suture repair remains the standard technique for primary nerve coaptatio
+- `6sniySifL8` +Grabb, Additional - Primary coaptation can be done with two {{c1::9-0 nylon}} interrupted sutures at {{c2::0 a
+- `2OqoX0kSLf` +Additional - The {{c1::epineurial vascular pattern}} can guide correct alignment of fascicles during ne
+- `NbaBi1GyP9` +Grabb, Additional - An operative {{c1::microscope}} is preferred over surgical loupes for nerve repair.
+- `tIG2lEeRNV` +Janis, Additional - {{c1::Epineurial}} repair is the preferred technique for {{c2::digital}} nerves.
+- `2CWEdLq5CZ` +Janis, Additional - The superiority of {{c1::perineurial}} repair over epineurial repair is {{c2::not}} establ
+- `yosWUY2CMG` +Janis, Additional - Disadvantages of perineurial repair include longer operative times, increased {{c1::fibros
+- `7vh0NnnbXl` +Janis, Additional - {{c1::Group fascicular}} repair is indicated when transection occurs where well-formed {{c
+- `bXn1yWuRb8` +Janis, Additional - Group fascicular repair is feasible for the median nerve {{c1::5 cm}} above the wrist crea
+- `fjOOAbQ/rH` +Janis, Additional - Group fascicular repair is feasible for the ulnar nerve {{c1::8 to 10 cm}} proximal to the
+- `WyxSRnNriW` +Grabb, Additional - Proximal and distal nerve can be safely mobilized {{c1::1 to 2 cm}}, or {{c2::4%–25%}} of 
+- `ZyrqN40HiK` +Additional - Avoid excessive {{c1::postural}} maneuvering, such as wrist flexion, to achieve a primary 
+- `Kl9MWiChwL` +Grabb, Additional - Options to close a nerve gap without grafting are {{c1::neurotization}}, {{c1::mobilizatio
+- `UjO1Tgbc0Y` +Additional - After nerve repair, immobilization is continued for {{c1::3 weeks}} to allow healing of th
+- `rJVbaKk4Qz` +Additional - Nerve connective tissue healing is relatively quick, regaining {{c1::50%–65%}} of native s
+- `HU3buIf+vN` +Additional - The primary goal in peripheral nerve repair is accurate {{c1::alignment of the fascicles}}
+- `tVOWfiqObv` +Grabb, Additional - If a nerve gap cannot be coapted with two epineurial {{c1::6-0}} sutures, tension on the r
+- `Guamz16Mhh` +Additional - After nerve surgery, movement should be restricted in the first {{c1::week}} to avoid tens
+- `MV5t4Aehvf` +Additional - Sensory reeducation stages: {{c1::desensitization}}, {{c1::early discrimination and locali
+- `rQXSWiMpX1` +Additional - Sensory {{c1::neurotization}} should be considered in free tissue transfer to improve func
+- `b4IX4SyO71` +Grabb, Additional - If the distal nerve end is identified and a considerable gap exists after neuroma excision
+- `Dv5Djj8CrC` +Grabb, Additional - Nerve {{c1::autograft}} is considered the standard for reconstruction of a nerve gap.
+- `SoVNpdTb/X` +Additional - The major disadvantages of nerve autograft are creation of a {{c1::secondary surgical site
+- `Rtm2TBXrEH` +Grabb, Additional - Processed nerve allograft has acceptable outcomes in nerve gaps up to {{c1::70 mm}}.
+- `v7hBubE4os` +Additional - Meaningful recovery rates are {{c1::62.2%}} for conduit, {{c2::81.6%}} for autograft, and 
+- `qLOwipWncw` +Grabb, Additional - Acellular nerve allograft is harvested from {{c1::deceased donors}} and {{c2::decellulariz
+- `qvQluxTbPy` +Grabb, Additional - The advantages of nerve allograft are no {{c1::donor site morbidity}}, reduced {{c1::surgi
+- `juPTimYIzJ` +Additional - Nerve autografts are immunogenically {{c1::inert}} scaffolds that supply {{c2::neurotrophi
+- `5QE57WILmf` +Grabb, Additional - A harvested nerve autograft is placed in {{c1::reversed}} orientation to prevent loss of r
+- `HjkI7g+/es` +Grabb, Additional - Nerve grafts should be made {{c1::10%–20%}} longer than the nerve gap to avoid undue tensi
+- `GRLAaAd87W` +Additional - Large-diameter nerves may require multiple {{c1::cable}} grafts for optimal regeneration.
+- `TM/2e1dIYM` +Grabb, Additional - No clear benefit has been shown for {{c1::vascularized}} versus nonvascularized nerve auto
+- `FR1O843TiH` +Additional - An ideal autograft donor nerve produces a {{c1::noncritical sensory}} deficit and contains
+- `IIZsbI1PUP` +Grabb, Netter, Additional - The sural nerve provides {{c1::30 to 40 cm}} of graft and is the most commonly used {{c2::
+- `gQ1Yr+YA6s` +Netter, Additional - The sural nerve is located immediately adjacent to the {{c1::lesser saphenous vein}}, {{c2
+- `WgqQNu35/B` +Netter, Additional - The sural nerve arises from spinal roots {{c1::S1 and S2}} and is formed from branches of 
+- `SWe2dmennL` +Netter, Additional - In the posterior calf the sural nerve emerges between the two heads of the {{c1::gastrocne
+- `mI7pu05gQ0` +Additional - Sural nerve harvest causes loss of sensation along the {{c1::dorsolateral foot}} and painf
+- `+7xVw1OUUa` +Additional - The sural nerve may be harvested as a {{c1::vascularized}} nerve graft within the cutaneou
+- `Bfy86GAA4B` +Netter, Additional - The lateral antebrachial cutaneous nerve provides {{c1::5 to 8 cm}} of graft and lies adja
+- `KVFQrgcGPV` +Netter, Additional - The medial antebrachial cutaneous nerve provides {{c1::10 to 20 cm}} of graft and lies adj
+- `5NTDp+c9hW` +Grabb, Additional - Persistent neuroma pain has been reported in up to {{c1::25%}} of medial antebrachial cuta
+- `qpMvJ2fSU1` +Additional (tags: (021)_Disorders_of_the_Forearm) - The terminal sensory branch of the posterior interosseous nerve lies in the floor of the {
+- `EdY1/yfpKz` +Grabb, Netter, Additional (tags: (021)_Disorders_of_the_Forearm) - The {{c1::superficial radial}} nerve is not a first-choice graft donor because of its prop
+- `QWXJyz3SFM` +Grabb, Additional - Nerve grafts underperform primary repair: regeneration crosses {{c1::two}} coaptations and
+- `V4/DsuRY1y` +Additional - Nerve grafts shorter than {{c1::6 cm}} have improved functional results.
+- `WVOSo6pKo6` +Additional - The critical nerve gap above which a graft is generally required is {{c1::3 cm}}.
+- `OEE9eI2Nhn` +Grabb, Additional - If the gap after neuroma excision is small, a {{c1::hollow tube construct}} (connector, co
+- `oPuQQ9JU1w` +Grabb, Additional - Hollow tube constructs are effective in {{c1::small-caliber}} nerves with {{c2::short}} ga
+- `zmOQTm4Gkc` +Grabb, Additional - Hollow tube constructs are {{c1::inferior}} to autograft or allograft in {{c2::larger}} ga
+- `6Ly8xrapRr` +Grabb, Additional - Conduit outcomes for gaps under {{c1::6 mm}} are equivalent to primary nerve repair.
+- `jF2fDFXXz5` +Grabb, Additional - Above a {{c1::6 mm}} gap, conduit failure rates vary between {{c2::40% and 100%}}.
+- `Gma2+UdZCo` +Grabb, Additional - Synthetic nerve conduits are indicated for gaps under {{c1::3 cm}} in small, {{c2::noncrit
+- `mxpHamP2Vc` +Grabb, Additional - There is {{c1::no significant}} nerve regeneration beyond a {{c2::3 cm}} gap with a condui
+- `7mMrkXk1Np` +Grabb, Additional - Benefits of a conduit are that regenerating axons cross only {{c1::one}} suture line and n
+- `LUscPopWvA` +Grabb, Additional - Conduit-specific complications include {{c1::extrusion}} and {{c1::foreign body reaction}}
+- `iJTEBq1bGh` +Grabb, Additional - Hollow tube constructs can be placed at the neurorrhaphy site to {{c1::offload tension}} o
+- `SAeiKILiyt` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - An autogenous interpositional vein graft is indicated for gaps under {{c1::3 cm}} in {{c2:
+- `XAwFQtr3E5` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - A vein graft can {{c1::collapse}} in the center, mechanically obstructing regenerating ner
+- `85JkDrZPpX` +Grabb, Additional - Symptomatic neuromas are a common cause of {{c1::pain}} after peripheral nerve injury.
+- `9YbfWMkzxL` +Grabb, Additional - Common traumatic mechanisms of peripheral nerve injury are {{c1::laceration}}, {{c1::crush
+- `eYWgFAMAY8` +Grabb, Additional - Iatrogenic causes of peripheral nerve injury include {{c1::oncologic resection}}, postsurg
+- `p6SkDH6Tdn` +Additional - Neuroma formation is the result of {{c1::unsuccessful, disorganized}} nerve regeneration.
+- `fotPoVD8kY` +Additional - Any {{c1::partial or complete}} nerve transection can result in neuroma formation.
+- `5F+XE0QL5V` +Additional - A {{c1::glioma}} is the bulbous mass at the proximal end of an unrepaired {{c2::distal::pr
+- `fo5xUHBfvQ` +Additional - Unlike a neuroma, a glioma contains {{c1::no axons}}.
+- `So8eqaYOhs` +Grabb, Additional - Diagnosis of a symptomatic neuroma requires pain with at least {{c1::three}} of seven list
+- `v27QJEObBr` +Grabb, Additional - The seven symptomatic-neuroma pain qualities: burning, sharp, shooting, {{c1::electric}}, 
+- `ndfOwaKTSS` +Additional - Beyond pain quality, symptomatic neuroma requires symptoms in a defined {{c1::neural anato
+- `fOUH/J500x` +Additional - Symptomatic neuroma also needs one of: positive {{c1::Tinel}} sign, response to {{c1::lido
+- `cgFUcxcvMa` +Grabb, Additional - A diagnostic nerve block anesthetizes the affected nerve {{c1::proximal::proximal/distal}}
+- `oP5ylIG5AZ` +Grabb, Additional - A diagnostic nerve block uses {{c1::1 to 3 mL}} of 1% lidocaine with epinephrine plus {{c2
+- `eVZG7sNnsL` +Grabb, Additional - After a diagnostic nerve block, record pain at {{c1::15 to 30 minutes}} and contact the pa
+- `R+iYDzIMtF` +Grabb, Additional - A positive response to nerve block predicts good outcomes after certain {{c1::nerve decomp
+- `IZvaqRFtyU` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - Patients with a symptomatic neuroma present with pain, {{c1::dysesthesia}}, {{c1::hypesthe
+- `A0nb3DI8oH` +Grabb, Janis, Additional (tags: (071)_Basic_Hand_Examination) - A positive {{c1::Tinel}} sign satisfies the imaging-alternative criterion for symptomatic 
+- `I9XSe0pg8m` +Grabb, Netter, Additional - The nerves most prone to painful neuroma are the {{c1::radial sensory}} nerve, the {{c1::d
+- `NDMBO3Nx/T` +Additional (tags: (049)_Digital_Amputations) - Post-amputation focal tenderness on palpation weeks to months later suggests a {{c1::post-
+- `SHGVSRwAzU` +Netter, Additional - A neuroma can develop after insertion of a peripheral line, {{c1::arterial line}}, or bloo
+- `+0HmTrmU1G` +Netter, Additional - A neuroma over the {{c1::flexor carpi radialis}} tendon after a radial arterial line comes
+- `0LLnwVapAn` +Grabb, Janis, Additional (tags: (071)_Basic_Hand_Examination (049)_Digital_Amputations) - The signs of a neuroma are exquisite tenderness on palpation, a {{c1::Tinel}} sign, and {{
+- `zHExnGX37v` +Additional - Painful neuroma follows digital nerve repair in about {{c1::2%}}.
+- `TUyFKSu753` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - Nonsurgical neuroma treatments include pharmacotherapy, {{c1::radiofrequency ablation}}, {
+- `dCv8Hl7abm` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - {{c1::Pharmacotherapy}} alone is often unsatisfactory in treating neuropathic pain from a 
+- `LvppKb9FiT` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - {{c1::Gabapentin}} and {{c1::pregabalin}} bind calcium channels and are used for neuropath
+- `qcNpUw0vyO` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - Surgery for a suspected neuroma is generally pursued if no improvement occurs after {{c1::
+- `WTGaFkptkk` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - Patients with neuropathic pain should {{c1::not}} wean off medications independently.
+- `Fek0Mv4EFC` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - {{c1::Iontophoresis}} with corticosteroids has no proven efficacy for neuroma therapy.
+- `pUX4GQdmgF` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - Inadequately treated neuropathic pain can lead to {{c1::centralization}} of pain through r
+- `vLrn1akC7T` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - Centralization of neuropathic pain leads to {{c1::worse}} outcomes with subsequent nonsurg
+- `hQx/JeoKIV` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - {{c1::Pain centralization}} is when peripheral nerve derangements propagate into heightene
+- `Pl6mAh5Cpc` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - {{c1::Vibration}} is the therapy modality used to desensitize an amputation stump neuroma.
+- `kGZ1XYIwxF` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - Conservative neuroma therapy consists of hand therapy with {{c1::desensitization}} using v
+- `jvjeioxAZ9` +Additional (tags: (049)_Digital_Amputations) - {{c1::Phenol}} has been used for stump and Morton neuromas, but there is no evidence suppo
+- `XFgZCQMUlJ` +Grabb, Additional - The overarching principle of painful neuroma management is to give the proximal nerve end 
+- `WJsJ8M7QRu` +Grabb, Additional - After identifying a symptomatic neuroma, the injured nerve is excised back to the level of
+- `gCIdT9V0oz` +Grabb, Additional - Inadequate excision of scarred and injured nerve results in {{c1::poor outcomes}} regardle
+- `rDDSczXgEI` +Grabb - Neuroma surgical techniques are categorized as {{c1::passive}} (ablative) or {{c1::active}
+- `R03D2fRjqL` +Grabb - A neuroma technique is {{c1::passive}} if it addresses the neuroma but does not incorporat
+- `31RqBVl0q3` +Grabb - {{c1::Active}} (reconstructive) techniques are generally favored when possible for the man
+- `4OpvGSdzgt` +Additional (tags: (049)_Digital_Amputations) - Passive techniques that resect or bury the nerve end: excision alone, {{c1::traction neure
+- `Yed4SbfI3I` +Grabb - Active neuroma techniques: {{c1::hollow tube}}, {{c1::allograft or autograft}}, {{c1::end-
+- `TRa1tRU5h7` +Grabb - The choice of neuroma technique depends on whether the {{c1::distal nerve end}} is present
+- `6Bs+ZsNJS6` +Grabb - Nerve reconstruction after neuroma excision is only possible when the {{c1::distal}} nerve
+- `+UI8c7Tb26` +Grabb, Additional - Allograft reconstruction of a nerve defect after neuroma excision is an {{c1::active}} (re
+- `7wwHhZirsP` +Grabb - {{c1::No singular}} treatment for painful neuroma has been shown to be superior to the oth
+- `uOqWYjSJKW` +Additional - Preoperatively, the area of suspected nerve injury and the area of {{c1::maximum pain}} sh
+- `Uwc5gNuxJh` +Grabb, Additional - For a painful neuroma in a critical sensory region with the distal nerve available, consid
+- `UEFBzhP8YE` +Grabb - Transposition into muscle away from the contact surface is preferred with complete transec
+- `N1jrmds2uY` +Grabb, Additional (tags: (050)_Major_Limb_Amputations_and_Prosthetics) - Neuroma techniques applied at the {{c1::time of injury}} aim at {{c2::prevention}} rather 
+- `ge4uKkliZ0` +Additional - The surgeon on a pain team treats three neuropathic pain sources: nerve {{c1::compression}
+- `ji8jNskBZn` +Additional - Nerve injuries produce four domains of deficit: motor {{c1::weakness}}, {{c1::numbness}}, 
+- `e3bPJvWaPw` +Grabb, Additional - After planned nerve transection, nerve {{c1::reconstruction or reinnervation}} prevents nu
+- `wHoWpTjPvZ` +Grabb, Additional - When nerve resection is unavoidable during tumor extirpation, nerve {{c1::reconstruction}}
+- `2XgkHoCgFe` +Janis, Additional (tags: (083)_Nerve_Transfers) - Nerve transfers are advantageous because regeneration occurs {{c1::closer to the target}} 
+- `dweSWDQjjF` +Janis, Additional (tags: (083)_Nerve_Transfers) - Nerve transfer is indicated for {{c1::proximal}} nerve injuries requiring a long regenerat
+- `pp1sanBfKe` +Janis, Additional (tags: (083)_Nerve_Transfers) - When irreversible muscle atrophy has occurred, nerve transfer is no longer an option and {
+- `DHDqD9KiPK` +Grabb, Additional - Neuromas-in-continuity are frequently seen after {{c1::blunt trauma}} or {{c1::traction}} 
+- `GMqyKoilRh` +Grabb, Additional - Deciding to excise a neuroma-in-continuity requires weighing the {{c1::function}} of the a
+- `Y4SOUduLZ8` +Grabb, Additional - In a patient with {{c1::mild}} pain and high likelihood of significant deficits, excision 
+- `DWA5reIhgB` +Additional - Selective neuroma excision with {{c1::intraneural}} dissection preserves intact fascicles 
+- `PgdjMSsMQi` +Grabb, Additional - For an ulnar neuroma-in-continuity with intact motor function, {{c1::microdissection}} wit
+- `L9f+Fl4oIt` +Grabb, Additional - Intraoperative assessment of a neuroma-in-continuity uses visual inspection, {{c1::tactile
+- `HQlkbp4mLK` +Grabb, Additional - Distal muscle contraction with proximal stimulation at {{c1::0.05 to 2.0 mA}} indicates a 
+- `wLjKSeh+GO` +Grabb, Additional - A {{c1::neuroma-in-continuity}} is a neuroma within the substance of an otherwise intact p
+- `6mV/nyUsm6` +Grabb, Additional - For a neuroma-in-continuity at a digital nerve repair with the distal target present, the 
+- `e6/zeozfeb` +Grabb - Neuroma excision followed by {{c1::repair}} gives lower {{c2::DASH}} scores than excision 
+- `4B8WAszhXQ` +Grabb - Historically the most widely practiced neuroma technique was implantation of the proximal 
+- `dv1ewby4qr` +Grabb - Longer-term follow-up after nerve implantation shows {{c1::recurrence}} of painful neuroma
+- `A/HytCr6ki` +Grabb - Neuromas recur after implantation because the nerve end continues to {{c1::regrow}} despit
+- `47PUuQUZIX` +Grabb - Implantation is a {{c1::passive}} method that does not reconstruct the proximal nerve end,
+- `Ye1Rr2/osv` +Grabb - {{c1::Dellon}} and Mackinnon (1986) described treatment of the painful neuroma by resectio
+- `GbELSbDeuU` +Grabb - With neuroma symptoms over {{c1::24 months}}, excision and transposition into muscle, bone
+- `l4VLt4COBS` +Grabb - Surgical treatment of neuromas improves patient-reported {{c1::pain}}, {{c1::depression}},
+- `ER0pwDlWzr` +Grabb, Additional (tags: (049)_Digital_Amputations) - Historical excision with muscle implantation and traction neurectomy yielded good to excel
+- `DLo01c43j5` +Grabb, Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage (021)_Disorders_of_the_Forearm) - For an injured radial sensory nerve after de Quervain release, treatment is neurolysis wit
+- `V5d/2CdXuv` +Additional (tags: (053)_A_Practical_Guide_for_Complex_Regional_Pain_Syndrome_in_the_Acute_Stage_and_Late_Stage) - With chronic neuroma symptoms, {{c1::neurolysis and coverage with vascularized tissue}} im
+- `zEuqpERBSN` +Grabb - With neuroma symptoms over 24 months, excision only or excision and repair improved only {
+- `cDeFrFDLvy` +Grabb - In patients with neuroma symptom duration under {{c1::23 months}}, the surgical technique 
+- `oOqkL6UJNh` +Grabb - Surgical management of symptomatic neuromas produces clinically meaningful pain reduction 
+- `wriJ1IXICj` +Grabb - {{c1::Centrocentral neurorrhaphy}} coapts two adjacent proximal nerve ends to decrease end
+- `iYlrsVZjRv` +Grabb - Centrocentral neurorrhaphy can be used in larger-caliber nerves by {{c1::intrafascicular}}
+- `kCWZDAJXgb` +Grabb - {{c1::Relocation nerve grafting}} uses a long nerve graft to direct regeneration toward a 
+- `XkOIM7mt7t` +Grabb - Relocation nerve grafting is used in {{c1::hostile wound beds}} or when the nerve is {{c2:
+- `z+8lVcreMD` +Grabb - A long nerve {{c1::allograft}} is most commonly used for relocation grafting and provides 
+- `RhPl/Gkyyg` +Grabb - Relocation nerve grafting is a {{c1::passive}} technique and will not restore {{c2::sensat
+- `eWSPK0fDim` +Grabb - In relocation grafting, the distal graft end is buried in a {{c1::vascularized wound bed}}
+- `S03UhaslF6` +Grabb - In end-to-side neurorrhaphy, the proximal nerve end is coapted to an adjacent nerve throug
+- `53R/2hpcwd` +Grabb - In end-to-side neurorrhaphy, regenerating axons are either {{c1::pruned}} or reestablish {
+- `M15XuzqR3d` +Grabb - For nerve repair, end-to-side coaptation is indicated for a {{c1::sensory}} nerve with a d
+- `W2lmiqwwa+` +Grabb - A {{c1::nerve cap}} secures the proximal nerve end and acts as a {{c2::barrier}} to regrow
+- `o2MXQSnOrL` +Grabb - Some nerve caps use internal {{c1::chambers}} that redirect axonal regeneration into separ
+- `5FWVv8OG6r` +Grabb - Advantages of nerve caps are {{c1::limited dissection}} to the proximal nerve end and no {
+- `CBwZUw6YHD` +Grabb - {{c1::Silicone}} capping has fallen out of favor because of poor pain relief and cap {{c2:
+- `q1lJtZJ5s1` +Grabb, Additional (tags: (049)_Digital_Amputations) - After digital amputation, centrocentral neurorrhaphy gives {{c1::less painful}} stump neur
+- `BXiApTev21` +Grabb - A nerve graft or hollow tube placed between coapted nerve ends helps {{c1::"dwindle out"}}
+- `8BGCHy8wds` +Additional - In an above-knee amputation sciatic neuroma, internal {{c1::neurolysis}} separates fascicu
+- `wrcWjW7LO+` +Additional (tags: (050)_Major_Limb_Amputations_and_Prosthetics) - The regenerative peripheral nerve interface (RPNI) was first described for {{c1::myoelectr
+- `Kuvqx6gES/` +Additional (tags: (050)_Major_Limb_Amputations_and_Prosthetics) - RPNI implants the proximal nerve end fascicles into an autologous {{c1::free skeletal musc
+- `l1ZMJKuMsh` +Additional (tags: (050)_Major_Limb_Amputations_and_Prosthetics) - The RPNI muscle graft supplies {{c1::denervated muscle}} and {{c1::motor end plates}} that
+- `GT5EIn5x4a` +Additional (tags: (050)_Major_Limb_Amputations_and_Prosthetics) - RPNI facilitates reinnervation of the muscle graft, formation of new {{c1::neuromuscular j
+- `8DJ2R7WZLd` +Grabb, Additional - The disadvantages of RPNI are increased {{c1::dissection}}, {{c1::ischemia-induced fibrosi
+- `sOsfATi/4y` +Grabb - A {{c1::vascularized denervated muscle target}} (VDMT) is like an RPNI but uses a muscle g
+- `tUE+kiq262` +Additional - The RPNI muscle graft measures {{c1::30 x 15 x 5 mm}} and is harvested in the direction of
+- `GZ8UXSAUWx` +Grabb, Additional - Common RPNI muscle graft donors are the {{c1::palmaris longus}}, {{c1::flexor carpi radial
+- `S67ryHAQwm` +Additional - The RPNI nerve end is secured to the muscle graft with {{c1::6-0 nylon}} sutures between {
+- `Vlyw7UWWJ0` +Additional - The completed RPNI construct is placed {{c1::deeper}} in the soft tissues, away from the {
+- `FqOvgjR0uM` +Additional - RPNIs can be created on {{c1::multiple}} nerve fascicles, generating many control signals 
+- `4O6FZ/EmR6` +Grabb, Additional - The reinnervated RPNI skeletal muscle graft acts as a {{c1::bioamplifier}} of the efferent
+- `qrnchYAzY2` +Grabb, Janis (tags: (087)_Targeted_Muscle_Reinnervation) - {{c1::Reinnervation of denervated muscle}} is the process underlying both targeted muscle 
+- `aTVNVYjpNG` +Janis (tags: (087)_Targeted_Muscle_Reinnervation) - In TMR, the proximal injured nerve is coapted to a nearby {{c1::target motor nerve}} that 
+- `sfj6fOgT/U` +Janis (tags: (087)_Targeted_Muscle_Reinnervation) - In TMR the regenerating nerve reinnervates the denervated target muscle, which acts as the
+- `HgCkyQJu8l` +Grabb, Janis (tags: (087)_Targeted_Muscle_Reinnervation) - TMR is in essence a {{c1::nerve transfer}} technique.
+- `mhOzIcLlWm` +Grabb, Janis (tags: (087)_Targeted_Muscle_Reinnervation) - TMR has been shown in {{c1::randomized}} clinical studies to decrease {{c2::phantom}} and 
+- `X9IQf0rJ36` +Janis, Additional (tags: (087)_Targeted_Muscle_Reinnervation (050)_Major_Limb_Amputations_and_Prosthetics) - Targeted muscle reinnervation (TMR) was designed to augment {{c1::myoelectric prosthesis}}
+- `0pFly36bAI` +Janis, Netter, Additional (tags: (087)_Targeted_Muscle_Reinnervation) - TMR has been applied in both {{c1::upper and lower}} extremities as well as other anatomic
+- `1qgSV0N3Uk` +Grabb, Janis (tags: (087)_Targeted_Muscle_Reinnervation) - The disadvantages of TMR are increased {{c1::dissection}}, {{c1::denervation of unaffected
+- `9+tNyDdZNY` +Janis (tags: (087)_Targeted_Muscle_Reinnervation) - Combining TMR with a {{c1::vascularized RPNI}} addresses the {{c2::size mismatch}} and {{c
+- `Ah6T4m5bgl` +Grabb, Janis (tags: (087)_Targeted_Muscle_Reinnervation) - In the TMR with vascularized RPNI technique, the coaptation is wrapped with a vascularized
+- `xOGcLxMqn0` +Additional - In a ring finger ray amputation, TMR can coapt the ulnar digital nerve to a motor branch o
+- `8YuV00dB/T` +Janis, Additional (tags: (087)_Targeted_Muscle_Reinnervation) - TMR increases the {{c1::electromyographic}} type of prosthetic control available to an abo
+- `ircp5JF4qC` +Janis, Additional (tags: (087)_Targeted_Muscle_Reinnervation (050)_Major_Limb_Amputations_and_Prosthetics) - The main advantages of TMR at the time of amputation are decreased {{c1::residual limb pai
+- `FzP3Fn3UrP` +Janis, Additional (tags: (087)_Targeted_Muscle_Reinnervation) - There is a {{c1::greater}} effect when TMR is performed {{c2::acutely}}, at the time of am
+- `q3oRlh72BR` +Janis, Additional (tags: (087)_Targeted_Muscle_Reinnervation) - TMR positions amputated nerve stumps {{c1::well within}} the remaining muscle and {{c2::fa
+- `0V/eJyZWkG` +Janis, Additional (tags: (087)_Targeted_Muscle_Reinnervation) - TMR has {{c1::not}} been shown to decrease denervation atrophy of residual upper extremity
+- `0AhzWN7fMy` +Janis, Additional (tags: (087)_Targeted_Muscle_Reinnervation) - In TMR the reinnervated muscles serve as biologic {{c1::amplifiers}} of the previously los
+- `cXza55/EPH` +Janis, Additional (tags: (087)_Targeted_Muscle_Reinnervation) - In a transhumeral amputee, TMR transfers the {{c1::median}} nerve to the short head of bic
+- `TIqwkRLGRi` +Janis, Additional (tags: (087)_Targeted_Muscle_Reinnervation) - In a transhumeral amputee, TMR transfers the {{c1::radial}} nerve to the lateral head of t
+- `ujVgx6axF8` +Grabb, Janis (tags: (087)_Targeted_Muscle_Reinnervation) - TMR and RPNI have {{c1::not}} been compared head-to-head, so the choice rests on {{c2::sur
+- `hqVul/fdl4` +Janis, Additional (tags: (087)_Targeted_Muscle_Reinnervation) - RPNI or TMR should be performed at the {{c1::time of amputation}} to reduce phantom and ne
+- `pssD/ojepd` +Janis, Additional (tags: (087)_Targeted_Muscle_Reinnervation (050)_Major_Limb_Amputations_and_Prosthetics) - In transradial amputation, TMR can be considered after transecting the nerves {{c1::proxim
+- `rDSeTJ7J2W` +Additional - Neuroma prevention is especially important in {{c1::major limb amputation}}, where symptom
+- `HCGAP479HM` +Janis, Additional (tags: (049)_Digital_Amputations) - Symptomatic neuromas after digital amputation are minimized by transecting the digital ner
+- `pDR5FgcwPi` +Grabb, Janis, Additional (tags: (049)_Digital_Amputations) - In ray amputation, the digital nerves are {{c1::buried in muscle}} or directly {{c1::coapt
+- `HapO5bn8Wu` +Janis, Additional - A goal of amputation surgery is prevention of symptomatic {{c1::neuromas}}.
+- `JiMuRlgS5l` +Michigan, Janis (tags: (041)_Amputation_Replantation_Fingertip_Nailbed_Injuries) - {{c1::Cold intolerance}} is a common complication after finger amputation and patients sho
+- `/ckZZmCGi7` +Janis - Therapy after amputation focuses on mobilization, {{c1::desensitization}}, {{c1::edema con
+- `8hbj2F0Ysc` +Additional (tags: (049)_Digital_Amputations (050)_Major_Limb_Amputations_and_Prosthetics) - Wrist disarticulation preserves the {{c1::distal radioulnar joint}}, giving better forearm
+- `FQiO/MB+zG` +Additional (tags: (050)_Major_Limb_Amputations_and_Prosthetics (049)_Digital_Amputations) - Patients with wrist disarticulation are {{c1::more}} likely to abandon their prosthesis th
+- `vVSTs2ok42` +Michigan, Janis (tags: (084)_Hand_and_Finger_Amputations) - After revision amputation the bone end is contoured with a {{c1::rongeur}} to remove {{c2:
+- `J/+Dp9m1P5` +Michigan, Janis (tags: (084)_Hand_and_Finger_Amputations) - Flexor and extensor tendons should {{c1::not}} be sutured to each other after amputation b
+- `BxDCIVpo/J` +Michigan - The {{c1::quadrigia}} effect occurs when a shortened, tethered flexor digitorum profundus 
+- `xytl+gKcxQ` +Additional - The agonist-antagonist myoneural interface (AMI) links {{c1::agonist and antagonist tendon
+- `49lqF3o9y0` +Grabb, Additional - The {{c1::Starfish}} procedure isolates the dorsal interosseous muscles on their neurovasc
+- `AlEBwlUkC5` +Additional - {{c1::Cuff}} electrodes are implanted extraneural electrodes that record from several fasc
+- `fKEr8cxC8j` +Additional - {{c1::Intraneural}} electrodes have better signal selectivity but cause {{c2::fibrosis}} f
+- `VNDV1Iw+L/` +Additional (tags: (050)_Major_Limb_Amputations_and_Prosthetics) - Body-powered prostheses use remnant body motions through a {{c1::harness}} and {{c2::cable
+- `m1Ww9TX+ya` +Additional (tags: (050)_Major_Limb_Amputations_and_Prosthetics) - {{c1::Myoelectric}} prostheses use remnant muscle contractions captured by {{c2::electromy
+- `SpxQdB1+TW` +Additional (tags: (050)_Major_Limb_Amputations_and_Prosthetics) - {{c1::Passive}} prosthetics are frequently cosmetic but may provide a stable post for the 
+- `B5EI7RN00D` +Janis, Additional (tags: (050)_Major_Limb_Amputations_and_Prosthetics (087)_Targeted_Muscle_Reinnervation) - An above-elbow amputee has {{c1::fewer}} muscles for prosthetic control, making compound m
+
+## New cards
+
+- `hkSrJadwim` Complex regional pain syndrome type {{c1::I}} has no identifiable nerve involvement, whereas type {{c2::II}} has identifiable nerve involvement.
+- `dfflHIe+b9` In complex regional pain syndrome, the third phase of a triple-phase bone scan shows increased {{c1::periarticular}} uptake in multiple joints.
+- `oSjfY25OZp` Osteopenia on plain radiographs is typical of stage {{c1::II}} complex regional pain syndrome, the dystrophic phase.
+- `8V+YpqRLzt` The most common causative event for complex regional pain syndrome is a {{c1::fracture}}.
+
+## Flags
+
+- Needs.Figure `gQ1Yr+YA6s`
+- Needs.Figure `WgqQNu35/B`
+- Needs.Figure `SWe2dmennL`
+- note: Gap-check only: the chapter already had 298 notes. Neuroma, targeted muscle reinnervation, regenerative peripheral nerve interface, desensitization and gabapentinoid items in the in-service decks were already carded; the four missing facts were all complex regional pain syndrome (types, bone scan, stages, epidemiology).
+- note: Nerve-gap, nerve-transfer and compression items in the Hand nerves deck belong to the nerve repair and hand chapters and were not carded here.
+- note: The in-service item on botulinum toxin around the palmar digital vessels for Raynaud phenomenon is not carded anywhere in the collection; it belongs with a hand vascular chapter that has no card set yet.
+- note: Figure rerun 2026-10-08 under Card Instructions v15, figures and tables only: no new cards, no Text or Extra change, nothing removed. Every chapter note ends with at least one image.
+- note: Scope edited in figures/chapter_scopes.json (user decision): Green's ch50 and Neligan V6 ch40 added, plus Netter plates BP 12, 405, 406, 473 and 474.
+- note: About 110 notes are nerve injury and repair facts tagged to this chapter. They take borrowed single figures from chapter 8's scope (Neligan V1 ch21, Neligan V6 ch22 and its Highet Table 22.4, Janis ch94, Grabb Figures 8.1 and 8.2); those chapters stay open for chapter 8's rerun.
+- note: Grabb Figures 8.1 and 8.2 are reused under the pasted file names already in the collection (Grabb Smith 9th I copy-5119...png and Grabb Smith 9th I copy 2.png). They were identified by the Figure 8.1 and 8.2 captions that sit beneath them on the hand-written notes and could not be opened from here: check one card.
+- note: Single figures also borrowed from outside the scope: Janis 71.24 (Tinel sign), Janis 83.3 (Oberlin transfer), Michigan 41-5 (amputated finger anatomy), Green's 1.7 (nerve ultrasound), 21.3 (PIN and radial sensory anatomy), 28.35 (MR neurography), 49.12 (traction neurectomy), 49.38 (wrist disarticulation), 49.46 (digital neuroma after amputation).
+- note: Neligan V4 Figure 6.2.5 (tibial nerve TMR) is not in the figure index; it is placed on 0pFly36bAI all the same.
+- note: Discrepancy, not resolved: the RPNI muscle graft is 30 x 15 x 5 mm on tUE+kiq262 (Green's), and 3.0-4.0 cm long, 1.5-2.0 cm wide and up to 0.5 cm thick in Neligan V4 Figure 6.3.3. Both are on the card.
+- note: Discrepancy, not resolved: transhumeral TMR transfers the median nerve to the short head of biceps on cXza55/EPH, Janis Table 87.4 and Neligan V6 Table 40.2, but to the medial head of the biceps in the caption of Neligan V6 Figure 40.12.
+- note: Discrepancy, not resolved: the Highet S4 grade is two-point discrimination of 2 to 6 mm on rR9HjewGiP (Janis), and complete recovery with normal two-point discrimination in Neligan V6 Table 22.4.
+- note: Green's Table 53.7 gives the mechanism of gabapentin as unknown, assumed GABA related; LvppKb9FiT says gabapentin and pregabalin bind calcium channels. The table is omitted and the card is unchanged.
+- note: Highet and MRC cards have no textbook figure of the scale; they carry Neligan V6 Table 22.4 with a topic figure (Neligan V1 Figure 21.1 or V6 Figure 22.31).
+- note: Topic-level figures only (no figure shows the tested fact): electrodiagnostic timing cards (Neligan V1 Figure 21.1, V6 Figure 22.8), nonsurgical neuroma treatment cards (Green's Figure 53.2), the AMI card (Green's Figure 50.3 agonist/antagonist myoplasty), the double crush and Starfish cards.
+- note: Green's Table 53.1 and Box 53.3 (Budapest) overlap Neligan V4 Table 6.1.2; the boxes are not numbered tables and are not placed.
+- note: No cross-tag namespace exists for Neligan or Netter, so those figures carry no cross-tag.
+
+## Figure coverage
+
+Scope: grabb 9, janis 84, janis 87, neligan V4-6.1, neligan V4-6.2, neligan V4-6.3, neligan V6-31, greens 53, greens 50, neligan V6-40, netter BP12, netter 405, netter 406, netter 473, netter 474
+
+94 figures indexed | 77 on a card | 17 omitted | 0 existing chapter notes without an image
+
+- omitted `neligan5_6:V6-31:31.2`: intraoperative photographs of spinal nerve root reimplantation after brachial plexus avulsion; brachial plexus surgery, no neuroma or neuropathic pain finding tested in this chapter
+- omitted `neligan5_6:V6-40:40.1`: case photographs of tissue expansion and advancement flap over a shoulder disarticulation stump for prosthesis suspension; soft-tissue result, no nerve, neuroma or prosthetic-control finding
+- omitted `neligan5_6:V6-40:40.2`: case photographs of a pedicled parascapular flap deepening the axilla for prosthesis suspension; soft-tissue result, no nerve or neuroma finding
+- omitted `neligan5_6:V6-40:40.7`: case of a free ALT flap resurfacing a short transradial stump with a painful ulnar neuroma; case-specific flap reconstruction, the amputee TMR transfers are shown in Figures 40.11 to 40.14
+- omitted `neligan5_6:V6-40:40.8`: case of a pedicled latissimus flap resurfacing a painful axillary skin graft in a shoulder disarticulation amputee; case-specific flap reconstruction, shoulder-level TMR is shown in Figure 40.11
+- omitted `neligan5_6:V6-40:40.9`: case of a pedicled paraumbilical perforator flap covering exposed bone of transradial stumps; soft-tissue coverage, no nerve content
+- omitted `neligan5_6:V6-40:40.16`: case photograph of a skin-grafted hand later amputated at the transradial level; result only, no finding or step
+- omitted `neligan5_6:V6-40:40.17`: avulsion amputation specimen, radiograph and wrist helper-hand result; case result, no nerve, neuroma or prosthetic finding
+- omitted `greens8:50:50.1`: case photographs of bilateral transradial amputation stumps after burns; result only
+- omitted `greens8:50:50.6`: frontal and lateral photographs of an elderly transhumeral amputee; result only
+- omitted `greens8:50:50.7`: case of a multilevel traumatic upper extremity injury with radiographs and closure; no sign, measurement or step tested
+- omitted `greens8:50:50.8`: incision design for elective forequarter amputation for vascular access and closure; no nerve, neuroma or prosthetic content and no card in this chapter on forequarter access
+- omitted `greens8:50:50.11`: product photograph of a commercial multigrip myoelectric hand
+- omitted `greens8:53:53.4`: carpal tunnel questionnaire scores plotted over time in a dystrophic patient; outcome-monitoring instrument, no CRPS sign or criterion
+- omitted `greens8:53:53.10`: equipment set-up for an isolated cold stress test with digital thermistors and laser Doppler probes; instrument set-up
+- omitted `greens8:53:53.11`: set-up for capillary microscopy of nutritional capillaries; instrument set-up
+- omitted `greens8:53:53.17`: operative steps of MCP and PIP capsulotomy for late-stage CRPS joint contracture; joint release technique, no CRPS card in this chapter tests contracture release
+
+## Table coverage
+
+Scope: grabb 9, janis 84, janis 87, neligan V4-6.1, neligan V4-6.2, neligan V4-6.3, neligan V6-31, greens 53, greens 50, neligan V6-40, netter BP12, netter 405, netter 406, netter 473, netter 474
+
+24 tables indexed | 14 on a card | 10 omitted
+
+- omitted `greens8:53:tbl53.3`: blank rating template of the Budapest symptom categories with 0 to 4 severity columns; the criteria themselves are placed from Neligan V4 Table 6.1.2
+- omitted `greens8:53:tbl53.4`: blank template for grading clinical and radiographic signs of CRPS from none to very severe; no criterion or threshold
+- omitted `greens8:53:tbl53.5`: mechanism and side-effect grid of nine antidepressants used in pain management; drug-level pharmacology not tested on this chapter's cards
+- omitted `greens8:53:tbl53.6`: mechanism and side effects of four selective serotonin reuptake inhibitors; drug-level pharmacology
+- omitted `greens8:53:tbl53.7`: mechanisms, side effects and contraindications of phenytoin, carbamazepine, valproate and gabapentin; its gabapentin mechanism (unknown, assumed GABA related) contradicts the calcium-channel mechanism on LvppKb9FiT, see NOTES
+- omitted `greens8:53:tbl53.8`: side effects and contraindications of lidocaine, mexiletine and tocainide; drug-level pharmacology
+- omitted `greens8:53:tbl53.9`: mechanisms and side effects of five adrenergic agents; drug-level pharmacology
+- omitted `greens8:53:tbl53.10`: administration, mechanism and contraindications of five parenteral agents (bretylium, clonidine, phentolamine, cortisone, reserpine); drug-level pharmacology
+- omitted `greens8:53:tbl53.11`: mechanism and side effects of nifedipine, amlodipine and corticosteroids; drug-level pharmacology
+- omitted `greens8:53:tbl53.12`: mechanism and side effects of calcitonin, alendronate and ketamine; drug-level pharmacology

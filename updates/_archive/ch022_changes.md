@@ -1,0 +1,401 @@
+# Chapter 22 - Cleft Lip and Palate: Principles and Treatment: update log (2026-10-24)
+
+New cards: 163 | existing notes updated: 47 | text corrected: 0 | figures added: 190
+
+## Significant changes to existing cards (Text / Extra rewritten)
+
+none
+
+## Additive updates (source fields, figures, tags)
+
+- `Mw&c(g3J<V` +Michigan, Janis, Additional (tags: Cleft (025)_Cleft_Lip (007)_Clefts_and_Orthognathic_Surgery) - In unilateral cleft lip and palate, the nasal tip and ala are displaced {{c1::inferiorly}}
+- `ym[F(|js$)` +Michigan, Janis (tags: (029)_Cleft_Lip (025)_Cleft_Lip) - Infants with cleft palate often have limited {{c1::nursing}} abilities.
+- `MyiJ]p65yb` +Janis, Additional (tags: (031)_Velopharyngeal_Dysfunction (007)_Clefts_and_Orthognathic_Surgery) - An anatomic vascular abnormality in DiGeorge syndrome (22q11.2 deletion) is the {{c1::medi
+- `K@M`>d,PQ(` +Extra, Janis, Additional (tags: (010)_Cleft_Lip_Palate) - For families without syndromic cleft lip and palate, if one parents or child has the condi
+- `EHHUVQaq,]` +Extra, Janis, Additional (tags: (010)_Cleft_Lip_Palate) - For families without syndromic cleft lip and palate, if a child and parent have the condit
+- `eQmsSYB:bV` +Janis, Additional (tags: leech (029)_Cleft_Lip (007)_Clefts_and_Orthognathic_Surgery) - Children with cleft lip and palate should undergo {{c1::t reatment of velopharyngeal insuf
+- `y@*`Xd~Jr[` +Janis, Additional (tags: (029)_Cleft_Lip (007)_Clefts_and_Orthognathic_Surgery) - Parents of children with cleft lip and palate should undergo {{c1::imaging, diagnosis, and
+- `OIMKElHJkP` +Janis, Additional (tags: (029)_Cleft_Lip (007)_Clefts_and_Orthognathic_Surgery) - Children with cleft lip and palate should undergo {{c1::feeding and hearing}} evaluations 
+- `N1`U{{L+7t` +Janis, Additional (tags: (029)_Cleft_Lip (007)_Clefts_and_Orthognathic_Surgery) - Children with cleft lip and palate should undergo {{c1::presurgical orthopedics::treatment
+- `J{[I<@mRsV` +Janis, Additional (tags: (029)_Cleft_Lip (007)_Clefts_and_Orthognathic_Surgery) - Children with cleft lip and palate should undergo {{c1::primary nasolabial repair and ging
+- `F0_B#(P]my` +Janis, Additional (tags: (029)_Cleft_Lip (007)_Clefts_and_Orthognathic_Surgery) - Children with cleft lip and palate should undergo {{c1::primary cleft palate repair and my
+- `AmkI?[m8~j` +Janis, Additional (tags: (029)_Cleft_Lip (007)_Clefts_and_Orthognathic_Surgery) - Children with cleft lip and palate should undergo {{c1::speech evaluation and therapy::tre
+- `bd=jj8j%%6` +Janis, Additional (tags: (029)_Cleft_Lip (007)_Clefts_and_Orthognathic_Surgery) - Children with cleft lip and palate should undergo {{c1::alveolar bone grafting and palate 
+- `lGGzv@6]h~` +Janis, Additional (tags: (029)_Cleft_Lip (007)_Clefts_and_Orthognathic_Surgery) - Children with cleft lip and palate should undergo {{c1::definitive orthodontics::treatment
+- `t(X[S8hWcM` +Janis, Additional (tags: (029)_Cleft_Lip (007)_Clefts_and_Orthognathic_Surgery) - Children with cleft lip and palate should undergo {{c1::LeFort I advancement and open rhin
+- `Q8y*].Y(w!` +Grabb, Additional - The {{c3::orbicularis oris}} creates the {{c2::labial sphincter}} with two major subdivisi
+- `xJRXf!2qcs` +Michigan, Janis, Additional (tags: (025)_Cleft_Lip (007)_Clefts_and_Orthognathic_Surgery) - In unilateral cleft lip and palate, the nasal spine and caudal septum deviate {{c1::away::
+- `k8|MkllNd|` +Michigan, Additional (tags: (007)_Clefts_and_Orthognathic_Surgery (025)_Cleft_Lip) - In bilateral cleft lip and palate, orbicularis fibers orient {{c1::toward both alar bases}
+- `M]&,6u:UO*` +Additional (tags: (007)_Clefts_and_Orthognathic_Surgery) - In bilateral cleft lip and palate, superior labial arteries supply the {{c1::lateral lip}}
+- `GX`=dGFO]7` +Grabb, Additional - The primary purpose of alveolar bone grafting is to facilitate {{c1::eruption of the canin
+- `:Vd6ZP5Km` +Grabb, Janis, Additional (tags: (010)_Cleft_Lip_Palate (023)_Cleft_Lip_and_Palate_Embryology_and_Genetics (007)_Clefts_and_Orthognathic_Surgery) - In cleft lip and palate, the cleft usually occurs across the embryologic line between the 
+- `l2t:#)#XVR` +Grabb, Additional (tags: (010)_Cleft_Lip_Palate (023)_Cleft_Lip_and_Palate_Embryology_and_Genetics (007)_Clefts_and_Orthognathic_Surgery) - Palatal structures {{c3::anterior}} to the incisive foramen constitute the {{c2::primary p
+- `wK[@QCXJjt` +Grabb, Additional (tags: (010)_Cleft_Lip_Palate (023)_Cleft_Lip_and_Palate_Embryology_and_Genetics (007)_Clefts_and_Orthognathic_Surgery) - Palatal structures posterior to the {{c3::incisive foramen}} constitute the {{c2::secondar
+- `LTH_~]t+))` +Michigan, Janis, Additional (tags: (026)_Cleft_Palate (007)_Clefts_and_Orthognathic_Surgery (031)_Velopharyngeal_Dysfunction) - The soft palate is comprised of {{c1::paired}} muscles: levator veli palatini, palatophary
+- `mm)dG~1/kT` +Michigan, Janis, Additional (tags: (031)_Velopharyngeal_Dysfunction (026)_Cleft_Palate (007)_Clefts_and_Orthognathic_Surgery) - The {{c1::levator veli palatini}} is the {{c2::primary elevator of the soft palate}} durin
+- `M99L$PT`M,` +Michigan, Janis, Additional (tags: (026)_Cleft_Palate (007)_Clefts_and_Orthognathic_Surgery) - The {{c1::tensor veli palatini}} is the {{c2::primary dilator}} of the {{c3::Eustachian tu
+- `fnZ,f#3C>{` +Michigan, Janis (tags: (026)_Cleft_Palate) - The soft palate has a rich blood supply from the branches of the {{c1::maxillary}}, {{c1::
+- `o9WQ]8sD.c` +Michigan, Janis (tags: (026)_Cleft_Palate) - The hard palate mucoperiosteum is primarily supplied by the {{c1::greater palatine}} branc
+- `Iev_oguZv{` +Janis, Additional (tags: (010)_Cleft_Lip_Palate) - Cleft palate results in communication between the {{c1::oropharynx}} and {{c1::nasopharynx
+- `b!=Q3]>]#c` +Michigan, Additional (tags: (026)_Cleft_Palate (010)_Cleft_Lip_Palate) - Clefting of the hard palate results in separation of the {{c1::maxillary}}, {{c1::palatine
+- `qu4xRt0Yv-` +Janis, Additional (tags: (007)_Clefts_and_Orthognathic_Surgery) - Clefting of the soft palate results in separation of the {{c1::velar sling}}, with poor co
+- `M3E4Ooq0FK` +Grabb, Additional (tags: (023)_Cleft_Lip_and_Palate_Embryology_and_Genetics (007)_Clefts_and_Orthognathic_Surgery (010)_Cleft_Lip_Palate) - Veau {{c2::I}} classification refers to {{c1::unilateral}} cleft palate affecting the {{c1
+- `qV^/}HyT;$` +Grabb, Additional (tags: (023)_Cleft_Lip_and_Palate_Embryology_and_Genetics (007)_Clefts_and_Orthognathic_Surgery (010)_Cleft_Lip_Palate) - Veau {{c2::II}} classification refers to {{c1::unilateral}} cleft palate affecting the {{c
+- `KRx}{`)(#R` +Grabb, Additional (tags: (023)_Cleft_Lip_and_Palate_Embryology_and_Genetics (007)_Clefts_and_Orthognathic_Surgery (010)_Cleft_Lip_Palate) - Veau {{c2::III}} classification refers to {{c1::unilateral}} cleft palate affecting the {{
+- `i%=fnGTbkC` +Grabb, Additional (tags: (023)_Cleft_Lip_and_Palate_Embryology_and_Genetics (007)_Clefts_and_Orthognathic_Surgery (010)_Cleft_Lip_Palate) - Veau {{c2::IV}} classification refers to {{c1::bilateral}} cleft palate affecting the {{c1
+- `fb]Jg#)$e^` +Grabb - Cleft lip and palate occurs {{c2::twice}} as frequently in {{c1::males::males/females}}.
+- `N{u!CTo`3[` +Grabb (tags: (023)_Cleft_Lip_and_Palate_Embryology_and_Genetics) - Isolated cleft palate occurs {{c2::twice}} as frequently in {{c1::females::males/females}}
+- `zj^md*eJ/7` +Michigan, Grabb, Additional (tags: (025)_Cleft_Lip (010)_Cleft_Lip_Palate) - Cleft lip is more commonly {{c1::complete::complete/incomplete}} and more frequent on the 
+- `b@6uj,kflG` +Janis, Additional (tags: (010)_Cleft_Lip_Palate) - For families without syndromic cleft lip and palate, if two previous children have the con
+- `sl1|pXj]Q4` +Additional (tags: (010)_Cleft_Lip_Palate) - For families without syndromic cleft palate, if one child has the condition, subsequent ri
+- `dY{5);5M_|` +Additional (tags: (010)_Cleft_Lip_Palate) - For families without syndromic cleft palate, if two childen have the condition, subsequent
+- `i(Gvr=k+$U` +Additional (tags: (010)_Cleft_Lip_Palate) - For families without syndromic cleft palate, if one parent has the condition, subsequent r
+- `zOG3:ldw0>` +Additional (tags: (010)_Cleft_Lip_Palate) - For families without syndromic cleft palate, if one parent and one child have the conditio
+- `FqAf=V/hoa` +Janis - The three cardinal signs of a submucosal cleft palate are {{c1::bifid uvula}}, {{c1::zona 
+- `C3Z1?#W*@u` +Michigan, Janis (tags: (026)_Cleft_Palate) - The hard palate has a rich blood supply from the {{c1::descending palatine}} arteries, wit
+- `gpOjBbyfpZ` +Michigan (tags: (025)_Cleft_Lip) - No scar revision should be performed for {{c1::12 months}} after cleft lip repair.
+- `lw~cqIb{o^` +Additional - In unilateral cleft lip and palate, the orbicularis fibers are {{c1::discontinuous}}, and 
+
+## New cards
+
+- `npn4KcOW51` Unilateral cleft lip results from failed fusion of the {{c1::medial nasal}} prominence with the {{c2::maxillary}} prominence.
+- `8flpXSriUz` The medial nasal processes form the nasal tip, columella, {{c1::philtrum}}, and premaxilla.
+- `NSKhbxRoF9` Cleft lip arises during gestational weeks {{c1::5 to 6}}, and cleft palate during weeks {{c2::7 to 8}}.
+- `GPHXqAzQfa` Robin sequence is the triad of {{c1::microretrognathia}}, {{c2::glossoptosis}}, and {{c3::airway obstruction}}.
+- `2+b3X7YRGx` The first maneuver for airway obstruction in Robin sequence is {{c1::prone positioning}}.
+- `l3+cxk9Yda` The syndrome that most commonly causes Robin sequence with isolated cleft palate is {{c1::Stickler}} syndrome.
+- `olY/ABBYp8` About {{c1::15%}} of cleft lip cases are syndromic, compared with up to {{c2::50%}} of isolated cleft palate.
+- `3V+XHrwIxf` Cleft lip with pathognomonic {{c1::lower lip pits}} indicates van der Woude syndrome.
+- `VK/88Thkz4` Van der Woude syndrome is autosomal {{c1::dominant}} and caused by mutation of {{c2::IRF6}}.
+- `Ra7XVxZkmV` A child with cleft palate and a cardiac anomaly should be tested for a deletion of chromosome {{c1::22q11.2}}.
+- `25C410TabX` The ethnic group with the highest incidence of cleft lip is {{c1::Native American}}, and the lowest is African.
+- `fkEKmL2k2E` The incidence of isolated cleft palate is {{c1::0.5}} per 1000 live births and does not vary by race.
+- `KeOSoMDIp2` The ratio of left to right to bilateral cleft lip is {{c1::6:3:1}}.
+- `uT0njEcROC` In the LAHSHAL classification, an upper-case letter denotes a {{c1::complete}} cleft and a lower-case letter an incomplete cleft.
+- `vjF1Ruz35/` A microform cleft lip has less than {{c1::3}} mm of elevation of the Cupid's bow peak.
+- `z+jvS4Rt2k` Nasoalveolar molding is started in the first {{c1::1 to 2}} weeks of life and adjusted weekly for about 3 months.
+- `IZ00aisESv` In bilateral cleft lip, the nasal stent of nasoalveolar molding is used to lengthen the {{c1::columella}}.
+- `/lfMes3IdQ` The {{c1::Latham}} appliance is a pin-retained presurgical orthopedic device placed under general anesthesia at 2 to 3 months.
+- `4btmvswyfT` Compared with nasoalveolar molding, lip adhesion narrows the cleft but does not improve {{c1::nasal contour}}.
+- `90EWqxssI5` {{c1::Gingivoperiosteoplasty}} repairs alveolar mucoperiosteal flaps across the cleft at lip repair to create a space where bone can form.
+- `PGaGgReK5l` Cleft lip is typically repaired at {{c1::3 to 6}} months of age.
+- `H+TLfEwPKu` The Millard cleft lip repair is a {{c1::rotation advancement}} technique introduced in 1955.
+- `a+z7Pv5hb6` The Mohler modification of the Millard repair moves the back-cut onto the {{c1::columella}}.
+- `swrJRygYWn` The {{c1::Fisher}} anatomic subunit repair uses a small inferior triangular flap above the white roll and avoids columellar incisions.
+- `qQixTZdxWB` The Tennison-Randall cleft lip repair uses a {{c1::triangular}} flap placed low on the lip.
+- `MKMnskcr/r` Inadequate rotation in a rotation advancement cleft lip repair produces a {{c1::short}} lip.
+- `iYSztJ1xFs` In bilateral cleft lip repair, the median tubercle is constructed from the {{c1::lateral lip}} elements, not prolabial vermilion.
+- `eP2hqx9/eZ` In the Mulliken bilateral repair, the infant philtral flap is {{c1::2}} mm wide at the columellar base and {{c2::4}} mm at Cupid's bow.
+- `o6jyX6GFNc` After bilateral cleft lip repair, the fast-growing structures that are made small are philtral width and {{c1::interalar width}}.
+- `ExDKv5eScD` A protuberant premaxilla that cannot be molded is surgically repositioned by premaxillary setback through a {{c1::vomer}} osteotomy.
+- `NR3qodiqny` A tight upper lip or absent prolabium after bilateral cleft repair is reconstructed with an {{c1::Abbe}} flap.
+- `rCKonbFwCy` The most common secondary deformity after bilateral cleft lip repair is a central {{c1::whistle}} deformity.
+- `2WTwR5Ucbl` Cleft palate is repaired before {{c1::12 months}} of age, when critical language develops.
+- `syPyifc71l` Earlier cleft palate repair improves {{c1::speech}} but may impair {{c2::maxillofacial growth}}.
+- `yvnuLHDn9/` The {{c1::von Langenbeck}} palatoplasty raises bipedicled mucoperiosteal flaps through lateral relaxing incisions.
+- `QsPZc1iVKU` The Veau-Wardill-Kilner palatoplasty is a {{c1::V-Y pushback}} that fell out of favor because large anterior donor sites impair maxillary growth.
+- `PjJ98lapLw` The most versatile hard palate repair, able to close the widest clefts, is the {{c1::Bardach two-flap}} palatoplasty.
+- `WSbJtSUK/R` Nasal lining of the hard palate cleft is closed with a superiorly based {{c1::vomer}} flap.
+- `iii6gUU5be` Intravelar veloplasty dissects and retropositions the {{c1::levator veli palatini}} to reconstruct the muscular sling.
+- `L9iEtJ80EQ` The Furlow double-opposing Z-plasty {{c1::lengthens}} the soft palate at the expense of palatal {{c2::width}}.
+- `sy+aTyaMNo` Fistula risk after palatoplasty is highest at the junction of the {{c1::hard and soft palates}}.
+- `irp+4eaS4v` The fistula rate after Furlow repair of a Veau II cleft palate is {{c1::5%}} or less.
+- `uVzsvGbhHa` Buccal myomucosal flaps have a {{c1::random-pattern}} blood supply, unlike facial artery myomucosal flaps.
+- `QQxuWcO/yP` Before palate repair, more than {{c1::90%}} of children with cleft palate have middle ear effusion.
+- `P7JljpfOXY` The first step for delayed speech in a child with a repaired cleft palate is a {{c1::hearing assessment}}.
+- `O9WdGiFZ/2` The tensor veli palatini hooks around the {{c1::pterygoid hamulus}} and does not contribute to velar closure.
+- `mZjXssO5tO` A submucous cleft palate is repaired only when {{c1::velopharyngeal insufficiency}} persists despite speech therapy.
+- `7cOzWP2+2z` Secondary alveolar bone grafting is performed when {{c1::half}} of the canine root has formed.
+- `y2RhE+rDFJ` The standard donor site for secondary alveolar bone grafting is cancellous bone from the {{c1::iliac crest}}.
+- `DJSla0fgMa` Primary alveolar bone grafting in infancy was abandoned because it impairs {{c1::maxillary growth}}.
+- `b8lr0wRJ7c` The tooth most often missing or abnormal in cleft lip and palate is the permanent {{c1::lateral incisor}}.
+- `kp9PfTTiOh` Maxillary hypoplasia affects nearly {{c1::half}} of patients with unilateral cleft lip and palate and up to 70% with bilateral.
+- `J+SS1KQTkt` Le Fort I advancement in a cleft patient can worsen {{c1::velopharyngeal function}}.
+- `Te0kr0mJL3` Completion of facial growth before cleft orthognathic surgery is confirmed with serial {{c1::cephalograms}}.
+- `hAx0Pu7jkj` Mild velopharyngeal insufficiency first affects fricatives such as {{c1::s and z}}, and worsening affects plosives.
+- `H8vDuP1o75` Velopharyngeal insufficiency with good lateral wall motion and a sagittal or central gap is treated with a {{c1::posterior pharyngeal flap}}.
+- `LsUY7SyFVe` Velopharyngeal insufficiency with poor lateral wall motion and a coronal or bow-tie gap is treated with a {{c1::sphincter pharyngoplasty}}.
+- `gQW5PoKsIi` Sphincter pharyngoplasty transposes the posterior tonsillar pillars, which contain the {{c1::palatopharyngeus}} muscle.
+- `374pNEyguE` A posterior pharyngeal flap contains mucosa and the {{c1::superior constrictor}} muscle and is usually superiorly based.
+- `Gc7U7vBiII` The main risk of pharyngeal flap and sphincter pharyngoplasty is {{c1::obstructive sleep apnea}}.
+- `vTlL/o0t6I` The best predictor of velopharyngeal competence after Furlow palatoplasty is the size of the preoperative {{c1::velopharyngeal gap}}.
+- `HntOpxAxec` Velopharyngeal insufficiency from neurogenic hypotonia with adequate tissue is managed with a {{c1::palatal lift}} prosthesis.
+- `JTcmN5kLyQ` All facial bones and the frontal bone derive from {{c1::neural crest}} cells.
+- `H70Av4Hde+` The nasal alae derive from the {{c1::lateral nasal}} prominences.
+- `EKRdvQlCsn` The forehead and the bridge and root of the nose derive from the {{c1::frontonasal}} process.
+- `OyO3tMTRmG` The secondary palate forms from palatal shelves of the {{c1::maxillary}} prominences.
+- `UoD6rvOcc0` The palatal shelves elevate to a horizontal position above the tongue at about the {{c1::8th}} week of development.
+- `+LN2LVfNI6` Fusion of the palatal shelves proceeds from {{c1::anterior to posterior::anterior to posterior/posterior to anterior}}.
+- `+iD3Vd6Q4j` The right lateral palatal process becomes horizontal before the left, increasing the risk of a {{c1::left}}-sided cleft.
+- `y0+yIHl1un` Palatal shelf fusion takes {{c1::1 week}} longer in females, which may explain the higher incidence of cleft palate in females.
+- `MeqgD5C7xj` Cleft lip and palate is thought to result from failure of {{c1::mesodermal penetration}}, and isolated cleft palate from failure of {{c2::epithelial fusion}}.
+- `ZMZk2lsRy+` Reichert's cartilage is the cartilage of the {{c1::second}} pharyngeal arch, and Meckel's cartilage that of the {{c2::first}}.
+- `1v//1LWZMb` The tensor veli palatini derives from the {{c1::first}} pharyngeal arch, and the other soft palate muscles from the {{c2::fourth}}.
+- `WeMzMShtAt` The only velar muscle not innervated by the pharyngeal plexus is the {{c1::tensor veli palatini}}, supplied by {{c2::CN V}}.
+- `n3w3H4Ibo2` The palatopharyngeus is innervated by the cranial part of {{c1::CN XI}} through the pharyngeal branch of the vagus.
+- `8aeNhsdVpw` The levator veli palatini forms a muscular sling in the intermediate {{c1::40%}} of velar length.
+- `F8I+mH6tdi` The {{c1::musculus uvulae}} is the only intrinsic muscle of the soft palate.
+- `HUQnMzdxa2` In cleft palate, the levator veli palatini inserts abnormally onto the {{c1::posterior hard palate}} instead of decussating in the midline.
+- `F+jRiEaENI` A unipedicled palatal flap with a divided greater palatine pedicle survives on the {{c1::lesser palatine, ascending pharyngeal, and ascending palatine}} arteries.
+- `ZKZbndh5x5` The {{c1::nasopalatine}} artery passes through the incisive foramen to supply the premaxilla.
+- `RGNX9Mhrx2` The anterior pedicle of a von Langenbeck bipedicled palatal flap is supplied by the {{c1::sphenopalatine}} artery.
+- `a2UNQJbu6b` The {{c1::superior pharyngeal constrictor}} moves the lateral pharyngeal wall medially.
+- `5cvcC6Cjdd` Passavant's ridge is an abnormal localized {{c1::anterior::anterior/posterior}} movement of the posterior pharyngeal wall during port closure.
+- `k1bciMopEU` The philtral dimple is depressed because {{c1::no muscle fibers}} insert directly into the dermis in the midline.
+- `bZ22qcJV3z` Orbicularis fibers decussate in the midline and insert into the dermis of the {{c1::opposite::same/opposite}} philtral column.
+- `+5NBcsrrkl` In bilateral cleft lip, the prolabium contains {{c1::no orbicularis muscle}}.
+- `TXuAyVlDit` A {{c1::Simonart}} band is a skin bridge across the nasal sill of an incomplete cleft lip and contains no muscle.
+- `vRY31J3VWk` Orbicularis fibers do not usually cross an incomplete cleft lip unless the bridge is at least {{c1::one-third}} the height of the lip.
+- `KYurHcTs8H` A shortened columella is the hallmark of the {{c1::bilateral::unilateral/bilateral}} cleft nasal deformity.
+- `8RZ5YWVp+5` In the unilateral cleft nasal deformity, the cleft-side inferior turbinate is {{c1::hypertrophic}}.
+- `+krZI1AYZQ` In the Kernahan striped-Y classification, the {{c1::incisive foramen}} is the central point, drawn as a circle.
+- `VQ8vcJXj+r` Concordance for cleft lip with or without cleft palate is {{c1::40-50%}} in monozygotic twins and {{c2::5%}} in dizygotic twins.
+- `R+3JqQqYqj` Fetal exposure to phenytoin increases the rate of cleft formation {{c1::10}}-fold.
+- `MP+9Mp37bp` Stickler syndrome is autosomal dominant and caused by mutation of {{c1::type 2 collagen}}.
+- `CkCtuIm6/4` Ectrodactyly-ectodermal dysplasia-clefting syndrome is caused by mutation of {{c1::TP63}}.
+- `nI0aPkgBPl` Popliteal pterygium syndrome is caused by autosomal dominant mutations in {{c1::IRF6}}.
+- `xdl9lhnZ1t` The cleft palate of Robin sequence is typically wide and {{c1::U::U/V}}-shaped.
+- `wpFTBCcaJQ` Infants with isolated cleft lip can usually feed by {{c1::breast or regular bottle}}.
+- `3mSpwnT+ea` The minimum core of an ACPA-accredited cleft team is a surgeon, a speech-language pathologist, and an {{c1::orthodontist}}.
+- `2SjNgYhoK5` The rule of tens for cleft lip repair is {{c1::10 weeks}} of age, {{c1::10 pounds}}, and a hemoglobin of {{c1::10}}.
+- `XvgPbMsPFu` An asymmetric bilateral cleft lip is best repaired in {{c1::one stage}}.
+- `G6GvWRRCHH` Presurgical molding works because circulating maternal {{c1::estrogen}} raises {{c2::hyaluronic acid}} and keeps neonatal cartilage plastic.
+- `zjNOyLzE2c` The principal goal of nasoalveolar molding is to reposition and approximate the {{c1::alveolar segments}} and reshape the {{c1::nasal cartilage}}.
+- `2g753wCMnK` Nasolabial adhesion converts a complete cleft lip into an {{c1::incomplete}} cleft.
+- `BsCVFBwucB` Gingivoperiosteoplasty is feasible only when the alveolar segments are within about {{c1::1 mm}} of each other.
+- `TImbeA7BGg` Gingivoperiosteoplasty often {{c1::does not::does/does not}} obviate later alveolar bone grafting.
+- `RtqXN92ZUn` The {{c1::Rose-Thompson}} effect is lengthening of the lip from curvilinear paring incisions around the cleft margin.
+- `Hz5tjtLIgy` In the Fisher repair, the inferior triangle equals the difference in lip heights minus {{c1::1 mm}} for the Rose-Thompson effect.
+- `yNObzQoDrY` {{c1::Noordhoff's point}} is the vanishing point of the white roll on the lateral cleft lip segment.
+- `1nqrVICM50` The {{c1::Noordhoff}} flap, a triangle of dry vermilion from the lateral lip element, evens vermilion height and prevents whistle deformity.
+- `F8LAEkoR5X` In the Millard repair, the {{c1::L}} flap of lateral lip mucosa lines the lateral nasal vestibule.
+- `loP6DZ9krH` In the Millard repair, the {{c1::M}} flap of medial lip mucosa lines the gingivobuccal sulcus.
+- `GlocYmALyu` In the Millard repair, the {{c1::C}} flap is used to lengthen the columella or close the nasal sill.
+- `cy/x9ho0mW` The most commonly used unilateral cleft lip repair in the United States is the {{c1::Millard rotation-advancement}} repair.
+- `NHBhrPVQmN` Mulliken's modification of the rotation-advancement repair replaces the back-cut with a {{c1::columellar releasing incision}}.
+- `3BESjoGgUF` The {{c1::Tajima}} reverse-U incision gives open access to suspend the cleft-side lower lateral cartilage.
+- `QdI01Tdte3` The {{c1::McComb}} technique frees the lower lateral cartilage from the skin through the cleft margins and repositions it with percutaneous transfixion sutures.
+- `kgd0kBLYEs` In primary tip rhinoplasty, the cleft-side alar cartilage is slightly {{c1::overcorrected}} to anticipate relapse with growth.
+- `yirfJWanUE` Immediate feeding after cleft lip repair {{c1::does not::does/does not}} increase complications.
+- `qnyAAiiVoH` Millard banked the lateral prolabium as {{c1::forked flaps}} for later columellar lengthening.
+- `lf0UvWvLNn` Prolabial vermilion is discarded in bilateral cleft lip repair because it lacks {{c1::minor salivary glands}} and becomes dry and chapped.
+- `GPuRUhOqUX` The modified Manchester bilateral repair reconstructs the central vermilion from the {{c1::prolabium}}.
+- `kvbJwdl1LJ` In Robin sequence, palatoplasty may be done at a slightly {{c1::older::younger/older}} age to minimize postoperative airway compromise.
+- `EpGPso/L3q` In wide cleft palates, infracture of the {{c1::hamulus}} brings the lateral palatal elements toward the midline.
+- `Yh5x5yrMDz` In wide cleft palates, osteotomy {{c1::medial::medial/lateral}} to the greater palatine foramen gains pedicle length.
+- `xZwLEcY6jy` A nasal mucosal defect during palatoplasty is best closed or reinforced with a {{c1::buccal fat pad}} flap.
+- `hSz0Xwvz6+` The lingual arteries of a tongue flap run laterally within the {{c1::ventral third}} of the tongue.
+- `/sziS9Ab2z` A palatal fistula, by definition, lies {{c1::posterior::anterior/posterior}} to the incisive foramen.
+- `H6gjBk8sY4` Velopharyngeal insufficiency follows about {{c1::20%}} of palatoplasties.
+- `UuSBPaqcVZ` Hyponasal speech with intelligible speech after a pharyngeal flap is evaluated first with {{c1::polysomnography}}.
+- `nGuTbCJZYj` Every child with a submucous cleft palate needs a {{c1::speech evaluation}}.
+- `0sW4mVDEDg` Velopharyngeal insufficiency after tonsillectomy suggests an occult {{c1::submucous cleft palate}}.
+- `8ow1xzjC8h` An unrepaired alveolar cleft results in a {{c1::posterior crossbite}}.
+- `ClmOM+o9c7` The nasal sounds {{c1::m, n, and ng}} need no velopharyngeal closure, so a child who says mama well may still have severe VPD.
+- `d9yUCJAYsC` Cleft resonance errors tend to need {{c1::surgery}}, whereas articulation errors are treated with {{c2::speech therapy}}.
+- `qwBWbQ9LiV` The most common compensatory articulation error in children with cleft palate is the {{c1::glottal stop}}.
+- `RePhN0JtmG` Velopharyngeal {{c1::insufficiency}} is caused by a tissue deficit, and velopharyngeal {{c2::incompetence}} by a neuromuscular deficit.
+- `eoeb3TKMpb` Nasoendoscopy shows the velopharyngeal {{c1::closure pattern}}.
+- `lSidhR1V/6` {{c1::Nasometry}} measures nasalance, the ratio of sound amplitude through the nasal and oral microphones.
+- `Uql9po+wd0` Tonsils and adenoids are removed {{c1::3 months}} before pharyngoplasty.
+- `ge0Ni5I27a` The width of a pharyngeal flap is determined by the degree of {{c1::lateral pharyngeal wall}} motion.
+- `WapTX+U2z8` Obstructive sleep apnea is more frequent after a {{c1::pharyngeal flap::pharyngeal flap/sphincter pharyngoplasty}} than after a sphincter pharyngoplasty.
+- `uvUtFvMFY2` VPD with a small velopharyngeal gap is treated with {{c1::palate re-repair}}, straight-line or Furlow.
+- `KjYs1o/M6i` VPD with a short but well-elevating palate is treated with palatal lengthening using {{c1::buccal myomucosal}} flaps.
+- `++i96pEr27` Obstructive sleep apnea from cleft midface hypoplasia during {{c1::mixed dentition}} is treated first with CPAP.
+- `u5y/CK4/VK` The most common complication of iliac crest bone grafting for an alveolar cleft is donor-site {{c1::pain}}.
+- `6hWkWeStI9` The most common complication of BMP-2 in alveolar cleft repair is severe prolonged {{c1::edema}}.
+- `bSiy338dsi` After alveolar bone grafting, a missing lateral incisor is best replaced with an {{c1::osseointegrated implant}}.
+- `kNUdmNZk4f` The most common dental anomaly in cleft lip and palate is tooth {{c1::agenesis}}, and the second is {{c2::supernumerary teeth}}.
+- `Uph1DOp3u1` Le Fort I advancement widens the {{c1::alar base}} and {{c2::increases::increases/decreases}} the nasolabial angle.
+- `o6K3OoKW/f` Cleft midface hypoplasia causes a class {{c1::III}} malocclusion, corrected by maxillary advancement rather than mandibular setback.
+- `u7aZN7BohJ` Distraction should be considered instead of Le Fort I advancement when the maxillary movement exceeds {{c1::1 cm}}.
+- `kBxAr4pBoR` Orthognathic surgery precedes definitive cleft rhinoplasty because Le Fort osteotomy advances the {{c1::anterior nasal spine}} and widens the alar bases.
+- `0XQBJBoCK1` Cleft lip and palate has a pathophysiology separate from {{c1::Tessier}} facial clefts.
+- `Hm87bdJPP6` The cleft levator has three abnormal attachments: the posterior hard palate, the {{c1::tensor veli palatini aponeurosis}}, and the {{c2::superior constrictor}}.
+- `GgpfA0/vCZ` In the Pittsburgh fistula classification, a fistula at the junction of the hard and soft palate is type {{c1::III}}.
+- `zfygz88syP` A cleft width of {{c1::15 mm}} or more predicts oronasal fistula after palatoplasty.
+- `Ul7ArnUZAV` Early secondary alveolar bone grafting at 4 to 7 years precedes eruption of the {{c1::lateral incisors}}, and late grafting at 8 to 12 years the {{c2::permanent canines}}.
+- `pU4YhzAVFx` Bilateral alveolar clefts are bone grafted one side at a time to protect the blood supply of the {{c1::premaxilla}}.
+- `Rx5tWoUAM3` An alveolar cleft is an extension of the cleft {{c1::lip::lip/palate}} deformity rather than of the cleft palate.
+- `WMkmvZ1aqe` A secondary short lip of up to 1 mm is corrected by {{c1::elliptical scar excision}}, and one of about 2 to 3 mm by a {{c2::Z-plasty}} above the white roll.
+- `wKIalQPKoO` A columellar strut graft is placed between the {{c1::medial crura}} to improve tip support, projection, and columellar length.
+- `p2BnDs3D3F` Palatal expansion before alveolar bone grafting improves surgical access and {{c1::nasal floor}} closure.
+
+## Flags
+
+- Needs.Review `2SjNgYhoK5`
+- Needs.Review `u7aZN7BohJ`
+- note: Text fix: MyiJ]p65yb spelling medalization to medialization.
+- note: Velopharyngeal insufficiency facts from the in-service deck were carded here because the collection has no Grabb chapter 32 cards.
+- note: Recurrence risk figures differ slightly between Grabb (4%, 9%, 17%) and one in-service rationale (2.7% to 5.4%, 10%, 14%); existing cards follow Grabb and were left unchanged.
+- note: Janis ch29 to 31 and Michigan ch25 and 26 were not mined in this run.
+- note: 2026-10-24 run 2 pass 1. Baseline reset: work/state_ch022.json now holds the user's copy (Oct 23) of the 11 notes the Oct 4 plan updated; the Oct 4 state is kept as state_ch022_2026-10-04.json. The 62 Oct 4 NEW cards are rebuilt from the user's copy.
+- note: Grabb ch 23 has no card set. Kim chose to fold it into this run: its figures and tables are in the scope, and embryology and genetics cards from it carry the Grabb 23 tag beside the ch 22 tag and cite [Grabb Ch. 23].
+- note: Grabb Figures 22.2, 22.3 and 22.4 were already on the hand-written notes as pasted screenshots (Grabb.Smith.9th II copy-*.png); those files are reused (FIGUSED) and no second copy ships.
+- note: The ten timeline notes already carry Kim's own recreation of Grabb Table 22.1 in Extra (content as the book; en dashes, '18+ y' for '18+ years', semicolons for line breaks). Left unchanged and the book table not added to them, so the table does not show twice; it is placed on the other timing cards.
+- note: Review of PRS ch 7 is a combined chapter (clefts and orthognathic surgery). Its orthognathic and Tessier figures (7.19 to 7.23) were placed on the cleft orthognathic cards and on a Tessier distinction card; place them again on Grabb 29 and 30 cards when those chapters are carded.
+- note: Grabb ch 32 (Management of Velopharyngeal Dysfunction) has no card set; VPD cards stay under ch 22 as in the Oct 4 run. A Grabb 32 run would add its figures and the Grabb text.
+- note: Discrepancies recorded on cards: rule of tens weight (Michigan 10 pounds vs Review of PRS 10 kg), distraction threshold (Review 1 cm, Hoppe 6 to 8 mm, Review Table 7.2 12 mm), L flap base (Janis superiorly, in-service medially), philtral width at Cupid's bow (Grabb 4, Janis 3 to 4, Review 3.5 to 4 mm), palatopharyngeus nerve (in-service cranial XI via X, Michigan X), LVP sling (Janis intermediate 40%, in-service middle third), fistula rate (Janis 8.6%, Michigan 5 to 50%).
+- note: Not carded (recorded only): syndromic share differs between Grabb ch 22 (15% of CL, up to 50% of CP) and Grabb ch 23 (35% of CL/P, 45% of CPO) and Janis (13.8% and 41.8%); Review of PRS says the septum deviates toward the cleft side (the posterior septum, which Grabb describes as convex toward the cleft); Review of PRS calls the 22q11 immune defect B-cell; Hoppe lists the levator as most important for eustachian tube function while Grabb gives the tensor.
+- note: Janis prints Figure 31.3 as sphincter pharyngoplasty and 31.4 as posterior pharyngeal flap, but its text cites them the other way round; captions kept as printed (the drawings match the captions).
+- note: Four ISE alveolar and dental cards are tagged Needs.Figure in pass 1; pass 2 (Neligan V3-21, alveolar bone grafting and dental) is to place a figure on them and remove the tag.
+- note: Michigan prints the rule-of-tens hemoglobin as 10 mg/dL; quoted as printed.
+- note: 2026-10-24 run 2 pass 2: Neligan V3 ch 19.1 to 21.10. Every figure the index lists for those chapters is placed or omitted with a reason; Tables 19.1.1 and 19.4.2 typed and placed; Tables 19.4.1, 21.1.1, 21.8.1 omitted.
+- note: Neligan figures were cropped from the rendered pages (the PDF stores them as tiles). Captions are the book's, cut; source and courtesy credits cut.
+- note: The ten cards tagged Needs.Figure in pass 1 (6 Oct 4 cards and 4 in-service alveolar and dental cards) now carry a Neligan figure; the tag is removed.
+- note: Neligan V3-21.11 (orthognathic surgery in cleft patients, mostly general Le Fort I and genioplasty technique) is not in this pass. To decide with Kim: place its cleft-specific figures on ch 22 cards, or move the chapter to the Grabb 29 scope.
+- note: Recorded, not carded: Neligan gives the bilateral philtral flap as 1.5 to 2 mm at the hemi-Cupid's bow and 2 to 3 mm at the base, against Mulliken's 2 mm base and 4 mm peak to peak on eP2hqx9/eZ; Neligan's otitis media effusion rate is 96% to 100% (Grabb card: more than 90%; Janis 97%).
+- note: Neligan's 8% figure (H6gjBk8sY4) is secondary VPD surgery at 5 years after Furlow repair in one series, not the incidence of VPI; it is quoted as such beside Michigan's 20%.
+
+## Figure coverage
+
+Scope: grabb 22, grabb 23, janis 29, janis 30, janis 31, michigan 25, michigan 26, review_prs 7, prs_essentials 10, neligan V3-19.1, neligan V3-19.2, neligan V3-19.3, neligan V3-19.4, neligan V3-20, neligan V3-21.1, neligan V3-21.2, neligan V3-21.3, neligan V3-21.4, neligan V3-21.5, neligan V3-21.6, neligan V3-21.7, neligan V3-21.8, neligan V3-21.9, neligan V3-21.10
+
+328 figures indexed | 194 on a card | 134 omitted | 0 existing chapter notes without an image
+
+- omitted `neligan5_3:V3-19.2:19.2.3`: set of nasal conformers of graded height for NAM; device detail (NAM is shown on Figures 19.2.1 and 21.8.2)
+- omitted `neligan5_3:V3-19.2:19.2.5`: photograph of pushing the nasal tip up to locate one landmark; a marking manoeuvre
+- omitted `neligan5_3:V3-19.2:19.2.6`: white skin roll width at three points; a measuring detail of one technique
+- omitted `neligan5_3:V3-19.2:19.2.9`: vertical lip height and horizontal lip length measurement; a measuring detail (lip-height markings are on Figure 19.2.8)
+- omitted `neligan5_3:V3-19.2:19.2.10`: apparent versus measured lip height on one patient; a measuring detail
+- omitted `neligan5_3:V3-19.2:19.2.16`: operative photographs of incising the lip with a No. 67 blade and muscle dissection; technique steps
+- omitted `neligan5_3:V3-19.2:19.2.17`: operative photographs of muscle dissection with blade and tenotomy scissors; technique steps
+- omitted `neligan5_3:V3-19.2:19.2.23`: intraoperative view when no turbinate flap is needed; a step variant
+- omitted `neligan5_3:V3-19.2:19.2.25`: operative photographs of releasing the orbicularis peripheralis from skin; technique steps
+- omitted `neligan5_3:V3-19.2:19.2.26`: removal of a fat pad under the nasal vestibule; an operative step
+- omitted `neligan5_3:V3-19.2:19.2.27`: orientation of the vermilion flap incision; an operative step
+- omitted `neligan5_3:V3-19.2:19.2.30`: placement of the key muscle suture; an operative step
+- omitted `neligan5_3:V3-19.2:19.2.32`: measuring and incising the white skin roll flap; an operative step (the flap is on Figure 19.2.11)
+- omitted `neligan5_3:V3-19.2:19.2.36`: correction of an excessive free border with an inferiorly based flap; a minor variant
+- omitted `neligan5_3:V3-19.2:19.2.38`: septal cartilage graft placed subcutaneously at the nasal base; a step variant
+- omitted `neligan5_3:V3-19.2:19.2.39`: single-patient case photographs before and after nasoalveolar molding
+- omitted `neligan5_3:V3-19.2:19.2.40`: single-patient case photographs of a complete cleft repaired and followed to 7 years
+- omitted `neligan5_3:V3-19.2:19.2.41`: incision lines for an incomplete cleft lip; a technique variant
+- omitted `neligan5_3:V3-19.2:19.2.42`: nasal floor reconstruction in an incomplete cleft; a technique variant
+- omitted `neligan5_3:V3-19.2:19.2.44`: C-flap and nasal floor incisions in an incomplete cleft; a technique variant
+- omitted `neligan5_3:V3-19.2:19.2.45`: single-patient case photographs of an incomplete cleft at 7 years
+- omitted `neligan5_3:V3-19.2:19.2.46`: single-patient case photographs of a complete cleft of the primary palate after NAM
+- omitted `neligan5_3:V3-19.2:19.2.47`: markings and nasal floor reconstruction in a cleft of the primary palate; technique detail
+- omitted `neligan5_3:V3-19.2:19.2.48`: single-patient case photographs of a cleft of the primary palate at 8 years
+- omitted `neligan5_3:V3-19.2:19.2.49`: single-patient case photographs of an occult cleft lip at 5 years
+- omitted `neligan5_3:V3-19.2:19.2.50`: postoperative micropore taping and silicone; dressing photograph
+- omitted `neligan5_3:V3-19.2:19.2.51`: serial photographs of one patient from 2 weeks to follow-up
+- omitted `neligan5_3:V3-19.2:19.2.52`: serial photographs of one patient through NAM and repair
+- omitted `neligan5_3:V3-19.3:19.3.3`: operative photograph of transverse orbicularis transection; a technique step
+- omitted `neligan5_3:V3-19.3:19.3.4`: operative photograph of the vertical pyriform aperture incision; a technique step
+- omitted `neligan5_3:V3-19.3:19.3.8`: operative photograph of the medial approach to the nasal tip; a technique step
+- omitted `neligan5_3:V3-19.3:19.3.10`: operative photograph of spreading over the nasal tip cartilages; a technique step
+- omitted `neligan5_3:V3-19.3:19.3.12`: operative photograph of affixing the alar base; a technique step
+- omitted `neligan5_3:V3-19.3:19.3.14`: operative photograph of vestibular web sutures; a technique step (the end result is Figure 19.3.15)
+- omitted `neligan5_3:V3-19.3:19.3.16`: single-patient case photographs preoperative frontal view
+- omitted `neligan5_3:V3-19.3:19.3.18`: single-patient case photographs postoperative frontal view
+- omitted `neligan5_3:V3-19.3:19.3.19`: single-patient case photographs postoperative basal view
+- omitted `neligan5_3:V3-19.4:19.4.4`: photographs of non-cleft-side changes after repair; descriptive of one approach, no card tests it
+- omitted `neligan5_3:V3-19.4:19.4.7`: effect of non-cleft dimensions on lateral lip design; a design nuance of one technique
+- omitted `neligan5_3:V3-19.4:19.4.8`: lettered operative sequence keyed to the book's algorithm; a technique sequence
+- omitted `neligan5_3:V3-19.4:19.4.9`: photographs of muscle delamination and repair; technique steps
+- omitted `neligan5_3:V3-19.4:19.4.10`: nasal floor closure beyond the surface markings; technique step
+- omitted `neligan5_3:V3-19.4:19.4.11`: lateral nasal sidewall advancement flap incisions; technique step
+- omitted `neligan5_3:V3-19.4:19.4.13`: operative photograph of nasal floor closure; technique step
+- omitted `neligan5_3:V3-19.4:19.4.15`: final inset checks of nasal closure points; technique step
+- omitted `neligan5_3:V3-19.4:19.4.16`: case example of a wide complete cleft with short lateral lip; one patient
+- omitted `neligan5_3:V3-19.4:19.4.17`: case example of an incomplete cleft with long lateral lip; one patient
+- omitted `neligan5_3:V3-20:20.4`: drawing of supraperiosteal dissection of the lateral labial elements; an operative step
+- omitted `neligan5_3:V3-20:20.5`: drawing of orbicularis dissection in two planes; an operative step
+- omitted `neligan5_3:V3-20:20.8`: drawing of lower lateral cartilage exposure through rim incisions; an operative step
+- omitted `neligan5_3:V3-20:20.10`: drawing of columellar flap and alar base trimming; an operative step
+- omitted `neligan5_3:V3-20:20.11`: drawing of crescentic excision of domal skin; an operative step
+- omitted `neligan5_3:V3-20:20.13`: single-patient case photographs of a bilateral complete cleft before and after synchronous repair
+- omitted `neligan5_3:V3-20:20.14`: single-patient case photographs of a binderoid bilateral cleft treated with a Latham device
+- omitted `neligan5_3:V3-20:20.16`: single-patient case photographs of a bilateral incomplete cleft
+- omitted `neligan5_3:V3-20:20.18`: single-patient case photographs of an asymmetric bilateral cleft at 6 years
+- omitted `neligan5_3:V3-20:20.19`: single-patient case photographs of a bilateral complete cleft at 8 years
+- omitted `neligan5_3:V3-20:20.20`: single-patient case photographs of a bilateral cleft followed after repair
+- omitted `neligan5_3:V3-20:20.21`: 3D photogrammetry of anthropometric points; an outcome-measurement method
+- omitted `neligan5_3:V3-21.2:21.2.1`: operative photograph of the cleft viewed by the surgeon; Sommerlad technique step
+- omitted `neligan5_3:V3-21.2:21.2.2`: operative photograph of incision markings; Sommerlad technique step
+- omitted `neligan5_3:V3-21.2:21.2.3`: operative photograph after nasal layer closure; technique step
+- omitted `neligan5_3:V3-21.2:21.2.6`: operative photograph of dividing palatopharyngeus fibres; technique step
+- omitted `neligan5_3:V3-21.2:21.2.8`: operative photograph of dissecting muscle from nasal mucosa; technique step
+- omitted `neligan5_3:V3-21.2:21.2.9`: operative photograph exposing the levator; technique step
+- omitted `neligan5_3:V3-21.2:21.2.10`: operative photograph of levator separation; technique step
+- omitted `neligan5_3:V3-21.2:21.2.11`: operative photograph of the retrodisplaced levator and its neurovascular structure; technique step
+- omitted `neligan5_3:V3-21.2:21.2.12`: operative photograph after bilateral muscle dissection; technique step
+- omitted `neligan5_3:V3-21.2:21.2.13`: operative photograph of the first muscle suture; technique step
+- omitted `neligan5_3:V3-21.2:21.2.14`: operative photograph of further muscle sutures; technique step
+- omitted `neligan5_3:V3-21.2:21.2.15`: operative photograph of a levator suture; technique step
+- omitted `neligan5_3:V3-21.2:21.2.16`: operative photograph of the last muscle suture; technique step
+- omitted `neligan5_3:V3-21.2:21.2.18`: operative photograph of a mattress suture between layers; technique step
+- omitted `neligan5_3:V3-21.2:21.2.19`: operative photograph of oral mucosa closure; technique step
+- omitted `neligan5_3:V3-21.2:21.2.20`: operative photograph of the suction test; technique step
+- omitted `neligan5_3:V3-21.3:21.3.3`: Randall's Furlow modification adding a primary pharyngeal flap; a historical variant no card tests
+- omitted `neligan5_3:V3-21.3:21.3.7`: drawing of anterior palate closure by flap translocation; a technique step
+- omitted `neligan5_3:V3-21.4:21.4.1`: Veau I cleft treated with a Z-plasty; one technique's case
+- omitted `neligan5_3:V3-21.4:21.4.2`: Veau I no-touch repair; one technique's case
+- omitted `neligan5_3:V3-21.4:21.4.4`: healed no-touch repair; one technique's case
+- omitted `neligan5_3:V3-21.4:21.4.5`: Veau III markings for buccal flap reach; technique step
+- omitted `neligan5_3:V3-21.4:21.4.6`: operative photograph of hard palate mucoperiosteal elevation; technique step
+- omitted `neligan5_3:V3-21.4:21.4.7`: operative photographs of buccal flap base and incision; technique step
+- omitted `neligan5_3:V3-21.4:21.4.8`: operative photograph of hamulus identification and muscle release; technique step
+- omitted `neligan5_3:V3-21.4:21.4.11`: operative photographs of raising the buccal flap; technique step (elevation is Figure 21.4.12)
+- omitted `neligan5_3:V3-21.4:21.4.14`: operative photograph of the oral Z-plasty; technique step
+- omitted `neligan5_3:V3-21.4:21.4.15`: operative photographs of oral buccal flap inset; technique step
+- omitted `neligan5_3:V3-21.4:21.4.16`: operative photograph of buccal flap to the alveolar defect; technique step
+- omitted `neligan5_3:V3-21.5:21.5.6`: operative photograph of the hard palate after flap dissection; technique step
+- omitted `neligan5_3:V3-21.5:21.5.7`: operative photograph of the buccal fat pad access incision; technique step
+- omitted `neligan5_3:V3-21.5:21.5.8`: operative photograph of withdrawing the buccal fat pad; technique step
+- omitted `neligan5_3:V3-21.5:21.5.9`: operative photograph of the released buccal fat pad flap; technique step
+- omitted `neligan5_3:V3-21.5:21.5.10`: operative photograph of passing a hemostat behind the pedicle; technique step
+- omitted `neligan5_3:V3-21.5:21.5.11`: operative photograph of bilateral buccal fat pad flaps lining the gutters; technique step
+- omitted `neligan5_3:V3-21.5:21.5.12`: postoperative mucosalization of the flaps; one patient
+- omitted `neligan5_3:V3-21.7:21.7.4`: intraoperative view of the alveolar cleft; an exposure photograph
+- omitted `neligan5_3:V3-21.8:21.8.1`: full facial, intraoral and radiographic record of one patient
+- omitted `neligan5_3:V3-21.8:21.8.4`: single-patient case photographs before and after NAM
+- omitted `neligan5_3:V3-21.8:21.8.6`: nasal stent taping after lip repair; a care detail
+- omitted `neligan5_3:V3-21.8:21.8.7`: single-patient case photographs of premaxillary repositioning
+- omitted `neligan5_3:V3-21.8:21.8.9`: single-patient case photographs of bilateral NAM and lip repair
+- omitted `neligan5_3:V3-21.8:21.8.10`: long-term follow-up of one patient after NAM
+- omitted `neligan5_3:V3-21.8:21.8.11`: single-patient case photographs through orthodontic preparation and grafting
+- omitted `neligan5_3:V3-21.8:21.8.12`: slow arch expansion with flexible wires in one patient (expansion is shown on Figures 21.8.13 and 21.8.14)
+- omitted `neligan5_3:V3-21.8:21.8.16`: primary-dentition orthodontic appliances; one protocol
+- omitted `neligan5_3:V3-21.8:21.8.17`: Asensio grafting protocol with plasma membranes; a single-centre technique
+- omitted `neligan5_3:V3-21.8:21.8.19`: schematic of one centre's orthodontic and surgical protocol
+- omitted `neligan5_3:V3-21.8:21.8.20`: moving the primary canine through the graft; one centre's protocol
+- omitted `neligan5_3:V3-21.8:21.8.21`: occlusal views of the same case; one patient
+- omitted `neligan5_3:V3-21.8:21.8.22`: CBCT root measurements of the primary canine; one centre's protocol
+- omitted `neligan5_3:V3-21.8:21.8.23`: grafted site 12 months after eruption; one patient
+- omitted `neligan5_3:V3-21.8:21.8.24`: radiographic sequence of canine movement through the graft; one patient
+- omitted `neligan5_3:V3-21.8:21.8.25`: panoramic radiographs of one patient
+- omitted `neligan5_3:V3-21.8:21.8.26`: adult orthodontic camouflage of a collapsed arch; one patient
+- omitted `neligan5_3:V3-21.8:21.8.28`: canine exposure and space closure; one patient
+- omitted `neligan5_3:V3-21.8:21.8.29`: crowding treated with extractions and anchorage screws; one patient
+- omitted `neligan5_3:V3-21.8:21.8.30`: 3D virtual surgical plan of one patient (orthognathic planning; Grabb 29 scope)
+- omitted `neligan5_3:V3-21.8:21.8.31`: orthognathic preparation of one patient (Grabb 29 scope)
+- omitted `neligan5_3:V3-21.8:21.8.32`: orthodontics and maxillary advancement in one patient (Grabb 29 scope)
+- omitted `neligan5_3:V3-21.8:21.8.34`: single-patient case photographs before and after rigid external distraction
+- omitted `neligan5_3:V3-21.8:21.8.36`: office removal of an internal distractor; a device step
+- omitted `neligan5_3:V3-21.8:21.8.37`: single-patient case photographs before and after internal distraction
+- omitted `neligan5_3:V3-21.9:21.9.7`: pressure-flow instrumentation schematic; no card tests pressure-flow testing
+- omitted `neligan5_3:V3-21.10:21.10.1`: single-patient case photographs of lateral vermilion fullness
+- omitted `neligan5_3:V3-21.10:21.10.4`: single-patient case photographs of a vermilion step-off revised
+- omitted `neligan5_3:V3-21.10:21.10.5`: single-patient case photographs of hypertrophic scarring revised with Z-plasty
+- omitted `neligan5_3:V3-21.10:21.10.8`: single-patient case photographs of a discontinuous white roll
+- omitted `neligan5_3:V3-21.10:21.10.9`: single-patient case photographs of suture marks after bilateral repair
+- omitted `neligan5_3:V3-21.10:21.10.10`: single-patient case photographs of a widened scar after bilateral repair
+- omitted `neligan5_3:V3-21.10:21.10.13`: range of secondary deformities in three patients; illustrative, no single fact
+- omitted `neligan5_3:V3-21.10:21.10.24`: single-patient case photographs before and after cleft rhinoplasty
+- omitted `neligan5_3:V3-21.10:21.10.26`: single-patient case photographs of a unilateral cleft nasal deformity treated with open rhinoplasty
+- omitted `neligan5_3:V3-21.10:21.10.27`: single-patient case photographs of hypertrophic scarring after bilateral repair
+- omitted `neligan5_3:V3-21.10:21.10.29`: single-patient case photographs before and after cleft rhinoplasty
+
+## Table coverage
+
+Scope: grabb 22, grabb 23, janis 29, janis 30, janis 31, michigan 25, michigan 26, review_prs 7, prs_essentials 10, neligan V3-19.1, neligan V3-19.2, neligan V3-19.3, neligan V3-19.4, neligan V3-20, neligan V3-21.1, neligan V3-21.2, neligan V3-21.3, neligan V3-21.4, neligan V3-21.5, neligan V3-21.6, neligan V3-21.7, neligan V3-21.8, neligan V3-21.9, neligan V3-21.10
+
+15 tables indexed | 11 on a card | 4 omitted
+
+- omitted `grabb9:23:tbl23.3`: catalogue of candidate genes for nonsyndromic cleft lip and palate with OMIM numbers and animal models; no threshold or classification (IRF6, the one gene a card tests, is carded from the text and Table 23.2)
+- omitted `neligan5_3:V3-19.4:tbl19.4.1`: nomenclature of the landmarks (sn, cphs, sbal, ai, X, ls, cphi) for one technique's figures; no threshold or classification a card tests
+- omitted `neligan5_3:V3-21.1:tbl21.1.1`: one institution's perioperative drug protocol (analgesia and antibiotics); no board-relevant standard
+- omitted `neligan5_3:V3-21.8:tbl21.8.1`: one patient's virtual-planning movement values in three dimensions; case data

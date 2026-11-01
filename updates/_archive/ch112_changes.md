@@ -1,0 +1,550 @@
+# Chapter 112 - Diagnosis and Treatment of Lymphedema: update log (2026-10-13)
+
+New cards: 467 | existing notes updated: 2 | text corrected: 0 | figures added: 114
+
+## Significant changes to existing cards (Text / Extra rewritten)
+
+none
+
+## Additive updates (source fields, figures, tags)
+
+- `MhI9fWVFmx` +Janis, Additional (tags: (026)_Lymphedema (069)_Lymphedema) - {{c1::Stewart-Treves}} syndrome is an upper extremity lymphangiosarcoma that occurs in pos
+- `ynZYRYByCw` +Grabb - Supermicrosurgery is the anastomosis of vessels of {{c1::0.3 to 0.8 mm}} and single nerve 
+
+## New cards
+
+- `lKujQHdo1y` Besides draining lymph, the lymphatic vasculature absorbs {{c1::dietary lipids}} and coordinates the {{c2::immune response}}.
+- `5KVw4UbOmA` Lymphedema is the buildup of {{c1::proteinaceous}} fluid in the interstitium from an imbalance of lymph production and clearance.
+- `Y+VfMhqZph` Lymphedema requires a decrease of at least {{c1::80%}} of lymphatic function.
+- `RKq4TZo4wT` Lymphedema arises when capillary filtration exceeds lymphatic absorption by {{c1::2 to 4 liters}} per day.
+- `oh2opiAozV` Nearly {{c1::70%}} of interstitial fluid is removed by the venous system.
+- `GJq5NaU5x5` The basic functional unit of the lymphatic system is the contractile {{c1::lymphangion}}.
+- `6IaT7zIdYj` Lymphatic collectors have bicuspid valves every {{c1::1 to 2 mm}} that ensure one-way flow.
+- `15WJIv52U7` Blood vessels have a defined basement membrane, whereas lymphatic capillaries have {{c1::intercellular gaps}} that admit fat and proteins.
+- `Lnl5JL4gEs` Unlike capillary lymphatics, collecting lymphatics have a basement membrane and a {{c1::smooth muscle}} covering that pumps lymph.
+- `s/Z5jhY+z8` {{c1::Muscle}} contains no lymphatic vessels but acts as a lymph pump.
+- `Fgq+3AdJuT` Lymph is propelled by valves and smooth muscle in the collector wall and by {{c1::skeletal muscle}} contraction.
+- `V45XXcXOBv` The lymphatic system can cycle {{c1::half}} of the circulating albumin from the interstitium per day.
+- `XiEctLnor1` A typical adult has about {{c1::600}} lymph nodes.
+- `k76kmL6PEy` Lymph enters a node through afferent lymphatics into the {{c1::subcapsular sinus}} and leaves through efferent lymphatics at the hilum.
+- `icNnj0RgVU` The superficial lymphatic system has {{c1::no valves::valves/no valves}}, whereas the deep system below the muscular fascia has valves.
+- `wcrQvbRFfc` The {{c1::right lymphatic duct}} drains the right head and neck, right arm, and right thorax, and the {{c2::thoracic duct}} drains the rest.
+- `e2s9laOzEr` The thoracic duct and right lymphatic duct end at the junction of the {{c1::internal jugular and subclavian}} veins.
+- `xBO/RgCw1u` The cisterna chyli lies in front of the {{c1::L1-L2}} vertebral bodies and gives rise to the thoracic duct.
+- `VivFISC3WO` Ligation of the thoracic duct for refractory chylothorax typically {{c1::does not::does/does not}} cause lymphedema.
+- `TEW145+/nj` Most lower limb lymphatic collectors gather around the {{c1::greater saphenous}} vein and run up the medial thigh.
+- `RVw/RT6CET` Lower limb lymphatics that follow the lesser saphenous vein drain to the {{c1::popliteal}} nodes.
+- `hjayLzy4Hb` Upper limb superficial lymphatics follow the superficial veins into a single large {{c1::sentinel lymph node}} in the axilla.
+- `Q0n+W0mOCQ` Upper limb lymphatics along the {{c1::cephalic}} vein can bypass the axillary nodes to the supraclavicular nodes.
+- `2y+yBnMTt2` Lymphedema fluid collects mainly in the {{c1::subcutaneous}} tissues, which hold 60-70% of the excess volume.
+- `fF3x4RT4N4` Lymphedema stays in the subcutaneous compartment because the deeper lymphatics are driven by the {{c1::skeletal muscle pump}}.
+- `VGBHjsnbyF` In lymphedema, chronic inflammation causes hypertrophy of lymphatic channel walls and adjacent {{c1::smooth muscle cells}}.
+- `yf4ccFn2kM` Untreated lymphedema progresses to irreversible deposition of {{c1::fat and collagen}}.
+- `fu+p/fNUlU` Loss of axillary nodes raises lymphatic pressure, causing dilation and valve incompetence that end in {{c1::dermal backflow}}.
+- `AEWyp+QZ7q` Dermal backflow collects in the subdermal plexus, a {{c1::high capacitance, low resistance}} system.
+- `sRJYj4aV7I` Lymphatic injury is necessary but not {{c1::sufficient}} for lymphedema, which develops in only a subset of patients after lymphadenectomy.
+- `iSG1ry+Vtg` Secondary lymphedema in breast cancer survivors develops on average {{c1::8 months}} after the initial surgery.
+- `7j24PM8HOt` Nearly {{c1::75%}} of patients with lymphedema present within {{c2::3 years}} of surgery.
+- `WnMkbkObW6` Lower extremity lymphedema develops on average {{c1::3 to 6 months}} after surgery, earlier than in the arm.
+- `hksW+Q0E5B` Lymphedema incidence peaks {{c1::2 years}} after axillary lymph node dissection.
+- `pAY3caovJK` Differentiation of {{c1::CD4+}} cells into {{c2::Th2}} cells drives the pathology that turns lymphatic injury into lymphedema.
+- `lVdx6LVxhd` Th2 cells in lymphedema produce the profibrotic cytokines {{c1::IL-4, IL-13, and TGF-β1}}.
+- `sk77Y8DOf3` In lymphedema, macrophages play an {{c1::antifibrotic}} role by promoting extracellular matrix breakdown.
+- `Qpc8YHlzqR` In lymphedema, VEGF-C made mainly by {{c1::macrophages}} induces nonfunctional, hyperplastic lymphatic vessels.
+- `irJHfph/e7` Early after node dissection, superficial dermal {{c1::collateral}} lymphatics can bypass the obstruction and prevent overt lymphedema.
+- `rgftj0GX7e` Clinically evident lymphedema is thought to require failure of both the {{c1::superficial and deep}} lymphatic systems.
+- `vRQ3kA77AZ` Collecting lymphatics show {{c1::ectasia}} in ISL stage I, {{c2::contraction}} in stage II, and {{c3::sclerosis}} in stage III.
+- `z9j+Hn8+xn` Lymphedematous skin shows characteristic {{c1::hyperkeratosis}} and dermal type I collagen deposition.
+- `Uo7fknk3XV` Obesity and lymphedema are reciprocal, since fat induces inflammation and fibrosis and lymphatic injury induces {{c1::adipose deposition}}.
+- `Sgq8avuz2E` {{c1::Prox-1}} is the transcription factor necessary for embryonic lymphatic differentiation.
+- `R8MSVrYtJn` Adipose tissue deposition begins within the {{c1::first year}} after lymphedema onset.
+- `zHEU0du+9b` Lymphatic fluid stasis drives adipose-derived stem cells toward {{c1::adipogenic}} differentiation.
+- `NUglMddvwD` Lymphedema affects the {{c1::lower}} extremity in 90% of cases, the upper extremity in about 10%, and the genitalia in under 1%.
+- `Wu0yW/eBHM` Primary lymphedema affects {{c1::1 in 100,000}} individuals.
+- `0KVLj3CyDX` Secondary lymphedema, the most common type, affects about {{c1::1 in 1000}} individuals.
+- `/JZCxuWH/5` In most patients with primary lymphedema, genetic testing {{c1::does not::does/does not}} identify a known mutation.
+- `8JypDa56cv` Primary lymphedema is congenital before age {{c1::2}}, praecox from age 2 to 35, and tarda after age {{c2::35}}.
+- `g8iBLq/jDv` {{c1::Lymphedema praecox}} accounts for 80% of primary lymphedema and is its most common form.
+- `DDy9CDuING` Lymphedema praecox affects {{c1::females::females/males}} more than males.
+- `buJ4mntJKp` Lymphedema praecox typically presents at {{c1::puberty}}.
+- `WgCPDwNFSt` Lymphedema praecox commonly involves the lower extremity {{c1::unilaterally}}.
+- `VVmi03WU6W` Lymphedema tarda presents after age 35 and makes up only {{c1::10%}} of primary lymphedema.
+- `c7clBdzlMN` Congenital lymphedema accounts for {{c1::10-25%}} of primary lymphedema.
+- `21nTWHpQyb` Congenital lymphedema often involves multiple extremities, and in the leg it rarely extends above the {{c1::knee}}.
+- `LXpOQ1LIJ5` Most congenital lymphedema and lymphedema praecox are inherited in an {{c1::autosomal dominant}} pattern.
+- `cru8A+3ZQm` Milroy disease, congenital lymphedema, results from mutation of {{c1::FLT4}}, which encodes {{c2::VEGFR-3}}.
+- `18Xx70J3zM` In Milroy disease, VEGFR-3 deficiency impairs lymphatic fluid absorption but does not affect the {{c1::presence}} of lymphatics.
+- `56GNF9iwNh` Milroy disease classically shows upslanting {{c1::ski jump}} toenails from nail bed edema.
+- `GFM3haMNDF` Familial lymphedema praecox, Meige disease, is linked to mutation of {{c1::FOXC2}}, which governs lymphatic {{c2::valve}} development.
+- `77DXwtnb5Z` Familial lymphedema praecox is associated with a double row of eyelashes called {{c1::distichiasis}}.
+- `Drb//SeNUG` Lymphedema tarda is associated with loss-of-function mutations in {{c1::FOXC2}}.
+- `wMpjZlX3vg` Turner syndrome and {{c1::Klippel-Trenaunay-Weber}} syndrome predispose to primary lymphedema.
+- `KpIm39wLpd` {{c1::Hennekam}} syndrome, from CCBE1 mutation, causes severe lymphedema of the limbs, genitalia, and face that often begins in utero.
+- `GFQmgws45f` {{c1::Emberger}} syndrome, from GATA2 mutation, combines lower limb lymphedema with severe warts and myelodysplasia.
+- `vW/qC35z4c` In primary lymphedema, the vessels most often reduced in number are the {{c1::collecting}} lymphatics.
+- `odlHNkzrnR` Worldwide, the most common cause of lymphedema is {{c1::filariasis}}.
+- `ip7djNhcD2` Lymphatic filariasis is most commonly caused by the parasite {{c1::Wuchereria bancrofti}}.
+- `VRXDktkocs` Filariasis is transmitted by {{c1::mosquitos}}, and the larvae released into the blood are {{c2::microfilariae}}.
+- `lBxAV0cdJl` Lymphatic filariasis is diagnosed on a {{c1::nocturnal}} blood smear timed to the peak of microfilariae.
+- `lkSgbhvlU9` Circulating filarial antigen is {{c1::pathognomonic}} for filariasis and is used to test treatment efficacy.
+- `TXFqlef4Q4` {{c1::Ivermectin}} kills microfilariae but not the adult filarial worm.
+- `fCfi+4b0Hf` In North America, the first-choice drug for lymphatic filariasis is {{c1::diethylcarbamazine}}.
+- `v09obBNTuZ` In developed countries, the most common cause of secondary lymphedema is cancer treatment, especially {{c1::regional lymph node resection}}.
+- `AwhCkdDyUO` In the United States, the most common type of secondary lymphedema is {{c1::breast cancer-related}} lymphedema.
+- `7CkFLExPJh` Risk factors for secondary lymphedema include radiation, obesity, {{c1::taxane}}-based chemotherapy, hematoma or seroma, and infection.
+- `cYiNCjMz2b` Lymphedema incidence after axillary lymph node dissection alone is {{c1::25%}}.
+- `zYpda+WcVL` Lymphedema incidence after regional lymph node radiation to the axilla alone is {{c1::11%}}.
+- `adh8Fvwg4H` Lymphedema incidence after combined axillary dissection and regional nodal radiation is {{c1::30%}}.
+- `irXtYrLb5g` Lymphedema incidence after sentinel lymph node biopsy is {{c1::5-10%}}.
+- `jVTxkUM9np` Complete axillary dissection with adjuvant therapy can cause lymphedema in up to {{c1::65%}} of patients.
+- `H9PxuWrA+r` Lymphedema can follow superficial and deep groin node dissection in up to {{c1::70%}} of patients.
+- `An0hejd7hE` Lymphedema incidence after treatment of sarcoma is {{c1::30%}}.
+- `5XMmzn+gjB` Lymphedema incidence after melanoma treatment is {{c1::21%}}.
+- `29wAfSA3/q` Lymphedema incidence after gynecologic cancer treatment is {{c1::20%}}.
+- `N/xDK+Dxgb` Lymphedema incidence after genitourinary tumor treatment is {{c1::10%}}.
+- `HKnz5rv1qV` Lymphedema incidence after head and neck cancer treatment is {{c1::4%}}.
+- `vpZoB+AOrB` Lymphedema can follow sarcoma treatment even without node removal because wide excision and radiation injure the {{c1::superficial}} lymphatics.
+- `8OQ0HV+JFm` The overall incidence of secondary lymphedema after cancer treatments is {{c1::15.5%}}.
+- `f0H6ESDEs/` Lymphedema is the most common {{c1::long-term}} complication of cancer treatment.
+- `K+aeqcvu8R` A BMI over 30 carries about a {{c1::threefold}} increased risk of lymphedema.
+- `yO6CtjP1RY` Radiation increases the risk of lymphedema about {{c1::fivefold}} and acts {{c2::additively}} with surgery.
+- `1uRM8b3l7Y` Weight loss interventions {{c1::reduce::reduce/increase}} the symptoms of secondary lymphedema.
+- `k3c02sLgE4` Obesity-induced lymphedema can develop above a BMI of {{c1::50}} and is likely above a BMI of {{c2::60}}.
+- `6oG7MQattk` Obesity-related lymphedema may reverse in up to {{c1::50%}} of patients who lose weight to below a BMI of 50.
+- `IV4WdZgjgm` A super obese patient with bilateral leg lymphedema who fails conservative care and nonsurgical weight loss is referred for {{c1::bariatric surgery}}.
+- `yQ0cGTRYnu` A blood pressure cuff, IV catheter, drain, or expander reconstruction {{c1::does not::does/does not}} meaningfully raise lymphedema risk.
+- `3EmCnc0/Y2` Preventive measures for lymphedema with strong evidence are maintaining normal body weight and {{c1::supervised exercise}} programs.
+- `SrQQR75g4N` Secondary lymphedema can result from brachioplasty and {{c1::medial thighplasty}}.
+- `MECAshubS9` Women with mutations in the gene for connexin 47 or {{c1::hepatocyte growth factor}} have higher lymphedema risk after mastectomy and ALND.
+- `5e6uGFxkyi` Lymphedema is a {{c1::progressive}} disease when left untreated.
+- `r5328feFSp` Left untreated, lymphatic dysfunction increases the risk of {{c1::cardiovascular}} and chronic inflammatory diseases.
+- `XbrE20KVS4` The earliest symptom of lymphedema is often a sense of {{c1::heaviness}}, before swelling appears.
+- `cXaDGZAnUR` In upper extremity lymphedema, compression of the {{c1::ulnar}} nerve impairs fine motor tasks such as buttoning shirts.
+- `eaTcrUSwwH` Cellulitis in lymphedema can progress to sepsis, so treatment starts {{c1::immediately}} with oral antibiotics.
+- `DXe8Ze+ufW` Prophylactic antibiotics are an option in lymphedema with more than {{c1::three}} episodes of cellulitis per year.
+- `8EVXqxJjdh` In lymphedema, cellulitis typically has a rapid onset, with systemic symptoms within {{c1::24 hours}}.
+- `UNbxiZB9mw` Erysipelas is a {{c1::streptococcal}} dermal infection.
+- `nAetW93vWG` Lymphangitis is infection of the lymphatic vessels that starts {{c1::distally}}.
+- `0CCb5oPBTR` Lymphangiosarcoma appears as bruising with multiple {{c1::blue-red subcutaneous nodules}} in the affected limb.
+- `3Vbw1dSM3V` Mean survival with lymphangiosarcoma ranges from {{c1::8 to 15 months}}.
+- `arCRetdiI8` Lymphangiosarcoma occurs in under {{c1::1%}} of lymphedema patients, so all concerning lesions are biopsied.
+- `UPw3+ilqyK` Stewart-Treves syndrome is best treated by {{c1::wide local excision or amputation}}.
+- `YLAYrlzrLa` Massive localized lymphedema, a complication of morbid obesity, most commonly occurs on the {{c1::medial thigh}}.
+- `LzvRbaBuK/` Massive localized lymphedema of the mons with recurrent cellulitis is treated by {{c1::resection}} with negative pressure wound therapy.
+- `EcEqNRmPI6` Panniculus morbidus with lymphedema and ulceration is treated by conservative panniculectomy with {{c1::primary closure}}.
+- `cuNUGUDzQv` First-line surgery for penile and scrotal lymphedema is {{c1::excision of overgrown skin and subcutaneous tissue}}.
+- `YH5ISUMbeG` Bilateral lower extremity edema is more likely {{c1::systemic}}, whereas unilateral edema suggests venous insufficiency or lymphedema.
+- `aDNCTdHdrZ` A positive {{c1::Stemmer}} sign is the inability to pinch the skin at the base of the dorsum of the second toe.
+- `QXwpzI2XkT` The Stemmer sign is {{c1::negative}} in venous insufficiency.
+- `2JSsCd1ZRf` A positive Stemmer sign {{c1::is not::is/is not}} required to diagnose lymphedema, because the hands or feet can be spared.
+- `RtcXEoZ4Mr` Classic signs of lymphedema are peau d'orange skin, a positive Stemmer sign, and {{c1::blunted}} digits.
+- `z/Z++UdHKU` Venous insufficiency, unlike lymphedema, shows pruritus, varicosities, and {{c1::hemosiderin}} deposits.
+- `fe4TzsixRY` Myxedema is distinguished from lymphedema by dry rough skin, thinning hair, reduced sweating, and {{c1::yellowish}} skin.
+- `D3feh8GSIx` Only {{c1::75%}} of patients referred to a lymphedema specialist actually had lymphedema.
+- `oPSH+1FGNv` Lymphedema fluid has a protein content of {{c1::1 to 5 g/dL}}.
+- `nciWeDCkKx` In lower extremity lymphedema, examination includes the {{c1::perineum}}, since the disease often extends there.
+- `KiF3nuVb9F` In upper extremity lymphedema, examination includes the {{c1::chest wall}}, since the disease often extends there.
+- `2wCeOJUQXP` Fluid or solid predominance is assessed by asking whether the limb ever shrinks to {{c1::normal}} with compression or elevation.
+- `cWh9k+wdhP` The most widely used lymphedema assessment tool is circumferential measurement with {{c1::nonstretch flexible}} tape.
+- `HFjHlrs2SO` Fixed landmarks for circumferential measurement are the patella and ankle in the leg and the {{c1::radial styloid and elbow}} in the arm.
+- `MiECCW5dxC` The older definition of lymphedema as a {{c1::2 cm}} or greater increase in circumference has given way to limb volume.
+- `dsNI/5kHcR` The {{c1::truncated cone}} formula converts circumferential measurements to limb volume.
+- `6YUZ1jMqlp` A {{c1::10%}} volume change compared with the normal side is the cutoff for lymphedema.
+- `c3tbMe0dxK` By water displacement, an excess of {{c1::200}} mL in the arm defines lymphedema.
+- `q8tHrwnRqD` Lymphedema is mild under {{c1::20%}} excess limb volume, moderate at 20-40%, and severe over {{c2::40%}}.
+- `XHm0pPqTpl` The American Physical Therapy Association grades lymphedema as mild under {{c1::3 cm}} and severe over {{c2::5 cm}} of circumferential difference.
+- `g8R+irsex0` Cheng grading compares circumference at 10 cm above and below the elbow, 15 cm above and below the {{c1::knee}}, and 10 cm above the ankle.
+- `6qfE3smLPa` In Cheng grading, lymphoscintigraphy shows partial occlusion in grades 0 and I and {{c1::total}} occlusion from grade II on.
+- `KsIkB3iGJz` Cheng grade I lymphedema, a 10-19% circumferential difference, is managed with {{c1::LVA}}, liposuction, or decongestive physiotherapy.
+- `h7RVFK1Zef` Cheng grade IV lymphedema, over 40% circumferential difference, is managed with {{c1::Charles procedures and VLNT}}.
+- `8FjOgWxoDh` Perometry converts circumferential measurements at {{c1::3 mm}} intervals into a summed limb volume.
+- `FaasuoZdN+` {{c1::Water displacement}} is the standard for limb volume but is hard to use clinically.
+- `RaH3G93eIm` Volume measurements are more sensitive and specific than {{c1::circumference}} measurements.
+- `9VWKsS2Iq4` Bioimpedance spectroscopy measures {{c1::extracellular}} fluid, since its low-level current does not enter cells.
+- `80+VUqAZ4E` In bioimpedance spectroscopy, impedance to current {{c1::decreases::increases/decreases}} as extracellular volume increases.
+- `iP513dEuz3` Bioimpedance spectroscopy is used mainly for surveillance of {{c1::subclinical}} lymphedema in high-risk patients.
+- `cZpWxhCTmN` An L-Dex score of {{c1::7}} or higher now indicates clinical lymphedema.
+- `5/1LkOe6cW` Data from different limb measurement modalities {{c1::are not::are/are not}} interchangeable, so one tool is used consistently.
+- `wTsxg4ukgF` The standardized pitting test presses the thumb for 1 to 2 minutes in the arm and up to {{c1::3 minutes}} in the leg.
+- `6TsVv41J42` {{c1::Lymphoscintigraphy}} remains the standard imaging study for lymphatic function and drainage.
+- `tWmFX7cx4/` Lymphoscintigraphy is {{c1::96%}} sensitive and 100% specific for lymphedema.
+- `wVzSAamh35` Lymphoscintigraphy tracks a peripherally injected {{c1::Tc-99m}}-labeled tracer through the lymphatics into nodal basins.
+- `T8G3q0GLBW` On lymphoscintigraphy, dermal backflow and failure to reach a proximal nodal station within {{c1::45 to 60 minutes}} indicate lymphatic dysfunction.
+- `3AB2RpwL45` The lymphoscintigraphy transport index ranges from 0 when optimal to {{c1::45}} when lymph flow is compromised.
+- `/dUvuydhHM` Lymphoscintigraphy has poor resolution, about {{c1::1.5 cm}}, and exposes the patient to ionizing radiation.
+- `u7qB3V5Wxj` The sensitivity of lymphoscintigraphy for {{c1::early}}-stage lymphedema is low, 0.61.
+- `UWEfK9kNwO` Lymphoscintigraphy is generally {{c1::not::is/is not}} useful for planning lymphaticovenular anastomoses.
+- `o1pzKd1gam` After lymph node transplantation, lymphoscintigraphy can confirm {{c1::function}} of the transplanted nodes.
+- `GM0N4CMCEg` Contrast lymphangiography is rarely used because it is tedious and can {{c1::worsen fibrosis}}.
+- `islKcQZIsQ` MRI shows the extent of edema and {{c1::fat hypertrophy}} in the limb without ionizing radiation.
+- `cEeWXpdp14` The imaging study most helpful to confirm fibrofatty tissue hypertrophy in lymphedema is {{c1::MRI}}.
+- `RTCM8YLovX` The disadvantage of MRI in lymphedema is that it is static and gives no {{c1::functional}} information.
+- `HmcG1kajUc` MR lymphangiography delineates lymphatic channels with superior {{c1::resolution}} to lymphoscintigraphy.
+- `eUB70y3wju` MR lymphangiography uses {{c1::gadolinium}} injected into the web spaces.
+- `T3fewYzQfz` In MR lymphangiography, IV {{c1::ferumoxytol}} suppresses the venous signal so that only lymphatics appear.
+- `Ul8O3+rB/R` On MR lymphangiogram, lymphatic channels look {{c1::beadlike}}, whereas veins look smoother.
+- `JnU8I4pQQ/` Chronic lymphedema shows a {{c1::honeycomb}} pattern in the epifascial compartment on MRI and CT.
+- `a9MBlJ4VMX` ICG lymphography visualizes superficial lymphatic vessels with an optical tracer and a {{c1::near-infrared}} camera.
+- `kHUadgIxUY` The greatest limitation of ICG lymphography is its depth of penetration, limited to {{c1::2 cm}} beneath the skin.
+- `fvy3sIJwEj` On ICG lymphography, {{c1::linear}} channels are normal anatomy, and splash, stardust, and diffuse patterns mark progression.
+- `4akg2eHw9p` ICG dermal backflow patterns progress from splash to {{c1::stardust}} to {{c2::diffuse}}.
+- `C7S+waMprn` The ICG {{c1::splash}} pattern reflects valvular collapse between precollectors and collectors in early lymphedema.
+- `n0YfhY8Q0O` The ICG {{c1::stardust}} pattern reflects valvular damage with extravasation of lymph from vessels.
+- `hZDmYUDGD+` The ICG {{c1::diffuse}} pattern marks late irreversible lymphedema with severely damaged valves and stenosed channels.
+- `DtDgIA65Pl` Linear lymphatics on near-infrared imaging suit {{c1::LVA}}, whereas stardusting suits VLNT to that area.
+- `O0vReV15+7` Without MR lymphangiography, the imaging option to evaluate lymphatic anatomy is {{c1::near-infrared imaging}} in clinic.
+- `zs6NU+jiZL` ICG lymphography can be done in clinic for diagnosis and in the operating room to plan {{c1::lymphovenous bypass}}.
+- `m0xfQFR8aW` For lymphography, ICG is injected {{c1::intradermally}}, an off-label use of a drug approved for intravenous injection.
+- `jjm1lU2dUS` For lymphography, ICG binds preferentially to {{c1::HDL and LDL}} lipoproteins and emits near-infrared light.
+- `iv7Sp4BqVZ` ICG contains sodium iodide, so it is avoided in patients with {{c1::thyroid}} tumors or hyperactivity.
+- `lK4PkF9glf` For ICG lymphography of the limb, dye is commonly injected into the {{c1::second and fourth}} interdigital spaces.
+- `zzFLw2UuTB` Dark shadows crossing the lymphatics on ICG lymphography are superficial {{c1::veins}}, used to plan LVA incisions.
+- `8y3dldRm33` The optimal LVA site is at the border of the {{c1::linear}} and dermal backflow patterns on ICG lymphography.
+- `Z1MZIYNVpT` On ICG lymphography, normal arm lymphatics run along the course of the {{c1::cephalic}} vein.
+- `RNzlwTRimv` High-frequency ultrasound can locate lymphatic targets and appropriately sized {{c1::veins}} for lymphovenous anastomosis.
+- `pGrzQM/TVy` High-frequency ultrasound added to ICG gives {{c1::faster::faster/slower}} operative times for dissecting lymphatics and veins.
+- `n3A/HR5BLI` On ultrasound, lymph vessels appear {{c1::hypoechoic}}, intermittent, and misshapen.
+- `XqmfBKWpJS` On high-frequency ultrasound, nerves have a {{c1::honeycomb}} structure with a straight course.
+- `00JSGFbIp0` Among NECST lymphatic types, the {{c1::ectasis}} type is easiest to find on ultrasound and predicts better LVA results.
+- `DywfvcHsKr` Venous pathology must be evaluated and treated {{c1::first}} before physiologic lymphatic reconstruction.
+- `JqaWumTHHW` The most used lymphedema patient-reported outcome measure is the {{c1::LYMQOL}}.
+- `eumrZLpJ4V` A validated breast cancer-related lymphedema PROM is the upper limb lymphedema-{{c1::27}} questionnaire.
+- `dvISDm/AuA` Microscope-integrated laser tomography shows lymphatic {{c1::valves}} in almost half of cases, so they can be spared during LVA dissection.
+- `1Q2gcmPvxq` Photoacoustic imaging detects ICG-containing lymph vessels to a depth of about {{c1::2.5 cm}}.
+- `0NE/xLssBx` The most popular lymphedema staging system is that of the {{c1::International Society of Lymphology}}.
+- `Jfm0BbvbzB` ISL stage {{c1::0}} lymphedema is latent, with impaired lymph transport but no evident swelling.
+- `pdfbGlBzyq` ISL stage {{c1::1}} lymphedema is spontaneously reversible, with edema that resolves with limb elevation.
+- `j+73BIot2G` In ISL stage 2 lymphedema, limb elevation {{c1::does not::does/does not}} reduce the swelling.
+- `bk3OODDKJL` Pitting edema that does not improve with elevation, with no fibrotic skin change, is ISL stage {{c1::2}}.
+- `cBanxy4Aru` ISL stage {{c1::2}} is the most frequently encountered stage in clinical practice.
+- `XAXdE6/nV2` Late ISL stage II loses its pitting because of fibrosis and {{c1::lymphadiposal}} tissue deposition.
+- `UGCGhfJDSJ` ISL stage 3, lymphostatic elephantiasis, shows severe fibrosis and {{c1::trophic}} skin changes.
+- `f0tBViXX7M` A single lymphedematous limb can have more than one {{c1::ISL stage}} present.
+- `2QFf7fVwYA` ISL stage correlates {{c1::poorly::well/poorly}} with quality of life, limb volume difference, ICG stage, and bioimpedance.
+- `GKewbgFwnl` In the MD Anderson ICG classification, stage {{c1::1}} shows many patent lymphatic vessels with minimal, patchy dermal backflow.
+- `+QN7/5MRiC` In the MD Anderson ICG classification, stage 2 shows a moderate number of patent vessels with {{c1::segmental}} dermal backflow.
+- `jF0MNcoRer` In the MD Anderson ICG classification, stage 3 shows few patent vessels with {{c1::extensive}} dermal backflow.
+- `XxLUZI0PjN` In the MD Anderson ICG classification, stage {{c1::4}} shows no patent vessels and severe dermal backflow extending to the dorsum of the hand.
+- `v8zJq6l/iG` In ICG dermal backflow staging, stage I is a splash pattern around the axilla or groin, and stage {{c1::V}} is a diffuse pattern.
+- `1dMFmgVSM4` In ICG dermal backflow staging, stardust proximal to the elbow is stage II, distal to it stage III, and the entire limb stage {{c1::IV}}.
+- `r6aYXZuiTg` Clinical- and image-based lymphedema staging systems all describe the same disease, and choice among them is largely {{c1::personal preference}}.
+- `PLcxpxDMpE` The standard of care for lymphedema remains {{c1::conservative therapy}}, with surgery serving as an adjunct.
+- `IzmP8ARyHe` Lymphedema management begins with education on ideal body weight, exercise in a fitted garment, and {{c1::skin care}} with limb monitoring.
+- `55YF0EnRQd` A lymphedema patient who adheres to nonsurgical care with stable objective limb measures is likely to {{c1::stabilize}} the disease without surgery.
+- `aZY3qZ39x+` Even with aggressive nonsurgical therapy and full compliance, lymphedema {{c1::can::can/cannot}} still progress.
+- `4gDmhw4Djn` The four main components of active nonsurgical lymphedema management are compression, MLD, CDT, and {{c1::intermittent pneumatic compression}}.
+- `t5BRipBKqJ` The most appropriate initial management of newly diagnosed lymphedema is {{c1::elevation and compression}}.
+- `GR8tNSa6+w` The most common indication for lymphedema surgery is {{c1::failure of medical management}}.
+- `GiXGnC+cAM` Lymphedema surgery is indicated for loss of function, frequent infections, failed conservative care, and significant {{c1::psychological morbidity}}.
+- `JsLHHMO8W/` Recurrent lymphangitis with more than {{c1::three}} infections per year is an indication for lymphedema surgery.
+- `ZO8vVWgLs+` Lymphedema surgery has traditionally followed a failed {{c1::3- to 6-month}} trial of CDT, a timeframe that is arbitrary.
+- `21QlAFP+BW` Operative rather than nonoperative lymphedema therapy favors patients who cannot afford or tolerate rigorous therapy, {{c1::younger}} patients, and advanced disease.
+- `w0ke4Deg9N` {{c1::Compression garments}} are the mainstay of nonsurgical lymphedema management.
+- `nccgNVntTC` Lymphedema compression garments loosen over time, so replacing them every {{c1::3 to 6 months}} is the standard of care.
+- `cnNCOZf7EJ` Wearing over-the-counter compression garments overnight risks {{c1::ulceration}} and {{c2::deep vein thrombosis}}.
+- `k8j8b/cTBp` Compression garments may be removed while sleeping as long as the limb is {{c1::elevated}}.
+- `iVc5JsbhHM` Compression garment classes are class I 20-30, class II 30-40, class III {{c1::40-50}}, and class IV over {{c2::50}} mm Hg.
+- `qTjBaNgVlL` The factor most critical to compression garment effectiveness is a minimum pressure of {{c1::20 mm Hg}}.
+- `66JkrbK/2w` Compression in a lymphedema garment should be {{c1::graduated from distal to proximal}}.
+- `4N/8fTZOZw` Custom-fit compression garments {{c1::are not::are/are not}} better than off-the-shelf garments, provided a good fit is achieved.
+- `87Gs4sZ+1b` An open wound or infection {{c1::is not::is/is not}} a contraindication to wearing a compression garment.
+- `5o9C2B5xLs` Reductive-phase compression bandaging is avoided in known vascular disease, uncontrolled congestive heart failure, and {{c1::cellulitis}}.
+- `jNo3gpsogG` Intermittent pneumatic massage of a lymphedematous limb is deferred while the limb is {{c1::infected}}.
+- `FYfnE9B/AD` In upper extremity lymphedema, compression of {{c1::30}} mm Hg is typically sufficient to raise interstitial pressure.
+- `GO643pJn4y` Compression can reduce extremity volume by {{c1::25% to 60%}} depending on the device used.
+- `TCP3Q7RewU` Manual lymphatic drainage is massage that reroutes edema fluid toward areas with {{c1::functioning}} lymphatics.
+- `TrVoflklOv` Evidence supports MLD in the {{c1::early postoperative}} period after breast cancer surgery to prevent lymphedema progression.
+- `RzZs665e5m` Evidence for MLD efficacy in {{c1::moderate to severe}} lymphedema is less convincing.
+- `84JZvOadtd` ICG-guided MLD uses light massage to reveal patent vessels, then firmer massage to move dye through areas of {{c1::dermal backflow}}.
+- `twRq0uGI7S` {{c1::Complete decongestive therapy}} is the benchmark of conservative lymphedema treatment.
+- `vSzl0AE9bN` Complete decongestive therapy combines education, MLD, skin care, specialized exercise, and {{c1::multilayered compression bandaging}}.
+- `r+ymsS/RBr` Postmastectomy arm lymphedema with nonpitting edema, prior cellulitis, and normal BMI is first managed with {{c1::complete decongestive therapy}}.
+- `huC1dAzMcf` CDT has a reductive phase I and a {{c1::maintenance}} phase II.
+- `e1qBv1FPuX` The reductive phase of CDT lasts {{c1::3 to 8 weeks}}.
+- `LMA3UTZN0M` Phase I of CDT uses 24-hour compression bandaging with {{c1::nonelastic}} bandages.
+- `KT9dNcGvGs` In CDT, compression garments are fitted once the limb volume reduction is {{c1::stable}}.
+- `aBRCnC60qh` The maintenance phase of CDT includes {{c1::lifelong}} self-administered lymph drainage, exercise, skin care, and compression garments.
+- `TklmivMbc7` In CDT phase II, nonelastic appliances can be worn at night in {{c1::moderate to severe}} lymphedema.
+- `wvblcFXhkL` CDT disadvantages are reliance on physical therapy, high cost, and outcomes that depend on {{c1::patient compliance}}.
+- `9FtyHUrIsf` CDT {{c1::has not::has/has not}} been shown to significantly improve long-term volume reduction.
+- `rS7Nz/nMVl` CDT should be started early and is useful in lymphedema below ISL stage {{c1::III}}.
+- `cQJLIqbQYo` Intermittent pneumatic compression uses cuffs that inflate to squeeze the limb in a {{c1::distal to proximal}} direction.
+- `MkV1MGSFl9` IPC is usually reserved for {{c1::more severe}} lymphedema because the pump is hard to apply and immobilizes the patient.
+- `lteAutVHSv` Intermittent pneumatic compression reduces rates of {{c1::cellulitis}}, the need for MLD, and total lymphedema costs.
+- `yz+sp0w1ge` In pneumatic compression, tissue fibrosis from advanced lymphedema can impair {{c1::pressure transmission}}.
+- `q7rTJAWORV` The most appropriate initial treatment of new unilateral lower extremity lymphedema is {{c1::intermittent pneumatic pump compression}}.
+- `5K6lrSjdda` {{c1::Diuretics}} play no role in the treatment of lymphedema.
+- `ppFFKpAX5I` Coumarin, vitamin E, pentoxifylline, and NSAIDs {{c1::have not::have/have not}} shown efficacy in treating lymphedema.
+- `hihzr8aOm4` Benzopyrones such as coumarin bind interstitial proteins and induce macrophage {{c1::phagocytosis and proteolysis}}.
+- `ir5LgDFcIP` {{c1::Unna boots}} are used for venous stasis ulcers, not lymphedema.
+- `JqRuS7ivGh` Lymphedema skin care uses a {{c1::low pH}}, water-based lotion to prevent fungal infection.
+- `k+nERqEQQt` Experimental VEGF-C therapy for lymphedema is not indicated in cancer patients because it can promote {{c1::tumor growth}}.
+- `OjVBhjfV0Q` Low-level laser therapy may improve lymphedema volume and pain by stimulating new {{c1::lymph vessel}} formation and preventing fibrosis.
+- `8yS7qYToFg` Weight loss may help lymphedema by reducing {{c1::fatty acid}} flow through lymphatics and subcutaneous fat deposition.
+- `bmiSOr0dWl` A patient who gave up on conservative care after fat hypertrophy developed {{c1::should not::should/should not}} be immediately labeled noncompliant.
+- `5trMa0n1Zl` Prospective lymphedema surveillance programs give a {{c1::twofold}} increase in early detection compared with no surveillance.
+- `KvU/JHQ6Y5` Postoperative lymphedema surveillance measures both limbs for {{c1::3 to 5 years}} after cancer surgery.
+- `JTjAi8WY9F` Early nonsurgical interventions for lymphedema include programmed exercise, MLD, and {{c1::physiotherapy}}.
+- `BY/2ccI+Hf` After ALND with ILR, objective measures are taken at 4 to 6 weeks, then every {{c1::3 months}} for 2 years, then every 6 months for 2 years.
+- `PcHcp66M5/` Starting in 2024, the {{c1::Lymphedema Treatment Act}} improves insurance coverage for prescribed compression supplies.
+- `+ZQdyjgJ+Z` The first United States medical policy covering lymphatic surgery passed in {{c1::Massachusetts}} in 2019.
+- `okjhAxTZhx` Before lymphedema surgery, nonsurgical optimization is confirmed clinically by {{c1::minimal pitting}} on examination.
+- `5ug9XEuZja` The two families of lymphedema operations are {{c1::debulking}} and {{c2::physiologic}} procedures.
+- `sV6Ck6HixC` The greatest drawback of debulking lymphedema surgery is the need for {{c1::constant compression}} to sustain the volume reduction.
+- `L10KWzh80Y` In an optimized patient, a physiologic lymphedema procedure produces a {{c1::negligible}} change in limb volume.
+- `XZKgjVk3/v` Pitting edema indicates the need for a {{c1::restorative::restorative/reductive}} lymphatic procedure such as LVA or VLNT.
+- `8GLDlwAVor` Nonpitting lymphedema from fibroadipose tissue is treated with {{c1::reductive::restorative/reductive}} surgery, since a restorative procedure gives no benefit.
+- `bZgEKQDunO` In the Barcelona algorithm, pitting edema with no active lymphatic channels on imaging is treated with CDT and consideration of {{c1::VLNT}}.
+- `AiuGhsXfuX` Physiologic lymphedema surgery is most effective in early disease, before {{c1::fibrosis and excess adipose}} deposition.
+- `zb9/NCzANd` On lymphoscintigraphy-based selection, a nonfunctional lymphatic system is treated with {{c1::reductive}} surgery.
+- `k3fgK9KG6p` Many surgeons treat lymphatic dysfunction first and {{c1::debulking}} later.
+- `qTeclaZ7Zz` At the Boston center, patients with excess fibroadipose tissue are debulked first, with volumes stabilized over {{c1::1 to 2 years}} before physiologic surgery.
+- `OQOlRhWaIW` Choosing LVA versus lymph node transplant, a history of {{c1::infections}} leans the decision toward lymph node transplant.
+- `t2wIgFTCP0` Before lymphedema surgery, the multidisciplinary workup routinely includes MRI, lymphoscintigraphy, and {{c1::ICG lymphography}}.
+- `gbvusjQYU1` Debulking surgery {{c1::does not::does/does not}} treat the underlying lymphatic dysfunction.
+- `awt+AgVwa0` Lymphedema excisional procedures include liposuction, serial excision, the Charles procedure, and radical resection with preservation of {{c1::perforators}}.
+- `t/vr8H+DgI` Physiologic lymphedema procedures include lymphovenous anastomosis, vascularized lymph node transfer, and axillary vein {{c1::decompression}}.
+- `aAneygekFZ` Liposuction is the only method that can completely reduce a {{c1::nonpitting}} chronic lymphedema dominated by adipose tissue.
+- `YId3ecBVpz` For arm lymphedema refractory to compression and massage after breast cancer, the most appropriate procedure is {{c1::liposuction}}.
+- `FGsvcE8g+I` Severe primary leg lymphedema with nonpitting edema and adipose hypertrophy is treated with suction-assisted lipectomy and {{c1::compression garments}}.
+- `zkBD6A5NRR` Liposuction is generally the first-line operative treatment for {{c1::extremity}} lymphedema but does not work for penile or scrotal disease.
+- `yEFY0ifKkM` A brachioplasty alone {{c1::will not::will/will not}} improve arm lymphedema, but it can be an adjunct to liposuction.
+- `NnqY3Oq9o3` Liposuction for lymphedema is indicated for primary or secondary lymphedema with an excess volume of at least {{c1::10%}}.
+- `JwJA3w1+Aj` Before lymphedema liposuction, accepted residual pitting is about 4 to 5 mm in the arm and {{c1::5 to 6 mm}} in the leg.
+- `xS5ye7ypYV` Liposuction {{c1::should not::should/should not}} be done in a limb that pits markedly, since lymph can be removed conservatively.
+- `p8g9jcI9c7` On the lymphedema pitting test, pitting indicates lymph treated conservatively, and no pitting indicates {{c1::adipose tissue}} treated with liposuction.
+- `bwQwcjLf8D` Under controlled compression therapy, an excess volume plateau without pitting means the remaining excess is {{c1::adipose tissue}}.
+- `xuyOhFlKbp` Liposuction candidates have late ISL stage {{c1::II}} to stage III lymphedema refractory to decongestive therapy and garments.
+- `Hk6Dy1YsNh` Patients who cannot commit to {{c1::lifelong compression}} should not be offered liposuction, since fat hypertrophy will recur.
+- `T/yWc1HklD` Removing the arm compression garment for only {{c1::one week}} after lymphedema liposuction can cause significant arm edema.
+- `d9jQG7fWRP` In the Brorson technique, circumferential power-assisted liposuction of the distal limb is done {{c1::dry}} under a proximal tourniquet.
+- `hy7FDWPNg2` In the Brorson technique, the custom garment is applied {{c1::before}} tourniquet release, then the proximal limb is suctioned with tumescence.
+- `TDQAE1BYU2` After lymphedema liposuction, patients stay {{c1::2 to 4}} days as inpatients, until they can remove and replace garments themselves.
+- `Tt0FOlXc1u` Complications of lymphedema liposuction include transfusion, skin necrosis, self-limited paresthesia, and temporary {{c1::peroneal}} nerve palsy.
+- `Uqsx13FOAI` Brorson liposuction reduces excess arm lymphedema volume by {{c1::101% to 108%}}.
+- `rpUR/5GBbS` After lymphedema liposuction, the LYMQOL domain with the greatest improvement is {{c1::appearance}}.
+- `vJHLKQOPb8` After liposuction for postmastectomy lymphedema, the incidence of erysipelas fell by {{c1::87%}}.
+- `zC8K1nR47Z` Liposuction for lymphedema {{c1::does not::does/does not}} further reduce lymph transport.
+- `BJ06WmISes` After liposuction for arm lymphedema, long-term follow-up up to {{c1::21}} years has shown no recurrence.
+- `7HIBUPV3eU` Liposuction aspirate from nonpitting lymphedema after 24 hours of sedimentation contains {{c1::90% to 100%}} adipose tissue.
+- `Nm6+BM0/S8` Washing a made-to-measure compression garment {{c1::increases::increases/decreases}} its compression by shrinking it.
+- `ngozjcmMMI` The larger the diameter of the leg, the more compression is needed according to the law of {{c1::Laplace}}.
+- `9+73oqlsnd` After lymphedema liposuction, controlled compression therapy is a {{c1::lifelong, 24-hour}} garment regimen.
+- `Mi7J6aVmXG` For lymphedema liposuction, the tourniquet is inflated to 175 mm Hg in the arm and {{c1::275 mm Hg}} in the leg.
+- `FvfqOj/M1n` Proximal lymphedema liposuction above the tourniquet uses superwet infiltration in a {{c1::1:1}} ratio of infiltrate to aspirate.
+- `htfvcO1x63` During lymphedema liposuction of the leg, avoid the femoral triangle, popliteal fossa, and {{c1::ankles}}.
+- `CQcBght2c9` Before lymphedema liposuction, {{c1::DXA}} estimates the excess fat in the limb and the tumescent volume to infuse.
+- `dpPOtsuvO9` Lymphedema liposuction uses long {{c1::3- to 5-mm}} cannulas, with garments made preoperatively from the unaffected limb.
+- `b1aSyWXZTz` After lymphedema liposuction, the limb is kept in garments and elevated for {{c1::48 hours}}, then in continuous compression with elevation for 4 weeks.
+- `6we67uAPyt` After lymphedema liposuction with 24-hour garment compliance, complete volume reduction is achieved by about {{c1::1.5 years}}.
+- `JhVDe+Caeh` The Charles procedure excises all skin and soft tissue down to {{c1::muscle fascia}}, which is grafted with skin from the specimen.
+- `+N7dAW7/U0` The Charles procedure was first described in {{c1::1912}}.
+- `hvdyzm9IO1` After a Charles procedure, the patient remains at high risk for {{c1::cellulitis}} of the grafted tissue.
+- `482u9G2Ke0` The Charles procedure is typically reserved for severe lymphedema and limited to the {{c1::lower}} extremity.
+- `hZFNPXPB6e` In the modified Charles procedure, negative-pressure dressings follow debulking, with skin grafting by day {{c1::5 or 7}}.
+- `AQi33+DBJp` The most common complication of the Charles procedure is {{c1::suboptimal skin graft take}}, often from hematoma or seroma.
+- `AqG7jLTl73` After a Charles procedure, the skin grafts commonly become {{c1::hyperkeratotic}}.
+- `McEVZgIGkY` During a Charles procedure, the {{c1::sural}} and {{c2::common peroneal}} nerves are preserved.
+- `yWsDlBVKJc` After a Charles procedure, DVT risk is high because all venous blood is diverted into the {{c1::deep}} system.
+- `v1/o6J+64h` A Charles procedure is done only when the patient is free of {{c1::infection}}, since cellulitis raises the risk of graft failure.
+- `fY8ydbvY3g` Skin grafts in a Charles procedure should not be placed directly on {{c1::muscle fascia}}, which interferes with graft take.
+- `qkotVixwof` The {{c1::Sistrunk}} procedure excises full-thickness wedges of skin and subcutaneous tissue to fascia with primary closure.
+- `EbHyYOXKh2` In staged excision, the leg is excised in at least two operations about {{c1::3 months}} apart under thick skin flaps.
+- `qZ5x9VSGRv` In Homans staged excision, the {{c1::medial}} side is resected first because more tissue can be removed there.
+- `M1gPRSi3jj` For fibrotic nonpitting leg lymphedema failing conservative care, the operation of choice is {{c1::staged skin and subcutaneous excision}}.
+- `JaZKflpkcX` The {{c1::Miller}} procedure is a longitudinal medial excision of skin and subcutaneous tissue with layered closure and drains.
+- `mHONLq0Zmc` The primary benefit of a buried dermal flap for lymphedema is believed to be the {{c1::tissue excision}}, not the flap.
+- `FO7j624oIK` Lymphedema excision complications include dehiscence, lymphocele, skin necrosis, and worsening of distal lymphedema to the {{c1::foot}}.
+- `2ZvHJ4XXuJ` Satisfaction after limb-reducing lymphedema surgery is {{c1::63%}}, and 70% would choose it again.
+- `VpATG8XMpk` The two basic physiologic lymphedema operations are lymphovenous anastomosis and {{c1::lymph node transplantation}}.
+- `6JtEaTRD3R` In lymphovenous anastomosis, a lymphatic vessel is anastomosed to a {{c1::vein}} to bypass lymph into the venous system.
+- `lobNJpuXls` Lymphovenous anastomosis is typically an {{c1::outpatient}} procedure through small incisions.
+- `IomWaBvo0b` Lymphovenous bypass is most effective in {{c1::early-stage}} lymphedema, before extensive fibrosis of the lymphatics.
+- `JAvUIaKrah` LVA candidates need imaging showing {{c1::linear}} lymphatics, which are often present in earlier-stage lymphedema.
+- `TrdsXiZ/4l` Absence of linear patterns on ICG {{c1::is not::is/is not}} an absolute contraindication to lymphaticovenular bypass.
+- `E+lGpppwX7` In Cheng's algorithm, partial obstruction with functional lymphatics favors LVA, and complete obstruction favors {{c1::VLNT}}.
+- `LHRHGigKfX` For lymphovenous bypass, the vein is usually found first in the subdermal tissue, and the lymphatics lie deeper, just below the {{c1::superficial fascia}}.
+- `lWTutfPFAO` LVA is performed through small transverse incisions of {{c1::2 to 3 cm}} placed by targeted imaging.
+- `QwmMhWYPsZ` Lymphovenous anastomoses are sewn with {{c1::11-0 or 12-0}} nylon.
+- `W+e/YmwHDJ` Lymphatic vessels encountered during LVA measure {{c1::0.3 to 0.8 mm}}.
+- `HQjEAW88zG` In LVA, a {{c1::6-0}} nylon intravascular stent can be placed to prevent back-wall suturing.
+- `11xHUOeNRh` Patency of a lymphovenous anastomosis is confirmed by seeing {{c1::dye pass}} across the anastomosis.
+- `zoV0CgEl9L` A washout sign in the vein after lymphaticovenular bypass shows a patent anastomosis with a {{c1::favorable}} lymph-to-vein pressure gradient.
+- `w6oPwrl1Lp` Blood backflow into the lymphatic after LVA means venous pressure exceeds lymphatic pressure, risking anastomotic {{c1::thrombosis}}.
+- `o58uJXVq3O` A good LVA recipient vein shows {{c1::minimal backflow}} when cut, to prevent venous reflux into the lymphatics.
+- `9UWXXfsa51` When venous pressure exceeds lymphatic pressure, an {{c1::end-to-end}} lymphovenous anastomosis should not be done.
+- `l7La74F5aC` LVB configurations are named in a {{c1::lymphatic-to-vein}} convention, such as side-to-end, lambda, and octopus.
+- `jCk95+wPYo` A {{c1::Y-shaped}} venule allows both afferent and efferent lymphatic flow to drain into the same venule.
+- `5wjSWbX89P` For LVA in the leg, ICG is injected intradermally into the {{c1::first}} web space of the foot.
+- `6sPCWPhKD4` Good LVA sites are the dorsum of the foot and lower leg, and in the arm, the dorsum of the hand and the {{c1::forearm}}.
+- `k9zOadr08m` Healthy lymphatics for bypass are most likely found in the {{c1::distal}} limb, because lymphatic injury progresses proximal to distal.
+- `Oit+eE6yUK` Lymphaticovenular bypass may be done under {{c1::local}} anesthesia.
+- `3vXrDQ7ASG` After LVA, {{c1::56% to 85%}} of patients can discontinue or decrease the class of compression.
+- `wJSOIsZ5Hw` After lymphovenous bypass, the infection rate is {{c1::3.9%}} and lymphorrhea {{c2::4.1%}}.
+- `s04M9d8kjY` After lymphovenous anastomosis, all studies report a {{c1::decrease}} in postoperative infections.
+- `8z65/WlBfY` The final improvement in limb circumference and pitting after LVA can take up to {{c1::12 to 18 months}}.
+- `nWj2zTL3mm` After LVA for arm lymphedema, mean volume differential reduction rises from 33% at 3 months to {{c1::42%}} at 12 months.
+- `vciOhQvJNa` Outcomes of lymphovenous bypass are {{c1::inferior::superior/inferior}} in the leg compared with the arm.
+- `XvHjyu66Lc` Immediate distal-to-proximal compression after lymphovenous bypass can help ensure {{c1::patency}}, especially with mild venous back-bleeding.
+- `gplO+xUbL4` After lymphaticovenular bypass, patients are fitted for {{c1::30-40}} mm Hg garments at 3 or 4 weeks, when CDT resumes.
+- `skggO2gjQX` The ideal number of lymphovenous anastomoses per limb {{c1::remains debated}}.
+- `+CYesJd/N3` A systematic review of LVA for arm lymphedema reported over {{c1::90%}} improvement in objective measurements.
+- `QcSUb720EY` Reported LVA patency ranges from {{c1::0%}} at 3 weeks to 93% at 7 years.
+- `Tm+KIxJ5UL` LVA risks include bleeding, infection, dehiscence, anastomotic sclerosis, and {{c1::lymphocele}} often needing surgical ligation.
+- `el2h+dwPY5` LVA efficacy in {{c1::primary}} lymphedema is controversial, though harvesting node flaps in these patients risks donor lymphedema.
+- `zqjtKHB3fY` Supermicrosurgical lymphaticovenular bypass was first described by {{c1::Koshima}}.
+- `NkfrWj0yC7` A Barcelona cocktail combines breast reconstruction with groin node transfer to the axilla and {{c1::LVA in the forearm}}.
+- `fimjZhpSG5` Microsurgical lymphedema treatments achieve {{c1::less::more/less}} volume reduction than liposuction but gradually stop disease progression.
+- `uR8af6BGfC` After LVA in the leg, normal physical activity resumes after {{c1::3 weeks}}.
+- `1SuFshP471` In vascularized lymph node transplant, healthy nodes are moved as a {{c1::free tissue transfer}} with arterial and venous anastomoses.
+- `ddZDaheg7t` Compared with LVA, lymph node transplant needs a separate donor site, longer operative time, and an {{c1::inpatient}} stay.
+- `3A45yXaO/a` The two proposed VLNT mechanisms are a lymphatic {{c1::pump}} and stimulation of {{c2::lymphangiogenesis}}.
+- `U8tIvBQcFu` Transplanted lymph nodes stimulate lymphangiogenesis by delivering {{c1::VEGF-C}} to the recipient site.
+- `BatK9L1aeF` ICG injected into a lymph node flap drains out through the {{c1::flap vein}}, supporting an inherent lymphaticovenous connection.
+- `97eHsDUtPw` Lymph nodes placed in a dependent distal position act through a {{c1::catchment}} effect, shunting fluid to the low-pressure flap.
+- `KPpLBeng0o` Proximal VLNT placement in a prior dissection site allows {{c1::scar release}}.
+- `vThblyRjtl` Proximal versus distal VLNT placement shows {{c1::no::a/no}} significant difference in outcome.
+- `n0j9pjVmsx` VLNT responds better in the {{c1::upper::upper/lower}} extremity.
+- `1DfAph8saO` VLNT is generally considered for ISL stage {{c1::II to IV}} lymphedema, with earlier stages managed nonoperatively or with LVB.
+- `wD/AW1eitC` Patients with active {{c1::malignancy}} should not undergo VLNT.
+- `8EaMpMTcUO` Unlike LVB, VLNT {{c1::does not::does/does not}} rely on functional native lymphatic vessels.
+- `iXfKv89AkZ` Before VLNT, at least {{c1::3 months}} of active physical therapy is required to reduce limb fluid.
+- `nfQO2/UFFg` In advanced-stage lymphedema, VLNT gives {{c1::better::better/worse}} results than LVA.
+- `VMlfx39XvO` Where reported, {{c1::53% to 78%}} of patients discontinue conservative therapy after lymph node transplant.
+- `S1jwSdBXJV` In the randomized trial, lymph node transplant improved infection, function, and quality of life {{c1::more::more/less}} than conservative therapy alone.
+- `AUTYVcpiYj` VLNT flap loss rates in larger series are under {{c1::1%}}.
+- `KgJYIsU/F4` Objective results after VLNT are typically not seen until {{c1::1 year}} after surgery.
+- `bSPHCO1tJr` After VLNT, symptom and objective improvement ranges from {{c1::60% to 88%}}.
+- `idFy5kqlAI` In the upper extremity, common VLNT recipient sites are the axilla, elbow, and {{c1::wrist}}.
+- `2Y5HVSzBm8` For a wrist VLNT recipient site, the artery is the radial artery branch in the snuffbox and the vein is the {{c1::cephalic}} vein.
+- `XI0/2+tB21` At the medial elbow VLNT recipient site, the anterior recurrent ulnar artery and the {{c1::basilic}} vein are used.
+- `DichFfwT0c` In the axilla, VLNT recipient vessels are the {{c1::thoracodorsal or lateral thoracic}} vessels.
+- `laMxLTmZ7Z` At the dorsal ankle, the VLNT recipient vessels are the {{c1::dorsalis pedis}} vessels.
+- `7H2XIp65TK` Distal VLNT recipient sites such as wrist and ankle allow tension-free closure with a {{c1::skin paddle}}, but look displeasing.
+- `4UTDA1vSRD` A distal forearm VLNT recipient site requires excision of {{c1::fibrofatty}} tissue to make a pocket for the flap.
+- `Jg8sXFPlfv` Distal leg VLNT at the Boston center uses the {{c1::medial sural}} vessels, with resection of the overlying medial gastrocnemius head.
+- `JkzuPtwVAR` The preferred omental lymph node inset is a {{c1::flow-through}} configuration to the medial sural vessels.
+- `x402VuJ+GW` The Boston center prefers the {{c1::omental}} lymph node flap for its minimal donor lymphedema and immunogenic properties.
+- `o9b8LlFRDi` For lower extremity lymphedema, lymph nodes are traditionally harvested from the {{c1::upper torso}}.
+- `l0x5j+MkjQ` For upper extremity lymphedema, {{c1::ipsilateral supraclavicular}} nodes are usually not recommended as a VLNT donor.
+- `GMPdSxV+sU` The workhorse lower torso VLNT donor site is the groin flap, based on the {{c1::superficial circumflex iliac}} artery and vein.
+- `F4/H1JY4kX` Groin lymph node flap drawbacks are donor site lymphedema of the leg and a {{c1::short}} pedicle.
+- `mJDQ8lnDFT` Iatrogenic lower extremity lymphedema after groin lymph node harvest is about {{c1::1.6%}}.
+- `y7lXYR5yL5` Groin VLNT nodes lie just deep to {{c1::Scarpa}} fascia, lateral to the superficial inferior epigastric vessels.
+- `6+45/XO0AA` Groin nodes draining the leg, excluded from the flap, lie {{c1::medial}} to the superficial inferior epigastric vessels, deeper, and below the inguinal ligament.
+- `v6FK4q25Yp` In reverse lymphatic mapping, {{c1::technetium}} injected in the foot marks the leg sentinel nodes, while ICG in the abdomen marks flap nodes.
+- `iMvPsdwjPS` In groin reverse lymphatic mapping, the site is abandoned if flap technetium signal exceeds {{c1::30%}} of the leg sentinel node.
+- `08IjgdSbFq` The supraclavicular lymph node flap is based on the {{c1::transverse cervical}} artery and vein.
+- `NdVME2BHHU` The supraclavicular lymph node flap includes nodes from neck level {{c1::Vb}}.
+- `oF6y6viVO9` The supraclavicular flap lies in a triangle bordered by the external jugular vein laterally, the {{c1::sternocleidomastoid}} medially, and the clavicle inferiorly.
+- `InXUAs41Sf` During supraclavicular node harvest, the {{c1::omohyoid}} is divided, and the phrenic nerve is protected on the anterior scalene.
+- `+gDd+5M8+x` The {{c1::right::right/left}} neck is the preferred supraclavicular donor, to avoid the thoracic duct.
+- `rscwQteF9K` The major risk of supraclavicular node harvest is injury to the thoracic duct, the {{c1::phrenic}} nerve, and sensory nerves.
+- `5x+dkSiBQU` A chyle leak after groin or supraclavicular node harvest is typically managed with a {{c1::low fat}} diet.
+- `bJJepjgQpz` The lateral thoracic lymph node flap uses level {{c1::I}} axillary nodes, lateral and inferior to the pectoralis minor.
+- `4zWLd+Sxvr` The lateral thoracic lymph node flap risks arm donor lymphedema and sacrifice of terminal branches of the {{c1::thoracodorsal}} nerve.
+- `tv2NueGzep` Iatrogenic lymphedema after lateral thoracic node harvest is as high as {{c1::13%}}.
+- `QN0g5Pzpme` The lateral thoracic node flap is supplied by the lateral thoracic artery in {{c1::87.5%}} and the thoracodorsal artery in 12.5%.
+- `LEab0H/7Ve` The submental lymph node flap carries cervical level {{c1::Ia and Ib}} nodes on the submental artery.
+- `dJuLCKzN94` The main risk of submental lymph node harvest is injury to the {{c1::marginal mandibular}} nerve, with a visible scar.
+- `zsaaQWJx7W` Partial {{c1::platysma}} preservation during submental node harvest prevents marginal mandibular pseudoparalysis.
+- `RLukVmi3+I` Compared with the groin flap, the submental node flap has a {{c1::longer}} pedicle, larger vessels, and a thinner flap.
+- `5PHAsRW76j` The omentum itself has no lymph nodes but lymphatic {{c1::lakes}}, and the omental node flap rides on the gastroepiploic vessels.
+- `9WUUaUe6xW` Major risks of omental lymph node harvest are hernia, bowel injury, and {{c1::pancreatitis}}.
+- `AQXQtOce8Z` The omental lymph node flap can be {{c1::split}} into two flaps for multiple affected sites.
+- `/RdtV8kUp7` Neither intra-abdominal lymph node donor site offers a {{c1::skin paddle}}.
+- `igjX0dt9LA` The jejunal mesenteric lymph node flap is based on branches of the {{c1::superior mesenteric}} vessels.
+- `euPKYjdgku` Mesenteric lymph nodes for transfer are found within the proximal {{c1::third}} of the jejunal mesentery.
+- `wu/+jQA6VD` Intraoperative ultrasound on the back table confirms the {{c1::lymph nodes}} in a harvested omental flap.
+- `gj2xJE2VKF` The most common VLNT combined with autologous breast reconstruction is the superficial {{c1::inguinal}} node flap with a DIEP flap.
+- `mKvay/lIOo` When DIEP flap and groin nodes are combined, a second {{c1::venous}} anastomosis of the superficial circumflex iliac vein goes to the axilla.
+- `e4Tain4O63` For combined breast reconstruction and groin nodes, a {{c1::contralateral}} flap lets the nodes reach the axilla.
+- `/qMnHlizoT` CT angiography for inguinal node harvest targets the most {{c1::cranial and lateral}} nodes, avoiding caudal nodes that drain the leg.
+- `ZuazJLqzkE` After breast reconstruction with VLNT, direct pressure and massage of the {{c1::axilla}} are avoided.
+- `yfwTY/eGI2` Axillary vein compression by scar can be treated by scar release at the time of axillary {{c1::VLNT}}.
+- `1GQEYx+96M` Distally transferred lymph node flaps may need {{c1::no}} postoperative compression garment.
+- `f0Q4/kEtPA` Frequent upper extremity cellulitis {{c1::is not::is/is not}} a contraindication to VLNT and can be an indication for it.
+- `8qb4AaUqez` Extensive lipomatous change on MRI makes a patient a {{c1::poor}} candidate for vascularized lymph node transfer.
+- `TMwBE/U5uo` VLNT complications include donor lymphedema, lymphorrhea, flap failure, and lymphedema {{c1::recurrence}}.
+- `hyb7PKtrmZ` Lymph vessel transplantation, first reported by {{c1::Baumeister}}, harvests ventromedial thigh lymphatics as interposition grafts.
+- `MbHJaXdisd` Immediate lymphatic reconstruction bypasses severed lymphatics into a {{c1::vein}} right after nodal dissection.
+- `lV0bcHThE3` LYMPHA stands for {{c1::lymphatic microsurgical preventive healing approach}}.
+- `NjZ8p2+IOY` LYMPHA reduces lymphedema rates after axillary dissection by at least {{c1::50%}}.
+- `tyrShASVQt` Lymphedema incidence after LYMPHA is as low as {{c1::2.1%}} in a systematic review.
+- `uOUt338Vqp` Immediate lymphatic reconstruction is not limited to breast cancer and is used in {{c1::melanoma}} and gynecologic cancers.
+- `7xeZ7Tafw5` In LYMPHA, blue dye is injected in the medial proximal arm for axillary {{c1::reverse mapping}} of arm lymphatics.
+- `FbfSngifsy` LYMPHA anastomoses are typically done by a {{c1::telescope}} method or direct end-to-end.
+- `4a7KRtB+sg` In immediate lymphatic reconstruction, recipient veins are most often branches of the {{c1::thoracodorsal}} system.
+- `drT6DhI3/E` In the Campisi technique, lymphatics are drawn into the recipient vein with a {{c1::U-stitch}}.
+- `iAu+OezK4b` Transient edema after LYMPHA appears more than {{c1::2 weeks}} after surgery and resolves within 6 months.
+- `D/itz/yWfm` ILR results need caution because lymphedema incidence after axillary dissection peaks at {{c1::2 years}}, beyond most follow-up.
+- `1rZxX8+dnR` Rerouting lymph from near a proximal tumor raises {{c1::oncologic}} concern with ILR, as in groin ILR for leg melanoma.
+- `5NChn45JVq` At the Boston center, all breast cancer patients having ALND get preoperative ICG lymphography and {{c1::ILR}}.
+
+## Flags
+
+- Needs.Review `WgCPDwNFSt`
+- Needs.Review `fCfi+4b0Hf`
+- Needs.Review `XvHjyu66Lc`
+- Needs.Review `1DfAph8saO`
+- note: Run 2026-10-12/13 under Card Instructions v15: new chapter run for Grabb ch112 (lymphedema) with Grabb ch70 (breast cancer-related lymphedema) included by the user's choice; ch70 facts carry the ch070 tag beside the ch112 primary tag.
+- note: The pressure-injury update run that had used the 112 slot was archived (chapters/plans/_archive_ch112_pressure_injury/), not moved or rebuilt, per the user's instruction to ignore it.
+- note: Neligan V1 Table 28.1 lists FOXC2 under lymphedema-distichiasis and GJC2 under Meige disease, whereas Grabb and Janis link Meige disease to FOXC2. Carded per Grabb and Janis with the Neligan table on the card.
+- note: Neligan gives lymphedema after radiation alone as under 7%, Grabb gives 11%. Grabb figure carded.
+- note: Post-LVA compression conflicts: Grabb ch112 immediate distal-to-proximal compression, Grabb ch70 none for 1 month, Neligan both practices, Operative Techniques P4-34 no garment. Card tagged Needs.Review.
+- note: Compression in infection: in-service says infection is not a contraindication to a garment, Grabb ch70 avoids reductive bandaging in cellulitis, Michigan defers pneumatic massage while infected. Recorded as CONFLICT lines.
+- note: MLD efficacy: Brorson (Neligan V4 ch3.5) reports no effect on excess volume, Grabb ch112 supports early postoperative MLD. Recorded as a CONFLICT line.
+- note: Garment replacement: Grabb ch112 every 3 to 6 months, Grabb ch70 every 4 to 6 months after liposuction, Brorson garment life span 3 to 6 months.
+- note: IPC: Grabb ch112 reserves it for severe disease, Neligan V5 calls pumps most effective early, and the in-service keys IPC as initial treatment of new leg lymphedema. Recorded as a CONFLICT line.
+- note: ICG web-space injection: Operative Techniques P7-45 uses the first web space of the foot (first and fourth of the hand), Neligan V4 ch3.2 the second and fourth interdigital spaces, Flaps ch8 the first and second web spaces of the foot for reverse mapping.
+- note: In-service rationale spells the drug class benzopyrenes; the class is benzopyrones (coumarin is 1,2-benzopyrone). Stem uses benzopyrones with an Extra note.
+- note: Lymphatic malformation items in the in-service lymphedema deck and the Hoppe review belong to the vascular anomalies chapter and were not carded here.
+- note: Flaps and Reconstructive Surgery ch8 PDF has no embedded images, so its figures are omitted; a few of its text facts (reverse lymphatic mapping thresholds, injection sites) are carded with a [Flaps Ch. 8] token and no Flaps cross-tag, as for earlier chapters.
+
+## Figure coverage
+
+Scope: grabb 112, grabb 70, janis 69, prs 26, neligan V1-28, neligan V4-3.1, neligan V4-3.2, neligan V4-3.3, neligan V4-3.4, neligan V4-3.5, neligan V5-47, optech P4-34, optech P7-45, optech P7-46, optech P7-47, optech P7-48, flaps 8, netter 7, netter 407, netter 475
+
+140 figures indexed | 106 on a card | 34 omitted | 0 existing chapter notes without an image
+
+- omitted `neligan5_4:V4-3.1:3.1.1`: historical illustration of early lymphatic anatomy, no testable sign, step or structure beyond what the anatomy figures show
+- omitted `neligan5_4:V4-3.5:3.5.1`: before and after photographs of one arm liposuction case, a case result with no sign or step
+- omitted `neligan5_4:V4-3.5:3.5.2`: before and after photographs of leg liposuction cases, case results with volumes only
+- omitted `neligan5_4:V4-3.5:3.5.3`: photograph of one primary lymphedema leg before and after liposuction to the tourniquet, a case result
+- omitted `neligan5_4:V4-3.5:3.5.4`: case photographs of one leg treated with liposuction after failed LVA and flap, a case course
+- omitted `neligan5_4:V4-3.5:3.5.9`: before and after photographs of one patient treated with compression and liposuction, a case result
+- omitted `neligan5_4:V4-3.5:3.5.10`: MRI images of one patient before and after treatment, a case result whose point (fat on MRI) is carded from the text
+- omitted `optech3:P4-34:3`: before and after photographs of one LVA case with reduction rates, a case result
+- omitted `optech3:P4-34:4`: before and after photographs of one submental VLNT case, a case result
+- omitted `optech3:P4-34:5`: photographs of one groin VLNT case, a case course
+- omitted `optech3:P4-34:6`: before and after photographs of one submental VLNT case, a case result
+- omitted `optech3:P7-48:T1`: positioning photograph of the limb on a hand table, no testable step
+- omitted `optech3:P7-48:1`: before and after photographs of two liposuction cases with DXA volumes, case results
+- omitted `flaps2:8:8.1`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.2`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.3`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.4`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.5`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.6`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.7`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.8`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.9`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.10`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.11`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.12`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.13`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.14`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.15`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.17`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.18`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.19`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.20`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.22`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+- omitted `flaps2:8:8.23`: the Flaps PDF page carries only the caption, no image is embedded (pdfimages finds none), so the figure cannot be extracted
+
+## Table coverage
+
+Scope: grabb 112, grabb 70, janis 69, prs 26, neligan V1-28, neligan V4-3.1, neligan V4-3.2, neligan V4-3.3, neligan V4-3.4, neligan V4-3.5, neligan V5-47, optech P4-34, optech P7-45, optech P7-46, optech P7-47, optech P7-48, flaps 8
+
+21 tables indexed | 21 on a card | 0 omitted
+

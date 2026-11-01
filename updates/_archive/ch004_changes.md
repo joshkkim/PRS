@@ -1,0 +1,509 @@
+# Chapter 4 - Principles of Flap Design and Application: update log (2026-10-10)
+
+New cards: 22 | existing notes updated: 355 | text corrected: 0 | figures added: 203
+
+## Significant changes to existing cards (Text / Extra rewritten)
+
+none
+
+## Additive updates (source fields, figures, tags)
+
+- `uy8u$ZYQrm` +Janis, Additional (tags: Flaps (026)_Grafts_Flaps_and_Microsurgery) - For a Z-plasty, a lateral limb angle of 45º corresponds to a {{c1::50}}% gain of length in
+- `JSzad>DTw5` +Michigan, Additional (tags: Flaps (026)_Grafts_Flaps_and_Microsurgery) - For a Z-plasty, {{c1::60}}º is the most effective, lengthening the central limb without pl
+- `n1tLtXevzN` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Maximal contracture release occurs when the {{c1::central limb}} of the Z-plasty is drawn 
+- `NPo+TlvVqL` +Additional (tags: Flaps) - Mathes and Nahai type {{c1::IV}} muscles include the {{c2::sartorius}} and {{c2::tibialis 
+- `4yyHHIbPsq` +Additional (tags: Flaps) - Prelamination implants a device or other tissue type into a flap before transfer {{c1::wit
+- `kTD1rRtU/Y` +Michigan, Additional (tags: Flaps) - Mathes and Nahai type {{c1::III}} muscles include the {{c2::rectus abdominis}} and {{c2::g
+- `PR5EiSXmWy` +Michigan, Additional (tags: Flaps) - Mathes and Nahai type {{c1::V}} muscles include the {{c2::latissimus dorsi}} and {{c2::pec
+- `yKeZ7U71kl` +Janis (tags: (090)_Soft-Tissue_Coverage_Of_The_Hand_And_Upper) - The lateral arm flap is based on the {{c1::posterior radial collateral}} artery, and the r
+- `u|jLcvX1ZX` +Michigan, Janis, Additional - {{c1::Local}} flaps are comprised of adjacent tissue used to close defects that are large 
+- `0G09!$y8{` +Janis, Additional (tags: (006)_Grafts_and_Flaps) - {{c1::Advancement}} flaps are unidirectional tissue placement into a defect by stretching 
+- `hAwIz#>Q^S` +Grabb, Additional - {{c1::Rotational}} flaps are {{c2::semicircular}}, with the leading edge rotated about a p
+- `Ex`H-a`+Ye` +Grabb, Janis - {{c2::Transposition}} flaps are rotated {{c1::laterally}} about a pivot point into an imme
+- `lI[m8*DIOP` +Grabb - For transpositional flaps, the maximal possible arc of movement is {{c1::90}} degrees.
+- `I8}<tD/T?^` +Grabb, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - A Z-plasty is a type of {{c1::transpositional}} flap.
+- `c:x/;T<iRL` +Michigan, Janis, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - For a Z-plasty, the {{c1::three limbs}} must be of equal length; the two {{c2::lateral-lim
+- `MGl3_,Ll~T` +Janis, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - For a Z-plasty, a lateral limb angle of 30º corresponds to a {{c1::25}}% gain of length in
+- `sU]:px=wo,` +Janis, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - For a Z-plasty, a lateral limb angle of 60º corresponds to a {{c1::75}}% gain of length in
+- `iD4a`p7He~` +Michigan, Janis, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - For a Z-plasty, a lateral limb angle of 75º corresponds to a {{c1::100}}% gain of length i
+- `Ol~cN~Ip%?` +Michigan, Janis, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - For a Z-plasty, a lateral limb angle of 90º corresponds to a {{c1::120}}% gain of length i
+- `ltC[j~es~l` +Additional - According to Cormack-Lamberty definition of fasciocutaneous flaps, type {{c1::A}} has an m
+- `L&dpg)yI/Z` +Additional - According to Cormack-Lamberty definition of fasciocutaneous flaps, type {{c1::B}} has a si
+- `cO/BO*n]r4` +Additional - According to Cormack-Lamberty definition of fasciocutaneous flaps, type {{c1::C}} has mult
+- `I2`|9y<@zE` +Additional - According to Cormack-Lamberty definition of fasciocutaneous flaps, type {{c1::D}} is compo
+- `l_G~|S^QYN` +Janis, Additional - Bringing fascia with a flap inherently increases the {{c1::blood supply}}.
+- `n[g>{IE(eA` +Janis, Additional (tags: Flaps) - When there is concern for flap failure, one of the first steps is to {{c1::release sutures
+- `H3+1_+!ev)` +Janis, Additional (tags: Flaps) - In the setting of flap failure, when suture release is ineffective, the next step is {{c1:
+- `nn+I,bOJ-X` +Additional (tags: Flaps) - Operative exploration for flap failure with large named vessels may include reopening and 
+- `l?CJ!{Xk>t` +Additional (tags: Flaps) - Operative exploration for free flap complications should investigate {{c1::anastomotic iss
+- `IW>uDOVbEY` +Additional (tags: Flaps) - If operative exploration for a failed flap suggests vessels and anastomoses are patent, th
+- `NFDXHWYvNy` +Additional (tags: Flaps) - In flap failure, inadequate venous drainage can be addessed by {{c1::supercharging veins}}
+- `tyJM[:%4Ww` +Additional (tags: Flaps) - In flap failure, the flap may be allowed to bleed by {{c1::deepithelization}} and applicat
+- `n=|iOXO)|8` +Additional (tags: Flaps) - In flap failure, the flap may be allowed to bleed by {{c1::medicinal leeches::organism}}.
+- `yN6`A6oAA~` +Additional - For a rotational flap, the line of greatest tension lies between the {{c1::pivot point}} a
+- `csZHD68Gaw` +Michigan, Additional - At their most basic essence, flaps are a body of tissue with {{c1::their own blood supply}
+- `+FKy/+xPPT` +Additional - {{c1::Sushruta}} documented the first flap (around 800 BC) in the {{c2::Sushruta Samhita}}
+- `GK0F84owXJ` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The {{c1::Indian}} method of nasal reconstruction uses a pedicled {{c2::forehead}} flap.
+- `yu4MVfuMVX` +Michigan, Grabb, Additional (tags: (004)_Flaps) - Early flaps were designed with the tenet that flap length could not be greater than {{c1::
+- `O6b5cZQulg` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - {{c1::McGregor}} described both the {{c2::forehead}} flap and the {{c2::groin}} flap.
+- `2q7itiVtwq` +Janis, Additional (tags: (005)_Perforator_Flaps) - Surgeons moved from muscle flaps to perforator flaps because of donor {{c1::muscle deficit
+- `oWteYuiGUQ` +Janis, Additional (tags: (005)_Perforator_Flaps) - Perforator flaps leave the donor muscle intact with preserved {{c1::innervation}} and {{c1
+- `SlFtTBESfK` +Grabb, Additional - Flaps are named and classified by flap {{c1::content}}, {{c1::blood supply}}, method of {{
+- `z1EXKfVM2T` +Janis, Additional (tags: (004)_Basics_of_Flaps) - The plastic surgeon's mantra for flap selection is to {{c1::replace like with like}}.
+- `hOCIW/tTEw` +Janis, Additional (tags: (004)_Basics_of_Flaps) - The first step toward flap selection is evaluating {{c1::what is missing in the defect}} -
+- `HPef5kK1BN` +Michigan, Grabb, Additional (tags: (004)_Flaps) - Flaps containing only skin and subcutaneous tissue are termed {{c1::cutaneous}} flaps.
+- `/bNAhEG7MF` +Additional - Selection of cutaneous flaps considers skin {{c1::quality}}, {{c1::thickness}}, and {{c1::
+- `dni0NP2hGy` +Grabb, Additional - Including fascia in a flap improves vascularity by incorporating the {{c1::prefascial}} an
+- `GJLN61D5bY` +Additional - {{c1::Fascial}} or {{c1::adipofascial}} flaps are raised without overlying skin and can be
+- `OxjVriKEfo` +Janis, Additional (tags: (032)_Microtia (026)_Grafts_Flaps_and_Microsurgery) - The {{c1::temporoparietal fascia}} flap for ear reconstruction is pliable and thin enough 
+- `+YIVj2QYKF` +Additional - {{c1::Dynamic}} muscle flaps provide volitional movement where muscle or nerve has been sa
+- `7KWLeLtlr/` +Additional - The {{c1::temporalis}} muscle can be transferred regionally to provide dynamic smile recon
+- `bRxM49x1S5` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Innervated free {{c1::gracilis}} muscle flaps are harvested with their branch of the {{c2:
+- `l1gKJMQl63` +Additional - Flaps containing bone are known as {{c1::osseous}} flaps; with a skin paddle they are {{c2
+- `I4pL+u/if+` +Additional (tags: (006)_Grafts_and_Flaps) - {{c1::Fibula}} flaps based on the {{c2::peroneal}} artery are a common source of vasculari
+- `IeTjJwFa8S` +Additional - Flaps carrying lymphatic nodes and vessels are known as {{c1::vascularized lymph node tran
+- `0u5OHCBhgH` +Additional - {{c1::Omental}} flaps are a source of vascularized lymph node transfer.
+- `W5Dos839mT` +Grabb, Additional - The random-flap limit of three times the base width is the {{c1::3:1 rule}}.
+- `xGPklQWdN8` +Grabb - Random pattern flap length is limited to about {{c1::2:1}} in the lower extremity and up t
+- `Y1HoKiIN54` +Grabb - Most, but not all, small local cutaneous flaps are based on {{c1::random}} blood supply.
+- `QbAEuMZJte` +Grabb, Additional - A {{c1::peninsular}} flap has skin and vessel intact in the pedicle, whereas an {{c2::isla
+- `g/JW5N5oK8` +Additional (tags: (006)_Grafts_and_Flaps) - The size of an axial flap is limited only by the vessel's {{c1::angiosome}}.
+- `UKNPnbhePc` +Janis, Additional (tags: (005)_Perforator_Flaps) - Taylor and Palmer proposed approximately {{c1::40}} angiosomes in the body.
+- `pc8Y5M/uNl` +Additional - A single source vessel may supply {{c1::multiple}} angiosomes.
+- `B6uqvrT7vb` +Additional - A {{c1::perforasome}} is the territory of tissue supported by a single {{c2::perforator}}.
+- `DUVB9zcsQR` +Additional - Each perforasome is connected to adjacent perforasomes by {{c1::linking}} vessels, which a
+- `LwNNIAzCrI` +Additional - In essence, multiple {{c1::perforasomes}} compose the {{c2::angiosome}} of a source vessel
+- `SFZEh13kXZ` +Additional - Zones of high perforator density on the body are called {{c1::hot spots}}; areas of lower 
+- `ArJsOMHdBs` +Janis, Additional (tags: (004)_Basics_of_Flaps) - {{c1::Ponten}} (1981) showed that including fascia in a flap increases its {{c2::blood sup
+- `mqb6VtIErb` +Additional - Fasciocutaneous flaps were first classified by {{c1::Cormack and Lamberty}} based on the p
+- `oQyn+t/7k3` +Janis, Additional (tags: (005)_Perforator_Flaps) - {{c1::Nakajima}} grouped fasciocutaneous flaps by the {{c2::path}} and {{c2::tissue}} the 
+- `5w9FE7Qh7Y` +Janis, Additional (tags: (004)_Basics_of_Flaps (005)_Perforator_Flaps) - Modern discussion simplifies perforators into {{c1::direct cutaneous}}, {{c1::septocutaneo
+- `KYBaNTyCEu` +Janis, Additional - Indirect perforators may traverse intermediary {{c1::nerve}}, {{c1::vein}}, {{c1::bone/per
+- `Ov9GrspuLK` +Janis, Additional (tags: (004)_Basics_of_Flaps) - The {{c1::musculocutaneous}} (indirect) type is the most common perforator supplying perfo
+- `UFxE/tkNWw` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - {{c1::Mathes and Nahai}} (1981) classified muscle flaps by {{c2::type of vascular supply}}
+- `zLtxj2Zs63` +Michigan, Additional (tags: (004)_Flaps (026)_Grafts_Flaps_and_Microsurgery) - Muscle flaps are classified by the type of vessel supplying them and whether that vessel c
+- `pWmUshZf+o` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Mathes and Nahai type {{c1::II}} is the most common type of muscle in the body.
+- `QlIN587R5g` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Mathes and Nahai type {{c1::III}} muscle flaps can survive on {{c2::either pedicle alone}}
+- `o5kS65cGoa` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - In a Mathes and Nahai type IV muscle, each segmental pedicle supplies only {{c1::a portion
+- `sio9IQE2o2` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Mathes and Nahai type {{c1::V}} muscle flaps can survive on their {{c2::segmental pedicles
+- `3ydmd8w+bC` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The difference between a Mathes and Nahai type {{c1::II}} and type {{c1::V}} muscle is whe
+- `0PfoojgR8k` +Michigan, Additional - Mathes and Nahai type {{c1::I}} muscles include the {{c2::gastrocnemius}} and {{c2::tensor
+- `b8caKhzYgu` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Mathes and Nahai type {{c1::II}} muscles include the {{c2::soleus}}, {{c2::gracilis}}, {{c
+- `uZKnQHwhYz` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery (006)_Grafts_and_Flaps) - Mathes and Nahai fasciocutaneous type {{c1::A}} examples: the {{c2::temporoparietal fascia
+- `CncICt6Khi` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The Mathes and Nahai fasciocutaneous type {{c1::B}} example is the {{c2::radial forearm}} 
+- `dubCHGtUkC` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery (005)_Perforator_Flaps) - The Mathes and Nahai fasciocutaneous type {{c1::C}} example is the {{c2::anterolateral thi
+- `wh55ny70ij` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery (006)_Grafts_and_Flaps) - Mathes and Nahai fasciocutaneous type {{c1::A}} and {{c1::B}} pedicles are relatively cons
+- `arvrHf+74z` +Janis, Additional (tags: (004)_Basics_of_Flaps) - A fasciocutaneous flap pedicle can be lengthened by {{c1::tracing perforators back to the 
+- `qIOTiOWuq1` +Additional - {{c1::Fascia-only}} flaps are advantageous because the donor site can be closed primarily.
+- `yG0X2FkxHs` +Additional - Fascial flaps are indicated when secondary procedures are anticipated beneath the flap bec
+- `97F/vRvQTI` +Additional - Muscle flaps are indicated when a {{c1::bulkier}} reconstruction is needed, to eradicate {
+- `Bccs3ifPmg` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - A {{c1::pedicled}} flap remains attached to its vascular supply; a {{c2::free}} flap has a
+- `FEnNf8zi/r` +Grabb, Additional - The more {{c1::isolated}} the vascular pedicle is from surrounding soft tissue, the greate
+- `BbavjJ6dFe` +Additional - For pedicled flap selection, it is crucial to accurately estimate the {{c1::reach}} of the
+- `Ok86mHknsa` +Additional - Free flaps remove the limitation of flap {{c1::reach}}, offering flexibility in movement a
+- `m5qEQwVtnB` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Classically flaps are raised on {{c1::anterograde}} arterial flow, but some are based on {
+- `UREQY3xeI2` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The reverse radial forearm flap is based on flow from the {{c1::ulnar}} artery across the 
+- `hyNbz3xgAU` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Reverse-flow flaps succeed without a named venous drainage because the {{c1::venae comitan
+- `u+pb0sYpZI` +Additional - The delay phenomenon applies a {{c1::sublethal}} amount of ischemia, which dilates the rem
+- `xP6a9i6eSs` +Michigan, Additional (tags: (005)_Perforator_Flaps) - Delay of a pedicled TRAM flap ligates the {{c1::superficial}} and {{c1::deep inferior epig
+- `w6nsdoHxxw` +Additional - Vascular delay causes {{c1::hyperplasia}} and {{c1::hypertrophy}} of the vessel walls duri
+- `5dW4Pl63Ai` +Additional - After delay, transected sympathetic nerves release {{c1::norepinephrine}}, causing vasocon
+- `o/000I2MJ3` +Additional - With delay, choke vessels reorient along the {{c1::long}} axis of the flap, enhancing bloo
+- `RoaiOlLKan` +Additional - During late ischemia after delay, prostaglandin {{c1::E2}} (a vasodilator) increases while
+- `j+hD6O/gOM` +Additional - The interval between delay and the definitive procedure is usually {{c1::2 weeks}}.
+- `2obMX2D6SC` +Additional - The single most important factor in the delay phenomenon is the {{c1::magnitude of the isc
+- `7jS5f3IJPq` +Additional - An {{c1::effective}} delay technically divides all collateral circulation to the tissue ex
+- `/xthuh+hzr` +Additional - Balancing delay against ingrowth from the recipient bed, the optimal delay duration is {{c
+- `LyKfhKHVUg` +Grabb - Functionally significant vascular connections between a flap and its recipient bed are evi
+- `parxYpJYl9` +Grabb - Division of a flap pedicle at 3 weeks may be unsafe if the recipient bed is {{c1::ischemic
+- `hKb8zxOl9f` +Additional - Turbocharging siphons flow from a vessel already {{c1::intrinsic}} to the flap territory, 
+- `AHze/U4jYV` +Additional - {{c1::Composite}} flaps are the most commonly used compound flaps.
+- `YSK7hCLeSB` +Additional - {{c1::Conjoined}} flaps are connected through a common physical boundary but are too large
+- `LXq5fF+xdk` +Additional - With perforasome theory, any flap harvested on {{c1::multiple perforators}} could be consi
+- `4+NG9+M4/N` +Additional - {{c1::Chimeric}} flaps, also called {{c1::polyflaps}}, are multiple independent flaps trac
+- `RT+0fm/IuV` +Additional - The most common source of chimeric flaps is the {{c1::subscapular}} vessel system, which f
+- `14mYasweTH` +Additional - Chimeric flaps usually come from the {{c1::subscapular}} or {{c1::circumflex femoral}} art
+- `asVfDI2Mcl` +Janis, Additional (tags: (004)_Basics_of_Flaps) - Conjoined flaps require a body of tissue supplied by {{c1::two}} major blood vessels.
+- `y9I24EEL7g` +Grabb, Additional - Flaps can come from {{c1::local}}, {{c1::regional}}, or {{c1::distant}} tissues.
+- `yDgHPDl0Qv` +Grabb, Janis, Additional (tags: (004)_Basics_of_Flaps) - Flap movement is classified as {{c1::rotation}}, {{c1::advancement}}, and {{c1::transposit
+- `YzAv93N7Sc` +Grabb, Janis, Additional (tags: (004)_Basics_of_Flaps) - Flap transfer methods: advancement, transposition, rotation, {{c1::interpolation}}, {{c1::
+- `j6Vy58VcnC` +Additional - Local flaps can be islandized on a small perforator, but islandized flaps are more commonl
+- `HOpFjp22Ch` +Additional (tags: (006)_Grafts_and_Flaps) - Advancement flaps are moved by sliding or stretching toward the defect in one direction an
+- `n7qM+LwdRe` +Additional (tags: (006)_Grafts_and_Flaps) - {{c1::Burow}} triangles are made at the base of an advancement flap to correct the length 
+- `WqXDeDtgvA` +Janis, Additional (tags: (004)_Basics_of_Flaps) - A {{c1::bipedicled}} advancement flap is made by an incision {{c2::parallel}} to the defec
+- `6PgtyP4Qom` +Additional - A bipedicled advancement flap maintains skin connections in two directions, allowing a {{c
+- `hO6nQX2Y+S` +Additional - When designing a double-pedicle advancement flap, always design and elevate the {{c1::firs
+- `qAuwLIgJMU` +Janis, Additional - An {{c1::island}} advancement flap has a pedicle not connected with surrounding skin, supp
+- `QjeONCRc/b` +Additional (tags: (006)_Grafts_and_Flaps) - A {{c1::V-Y}} advancement flap is raised in a V shape, advanced to fill the defect, and cl
+- `PZmBsVuhlC` +Additional (tags: (006)_Grafts_and_Flaps) - For a V-Y advancement flap, the triangle of skin should be {{c1::two to three}} times the 
+- `022GfvvGki` +Additional (tags: (006)_Grafts_and_Flaps) - A V-Y flap is useful on the {{c1::face}} and {{c1::fingertips}} to fill defects, or in an 
+- `YvASQyrfoG` +Janis - {{c1::Pivotal}} flaps move around a fixed point at the base of the pedicle.
+- `472/pi+qNL` +Janis (tags: (004)_Basics_of_Flaps) - For a rotation flap, the height of the defect equals {{c1::one-half to one}} times the rad
+- `0ILM2Vl/P9` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - A rotation flap designed with an incision length about {{c1::4}} times the width of the de
+- `IMwRn28UW5` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Rotation flaps are useful for {{c1::scalp}} defects and {{c1::sacral pressure sores}}.
+- `Ja4qdWSJOB` +Janis - The donor site of a transposition flap can be closed by {{c1::skin graft}}, {{c1::direct s
+- `us3segNefc` +Additional - A Z-plasty transposes two adjacent {{c1::triangular}} flaps that are {{c2::reversed}} to l
+- `XmAKV8IYt+` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The Z-plasty central limb runs {{c1::along the scar}}, the direction of desired lengthenin
+- `ARfs1IXBEh` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Z-plasty increases tissue length {{c1::longitudinally}} at the expense of {{c2::width}}.
+- `GkKYYtgKN7` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Z-plasty is used to lengthen scar contractures, change scar {{c1::direction}}, break up a 
+- `tUPaN2I5Wn` +Janis - Actual central-limb gain after Z-plasty is only {{c1::55-84%}} of predicted and varies wit
+- `uvhJeiwYyg` +Janis - Multiple Z-plasties can be designed in series, but the geometry of {{c1::one large}} Z-pla
+- `7Yi/dmmrcZ` +Janis, Additional (tags: (004)_Basics_of_Flaps) - Compared with W-plasty, the outcome unique to Z-plasty is {{c1::lengthening of the scar}}.
+- `2I/phQK7mb` +Additional (tags: (006)_Grafts_and_Flaps) - In a {{c1::rhomboid (Limberg)}} flap, the longitudinal axis of the rhomboid excision paral
+- `0qM7NqeFq+` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery (006)_Grafts_and_Flaps) - A rhomboid flap defect must have {{c1::60}}-degree and {{c2::120}}-degree angles.
+- `OFF6eLuvWJ` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery (006)_Grafts_and_Flaps) - For a rhomboid flap, {{c1::four}} flaps can be designed around the sides of the defect, ch
+- `gvCquMHbbJ` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery (006)_Grafts_and_Flaps) - The first side of a rhomboid flap is the {{c1::short diagonal}} of the rhombus extended at
+- `CyOUPBAIDh` +Additional - A {{c1::bilobed}} flap is used when the donor site of a single flap the size of the defect
+- `EQjztzQ5CH` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - In a bilobed flap, the two flaps are raised {{c1::45 to 50}} degrees apart, with total arc
+- `BVjmFBmNlQ` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - A bilobed flap is useful for {{c1::nasal tip}} defects, where the second flap donor site o
+- `1LzsA/Yokk` +Janis, Additional (tags: Flaps (004)_Basics_of_Flaps) - A triangular-shaped {{c1::note}} flap closes a small circular defect less than {{c2::2 cm}
+- `ShFKpwvsTN` +Grabb, Janis (tags: (004)_Basics_of_Flaps) - An {{c1::island transposition}} flap is the single-stage version of the {{c2::interpolatio
+- `7aXnLEq16d` +Additional - A {{c1::hinge}} flap is elevated in the subcutaneous plane on a pedicle at one border of t
+- `y4WJpTh1YG` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - {{c1::Direct}} distant flaps suit donor sites that can be brought to the defect: {{c2::the
+- `h8QgEcIEce` +Additional - A {{c1::keystone}} flap is a perforator-based {{c2::advancement}} flap, better described a
+- `qMqazD2b7d` +Additional - A keystone flap needs {{c1::minimal}} subcutaneous undermining to protect perforator perfu
+- `7lZtRUJZoW` +Additional - The standard keystone flap is marked with lines drawn {{c1::90}} degrees from the superior
+- `f/F+HGwxjS` +Additional - The keystone flap uses a {{c1::1:1}} ratio for the width of the defect to the width of the
+- `IBPOxbtv7R` +Additional - The keystone flap is based on {{c1::randomly located}} fasciocutaneous and musculocutaneou
+- `Pl/WTrrxiz` +Additional - {{c1::Behan}} originally described four keystone flap types: direct closure, with or witho
+- `ebe8uiHYor` +Additional - Sharp incision of the {{c1::deep fascia}} along the keystone flap margins mobilizes the fl
+- `/qEklb4ljf` +Additional - A propeller flap reaches its recipient site through {{c1::axial rotation}} of the perforat
+- `A/U9tYaiab` +Additional - {{c1::Hyakusoku}} (1991) coined the term propeller flap for an adipocutaneous flap on a ce
+- `VZ0F63SXTl` +Additional - Propeller flaps do {{c1::not}} have a random blood supply and are not based on the {{c2::s
+- `NsfWbvGgpe` +Additional - Because perforators occur in predictable locations confirmable by {{c1::handheld Doppler}}
+- `Uo42pCkLkX` +Janis (tags: (006)_Tissue_Expansion) - Tissue expansion induces both {{c1::mechanical}} and {{c1::biologic}} creep, increasing ce
+- `fkRdDGtAju` +Janis (tags: (006)_Tissue_Expansion) - With tissue expansion, the {{c1::dermis}} becomes thinned, the {{c2::epidermis}} thickens,
+- `ZXtTEJdU6x` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - {{c1::Prefabrication}} (Shen, 1981) is neovascularization of tissue by implanting a {{c2::
+- `luKHdMvFCu` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - In flap prefabrication, the transferred pedicle is wrapped in {{c1::Gore-Tex}} or {{c1::si
+- `6jCWbtKcLj` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - A prefabricated flap can be raised on its new vasculature after approximately {{c1::6 to 8
+- `Lbvwp81Her` +Additional - A prelaminated flap transfers after about {{c1::2 to 4}} weeks, sooner than prefabrication
+- `TtwxjAmn1o` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - {{c1::Venous congestion}} is a common complication of flap prefabrication and may be lesse
+- `8MNDmTqQgn` +Additional - Prefabrication is {{c1::unreliable}} and rarely used.
+- `WlAal2aeuG` +Additional - Prelamination is useful for {{c1::nasal}} reconstruction, where skin grafts and cartilage 
+- `+kIs6RjiK4` +Additional (tags: Flaps) - The {{c1::crane principle}} uses a pedicled flap to lift, transport, and deposit {{c2::sub
+- `C+I3wNV7BZ` +Additional - Before reconstruction, evaluation of a defect must consider not only tissue type but also 
+- `Xyvy8j3a9C` +Janis, Additional (tags: (004)_Basics_of_Flaps) - After determining tissue loss, the surgeon determines loss of {{c1::function}} - muscle sa
+- `J0+rZqdNnv` +Michigan, Janis, Additional (tags: (004)_Flaps (004)_Basics_of_Flaps) - If patient or flap risk factors are high, it is prudent to choose {{c1::simpler, shorter}}
+- `f89sC7GdQd` +Michigan, Additional (tags: (004)_Flaps) - For oncologic defects with concern for pathologic margins, the wound should be temporized 
+- `+pixrvjQOF` +Additional (tags: (060)_Vascular_Disorders_of_the_Hand) - Without adequate nearby recipient vessels, a {{c1::vein graft}} or {{c1::arteriovenous loo
+- `RoV8qleFWS` +Michigan, Additional (tags: (004)_Flaps) - {{c1::Local}} flaps typically have the best tissue quality match for skin {{c2::color}} an
+- `4FvZEKPDIv` +Additional - A free flap pedicle should match recipient vessel {{c1::caliber}} and have enough {{c2::le
+- `GGOiT6M3Fi` +Additional - Donor site scars should be designed to sit within {{c1::resting skin tension lines}} and i
+- `Q2WJIMRHOJ` +Additional - When a muscle flap is required, muscles with {{c1::redundant function}} should be chosen i
+- `eZuBcd3KkA` +Additional - Choose donor sites that avoid intraoperative {{c1::positional changes}} when possible.
+- `yqOP6co+rw` +Additional - For most perforator evaluations, an {{c1::8- to 10-MHz}} Doppler probe should be used.
+- `nxMgOr90TQ` +Additional - CT angiography is popular for {{c1::deep inferior epigastric}} perforators, lower extremit
+- `pgWL6GqevX` +Grabb, Additional - Magnetic resonance angiography for perforator mapping has the benefit of {{c1::no radiatio
+- `/znM+VH61R` +Additional - {{c1::Thermal smartphone imaging}} detects perforator hot spots and tissue perfusion throu
+- `RyhsOMawIU` +Additional - With indocyanine green angiography, selectively {{c1::clamping}} vessels lets the surgeon 
+- `wktyiN+EgE` +Janis, Additional (tags: Flaps) - Venous outflow problems outnumber arterial inflow problems because veins are {{c1::lower p
+- `WMsvoJr7ia` +Janis, Additional (tags: (004)_Basics_of_Flaps) - A venously congested skin flap appears {{c1::darker}} than normal and bleeds brisk {{c2::d
+- `Eqs7VPutFC` +Additional - For free flaps, {{c1::arterial}} problems are almost always a result of issues with the {{
+- `YpHc4flNuI` +Janis, Additional (tags: Flaps (004)_Basics_of_Flaps) - Arterial system problems in a flap are typically recognized {{c1::quickly}}, because lack 
+- `opDPLNndoz` +Additional (tags: Flaps) - A venously congested flap allowed to bleed will survive until {{c1::inosculation}} and {{c
+- `oQSvGOrdPR` +Janis, Additional (tags: Flaps (004)_Basics_of_Flaps) - Normal flap examination: body temperature, {{c1::pink}} color, {{c2::bright-red}} pinpoint
+- `CF096zGPzP` +Janis, Additional (tags: Flaps (004)_Basics_of_Flaps) - Normal flap capillary refill on clinical examination is approximately {{c1::2}} seconds.
+- `jv/NdROfpN` +Janis, Additional (tags: Flaps (004)_Basics_of_Flaps) - {{c1::Increased}} flap temperature suggests venous insufficiency, {{c2::cool}} temperature
+- `SSRzEtJjar` +Janis, Additional (tags: (004)_Basics_of_Flaps) - Risk factors for flap vascular compromise include tight {{c1::dressings}} or splints, tigh
+- `KioEgUf18E` +Janis, Additional (tags: (004)_Basics_of_Flaps) - Systemic patient factors risking flap compromise include {{c1::vasoconstrictive agents}}, 
+- `ktvW9UYT22` +Janis, Additional (tags: Flaps) - Acute nicotine exposure amplifies norepinephrine-induced skin {{c1::vasoconstriction}} and
+- `qbRSAsftx0` +Janis, Additional (tags: Flaps) - Increased blood viscosity, defined as a hematocrit greater than {{c1::45}}%, decreases cut
+- `I4frcTt/CR` +Janis, Additional (tags: Flaps) - {{c1::Cholinergic}} fibers cause vasodilation in skin through release of {{c2::bradykinin}
+- `SpNF02pgTg` +Additional (tags: Flaps) - Humoral mediators of cutaneous {{c1::vasoconstriction}} include epinephrine, norepinephrin
+- `hA5SLzgBYl` +Additional (tags: Flaps) - Humoral mediators of cutaneous {{c1::vasodilation}} include bradykinin, histamine, and pro
+- `82n/mEhs17` +Janis, Additional (tags: Flaps) - Local metabolic factors acting as cutaneous vasodilators are {{c1::hypercapnia}}, {{c1::hy
+- `RgoHyWWLAe` +Additional (tags: Flaps) - The {{c1::sympathetic}} nervous system is the most important factor regulating blood flow 
+- `b2LXDTu4yn` +Additional (tags: Flaps) - Epinephrine causes {{c1::vasoconstriction}} in skin but {{c2::vasodilation}} in muscle.
+- `+v4LaRtsvJ` +Additional - Elevating a skin flap causes a change from {{c1::aerobic}} to {{c1::anaerobic}} metabolism
+- `05+L7tq+rZ` +Additional - The {{c1::no-reflow}} phenomenon is irreversible endothelial cell swelling with thrombus f
+- `47XIn6hudJ` +Additional - Ischemia-induced reperfusion injury is best defined as the release of {{c1::free radicals}
+- `RUxm5uOaH6` +Additional (tags: Flaps) - {{c1::Dextran}} decreases platelet adhesiveness, inhibits platelet aggregation, increases 
+- `rKxVKBiLmw` +Additional (tags: Flaps) - Routine dextran use in free tissue transfer is {{c1::discouraged}} because of significant 
+- `LXtXxTRxPR` +Additional (tags: (002)_Principles_of_Surgery_Trauma_Transplantation_and_Critical_Care Flaps) - Heparin acts with {{c1::antithrombin III}} to inhibit thrombosis by inactivating factor {{
+- `VfGgHSuKcf` +Additional (tags: (002)_Principles_of_Surgery_Trauma_Transplantation_and_Critical_Care Flaps) - Heparin is more effective at preventing {{c1::venous}} than {{c1::arterial}} thrombosis.
+- `wmaXY0iy9f` +Additional (tags: Flaps (002)_Principles_of_Surgery_Trauma_Transplantation_and_Critical_Care) - Thrombolytic agents stimulate conversion of {{c1::plasminogen}} to {{c1::plasmin}}, which 
+- `0oiN+/Z9b2` +Additional (tags: Flaps) - Aspirin acetylates {{c1::cyclooxygenase}}, reducing platelet {{c2::thromboxane A2}} and ve
+- `aGvcmSURhG` +Additional (tags: Flaps) - There is {{c1::no}} empirical evidence for {{c2::postoperative}} aspirin after free tissue
+- `itXo185T/3` +Additional (tags: Flaps) - {{c1::Topical nitroglycerin}} is a potent vasodilator with a greater effect on the {{c2::v
+- `aeDnI42QVM` +Additional (tags: Flaps) - Topical {{c1::lidocaine}} and {{c1::pentobarbital}} effectively resolve mechanically induc
+- `SBckw32M2S` +Additional (tags: Flaps) - Calcium-channel blockers improve flap survival in {{c1::experimental}} models only, with {
+- `YsCJSYrQdi` +Additional (tags: Flaps) - There is no evidence to support clinical use of {{c1::corticosteroids}} to enhance flap vi
+- `zHOSjZT26P` +Additional (tags: Flaps) - {{c1::Aeromonas hydrophila}} is resistant to amoxicillin-clavulanate and {{c2::all cephalo
+- `GdkSqe2Is9` +Additional (tags: Flaps) - The reported failure rate of free tissue transfer is less than {{c1::5}}%.
+- `f5RXqcRNPJ` +Grabb, Additional (tags: Flaps) - {{c1::Fluorescein}} is reported to be more than {{c2::70}}% accurate as an indicator of th
+- `U/8UB+e0wy` +Grabb, Additional (tags: Flaps) - Fluorescein is given as a bolus of {{c1::500 to 1,000 mg}} ({{c2::15 mg/kg}}) and read at 
+- `xeEwDTg5aC` +Additional (tags: Flaps) - Laser-assisted indocyanine green angiography has {{c1::90}}% sensitivity for predicting ma
+- `GFPHAXC3ml` +Additional (tags: Flaps) - Laser Doppler measures the {{c1::frequency shift of light}} and therefore has limited pene
+- `OgxdLwwynY` +Additional (tags: Flaps) - Doppler probing reliability approaches {{c1::100}}% at {{c2::24 hours}} after flap transfe
+- `cFfGeYfvqF` +Additional (tags: Flaps) - For buried free tissue transfers, a differential thermometry temperature gradient exceedin
+- `0ROkYZYJpZ` +Additional (tags: Flaps) - {{c1::Transcutaneous oxygen tension}} is an accurate predictor of the effectiveness of {{c
+- `F342YgN0Q9` +Additional (tags: Flaps) - {{c1::Photoplethysmography}} measures fluid volume by detecting variations in {{c2::infrar
+- `PUsaToNGRE` +Additional (tags: (022)_Microsurgery Flaps) - An {{c1::implantable}} Doppler is easy to interpret as an all-or-none phenomenon and is ap
+- `emjfYo/3I9` +Additional - To restore muscle function after transfer, the original {{c1::tension}} and {{c1::length-t
+- `UBE/UIFk/y` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The muscles most often used for functional muscle transfer are the {{c1::gracilis}}, {{c1:
+- `WLe6c6kzd6` +Additional (tags: (045)_Free_Flaps_to_the_Hand_and_Upper_Extremity) - The lateral arm flap carries the {{c1::posterior brachial cutaneous}} nerve for sensation.
+- `Ujq8oK6joN` +Michigan, Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The radial forearm flap carries the {{c1::medial}} and/or {{c1::lateral antebrachial cutan
+- `iUjfAHpK9w` +Additional - The dorsalis pedis flap carries the {{c1::deep}} and/or {{c1::superficial peroneal}} nerve
+- `uTkS9pO3uc` +Additional - Serafin classified vascularized bone blood supply as {{c1::direct (endosteal)}} or {{c1::i
+- `ODevOwCi93` +Janis, Additional (tags: (089)_Thumb_Reconstruction) - The great toe and second toe are both transferred on the {{c1::first dorsal metatarsal}} a
+- `gmn6awaiuP` +Additional - Vascularized bone flaps undergo {{c1::primary}} bony healing and withstand {{c2::radiation
+- `zPXbpKADP2` +Additional - The {{c1::reconstructive ladder}} is a paradigm that organizes reconstructive solutions by
+- `0ejI2gJG8q` +Janis, Additional - Free tissue transfer is no longer a {{c1::last resort}}, and complex solutions often outpe
+- `w9RDX3kePA` +Janis, Additional (tags: (004)_Basics_of_Flaps) - The {{c1::reconstructive elevator}} recognizes that the best solution is often not the sim
+- `KroWOys4ex` +Janis, Additional - Tissue expansion, prefabrication, and composite flaps let surgeons balance {{c1::donor sit
+- `hFvEC+DJij` +Michigan, Additional (tags: (004)_Flaps) - Reconstructing wounds that are not life threatening is {{c1::secondary}} to treating any v
+- `ir0FgSPigz` +Janis, Additional (tags: (005)_Perforator_Flaps) - {{c1::Koshima and Soeda}} (1989) opened the perforator flap era with an inferior epigastri
+- `nykMov9O1g` +Additional - A perforator flap receives its blood supply from perforators originating from a named sour
+- `M74digMMs+` +Additional - Type {{c1::1}} musculocutaneous perforators pass almost directly from deep fascia to subde
+- `wW+B2JjBlV` +Additional - Type {{c1::2}} musculocutaneous perforators branch in the {{c2::adipose tissue}} just befo
+- `KLzYD5X9R1` +Additional - Type {{c1::3}} musculocutaneous perforators follow the {{c2::deep fascia}} for an indeterm
+- `eAZzO3b1ym` +Additional - A perforator flap need not be cutaneous; eliminating the cutaneous component creates an {{
+- `EmXFtkfCSn` +Michigan, Additional (tags: (005)_Perforator_Flaps) - A DIEP flap can be converted to a muscle-sparing free {{c1::TRAM}} flap when needed.
+- `UswevDjJRJ` +Janis, Additional - The two most widely used perforator flap nomenclature systems are the {{c1::Gent consensus
+- `IKqR4jX0CE` +Janis, Additional - Under the {{c1::Gent}} consensus, a flap is named after the nutrient source vessel - for e
+- `HQhhF7/Oth` +Additional - The {{c1::Canadian}} system adds the word {{c2::artery}} to the source vessel name, as in 
+- `CNuOAJEjOB` +Additional - In the Canadian system, a {{c1::muscle abbreviation}} suffix separates flaps from one sour
+- `Esxt9XIQxE` +Janis, Additional (tags: (005)_Perforator_Flaps) - For numbered segmental source arteries, the Canadian system appends the {{c1::vessel numbe
+- `0JBElGzrND` +Janis - Proposed advantages of perforator flaps: less donor site {{c1::morbidity}}, less postopera
+- `/QKSGNlRsl` +Grabb, Additional - During perforator flap harvest, a subcutaneous or other large perforator {{c1::vein}} shou
+- `V3FsLLgh4o` +Additional - The recommended minimum external diameter for a perforator is {{c1::0.5 mm}}.
+- `NJaLr5njXx` +Michigan, Additional (tags: (005)_Perforator_Flaps) - For a deep inferior epigastric perforator flap, using fewer than {{c1::five}} perforators 
+- `xcplPFoqTO` +Additional (tags: Flaps) - Perforator vessel spasm is relieved with {{c1::lidocaine}} or {{c1::papaverine}}, or by {{
+- `ktrinSO1h+` +Additional - Perforators should be dissected close to the vessel in a {{c1::loose areolar}} plane, limi
+- `VqETCg2y9Q` +Additional - In theory, a perforator flap should survive the distance from one perforator to the {{c1::
+- `FIIVcbeRgf` +Additional - Perforator flap {{c1::inflow}} problems include inadequate perforator quality or quantity,
+- `yvpkie0jH1` +Additional - Perforator flap {{c1::outflow}} problems include inadequate connections between the {{c2::
+- `doctommwmv` +Additional - A {{c1::free-style}} local perforator flap is dissected only to the level of the {{c2::dee
+- `9skCWv/XsD` +Michigan, Janis, Additional (tags: (005)_Perforator_Flaps) - The workhorse perforator flaps remain the {{c1::DIEP}} and {{c1::anterolateral thigh}} fla
+- `WTjnX51w1U` +Michigan, Additional (tags: (005)_Perforator_Flaps (026)_Grafts_Flaps_and_Microsurgery) - The anterolateral thigh perforator flap can be raised up to {{c1::25 x 35}} cm.
+- `HhwfOg0fVa` +Additional - An anterolateral thigh flap gains bulk by including {{c1::vastus lateralis}} or loses it a
+- `ft4IUvayVi` +Michigan, Additional (tags: (005)_Perforator_Flaps) - The anterolateral thigh flap can be used as a {{c1::reverse}} flap for the lower thigh and
+- `nsvBDIR0BR` +Michigan, Additional - The deep inferior epigastric artery pedicle is {{c1::7.5 to 20.5 cm}} long and {{c2::3.3 +
+- `pu1zuWOIVI` +Michigan, Additional - The {{c1::lateral}} branch of the deep inferior epigastric artery is usually dominant, wit
+- `qzurkALHFd` +Michigan, Additional - Usually {{c1::5 +/- 2}} perforators cluster in the {{c2::periumbilical}} region, needed if
+- `fw/b3q0V0u` +Michigan, Additional - The {{c1::superficial}} inferior epigastric venous system is responsible for most of the d
+- `vBX2EqSNKs` +Michigan, Additional - If the superficial inferior epigastric artery is of sufficient caliber, only zones {{c1::I
+- `abNVdJH/Kj` +Michigan - In DIEP harvest, preserve the segmental {{c1::intercostal nerves}}, which run medial and s
+- `MRod6P8P2X` +Additional - The internal mammary vessels are exposed through the {{c1::third}} interspace or by partia
+- `rVpPXmaaod` +Additional (tags: (006)_Grafts_and_Flaps) - Mandibular segmental defect (angle to contralateral parasymphysis) with mucosal loss: free
+- `Qd7Ic5ANGT` +Janis, Additional (tags: Flaps (004)_Basics_of_Flaps) - A pale flap with {{c1::no capillary refill}} implies an {{c2::arterial}} inflow problem an
+- `3YSKFV/ohL` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The myocutaneous principle holds that skin, fat, fascia, and muscle can be transferred on 
+- `2r/IDyykjO` +Michigan, Additional (tags: (005)_Perforator_Flaps) - Zone I of a pedicled transverse rectus abdominis myocutaneous flap is arguably random beca
+- `E4qG5o+EZX` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery (006)_Grafts_and_Flaps) - The random portion of a groin flap lies beyond the {{c1::superficial circumflex iliac}} wa
+- `589O//YUi7` +Additional - Perforator flaps should be oriented with the long axis in the direction of the {{c1::linki
+- `2J0UO9AspX` +Additional - {{c1::Direct}} linking vessels communicate from one perforator to the next and lie in the 
+- `0dxw1ApDt5` +Additional - Recruitment of an adjacent perforasome is explained by {{c1::hyperperfusion}}, which raise
+- `4Y/+ZECVZX` +Grabb, Additional - The principle governing safe flap dimensions is not a length-to-width ratio but the {{c1::
+- `F42AD6oKSO` +Additional - Flow varies with the {{c1::fourth}} power of radius, so four half-caliber perforators give
+- `ycOhq9jfhA` +Janis (tags: (004)_Basics_of_Flaps) - A flap raised at a right angle to the long axis of a defect must be {{c1::longer}}, becaus
+- `/7vc63oziB` +Michigan, Janis, Additional (tags: (004)_Basics_of_Flaps (004)_Flaps (026)_Grafts_Flaps_and_Microsurgery) - A Limberg flap commits by design to a single incision closed {{c1::perpendicular}} to the 
+- `CPTssGSr2z` +Michigan, Janis (tags: (004)_Flaps) - A 45-degree Z-plasty lengthens the total scar by {{c1::50}}%; each Z-plasty covering 5 cm 
+- `XxXL5TVDlX` +Janis (tags: (004)_Basics_of_Flaps) - The Z-plasty was the first flap introduced using a {{c1::mathematical}} approach to correc
+- `WS5EK9UmjP` +Michigan, Grabb (tags: (004)_Flaps) - Random pattern flaps are generally classified by the primary {{c1::motion}} of the flap an
+- `l#^GI!m~Cz` +Grabb, Additional (tags: (004)_Principles_of_Flap_Design_and_Application) - Most flaps can be classified according to {{c1::vascularity}}, {{c1::tissue}} composition,
+- `nTF0=0#(R$` +Additional - The {{c1::intrinsic vascularity}} of a flap is the most critical determinant of successful
+- `f#9UN}dA+>` +Grabb, Janis, Additional (tags: (004)_Principles_of_Flap_Design_and_Application) - {{c1::Microvascular plexuses}} run parallel to the skin with numerous collaterals, vascula
+- `L%e1J$)*=!` +Janis, Additional (tags: (005)_Perforator_Flaps) - {{c1::Septocutaneous}} perforators are found in the {{c2::fascial septa}} between muscles 
+- `seg|{sh*QO` +Janis, Additional (tags: (005)_Perforator_Flaps) - {{c1::Myocutaneous}} perforators pass perpendicularly through {{c2::muscles}} and are foun
+- `z`hCm1vfRV` +Grabb, Janis (tags: (004)_Principles_of_Flap_Design_and_Application) - The epidermis, with its higher metabolic activity, receives nutrients via diﬀusion from th
+- `vu3b$qPH-*` +Janis, Additional - An {{c1::angiosome}} is a block of composite tissue, including skin and its underlying tis
+- `v]cN4X!C#t` +Additional - {{c2::Choke}} vessels can dilate to the caliber of a true anastomotic vessel after {{c1::s
+- `rmbz^dvw22` +Janis, Additional - The {{c1::fasciocutaneous}} plexus is a communicating network of vascular plexuses fed by 
+- `ood&up@Lm+` +Janis, Additional - All skin flaps are based on the {{c1::fasciocutaneous plexus}}, which is supplied from per
+- `vw9TJt,YoR` +Additional - {{c1::Valvular}} superficial and deep {{c1::cutaneous}} veins parallel the course of adjac
+- `n0oC_Yp6?=` +Additional - {{c1::Avalvular oscillating}} veins permit bidirectional flow between adjacent venous terr
+- `pAu%Hp[t`(` +Janis, Additional - {{c1::Perforator}} flaps consist of skin or subcutaneous fat supplied by isolated perforat
+- `b:)?Q@R]~=` +Janis, Additional (tags: (005)_Perforator_Flaps) - Perforator flaps are usually named for their {{c1::nutrient vessel}}.
+- `yU[_I`)oU}` +Janis, Additional (tags: (005)_Perforator_Flaps) - When multiple perforator flaps can be raised from a single vessel, then the flap is named 
+- `x6d739Rw.3` +Additional - Intestinal flaps are primarily useful in {{c1::pharyngoesophageal}} reconstruction.
+- `*E0|(RGcf` +Janis, Additional - {{c1::Compound}} flaps contain diverse tissue components such as bone, skin, fascia, and m
+- `GKjUr,INn{` +Janis, Additional - Compound flap with {{c1::solitary}} vascularization is a composite flap that incorporates 
+- `P<z6TM.aG%` +Additional - {{c1::Prelamination}} is where a flap is altered by partial elevation, structural manipula
+- `H,>m?s=U^k` +Additional - The first-stage in prelamination involves partial {{c1::elevation}}, structural manipulati
+- `r_gf.=fNq2` +Additional - The second-stage in prelamination involves {{c1::transfer to the recipient site}}.
+- `hwOiJqI+|x` +Additional - {{c1::Ischemia-induced reperfusion injury}} describes direct cytotoxic injury results from
+- `KbVe~h}vXa` +Additional - Skin and bone can usually tolerate ischemia for up to {{c1::3}} hours.
+- `DxSf|=*T*/` +Janis, Additional (tags: Flaps) - Alpha-adrenergic receptors mediate {{c1::vasoconstriction::vasoconstriction/vasodilation}}
+- `MQLVRKy=M2` +Janis, Additional (tags: Flaps) - Beta-adrenergic receptors mediate {{c1::vasodilation::vasoconstriction/vasodilation}}.
+- `GjD^HYzF<4` +Janis, Additional (tags: Flaps) - Local hypothermia acts directly on {{c1::smooth muscle}} in vessel walls to {{c1::reduce::
+- `PfbsNXX4pY` +Additional (tags: Flaps) - Elevating a skin flap leads to loss of {{c1::sympathetic}} innervation.
+- `sm!F(|Wzu#` +Additional - Complex reconstruction may be questionable in a patient with a limited {{c1::life}} expect
+- `f/NS7gd]D$` +Additional (tags: Flaps) - Flap complications can be categorized as {{c1::technical, judgment, or patient management:
+- `xw-%.Rcc;%` +Additional - One physical factor that improves flap survival is maintenance of a {{c1::moist environmen
+- `z^C&j_oU^t` +Janis, Additional (tags: Flaps) - Avoidance of local {{c1::hypothermia}} has been shown to improve flap survival.
+- `wlA=`b/0TU` +Additional (tags: (002)_Principles_of_Surgery_Trauma_Transplantation_and_Critical_Care Flaps) - {{c1::Low-molecular weight heparin (LMWH)}} has been shown to improve anastomotic patency 
+- `r_EI,F^Vr+` +Additional (tags: Flaps) - Flap salvage after microvascular thrombosis can be achieved using {{c1::thrombolytic agent
+- `v@qg,euhfT` +Additional (tags: Flaps) - Medicinal leeches exert their effect by injecting {{c1::hirudin}} at the site of the bite.
+- `G=@S/}U[3g` +Additional (tags: Flaps (002)_Principles_of_Surgery_Trauma_Transplantation_and_Critical_Care) - {{c1::Hirudin}} is a naturally occurring anticoagulant that inhibits the conversion of {{c
+- `xZilyLhnuW` +Additional (tags: Flaps) - Medicinal leeches secrete {{c1::hyaluronidase}} , which facilitates the {{c2::spread of an
+- `cQgp5@+Vl/` +Additional (tags: Flaps) - Leeches secrete a {{c1::vasodilator}} , which contributes to {{c2::prolonged bleeding (up 
+- `g&>(w^(+q2` +Additional (tags: Flaps) - The {{c1::mechanical effect}} of leeches involves creating {{c2::physical channels}} throu
+- `Q[?UtqREME` +Additional (tags: Flaps) - A major infectious risk of leech therapy is bacterial infection from {{c1::Aeromonas hydro
+- `OD-)L$!Y<b` +Additional (tags: Flaps) - Non-infectious risks of leech therapy include {{c1::anaphylaxis}} , persistent {{c1::bleed
+- `lkx]mmO|ej` +Additional (tags: Flaps) - {{c1::Fluoroquinolones}} are the preferred antibiotics for prophylaxis against Aeromonas h
+- `A,pP=j1K@L` +Additional (tags: Flaps) - Medicinal leeches, known as {{c1::Hirudo medicinalis}} , are associated with bacterial {{c
+- `s><p1Z?gm@` +Additional (tags: Flaps) - Transdermal {{c1::nitroglycerin}} improves survival of axial flaps by enhancing {{c2::vasc
+- `L3Z&$jue(~` +Additional (tags: Flaps) - Tissue oximetry uses {{c1::near-infrared spectroscopy}} to monitor flap viability.
+- `gl^uSaj@-#` +Additional (tags: Flaps) - Compared to laser Doppler, tissue oximetry has {{c1::higher tissue penetration}} .
+- `yYY_acYS+@` +Additional - Limitations of tissue oximetry include high cost and the need for an adequate {{c1::skin p
+- `g<v%9kpu`L` +Janis, Additional - {{c1::Venous insufficiency}} is the most common cause of flap failure.
+- `Hc[}`!NlS-` +Additional (tags: Flaps) - Free tissue transfer salvage is most successful within the first {{c1::24 hours}}.
+- `d]VfxDxGo|` +Additional (tags: Flaps) - Following free tissue transfer, what is the timing of monitoring should be undertaken? {{c
+- `DTTj8<w~,w` +Janis, Additional - {{c1::Clinical observation}} remains the most eﬀective method of flap monitoring.
+- `D2)8k[95Fw` +Janis, Additional (tags: Flaps) - {{c1::Bleeding from a stab wound}} is the most accurate clinical test for flap monitoring.
+- `q8vDCKXCv:` +Janis, Additional (tags: Flaps) - Surface temperature is useful for monitoring {{c1::extrinsic complications}}, but is inade
+- `vro+/ws,^&` +Grabb, Additional (tags: (004)_Principles_of_Flap_Design_and_Application Flaps) - Intravenous indocyanine green dye binds to {{c2::plasma proteins}} and emits fluorescence 
+- `yjh%+C99=1` +Additional - Tissue oximeter evaluates the oxygen content of hemoglobin in a particular tissue at a dep
+- `C57#KfUnrC` +Additional - For tissue oximetry, baseline tissue oxygen saturations vary from patient to patient and n
+- `k@jd9,Wa9+` +Additional - For tissue oximetry, tissue oxygen saturation below {{c1::30}}% or a rate of decrease grea
+- `j/CY1k1EXf` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The FAMM flap includes the {{c1::buccinator}} muscle.
+- `H/uOIY+0g0` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The trapezius is supplied by the {{c1::transverse cervical}} artery, with the inferior por
+- `WAEzccMwxf` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Orticochea flaps can cover up to {{c1::30%}} of the scalp and were classically described f
+- `yu2aNii1s4` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - Orticochea flaps give a worse cosmetic result than tissue expansion because of unnatural {
+- `6XmLOC0RZg` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The reverse sural artery flap is based on {{c1::peroneal artery}} perforators about {{c2::
+- `9gP2UqkiDV` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The structures that must be included in a sural artery flap are the {{c1::lesser saphenous
+- `80S9wgr8bM` +Additional (tags: (026)_Grafts_Flaps_and_Microsurgery) - The transverse upper gracilis flap is based on the {{c1::medial circumflex femoral}} vesse
+
+## New cards
+
+- `NArCo0deb7` Compared with the radial forearm flap, the main advantage of the superficial circumflex iliac perforator flap is its {{c1::donor site}}.
+- `EYLGiyWm9W` In a jumping man five-flap plasty, the central flap reaches its final position by {{c1::Y to V advancement}}.
+- `s+VnxS94HN` During scalp flap advancement, the layer that must be released is the {{c1::galeal aponeurosis}}.
+- `RB6J+pag6x` The lateral arm flap pedicle emerges between the {{c1::brachialis}} anteriorly and the {{c1::lateral head of the triceps}} posteriorly.
+- `B8l5XWtoPZ` Anterolateral thigh flap perforators are {{c1::musculocutaneous}} through the vastus lateralis in the majority of cases.
+- `TA5iRxdoZi` The fibula flap skin paddle is supplied by {{c1::septocutaneous}} perforators of the peroneal artery through the {{c2::posterior intermuscular septum}}.
+- `lhIvKH73Vd` The fibula free flap provides up to {{c1::25 cm}} of bone.
+- `5xB6daEoYa` The iliac crest osteocutaneous flap is based on the {{c1::deep circumflex iliac}} artery.
+- `JDBX/HLnyy` An abnormal {{c1::Allen test}} is a major contraindication to the radial forearm flap.
+- `+uGfvfMUKh` No more than {{c1::one-third to one-half}} of the radius thickness is harvested with an osteocutaneous radial forearm flap.
+- `+7BwOVNxQD` The groin flap is based on the {{c1::superficial circumflex iliac}} artery.
+- `XqGvW15chg` The temporoparietal fascia flap is supplied by the {{c1::superficial temporal}} artery.
+- `k36npL6v5S` A dog ear at the pivot point of a scalp rotation flap is managed by {{c1::observation}}.
+- `GqZVzDVAjs` Flap thrombosis in a patient recently given heparin warrants a {{c1::platelet count}} to look for heparin-induced thrombocytopenia.
+- `wjMmmap//W` Heparin-induced thrombocytopenia is presumed with a {{c1::30%}} fall in platelet count plus any thrombosis in a patient receiving heparin.
+- `Ifv8gP5CCq` Heparin-induced thrombocytopenia is caused by IgG antibodies against complexes of heparin and {{c1::platelet factor 4}}.
+- `YRGdAt3T/q` The essential step in treating heparin-induced thrombocytopenia is {{c1::stopping all heparin}}, including line flushes.
+- `dos/HhDYHd` In sickle cell disease, flap perfusion is compromised by {{c1::sludging}} within the vessel lumen.
+- `6G5GVrMwBV` W-plasty and geometric broken line closure are best indicated for scars that {{c1::cross the relaxed skin tension lines}}.
+- `a8KpnswatY` A W-plasty is a regular pattern of interdigitating triangular {{c1::advancement}} flaps.
+- `UDIjlMz+Gw` A dorsal thumb defect with exposed tendon lacking paratenon is covered with a {{c1::first dorsal metacarpal artery}} flap.
+- `mJEilQKr9/` The main advantage of an arterialized venous flap is that no {{c1::major artery}} is sacrificed at the donor site.
+
+## Flags
+
+- Needs.Review `Ol~cN~Ip%?`
+- Needs.Review `cO/BO*n]r4`
+- Needs.Review `yu4MVfuMVX`
+- Needs.Review `W5Dos839mT`
+- Needs.Review `xGPklQWdN8`
+- Needs.Review `b8caKhzYgu`
+- Needs.Review `j+hD6O/gOM`
+- Needs.Review `/xthuh+hzr`
+- Needs.Review `6jCWbtKcLj`
+- Needs.Review `zHOSjZT26P`
+- note: Gap-check only: the chapter already had 305 notes from Grabb, Janis and Michigan. All 72 questions in the in-service Flaps deck were checked against the whole collection; 22 facts were missing and were added, and seven existing notes received their in-service rationale.
+- note: Most named-flap anatomy in the Flaps deck (trapezius, gracilis, medial plantar, reverse sural, medial femoral condyle, posterior interosseous, omentum, propeller) was already carded under chapters 7, 108 and 110 and was left alone.
+- note: In-service figures for anterolateral thigh flap size differ from the existing cards (8 by 25 cm with primary closure, flaps to 35 by 25 cm described); both are already on separate cards and were not changed.
+- note: Four Janis figures were cropped for the new flap-anatomy cards (free fibula 45.1, iliac crest 45.2, first dorsal metacarpal artery flap 78.11, lateral arm 90.2); the scalp-layers figure already in the collection went on the galea card. The groin flap and temporoparietal fascia cards have no figure in Grabb, Janis or Michigan and are tagged Needs.Figure::Flaps.
+- note: Figure rerun 2026-10-10 (Card Instructions v15, U.9): figures and tables only. No Text or Extra was changed and no card was added. Built in passes; this plan holds every pass, and keys of later passes are dropped until their figures exist.
+- note: The 56 hand-written notes that carry only the Janis ch 4 tag (figures/missing/unfiled.tsv, suggested chapter 4) are included. A Grabb ch 4 figure placed on one of them brings the Grabb chapter tag, which files the note under this chapter.
+- note: Older table renderings left in place: Grabb Table 4.1 on u|jLcvX1ZX and 0G09!$y8{ omits the book's Images column; Janis Table 4.1 on MGl3_,Ll~T and uy8u$ZYQrm rewords the two column headers; Janis Table 4.2 on RgoHyWWLAe and b2LXDTu4yn drops the four section rows (Neuronal Control, Humoral Control, Metabolic Factors, Physical Factors) and reads 'Metabolic autoregulation' where the book has 'Autoregulation'. The faithful rendering went on every other note; replacing the old ones is a field edit for an update run.
+- note: Discrepancy recorded, not fixed: jv/NdROfpN says increased flap temperature suggests venous insufficiency, while Janis Table 4.3 lists temperature as Cool for both arterial occlusion and venous congestion.
+- note: Discrepancy recorded, not fixed: Janis ch 4 (p49) prints that hirudin 'inhibits the conversion of fibrin to fibrinogen'; the card G=@S/}U[3g states fibrinogen to fibrin, which is the correct direction. The generated leech diagram leaves the direction out.
+- note: Flaps and Reconstructive Surgery 2e: most chapter 26 figures and Figure 27.1 do not render from the PDF (blank or labels only) and were omitted as caption-only; Flaps 28.1, 28.5, 23.21 and 30.4 (out of scope, considered for monitoring and functional-transfer cards) are blank for the same reason, so Neligan and PRS Essentials equivalents were used.
+- note: Review of PRS Figure 26.14: the printed caption describes a mandible angle ostectomy but the drawing shows the facial artery and its submental branch (the text cites Fig. 26.14 for the submental flap). Not placed; the submental card WJazmsiarZ keeps its existing material.
+- note: Neligan V3 Figure 3.27 is reproduced as panel A only (the prelaminated forehead flap); panels B and C are not on that PDF page. The caption is the book's caption cut to panel A.
+- note: Out-of-scope figures were placed where no in-scope figure shows the card's fact (section 7.0 rule 4): Janis 6.1, 32.4, 89.8; Neligan V3 3.27, 15.18; V4 3.4.8, 5.19, 9.3.7; V5 30.2, 30.18, 31.12, 31.13; V6 27.6, 27.19, 27.20, 28.3; Green's 45.3, 48.38, 60.2, 60.7; Review of PRS 2.1; PRS Essentials 22 Fig 7; Flaps 5.2, 13.15, 15.6, 16.3, 17.2.
+- note: Eight generated diagrams (Gen_ch004_*, tagged !!PSU::Generated.Figure::Flaps) cover flap pharmacology, leeches, regulation of skin blood flow, monitoring, the compromised flap, heparin-induced thrombocytopenia, the note flap and the crane principle. Every label is a sentence of Janis Ch. 4, Grabb Ch. 4, Michigan Ch. 4 or the ASPS rationales on the cards that carry them.
+- note: Seven notes of other chapters received one figure of this scope: FAMM flap (j/CY1k1EXf), dorsal scapular supply of trapezius (H/uOIY+0g0), Orticochea flaps (WAEzccMwxf, yu2aNii1s4), reverse sural flap (6XmLOC0RZg, 9gP2UqkiDV), TUG flap (80S9wgr8bM).
+- note: 0PfoojgR8k already carried Janis Figure 4.7 twice before this run; fields are only appended to in a figure rerun, so the repeat is left for an update run to remove.
+- note: Neligan V1 Fig 24.45 (Reconstructive ladder) is not in the figure index (its caption is broken in the text cache); it was cropped and placed with the ladder cards all the same.
+
+## Figure coverage
+
+Scope: grabb 4, janis 4, janis 5, michigan 4, michigan 5, neligan V1-23, neligan V1-24, flaps 1, flaps 2, flaps 3, flaps 26, flaps 27, flaps 62, review_prs 26, prs_essentials 6, optech P5-37, optech P7-42, optech P7-51
+
+278 figures indexed | 207 on a card | 71 omitted | 0 existing chapter notes without an image
+
+- omitted `neligan5_1:V1-23:23.2`: Tompsett's corrosion cast of a newborn's arterial tree; historical research specimen
+- omitted `neligan5_1:V1-23:23.3`: Manchot's 1889 maps of cutaneous vascular territories; historical illustration
+- omitted `neligan5_1:V1-23:23.4`: Salmon's 1936 maps of cutaneous vascular territories; historical illustration
+- omitted `neligan5_1:V1-23:23.5`: cadaver with body landmarks and incision lines marked for the injection studies; research method photograph
+- omitted `neligan5_1:V1-23:23.6`: lateral and anterior radiographs of injected female cadavers; cadaver injection study from the anatomic research behind the angiosome concept; a research specimen with no named flap, sign, measurement or step
+- omitted `neligan5_1:V1-23:23.7`: montage of cadaver radiographs of the cutaneous arteries with and without deep fascia; cadaver injection study from the anatomic research behind the angiosome concept; a research specimen with no named flap, sign, measurement or step
+- omitted `neligan5_1:V1-23:23.8`: sectional strip radiographs of breast, thigh, sole and buttock; cadaver injection study from the anatomic research behind the angiosome concept; a research specimen with no named flap, sign, measurement or step
+- omitted `neligan5_1:V1-23:23.9`: CT angiography of a cadaver pelvis processed with research software; research method image
+- omitted `neligan5_1:V1-23:23.12`: venogram montage of a cadaver integument; cadaver injection study from the anatomic research behind the angiosome concept; a research specimen with no named flap, sign, measurement or step
+- omitted `neligan5_1:V1-23:23.14`: venous injection radiographs of the supraspinatus, gracilis and sartorius muscles; cadaver injection study from the anatomic research behind the angiosome concept; a research specimen with no named flap, sign, measurement or step
+- omitted `neligan5_1:V1-23:23.16`: arterial injection radiograph of the upper limb and torso with nerves marked; cadaver injection study from the anatomic research behind the angiosome concept; a research specimen with no named flap, sign, measurement or step
+- omitted `neligan5_1:V1-23:23.19`: arteriograms of pig skin; animal research specimen
+- omitted `neligan5_1:V1-23:23.20`: injection studies of the anterior torso in human, dog, pig and rabbit; comparative animal anatomy
+- omitted `neligan5_1:V1-23:23.21`: comparative study of the rectus abdominis in several mammals; comparative animal anatomy
+- omitted `neligan5_1:V1-23:23.27`: muscle-by-muscle angiosome territories of the forearm flexors; anatomic detail no card or exam item tests
+- omitted `neligan5_1:V1-23:23.28`: muscle-by-muscle angiosome territories of the forearm extensors; anatomic detail no card or exam item tests
+- omitted `neligan5_1:V1-23:23.31`: muscle-by-muscle angiosome territories of the anterior and lateral leg compartments; anatomic detail no card or exam item tests
+- omitted `neligan5_1:V1-23:23.32`: muscle-by-muscle angiosome territories of the superficial and deep posterior leg; anatomic detail no card or exam item tests
+- omitted `neligan5_1:V1-23:23.36`: angiosomes of the individual muscles of facial expression and mastication; anatomic detail no card or exam item tests
+- omitted `neligan5_1:V1-23:23.38`: radiograph of an injected tongue; cadaver injection study from the anatomic research behind the angiosome concept; a research specimen with no named flap, sign, measurement or step
+- omitted `neligan5_1:V1-23:23.39`: diagram of how growth could modify the course of fixed perforators; developmental theory, no tested fact
+- omitted `neligan5_1:V1-23:23.41`: radiographs of the integument of the upper limb and hand with and without deep fascia; cadaver injection study from the anatomic research behind the angiosome concept; a research specimen with no named flap, sign, measurement or step
+- omitted `neligan5_1:V1-23:23.43`: a moth wing and a tree leaf showing arcades; decorative analogy
+- omitted `neligan5_1:V1-23:23.46`: arterial and venous injection studies of the upper limb integument; cadaver injection study from the anatomic research behind the angiosome concept; a research specimen with no named flap, sign, measurement or step
+- omitted `neligan5_1:V1-24:24.38`: case series (A-H) of a venous flap to the thumb; shows a result, no finding, sign or marking
+- omitted `neligan5_1:V1-24:24.44`: case photographs of a sequential chimeric flap for a tibial defect; shows a result
+- omitted `neligan5_1:V1-24:24.52`: case photographs of a pectoralis major flap for head and neck reconstruction; shows a result
+- omitted `neligan5_1:V1-24:24.54`: case photographs of a vertical trapezius flap; shows a result
+- omitted `neligan5_1:V1-24:24.55`: case photographs of a facial artery perforator flap; shows a result, no landmark
+- omitted `neligan5_1:V1-24:24.56`: single postoperative photograph of a submental perforator flap; shows a result
+- omitted `neligan5_1:V1-24:24.58`: case photographs of a TRAM breast reconstruction; shows a result
+- omitted `neligan5_1:V1-24:24.61`: case photographs of bilateral pectoralis flaps for the mediastinum; shows a result
+- omitted `neligan5_1:V1-24:24.63`: case photographs of a rectus femoris flap with mesh for an abdominal defect; shows a result
+- omitted `neligan5_1:V1-24:24.65`: case photographs of gracilis and gluteal thigh flaps for a perineal defect; shows a result
+- omitted `neligan5_1:V1-24:24.67`: case photographs of a rectus abdominis flap for groin coverage; shows a result
+- omitted `neligan5_1:V1-24:24.69`: case photographs of a gastrocnemius flap for a knee defect; shows a result
+- omitted `neligan5_1:V1-24:24.76`: case photographs of freestyle propeller flaps on the back; shows results
+- omitted `neligan5_1:V1-24:24.78`: case photographs of a gracilis flap for an ischial sore; shows a result
+- omitted `neligan5_1:V1-24:24.80`: case photographs of a gluteus maximus flap for a sacral sore; shows a result
+- omitted `neligan5_1:V1-24:24.81`: case photographs of an inferior gluteus maximus flap for an ischial sore; shows a result
+- omitted `flaps2:26:26.1`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.2`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.3`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.4`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.5`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.6`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.7`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.8`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.9`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.10`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.12`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.13`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.15`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.16`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.17`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:26:26.18`: caption only in this PDF: the figure region is blank in both MuPDF and Poppler renders (the file is damaged here), so there is no image to place
+- omitted `flaps2:27:27.1`: only the labels render in this PDF; the vessel drawing itself is missing (damaged file), so there is no image to place
+- omitted `flaps2:62:62.2`: case photographs of one patient; shows a result, no finding, sign, marking or step (free-style flap cases)
+- omitted `flaps2:62:62.3`: case photographs of one patient; shows a result, no finding, sign, marking or step (free-style flap cases)
+- omitted `flaps2:62:62.4`: case photographs of one patient; shows a result, no finding, sign, marking or step (free-style flap cases)
+- omitted `flaps2:62:62.5`: case photographs of one patient; shows a result, no finding, sign, marking or step (free-style flap cases)
+- omitted `review_prs:26:26.14`: printed caption (prominent mandible angle: mandible angle ostectomy) does not match the drawing (facial artery and its submental branch), a layout error in the book; the figure cannot be placed under its own caption
+- omitted `optech3:P5-37:2`: case photographs of one patient; shows a result, no finding, sign, marking or step (keystone or propeller flap closures)
+- omitted `optech3:P5-37:3`: case photographs of one patient; shows a result, no finding, sign, marking or step (keystone or propeller flap closures)
+- omitted `optech3:P5-37:T2`: case photographs of one patient; shows a result, no finding, sign, marking or step (keystone or propeller flap closures)
+- omitted `optech3:P5-37:T3`: case photographs of one patient; shows a result, no finding, sign, marking or step (keystone or propeller flap closures)
+- omitted `optech3:P5-37:T4`: case photographs of one patient; shows a result, no finding, sign, marking or step (keystone or propeller flap closures)
+- omitted `optech3:P7-42:T1`: case photographs of one patient; shows a result, no finding, sign, marking or step (keystone or propeller flap closures)
+- omitted `optech3:P7-42:T3`: case photographs of one patient; shows a result, no finding, sign, marking or step (keystone or propeller flap closures)
+- omitted `optech3:P7-51:T1`: case photographs of one patient; shows a result, no finding, sign, marking or step (keystone or propeller flap closures)
+- omitted `optech3:P7-51:T2`: case photographs of one patient; shows a result, no finding, sign, marking or step (keystone or propeller flap closures)
+
+## Table coverage
+
+Scope: grabb 4, janis 4, janis 5, michigan 4, michigan 5, neligan V1-23, neligan V1-24, flaps 1, flaps 2, flaps 3, flaps 26, flaps 27, flaps 62, review_prs 26, prs_essentials 6, optech P5-37, optech P7-42, optech P7-51
+
+27 tables indexed | 23 on a card | 4 omitted
+
+- omitted `neligan5_1:V1-23:tbl23.2`: list of which source artery supplies each leg muscle; muscle-by-muscle angiosome detail no card or exam item tests
+- omitted `neligan5_1:V1-23:tbl23.3`: list of the angiosome supply of each head and neck muscle; muscle-by-muscle detail no card or exam item tests
+- omitted `neligan5_1:V1-23:tbl23.4`: list of the angiosome supply of the aerodigestive tract structures; detail no card or exam item tests
+- omitted `neligan5_1:V1-24:tbl24.1`: timeline of historical milestones in flap surgery; historical list

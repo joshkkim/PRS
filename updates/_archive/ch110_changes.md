@@ -1,0 +1,349 @@
+# Chapter 110 - Lower Extremity, Foot, and Ankle Reconstruction: update log (2026-10-28)
+
+New cards: 66 | existing notes updated: 27 | text corrected: 0 | figures added: 103
+
+## Significant changes to existing cards (Text / Extra rewritten)
+
+none
+
+## Additive updates (source fields, figures, tags)
+
+- `wB71+uY/qB` +Michigan, Grabb, Janis (tags: Lower.Extremity (067)_Lower_Extremity_Reconstruction (051)_Lower_Extremity_Reconstruction) - Godina championed radical debridement and {{c1::early}} soft-tissue coverage in traumatic 
+- `+nfOy0bERF` +Michigan, Grabb, Janis, Additional (tags: (067)_Lower_Extremity_Reconstruction (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema (016)_Lower_Extremity) - Free tissue transfer is the standard for Gustilo {{c1::IIIB and IIIC}} injuries, particula
+- `QjYIqHXPq1` +Grabb, Janis, Additional (tags: Lower.Extremity (067)_Lower_Extremity_Reconstruction (024)_Tibial_Reconstruction) - The {{c1::Capanna}} technique combines a large cadaveric allograft with an intramedullary 
+- `V4/DsuRY1y` +Grabb, Additional - Nerve grafts shorter than {{c1::6 cm}} have improved functional results.
+- `PBaXUxZBoS` +Grabb, Additional (tags: Lower.Extremity Hand (002)_Acute_Infections_of_the_Hand (003)_Chronic_Infections) - {{c1::Pyoderma gangrenosum}} gives painful ulcers, associates with inflammatory bowel dise
+- `MMNdyFt5+x` +Janis, Additional (tags: (068)_Foot_Ulcers (018)_Management_of_Diabetic_Foot_Ulcers) - {{c1::Total contact casting}} is the standard offloading method for plantar diabetic wound
+- `NPo+TlvVqL` +Michigan, Additional (tags: Flaps (051)_Lower_Extremity_Reconstruction) - Mathes and Nahai type {{c1::IV}} muscles include the {{c2::sartorius}} and {{c2::tibialis 
+- `eH2K[z(-zr` +Michigan, Grabb, Netter, Additional (tags: Lower.Extremity (051)_Lower_Extremity_Reconstruction (033)_Soft_Tissue_Coverage_of_the_Knee_Free_Flaps) - The gastrocnemius muscle is vascularized by the {{c1::sural artery and vein}}, direct bran
+- `UB9aAnhEJw` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema) - During proximal fibula dissection, the nerve at highest risk is the {{c1::common peroneal}
+- `M.t)WR0hBG` +Michigan, Grabb, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (024)_Tibial_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema (005)_Fasciotomy_of_the_Thigh_Lower_Leg_and_Foot) - The compartments of the leg are {{c1::anterior, lateral, superficial posterior, and deep p
+- `xj<.0%Rwln` +Michigan, Grabb, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema (033)_Soft_Tissue_Coverage_of_the_Knee_Free_Flaps (025)_Soft_Tissue_Coverage_of_Lower_LegFree_Flap) - The popliteal vessels give rise to the {{c1::anterior tibial}} vessels first in the lower 
+- `hzJi.(5TaI` +Michigan, Grabb, Additional (tags: (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema (016)_Ankle_Reconstruction_With_Free_Flap) - The {{c1::profunda femoris}} usually provides origin to the lateral circumflex femoral ves
+- `yPNYl9@qhe` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema (005)_Fasciotomy_of_the_Thigh_Lower_Leg_and_Foot) - The compartments of the thigh are {{c1::anterior, posterior, and medial}}.
+- `fqk+W3#U:}` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema) - The {{c1::anterior}} compartment of the thigh contains the {{c2::iliopsoas, quadriceps fem
+- `C37#Tci2}I` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema) - The {{c2::quadriceps femoris}} is defined as the {{c1::vastus medialis, vastus intermedial
+- `vSU{4+N@6O` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema) - The {{c1::medial}} compartment of the thigh contains the {{c2::adductor magnus, adductor l
+- `z%/fICDaGS` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema) - The {{c1::posterior}} compartment of the thigh contains the {{c2::biceps femoris, semitend
+- `nF/dwV?2,P` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema) - The muscles in the {{c1::medial}} compartment of the thigh are innervated by the {{c2::obt
+- `sW4##KB6p<` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema) - The muscles in the {{c1::anterior}} compartment of the thigh are innervated by the {{c2::f
+- `Mr[96xZaQ)` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction) - The adductor canal holds the {{c1::femoral artery}}, {{c1::femoral vein}}, and {{c1::femor
+- `Cv@WU:K+:H` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction) - The medial wall of the adductor canal is the {{c1::sartorius}}.
+- `COATy)q1dE` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction) - The posterior wall of the adductor canal is the {{c1::adductor longus and adductor magnus}
+- `b2(t*%LgUw` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction) - The anterior wall of the adductor canal is the {{c1::vastus medialis}}.
+- `t{|X!/7u2w` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema) - In the thigh, the external iliac artery becomes the {{c1::common femoral}} artery caudal t
+- `j{d/]]cx|k` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (014)_Lower_Extremity_Reconstruction_and_Lymphedema) - The common femoral artery quickly branches into the {{c1::profunda femoris}} and {{c1::sup
+- `vXa[Pw#!*b` +Michigan, Netter, Additional (tags: (051)_Lower_Extremity_Reconstruction (033)_Soft_Tissue_Coverage_of_the_Knee_Free_Flaps) - The superficial femoral artery gives off the {{c1::descending genicular}} and {{c1::saphen
+- `BDK3Jvom_&` +Michigan, Additional (tags: (051)_Lower_Extremity_Reconstruction) - The superficial femoral artery passes through the adductor hiatus, which runs through the 
+
+## New cards
+
+- `pBzj67TPVG` The medial femoral condyle flap is supplied by the {{c1::descending genicular}} artery, a branch of the superficial femoral artery.
+- `a1g1ihf8Vs` Posterior tibial artery perforators emerge between the {{c1::flexor digitorum longus}} and the {{c1::soleus}}.
+- `HCw84Ri0Qn` The gracilis is the only adductor that crosses the {{c1::knee}}, so its tension changes with knee flexion and extension.
+- `4FmmpcDOQI` The anterior compartment of the leg is innervated by the {{c1::deep peroneal}} nerve and dorsiflexes the ankle and extends the toes.
+- `AjI46T8cZH` The lateral compartment of the leg is innervated by the {{c1::superficial peroneal}} nerve and {{c2::everts}} the foot.
+- `bhCoHjjFiz` The flexor hallucis longus lies in the {{c1::deep posterior}} compartment of the leg.
+- `SWva2admqM` The deep peroneal nerve supplies sensation to the {{c1::first web space}} of the foot.
+- `8xgFXyKRFx` The saphenous nerve supplies sensation to the {{c1::medial calf}} and medial malleolus.
+- `pqtW9rqE0f` At the ankle, the sural nerve lies between the {{c1::lateral malleolus}} and the Achilles tendon.
+- `PVRBe7zIaW` At the ankle, the posterior tibial vessels lie between the {{c1::medial malleolus}} and the Achilles tendon.
+- `qDfciZHTjl` The dorsalis pedis artery lies between the tendons of the tibialis anterior and the {{c1::extensor hallucis longus}}.
+- `90JqgLQL7R` The lateral calcaneal artery is the terminal branch of the {{c1::peroneal}} artery.
+- `eY1zBFeZoY` Anterior tarsal tunnel syndrome is entrapment of the {{c1::deep peroneal}} nerve beneath the inferior extensor retinaculum.
+- `J+i7rPeSio` The most commonly injured nerve in the lower extremity is the {{c1::common peroneal}} nerve, at the neck of the fibula.
+- `apkm+IQGd4` The plantaris tendon is harvested just anterior to the medial border of the Achilles tendon, where the {{c1::tibial}} nerve is at risk.
+- `hiBxT4Nt7y` A Gustilo type {{c1::I}} open fracture has a wound less than 1 cm long.
+- `+VwQLsG18m` A Gustilo type {{c1::IIIA}} open fracture has adequate soft tissue coverage of bone despite extensive laceration or a high-energy mechanism.
+- `q8wnLJZ/jy` A Gustilo type {{c1::IIIB}} open fracture has extensive soft tissue loss with periosteal stripping and exposed bone.
+- `TjX5iSWdcT` A Gustilo type {{c1::IIIC}} open fracture has an arterial injury requiring repair.
+- `rPdmWHFF+o` Antibiotic prophylaxis for a Gustilo type II open fracture is a {{c1::first-generation cephalosporin}} alone.
+- `b1YBhxputC` The most likely cause of infection after flap coverage of an open tibial fracture is {{c1::inadequate debridement}}.
+- `EWQmSi+u7f` Godina recommended radical debridement and free flap coverage of open tibial fractures within {{c1::72 hours}}.
+- `2FI4ij+HAT` Current consensus allows definitive soft tissue coverage of an open fracture within a {{c1::7 to 10 day}} window from injury.
+- `7T25gr5uEg` Hard signs of arterial injury in a mangled leg mandate immediate {{c1::operative exploration}} without CT angiography.
+- `m3G/rHyPsv` Before lower extremity free flap planning, CT angiography is obtained for absent palpable pulses or a Gustilo {{c1::IIIB or IIIC}} fracture.
+- `D1kRNGVcOE` The vessel most often damaged in Gustilo IIIB and IIIC tibial fractures is the {{c1::anterior tibial}} artery.
+- `3ZNnkkkqNs` The LEAP study found {{c1::similar}} functional outcomes at 2 years after limb salvage and primary amputation.
+- `JZOt9cX3U0` An insensate plantar foot at presentation is {{c1::not}} an absolute indication for amputation.
+- `SzrTp/xF/+` Acute compartment syndrome first presents with {{c1::pain out of proportion}} to the injury, and pulselessness is a very late sign.
+- `N6uPFkmTtZ` The most often quoted absolute compartment pressure indicating fasciotomy is {{c1::30 mm Hg}}.
+- `LgBpG3zaNt` About {{c1::85%}} of amputations in diabetic patients are preceded by a nonhealing neuropathic ulcer.
+- `SGU2vxEh1I` Free flap reconstruction is delayed at least {{c1::1 month}} after angioplasty or bypass grafting of the limb.
+- `GR/3xKtPYp` In diabetic or vasculopathic legs, free flap arterial anastomosis is performed {{c1::end-to-side}} to preserve inflow to the foot.
+- `8IugdtAJw6` In diabetic patients the ankle-brachial index is falsely high from medial calcinosis, so perfusion is assessed with the {{c1::toe-brachial index}}.
+- `x0SoGt2Vsr` The mainstay of treatment for a venous stasis ulcer is {{c1::compression}} therapy.
+- `RyEyvr3p9M` Arterial ulcers with an ankle-brachial index below {{c1::0.45}} generally do not heal without revascularization.
+- `hVNz0Ou5n2` The lower extremity Allen test listens with Doppler at the {{c1::first dorsal metatarsal}} artery while compressing the dorsalis pedis and posterior tibial arteries.
+- `/LR0t5MvDP` In the {{c1::Masquelet}} technique, an antibiotic spacer is later exchanged for bone graft inside the induced membrane.
+- `Uf7DQn7/az` Segmental bone defects larger than {{c1::6 cm}} are generally reconstructed with vascularized bone.
+- `AqrNcAT2Vg` Placing a vascularized fibula inside a massive allograft mainly serves to {{c1::shorten union time}}.
+- `WwSvuXQxv8` At fibula flap harvest, at least {{c1::6 cm}} of distal fibula is preserved to maintain ankle stability.
+- `hOWYRncUzG` Claw toe or loss of great toe flexion after fibula flap harvest results from injury to the {{c1::flexor hallucis longus}}.
+- `ONkkDIcml/` Muscle and fasciocutaneous free flaps for lower extremity trauma have {{c1::no difference}} in infection rate.
+- `zUf3Aj43vF` The workhorse flap for the knee and proximal third of the tibia is the pedicled {{c1::medial gastrocnemius}} flap.
+- `XdjK8Ly0D1` The reach of a pedicled gastrocnemius flap is increased by {{c1::fascial scoring}} and release of its femoral origin.
+- `bWLB4qDM+8` Harvest of the lateral gastrocnemius head risks injury to the {{c1::common peroneal}} nerve.
+- `zV0s3N6SCw` The classic pedicled muscle flap for middle third tibial defects is the {{c1::soleus}} flap.
+- `euZ9/hVKC6` The soleus is supplied proximally by popliteal and peroneal branches and distally by the {{c1::posterior tibial}} artery.
+- `sn2t/p3EOd` The mainstay of soft tissue coverage for distal third leg defects is {{c1::free tissue transfer}}.
+- `6XmLOC0RZg` The reverse sural artery flap is based on {{c1::peroneal artery}} perforators about {{c2::5 cm}} proximal to the lateral malleolus.
+- `9gP2UqkiDV` The structures that must be included in a sural artery flap are the {{c1::lesser saphenous vein}} and the {{c1::sural nerve}}.
+- `1J/dN/rFFv` The comorbidity with the highest complication rate for a distally based sural flap is {{c1::venous insufficiency}}.
+- `806jX1bGw2` The delay procedure for a distally based sural flap includes division of the proximal {{c1::lesser saphenous vein}}.
+- `Dl+vEmkhc+` Perforator propeller flaps in the lower leg have a high incidence of {{c1::venous congestion}} and partial flap loss.
+- `mb9Fr4bUYw` The standard flap for a plantar heel defect is the {{c1::medial plantar artery}} flap, which provides sensate glabrous skin.
+- `pqN4fI4fnT` The medial plantar artery is a terminal branch of the {{c1::posterior tibial}} artery and runs between the abductor hallucis and {{c2::flexor digitorum brevis}}.
+- `S3wd1uyeOY` The medial plantar artery flap is innervated by the medial plantar nerve, a branch of the {{c1::tibial}} nerve.
+- `4IIh95JJRq` Small diabetic foot defects under 2 to 3 cm can be covered with pedicled {{c1::abductor hallucis}}, abductor digiti minimi or extensor digitorum brevis flaps.
+- `u2VRzffBvR` A segmental Achilles tendon defect with soft tissue loss is reconstructed with an anterolateral thigh flap including vascularized {{c1::tensor fascia lata}}.
+- `vy+NwZIPy2` Anastomosing both flap venae comitantes in lower extremity free flaps reduces flap failure by about {{c1::69%}} compared with a single vein.
+- `RKbsdX86/M` In the randomized dangle trial, dangling began on postoperative day {{c1::3}} at 5 minutes three times daily and doubled to 60 minutes by 1 week.
+- `66B9nf4bEp` A crushed peripheral nerve with no recovery gets a baseline electromyogram at 3 weeks and is explored at {{c1::3 months}}.
+- `BQZ+iprSWP` The classic tendon transfer for foot drop after common peroneal nerve palsy uses the {{c1::tibialis posterior}}.
+- `M68TNIYclF` Unlike peroneal nerve grafts, tibial nerve grafts across gaps as long as {{c1::12 cm}} can restore meaningful function.
+- `Mh/sOsu0Df` Targeted muscle reinnervation reduces neuroma and phantom limb pain most effectively when done at the time of {{c1::amputation}}.
+- `8AjrHZGE8B` Compared with above-knee amputation, below-knee amputation requires less {{c1::energy}} for ambulation and gives better prosthetic function.
+
+## Flags
+
+none
+- note: Godina timing: Grabb Table 110.2 prints the delayed period as 72 hours to 3 weeks; the in-service rationale and Godina's paper use 72 hours to 90 days. The card tests only the 72-hour threshold.
+- note: Gustilo type II: Grabb defines it as 1 cm or more without extensive damage; in-service rationales use 1 to 10 cm with type III over 10 cm. Only types I and III were carded.
+- note: Insensate foot: an older in-service rationale calls tibial nerve avulsion an absolute indication for amputation; Grabb (LEAP) and newer rationales say it is not. Card follows Grabb and the newer rationales.
+- note: Vascularized bone threshold: in-service rationales use 6 cm (one says 6 to 8 cm); Grabb says the 6 cm rule has little hard evidence. Card keeps 6 cm with Grabb's caveat in the source field.
+- note: Soleus blood supply: one rationale says peroneal proximally, another says popliteal branches proximally; both attached.
+- note: Masquelet timing follows Grabb (1 to 3 months); other texts quote 4 to 8 weeks.
+- note: Existing hand notes on thigh compartments and the adductor canal were left unchanged apart from source sentences. Janis and Michigan were not mined in this run.
+- note: 2026-10-24 figure rerun pass 1: Grabb 110 (12 figures, 3 tables), Janis 67 and 68 (8 figures, 6 tables), Michigan 51 (4 figures, 8 tables incl. Table 51-5, which the table index does not list).
+- note: Janis Figures 68.1 and 68.2: the PDF prints 'Ulcer sites in the foot and their causes' under the causal-pathway flowchart and 'Causal pathways to foot ulceration' under the foot drawing with numbered ulcer sites. The text cites Fig. 68.1 for ulcer locations and Fig. 68.2 for causes, so the foot drawing is filed as 68.1 and the flowchart as 68.2.
+- note: Grabb Table 110.2 and Michigan Table 51-5 (Godina) print bone healing times of 68 mo, 123 mo and 29 mo; typed as printed with a VERIFY line under each table.
+- note: Grabb Table 110.1 prints 'Flexor digitorum profundus' in the deep posterior compartment and Table 110.3's footnote prints 'ATL'; typed as printed. Table 110.1 was already on the hand-written thigh and leg notes as a screenshot; the typed table goes only on the leg-compartment notes without it.
+- note: Janis Table 68.1 prints 'Food numbness' under diabetic symptoms; typed as printed.
+- note: Pass 2 (Neligan V4): 110 figures placed (8.33 already in pass 1), 75 omitted; 9 tables placed, 4 omitted (V4-4 sarcoma tables). Neligan V4-9.1 has no numbered figures.
+- note: Neligan V4 Figure 1.38: the PDF prints 'Muscles of the foot and ankle' under a drawing of the foot compartments and fasciotomy incisions; the text cites Fig. 1.38 for the compartments. Captioned from the drawing's labels.
+- note: Neligan V4 Table 1.2 prints 'Long head: extends knee' for biceps femoris and 'Vastus intermedialis'; Table 1.5 prints 'flexor digit minimi brevis'. Typed as printed.
+- note: BKA length: Neligan V4 Fig. 8.30 gives a tibial cut 12 to 18 cm below the tubercle (8 cm in the ischemic limb); Michigan gives an ideal BKA 10 cm below the tibial tuberosity. No card tests either; recorded only.
+- note: Card gaps for a future update run (figures omitted because no card tests them): Morel-Lavallee lesion, Charcot neuroarthropathy, partial foot amputation levels, Achilles lengthening and gastrocnemius recession for diabetic foot offloading, lateral supramalleolar flap, Enneking/MSTS sarcoma staging.
+- note: Pass 3 (Operative Techniques, Flaps, Review of PRS, PRS Essentials, Netter): every crop looked at on contact sheets on 2026-10-28; nine re-cut. Flaps 13.9 panel B and Op Tech P7-14 Fig 1 panel A and P7-25 Fig 1 panels A to C sit on the facing page and were stacked onto the figure.
+- note: Flaps ch 22 photographs and ch 48, 50 and 51 figures (all but 48.11 and 48.13) have no image in the PDF, only the caption, labels and leader lines (looked at: p388-406, 815-837, 855-861, 869-878). Omitted for that reason.
+- note: Flaps Table 22.3 (MESS) is not in the table index; typed and placed on the mangled-extremity cards with the Neligan MESS table.
+- note: Review of PRS Table 14.1 prints the type 1 wound size as '1 cm' (Janis and Grabb: less than 1 cm); typed as printed with a VERIFY line under the table. Review of PRS uses 3a to 3c with 'usually >10 cm' wounds; Grabb defines type II as 1 cm or more without extensive damage.
+- note: MESS points: Neligan V4 Table 2.2 prints shock 1, 2, 3 and age 1, 2, 3 (looked at on the page, p109); Flaps Table 22.3 (from McNamara 1994) prints shock 0, 1, 2 and age 0, 1, 2. Both typed as printed and both are on the same cards; no card tests the shock or age points. Recorded, not resolved.
+- note: PRS Essentials Table 1 is a raster image in the PDF; it was checked against the page by eye, not by the text check.
+- note: Netter plates 485, 492, 529 and Op Tech P7-11 Tech Fig 3 are already in the user's media from earlier runs; referenced by file name, not shipped again.
+- note: Operative Techniques cross-tags written by pass 1 read 'Part.7-' (OTAG sliced the code); pass 3 rewrites them to 'Part.07' on the notes of this chapter, matching the collection's other Op Tech tags.
+- note: Card gaps for a future update run (pass 3 figures omitted because no card tests them): foot and leg recipient vessel choice (dorsalis pedis, first plantar metatarsal, medial and lateral plantar, medial sural, posterior tibial), functioning free muscle transfer, partial foot amputation levels, primary Achilles rupture repair, TDAP flap.
+
+## Figure coverage
+
+Scope: grabb 110, janis 67, janis 68, michigan 51, neligan V4-1, neligan V4-2, neligan V4-4, neligan V4-5, neligan V4-7, neligan V4-8, neligan V4-9.1, neligan V4-9.2, neligan V4-9.3, flaps 13, flaps 22, flaps 48, flaps 50, flaps 51, review_prs 14, prs_essentials 16, optech P7-05, optech P7-11, optech P7-12, optech P7-13, optech P7-14, optech P7-15, optech P7-16, optech P7-18, optech P7-20, optech P7-24, optech P7-25, optech P7-26, optech P7-32, optech P7-33, optech P7-43, optech P7-44, netter 482, netter 483, netter 485, netter 490, netter 491, netter 492, netter 496, netter 503, netter 507, netter 508, netter 509, netter 510, netter 511, netter 512, netter 513, netter 514, netter 520, netter 521, netter 522, netter 523, netter 524, netter 525, netter 527, netter 529, netter 531, netter 532, netter 533
+
+437 figures indexed | 246 on a card | 191 omitted | 0 existing chapter notes without an image
+
+- omitted `neligan5_4:V4-1:1.21`: knee joint ligaments and menisci (lateral, medial and anterior views); no ch 110 card tests it
+- omitted `neligan5_4:V4-1:1.34`: osteology of the foot (tarsal and metatarsal bones); no ch 110 card tests it
+- omitted `neligan5_4:V4-2:2.1`: schematic of the cellular inflammatory response to injury; wound-healing physiology is carded under ch 2; no ch 110 card tests it
+- omitted `neligan5_4:V4-2:2.12`: case of a superficial circumflex iliac artery perforator free flap over exposed plate; no ch 110 card tests the SCIP flap
+- omitted `neligan5_4:V4-2:2.13`: case of a superficial circumflex iliac artery perforator free flap to a forefoot friction injury; no ch 110 card tests the SCIP flap
+- omitted `neligan5_4:V4-2:2.16`: pediatric case of a superficial circumflex iliac artery perforator free flap within 6 h; no ch 110 card tests the SCIP flap
+- omitted `neligan5_4:V4-2:2.17`: pediatric case healed by secondary intention; result photographs, no finding or step
+- omitted `neligan5_4:V4-2:2.18`: case of vasopressor-induced gangrene covered with an ALT flap; result photographs, no finding or step
+- omitted `neligan5_4:V4-2:2.19`: Morel-Lavallee lesion treated by capsulectomy and quilting sutures; no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-4:4.1`: pie chart of extremity sarcoma histologic subtype frequencies; epidemiology; no ch 110 card tests it
+- omitted `neligan5_4:V4-4:4.2`: radiologic features of benign and malignant bone tumors; no ch 110 card tests it
+- omitted `neligan5_4:V4-4:4.4`: case of thigh liposarcoma resection with free functional latissimus transfer; no ch 110 card tests it
+- omitted `neligan5_4:V4-4:4.6`: case of thigh sarcoma resection with femoral nerve resection; MRI and specimen photographs
+- omitted `neligan5_4:V4-4:4.7`: case of calf sarcoma resection with vessel and nerve resection; resection photographs
+- omitted `neligan5_4:V4-4:4.8`: case of a liposarcoma resected with a fibula segment; MRI, angiogram and specimen photographs
+- omitted `neligan5_4:V4-4:4.9`: case of a congenital rhabdomyosarcoma of the foot dorsum; MRI and resection photographs
+- omitted `neligan5_4:V4-4:4.10`: case of a foot dorsum mass excised with extensor tendons; MRI and result photographs
+- omitted `neligan5_4:V4-5:5.1`: case of a degloved leg whose skin was defatted and regrafted after below-knee amputation; result photographs
+- omitted `neligan5_4:V4-5:5.3`: case of a dermal allograft and skin graft 3 years later; result photograph
+- omitted `neligan5_4:V4-5:5.4`: case of a perforator-based advancement flap over a failed knee arthroplasty; result photographs
+- omitted `neligan5_4:V4-5:5.18`: groin flap pedicle (superficial circumflex iliac artery); no ch 110 card tests the groin flap
+- omitted `neligan5_4:V4-5:5.19`: superficial circumflex iliac perforator flap; no ch 110 card tests the SCIP flap
+- omitted `neligan5_4:V4-5:5.20`: medial thigh flap pedicle; no ch 110 card tests the medial thigh flap
+- omitted `neligan5_4:V4-5:5.25`: thoracodorsal artery perforator flap perforator locations; no ch 110 card tests the TDAP flap
+- omitted `neligan5_4:V4-5:5.26`: classification of compound flaps; no ch 110 card tests compound flap classes
+- omitted `neligan5_4:V4-5:5.27`: chimeric ALT and vastus lateralis flap on the descending LCFA; no ch 110 card tests chimeric flaps
+- omitted `neligan5_4:V4-5:5.28`: supermicrosurgical perforator-to-perforator anastomosis case; no ch 110 card tests supermicrosurgery
+- omitted `neligan5_4:V4-7:7.1`: case of pelvic ring reconstruction with a double-barrel fibula; pelvis, outside the lower extremity cards
+- omitted `neligan5_4:V4-8:8.5`: case of forefoot necrotizing fasciitis debrided to a transmetatarsal amputation; result photographs
+- omitted `neligan5_4:V4-8:8.9`: vertical mattress closure of foot wounds and suture removal times; no ch 110 card tests it
+- omitted `neligan5_4:V4-8:8.10`: case of Integra and skin graft on the foot dorsum; result photographs
+- omitted `neligan5_4:V4-8:8.13`: lateral supramalleolar fascial flap on the anterior perforating branch of the peroneal artery; no ch 110 card tests the supramalleolar flap (gap logged in NOTES)
+- omitted `neligan5_4:V4-8:8.14`: case of a plantar rotation flap with Achilles lengthening for a first MTP ulcer; no ch 110 card tests it
+- omitted `neligan5_4:V4-8:8.15`: case of a V-Y advancement flap over a cement spacer; no ch 110 card tests it
+- omitted `neligan5_4:V4-8:8.16`: case of a hallux fillet flap; no ch 110 card tests fillet flaps
+- omitted `neligan5_4:V4-8:8.17`: case of a transmetatarsal amputation padded with dorsal tissue; result photographs
+- omitted `neligan5_4:V4-8:8.20`: case of a lateral plantar flap closing a Lisfranc amputation; no ch 110 card tests it
+- omitted `neligan5_4:V4-8:8.27`: Syme amputation revision; no ch 110 card tests Syme amputation
+- omitted `neligan5_4:V4-8:8.28`: case of Achilles gangrene treated with NPWT then skin graft; result photographs
+- omitted `neligan5_4:V4-8:8.32`: intraoperative step of the authors' below-knee amputation (muscle shaving); no card tests the steps
+- omitted `neligan5_4:V4-8:8.34`: intraoperative step of the authors' below-knee amputation (tibial bevel and drill holes); no card tests the steps
+- omitted `neligan5_4:V4-8:8.35`: intraoperative step of the authors' below-knee amputation (peroneal tenodesis); no card tests the steps
+- omitted `neligan5_4:V4-8:8.36`: intraoperative step of the authors' below-knee amputation (posterior flap myodesis); no card tests the steps
+- omitted `neligan5_4:V4-8:8.37`: intraoperative step of the authors' below-knee amputation (Achilles tenodesis); no card tests the steps
+- omitted `neligan5_4:V4-9.2:9.2.1`: gait cycle phases and rockers; no ch 110 card tests it
+- omitted `neligan5_4:V4-9.2:9.2.2`: gait cycle phases and rockers; no ch 110 card tests it
+- omitted `neligan5_4:V4-9.2:9.2.3`: clinical and radiographic case images of diabetic foot deformity reconstruction; no ch 110 card tests it
+- omitted `neligan5_4:V4-9.2:9.2.9`: clinical and radiographic case images of diabetic foot deformity reconstruction; no ch 110 card tests it
+- omitted `neligan5_4:V4-9.2:9.2.13`: clinical and radiographic case images of diabetic foot deformity reconstruction; no ch 110 card tests it
+- omitted `neligan5_4:V4-9.2:9.2.14`: clinical and radiographic case images of diabetic foot deformity reconstruction; no ch 110 card tests it
+- omitted `neligan5_4:V4-9.2:9.2.15`: clinical and radiographic case images of diabetic foot deformity reconstruction; no ch 110 card tests it
+- omitted `neligan5_4:V4-9.2:9.2.6`: Achilles lengthening, gastrocnemius recession and Silfverskiold test; no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.7`: Achilles lengthening, gastrocnemius recession and Silfverskiold test; no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.8`: Achilles lengthening, gastrocnemius recession and Silfverskiold test; no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.10`: anterior tibial tendon transfer to the lateral cuneiform; no ch 110 card tests it
+- omitted `neligan5_4:V4-9.2:9.2.12`: Charcot neuroarthropathy radiographs; no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.16`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.17`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.18`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.19`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.20`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.21`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.22`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.23`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.24`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.25`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.26`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.27`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.28`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.2:9.2.29`: partial foot amputation levels (toe, ray, transmetatarsal, Lisfranc, Chopart, calcanectomy); no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-9.3:9.3.1`: case photographs of an ALT free flap to a diabetic foot after amputation; result only
+- omitted `neligan5_4:V4-9.3:9.3.2`: case photographs of an ALT free flap to a diabetic foot after amputation; result only
+- omitted `neligan5_4:V4-9.3:9.3.3`: case photographs of an ALT free flap to a diabetic foot after amputation; result only
+- omitted `neligan5_4:V4-9.3:9.3.4`: case photographs of an ALT free flap to a diabetic foot after amputation; result only
+- omitted `neligan5_4:V4-9.3:9.3.6`: case photographs of an ALT free flap to a diabetic foot after amputation; result only
+- omitted `neligan5_4:V4-9.3:9.3.7`: case photographs of an ALT free flap to a diabetic foot after amputation; result only
+- omitted `neligan5_4:V4-9.3:9.3.8`: case photographs of an ALT free flap to a diabetic foot after amputation; result only
+- omitted `flaps2:22:22.1`: no image in the PDF (caption, labels and leader lines only); case photographs of open fracture and bone reconstruction
+- omitted `flaps2:22:22.2`: no image in the PDF (caption, labels and leader lines only); case photographs of open fracture and bone reconstruction
+- omitted `flaps2:22:22.3`: no image in the PDF (caption, labels and leader lines only); case photographs of open fracture and bone reconstruction
+- omitted `flaps2:22:22.4`: no image in the PDF (caption, labels and leader lines only); case photographs of open fracture and bone reconstruction
+- omitted `flaps2:22:22.9`: no image in the PDF (caption, labels and leader lines only); case photographs of open fracture and bone reconstruction
+- omitted `flaps2:22:22.15`: no image in the PDF (caption, labels and leader lines only); case photographs of open fracture and bone reconstruction
+- omitted `flaps2:22:22.16`: no image in the PDF (caption, labels and leader lines only); case photographs of open fracture and bone reconstruction
+- omitted `flaps2:22:22.17`: no image in the PDF (caption, labels and leader lines only); case photographs of open fracture and bone reconstruction
+- omitted `flaps2:22:22.18`: no image in the PDF (caption, labels and leader lines only); case photographs of open fracture and bone reconstruction
+- omitted `flaps2:22:22.6`: no image in the PDF (caption, labels and leader lines only); functioning free muscle transfer, no ch 110 card tests it (gap logged in NOTES)
+- omitted `flaps2:22:22.14`: no image in the PDF (caption, labels and leader lines only); functioning free muscle transfer, no ch 110 card tests it (gap logged in NOTES)
+- omitted `flaps2:22:22.13`: no image in the PDF (caption, labels and leader lines only); tibialis posterior transfer case photographs
+- omitted `flaps2:48:48.1`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.2`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.3`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.4`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.5`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.6`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.7`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.8`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.9`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.10`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.12`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.14`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.15`: no image in the PDF (caption, labels and leader lines only); foot local flap markings and dissections
+- omitted `flaps2:48:48.16`: no image in the PDF (caption, labels and leader lines only); foot local flap case photographs
+- omitted `flaps2:48:48.17`: no image in the PDF (caption, labels and leader lines only); foot local flap case photographs
+- omitted `flaps2:48:48.18`: no image in the PDF (caption, labels and leader lines only); foot local flap case photographs
+- omitted `flaps2:48:48.19`: no image in the PDF (caption, labels and leader lines only); foot local flap case photographs
+- omitted `flaps2:48:48.20`: no image in the PDF (caption, labels and leader lines only); foot local flap case photographs
+- omitted `flaps2:48:48.21`: no image in the PDF (caption, labels and leader lines only); foot local flap case photographs
+- omitted `flaps2:50:50.1`: no image in the PDF (caption, labels and leader lines only); gastrocnemius flap anatomy and harvest
+- omitted `flaps2:50:50.2`: no image in the PDF (caption, labels and leader lines only); gastrocnemius flap anatomy and harvest
+- omitted `flaps2:50:50.3`: no image in the PDF (caption, labels and leader lines only); gastrocnemius flap anatomy and harvest
+- omitted `flaps2:50:50.4`: no image in the PDF (caption, labels and leader lines only); gastrocnemius flap anatomy and harvest
+- omitted `flaps2:50:50.5`: no image in the PDF (caption, labels and leader lines only); gastrocnemius flap anatomy and harvest
+- omitted `flaps2:50:50.6`: no image in the PDF (caption, labels and leader lines only); gastrocnemius flap anatomy and harvest
+- omitted `flaps2:50:50.7`: no image in the PDF (caption, labels and leader lines only); gastrocnemius flap anatomy and harvest
+- omitted `flaps2:50:50.8`: no image in the PDF (caption, labels and leader lines only); gastrocnemius flap case photographs
+- omitted `flaps2:50:50.9`: no image in the PDF (caption, labels and leader lines only); gastrocnemius flap case photographs
+- omitted `flaps2:50:50.10`: no image in the PDF (caption, labels and leader lines only); gastrocnemius flap case photographs
+- omitted `flaps2:50:50.11`: no image in the PDF (caption, labels and leader lines only); gastrocnemius flap case photographs
+- omitted `flaps2:50:50.12`: no image in the PDF (caption, labels and leader lines only); gastrocnemius flap case photographs
+- omitted `flaps2:51:51.1`: no image in the PDF (caption, labels and leader lines only); soleus flap anatomy and harvest
+- omitted `flaps2:51:51.2`: no image in the PDF (caption, labels and leader lines only); soleus flap anatomy and harvest
+- omitted `flaps2:51:51.3`: no image in the PDF (caption, labels and leader lines only); soleus flap anatomy and harvest
+- omitted `flaps2:51:51.4`: no image in the PDF (caption, labels and leader lines only); soleus flap anatomy and harvest
+- omitted `flaps2:51:51.5`: no image in the PDF (caption, labels and leader lines only); soleus flap anatomy and harvest
+- omitted `flaps2:51:51.6`: no image in the PDF (caption, labels and leader lines only); soleus flap anatomy and harvest
+- omitted `flaps2:51:51.7`: no image in the PDF (caption, labels and leader lines only); soleus flap anatomy and harvest
+- omitted `flaps2:51:51.8`: no image in the PDF (caption, labels and leader lines only); soleus flap anatomy and harvest
+- omitted `flaps2:51:51.9`: no image in the PDF (caption, labels and leader lines only); soleus flap anatomy and harvest
+- omitted `flaps2:51:51.10`: no image in the PDF (caption, labels and leader lines only); soleus flap anatomy and harvest
+- omitted `flaps2:51:51.11`: no image in the PDF (caption, labels and leader lines only); soleus flap anatomy and harvest
+- omitted `flaps2:51:51.12`: no image in the PDF (caption, labels and leader lines only); soleus flap anatomy and harvest
+- omitted `flaps2:51:51.13`: no image in the PDF (caption, labels and leader lines only); soleus flap case photographs
+- omitted `flaps2:51:51.14`: no image in the PDF (caption, labels and leader lines only); soleus flap case photographs
+- omitted `flaps2:51:51.15`: no image in the PDF (caption, labels and leader lines only); soleus flap case photographs
+- omitted `optech3:P7-11:1`: radiographs and CT of a tibial nonunion; case imaging, no finding tested
+- omitted `optech3:P7-11:2`: tagged WBC scan of a nonunion; case imaging, no finding tested
+- omitted `optech3:P7-11:3`: radiograph of a nonunion; case imaging
+- omitted `optech3:P7-11:4`: coring reamer instrument set; equipment photograph
+- omitted `optech3:P7-11:5`: prep and drape of the iliac crest; set-up photograph
+- omitted `optech3:P7-11:T1`: clinical photograph of a bone defect; case photograph
+- omitted `optech3:P7-11:T5`: bone marrow aspirate with a Jamshidi needle; no ch 110 card tests it
+- omitted `optech3:P7-12:T1`: forefoot reconstruction case photographs
+- omitted `optech3:P7-12:T2`: forefoot reconstruction case photographs
+- omitted `optech3:P7-12:T3`: forefoot reconstruction case photographs
+- omitted `optech3:P7-12:T4`: forefoot reconstruction case photographs
+- omitted `optech3:P7-12:T5`: forefoot reconstruction case photographs
+- omitted `optech3:P7-13:4`: heel defect photograph; case
+- omitted `optech3:P7-13:5`: lateral plantar midfoot defect photograph; case
+- omitted `optech3:P7-13:T2`: skin graft to the donor site; case photograph
+- omitted `optech3:P7-13:6`: long-term result photographs
+- omitted `optech3:P7-13:7`: long-term result photographs
+- omitted `optech3:P7-13:8`: long-term result photographs
+- omitted `optech3:P7-14:2`: dorsalis pedis recipient exposure in a case; no card tests foot recipient vessel choice (gap logged in NOTES)
+- omitted `optech3:P7-14:3`: first plantar metatarsal recipient exposure; no card tests foot recipient vessel choice (gap logged in NOTES)
+- omitted `optech3:P7-14:5`: medial plantar recipient exposure; no card tests foot recipient vessel choice (gap logged in NOTES)
+- omitted `optech3:P7-14:6`: lateral plantar recipient exposure; no card tests foot recipient vessel choice (gap logged in NOTES)
+- omitted `optech3:P7-14:8`: superficial venous system of the foot; no ch 110 card tests it
+- omitted `optech3:P7-14:9`: melanoma heel case photograph
+- omitted `optech3:P7-14:11`: lateral decubitus positioning for TDAP harvest; set-up photograph
+- omitted `optech3:P7-14:12`: total heel reconstruction with a TDAP flap; result photographs
+- omitted `optech3:P7-14:T1`: heel defect after tumor excision; case photograph
+- omitted `optech3:P7-14:T3`: TDAP flap design and elevation in a case; no ch 110 card tests the TDAP flap
+- omitted `optech3:P7-14:T4`: microanastomosis photograph; no finding
+- omitted `optech3:P7-14:T5`: flap inset after defatting; case photograph
+- omitted `optech3:P7-16:2`: exposed medial malleolus defect; case photograph
+- omitted `optech3:P7-16:5`: healed result photograph
+- omitted `optech3:P7-20:2`: Achilles rupture ultrasound and MRI; no ch 110 card tests Achilles rupture imaging
+- omitted `optech3:P7-20:3`: prone positioning; set-up photograph
+- omitted `optech3:P7-20:T1`: suture pattern for Achilles repair; no ch 110 card tests primary Achilles repair
+- omitted `optech3:P7-20:T2`: end-to-end Achilles repair; no ch 110 card tests primary Achilles repair
+- omitted `optech3:P7-24:2`: MRI of a proximal tibial tumor; case imaging
+- omitted `optech3:P7-24:3`: positioning for contralateral fibula harvest; set-up
+- omitted `optech3:P7-25:2`: medial sural recipient vessels in a case; no card tests leg recipient vessel choice (gap logged in NOTES)
+- omitted `optech3:P7-25:3`: anterior tibial recipient vessels in a case; exposure shown on the placed Tech Fig 2 and Figure 1
+- omitted `optech3:P7-25:4`: posterior tibial recipient vessels in a case; no card tests leg recipient vessel choice (gap logged in NOTES)
+- omitted `optech3:P7-25:5`: peroneal recipient vessels with a chimeric TDAP flap; case photographs
+- omitted `optech3:P7-25:6`: peroneal perforators as recipients; no ch 110 card tests perforator recipients
+- omitted `optech3:P7-25:8`: positioning for flap harvest; set-up photograph
+- omitted `optech3:P7-25:T1`: wound preparation; case photograph
+- omitted `optech3:P7-25:T3`: flap design with transparent film; case photograph
+- omitted `optech3:P7-25:T5`: defatting of a perforator flap; case photograph
+- omitted `optech3:P7-25:9`: cases of lower leg reconstruction; result photographs
+- omitted `optech3:P7-32:1`: healed medial gastrocnemius flap; result photograph
+- omitted `optech3:P7-33:T1`: wound preparation of the posterior knee; case
+- omitted `optech3:P7-33:T2`: lateral decubitus positioning; set-up
+- omitted `optech3:P7-33:T3`: chimeric TDAP flap outline; case
+- omitted `optech3:P7-33:T4`: harvested chimeric TDAP flap; case
+- omitted `optech3:P7-33:T5`: transferred chimeric TDAP flap; case
+- omitted `optech3:P7-33:3`: result of a chimeric free flap to the knee; result photographs
+- omitted `optech3:P7-43:1`: midfoot amputation levels; no ch 110 card tests partial foot amputation levels (gap logged in NOTES)
+- omitted `optech3:P7-43:2`: hindfoot and ankle amputation levels; no ch 110 card tests partial foot amputation levels (gap logged in NOTES)
+- omitted `optech3:P7-43:T1`: transmetatarsal amputation technique; no ch 110 card tests partial foot amputation levels (gap logged in NOTES)
+
+## Table coverage
+
+Scope: grabb 110, janis 67, janis 68, michigan 51, neligan V4-1, neligan V4-2, neligan V4-4, neligan V4-5, neligan V4-7, neligan V4-8, neligan V4-9.1, neligan V4-9.2, neligan V4-9.3, flaps 13, flaps 22, flaps 48, flaps 50, flaps 51, review_prs 14, prs_essentials 16, optech P7-05, optech P7-11, optech P7-12, optech P7-13, optech P7-14, optech P7-15, optech P7-16, optech P7-18, optech P7-20, optech P7-24, optech P7-25, optech P7-26, optech P7-32, optech P7-33, optech P7-43, optech P7-44, netter 482, netter 483, netter 485, netter 490, netter 491, netter 492, netter 496, netter 503, netter 507, netter 508, netter 509, netter 510, netter 511, netter 512, netter 513, netter 514, netter 520, netter 521, netter 522, netter 523, netter 524, netter 525, netter 527, netter 529, netter 531, netter 532, netter 533
+
+35 tables indexed | 29 on a card | 6 omitted
+
+- omitted `neligan5_4:V4-4:tbl4.1`: predisposing factors for soft-tissue sarcomas; no ch 110 card tests it
+- omitted `neligan5_4:V4-4:tbl4.2`: Musculoskeletal Tumor Society staging system; no ch 110 card tests it (gap logged in NOTES)
+- omitted `neligan5_4:V4-4:tbl4.3`: WHO classification of tumor types; no ch 110 card tests it
+- omitted `neligan5_4:V4-4:tbl4.4`: prognostic factors in soft-tissue sarcoma therapy; no ch 110 card tests it
+- omitted `flaps2:22:tbl22.1`: two-column list of acute and chronic etiologies of lower extremity defects; no classification, threshold or decision rule
+- omitted `flaps2:22:tbl22.2`: general trauma Injury Severity Score worksheet with the AIS severity labels; not specific to the lower extremity and no card tests the ISS
