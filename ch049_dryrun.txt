@@ -1,0 +1,5 @@
+rows in TSV : 111
+  new notes : 0
+  updates   : 111
+
+Dry run — nothing written. Re-run with --apply after quitting Anki.

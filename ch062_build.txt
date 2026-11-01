@@ -1,0 +1,13 @@
+{"edit": 62, "keep": 1, "normalized": 0, "suspend": 5, "fig": 0}
+TSV rows: 62  suspend: 5  warnings: 11
+  ⚠ WjNXWnNJRI: cloze indices removed [4] -> empty card(s); run Tools > Empty Cards
+  ⚠ nQJfm6cRYT: cloze indices removed [4, 5, 6] -> empty card(s); run Tools > Empty Cards
+  ⚠ wzfThRBqmF: cloze indices removed [4] -> empty card(s); run Tools > Empty Cards
+  ⚠ TmEUqUbFQ0: cloze indices removed [4] -> empty card(s); run Tools > Empty Cards
+  ⚠ n4EQBuFpbI: cloze indices removed [2] -> empty card(s); run Tools > Empty Cards
+  ⚠ TtxZvGBrPq: cloze indices removed [4] -> empty card(s); run Tools > Empty Cards
+  ⚠ xZw39GRsG0: cloze indices removed [4, 5] -> empty card(s); run Tools > Empty Cards
+  ⚠ MgbMZHuCb2: cloze indices removed [4] -> empty card(s); run Tools > Empty Cards
+  ⚠ omLCbd72g7: cloze indices removed [4] -> empty card(s); run Tools > Empty Cards
+  ⚠ WJIE9T4Rce: cloze indices removed [3, 4] -> empty card(s); run Tools > Empty Cards
+  ⚠ 7SRqpDmvtC: cloze indices removed [3] -> empty card(s); run Tools > Empty Cards
