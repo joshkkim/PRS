@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - hand/trauma
+long: "[[Fasciotomy (Procedure, Long Form)]]"
 ---
 ## Indications
 - Clinical acute compartment syndrome (pain out of proportion, pain with passive stretch, tense compartments)[^janis91]
@@ -80,7 +81,7 @@ tags:
 5. Fingers: midaxial on the **noncontact side** (ulnar for index, long, ring; radial for thumb, small), dorsal to the bundles[^optech602]
 
 #### Leg (Two-Incision, Four-Compartment)
-1. Anterolateral incision about **2 cm anterior to the fibula** [verify], tibial tuberosity level to 2–3 cm above the lateral malleolus[^optech705]
+1. Lateral incision **6–8 cm lateral to the anterior tibial crest**, from 3–4 cm below the tibial tuberosity to 2–3 cm above the lateral malleolus[^optech705]
 2. Identify the anterior intermuscular septum; open anterior fascia, then lateral fascia **1 cm posterior to the septum**[^optech705]
 	- ⚠ Superficial peroneal nerve crosses the septum distally
 3. Medial incision **2 cm posterior to the medial tibial border**[^optech705]
@@ -112,6 +113,7 @@ tags:
 | Infection, nerve injury, unsightly scar | | Wound care; scar management |
 
 ## Related
+- Long form: [[Fasciotomy (Procedure, Long Form)]]
 - Pathology: [[Compartment Syndrome (Pathology)]]
 - Procedures: [[Carpal Tunnel Release (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Burns (Consult)]] · [[Compartment Syndrome (Consult)]] · [[Extremity Ischemia (Consult)]]
