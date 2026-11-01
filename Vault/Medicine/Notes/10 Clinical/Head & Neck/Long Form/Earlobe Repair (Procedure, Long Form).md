@@ -132,7 +132,6 @@ short: "[[Earlobe Repair (Procedure)]]"
 - Flap reconstruction: permanent sutures out at 7–10 days; clean with soap and water; avoid trauma, pressure, and sleeping on that side[^optechp3-31]
 - Keep flaps thick and inset without tension to limit flap loss; release tight sutures if needed[^optechp3-31]
 
-## Postoperative Care
 - Avoid tension or trauma to the lobe; **no earrings until well healed and cleared**; avoid sleeping on the ear.
 - Keep clean and dry; ointment per attending; **Prolene sutures out at ~5–7 days**.
 - Scar care from 2 weeks once healed (`HOPPEPOSTOPSCARCARE`): SPF ≥30, massage several times a day, silicone gel twice daily or sheets for at least 3–4 months, Steri-Strips or paper tape against widening; Kenalog for hypertrophic or keloid scars, spaced 4–6 weeks apart. Scars mature over 12–18 months.
