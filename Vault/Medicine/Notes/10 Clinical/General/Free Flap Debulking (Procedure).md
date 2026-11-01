@@ -24,6 +24,7 @@ attendings:
 - Humphries
 tags:
 - head-neck/recon
+long: "[[Free Flap Debulking (Procedure, Long Form)]]"
 ---
 ## Indications
 - Functional indications (the ones that matter most):
@@ -315,6 +316,7 @@ Debulking is a category, not a diagnosis. Name the specific problem first:
 > No attending-labeled debulking or revision op note exists in `SmartPhrases.pdf`. Service templates (`OPNOTELOCALFLAP`, `AEOPLESIONEXCISION`, `CFOPLESION`, `RISKSFREEFLAP`, `RISKSLIP`) are in [[#Steps]] and [[#Setup]]; `LSHHNFUSCAPULA` (Dr. Humphries' scapula follow-up template) is the revision-planning checklist in [[#Setup]].
 
 ## Related
+- Long form: [[Free Flap Debulking (Procedure, Long Form)]]
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Fascia Lata Commissure Suspension (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]

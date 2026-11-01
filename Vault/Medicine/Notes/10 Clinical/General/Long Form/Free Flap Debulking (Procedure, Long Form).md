@@ -1,0 +1,366 @@
+---
+type: procedure
+form: long
+region: general
+status: complete
+setting: or
+created: 2026-11-01
+updated: 2026-11-01
+aliases:
+- Free Flap Debulking Long Form
+- Free Flap Debulking and Revision Long Form
+- Flap Debulking Long Form
+- Flap Thinning Long Form
+- Flap Revision Long Form
+- Secondary Revision Free Flap Long Form
+- Head and Neck Flap Revision Long Form
+- Flap Contouring Long Form
+- Vestibuloplasty Long Form
+source:
+- Grabb 5
+- Neligan V3-14
+- Flaps 26
+- Flaps 30
+attendings:
+- Humphries
+tags:
+- head-neck/recon
+short: "[[Free Flap Debulking (Procedure)]]"
+---
+## Overview
+- Secondary revision of a healed, stable free flap that is too bulky for its site, by direct excision, suprafascial thinning, liposuction, or a combination, usually after the flap has settled[^grabb5]
+- Flap purposes are surface coverage, volume, framework, and function; debulking adjusts the volume a coverage flap inevitably brings[^flaps26]
+
+## Indications
+- Functional indications (the ones that matter most):
+  - Impaired oral competence, food pocketing, or drooling from bulk or commissure droop.
+  - Inability to seat a dental prosthesis or to place/expose implants; obliterated sulcus, redundant lining.
+  - Tongue tethering with impaired articulation and swallowing.
+  - Trismus or restricted mouth opening from scar contracture.
+  - Nasal or airway obstruction from a bulky flap in the midface.
+  - Difficulty with hygiene: a redundant paddle that traps food and causes chronic inflammation.
+  - Hardware prominence or threatened exposure beneath a thin or thick, poorly draped flap.
+- Aesthetic indications: contour asymmetry, step-off at the flap junction, hair-bearing skin in a non-hair-bearing site, colour and texture mismatch, unfavourable scar.
+- Donor-site revision: hypertrophic or widened scar, contour deformity, hernia at a fascia or muscle donor site.
+- Timing: first revision at 3–6 months; vestibuloplasty at 4–6 weeks when implants were placed; further stages at 3–6 month intervals. If implants were not placed at the index operation, wait at least 6 months after completion of radiotherapy before considering them, because osseointegration in irradiated bone is significantly worse.
+
+#### Decision Making
+##### Define the Problem
+Debulking is a category, not a diagnosis. Name the specific problem first:
+
+| Problem | Typical solution |
+|---|---|
+| **Global excess bulk** of the skin paddle | Direct excision of a full-thickness ellipse; staged if large |
+| Contour excess with acceptable skin envelope | **Suprafascial/subcutaneous thinning** or **liposuction** |
+| Excess bulk intraorally preventing prosthesis | **Vestibuloplasty ± paddle thinning**; consider replacing paddle with a skin graft |
+| Obliterated gingivobuccal sulcus | **Vestibuloplasty**, usually 4–6 weeks after implant placement |
+| Scar contracture / tethering / trismus | **Release and Z-plasty**, local flap, or scar excision with re-inset |
+| Contour depression, step-off, radiation atrophy | **Structural fat grafting** (the opposite operation) |
+| Commissure droop, oral incompetence | **Static suspension**: see [[Fascia Lata Commissure Suspension (Procedure)\|Fascia Lata Graft for Oral Commissure Suspension]] |
+| Hair-bearing skin paddle intraorally | Laser epilation, or excision and skin graft |
+| **Colour/texture mismatch** at the junction | Scar revision, dermabrasion, resurfacing; often best accepted |
+| Hardware exposure or plate prominence | **Hardware removal**, soft tissue augmentation |
+| A mass in the flap | **Biopsy first: assume recurrence until proven otherwise.** Never debulk an undiagnosed lump |
+
+##### Technique selection
+
+| Technique | Best for | Advantages | Risks |
+|---|---|---|---|
+| Direct excision (full-thickness ellipse) | Redundant skin **and** fat; a flap that is simply too large in surface area | Predictable, definitive, removes both skin and volume, gives a controlled scar | Adds a scar; tension if over-resected; **highest risk of pedicle injury** if the excision crosses the entry point |
+| Suprafascial / subcutaneous thinning | Good skin envelope, excess deep fat, known perforator location | Excellent contour; preserves the skin paddle | **Subdermal plexus injury → partial necrosis**; hematoma; must leave a cuff of fat around the perforator |
+| Liposuction (suction-assisted) | Fasciocutaneous flap, diffuse excess, well-defined pedicle course | **No new scar**, low morbidity, repeatable | Least control over contour; **blind: pedicle injury if the course is unknown**; poor in fibrotic or irradiated tissue |
+| Serial / staged revision | Large-volume problems, irradiated fields, medically frail patients | Safer; each stage informed by the last | Multiple anesthetics; longer timeline |
+| Excision and replace with skin graft | Bulky intraoral paddle over bone where lining, not bulk, is needed | Definitive thinning; good for prosthesis seating | Contracture; needs a vascular bed |
+| Fat grafting | Depression, atrophy, junctional step-off | Autologous, repeatable, improves irradiated tissue quality | Unpredictable take, especially in irradiated beds; usually needs 2–3 sessions |
+
+##### Timing algorithm
+> [!info] When to revise
+> 1. Never before the reconstruction is oncologically and structurally settled. Confirm margins, complete adjuvant therapy planning, and confirm flap survival.
+> 2. Minimum 3 months; 3–6 months is the usual window for the first revision. Volume is stable, edema has resolved, and neovascularization is established.
+> 3. If radiotherapy is planned: either revise **before** it starts only when necessary for function (and accept that the result will change), or wait until the **acute radiation reaction has fully settled; commonly 6–12 months** after completion.
+> 4. Vestibuloplasty is the exception: performed at **4–6 weeks** postoperatively when endosseous implants were placed, specifically to expose the abutments for a temporary prosthesis before radiotherapy. **A thick skin paddle can be thinned at the same time.** A temporary prosthesis then splints the soft tissue during radiotherapy, which may begin around **2 weeks after vestibuloplasty**.
+> 5. Stage the revision if the required change is large, the field is irradiated, or the patient is frail. Two safe operations beat one that loses the flap.
+> 6. Combine procedures deliberately: debulking + adjacent tissue transfer + static suspension + scar release in one sitting is efficient and is how these cases are usually booked.
+
+## Contraindications
+- Absolute:
+  - Undiagnosed mass or suspicious change in the flap; biopsy first. Recurrence presents in and around a flap, and "debulking" a recurrence is a catastrophic error.
+  - Active infection, fistula, or exposed non-integrated hardware requiring a different operation.
+  - A flap that is still vascularly unstable.
+- Relative:
+  - Within 3 months of the index reconstruction; edema, pedicle dependence, and inaccurate volume assessment.
+  - Active radiation dermatitis or within the acute post-radiotherapy window; poor healing, high dehiscence risk.
+  - Recent flap compromise or take-back; the pedicle geometry and the flap's dependence on it are abnormal; defer and be conservative.
+  - Ongoing oncologic uncertainty: unresolved margin, pending restaging.
+  - Uncontrolled comorbidity, malnutrition, or active smoking: these are contour operations; the risk-benefit calculus does not tolerate avoidable wound-healing failure.
+  - Unknown pedicle course in a flap requiring liposuction; get imaging or choose an open technique.
+  - Unrealistic expectations: revision improves function and contour; it does not produce a normal face.
+
+## Anatomy
+> [!info] The layers you are working through
+> A **fasciocutaneous flap** in cross-section, superficial to deep:
+> - Epidermis and dermis
+> - Subdermal plexus: *the layer that keeps the skin paddle alive after transfer.* Thinning above it is safe; thinning through it is not.
+> - Superficial fat, traversed by **vertical septa** and the perforator's terminal branches
+> - Superficial (membranous) fascia: the plane in which most flaps can be safely thinned
+> - Deep fat: the bulk you are usually removing
+> - Deep fascia: carried with a subfascial flap; the plane in which the **source perforator ascends**
+> - The pedicle: running along or beneath the deep fascia, entering the flap at one or more identifiable points
+>
+> **The single anatomic question before any debulking is: where does the perforator enter this flap, and in what plane does the pedicle run?** Answer it with the original operative note, the marked cutaneous Doppler site, a handheld Doppler on the day, and: for a difficult revision: CT angiography.
+
+> [!info] Neovascularization and why time changes the risk
+> A flap develops **peripheral neovascular ingrowth from the recipient bed over roughly 3–6 weeks**, but this is **not** a licence to divide the pedicle or to thin aggressively at 6 weeks. In practice:
+> - Before ~3 months: the flap remains substantially pedicle-dependent; edema is unresolved; debulking is both riskier and less accurate (you cannot judge final volume through swelling).
+> - After 3–6 months: peripheral integration is established, the volume is stable, and revision is both safer and more accurate.
+> - In an irradiated field: integration is impaired and the surrounding tissue is fibrotic and hypovascular; extend the interval and reduce the ambition of each stage.
+
+**Regional anatomy for head and neck revision:**
+- Labiomandibular / gingivobuccal sulcus: obliterated by a bulky intraoral paddle. Its restoration (**vestibuloplasty**) is what allows a denture or implant-borne prosthesis to seat and what stops food pocketing.
+- Modiolus and oral commissure: see [[Fascia Lata Commissure Suspension (Procedure)|Fascia Lata Graft for Oral Commissure Suspension]]; commissure droop after mandibular/cheek resection is corrected in the same sitting as debulking.
+- Facial nerve branches: marginal mandibular near the mandibular border and buccal over the masseter, both at risk during external debulking of a cheek or neck flap. In a previously operated, scarred field the nerve is not where the textbook says it is.
+- Tongue and floor of mouth; a tethered tongue from a bulky or contracted floor-of-mouth paddle is a speech and swallow problem; release and re-inset, or Z-plasty, is the answer.
+- Mandibular reconstruction plate and hardware; often lies immediately deep to the tissue you are excising. Know where it is; exposing it converts a contour operation into a hardware-removal operation.
+
+> [!warning] Structures to protect
+> - The pedicle and its perforators; the whole operation.
+> - Marginal mandibular and buccal branches of the facial nerve; displaced and scarred after the index operation.
+> - The subdermal plexus of the flap skin paddle; the boundary between thinning and necrosis.
+> - Reconstruction plate, mini-plates, and dental implants beneath a thin flap.
+> - Any remaining intraoral suture line; an inadvertent breach creates an orocutaneous fistula in a field that has already had one chance.
+> - The implantable Doppler wire (if still in situ) and any retained clips marking the anastomosis.
+
+## Preoperative Planning
+#### Preop
+- Read the index operative note. Flap type, pedicle, recipient vessels, coupler sizes, number of skin paddles, where the implantable Doppler sat, where the Prolene stitch marked the cutaneous signal, and: critically: **where the perforators entered the paddle**. Note any take-back and what was done.
+- Oncologic clearance: confirm the current surveillance status, most recent imaging, and that there is **no suspicious lesion**. **Any new mass, induration, ulcer, or pain gets a biopsy, not a debulking.**
+- Functional assessment: speech and swallow evaluation; mouth opening (interincisal distance); denture or prosthesis fit; dental review; oral competence and drooling; airway.
+- Examination:
+  - Pinch and measure the excess in the position of function, upright.
+  - Doppler and mark the pedicle and any cutaneous signal.
+  - Map scar bands, tethering, and the junction step-off.
+  - Assess tissue quality: irradiated? fibrotic? atrophic? Document.
+  - Cranial nerve VII by branch (frontal, zygomatic, buccal, marginal): document before you operate near it.
+- Photography in standard views, with the specific deformity demonstrated.
+- Consent specifics: partial or complete flap loss from pedicle injury (state it plainly: it is the reason this operation is not trivial); contour irregularity and the need for further stages; new scars; facial nerve injury with named deficits; hematoma; infection; fistula if intraoral work is done; hardware exposure; wound healing failure in irradiated tissue; the likelihood that more than one revision will be needed.
+- Anesthesia and prophylaxis: local or MAC for small revisions; general for intraoral, extensive, or combined procedures. SCDs before induction; perioperative antibiotics with oral-flora cover for intraoral work.
+- Follow-up assessment scaffold (service, `LSHHNFUSCAPULA`): the scapula-flap follow-up template explicitly tracks tracheostomy status, feeding status, donor site healing, and arm range of motion, plus a structured exam of midface contour irregularities/depressions and decreased malar projection, lower face contour irregularities, swelling, tenderness, intraoral findings, dentition quality (good/poor/missing teeth), neck contour irregularities and palpable lymphadenopathy, and cranial nerve VII by branch (frontal, zygomatic, buccal, marginal: right and left, "intact, symmetric"). This is the revision-planning checklist; every item on it maps to a potential revision procedure.
+- Consent language (service): `RISKSFREEFLAP` for anything that puts the flap at risk; "partial or total free flap failure, the need for emergent flap exploration due to microvascular compromise"; and `RISKSLIP` for soft-tissue revision; "bleeding, infection, scarring, persistent asymmetry, damage to adjacent structures and need for additional procedures." For debulking specifically, add: more than one stage is expected.
+
+#### Primary vs Secondary Thinning
+- Most flaps are thinned secondarily: a full-thickness flap is raised above the deep fascia and fat is removed where the fewest vessels are expected; easy but partly blind, it can jeopardize circulation and leaves fat around high-density vessel areas[^flaps26]
+- Primary microdissection thinning (at the index operation) follows the perforator's branches in the fat under the microscope and removes the rest; it gives a thin, wide flap without excess fat[^flaps26]
+- Consider primary thinning when planning a flap for a site where bulk is the expected problem (e.g., dorsal hand or foot, face) [verify]
+
+## Equipment
+#### Equipment
+- Marking pen, calipers, ruler; handheld pencil Doppler to map the pedicle and any retained cutaneous signal (look for the original Prolene marking stitch); the original operative note open in the room.
+- Imaging (selected cases): CT angiography to define pedicle course before a blind technique in a scarred field.
+- Local anesthesia: **1% lidocaine with epinephrine**, or **50:50 with 0.25% bupivacaine (Marcaine)**; tumescent solution with dilute epinephrine for liposuction and for thinning.
+- Open technique: **15-blade**; tenotomy, Metzenbaum, and facelift scissors; skin hooks; bipolar and needle-tip monopolar cautery; **nerve stimulator** where facial nerve branches are at risk in a scarred field.
+- Liposuction: **2–3 mm blunt cannulas**, small-syringe or low-vacuum machine suction, infiltration cannula; a **narrow cannula and low vacuum** are deliberate choices here, not a compromise.
+- Fat grafting: harvest cannulas, processing system (decantation or centrifugation), **micronizing filter (2 mm or smaller)**, **18-gauge blunt-tipped injection cannulas**, 14-gauge needle for stab entries, 1 mL and 3 mL syringes.
+- Intraoral work: bite block, cheek retractors, headlight, **4-0 chromic**, dermatome for a thin STSG if lining is being replaced, splint or stent for vestibuloplasty.
+- Suture: 4-0/5-0 Vicryl or Monocryl deep dermal; 5-0/6-0 nylon or Prolene on the face; 4-0 chromic intraorally; 3-0 nylon or staples for neck/donor.
+- Drains: small closed-suction where a significant cavity is created; **compressive dressing or garment** for liposuction sites.
+
+## Anesthesia and Positioning
+#### OR
+- Supine, head on a donut, turned for access; **both sides of the face visible for comparison** if the work is facial.
+- SCDs before induction; time-out; antibiotics. Corneal protection if working near the orbit.
+- Prep and drape widely, including any fat-graft donor site.
+
+## Operative Technique
+1. Marking (patient upright and awake)
+	- Mark the **excess to be removed**, in the position of function. Pinch-test the skin to determine how much can be excised without tension.
+	- **Mark the Doppler-identified pedicle course and the perforator entry point(s)**: and mark them as a **no-go zone** with hatching, not just a line.
+	- Mark planned **incisions along the existing scar** wherever possible, and any **Z-plasty limbs** for contracture release.
+	- If liposuction is planned, mark the **treatment area and access sites** away from the pedicle.
+	- Photograph the markings.
+	- ⚠ Marking supine: the excess shifts and the wrong tissue comes out.
+2. Infiltration
+	- Infiltrate 1% lidocaine with epinephrine ± Marcaine along incision lines; tumesce the area to be thinned or liposuctioned. Allow 7–10 minutes for vasoconstriction.
+	- Tumescence also **hydrodissects the plane**, which meaningfully improves the safety of blunt thinning.
+	- **Local anesthetic mixture (service):** **50:50 of 1% lidocaine with epinephrine and 0.25% Marcaine**, volume documented.
+	- ⚠ Incising before vasoconstriction: bleeding obscures the plane near the pedicle.
+3. Access
+	- **Incise along the existing scar** wherever possible. Elevate skin flaps **superficially and deliberately**, staying well away from the marked pedicle zone.
+	- In a scarred field, use a **nerve stimulator** as you approach the mandibular border or the masseter; **the marginal mandibular and buccal branches are not where they were**.
+	- ⚠ Dissecting near the mandibular border without a nerve stimulator; marginal mandibular injury.
+4. Debulk: Direct Excision
+	- Excise a **full-thickness ellipse** of redundant flap, oriented so the resulting scar falls in or parallel to a natural line or the existing scar.
+	- **Do not carry the excision across the perforator entry.** If the redundancy sits over the pedicle, excise around it or use a different technique.
+	- Excise **conservatively**; re-drape and re-assess before taking more. It is trivial to remove another 5 mm and impossible to put it back.
+	- **Defatting and closure technique (service, `CFOPLESION`):** "**In order to achieve primary closure the skin was defatted and the standing cutaneous deformity was excised**"; the service's documented approach to converting redundant tissue into a flat closure.
+	- ⚠ Carrying the ellipse across the perforator; the paddle dies.
+5. Debulk: Suprafascial or Subcutaneous Thinning
+	- Elevate the skin paddle in a suprafascial or subdermal plane and excise the deep fat, working from the periphery toward the pedicle.
+	- **Leave a generous cuff of fat (a minimum of 1–2 cm radius) around the perforator entry**; this is the standard safety margin and the reason a thinned flap survives.
+	- **Preserve the subdermal plexus.** Thinning aggressively right up under the dermis produces exactly the partial-thickness skin necrosis that ruins the result.
+	- Work in **increments**, re-draping and assessing contour repeatedly.
+	- **Meticulous hemostasis**: a hematoma under a thinned paddle is both a contour and a perfusion problem.
+	- ⚠ Thinning right under the dermis; partial-thickness skin necrosis at 5–10 days.
+6. Debulk: Liposuction
+	- Only for a **fasciocutaneous flap with a known pedicle course**.
+	- Tumesce thoroughly. Use a **small (2–3 mm) blunt cannula and low vacuum**, with strokes oriented **parallel to, and never across, the pedicle**.
+	- Stay **deep to the subdermal plane**; superficial passes cause contour irregularity and skin compromise.
+	- **Under-correct**: liposuction results continue to declare over weeks as edema settles.
+	- ⚠ Passes across the pedicle: pedicle injury and flap loss.
+7. Adjunctive procedures in the same sitting
+	- **Scar release and Z-plasty** for banding and tethering; a **local flap / adjacent tissue transfer** to import unscarred tissue.
+	- Vestibuloplasty: incise along the crest, dissect the flap or mucosa apically to re-create the gingivobuccal sulcus, expose implant abutments, secure the repositioned tissue apically, and line the raw surface with a split-thickness skin graft or allow secondary epithelialization over a stent. Place the stent or temporary prosthesis to hold the depth; without it, the sulcus obliterates again.
+	- **Static suspension** for commissure droop; see [[Fascia Lata Commissure Suspension (Procedure)|Fascia Lata Graft for Oral Commissure Suspension]].
+	- Fat grafting for the junctional step-off or radiation atrophy: process, micronize through a 2 mm or smaller filter to avoid visible lumps, and inject through an 18-gauge blunt cannula via a 14-gauge stab entry in multiple fine passes across planes. Expect 2–3 sessions.
+	- **Hardware removal** if a plate is prominent, loose, or threatening exposure.
+	- **Laser epilation** of a hair-bearing intraoral paddle (usually staged in clinic rather than in the OR).
+	- Local flap technique (service, `OPNOTELOCALFLAP`): wound tangentially debrided including sharp debridement of the skin edges; flap designed with dimensions recorded; incisions with 15 blade and electrocautery; quilting sutures to close dead space; layered tension-free closure with 3-0 Vicryl deep dermal and 3-0 nylon vertical mattress (finer sutures on the face).
+	- ⚠ Vestibuloplasty without a stent: the sulcus obliterates within weeks.
+8. Assessment before closing
+	- **Re-drape and assess in the position of function**, and: for facial work: with the head elevated. Compare with the contralateral side and with the preoperative photographs on the screen.
+	- Confirm flap perfusion: colour, capillary refill, temperature, Doppler signal at the marked site, and dermal bleeding at the cut edge. Do this before closure, not after.
+	- If perfusion is at all equivocal, **stop, close loosely, and accept an under-corrected result**; you can always take more later, and there is no salvage for a flap devascularized during a contour operation.
+	- ⚠ Closing before checking perfusion: the problem is found on the ward.
+9. Closure and dressing
+	- Close in layers, tension-free: 4-0/5-0 Vicryl or Monocryl deep dermal, 5-0/6-0 on the face, 4-0 chromic intraorally.
+	- **Closed-suction drain** if a significant cavity was created; **quilting sutures** to obliterate dead space and prevent seroma under a large undermined area.
+	- Light dressing only. Do not apply a compressive dressing over the pedicle. A compression garment is appropriate over a liposuctioned donor site or an extremity flap, not over a head and neck pedicle.
+	- Counts correct; document the technique used, the volume or dimensions removed, and the perfusion assessment at closure.
+	- Adjacent tissue transfer documentation (service, `AEOPLESIONEXCISION`): procedures listed as discrete named items with dimensions; e.g. "Excision benign lesion from [site], [n] cm" and "Adjacent tissue transfer, [site], [length] × [width] cm, [n] sq cm." Record square centimetres of ATT; it is both the operative record and the coding basis.
+	- ⚠ A compressive dressing over a head and neck pedicle.
+
+#### Microdissection Thinning (Primary, Kimura)
+1. Doppler the axial bundle at its fascial hiatus; design the flap around it[^flaps26]
+2. Incise along the medial side of the design (~10 cm; ~5 cm further medial for a small flap) and dissect suprafascially; spread with two Gelpi retractors[^flaps26]
+3. Find the bundle at the fascial hiatus (an artery and 1–2 veins in connective tissue, ~2–3 mm thick); follow its branches in the fat under the microscope[^flaps26]
+4. Preserve only the microdissected vessels to the subdermal plexus; leave the remaining fat at the donor site; redesign the flap around the actual branch entry points[^flaps26]
+
+## Intraoperative Problems
+| Problem | Fix |
+|---|---|
+| Skin edge dusky after thinning | Stop thinning that segment; stage the rest[^flaps26] |
+| Pedicle location unclear | Doppler before and during; stay away from the predicted pedicle zone[^flaps26] |
+| Contour step-off at the flap edge | Feather with liposuction; fat graft adjacent tissue if needed |
+| Bleeding during liposuction | Wetting solution, pressure, and staged sessions |
+
+## Postoperative Care
+##### Immediate
+- Flap perfusion checks: colour, capillary refill, temperature, and **Doppler at the marked site**; **hourly for the first 6–12 h**, then every 4 h for the first 24 h. This flap has just been operated on around its pedicle; do not treat it like a routine contour case.
+- Head of bed elevated; avoid neck flexion, rotation, and any circumferential or compressive dressing over the pedicle.
+- Drain to bulb suction; record output; remove when low.
+- Antibiotics: perioperative, extended for intraoral work per protocol.
+
+##### Activity and diet
+- Intraoral revision or vestibuloplasty: NPO then clear liquids, advancing per the attending; oral rest protects tenuous intraoral suture lines and is the rationale for tube feeding after head and neck reconstruction generally. Wear the stent or temporary prosthesis as directed; this is what holds the sulcus.
+- No vigorous chewing, wide mouth opening, or dental work for 2–3 weeks after intraoral or commissure work.
+- Liposuction sites: compression garment where applicable for 2–4 weeks.
+- Fat grafting: avoid pressure on the grafted area, no massage, no sleeping on that side for 2 weeks.
+- Avoid heavy lifting and straining for 2 weeks; **smoking cessation** reinforced.
+
+##### Wound care and timelines
+| Element | Plan |
+|---|---|
+| Facial sutures | Out **5–7 days** |
+| Neck / scalp sutures or staples | 10–14 days |
+| Intraoral chromic | Absorbs; oral rinses from POD 1–3 |
+| Vestibuloplasty stent / prosthesis | Worn as directed; graft or mucosalization check at **1–2 weeks** |
+| Drain | Out when output low, usually 3–7 days |
+| Compression garment (liposuction) | 2–4 weeks |
+| Scar care | Silicone and massage of incision lines from ~3 weeks; **no massage of a thinned flap for 6 weeks** |
+
+##### Early warning signs
+| Sign | Meaning | Action |
+|---|---|---|
+| Dusky or pale flap, loss of Doppler signal | Pedicle injury / compromise | **Call immediately; return to OR**: see [[Free Flap Take-Back (Procedure)\|Free Flap Take-Back and Microvascular Salvage]] |
+| Rapid swelling, pain, ecchymosis in 24–48 h | Hematoma | Urgent evaluation; evacuation |
+| Blistering or eschar over the thinned area at 5–10 days | Subdermal plexus injury / partial necrosis | Allow demarcation; debride; plan later revision |
+| Fluctuant painless swelling at 1–3 weeks | Seroma | Aspiration ± compression |
+| Fever, neck erythema/induration, salivary drainage POD 4–10 | Orocutaneous fistula | **Open away from the anastomosis, culture, drain, NPO**: do not explore the pedicle |
+| New lower lip asymmetry or cheek weakness | Facial nerve branch injury | Document; observe for neurapraxia |
+| Exposed plate or hardware | Thinning over hardware | Urgent review; likely hardware removal |
+| New firm mass, ulcer, or pain in the flap | Recurrence until proven otherwise | Biopsy |
+| Sulcus obliterating, abutments buried | Vestibuloplasty relapse | Stent compliance; re-do vestibuloplasty |
+
+##### Longer term
+- Reassess at 3 months and plan the next stage. Multiple stages are normal; say so.
+- Coordinate with dental and prosthodontics; the point of most of this work is a functioning prosthesis.
+- Continue oncologic surveillance on the standard schedule; the revision does not interrupt it.
+- Photograph and record objective measures (interincisal distance, prosthesis fit, speech and swallow assessment, PROMs such as **FACE-Q Head and Neck**) at each visit.
+
+## Rehabilitation
+- Compression garment for the limb or trunk per site; resume therapy once incisions heal [verify: duration]
+
+## Complications
+- Partial flap necrosis: dusky then black area over the thinned or undermined zone, declaring at **3–7 days**. **Management:** allow demarcation, debride, graft or advance local tissue; a further revision will be needed later.
+- Total flap loss from pedicle injury; cold, dark, non-bleeding flap. **Management:** as for any flap loss; debridement and a staged alternative reconstruction (second free flap, pedicled flap, or temporization). See [[Free Flap Take-Back (Procedure)|Free Flap Take-Back and Microvascular Salvage]].
+- Hematoma: expanding swelling, pain, ecchymosis in the first 24–48 h; under a thinned paddle it is a perfusion emergency as well as a contour problem. **Management:** evacuate.
+- Seroma: fluctuant, painless swelling at 1–3 weeks in an undermined cavity. **Management:** aspiration ± compression; quilting sutures and drains prevent it.
+- Infection: erythema, warmth, purulence, fever; higher risk with intraoral work and in irradiated tissue. **Management:** culture, antibiotics, drainage.
+- Orocutaneous fistula: salivary drainage through the neck or cheek incision, fever, induration, typically **POD 4–10** after intraoral revision. **Management: open the incision away from any anastomosis, culture, drain, stop oral intake, enteral or parenteral nutrition, and let the fistula mature**; avoid early surgical intervention. Most close spontaneously; the remainder need a flap or fat grafting.
+- Wound dehiscence in irradiated tissue; separation at 1–3 weeks. **Management:** conservative wound care, delayed re-closure, consider vascularized tissue.
+- Contour irregularity or asymmetry: the commonest "complication," and the reason patients are consented for **multiple stages**. **Management:** further staged revision or fat grafting.
+- Over-resection with contour depression: visible hollow or step-off. **Management:** fat grafting (2–3 sessions), or a local flap; harder to correct than excess.
+- Facial nerve injury: named deficit (marginal mandibular → lower lip asymmetry; buccal → cheek/upper lip weakness). **Management:** document immediately; observe for neurapraxia; consider nerve grafting for a known transection.
+- Hardware exposure precipitated by thinning over a plate. **Management:** partial or complete hardware removal; soft tissue coverage.
+- Recurrent bulk: from weight gain (a fasciocutaneous flap gains fat with the patient) or from an under-corrected first stage. **Management:** further revision; counsel about weight stability.
+- Donor-site problems from fat grafting; contour irregularity, seroma; usually minor.
+
+## Outcomes
+- Revision is expected, not exceptional. Contemporary practice explicitly plans for it: "if the patient has a thick fibula skin paddle it can be thinned at this time"; i.e. at the 4–6 week vestibuloplasty; and flap bulk and contour are listed among the recognized late complications of mandibular reconstruction alongside nonunion, malunion, hardware exposure, trismus, and osteoradionecrosis.
+- Fat grafting is an accepted management option for persistent **orocutaneous fistula** as well as for contour, with case-level evidence for autologous adipose-derived cell injection closing persistent fistulae.
+- Outcome measurement: institutions performing significant volumes of head and neck reconstruction are advised to audit outcomes in a standardized way, with both objective measures (mouth opening, speech quality, oral intake, swallowing, assessed with barium swallow, FEES, or the MD Anderson Dysphagia Inventory) and patient-reported outcome measures (FACE-Q Head and Neck) covering appearance, function, quality of life, and experience of care. Revision surgery should be judged against these, not against a photograph alone.
+
+## Pearls
+#### Pitfalls
+- Know where the pedicle and perforators are before you cut. → you transect the pedicle of a flap that has already survived a major reconstruction and possibly a take-back. **The flap dies during an elective contour operation**; the most demoralizing complication in this field and one that is entirely preventable with a Doppler and the old operative note.
+- Leave a cuff of fat around the perforator. → the paddle survives on a skeletonized perforator or not at all; partial necrosis declares over 3–5 days as a dusky then black central or distal area.
+- Preserve the subdermal plexus when thinning. → partial-thickness skin loss over the thinned area; blistering then eschar at 5–10 days, healing by contracture, and a worse contour than you started with.
+- Wait the 3–6 months. → you operate through edema on a still pedicle-dependent flap, judge the volume wrongly, and take a real risk for an inaccurate result.
+- Biopsy any new mass before debulking it. → you have surgically manipulated a recurrence, delayed the diagnosis, and potentially seeded the field. This is the most serious judgment error on this page.
+- Under-correct rather than over-correct. → an over-resected flap cannot be re-inflated except by fat grafting, which takes unpredictably in an irradiated bed. Excess is revisable; deficiency largely is not.
+- Use a nerve stimulator near the mandibular border and masseter in a scarred field. → marginal mandibular injury: a permanent, highly visible lower lip asymmetry in a patient who has already lost enough.
+- Confirm perfusion before you close. → you discover the problem on the ward hours later, when the salvage window is already narrowing.
+- Place and hold the vestibuloplasty with a stent or prosthesis. → the sulcus obliterates within weeks, the abutments are buried again, and the dental rehabilitation you were enabling does not happen.
+
+- Debulking is a planned stage, not a rescue. Tell the patient at the index operation that revision is expected; it reframes the second operation as the plan rather than a failure.
+- 3–6 months is the window. Sooner is edematous and pedicle-dependent; much later in an irradiated field is fibrotic.
+- Vestibuloplasty is the deliberate exception at 4–6 weeks when implants were placed, to expose abutments before radiotherapy; and **a thick skin paddle can be thinned at the same time**. A temporary prosthesis then **splints the soft tissue during radiotherapy**, which may start ~2 weeks later.
+- Leave a 1–2 cm cuff of fat around the perforator and preserve the **subdermal plexus**; the two rules of safe thinning.
+- Liposuction is for a fasciocutaneous flap with a known pedicle; direct excision is for redundant skin; thinning is for good skin over excess fat.
+- Under-correct. Excess is revisable; deficiency is not.
+- Any new mass in or near a flap is recurrence until biopsy says otherwise. Fat necrosis mimics it perfectly.
+- Combine procedures: debulking + scar release + adjacent tissue transfer + static suspension is the standard revision package after oromandibular reconstruction, and is efficient for a patient who has already had many anesthetics.
+- A fasciocutaneous flap gains and loses fat with the patient. Weight stability is part of the outcome.
+- Radial forearm and ALT flaps are thin and often need no debulking; scapular and latissimus paddles in a large patient frequently do; anticipate this at flap selection, since the scapular skin paddle "may be bulky in patients of large body habitus."
+- If implants were not placed at the index operation, wait ≥6 months after completing radiotherapy; osseointegration in irradiated bone is significantly worse.
+- Confirm perfusion before closing, every time.
+- Fat grafting: micronize through a ≤2 mm filter, inject through an 18-gauge blunt cannula via a 14-gauge stab, expect 2–3 sessions, and expect poorer take in an irradiated bed.
+- Document objectively: photographs at every stage, interincisal distance, prosthesis fit, and a functional score: otherwise "better" is unauditable.
+
+- Implant survival in vascularized bone: 92.2% overall; 95.3% without radiotherapy vs 84.6% with; immediate 97.0% vs delayed 89.9%; radiation RR 4.74 for failure.[^panchal]
+- Outcome measures to know: MD Anderson Dysphagia Inventory, FEES, barium swallow, FACE-Q (Head and Neck).
+- Swelling can take up to 2 years to settle before tissue "shrink-wraps" to its support: time revisions accordingly[^neliganv3-14]
+- Let the patient name exactly what they dislike; be frank about achievable results[^neliganv3-14]
+
+## Attending Preferences
+![[Free Flap Debulking (Procedure)#Attending Preferences]]
+
+## Related
+- Short form: [[Free Flap Debulking (Procedure)]]
+- Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Scar (Pathology)]]
+- Procedures: [[Fascia Lata Commissure Suspension (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Skin Graft (Procedure)]]
+- Consults: [[Lower Extremity Coverage (Consult)]]
+- Pre-reorganization version: [[Free Flap Debulking (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
+
+## Sources
+- Grabb 9e, Ch 5: Principles of Microsurgery
+- Neligan 5e, Ch V3-14: Secondary facial reconstruction
+- Flaps & Reconstructive Surgery 2e, Ch 26: Thinning and Tailoring
+- Flaps & Reconstructive Surgery 2e, Ch 30: Reconstructive Options Following Flap Failure
+
+[^panchal]: Panchal H, Shamsunder MG, Petrovic I, Rosen EB, Allen RJ, Hernandez M, Ganly I, Boyle JO, Matros E, Nelson JA. Dental implant survival in vascularized bone flaps: a systematic review and meta-analysis. *Plast Reconstr Surg.* 2020;146(3):637-648. PMID 32459736. Systematic review of 42 studies, 1084 patients, 3636 implants. **Weighted implant survival 92.2%** at median 36 months. **Immediate implants 97.0%** (269 implants, 60 patients, 14-month follow-up) versus **delayed implants 89.9%** (1897 implants, 597 patients, 40-month follow-up). **Without radiotherapy 95.3% versus 84.6% with radiotherapy (*P* < 0.01)**; meta-analysis showed radiation significantly increased implant failure risk (**risk ratio 4.74, *P* < 0.01**), and implants placed *before* radiotherapy trended toward better survival (88.9% vs 83.4%, *P* = 0.07). *Grabb & Smith 9th ed., Ch. 42 paraphrases these as "up to 92%… reduces to 83%"; the primary-source figures are 92.2% overall and 84.6% post-radiotherapy.* (Via PubMed.) [DOI](https://doi.org/10.1097/PRS.0000000000007077)
+[^neliganv3-14]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 14, Secondary facial reconstruction.
+
+#### Further Reading
+- Levine JP, Bae JS, Soares M, et al. Jaw in a day: total maxillofacial reconstruction using digital technology. *Plast Reconstr Surg.* 2013;131(6):1386-1391. Origin of the single-stage resection–reconstruction–immediate-implant workflow within which planned vestibuloplasty and paddle thinning sit. (Cited in Grabb & Smith 9th ed., Ch. 42, ref. 33.)
+[^flaps26]: *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 26, Thinning and Tailoring.
+[^grabb5]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 5, Principles of Microsurgery.
