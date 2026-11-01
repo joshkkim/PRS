@@ -33,6 +33,7 @@ source:
 attendings: []
 tags:
 - trunk/chest
+long: "[[Pectoralis Major Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Sternal / mediastinal wound coverage after sternotomy dehiscence or mediastinitis (often first-line; muscle obliterates dead space and brings vascularized tissue to infected bone/hardware).
@@ -369,6 +370,7 @@ tags:
 - Salivary leak and fistula follow **5–35%** of pharyngeal reconstructions with this flap, most often at the proximal suture line and in irradiated smokers; reported overall complication rates run **20–50%**, mostly minor.[^optech347]
 
 ## Related
+- Long form: [[Pectoralis Major Flap (Procedure, Long Form)]]
 - Procedures: [[Central Line Placement (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Gastrocnemius Flap (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Latissimus Dorsi Flap (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Paraspinous Flap (Procedure)]] · [[Soleus Flap (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Wound Dehiscence (Consult)]]
 - Pre-reorganization version: [[Pectoralis Major Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
