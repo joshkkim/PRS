@@ -206,6 +206,8 @@ def merge(longp, addp):
     for r in srcs:
         if not re.search(r'^- ' + re.escape(r[1]) + r'$', fm, re.M):
             fm = re.sub(r'^source:\n', 'source:\n- ' + r[1] + '\n', fm, count=1, flags=re.M) if re.search(r'^source:\n', fm, re.M) else re.sub(r'^source: \[\]$', 'source:\n- ' + r[1], fm, count=1, flags=re.M)
+    used = set(re.findall(r'\[\^([^\]]+)\](?!:)', body))
+    body = '\n'.join(l for l in body.split('\n') if not (re.match(r'^\[\^([^\]]+)\]:', l) and re.match(r'^\[\^([^\]]+)\]:', l).group(1) not in used))
     longp.write_text(f'---\n{fm}\n---\n' + re.sub(r'\n{3,}', '\n\n', body))
     print('merged', longp.name, 'new defs', len(newdefs))
 def link(short):

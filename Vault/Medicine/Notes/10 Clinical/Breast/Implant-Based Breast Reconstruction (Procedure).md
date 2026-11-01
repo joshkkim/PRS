@@ -63,6 +63,7 @@ attendings:
 - Davis
 tags:
 - breast/recon
+long: "[[Implant-Based Breast Reconstruction (Procedure, Long Form)]]"
 ---
 ## Indications
 - Reconstruction after mastectomy: therapeutic or **risk-reducing** (e.g., BRCA); immediate (at mastectomy) or delayed.
@@ -731,6 +732,7 @@ If aspirating a periprosthetic collection for culture, use a technique that **wi
 > `DTI` (immediate prepectoral direct-to-implant after skin-sparing mastectomy) and `EXPANDERTOIMPLANT` (exchange) are both signed **Jared M. Davis, MD, MBA, FACS**. The mastectomy half of `DTI` is the oncologic surgeon's (Dr. Christopher) and is recorded on [[Mastectomy (Procedure)|Mastectomy]]. `CFOPTETOIMPLANT`, `SEIOPBREASTHEMATOMA`, and `FATGRAFT` are service/resident dictations and are folded into [[#Steps]] and [[#Complications]], not attributed here. Consult language (`BREASTRECONOPTIONS`, `BREASTRECONDISCUSSION`) is under [[#Setup]].
 
 ## Related
+- Long form: [[Implant-Based Breast Reconstruction (Procedure, Long Form)]]
 - Pathology: [[BIA-ALCL (Pathology)]] · [[Capsular Contracture (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Latissimus Dorsi Flap (Procedure)]] · [[Mastectomy (Procedure)]] · [[Mastopexy (Procedure)]] · [[Nipple-Areolar Reconstruction (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Consults: [[Breast Hematoma (Consult)]]
