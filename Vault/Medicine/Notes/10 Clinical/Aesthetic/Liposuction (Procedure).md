@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - aesthetic/body
+long: "[[Liposuction (Procedure, Long Form)]]"
 ---
 ## Indications
 - Localized fat deposits that do not respond to diet and exercise, in patients near their goal weight with **good skin tone**[^janis118]
@@ -114,6 +115,7 @@ tags:
 | Infection | Cellulitis; rare necrotizing infection | Antibiotics; debridement[^grabb75] |
 
 ## Related
+- Long form: [[Liposuction (Procedure, Long Form)]]
 - Pathology: [[Gynecomastia (Pathology)]] · [[Lymphedema (Pathology)]] · [[Macromastia (Pathology)]]
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[Brachioplasty (Procedure)]] · [[Fat Grafting (Procedure)]]
 
