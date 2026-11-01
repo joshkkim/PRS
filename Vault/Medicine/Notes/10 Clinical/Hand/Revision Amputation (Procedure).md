@@ -26,6 +26,7 @@ source:
 attendings: []
 tags:
 - hand/soft-tissue
+long: "[[Revision Amputation (Procedure, Long Form)]]"
 ---
 ## Indications
 - Nonviable digit or segment: crush, avulsion, ischemia, frostbite, infection with necrosis.
@@ -389,6 +390,7 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 | Scissoring (ray amputation) | The transposed or adjacent digit crosses on flexion | Malrotation at the osteotomy. Prevented by closing the intermetacarpal space and checking rotation before closure; established cases need corrective osteotomy |
 
 ## Related
+- Long form: [[Revision Amputation (Procedure, Long Form)]]
 - Pathology: [[Compartment Syndrome (Pathology)]] · [[Distal Phalanx Fracture (Pathology)]] · [[Septic Arthritis (Pathology)]]
 - Procedures: [[Digital Nerve Repair (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Thenar Flap (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Fingertip Injury (Consult)]]

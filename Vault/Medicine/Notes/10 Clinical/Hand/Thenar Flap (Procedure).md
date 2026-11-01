@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - hand/soft-tissue
+long: "[[Thenar Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Volar-oblique fingertip amputation with **exposed distal phalanx or tendon**; pulp loss needing durable, glabrous coverage.[^optech45][^grabb81]
@@ -245,6 +246,7 @@ tags:
 | Infection, hematoma | Erythema, purulence, swelling, throbbing | Drain; antibiotics; close with tourniquet down to prevent[^optech45] |
 
 ## Related
+- Long form: [[Thenar Flap (Procedure, Long Form)]]
 - Procedures: [[Metacarpal Fracture Fixation (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Fingertip Injury (Consult)]]
 - Pre-reorganization version: [[Thenar Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]

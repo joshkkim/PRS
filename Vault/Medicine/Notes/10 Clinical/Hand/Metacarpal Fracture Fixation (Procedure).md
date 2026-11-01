@@ -24,6 +24,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Metacarpal Fracture Fixation (Procedure, Long Form)]]"
 ---
 ## Indications
 - Malrotation (scissoring): any amount.[^grabb86][^optech7]
@@ -303,6 +304,7 @@ tags:
 > No metacarpal-fixation phrase is signed by a listed attending. `JMSOPIMSCREW` (retrograde Exomed intramedullary screw) is unsigned and is folded into [[#Steps]] track C; `PBOPCRPP` and `CFOPCRPP` are phalangeal CRPP templates; `PBJAHSSMANEUVER` and `KCBJAHSS` are bedside reductions (see [[Metacarpal Fracture (Pathology)|Metacarpal Fracture]]). [verify with attending] preferred construct by pattern, frame and pin protocol for external fixation, splint, and motion and removal timeline.
 
 ## Related
+- Long form: [[Metacarpal Fracture Fixation (Procedure, Long Form)]]
 - Pathology: [[Metacarpal Fracture (Pathology)]]
 - Procedures: [[Distal Radius ORIF (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Thenar Flap (Procedure)]]
 - Consults: [[Hand Fracture (Consult)]]

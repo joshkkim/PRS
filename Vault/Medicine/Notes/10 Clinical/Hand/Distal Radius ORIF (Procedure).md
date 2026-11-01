@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Distal Radius ORIF (Procedure, Long Form)]]"
 ---
 ## Indications
 - Open fractures, **unstable patterns**, and **associated injuries** (compartment syndrome, acute carpal tunnel syndrome, polytrauma needing early weight bearing through the forearm).[^grabb88]
@@ -269,6 +270,7 @@ tags:
 > No distal-radius-ORIF phrase in `SmartPhrases.pdf` is signed by a listed attending. `LGOPDRF` (volar plating with a Geminus system, brachioradialis release, styloid K-wire, PQ repair with 3-0 Monocryl) is **[verify: author: "LG" prefix not on the attending list]** and is folded into [[#Steps]]. `CKDRF` and `PBDSRADIUS` are bedside reduction notes (see [[Hand Splinting (Procedure)|Splinting]]). **[Confirm attending preference: plate system, routine PQ repair, bridge-plate removal timing, and early ROM protocol.]**
 
 ## Related
+- Long form: [[Distal Radius ORIF (Procedure, Long Form)]]
 - Pathology: [[Distal Radius Fracture (Pathology)]]
 - Procedures: [[Bone Graft (Procedure)]] · [[Carpal Tunnel Release (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]]
 - Consults: [[Distal Radius Fracture (Consult)]]

@@ -28,6 +28,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Hand Fracture CRPP (Procedure, Long Form)]]"
 ---
 ## Indications
 - Displaced or unstable fracture that reduces closed but will not hold in a splint or cast.
@@ -488,6 +489,7 @@ Protocols from Operative Techniques Ch. 6, 7, 10, 23 and Green's Ch. 7; distal r
 - Infection management and stiffness data from Grabb Ch. 86 and Operative Techniques Ch. 6; nonunion rate from Operative Techniques Ch. 7; migration from Green's Ch. 7.[^gs86][^optech6][^optech7][^greens7]
 
 ## Related
+- Long form: [[Hand Fracture CRPP (Procedure, Long Form)]]
 - Pathology: [[Distal Phalanx Fracture (Pathology)]] · [[Distal Radius Fracture (Pathology)]] · [[Metacarpal Fracture (Pathology)]]
 - Procedures: [[Hand Splinting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]]
 - Consults: [[Distal Radius Fracture (Consult)]] · [[Hand Fracture (Consult)]]

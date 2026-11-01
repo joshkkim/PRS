@@ -22,6 +22,7 @@ attendings:
 - Arnold
 tags:
 - nerve
+long: "[[Digital Nerve Repair (Procedure, Long Form)]]"
 ---
 ## Indications
 - Transected (or clinically deficient) proper digital nerve; sensory loss, absent/elevated **two-point discrimination** in that half-digit, or a nerve seen divided at exploration.
@@ -236,6 +237,7 @@ tags:
 > `AEOPNERVETENDON` (forearm wound exploration with FCR, radial nerve branch, and RPNI; Dr. Arnold present for the critical portions) is a resident (Elver) dictation. Its technique: 250 mmHg tourniquet, extending the incision, trimming to bleeding fascicles, interrupted 8-0 nylon epineurial repair of a larger branch, RPNI with two thin muscle sheets and 4-0 Monocryl, 10 mL 0.25% Marcaine with epinephrine, 3-0 Monocryl deep / 4-0 nylon skin, dorsal blocking splint to the fingertips; is distilled into Steps 1, 2, 6, 14, and 15 rather than attributed here.
 
 ## Related
+- Long form: [[Digital Nerve Repair (Procedure, Long Form)]]
 - Procedures: [[Fascia Lata Commissure Suspension (Procedure)]] · [[Flexor Tendon Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Flexor Tendon Laceration (Consult)]]
 - Pre-reorganization version: [[Digital Nerve Repair (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
