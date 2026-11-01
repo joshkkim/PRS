@@ -28,6 +28,7 @@ attendings:
 - McIntyre
 tags:
 - body
+long: "[[Abdominoplasty and Panniculectomy (Procedure, Long Form)]]"
 ---
 ## Indications
 - Abdominoplasty: a combination of **loose skin, excess adiposity, and rectus diastasis** (post-pregnancy, weight loss, aging); patients with only one of the three can still suit a variant.[^grabb75]
@@ -277,6 +278,7 @@ tags:
 > Davis rows from `ABDOMINOPLASTY` and `PANNICULECTOMYJP` (both list **Surgeon: Jared M Davis, MD**). McIntyre rows from `MCINTYREPANNICULECTOMYWITHSPY` (inverted-T panniculectomy with hernia repair). `PANNICULECTOMYFDL` is unsigned; `CFOPPANNICULECTOMYARNOLD`, `KCBPANNICULECTOMYOP`, `CFOPMOMMYMAKEOVER`, and `GOOGEPROCMASTOPEXYAUGABDOMINOPLASTY` are resident dictations; all folded into [[#Steps]].
 
 ## Related
+- Long form: [[Abdominoplasty and Panniculectomy (Procedure, Long Form)]]
 - Procedures: [[Abdominal Wall Reconstruction (Procedure)]] · [[Brachioplasty (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Liposuction (Procedure)]] · [[Mastopexy (Procedure)]]
 - References: [[Preoperative Optimization (Reference)]]
 - Pre-reorganization version: [[Abdominoplasty and Panniculectomy (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
