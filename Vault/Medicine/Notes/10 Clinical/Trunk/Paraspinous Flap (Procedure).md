@@ -28,6 +28,7 @@ source:
 attendings: []
 tags:
 - trunk/chest
+long: "[[Paraspinous Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Midline posterior spinal wound with **exposed instrumentation, bone graft, or dura**, dead space, or persistent drainage after spine surgery.
@@ -295,6 +296,7 @@ The timing split is not arbitrary; it is the best-supported decision in this who
 Presentations carried from the earlier version of this page; osteomyelitis and extrusion listed by Operative Techniques Ch. 33.[^optech533][^adapa]
 
 ## Related
+- Long form: [[Paraspinous Flap (Procedure, Long Form)]]
 - Procedures: [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Pressure Injury Debridement (Procedure)]] · [[Skin Graft (Procedure)]]
 - Pre-reorganization version: [[Paraspinous Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
