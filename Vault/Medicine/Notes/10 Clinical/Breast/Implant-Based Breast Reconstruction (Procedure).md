@@ -564,6 +564,8 @@ That expander-fill finding is from the prospective 515-nipple-sparing-mastectomy
 - Prepectoral removes animation and muscle pain but is unforgiving of thin flaps; **ICG** helps select candidates.[^sbitany]
 - Two-stage still works after radiation; good–excellent aesthetics in the majority, though contracture rates are higher.[^cordeiro]
 - Cordeiro benchmark (two-stage): ~88% good–excellent aesthetics, ~10% grade III/IV contracture, ~4% permanent-implant exchange, ~95% patient satisfaction at ~3 yr.[^cordeiro]
+- Prepectoral meta-analysis (3014 patients, 4692 breasts): rippling 8.7%, seroma 3.8%, skin flap necrosis 3.8%[^neliganv5-19]
+- SSI 16.2% with DTI vs 10.5% with expander-implant (P = 0.19); two-stage remains the most common approach in the US[^neliganv5-19]
 
 ## Postop
 - Flap checks: color/cap refill/temperature q shift for 24–48 h (necrosis declares over days); protect from pressure; no nicotine.
@@ -771,6 +773,7 @@ If aspirating a periprosthetic collection for culture, use a technique that **wi
 [^tebbetts]: Tebbetts JB, Adams WP. Five critical decisions in breast augmentation using five measurements in 5 minutes: the high five decision support process. *Plast Reconstr Surg.* 2005;116(7):2005–2016. PMID 16327616 (pre-DOI record). Third-generation decision-support process built on TEPID-system data from more than 2300 primary augmentations; describes the first-generation "define the desired result and force the tissues to it" approach, the second-generation TEPID inversion matching the implant to tissue characteristics, and the five-decision/five-measurement process. In 1664 cases with up to 7 years of follow-up, overall reoperation rate **3%** and reoperation for implant size exchange **0.2%**. (Verified via PubMed.)
 [^aspsaug]: ASPS Faculty Discussion & Study Guide — *Breast Augmentation.* Source for the four device variables and their dependence, base-width and upper-pole pinch-thickness measurement technique, anterior skin stretch (< 2 cm to > 3.5–4.0 cm), the base-width : nipple–IMF ratio for fold lowering, the parasternal-line-to-meridian radius as the determinant of implant width, ~130–150 cc per cup size with no industry standard for cup volume, bra sizing overestimating the placed volume, the progressive-overfill sequence and its bottoming-out consequence, anatomic/shaped implant indications and malrotation, and the preoperative history for hypercoagulability. In-service preparation material, not peer-reviewed primary literature.
 [^aspsbc]: ASPS Faculty Discussion & Study Guide — *Breast Cancer.* Source for indications for mastectomy over breast conservation (prior RT, multicentric disease, extensive DCIS, persistently positive margins, unfavorable breast-to-lump ratio, BRCA) and for indications for sentinel lymph node biopsy with mastectomy in DCIS (extensive disease, comedo necrosis, palpable mass). In-service preparation material, not peer-reviewed primary literature.
+[^neliganv5-19]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 19, Introduction to prosthetic breast reconstruction.
 
 #### Further Reading
 - Radovan C. Breast reconstruction after mastectomy using the temporary expander. *Plast Reconstr Surg.* 1982;69(2):195–208. Founding description of the two-stage tissue-expander→implant paradigm. (Cited in Grabb & Smith 9th ed., Ch. 66.)

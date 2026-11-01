@@ -83,6 +83,8 @@ tags:
 - CT findings, cultures, labs
 - Sepsis status, antibiotics
 - Proposed plan: bedside vs OR debridement, NPWT, flap options, IMA status
+- Deep sternal wound infection: negative cultures are not required before closure[^neliganv4-11]
+- Rigid sternal fixation (e.g., SternaLock: 1.6 mm plates, 2.4 mm locking screws) is an option for unstable sterna[^neliganv4-11]
 
 ## Procedure
 #### Bedside Opening and Debridement
@@ -127,3 +129,4 @@ tags:
 [^michigan49]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 49, Thoracic and Abdominal Reconstruction. Deep sternal wound infection incidence.
 [^janis2]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 2, General Management of Complex Wounds. Perioperative hyperglycemia and dehiscence.
 [^michigan1]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 1, Tissue Injury and Repair. Dehiscence timing and surgeon, systemic, and local factors.
+[^neliganv4-11]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 11, Reconstruction of the chest.

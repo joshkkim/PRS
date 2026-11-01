@@ -109,6 +109,9 @@ tags:
 - Steroids within 24 h improve Bell's palsy recovery in adults; not routine in children[^janis47]
 - Masseter-driven smile is strong but not spontaneous; cross-face drives spontaneity
 - Combine static and dynamic procedures as needed[^janis47]
+- Bell palsy is the most common acquired facial paralysis in adults; it affects women and men equally[^neliganv3-15]
+- Reinnervation results take **18–24 months** depending on age and regeneration distance[^neliganv3-15]
+- Gold weight plus lower-lid sling in one sitting improves eye symptoms in ~95%[^neliganv3-15]
 
 ## Related
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Brow Lift (Procedure)]] · [[Eyelid Reconstruction (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Gracilis Flap (Procedure)]] · [[Neurotoxin Injection (Procedure)]]
@@ -123,3 +126,4 @@ tags:
 - Michigan Manual 2e, Ch 24: Facial Paralysis
 
 [^janis47]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 47, Facial Reanimation. Anatomy, Bell's palsy, Ramsay Hunt, exam, eye management, reconstruction by duration, nerve grafts, cross-face, babysitter, hypoglossal transfer, FFMT, static slings, synkinesis.
+[^neliganv3-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 15, Facial paralysis.

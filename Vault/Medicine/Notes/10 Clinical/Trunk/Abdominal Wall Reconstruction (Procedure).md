@@ -233,6 +233,8 @@ Targets from Operative Techniques Part 5 Ch. 7 and Grabb Ch. 109.[^optech507][^g
 - Inlay bridging is a last resort; shrink the defect with component separation first.[^optech507][^grabb109]
 
 - Uncoated synthetic mesh never goes intraperitoneal.[^grabb109]
+- Mesh repair strength peaks at ~70% of the native abdominal wall[^neliganv4-13]
+- Open sutured repair of small (<2 cm) umbilical or epigastric hernias recurs in ~5.6% within 21 months[^neliganv4-13]
 
 ## Postop
 ##### Activity Restrictions
@@ -280,3 +282,4 @@ Targets from Operative Techniques Part 5 Ch. 7 and Grabb Ch. 109.[^optech507][^g
 [^grabb109]: Khansa I, Janis JE. Abdominal Wall Reconstruction. In: *Grabb and Smith's Plastic Surgery*, 9th ed., Ch. 109 — key principles, BMI/tobacco/glucose/nutrition targets, fascial closure technique, compartment-syndrome thresholds, posterior CS 8–12 cm, mesh reinforcement and 5 cm overlap, mesh types and weights, mesh planes and outcomes, transfascial fixation.
 [^optech507]: Khansa I, Janis JE. Hernia Repair With Open Component Separation. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 5 Ch. 7 — anatomy, exam, CT, optimization targets, Kocher tension test, open/minimally invasive/endoscopic anterior CS, 5/10/3 cm advancement, retrorectus +2 cm, TAR technique and 4–8 cm advancement, seroma prevention, mesh >4 cm, postoperative care, outcomes, complications.
 [^janis62]: Khansa I, Janis JE. Abdominal Wall Reconstruction. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 62 — VHWG and Kanters grading with SSO rates, recurrence risk factors (reoperation 24/35/39%, BMI, 5–8 mm bites).
+[^neliganv4-13]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 13, Abdominal wall reconstruction.

@@ -243,6 +243,8 @@ Debulking is a category, not a diagnosis. Name the specific problem first:
 
 - Implant survival in vascularized bone: 92.2% overall; 95.3% without radiotherapy vs 84.6% with; immediate 97.0% vs delayed 89.9%; radiation RR 4.74 for failure.[^panchal]
 - Outcome measures to know: MD Anderson Dysphagia Inventory, FEES, barium swallow, FACE-Q (Head and Neck).
+- Swelling can take up to 2 years to settle before tissue "shrink-wraps" to its support: time revisions accordingly[^neliganv3-14]
+- Let the patient name exactly what they dislike; be frank about achievable results[^neliganv3-14]
 
 ## Postop
 ##### Immediate
@@ -325,6 +327,7 @@ Debulking is a category, not a diagnosis. Name the specific problem first:
 - Flaps & Reconstructive Surgery 2e, Ch 30: Reconstructive Options Following Flap Failure
 
 [^panchal]: Panchal H, Shamsunder MG, Petrovic I, Rosen EB, Allen RJ, Hernandez M, Ganly I, Boyle JO, Matros E, Nelson JA. Dental implant survival in vascularized bone flaps: a systematic review and meta-analysis. *Plast Reconstr Surg.* 2020;146(3):637-648. PMID 32459736. Systematic review of 42 studies, 1084 patients, 3636 implants. **Weighted implant survival 92.2%** at median 36 months. **Immediate implants 97.0%** (269 implants, 60 patients, 14-month follow-up) versus **delayed implants 89.9%** (1897 implants, 597 patients, 40-month follow-up). **Without radiotherapy 95.3% versus 84.6% with radiotherapy (*P* < 0.01)**; meta-analysis showed radiation significantly increased implant failure risk (**risk ratio 4.74, *P* < 0.01**), and implants placed *before* radiotherapy trended toward better survival (88.9% vs 83.4%, *P* = 0.07). *Grabb & Smith 9th ed., Ch. 42 paraphrases these as "up to 92%… reduces to 83%"; the primary-source figures are 92.2% overall and 84.6% post-radiotherapy.* (Via PubMed.) [DOI](https://doi.org/10.1097/PRS.0000000000007077)
+[^neliganv3-14]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 14, Secondary facial reconstruction.
 
 #### Further Reading
 - Levine JP, Bae JS, Soares M, et al. Jaw in a day: total maxillofacial reconstruction using digital technology. *Plast Reconstr Surg.* 2013;131(6):1386-1391. Origin of the single-stage resection–reconstruction–immediate-implant workflow within which planned vestibuloplasty and paddle thinning sit. (Cited in Grabb & Smith 9th ed., Ch. 42, ref. 33.)

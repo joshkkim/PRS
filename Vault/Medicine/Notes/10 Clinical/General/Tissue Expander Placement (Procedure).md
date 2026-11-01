@@ -208,6 +208,8 @@ tags:
 - Cheek expanders go superficial to platysma through a preauricular incision; protects the marginal mandibular nerve and maximizes rotation; fix the advanced flap to deep tissue so the lid and commissure are not pulled.[^gs10]
 
 - >3 serial excisions → expand.[^gs10]
+- Seroma is among the most common early complications: 6–30% with expanders[^neliganv1-26]
+- Remove drains when output is <30–40 mL/day; screen breasts (US or mammogram) before expansion if >35 or with family history[^neliganv1-26]
 
 ## Postop
 ##### Activity Restrictions
@@ -267,6 +269,7 @@ tags:
 [^gs10]: Bajaj AK, Sommer NZ. Principles of Tissue Expansion. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 10. Source for history, physiology (Table 10.1), port/fill/surface/shape options, placement principles (incision orientation, wide undermining, layered closure, multiple expanders), fill technique (start ~1 week, 22-gauge or smaller needle at 90°, endpoint tenseness and mild discomfort, small volumes every 3–5 days), complications and their management, site-specific use (scalp, forehead, cheek, breast, extremity, pediatric), and the ≤3-excision rule.
 [^janis6]: Kittinger JL, Movtchan NV, Mahabir RC, Lemmon JA. Tissue Expansion. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 6. Source for creep and stress relaxation, histologic changes by layer, capsule structure, port types and access (23-gauge or Huber), shape efficiency, fill media, contraindications (absolute and relative), sizing (base 2–2.5× defect), incision placement, pocket and drains, expansion schedule (start 1–3 weeks, weekly, 6–12 weeks), circumference-minus-base rule, capsule scoring, site applications, complication risk factors, and external expansion devices.
 [^gs66]: Salibian AA, Choi M. Breast Reconstruction—Prosthetic Techniques. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 66. Breast expansion typically begins 2–3 weeks after placement, coordinated with final drain removal.
+[^neliganv1-26]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 26, Tissue expansion and implants.
 
 #### Further Reading
 - Radovan C. Tissue expansion in soft-tissue reconstruction. *Plast Reconstr Surg.* 1984;74(4):482–492. [DOI](https://doi.org/10.1097/00006534-198410000-00005)

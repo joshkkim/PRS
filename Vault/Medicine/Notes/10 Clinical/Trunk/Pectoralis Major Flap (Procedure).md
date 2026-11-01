@@ -312,6 +312,8 @@ tags:
 
 - Latissimus dorsi is also Type V (thoracodorsal dominant + posterior intercostal/lumbar segmental); the classic paired example.
 - Jurkiewicz 1980 = debridement + pectoralis flaps replaced closed catheter irrigation. **Pairolero & Arnold 1984** = 38 patients, all healed, **13.2% recurrence**.
+- Pectoralis turnover needs an intact ipsilateral IMA, often harvested for bypass[^neliganv4-11]
+- Chest wall: synthetic mesh had 33% surgical site complications vs 16% with ADM (Giordano)[^neliganv4-11]
 
 ## Postop
 ##### Activity Restrictions
@@ -388,6 +390,7 @@ tags:
 [^optech51]: Kim J, Song DH. Pectoralis Flap for Chest Wall Reconstruction. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 5 Ch. 1 — indications, positioning (arm tucked on the harvest side), pedicle landmarks, IMA perforator location, incisions and paddle design (up to 8 cm closes primarily), rotation-advancement harvest, pectoralis minor branch, clavicular and humeral releases, turnover harvest and its function-sparing modification, bilateral advancement limits, pectoralis-rectus unit for the xiphoid, three drains off the right ventricle, drain duration, and physical therapy at 6 weeks.
 [^optech52]: Fisher SM, Kim JJ, Song DH. Sternal Debridement and Application of Muscle Flaps. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 5 Ch. 2 — cardiothoracic standby, positioning, superficial-to-deep debridement, hardware removal before bone debridement, sternal fixation options, flap selection, NPWT, drain criteria, dehiscence care, 4–6 weeks of rest, and outcomes of early debridement.
 [^optech347]: Howard MA, Mehrara BJ. Pectoralis Major Flap for Pharyngeal Reconstruction. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 3 Ch. 47 — anatomy, reach estimation, vertical vs horizontal paddle design, elevation, nerve division, clavicular-head preservation, pedicle narrowing, tunnel, template and de-epithelialization, two-layer watertight inset over a feeding tube, drain placement, closure, postoperative protocol, 2% total loss, 20–50% complications, and 5–35% fistula rate.
+[^neliganv4-11]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 11, Reconstruction of the chest.
 
 #### Further Reading
 - Ariyan S. The pectoralis major myocutaneous flap. A versatile flap for reconstruction in the head and neck. *Plast Reconstr Surg.* 1979;63(1):73–81. [DOI](https://doi.org/10.1097/00006534-197901000-00012)

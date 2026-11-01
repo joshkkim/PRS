@@ -242,6 +242,10 @@ Interdisciplinary care: craniofacial surgery, neurosurgery, anesthesia, ophthalm
 - Cautery on briskly bleeding cranium does not impair fusion or osteogenesis.
 - Syndromic craniosynostosis (bilateral coronal + midface hypoplasia) carries the highest **ICP** risk; Apert, Crouzon, Pfeiffer.
 - Particulate bone graft over exposed dura after open vault surgery nearly eliminates secondary cranioplasty.[^gs26]
+- Genetic anomaly in ~25%; familial pattern 5.6–14.7%[^neliganv3-25.1]
+- Single-suture nonsyndromic: low but real risk of raised ICP[^neliganv3-25.1]
+- Ventriculomegaly is common in Apert (~90%) and is usually nonprogressive (managed conservatively); MRI is preferred for brain imaging in syndromic cases (no radiation)[^neliganv3-25.1]
+- Frontosphenoidal synostosis causes ~9% of anterior plagiocephaly[^neliganv3-25.1]
 
 ## Related
 - Pathology: [[Craniofacial Clefts (Pathology)]]
@@ -260,6 +264,7 @@ Interdisciplinary care: craniofacial surgery, neurosurgery, anesthesia, ophthalm
 [^gs26]: Rogers GF, Mantilla-Rivas E. Nonsyndromic Craniosynostosis and Deformational Plagiocephaly. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 3, Ch. 26. Source for incidence, suture distribution, syndromic associations, secondary synostosis, suture biology, Virchow's law, ICP data and assessment, ocular findings, timing and choice of operation, suture-specific techniques, mortality, and deformational plagiocephaly. (Cited in textbook.)
 [^jimenez]: Jimenez DF, Barone CM. Endoscopic craniectomy for early surgical correction of sagittal craniosynostosis. *J Neurosurg.* 1998;88(1):77–81. Landmark description of endoscopic strip craniectomy + postoperative molding helmet, with reduced blood loss, operative time, and hospital stay. [DOI](https://doi.org/10.3171/jns.1998.88.1.0077)
 [^1]: Head-circumference growth reference. [DOI](https://doi.org/10.1016/j.lanepe.2021.100114)
+[^neliganv3-25.1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 25.1, Craniosynostosis: introduction.
 
 #### Further Reading
 - Guimarães-Ferreira J, Gewalli F, David L, Olsson R, Friede H, Lauritzen CGK. Spring-mediated cranioplasty compared with the modified pi-plasty for sagittal synostosis. *Scand J Plast Reconstr Surg Hand Surg.* 2003;37(4):208–215. Prospective comparison (n=10 vs 10): spring cranioplasty was morphologically more effective (notably height ratio) with less blood replacement and shorter hospital stay; no deaths or complications in either group. (According to PubMed.) [DOI](https://doi.org/10.1080/02844310310001823)

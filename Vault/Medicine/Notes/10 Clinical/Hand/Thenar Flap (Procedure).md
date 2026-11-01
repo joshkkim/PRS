@@ -210,6 +210,7 @@ tags:
 - Keep a **backup** (cross-finger, revision amputation) for a marginal bed or patient.
 
 - Composite graft works best in children <6 within 5 h.[^optech45]
+- Thenar crease flap: design on the radial palmar thenar crease; the neurovascular bundles lie immediately beneath it[^neliganv6-6]
 
 ## Postop
 ##### Stage 1
@@ -259,6 +260,7 @@ tags:
 [^optech45]: Elzinga K, Chung KC. Flap Coverage of Fingertip Injuries. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 45 — defect assessment, nonoperative care, FTSG, composite graft, V-Y, cross-finger and thenar flap indications and technique (MCP/DIP-based positioning, ulnar thenar design, 1.5× sizing, subcutaneous elevation, donor closure, inset, splinting, 2-week division), pearls, postoperative care, outcomes, complications.
 [^grabb81]: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 81 — Soft-Tissue Reconstruction of the Upper Extremity and Management of Fingertip and Nail Bed Injuries: thenar flap for distal palmar and whole-pad defects, index and long fingers, division at 2–3 weeks, PIP contracture risk in older patients.
 [^green49]: *Green's Operative Hand Surgery*, 8th ed., Ch. 49 — Digital Amputations: thenar flap history (Gatewood, Flatt, Smith & Albin "H"-flap), indications, Melone's three principles, authors' preferences.
+[^neliganv6-6]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 6, Nail and fingertip reconstruction.
 
 #### Further Reading
 - Gatewood M. A plastic repair of finger defects without hospitalization. *JAMA.* 1926;87(18):1479. Original description of the palmar (thenar) flap.

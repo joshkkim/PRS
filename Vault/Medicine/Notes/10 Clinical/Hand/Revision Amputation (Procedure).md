@@ -328,6 +328,7 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 
 - Ray amputation narrows the palm ~10%; grip falls roughly **27–28%**, pinch roughly **13–22%**.[^peimer][^melikyan]
 - Index transmetacarpal amputation: ~20% loss of power grip, key pinch, and supination; **pronation strength falls ~50%** because the pronosupination fulcrum narrows.[^greens49]
+- V-Y (Atasoy) flaps advance up to ~1 cm; lateral (Kutler) V-Y flaps reliably close only ~0.5 cm, no more than 1 cm[^neliganv6-6]
 
 ## Postop
 ##### Activity and immobilization
@@ -406,3 +407,4 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 [^butler]: Butler DP, Murugesan L, Ruston J, Woollard AC, Jemec B. The outcomes of digital tip amputation replacement as a composite graft in a paediatric population. *J Hand Surg Eur.* 2016;41(2):164–170. Source of the 10% complete / 34% partial survival and 48% hook-nail figures. Citation as printed in Green's Ch. 49 reference list (ref. 8).
 [^avoort]: van der Avoort DJJC, Hovius SER, Selles RW, van Neck JW, Coert JH. The incidence of symptomatic neuroma in amputation and neurorrhaphy patients. *J Plast Reconstr Aesthet Surg.* 2013;66(10):1330–1334. PMID 23845907
 [^godina]: Godina M. Early microsurgical reconstruction of complex trauma of the extremities. *Plast Reconstr Surg.* 1986;78(3):285–292. Basis of the debride-radically, cover-early, second-look-when-unsure strategy applied to the contaminated digit. [DOI](https://doi.org/10.1097/00006534-198609000-00001)
+[^neliganv6-6]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 6, Nail and fingertip reconstruction.

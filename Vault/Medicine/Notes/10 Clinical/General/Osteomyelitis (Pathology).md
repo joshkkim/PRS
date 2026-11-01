@@ -90,6 +90,8 @@ tags:
 - Normal ESR and CRP do not exclude hand osteomyelitis[^michigan48]
 - Biopsy every chronic wound bed that will not heal (cancer)[^michigan51]
 - Do not cover infected bone; debride, culture, then cover
+- Serial debridement until the bed is clean before definitive coverage[^neliganv4-2]
+- Vascularized iliac crest is limited by shape, length (<10–12 cm), and donor morbidity compared with fibula[^neliganv4-2]
 
 ## Related
 - Pathology: [[Chronic Wound (Pathology)]] · [[Pressure Injury (Pathology)]] · [[Septic Arthritis (Pathology)]]
@@ -112,3 +114,4 @@ tags:
 [^michigan51]: *Michigan Manual*, 2nd ed. Ch. 51, Lower Extremity Reconstruction. Bone biopsy, sequestrum, 6 weeks IV antibiotics, amputation levels, ABI <0.4, Marjolin.
 [^janis66]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 66. Bone biopsy benchmark; MRI for extent.
 [^janis68]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 68, Foot Ulcers. Charcot mimics osteomyelitis.
+[^neliganv4-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 2, Management of lower extremity trauma.

@@ -107,6 +107,8 @@ tags:
 - Passive excursion of **≥1.6 mm** prevents clinically relevant adhesions (canine data)[^greens6]
 - Rupture within ~3 weeks of repair → re-repair; later ruptures usually need reconstruction[^greens6]
 - Leddy type I FDP avulsion (retracted to the palm, vincula torn): Green's says repair within **3 weeks**; other sources say 7–10 days [verify: source conflict][^greens6]
+- A2 is ~1.5–1.7 cm and A4 ~0.5–0.7 cm in an adult middle finger: venting up to 1.5–2 cm is tolerated[^neliganv6-9]
+- Core suture purchase ≥7–10 mm; the repair is most likely to fail near full flexion[^neliganv6-9]
 
 ## Postop
 - Dorsal blocking splint: wrist **0–30° flexion**, MCPs **45–70°**, IPs near full extension[^janis80]
@@ -138,3 +140,4 @@ tags:
 
 [^janis80]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 80, Flexor Tendon Injuries. Zones, pulleys, timing, Leddy–Packer, repair technique (core, epitendinous), zone-specific management, retrieval, splint position, rehabilitation, complications, reconstruction.
 [^greens6]: *Green's Operative Hand Surgery*, 8th ed. Ch. 6, Flexor Tendon Injury. Repair-site gap and strength, passive excursion and adhesions, multistrand repairs for active motion, rupture management, Leddy type I timing.
+[^neliganv6-9]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 9, Flexor tendon injuries and reconstruction.

@@ -94,6 +94,8 @@ tags:
 - Negative films with snuffbox tenderness: cast and repeat films at **10–14 days**, or CT now (0.625 mm cuts along the scaphoid axis)[^greens16]
 - Occult fracture: CT and MRI similar (sensitivity 67% both; specificity 96% vs 89%)[^greens16]
 - Untreated nonunion: radiocarpal arthritis in 60% vs 2% of healed fractures; **SNAC** progresses radial styloid → scaphocapitate → midcarpal[^greens16]
+- Normal scapholunate angle 30–60° (average 47°)[^neliganv6-8]
+- Proximal row disruption from nonunion leads to SNAC arthritis[^neliganv6-8]
 
 ## Related
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[TFCC Injury (Pathology)]]
@@ -109,3 +111,4 @@ tags:
 
 [^janis73]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 73, Carpal Bone Fractures. Incidence, blood supply, AVN rates, biomechanics, exam, radiographic views, CT, MRI, cast vs fixation, approaches, malunion, delayed union.
 [^greens16]: *Green's Operative Hand Surgery*, 8th ed. Ch. 16, Fractures of the Carpal Bones. Scaphoid: blood supply, fracture distribution, nonunion rates, instability criteria, DISI and intrascaphoid angle, CT protocol, CT vs MRI accuracy, natural history of nonunion, SNAC stages.
+[^neliganv6-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 8, Fractures and dislocations of the wrist and distal radius.

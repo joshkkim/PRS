@@ -209,6 +209,8 @@ tags:
 - Pinch loads the CMC at more than **12×** the applied force[^greens11]
 - Steroid vs saline injection: **no difference** in pain at 24 weeks (RCT)[^greens11]
 - MRI or CT is seldom needed for decisions[^greens11]
+- Typical patient: woman 50–70 with progressive thumb pain limiting ADLs[^neliganv6-18]
+- Trapeziectomy-based procedures report 91–93% long-term satisfaction[^neliganv6-18]
 
 ## Attending Preferences
 ### Open Questions
@@ -231,3 +233,4 @@ tags:
 [^eaton]: Eaton RG, Littler JW. Ligament reconstruction for the painful thumb carpometacarpal joint. *J Bone Joint Surg Am.* 1973;55(8):1655–1666. Basis of the Eaton–Littler staging and ligament-reconstruction concept. (Via PubMed.)
 [^janis99]: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 99 — Osteoarthritis: incidence, clinical history, imaging, nonoperative treatment, first CMC joint (ligaments, examination, Table 99.1 radiographic staging, Box 99.1 surgical options, trapezial resection, ligament reconstruction, osteotomy, LRTI and Weilby suspension, fusion, arthroplasty), key points.
 [^greens11]: *Green's Operative Hand Surgery*, 8th ed. Ch. 11, Treatment of the Osteoarthritic Hand and Thumb. Thumb CMC prevalence, joint loading in pinch, volar-half degeneration, steroid vs saline injection, imaging.
+[^neliganv6-18]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 18, Osteoarthritis in the hand and wrist.

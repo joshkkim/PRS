@@ -61,6 +61,8 @@ tags:
 - Exam before local documented
 - Tetanus and antibiotic status
 - Plan: layers, suture, dressing, removal date
+- Convert circular defects to ellipses (about 3:1) for direct closure[^neliganv3-10]
+- Pivot length loss: 45° ≈ 5%, 90° ≈ 15%, 180° ≈ 40%[^neliganv3-10]
 
 ## Procedure
 1. Anesthetize first; irrigation and debridement are easier[^janis17]
@@ -122,3 +124,4 @@ tags:
 [^janis17]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 17, Basics of Plastic Surgery: Wound Closure. Timing, bites, irrigation, debridement, layered closure, suture removal table.
 [^grabb11]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 11, Principles of Local and Regional Anesthesia. Maximum doses table.
 [^facelac]: See [[Facial Laceration (Consult)]], from Grabb Ch. 35 and Janis Ch. 34.
+[^neliganv3-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 10, Local flaps for facial coverage.

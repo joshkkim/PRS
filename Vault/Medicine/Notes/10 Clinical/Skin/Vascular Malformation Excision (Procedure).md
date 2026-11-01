@@ -221,6 +221,9 @@ tags:
 - Sturge-Weber = V1/V2 capillary malformation + ocular abnormalities + leptomeningeal vascular malformation.[^gs25]
 - Lymphatic malformation → sclerotherapy for macrocystic; sirolimus for problematic microcystic disease.[^gs25] Cyst-size cutoff differs by source: Grabb 2 mm, Janis 1.5 cm.[^gs25][^janis22]
 - Venous malformation → **sclerotherapy (sodium tetradecyl sulfate)** first-line; aspirin for phlebothrombosis pain.[^gs25]
+- Doxycycline sclerotherapy for lymphatic malformations: ~83% size reduction, <5% skin ulceration; repeated treatments over a lifetime[^neliganv3-31]
+- Venous malformation with low fibrinogen: LMWH 14 days before and after the procedure, held 12 h either side[^neliganv3-31]
+- ~30% of patients with multiple capillary malformations (RASA1) also have an AVM (Parkes Weber 12%)[^neliganv3-31]
 
 ## Postop
 - Admission: significant head and neck resections stay **24–48 hours** and receive **Decadron** for swelling.[^optech21]
@@ -270,3 +273,4 @@ tags:
 [^optech21]: Greene AK, Goss JA. Vascular Anomalies. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Ch. 21. Nonoperative first-line therapy by lesion; preoperative planning (benign lesion, subtotal resection, ≥6 months of age, MRI before VM/LM/AVM surgery); positioning; hemostasis measures; lenticular, circular purse-string, transverse mucosal, and suction-assisted techniques; postoperative care; complications.
 [^kohout]: Kohout MP, Hansen M, Pribaz JJ, Mulliken JB. Arteriovenous malformations of the head and neck: natural history and management. *Plast Reconstr Surg.* 1998;102(3):643–654. PMID 9727427. [DOI](https://doi.org/10.1097/00006534-199809010-00006) Summary as annotated in *Grabb & Smith*, 8th ed., Ch. 27 reference list.
 [^liu]: Liu AS, Mulliken JB, Zurakowski D, et al. Extracranial arteriovenous malformations: natural progression and recurrence after treatment. *Plast Reconstr Surg.* 2010;125:1185–1194. PMID 20335868. [DOI](https://doi.org/10.1097/PRS.0b013e3181d18070)
+[^neliganv3-31]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 31, Vascular anomalies.

@@ -229,6 +229,7 @@ tags:
 - Breast prosthetics are their own algorithm; see the dedicated pages; **complete removal + total capsulectomy** is *oncologically required* for **BIA-ALCL**[^clemens], versus symptom-driven capsule management for benign explant.
 
 - BIA-ALCL: **complete surgical excision: implant removal + total (en bloc) capsulectomy: is essential** and prognostic[^clemens]; contrast with symptom-driven removal for benign explant.
+- Bridge plates trade stability for a planned second operation to remove them[^neliganv6-5]
 
 ## Postop
 ##### Activity Restrictions
@@ -297,6 +298,7 @@ tags:
 [^johnson]: Johnson WC, Ravindra VM, Fielder T, et al. Surface area of decompressive craniectomy predicts bone flap failure after autologous cranioplasty. *Neurotrauma Rep.* 2021;2(1):391–398. PMID 34901938. 19% flap removal (64% culture-positive); defect >125 cm² independently predicts failure. [DOI](https://doi.org/10.1089/neur.2021.0015)
 [^korhonen]: Korhonen TK, Tetri S, Huttunen J, et al. Predictors of primary autograft cranioplasty survival and resorption after craniectomy. *J Neurosurg.* 2018;130(5):1672–1679. PMID 29749908. 19.3% bone-flap removal; smoking (OR 3.23) and age <45 predict removal; age <30 predicts resorption. [DOI](https://doi.org/10.3171/2017.12.JNS172013)
 [^clemens]: Clemens MW, Medeiros LJ, Butler CE, et al. Complete surgical excision is essential for the management of patients with breast implant-associated anaplastic large-cell lymphoma. *J Clin Oncol.* 2016;34(2):160–168. PMID 26628470. Complete excision (implant removal + total capsulectomy) yields superior OS/EFS. [DOI](https://doi.org/10.1200/JCO.2015.63.3412)
+[^neliganv6-5]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 5, Principles of internal fixation.
 
 #### Further Reading
 - Skeletal and Soft Tissue Injuries of the Face. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part IV, Ch. 35. Source for load-bearing vs load-sharing fixation, miniplate/screw application at facial buttresses, titanium mesh vs resorbable plates, and planned secondary hardware removal. (Cited in textbook.)

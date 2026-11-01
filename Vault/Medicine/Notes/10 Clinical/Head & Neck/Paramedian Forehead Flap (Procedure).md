@@ -78,6 +78,8 @@ tags:
 - Patching a convex subunit → trapdoor or pincushion[^optech334]
 - Thick flap without grafts → blob nose; marginal scars must be braced by cartilage[^optech334]
 - Lining deficits left unaddressed → contraction and airway collapse[^janis41]
+- Paired supratrochlear vessels supply a midline-based flap; paramedian is based on one supratrochlear[^neliganv3-3]
+- Septal mucoperichondrial lining: keep a ~1.2 cm pedicle near the nasal spine for the septal branch of the superior labial artery[^neliganv3-3]
 
 ## Postop
 - Petroleum gauze to the pedicle undersurface; no smoking
@@ -105,3 +107,4 @@ tags:
 
 [^optech334]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P3-34, Nasal Reconstruction With Paramedian Forehead Flap. Nasal anatomy, supratrochlear artery course, subunit principle, two- vs three-stage, support grafts, template, elevation, thinning, donor-site closure and healing.
 [^janis41]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 41, Nasal Reconstruction. Subunits, defect vs subunit debate, lining as the most critical layer, lining options.
+[^neliganv3-3]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 3, Aesthetic nasal reconstruction.

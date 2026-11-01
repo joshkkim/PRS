@@ -284,6 +284,8 @@ The most common construct uses **three strips or three arms of a single strip**:
 - Palmaris longus is absent in roughly 15% of people; confirm before planning a tendon graft alternative; it is also narrow and attaches poorly across the perioral insertion.
 
 - Gillies, 1934; the eponymous fascia lata graft series for facial paralysis.
+- External splinting anchored at the oral commissure can support the mouth corner early[^neliganv3-15]
+- Hemifacial microsomia is the most common unilateral syndromic cause of facial paralysis[^neliganv3-15]
 
 ## Postop
 ##### Activity restrictions
@@ -361,6 +363,7 @@ The most common construct uses **three strips or three arms of a single strip**:
 [^klebuc]: Klebuc MJA. Masseter-to-Facial Nerve Transfer — "Masseter-to-Facial Nerve Transfer With Fascia Lata Grafts." In: *Operative Techniques in Plastic Surgery*, Part 3. Graft harvested from a proximal lateral thigh incision with a lighted retractor, ~15–17 cm × 3 cm; fascial defect repaired with 0 PDS; layered closure over a 15 Fr drain (seroma-prone); graft divided into three segments (upper lip, commissure, lower lip); subcutaneous or retrozygomatic through Bichat's fat pad; only mild overcorrection needed alongside V→VII transfer.
 [^temporalis]: "Temporalis Flap and Lengthening Temporalis Myoplasty for Facial Paralysis." In: *Operative Techniques in Plastic Surgery*, Part 3 — Interposition Graft and Flap Inset sections. Two-incision lateral thigh harvest with distal counter-incision ~10 cm proximal to the lateral femoral condyle; strip up to 3–4 cm wide for the face; gentian-violet tattooing of key points; 0 or 2-0 PDS figure-of-8 anchoring sutures at the commissure and upper lip, placed at the level of orbicularis oris to avoid eversion or inversion.
 [^janis47]: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed. Ch. 47 Facial Reanimation — Oral Commissure: fascial sling measured from the preauricular zygomatic arch to the corner of the mouth and extended to the midline of the upper and lower lips; inferior portion split for the lips; subcutaneous tunnels; sutures to orbicularis oris at the nasolabial fold, commissure, and lip midline. Nasal valve stenosis: multivectored suture suspension, fascial slings, functional rhinoplasty.
+[^neliganv3-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 15, Facial paralysis.
 
 #### Further Reading
 - Gillies H. Experiences with fascia lata grafts in the operative treatment of facial paralysis (Section of Otology and Section of Laryngology). *Proc R Soc Med.* 1934;27(10):1372-1382. The founding series establishing autologous fascia lata as the standard material for static suspension in facial paralysis. (Cited in Grabb & Smith 9th ed., Ch. 41, ref. 62.)

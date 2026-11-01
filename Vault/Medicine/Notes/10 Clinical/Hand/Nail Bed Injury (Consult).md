@@ -52,6 +52,8 @@ tags:
 - Plate and margin status, hematoma size, XR findings
 - Germinal matrix involvement
 - Plan: trephination vs repair vs graft
+- Decompress an acutely painful subungual hematoma (trephination or nail removal)[^neliganv6-6]
+- Nail bed repair: the bed handles like wet tissue paper; use fine absorbable suture and minimal handling[^neliganv6-6]
 
 ## Procedure
 #### Trephination
@@ -104,3 +106,4 @@ tags:
 [^janis79]: Lemmon JA, Harrison B, Evans TA, Jain SA. Nail Bed Injuries. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 79. Anatomy, growth rate, trephination vs removal, repair suture, stenting the eponychial fold, avulsion and grafting.
 [^greens9]: *Green's Operative Hand Surgery*, 8th ed. Ch. 9, The Perionychium. 7-0 chromic repair under loupe magnification.
 [^michigan41]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 41. Antibiotics for nail bed laceration with distal phalanx fracture; benign-looking proximal nail avulsion.
+[^neliganv6-6]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 6, Nail and fingertip reconstruction.

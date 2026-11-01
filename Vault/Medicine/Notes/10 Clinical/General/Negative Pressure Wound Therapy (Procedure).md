@@ -188,6 +188,8 @@ tags:
 - NPWT can go directly over hardware in extremity trauma.[^janis10]
 
 - Venous ulcer grafting with NPWT: graft take **92% vs 67%**.[^janis10]
+- Mechanisms: less edema, more granulation, more blood flow, lower bacterial load[^neliganv1-15]
+- Typical setting **−80 to −125 mmHg**, continuous[^neliganv1-15]
 
 ## Postop
 - Admit or discharge: NPWT itself does not require admission; portable units allow discharge once the dressing holds a seal and the patient or home health can manage it.
@@ -235,3 +237,4 @@ tags:
 [^gs2]: Giatsidis G. Basic Science of Wound Healing and Management of Chronic Wounds. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 2 — "NPWT." Indications for large exudative chronic wounds, contraindications/cautions, mechanisms, 3–4-day change interval, instillation, and foam retention/ingrowth.
 [^gs6]: Calotta N, Manahan MA. Concepts of Skin Grafts and Skin Substitutes. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 6. NPWT graft bolster: non-adherent layer, foam sized to the graft, 100–125 mmHg continuous, 4–5 days; benefits for take, infection, and length of stay.
 [^janis19]: Hehr JD. Skin Grafting. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 19. Bolster or NPWT commonly omitted over STSG on a muscle flap.
+[^neliganv1-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 15, Wound healing.

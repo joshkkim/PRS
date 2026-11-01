@@ -77,6 +77,8 @@ tags:
 - Hand ischemia from an unrecognized incomplete arch (check before dividing)
 - Graft loss over tendons; slow donor healing[^flaps47]
 - Radius fracture after osteocutaneous harvest, especially in the elderly → prophylactic plating [verify][^flaps47]
+- Free radial forearm flap was first used for oral cavity reconstruction in 1983; ~86% of oral cancers are SCC[^neliganv3-12]
+- Stop smoking ≥2 weeks before long free-flap cases[^neliganv3-12]
 
 ## Postop
 - Flap monitoring; donor splint 1 week; hand therapy as needed
@@ -102,3 +104,4 @@ tags:
 - Operative Techniques 3e, Ch P3-19: Lip; P3-27: Cheek; P3-36: Nasal Lining; P6-47: Reverse Flow Radial Forearm Flap
 
 [^flaps47]: Wei and Mardini, *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 47, Radial Forearm Flap. Vascular anatomy and dimensions, perforator territory, cephalic vein, LABC nerve, advantages and disadvantages, Allen test with pulse oximetry, radius fracture risk.
+[^neliganv3-12]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 12, Oral cavity, tongue, and mandibular reconstructions.

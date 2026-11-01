@@ -101,6 +101,8 @@ tags:
 - Skipping the orbicularis repair → drooling and notching[^janis44]
 - Microstomia with sliding flaps in large defects (denture problems)[^janis44]
 - Blunted commissure after Estlander[^janis44]
+- Abbe flap: if the central defect is wider than the philtrum, advance the lateral edges to the philtral columns so the flap matches the philtrum[^neliganv3-11]
+- Large defects: add cheek flaps (nasolabial, Webster, Bernard-Burow, facial artery perforator, submental)[^neliganv3-11]
 
 ## Postop
 - Soft diet, mouth care; avoid straws with an Abbe pedicle in place
@@ -127,3 +129,4 @@ tags:
 - Michigan Manual 2e, Ch 21: Lip and Cheek Reconstruction
 
 [^janis44]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 44, Lip Reconstruction. Anatomy, labial artery, innervation, lymphatics, vermilion repair, rule of thirds algorithm for upper and lower lip, Abbe, Estlander, Karapandzic, Bernard-Burow, total lip free flap.
+[^neliganv3-11]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 11, Lip reconstruction.

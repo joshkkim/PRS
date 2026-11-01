@@ -67,6 +67,8 @@ tags:
 - Vitals, Hb, urine output, temperature, pressors
 - Bedside maneuvers done
 - OR and anesthesia contacted; consent for re-exploration, vein graft, thrombolysis, possible flap loss
+- Vasospasm complicates 5–10% of microsurgical cases; prevent with warmth (core >36°C), volume, and analgesia[^neliganv1-25]
+- Topical heparin binds endothelium (half-life ~5 h): apply as soon as the vessels are divided[^neliganv1-25]
 
 ## Procedure
 #### Bedside
@@ -105,3 +107,4 @@ tags:
 - Michigan Manual 2e, Ch 6: Microsurgery
 
 [^takeback]: As summarized and cited on [[Free Flap Take-Back (Procedure)]] (Grabb Ch. 5; Chen and Bui salvage series): timing, venous vs arterial frequency and salvage, clinical signs, bedside measures, leeches, thrombolysis.
+[^neliganv1-25]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 25, Principles and techniques of microvascular surgery.

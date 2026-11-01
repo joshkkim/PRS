@@ -80,6 +80,8 @@ tags:
 - Reduction done and post-reduction alignment
 - 82% of hand and carpal fractures involve the metacarpals or phalanges; the distal phalanx is the most common (long finger)[^greens7]
 - Immobilize ≤3 weeks and leave the PIP free when possible: longer immobilization costs function[^greens7]
+- Metacarpal neck fractures are the most common metacarpal fracture, mostly the fifth (boxer's)[^neliganv6-7]
+- Rigid fixation is not always needed: the goal is reduction held stably enough to allow early motion[^neliganv6-7]
 
 ## Procedure
 #### Reduction and Splint
@@ -121,3 +123,4 @@ tags:
 
 [^janis76]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 76, Metacarpal and Phalangeal Fractures. Epidemiology, rotation exam, MC neck and shaft thresholds, Jahss maneuver, safe position, open fracture antibiotics, operative indications.
 [^greens7]: *Green's Operative Hand Surgery*, 8th ed. Ch. 7, Fractures of the Metacarpals and Phalanges. Fracture distribution, immobilization duration and loss of function.
+[^neliganv6-7]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 7, Hand fractures and joint injuries.

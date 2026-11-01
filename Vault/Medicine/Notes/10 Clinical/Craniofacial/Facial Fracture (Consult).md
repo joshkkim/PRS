@@ -102,6 +102,8 @@ tags:
 - CT findings by bone, with displacement
 - Lacerations and whether they were repaired
 - Plan: OR now vs scheduled vs clinic; antibiotics
+- Children: 55% have associated injuries, 81% of them serious (cardiovascular, C-spine, abdominal)[^neliganv3-22]
+- Midface fractures are uncommon in children (~10%): prominent forehead and mandible protect it[^neliganv3-22]
 
 ## Procedure
 #### Septal Hematoma Drainage
@@ -155,3 +157,4 @@ tags:
 [^janis35]: Farber SJ, Hamawy AH. Facial Skeletal Trauma. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 35. Airway, concomitant injuries, symptom localization, exam, CT, orbital indications.
 [^janis36]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 36, Mandibular Fractures. Open fractures, patterns, exam.
 [^michigan19]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 19, Eyelid Reconstruction. Lateral canthotomy followed by cantholysis of the inferior crus of the lateral canthal tendon.
+[^neliganv3-22]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 22, Pediatric facial fractures.

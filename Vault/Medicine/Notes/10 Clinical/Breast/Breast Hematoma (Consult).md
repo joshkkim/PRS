@@ -56,6 +56,7 @@ tags:
 - Size trend, tension, skin and NAC status, drain output
 - Vitals, Hb trend, anticoagulants
 - OR booked; consent for evacuation, possible implant removal or exchange
+- Neligan: a very small hematoma may resolve; any substantial hematoma should be explored, evacuated, and drained[^neliganv5-7]
 
 ## Procedure
 #### OR (Reference)
@@ -99,3 +100,4 @@ tags:
 - Janis 3e, Ch 15: Decreasing Complications; Ch 51: Augmentation; Ch 54: Reduction; Ch 58: Implant-Based Reconstruction
 
 [^janis15]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 15, Decreasing Complications in Plastic Surgery. Hematoma prevention: meticulous hemostasis, avoid perioperative antiplatelet agents and supplements, blood pressure control.
+[^neliganv5-7]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 7, Prevention and management of complications following breast augmentation and mastopexy.

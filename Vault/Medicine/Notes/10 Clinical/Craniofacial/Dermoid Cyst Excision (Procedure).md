@@ -210,6 +210,7 @@ Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid
 - Mobility means extracranial: a fixed lesion gets imaged.
 - Frozen section of the stalk decides whether a nasal dermoid needs a craniotomy.[^optech819]
 - The cyst is usually small; median pathologic diameter about 1.2 cm.[^pryor]
+- Midline neck differential: thyroglossal duct cyst → Sistrunk (remove the central hyoid) to prevent recurrence[^neliganv3-33]
 
 ## Postop
 ##### Dressings
@@ -278,3 +279,4 @@ Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid
 [^optech819]: Gerety PA, Bartlett SP. Surgical Treatment of Congenital Midline Nasal Mass. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 8 Ch. 19 — multidisciplinary planning, timing 8–12 months, approach algorithm, stalk frozen section, bicoronal and dorsonasal incisions, pericranial flap, bifrontal craniotomy, keystone osteotomy (Havlik), dural repair, calvarial graft and pericranial seal, fixation, drain, nasal skin reduction.
 [^opnote]: `OPNOTEDERMOID` dot phrase, `Texts/SmartPhrases.pdf` (Ian C. Hoppe, MD — Craniofacial and Pediatric Plastic Surgery). Source for: 50:50 mixture of 1% lidocaine with epinephrine and 0.25% bupivacaine infiltrated after marking and before prep; incision carried to orbicularis with the muscle divided by electrocautery; mass encountered adjacent to periosteum, dissected circumferentially and removed en bloc; specimen to pathology; closure with 4-0 Vicryl to orbicularis, 4-0 Monocryl to deep dermis, 5-0 Monocryl subcuticular skin; Dermabond and Steri-Strips; consent for bleeding, infection, scarring, and damage to adjacent structures.
 [^pbdc]: `PBDCDERMOID` discharge-instruction dot phrase, `Texts/SmartPhrases.pdf`. Source for: Steri-Strips left to flake off; Dermabond flaking over 7–14 days; soap and water over the face from the next day without scrubbing; no submerging the head; head elevation and ice; over-the-counter acetaminophen/ibuprofen; follow-up with Dr. Hoppe; warning signs (increased pain or swelling, redness or drainage, vision changes, fever/chills).
+[^neliganv3-33]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 33, Pediatric tumors.

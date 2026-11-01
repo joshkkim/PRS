@@ -150,6 +150,7 @@ tags:
 - A tendinopathy, not an inflammation: no inflammatory cells; sheath thickening with mucopolysaccharide deposition[^greens56]
 - Green's: **59%** of patients with de Quervain have two compartments[^greens56]
 - **Intersection syndrome** = second dorsal compartment; pain and crepitus more proximal and dorsal; rowers and weightlifters; splint 2–4 weeks, injection[^greens56]
+- Look for the septum between APL and EPB at release; take an occupational, smoking, and connective-tissue history[^neliganv6-20]
 
 ## Attending Preferences
 ### Open Questions
@@ -172,3 +173,4 @@ tags:
 [^grabb91]: Tan RES, Chong AKS. Tendinopathies of the Upper Extremity. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 91 — de Quervain tenosynovitis: epidemiology, pathology (EPB subcompartment 44–86%), provocative tests (Finkelstein, Eichhoff, WHAT, EPB entrapment), injection technique and success, surgical release and tendon instability; intersection syndrome; review question 2.
 [^optech44]: Perretta D, Machol JA IV, Chen N. First Dorsal Compartment (de Quervain) Release. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 44 — anatomy, pathogenesis, pregnancy and lactation, differential, splinting and injection, surgical technique, pearls, postoperative care, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^greens56]: *Green's Operative Hand Surgery*, 8th ed. Ch. 56, Tendinopathy. de Quervain histology (no inflammatory cells), separate compartments (59%), intersection syndrome.
+[^neliganv6-20]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 20, Occupational disorders of the hand.

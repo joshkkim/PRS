@@ -181,6 +181,8 @@ tags:
 - The **iliac cartilaginous cap** harvested with the graft makes a convenient **columellar strut** for a combined tip rhinoplasty (see [[Cleft Rhinoplasty (Procedure)|Cleft Rhinoplasty]]).
 
 - Orthognathics after ABG: maxillary hypoplasia affects nearly half of unilateral and up to 70% of bilateral CLP patients.[^gs22]
+- Neligan prefers "insufficient bone graft take or volume requiring repeat grafting" over "graft failure"[^neliganv3-21.7]
+- ICBG downsides: donor-site pain and morbidity, longer operative time[^neliganv3-21.7]
 
 ## Postop
 ##### ABG Protocol
@@ -234,6 +236,7 @@ tags:
 [^optech29]: Kirschner RE, Scott MA, Hiersche MA. Secondary Alveolar Bone Grafting of the Cleft Alveolar Defect in Cleft Palate. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Ch. 29. Anatomy, embryology, timing (mixed dentition 6–10 y), indications and contraindications, positioning, flap and nasal-floor technique, iliac harvest 2 cm from the ASIS, postoperative care, Bergland and SWAG scales, transverse resorption, complications.
 [^boyne76]: Boyne PJ, Sands NR. Combined orthodontic-surgical management of residual palato-alveolar cleft defects. *Am J Orthod.* 1976;70(1):20–37. (Via PubMed.) [DOI](https://doi.org/10.1016/0002-9416(76)90258-x)
 [^bergland]: Bergland O, Semb G, Åbyholm FE. Elimination of the residual alveolar cleft by secondary bone grafting and subsequent orthodontic treatment. *Cleft Palate J.* 1986;23(3):175–205. 450 grafted clefts; optimal age ~9–11 y (before canine eruption); four-category interdental-septum scale; cleft space closed in 90%. (Via PubMed.) [PubMed](https://pubmed.ncbi.nlm.nih.gov/3524905/)
+[^neliganv3-21.7]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 21.7, Alveolar clefts.
 
 #### Further Reading
 - Boyne PJ, Sands NR. Secondary bone grafting of residual alveolar and palatal clefts. *J Oral Surg.* 1972;30(2):87–92. (Via PubMed.) [PubMed](https://pubmed.ncbi.nlm.nih.gov/4550446/)

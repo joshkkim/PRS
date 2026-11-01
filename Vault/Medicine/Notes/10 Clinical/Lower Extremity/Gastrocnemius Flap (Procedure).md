@@ -197,6 +197,7 @@ Dimensions from Flaps and Reconstructive Surgery Ch. 50.[^flaps50]
 - Loss of one head is **functionally well tolerated**.
 - Early coverage (Godina) lowers infection/failure: coordinate the ortho-plastic timeline.[^godina]
 - Pair with the **[[Soleus Flap (Procedure)|Soleus Muscle Flap]]** for combined proximal + middle-third wounds in one stage.
+- Type I muscle: medial head on the medial sural artery, lateral head on the lateral sural; covers the upper third of the leg and knee[^neliganv4-5]
 
 ## Postop
 ##### Activity Restrictions
@@ -245,6 +246,7 @@ Dimensions from Flaps and Reconstructive Surgery Ch. 50.[^flaps50]
 [^optech732]: Sbitany H. Soft Tissue Coverage of the Knee: Gastrocnemius Muscle Flap. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 7 Ch. 32 — defect causes, reach test, range-of-motion exam, imaging only for PVD/DVT, separate vs. continuous incision, frog-leg positioning, incision 1–2 fingerbreadths behind the anterior muscle border, saphenous preservation, avascular superficial plane, plantaris preservation, transection a fingerbreadth above the Achilles confluence, raphe separation, limited proximal dissection, origin release, tunnel, graftable posterior surface, knee immobilizer ~2 weeks, graft bolster 5–7 days, complications and their management.
 [^flaps50]: Masquelet A-C, Sassu P, Innocenti M. Gastrocnemius Flap. In: Wei F-C, Mardini S, eds. *Flaps and Reconstructive Surgery*, 2nd ed., Ch. 50 — pedicle lengths and diameters, muscle dimensions, origins, venous drainage, motor innervation, incision 2 cm behind the tibia, sural nerve/lesser saphenous handling, tenolysis of gracilis/semitendinosus, origin transection, motor-nerve division, U-stitch inset, two-stage TKA use, lateral-head limits, drain ≥1 week, postoperative mobilization, hematoma as commonest early complication.
 [^grabb110]: Hembd AS, Haddock NT. Lower Extremity, Foot, and Ankle Reconstruction. In: *Grabb and Smith's Plastic Surgery*, 9th ed., Ch. 110 — medial gastrocnemius as workhorse for knee and proximal third, fascial scoring and origin release, gastrocnemius + hemisoleus for larger defects, genicular flaps above the patella, tendinous distal gastrocnemius in the middle third; self-assessment question on the sural/popliteal supply.
+[^neliganv4-5]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 5, Reconstructive surgery: lower extremity coverage.
 
 #### Further Reading
 - McCraw JB, Fishman JH, Sharzer LA. The versatile gastrocnemius myocutaneous flap. *Plast Reconstr Surg.* 1978;62(1):15–23. Medial/lateral gastrocnemius as reliable direct (non-delayed) flaps for the lower extremity; medial head has greater reach. (Via PubMed.) [DOI](https://doi.org/10.1097/00006534-197807000-00002)

@@ -246,6 +246,8 @@ tags:
 - Styloid base fracture = suspect the fovea; styloid tip fracture = ignore.[^greens14]
 
 - MR arthrography (intra-articular contrast) is the most sensitive imaging.[^janis74]
+- Ulnar styloid fractures mark severity but rarely need fixation themselves; if the DRUJ is unstable, fix the styloid or repair the TFCC foveal attachment[^neliganv6-8]
+- TFCC avulsion without a styloid fracture can still destabilize the DRUJ[^neliganv6-8]
 
 ## Attending Preferences
 ### Open Questions
@@ -274,3 +276,4 @@ tags:
 [^grabb94]: Daugherty T, Tuffaha S. Ligament Injuries of the Wrist. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 94 — key points; triangular fibrocartilage complex injury (diagnosis, Table 94.5 and Figure 94.10 Palmer classification, treatment with and without distal radius fracture, chronic DRUJ instability); review question 4. Cited studies named as printed in the chapter's reference list.
 [^greens14]: Leversedge FJ. The Distal Radioulnar Joint. In: *Green's Operative Hand Surgery*, 8th ed. Ch. 14 — anatomy and biomechanics (TFCC components, radioulnar ligament limbs, vascularity, load transmission), physical examination, imaging, Palmer classes 1A–1D, author's preferred open class 1B repair, acute and chronic DRUJ instability, ulnar styloid fractures, ulnar impaction syndrome, wafer procedure, ulnar-shortening osteotomy. Cited studies named as printed in the chapter's reference list.
 [^janis74]: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 74 — Carpal Instability and Dislocations: wrist arthroscopy portals (Table 74.4), diagnostic arthroscopy, TFCC (Box 74.1 Palmer classification), history, examination, imaging, treatment by class.
+[^neliganv6-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 8, Fractures and dislocations of the wrist and distal radius.

@@ -194,6 +194,8 @@ tags:
 - Regeneration 1–3 mm/day (~1 mm/day average); follow the advancing Tinel.[^gs8][^greens30]
 - Conduit: <6 mm equivalent to primary repair; meaningful recovery conduit 62% vs autograft 82% vs allograft 87%.[^gs8]
 - Normal static 2PD: 4–6 mm; after digital nerve repair, averages ~10 mm.[^greens30]
+- Outcomes: digital nerve repair gives ~84% sensory recovery; mixed and motor nerves ~69% motor recovery[^neliganv6-22]
+- If partial recovery appears in the first 3 months, keep re-evaluating for another 3 before revising[^neliganv6-22]
 
 ## Postop
 ##### Activity Restrictions
@@ -248,3 +250,4 @@ tags:
 [^janis70]: Hand Anatomy and Biomechanics. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 70. "Arteries are volar to nerves in palm, and dorsal to nerves in fingers."
 [^janis78]: Fingertip Injuries. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 78. Proper digital nerves arise at the MCP level, lie volar to the digital artery, and trifurcate at or just distal to the DIP.
 [^wong]: Wong JN, Olson JL, Morhart MJ, Chan KM. Electrical stimulation enhances sensory recovery: a randomized controlled trial. *Ann Neurol.* 2015;77(6):996–1006. Double-blind RCT (n=36) in **complete digital nerve transection** repaired by **epineurial coaptation**: 1 hour of brief postoperative 20 Hz electrical stimulation improved sensory reinnervation across modalities by 5–6 months. (According to PubMed.) [DOI](https://doi.org/10.1002/ana.24397)
+[^neliganv6-22]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 22, Peripheral nerve repair and reconstruction.

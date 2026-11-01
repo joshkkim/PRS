@@ -183,6 +183,7 @@ tags:
 - Type II = tenodermodesis.[^grabb]
 - Subluxation threshold: none <43%, consistent >52%.[^green]
 - 1 mm of lengthening = 25° lag.[^green]
+- Stern and Kastrup: surgery for mallet injuries had a **53%** complication rate (infection, nail deformity, joint incongruity): splint when possible[^neliganv6-10]
 
 ## Related
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Distal Phalanx Fracture (Pathology)]] · [[Swan-Neck Deformity (Pathology)]]
@@ -201,3 +202,4 @@ tags:
 [^grabb]: Archual AJ, Chung KC. Extensor Tendon Repair and Reconstruction. In: Grabb & Smith, *Plastic Surgery,* 9th ed., Part 8, Ch. 090 — zones of injury, Zone I injuries (Table 90.1 classification, treatment by type), Zone II, swan-neck deformity; review question 1. Cited studies named as printed in the chapter's reference list. (Local text: `Texts/`.)
 [^green]: Strauch RJ. Extensor Tendon Injury. In: *Green's Operative Hand Surgery*, 8th ed. Ch. 5 — acute mallet finger (mechanism, incidence, anatomy, Table 5.3 Doyle classification, nonoperative and operative treatment, extension-block pinning, complications, author's preferred method), chronic mallet injuries (tenodermodesis, Fowler tenotomy), swan-neck deformity, spiral ORL reconstruction. Cited studies named as printed in the chapter's reference list. (Local text: `Texts/`.)
 [^janis81]: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 81 — Extensor Tendon Injuries: Zone I, mallet finger (Doyle classification, treatment by type), chronic mallet finger, mallet thumb.
+[^neliganv6-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 10, Extensor tendon injuries.

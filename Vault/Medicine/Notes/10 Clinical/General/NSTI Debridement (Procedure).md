@@ -228,6 +228,7 @@ tags:
 - Empiric triple therapy: vancomycin + piperacillin-tazobactam + clindamycin.[^gs80]
 - Kerecis = decellularized Atlantic cod skin, Omega-3-rich, **no viral/cultural barriers** (non-mammalian).
 - Integra = bovine collagen + chondroitin-6-sulfate GAG dermis with a silicone "epidermis"; silicone off and graft at 2–4 weeks.[^gs6][^janis9]
+- Eschar is a nidus for colonization: debride to viable tissue; cultured keratinocyte coverage is fragile and costly, so plan definitive coverage[^neliganv1-15]
 
 ## Postop
 ##### Between debridements (acute phase)
@@ -297,3 +298,4 @@ tags:
 [^janis95]: Hand Infections. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 95 — "Necrotizing Fasciitis." Source for mortality 9–75%, timing of early vs late deaths, presentation, debridement every 24 h, leaving wounds open, silver sulfadiazine over exposed structures, vancomycin + Zosyn ± PCN-G/clindamycin, hyperbaric oxygen for clostridial infection, and prolonged OT.
 [^janis9]: Biomaterials. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 9 — "Dermal Regenerative Scaffolds." Integra: neovascularization by 3 weeks; silicone removed at 2–4 weeks when the neodermis is "salmon pink"; silicone fraying and granulation buds at staple sites as readiness signs.
 [^janis21]: Burns. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 21, Table 21.3. Integra forms neodermis in 10 days to 3 weeks, then is covered with a thin STSG (<0.008 inch) at a second operation.
+[^neliganv1-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 15, Wound healing.

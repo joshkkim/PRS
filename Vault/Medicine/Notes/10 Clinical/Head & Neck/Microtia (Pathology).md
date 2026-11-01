@@ -85,6 +85,8 @@ tags:
 ## Pearls
 - Wait for adequate rib (age ~10, chest ≥60 cm) for autologous reconstruction[^janis32]
 - Hearing first, then the ear
+- Auricular hillocks fuse at 6–8 weeks of gestation; a prosthesis remains a primary or secondary option[^neliganv3-4]
+- Rib framework complications: skin necrosis ~0.16%, frame exposure ~0.96%, infection ~0.9%[^neliganv3-4]
 
 ## Related
 - Pathology: [[Craniofacial Clefts (Pathology)]]
@@ -99,3 +101,4 @@ tags:
 - Michigan Manual 2e, Ch 22: Congenital Ear and Ear Reconstruction
 
 [^janis32]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 32, Microtia. Epidemiology, embryology, hearing, syndromes, classification, timing, Nagata and Brent technique, porous polyethylene outcomes, complications.
+[^neliganv3-4]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 4, Auricular construction.

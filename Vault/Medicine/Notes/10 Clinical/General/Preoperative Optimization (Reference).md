@@ -106,6 +106,8 @@ tags:
 - All listed opioid-sparing measures reduce opioid use; Q3.[^grabb13]
 - ASA II includes BMI 30–40 and active smokers; ASA III BMI >40.[^grabb13]
 - Albumin is the strongest preoperative predictor of 30-day mortality (National VA Surgical Risk Study).[^janis2]
+- Acetaminophen up to 4000 mg/day (1000 mg every 6 h) with normal liver function[^neliganv1-9]
+- Gabapentinoids cut opioid use ~35% but cause somnolence and dizziness, especially in older patients[^neliganv1-9]
 
 ## Postop
 #### Outcomes
@@ -148,6 +150,7 @@ tags:
 [^grabb13]: Long EA, Xun H, Lee BT. Patient Safety in Plastic Surgery. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 1, Ch. 13 — preoperative assessment (cardiac risk, ASA Table 13.1), modifiable factors (smoking, obesity, nutrition, diabetes, frailty, psychiatric), VTE (Caprini Table 13.2, prophylaxis, hormones, travel), pain and antibiotic stewardship, intraoperative safety; review questions 1–3.
 [^janis2]: Janis JE, Harrison B, Barker JC. General Management of Complex Wounds. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 2 — glucose thresholds, HbA1c ≤7.5 recommendation, albumin and prealbumin, VA Surgical Risk Study.
 [^janis12]: Ogunnaike B. Anesthesia. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 12 — malignant hyperthermia triggers, fasting precautions, local anesthetic toxicity (benzodiazepines for seizure).
+[^neliganv1-9]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 9, Patient safety in plastic surgery.
 
 #### Further Reading
 - Sasor SE, Chung KC. Fundamental Principles of Plastic Surgery. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 1, Ch. 1 — understand goals, set expectations, comprehensive history, optimize modifiable factors, know when to say no; review questions 1 and 5 (smoking, cotinine timing; nutrition targets).

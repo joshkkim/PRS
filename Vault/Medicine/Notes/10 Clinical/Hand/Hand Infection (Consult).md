@@ -87,6 +87,8 @@ tags:
 - Felons: 15–20% of hand infections; most recover in 3–4 weeks[^greens2]
 - FTS: sheath pressure >30 mm Hg in more than half; with subcutaneous purulence and ischemia, amputation **59%** and only 49% of TROM recovered[^greens2]
 - After FTS drainage: IV antibiotics 5–7 days (longer with bone), oral to 10–14 days if cultures are positive; **repeat I&D at 48 h** if Kanavel signs persist[^greens2]
+- Osteomyelitis is ~6% of hand infections; 70% involve a single bone, most often the distal phalanx[^neliganv6-15]
+- Parona space infections usually spread from flexor tenosynovitis via the radial and ulnar bursae[^neliganv6-15]
 
 ## Procedure
 #### FTS Irrigation (OR)
@@ -130,3 +132,4 @@ tags:
 
 [^janis95]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 95, Hand Infections. Risk factors, organisms, Kanavel signs, FTS management and irrigation, paronychia, felon, herpetic whitlow, deep spaces, human and animal bites, septic arthritis, antibiotic choices.
 [^greens2]: *Green's Operative Hand Surgery*, 8th ed. Ch. 2, Acute Infections of the Hand. CA-MRSA prevalence, felon frequency and recovery, flexor sheath pressures, outcomes of advanced pyogenic flexor tenosynovitis, postoperative antibiotics and repeat debridement.
+[^neliganv6-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 15, Infections of the hand.

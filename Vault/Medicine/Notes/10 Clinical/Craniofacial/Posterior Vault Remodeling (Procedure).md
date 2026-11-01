@@ -207,6 +207,9 @@ tags:
 
 - PVDO benefits: ICP reduction, turricephaly improvement, posterior fossa enlargement (possible Chiari I prevention), and secondary frontal improvement.[^gs27]
 - Renier (1982): ICP elevation rises with the number of fused sutures.[^renier]
+- Neligan: strip craniectomy with springs or helmet before ~4–5 months; posterior two-thirds CVR after ~6 months[^neliganv3-25.2]
+- Springs removed 5–6 months after placement (mean expansion 15.3 mm)[^neliganv3-25.2] [verify: service removes at ~12 weeks]
+- Mortality ~0.1% for intracranial or subcranial procedures (Fearon); blood loss remains the main risk[^neliganv3-25.2]
 
 ## Postop
 ##### PVDO: `HOPPEINSTRUCTIONSCRANIALDISTRACTION` (Dr. Hoppe)
@@ -264,3 +267,4 @@ tags:
 [^komuro]: Komuro Y, Yanai A, Hayashi A, et al. Posterior cranial vault distraction osteogenesis with barrel stave osteotomy in the treatment of craniosynostosis. *Neurol Med Chir (Tokyo).* 2015;55(8):617–623. (Retrieved via PubMed.) [DOI](https://doi.org/10.2176/nmc.ra.2014-0401)
 [^pandey]: Pandey S, et al. Posterior cranial vault distraction osteogenesis: a systematic review. *J Oral Biol Craniofac Res.* 2022;12(6):823–832. PMID 36186267. Systematic review (241 patients); ~20–25% volume gain, ~30% complication rate (most commonly infection). [DOI](https://doi.org/10.1016/j.jobcr.2022.09.009)
 [^white]: White N, Evans M, Dover MS, Noons P, Solanki G, Nishikawa H. Posterior calvarial vault expansion using distraction osteogenesis. *Childs Nerv Syst.* 2009;25(2):231–236. PMID 19057909. Birmingham Children's Hospital; 6 patients; mean distraction 28 days, consolidation 49 days, advancement 24 mm. (Verified via publisher record.) [DOI](https://doi.org/10.1007/s00381-008-0758-6)
+[^neliganv3-25.2]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 25.2, Nonsyndromic craniosynostosis.

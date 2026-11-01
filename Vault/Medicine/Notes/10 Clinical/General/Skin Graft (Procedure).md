@@ -230,6 +230,8 @@ tags:
 - Exposed skull without periosteum (large area) → bilaminar dermal matrix, then staged STSG: Grabb's worked answer.[^gs6]
 - Allograft vascularizes then is rejected at ~10 days; **xenograft** is rejected before vascularizing.[^janis19]
 - Integra = bovine collagen + chondroitin-6-sulfate dermis with a silicone epidermis; **MatriDerm** accepts a graft in one stage; **RECELL** expands donor to recipient up to 1:80.[^gs6]
+- Use full-thickness grafts for aesthetic (face) and functional (hand) areas; thin STSGs carry few appendages[^neliganv1-17]
+- Meshing expands a graft and lets fluid escape, at the cost of a meshed appearance[^neliganv1-17]
 
 ## Postop
 ##### Activity Restrictions
@@ -296,3 +298,4 @@ tags:
 [^gs6]: Calotta N, Manahan MA. Concepts of Skin Grafts and Skin Substitutes. In: Chung KC, ed. *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 6. Foundational reference for indications, bed quality (muscle/fascia best; palate, orbit, diploë exceptions), take physiology, patient factors (Table 6.1), wound measurement, donor infiltration, thickness settings, harvest technique, meshing, inset, tie-over and NPWT bolsters, donor dressings, radiated beds, skin substitutes, and history.
 [^janis19]: Hehr JD. Skin Grafting. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 19. Supports history (Baronio, Reverdin, Ollier, Thiersch, Wolfe, Krause), indications/contraindications, <10⁵ CFU/g, phases of take, primary/secondary contraction, thickness classification (Table 19.1), meshing expansion, NPWT and muscle-flap tip, FTSG technique, allograft/xenograft behavior, and donor-site dressings (Table 19.2).
 [^attaluri]: Attaluri PK, Shaffrey EC, Wirth PJ, Gaio N, Bentz ML. "A Little Skin in the Game": Full Thickness Skin Grafting in Pediatric Orthopaedic Surgery. *J Pediatr Soc North Am.* 2024;5(3):744. Supports the three phases of take, FTSG causing less secondary contracture, donor options, and that shear/fluid collections/infection are the commonest causes of failure. [DOI](https://doi.org/10.55275/JPOSNA-2023-744)
+[^neliganv1-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 17, Skin grafting.

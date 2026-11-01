@@ -85,6 +85,8 @@ tags:
 - Periosteal incision **3–4 mm below the rim**; the infraorbital nerve is 5–7 mm below it[^ellis]
 - Transconjunctival traction sutures 4–5 mm below the margin (catch the tarsus); the lateral canthal tendon inserts on Whitnall's tubercle **3–4 mm behind the rim**: resuspend it there[^ellis]
 - Extended approaches (1–1.5 cm lateral extension) reach 10–12 mm above the frontozygomatic suture[^ellis]
+- Indication: >50% of a wall with displacement that will cause enophthalmos unless volume is restored[^neliganv3-1]
+- An unrepaired critical-sized floor defect with a zygoma fracture leads to late enophthalmos ± diplopia[^neliganv3-1]
 
 ## Postop
 - **Vision checks** (acuity, pupils) every hour initially [verify: interval per protocol]
@@ -118,3 +120,4 @@ tags:
 [^optech253]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P2-53, Correction of Orbital Floor Blow-Out Fractures. Anatomy, indications, retrobulbar hematoma, implant choice, approaches, forced ductions, posterior ledge, closure, complications.
 [^orbit]: See [[Orbital Fracture (Pathology)]] (Grabb Ch. 35, Janis Ch. 35): enophthalmos, defect size, diplopia, timing, approach complication rates.
 [^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 2, Transcutaneous Approaches Through the Lower Eyelid; Ch. 3, Transconjunctival Approaches. Incision levels, lateral extension limits, periosteal incision, canthal tendon insertion, traction sutures, extended approaches.
+[^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.

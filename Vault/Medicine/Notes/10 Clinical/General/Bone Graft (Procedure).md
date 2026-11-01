@@ -312,6 +312,10 @@ Items from Operative Techniques Part 2 Ch. 29 and Part 7 Ch. 11, and Green's Ch.
 - Keep harvested graft in aspirated blood, not on a dry towel.[^greens16]
 - Resorption rate: calcium sulfate > tricalcium phosphate > hydroxyapatite.
 - In the upper extremity, >6 cm gaps occur only in the radius, ulna, and humerus: a fibula is usually the match.[^gs107]
+- Cancellous sources: iliac crest, cranial diploë, proximal tibial metaphysis, distal radius[^neliganv1-20]
+- Posterior iliac harvest: stay ≥4 cm anterior to the PSIS (sacroiliac joint)[^neliganv1-20]
+- Fibula: leave ≥6 cm distally for ankle stability[^neliganv1-20]
+- Allograft is acellular after deep-freezing (−70°C) or freeze-drying[^neliganv1-20]
 
 ## Postop
 - Follow up at ~1 month, then serially.
@@ -366,3 +370,4 @@ Donor-site risks from Grabb Ch. 107 and Operative Techniques; allograft and BMP 
 [^optech229]: Kirschner RE, Scott MA, Hiersche MA. Secondary Alveolar Bone Grafting of the Cleft Alveolar Defect in Cleft Palate. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 2 Ch. 29 — iliac crest incision design (2 cm above ASIS, lateral to the crest, ~3 cm), external oblique–TFL entry, cartilage-cap split, cancellous curettage, bupivacaine instillation, cap closure; Boyne and Sands.
 [^optech711]: Hunt KJ, Chou L. Bony Reconstruction of Foot and Ankle (Bone Grafts). In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 7 Ch. 11 — graft indications, orthobiologics, planning, positioning, tricortical and cancellous iliac harvest (coring reamer), proximal tibia and calcaneal harvest, hemostasis, protected weight bearing.
 [^optech238]: Pharaon MR. Autologous Bone Harvest to Correct Open Skull Defects. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 2 Ch. 47 — anterior-approach inner-table iliac harvest (Tech Fig 3): subperiosteal external oblique and iliacus elevation, single-cortex reciprocating and right-angle saw cuts, osteotome separation, Gelfoam, iliacus resuspension.
+[^neliganv1-20]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 20, Repair and grafting of bone.

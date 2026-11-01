@@ -76,6 +76,7 @@ tags:
 - Too wide a paddle → donor needs a graft[^flaps59]
 - Thick flap in obese patients → bulky inset; thin primarily or debulk later[^flaps59]
 - Pedicle twist on inset
+- Surgical delay: blood flow into the delayed territory peaks at ~1 week[^neliganv1-24]
 
 ## Postop
 - Flap monitoring (clinical, Doppler) per protocol; see [[Free Flap Take-Back (Procedure)]] for compromise
@@ -102,3 +103,4 @@ tags:
 - Michigan Manual 2e, Ch 5: Perforator Flaps
 
 [^flaps59]: Wei and Mardini, *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 59, Anterolateral and Anteromedial Thigh Flaps. Pedicle anatomy and dimensions, perforator types, landmarks, sensory and motor nerves, thinning, width for primary closure, chimeric options.
+[^neliganv1-24]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 24, Flap physiology, classification, and applications.

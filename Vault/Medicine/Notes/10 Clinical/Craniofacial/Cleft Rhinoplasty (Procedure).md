@@ -206,6 +206,9 @@ tags:
 - Septal extension or extended spreader grafts recover and *maintain* tip position on the deviated framework without over-projection.[^okawachi]
 - In the intermediate operation, spare the septum: it is the graft bank for the definitive operation; use the **iliac cartilaginous cap from a concurrent ABG** or conchal cartilage.
 - Anticipate revision and counsel accordingly; slight **overcorrection** offsets relapse.
+- Finish maxillary advancement before definitive rhinoplasty[^neliganv3-21.10]
+- The secondary nasal deformity is not always tissue loss: often scar and malposition from primary repair[^neliganv3-21.10]
+- ABG before canine eruption (9–11 years) also supports the alar base[^neliganv3-21.10]
 
 ## Postop
 ##### Tip Rhinoplasty Protocol
@@ -265,3 +268,4 @@ tags:
 [^gs55]: Most SP. Aesthetic Rhinoplasty. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Part 5, Ch. 55. Anterior septal deviation: traditional septoplasty is insufficient when the caudal strut is deviated; extracorporeal septoplasty and anterior septal reconstruction.
 [^pawar]: Pawar SS, Wang TD. Secondary cleft rhinoplasty. *JAMA Facial Plast Surg.* 2014;16(1):58–63. Review of cleft nasal anatomy, timing, and unilateral/bilateral techniques; goals = nasal-base/tip symmetry, airway correction, scar repair; deformity variability explains the lack of a single dominant technique. (Via PubMed.) [DOI](https://doi.org/10.1001/jamafacial.2013.1562)
 [^okawachi]: Okawachi T, Ishihata K, Nomoto N, et al. Using three-dimensional nasal forms to compare definitive unilateral cleft lip nose correction with/without a cross-lap joint cartilage graft technique. *J Craniomaxillofac Surg.* 2020;48(11):1035–1044. Extended spreader/septal-extension cartilage grafting recovers and maintains tip position in definitive UCL-nose correction without over-projection. (Via PubMed.) [DOI](https://doi.org/10.1016/j.jcms.2020.08.008)
+[^neliganv3-21.10]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 21.10, Secondary deformities of the cleft lip, nose, and palate.

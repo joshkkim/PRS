@@ -88,6 +88,9 @@ tags:
 - MABC (Green's): posterior branch crosses behind the ulnar nerve at or proximal to the epicondyle in **90%**; anterior branch crosses **3.5 cm distal** to it[^greens28]
 - In situ: 6–10 cm incision midway between the epicondyle and olecranon; no neurolysis; excise the intermuscular septum and brachial fascia; check for subluxation through full ROM[^greens28]
 - Green's authors prefer **transmuscular** transposition: a failed in situ release makes later transposition harder (scar), and revision results are worse than primary[^greens28]
+- Elbow flexion pressure test (60 s) sensitivity **98%** vs Tinel 70%[^neliganv6-21]
+- WALANT field: 30–40 mL 1% lidocaine-epinephrine buffered with 2–3 mL bicarbonate[^neliganv6-21]
+- Submuscular transposition: step-lengthen the flexor-pronator repair over the nerve to avoid a new compression point[^neliganv6-21]
 
 ## Postop
 - In situ: early motion within days; avoid heavy lifting and sports for 2 weeks[^optech628]
@@ -117,3 +120,4 @@ tags:
 [^optech628]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P6-28, Cubital Tunnel Syndrome. Anatomy and compression sites, exam, ultrasound criteria, nonoperative care, in situ release, subcutaneous and submuscular transposition technique, postoperative care, recurrence.
 [^ctsdx]: See [[Cubital Tunnel Syndrome (Pathology)]]: simple decompression and transposition give equivalent outcomes.
 [^greens28]: *Green's Operative Hand Surgery*, 8th ed. Ch. 28, Compression Neuropathies. In situ decompression technique, MABC branches, transmuscular transposition preference, revision outcomes, decompression vs transposition evidence.
+[^neliganv6-21]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 21, Nerve entrapment syndromes.

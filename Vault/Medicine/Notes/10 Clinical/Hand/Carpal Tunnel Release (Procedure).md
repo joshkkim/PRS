@@ -237,6 +237,8 @@ tags:
 - Palmar cutaneous branch can run in the **FCR sheath (up to 6%)** or through palmaris; keep the incision ulnar to the flexed ring-finger axis (Taleisnik); the watershed ~6 mm ulnar to the thenar crease lowers pillar pain[^greens28]
 - Endoscopic vs open (2008 meta-analysis): relief and return to work inconclusive; **more transient nerve injury** with endoscopic[^greens28]
 - Green's postop: night splint in neutral 2 weeks; ROM from day 2–3; avoid unnecessary elbow flexion (ulnar irritation); strengthen at 4 weeks; no restrictions after 2 months[^greens28]
+- Routine postop wrist immobilization is not recommended after CTR[^neliganv6-21]
+- ECTR was developed to reduce scar tenderness and pillar pain[^neliganv6-21]
 
 ## Postop
 - Soft dressing, no splint; patient removes the dressing at **24–48 h**.[^optech26] Splinting is surgeon-dependent.[^grabb82]
@@ -300,3 +302,4 @@ tags:
 [^grabb82]: Bechtold LJ, Currie K. Management of Compression Neuropathies of the Upper Extremity. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 82 — carpal tunnel anatomy, etiology, diagnosis, nonoperative and operative treatment (open vs endoscopic, incision confined to the palm, proximal extension for revision, structures at risk), outcomes, complications, recurrence. Cited studies named as printed in the chapter's reference list.
 [^optech26]: Lipira AB, Ko JH. Carpal Tunnel Release. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Ch. 26 — anatomy (Lanz percentages, palmar cutaneous branch, superficial arch distance), preoperative planning, positioning, open and endoscopic (Agee) technique, hypothenar fat pad flap, pearls and pitfalls, postoperative care, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^greens28]: *Green's Operative Hand Surgery*, 8th ed. Ch. 28, Compression Neuropathies. Recurrent motor branch patterns and separate fascial tunnel, palmar cutaneous branch in the FCR sheath, incision ulnar to the ring-finger axis, watershed incision for pillar pain, Bier block preference, open vs endoscopic meta-analysis, postoperative protocol.
+[^neliganv6-21]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 21, Nerve entrapment syndromes.

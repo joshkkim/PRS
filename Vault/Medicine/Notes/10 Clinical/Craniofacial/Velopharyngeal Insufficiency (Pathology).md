@@ -105,6 +105,10 @@ Subtypes **coexist**; a syndromic child may be simultaneously insufficient and i
 - Speech therapy for mislearning and treatable articulation errors; prosthesis as a bridge or if unfit for surgery
 - Operation is chosen by deficit and closure pattern: [[Velopharyngeal Insufficiency Surgery (Procedure)#Indications]]
 
+## Pearls
+- Mislearning → speech therapy, not surgery[^neliganv3-21.9]
+- Velar dehiscence → re-repair the palate first; repair aerodynamically significant fistulas, then reassess[^neliganv3-21.9]
+
 ## Related
 - Pathology: [[Cleft Palate (Pathology)]]
 - Procedures: [[Velopharyngeal Insufficiency Surgery (Procedure)]]
@@ -135,3 +139,5 @@ Subtypes **coexist**; a syndromic child may be simultaneously insufficient and i
 - Rochlin DH, Sheckter CC, Khosla RK, Lorenz HP. Rates of revision and obstructive sleep apnea after surgery for velopharyngeal insufficiency: a longitudinal comparative analysis of more than 1000 operations. *Plast Reconstr Surg.* 2021;148(2):387–398. PMID 34398089. 1098 patients; OSA 7.3% at mean 10.2 months; flap OR 0.43 for further surgery. [DOI](https://doi.org/10.1097/PRS.0000000000008193)
 - de Blacam C, Smith S, Orr D. Surgery for velopharyngeal dysfunction: a systematic review of interventions and outcomes. *Cleft Palate Craniofac J.* 2018;55(3):405–422. PMID 29437504. 83 studies, 4011 patients; 70.7% normal resonance, 65.3% normal nasal emission; no difference across procedure categories. [DOI](https://doi.org/10.1177/1055665617735102)
 - Ross DA, Witzel MA, Armstrong DC, Thomson HG. Is pharyngoplasty a risk in velocardiofacial syndrome? An assessment of medially displaced carotid arteries. *Plast Reconstr Surg.* 1996;98(7):1182–1190. PMID 8942903. Routine pharyngoplasty safe in 52%, custom flap in 28%, contraindicated in 20%; endoral exam never showed pulsations. [DOI](https://doi.org/10.1097/00006534-199612000-00009)
+
+[^neliganv3-21.9]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 21.9, Velopharyngeal dysfunction.

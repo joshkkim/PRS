@@ -357,6 +357,8 @@ tags:
 - **22q11.2:** missed submucous cleft, **platybasia** (deeper pharynx), hypotonia, conotruncal heart disease, thymic hypoplasia, hypocalcemia, psychiatric disease, medial carotids → **MRA** before pharyngeal surgery; up to **20%** with visible pulsations should not have it[^ross]; Kabuki also has medial carotids
 - Post-adenoidectomy VPI usually resolves in 6–12 months
 - Only **dynamic MRI** shows the intrinsic velar muscles moving; nasalance = nasal ÷ (oral + nasal) energy
+- Unilateral buccal flap lengthening gained ~17 mm on average; speech improved in 70–86%[^neliganv3-21.9]
+- A low, easily visible pharyngeal flap may be tethering the velum and impairing closure[^neliganv3-21.9]
 
 ## Postop
 ##### Pharyngeal Flap Protocol
@@ -463,6 +465,7 @@ tags:
 [^rochlin]: Rochlin DH, Sheckter CC, Khosla RK, Lorenz HP. Rates of revision and obstructive sleep apnea after surgery for velopharyngeal insufficiency: a longitudinal comparative analysis of more than 1000 operations. *Plast Reconstr Surg.* 2021;148(2):387–398. PMID 34398089. 1098 patients; OSA 7.3% at mean 10.2 months; flap OR 0.43 for further surgery. [DOI](https://doi.org/10.1097/PRS.0000000000008193)
 [^deblacam]: de Blacam C, Smith S, Orr D. Surgery for velopharyngeal dysfunction: a systematic review of interventions and outcomes. *Cleft Palate Craniofac J.* 2018;55(3):405–422. PMID 29437504. 83 studies, 4011 patients; 70.7% normal resonance, 65.3% normal nasal emission; no difference across procedure categories. [DOI](https://doi.org/10.1177/1055665617735102)
 [^ross]: Ross DA, Witzel MA, Armstrong DC, Thomson HG. Is pharyngoplasty a risk in velocardiofacial syndrome? An assessment of medially displaced carotid arteries. *Plast Reconstr Surg.* 1996;98(7):1182–1190. PMID 8942903. Routine pharyngoplasty safe in 52%, custom flap in 28%, contraindicated in 20%; endoral exam never showed pulsations. [DOI](https://doi.org/10.1097/00006534-199612000-00009)
+[^neliganv3-21.9]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 21.9, Velopharyngeal dysfunction.
 
 #### Further Reading
 - Hynes W. Pharyngoplasty by muscle transplantation. *Br J Plast Surg.* 1950;3(2):128–135. Origin of the sphincter pharyngoplasty. (Cited in Grabb & Smith 9th ed., Ch. 32, ref. 78; bibliographic detail from that reference list, not independently retrieved.)

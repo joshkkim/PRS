@@ -95,6 +95,8 @@ tags:
 - Not checking runoff → ischemic foot[^flaps52]
 - Thick skin paddles in large patients bulk the mouth[^janis45]
 - Watertight intraoral closure; it is the best defense against orocutaneous fistula
+- Stop smoking ≥2 weeks before long free-flap cases (pulmonary and microvascular risk)[^neliganv3-12]
+- Protect the marginal mandibular nerve at the inferior border during neck exposure[^neliganv3-12]
 
 ## Postop
 - Flap checks per protocol; skin paddle as monitor; Doppler
@@ -125,3 +127,4 @@ tags:
 [^janis45]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 45, Mandibular Reconstruction. Plates, grafts vs vascularized bone, donor comparison table, fibula pedicle and bone dimensions, osteotomy segment length, donor morbidity.
 [^flaps52]: Wei and Mardini, *Flaps and Reconstructive Surgery*, 2nd ed. Ch. 52, Fibula Flap. Vascular anatomy, nutrient artery, septocutaneous perforators, bone limits, preoperative assessment, peronea magna, harvest technique, donor morbidity.
 [^optech]: *Operative Techniques in Plastic Surgery*, 3rd ed. Ch. P3-08, P3-10, P3-11.
+[^neliganv3-12]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 12, Oral cavity, tongue, and mandibular reconstructions.

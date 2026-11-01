@@ -95,6 +95,8 @@ tags:
 - STSG on the lid → contraction and ectropion[^janis40]
 - Ignoring lower lid laxity → postoperative ectropion[^janis40]
 - Two grafts (both lamellae) → necrosis
+- Upper lid loss of ~50% can be rebuilt with a lid-switch using ~25% of the lower lid[^neliganv3-10]
+- Local flap pivot should stay ≤90°; a narrower pedicle base (~1.5 cm) loses less effective length[^neliganv3-10]
 
 ## Postop
 - Lubrication, ointment, ice; protect the cornea
@@ -123,3 +125,4 @@ tags:
 
 [^janis40]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 40, Eyelid Reconstruction. Lamellae, tarsal dimensions, retractors, arcades, MRD, laxity tests, reconstruction by margin percentage, anterior and posterior lamellar options, flap table (Hughes, Cutler-Beard, Mustardé, Tenzel, Tripier).
 [^michigan19]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 19, Eyelid Reconstruction. Defect percentages, canthotomy and inferior cantholysis.
+[^neliganv3-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 10, Local flaps for facial coverage.

@@ -226,6 +226,7 @@ Loss of reduction is more likely with **≥3** of:[^grabb88]
 - A fragility DRF should trigger an **osteoporosis workup**; the hand surgeon may be the only doctor who sees it.
 
 - Elderly (>65): AAOS favors nonoperative care; outcomes equal long term.[^grabb88]
+- Malalignment raises the risk of poor outcomes at all ages, but the effect is smaller in older patients[^neliganv6-8]
 
 ## Attending Preferences
 ### Open Questions
@@ -249,3 +250,4 @@ Loss of reduction is more likely with **≥3** of:[^grabb88]
 [^grabb88]: Bougioukli S, Chung KC. Distal Radius and Forearm Fractures. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 88. Epidemiology, anatomy and three-column model, examination and imaging (Table 88.1), classifications (Frykman, Melone, Fernandez Table 88.2, AO, eponyms), associated conditions (CTS, EPL, DRUJ, carpal injury, osteoporosis), closed reduction and nonoperative care, operative indications and instability prediction, CRPP, external fixation, Galeazzi fractures, review questions. Cited studies named as printed in the chapter's reference list.
 [^grabb90]: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 90 — Extensor Tendon Repair and Reconstruction; review question 3 and explanation (attritional EPL rupture after a healing distal radius fracture → EIP-to-EPL transfer).
 [^green]: *Green's Operative Hand Surgery*, 8th ed., Ch. 15 — Distal Radius Fractures: radiographic pathoanatomy — radial inclination averages 23°; ulnar variance averages just under 1 mm negative with a wide range; facet lateral view; teardrop angle normally 70°. (Local text: `Texts/Greens 8e.pdf`.)
+[^neliganv6-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 8, Fractures and dislocations of the wrist and distal radius.

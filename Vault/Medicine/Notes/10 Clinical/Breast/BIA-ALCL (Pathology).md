@@ -67,6 +67,8 @@ tags:
 ## Pearls
 - Every late seroma (≥1 year after implant) gets an aspirate for CD30 [verify: time threshold]
 - Smooth implants: no confirmed cases[^janis51]
+- High-surface-area textured implants carry the highest risk (Australia and New Zealand data)[^neliganv5-11]
+- Seroma can appear years after explantation if capsule was left: one case presented 6 years after near-total (>90%) capsulectomy; **complete** excision is essential[^neliganv5-11]
 
 ## Related
 - Pathology: [[Capsular Contracture (Pathology)]]
@@ -78,3 +80,4 @@ tags:
 - Janis 3e, Ch 51: Breast Augmentation
 
 [^janis51]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 51, Breast Augmentation. BIA-ALCL reports, time to diagnosis, etiology, risk by texture, presentation, cytology with CD30 and ALK, FDA reporting, prognosis, capsulectomy, no prophylactic removal, smooth implants.
+[^neliganv5-11]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 11, Breast implant-associated anaplastic large cell lymphoma (BIA-ALCL): diagnosis and management.

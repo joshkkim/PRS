@@ -211,6 +211,8 @@ tags:
 - Radiation: expander irradiated → more reconstructive failure; implant irradiated → more capsular contracture.[^gs66] Radiated pockets ⇒ delay exchange and counsel autologous.[^cordeiro]
 - Expanded tissue: epidermis thickens; dermis, fat, and muscle thin; vascularity increases (delayed-flap physiology); all revert in 4–6 weeks.[^gs10] (Grabb's Ch. 10 answer key prints "a. Dermis" for the tissue that thickens; its own explanation says the epidermis.)
 - Highest expander complication sites: genital, then lower extremity.[^gs10]
+- Assess implant position with the arms not overextended: a relaxed pectoralis gives a truer drape[^neliganv1-26]
+- Permanent (adjustable) expanders avoid the exchange in selected reconstructions[^neliganv1-26]
 
 ## Postop
 ##### Activity Restrictions
@@ -274,6 +276,7 @@ tags:
 [^gs10]: Bajaj AK, Sommer NZ. Principles of Tissue Expansion. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 10. Source for history (Codvilla, Putti, Neumann 1957, Radovan and Austad 1975), tissue changes with expansion, capsule incision at removal, advance-then-excise sequence, infection/exposure management, scalp and face advancement, Spectrum implant, and complication rates by site.
 [^gs66]: Salibian AA, Choi M. Breast Reconstruction—Prosthetic Techniques. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 66 — "Operative Technique—Implant Exchange," Table 66.4. Source for exchange timing (≥3 months; 3–6 months, usually 6, after radiation), radiation-timing trade-off, standing markings, stair-step access, capsule inspection and ADM removal, capsulotomy ~1 cm from chest wall, IMF raising/lowering, sizing, fat grafting before implant placement, dilute Betadine/antibiotic irrigation, separate capsule closure, and animation deformity.
 [^gs74]: Chaffin A, Kresofsky K. Principles of Plastic Surgery After Massive Weight Loss. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 74 — antibiotic prophylaxis paragraph (citing ASHP guidelines): cefazolin 2 g (3 g if >120 kg) 15–60 min preoperatively, re-dose at 4 h; β-lactam allergy alternatives.
+[^neliganv1-26]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 26, Tissue expansion and implants.
 
 #### Further Reading
 - Radovan C. Tissue expansion in soft-tissue reconstruction. *Plast Reconstr Surg.* 1984;74(4):482–492. Foundational description of the controlled expander and the two-stage expand-then-exchange technique. (Verified via PubMed, PMID 6484035.) [DOI](https://doi.org/10.1097/00006534-198410000-00005)

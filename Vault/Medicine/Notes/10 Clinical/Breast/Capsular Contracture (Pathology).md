@@ -79,6 +79,7 @@ tags:
 ## Pearls
 - Bacterial contamination is a main cause; irrigation and no-touch techniques reduce it[^janis51]
 - Any late seroma: rule out BIA-ALCL[^janis51]
+- Do not operate while a contracture is still evolving: active inflammation makes surgery harder and recurrence likelier[^neliganv5-7]
 
 ## Related
 - Pathology: [[BIA-ALCL (Pathology)]]
@@ -92,3 +93,4 @@ tags:
 - Michigan Manual 2e, Ch 36: Reduction, Augmentation, and Mastopexy
 
 [^janis51]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 51, Breast Augmentation. Baker classification, etiology, time course, historical rates, core-study complication table, treatment, neosubpectoral pocket, MRI for rupture, late seroma.
+[^neliganv5-7]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 7, Prevention and management of complications following breast augmentation and mastopexy.

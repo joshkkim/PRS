@@ -202,6 +202,8 @@ tags:
 - Leser-Trélat sign = eruptive seborrheic keratoses → gastric adenocarcinoma.[^gs17]
 - Pilomatrixoma = calcifying epithelioma of Malherbe; hair-matrix origin; β-catenin (WNT) mutation in up to 80%; associated with Turner and Stickler; bluish, hard, calcified.[^gs17]
 - Pyogenic granuloma = lobular capillary hemangioma; pregnancy oral lesions; biopsy to exclude amelanotic melanoma.[^gs17]
+- Forehead lesions: use the largest expander that fits under uninvolved forehead skin[^neliganv3-30]
+- Avoid expansion near the female breast bud; defer breast lesions until after breast development[^neliganv3-30]
 
 ## Postop
 ##### Examination
@@ -256,3 +258,4 @@ tags:
 [^jahnke]: Jahnke MN, O'Haver J, Gupta D, et al. Care of Congenital Melanocytic Nevi in Newborns and Infants: Review and Management Recommendations. *Pediatrics.* 2021;148(6):e2021051536. Basis for conservative surgical practice, size-based melanoma risk, and MRI screening for neural melanosis. [DOI](https://doi.org/10.1542/peds.2021-051536)
 [^lyon]: Lyon VB. Congenital Melanocytic Nevi. *Pediatr Clin North Am.* 2010;57(5):1155–1176. Size-dependent melanoma relative risk and individualized decision-making. [DOI](https://doi.org/10.1016/j.pcl.2010.07.005)
 [^molog]: Mologousis MA, Tsai SY, Tissera KA, Levin YS, Hawryluk EB. Updates in the Management of Congenital Melanocytic Nevi. *Children (Basel).* 2024;11(1):62. Reviews surgical vs superficial (laser/curettage/dermabrasion) options and residual melanoma risk. [DOI](https://doi.org/10.3390/children11010062)
+[^neliganv3-30]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 30, Congenital melanocytic nevi.

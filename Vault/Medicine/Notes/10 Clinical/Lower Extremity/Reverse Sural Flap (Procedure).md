@@ -73,6 +73,7 @@ tags:
 - Tunneling through a tight subcutaneous path → venous congestion[^optechp7-15]
 - Narrow pedicle or a pivot too distal[^optechp7-15]
 - Using the flap in vasculopathic legs without delay or imaging[^optechp7-15]
+- Godina: flap failure 26% with delayed coverage vs 4% when done within 3 days of injury[^neliganv4-2]
 
 ## Postop
 - **Strict elevation**; avoid pressure on the pedicle[^optechp7-15]
@@ -107,3 +108,4 @@ tags:
 [^optechp7-15]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 7, Ch. 15, The Reverse Sural Artery Flap. Anatomy, perforator location, pivot, venous drainage, indications, contraindications, Doppler markings, positioning, elevation, pedicle width, inset, delayed and supercharged variants, postop, outcomes and complications.
 [^janis67]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 67, Lower Extremity Reconstruction. Distally based sural artery flap as a neuro-skin flap with the sural nerve and median superficial sural artery.
 [^grabb110]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 110, Lower Extremity, Foot, and Ankle Reconstruction. Reverse sural flap on peroneal communicating branches; fasciocutaneous and adipofascial variants.
+[^neliganv4-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 2, Management of lower extremity trauma.

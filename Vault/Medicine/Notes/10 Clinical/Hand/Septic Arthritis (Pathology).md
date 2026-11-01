@@ -230,6 +230,8 @@ tags:
 
 - Patzakis: 75% of clenched-fist injuries involve tendon, capsule, or bone.[^janis95]
 - Kanavel signs belong to flexor tenosynovitis, the main differential.[^kanavel]
+- *S. aureus* and *Streptococcus* are the most common organisms; send aspirate for Gram stain, culture, and crystals[^neliganv6-15]
+- Any periarticular penetrating wound with rising pain and lost motion is septic arthritis until proven otherwise[^neliganv6-15]
 
 ## Attending Preferences
 ### Open Questions
@@ -252,3 +254,4 @@ tags:
 [^grabb80]: Loewenstein S, Adkinson JM. Hand Infections. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 80 — introduction (MRSA, antibiotic timing), septic arthritis (incidence, risk factors, imaging, laboratory thresholds, arthrocentesis technique, open and arthroscopic wrist drainage, finger joint approaches, fight-bite microbiology and antibiotics), infection mimickers; review question 2. Cited studies named as printed in the chapter's reference list.
 [^greens2]: Stevanovic MV, Sharpe F. Acute Infections of the Hand. In: *Green's Operative Hand Surgery*, 8th ed. Ch. 2 — septic arthritis (pathogenesis, presentation, aspiration and fluid analysis, wrist, MP, PIP, and DIP arthrotomy, postoperative management, antibiotic duration, outcomes, complications), septic boutonnière and mallet deformity. Cited studies named as printed in the chapter's reference list.
 [^janis95]: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 95 — Hand Infections: microbiology, septic arthritis (fluid analysis, etiology, diagnosis, treatment), bites (human fight bite, dog and cat bites).
+[^neliganv6-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 15, Infections of the hand.

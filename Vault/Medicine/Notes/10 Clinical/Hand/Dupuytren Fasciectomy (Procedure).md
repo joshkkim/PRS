@@ -101,6 +101,7 @@ tags:
 - Needle aponeurotomy: high initial response but **≥50% recurrence**; collagenase in the small finger: needle depth ≤3 mm, not >4 mm distal to the palmar crease[^greens4]
 - Extensor compromise after PIP release: splint the PIP in extension 2–6 weeks, then nights for 3 months[^greens4]
 - Avoid grafting over the metacarpal-head prominences (durability, sensitivity)[^greens4]
+- Limited fasciectomy: convalescence 6–12 weeks, ADLs at ~2–3 weeks[^neliganv6-17]
 
 ## Postop
 - Change dressing at **2–4 days**; sutures out **2–3 weeks**; daily dressings for open wounds[^janis97]
@@ -130,3 +131,4 @@ tags:
 
 [^janis97]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 97, Dupuytren's Disease. Cords by joint, exam, indications, collagenase and needle outcomes, limited, open palm, radical, dermofasciectomy, PIP release sequence, finger ischemia, postoperative care, complications.
 [^greens4]: *Green's Operative Hand Surgery*, 8th ed. Ch. 4, Dupuytren Disease. Cord geometry and angular change, prognosis by contracture severity, collagenase injection limits, needle recurrence, dermofasciectomy, postoperative PIP splinting.
+[^neliganv6-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 17, Dupuytren’s disease.

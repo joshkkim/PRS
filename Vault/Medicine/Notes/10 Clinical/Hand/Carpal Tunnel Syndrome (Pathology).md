@@ -181,6 +181,8 @@ tags:
 - Green's: steroid injection is not routinely used (temporary relief, finite nerve-injury risk); nerve gliding and stretching avoided surgery in up to **80%** of mild–moderate cases at 18 months[^greens28]
 - SNAP amplitudes fall before CMAP amplitudes; low CMAP (axonal loss) means slower recovery after release[^greens28]
 - Postop flare (pain, stiffness, swelling from reinnervation hypersensitivity) → hand therapy, occasionally a short oral steroid burst[^greens28]
+- Positive NCS predicts a good surgical response, especially with profound findings[^neliganv6-21]
+- The median nerve may divide in the forearm or within the tunnel (bifid nerve)[^neliganv6-21]
 
 ## Attending Preferences
 ### Open Questions
@@ -206,3 +208,4 @@ tags:
 [^grabb82]: Bechtold LJ, Currie K. Management of Compression Neuropathies of the Upper Extremity. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 82. Pathophysiology of entrapment, history and examination (Phalen, Durkan, scratch-collapse), electrodiagnostics, carpal tunnel anatomy and etiology, diagnosis, nonoperative treatment (splinting, NSAIDs, injection durability), operative treatment, outcomes and recurrence; review question 1 (pronator vs AIN vs CTS).
 [^optech26]: Lipira AB, Ko JH. Carpal Tunnel Release. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Ch. 26. Anatomy (tunnel boundaries, recurrent motor branch patterns with percentages, palmar cutaneous branch), pathogenesis, history and examination, electrodiagnostic criteria, differential, nonoperative care (neutral splint, dexamethasone), open, endoscopic, and hypothenar fat flap technique, pearls and pitfalls, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^greens28]: *Green's Operative Hand Surgery*, 8th ed. Ch. 28, Compression Neuropathies. Motor-branch patterns, palmar cutaneous branch variants, steroid neurotoxicity, nerve gliding, open vs endoscopic meta-analysis, postoperative flare and pillar pain, electrodiagnostic amplitudes.
+[^neliganv6-21]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 21, Nerve entrapment syndromes.

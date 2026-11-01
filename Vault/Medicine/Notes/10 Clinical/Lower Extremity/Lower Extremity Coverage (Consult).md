@@ -192,6 +192,8 @@ These are the questions that make or break the consult. Get them **before** comm
 - Inflow: pulses, Doppler, CTA if done
 - Gustilo type, contamination, debridements to date
 - Patient factors: smoking, diabetes, ambulatory status
+- If the limb cannot be salvaged, preserve maximal functional length with durable stump coverage for a prosthesis[^neliganv4-5]
+- Relative amputation indications: severe polytrauma, severe ipsilateral foot injury, an expected protracted course to coverage and tibial reconstruction[^neliganv4-5]
 
 ## Procedure
 #### Bedside: Coverage Consult
@@ -455,3 +457,4 @@ These are the questions that make or break the consult. Get them **before** comm
 [^stranix]: Stranix JT, Anzai L, Mirrer J, et al. Dual venous outflow improves lower extremity trauma free flap reconstructions. *J Surg Res.* 2016;202(2):235–238. PMID 27229095. Source of the RR 0.269 / 0.351 / 0.31 dual-vein figures and the finding of no increase in operative time. [DOI](https://doi.org/10.1016/j.jss.2016.03.001)
 [^gs110]: Grabb & Smith's *Plastic Surgery*, 9th ed., Part 9, **Ch. 110 — Lower Extremity, Foot, and Ankle Reconstruction**. Source for the cross-sectional anatomy by level, perforator cluster distances, the compartment table, recipient-vessel algorithm (end-to-side default, Kager's fat pad approach, AT as the most damaged vessel in IIIB/IIIC), the 7-subunit foot/ankle framework, the 7–10 day modern coverage window, the bone-gap discussion (6 cm cutoff, Masquelet ≥90%, Capanna 93.5%), and the diabetic lower extremity outcome figures.
 [^optech725]: Mun GH, Woo KJ. Soft Tissue Coverage of Lower Leg—Free Flap. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 7 Ch. 25 — zone-of-injury complications, templating, positioning by donor and recipient, thigh tourniquet, AT exposure between tibialis anterior and EDL with deep peroneal nerve separation, pedicle unwinding and lazy-S lie, end-to-side artery, recipient-vein quality checks, hematoma as a cause of re-exploration, perforator-flap defatting (sparing 2–3 cm around perforators), drains, splint, windowed dressing, monitoring schedule, Caprini-based enoxaparin, ambulation at 2–3 weeks, and 94–100% success.
+[^neliganv4-5]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 5, Reconstructive surgery: lower extremity coverage.

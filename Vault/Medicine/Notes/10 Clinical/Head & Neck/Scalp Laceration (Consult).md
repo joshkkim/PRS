@@ -77,6 +77,7 @@ Tissue-loss rules per Grabb Ch. 35.[^grabb35] See [[Scalp Reconstruction (Proced
 - Skull fracture or penetrating injury excluded (exam or CT)
 - Tissue loss or avulsion
 - Plan: galeal closure, staples or sutures, OR if avulsion or large defect
+- Exposed calvarium that cannot be closed primarily → vascularized local scalp flap first[^neliganv3-2]
 
 ## Procedure
 1. Control hemorrhage first in major trauma
@@ -196,3 +197,4 @@ Tissue-loss rules per Grabb Ch. 35.[^grabb35] See [[Scalp Reconstruction (Proced
 [^hat]: Hock MOE, Ooi SBS, Saw SM, Lim SH. A randomized controlled trial comparing the hair apposition technique with tissue glue to standard suturing in scalp lacerations (HAT study). *Ann Emerg Med.* 2002;40(1):19–26. HAT gave comparable healing with less pain, lower complication/scarring rates, shorter procedure time, and no need for suture removal for suitable scalp lacerations. https://pubmed.ncbi.nlm.nih.gov/12085068/
 [^grabb35]: Grabb & Smith's Plastic Surgery, 9th ed., Ch. 35 — Scalp Laceration: quick staple approximation to control blood loss in major trauma; poor scarring causes alopecia; defects up to 5 cm closed by local rearrangement in one stage; larger acute defects temporized — STSG if periosteum intact, local flap with donor-site STSG if bone exposed, alopecia later excised by serial excision or expansion; degloving >50% replanted microvascularly when possible, otherwise free flap.
 [^janis34]: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed. Ch. 34 Facial Soft Tissue Trauma — Scalp: associated with subgaleal undermining and avulsion; galea with interrupted absorbable; skin with absorbable monofilament or staples; staples may cause less alopecia (Ritchie AJ, Rocke LG. *Injury* 1989;20(4):217–218; Brickman KR, Lambert RW. *Ann Emerg Med* 1989;18(10):1122–1125); caution with cautery near follicles; staples only on the scalp; sutures out at 2–3 weeks for the scalp.
+[^neliganv3-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 2, Scalp and forehead reconstruction.

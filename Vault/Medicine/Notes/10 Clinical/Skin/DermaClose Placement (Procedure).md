@@ -152,6 +152,7 @@ tags:
 - For **giant omphalocele**, think of it as **one tool within a staged strategy** (silo → mesh/eschar → external dynamic reduction → definitive closure).[^baird]
 - Serial exchanges are expected: each resets tension as the wound narrows; the "exchange" is a planned, iterative step, not a failure.
 - Protect the **respiratory/hemodynamic** status of the infant at every reduction.
+- Keep a major axial vessel in the expanded tissue and avoid overly aggressive inflation (ischemia)[^neliganv1-26]
 
 ## Postop
 ##### Activity Restrictions
@@ -195,3 +196,4 @@ tags:
 [^synovis]: DermaClose Continuous External Tissue Expander (device information — Synovis/Synovis Micro). Constant-tension spring controller with skin anchors for gradual approximation of full-thickness skin wounds. [Product page](https://www.synovismicro.com/html/products/dermaclose_external_tissue_expander.html)
 [^janis6]: Kittinger JL, Movtchan NV, Mahabir RC, Lemmon JA. Tissue Expansion. In: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed., Ch. 6 — "External Tissue Expansion." Devices (Abra, DermaClose, Dynaclose), continuous tension, mechanical and biologic creep, delayed primary closure with low morbidity; more evidence needed.
 [^gs10]: Bajaj AK, Sommer NZ. Principles of Tissue Expansion. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 10 — "Internal Versus External Expansion." External expansion over 5–10 days, multiple single units, defects up to 400 cm², Blomqvist and Steefnos 1993.
+[^neliganv1-26]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 26, Tissue expansion and implants.

@@ -195,6 +195,8 @@ tags:
 - Frontal branch: 0.5 cm below the tragus → 1.5 cm above the lateral brow; crosses the arch ~2 cm anterior to the EAC (**8–35 mm**); enters frontalis ≤2 cm above the rim[^ellis]
 - Over the arch: incise the superficial temporal fascia and arch periosteum no more than **0.8 cm** anterior to the EAC[^ellis]
 - Maxillary vestibular incision **3–5 mm above the mucogingival junction** (leave a cuff); V-Y close the midline ~1 cm to prevent a short, thin lip[^ellis]
+- Plan fixation of every fracture site and bone-graft disrupted buttresses as needed[^neliganv3-1]
+- Drilling heat >40°C causes osteocyte necrosis and screw loosening: irrigate copiously[^neliganv3-1]
 
 ## Postop
 - Occlusion checks; soft / no-chew diet (Le Fort) or full liquids / puréed while wired; sinus precautions for midface fractures; oral hygiene with Peridex after every meal and at bedtime.
@@ -250,3 +252,4 @@ tags:
 [^grabb35]: Grabb & Smith's Plastic Surgery, 9th ed., Ch. 35. True Le Fort = unstable maxilla with malocclusion; top-down, outside-in sequencing; Le Fort I through upper buccal sulcus alone, II/III coronal ± sulcus ± lower lid; Rowe disimpaction; miniplates along buttresses, MMF if more stability needed; soft non-chew diet. Panfacial: tracheostomy or submental intubation; build from stable; top-down or outside-in; untreated heals wide and underprojected (cites Massenburg BB, Lang MS. *Semin Plast Surg.* 2021;35(4):292-298, ref. 22). NOE: Markowitz types 1–3; reduce NOE before ZMC.
 [^janis35]: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed. Ch. 35 Facial Skeletal Trauma — Maxillary fractures: Le Fort I–III anatomy; anterior open bite; CT assessment; Le Fort fractures need ORIF, closed reduction + MMF lengthens the face; circumvestibular incision first molar to first molar; Rowe forceps; passive reduction before MMF (condyle tip); Le Fort I osteotomy for nonreducible fractures; 1.5–2.0 mm miniplates at piriform or ZM buttress; dentoalveolar arch bar 4–6 weeks. Panfacial: top-to-bottom, bottom-to-top, back-to-front; mandible first, one condyle; zygoma AP projection; frontal downward; Le Fort I last; Fig. 35.14 plate sizes (rims/ZF 1.0–1.2 mm, buttresses 1.5–1.7 mm).
 [^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 6, Coronal Approach; Ch. 7, Approaches to the Maxilla; Ch. 12, Preauricular Approach. Frontal branch course, arch crossing, safe fascial incision, vestibular incision level, V-Y closure.
+[^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.

@@ -90,6 +90,8 @@ tags:
 - Using 30° flaps for a tight band: little gain[^janis4]
 - Expecting the theoretical gain: plan for ~55–84%[^janis4]
 - Placing limbs across a hair-bearing border or free margin without planning the transposed position
+- Avoid skew Z-plasties: their deforming forces are hard to predict[^neliganv1-16]
+- Pressure therapy: start after epithelialization, 12–24 h a day for at least 1 month[^neliganv1-16]
 
 ## Postop
 - Dressing, elevation; sutures out by site (face 4–7 days)
@@ -116,3 +118,4 @@ tags:
 
 [^janis4]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 4, Basics of Flaps. Z-plasty definition, equal limbs and angles, Table 4.1 gain by angle, 60° most effective, real gain 55–84%, double opposing semicircular flap.
 [^scar]: See [[Scar (Pathology)]]: scars remodel for 12–18 months; revise early only for function.
+[^neliganv1-16]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 16, Scar prevention, treatment, and revision.

@@ -337,6 +337,8 @@ The five-nerve ear anatomy and the block sites for each are from Grabb & Smith C
 
 - Amides have two "i"s and are metabolized by the liver; esters are metabolized by plasma pseudocholinesterase to PABA and cause more allergy. No cross-reactivity.
 - Regional blockade is contraindicated where motor function is needed; nerve transfers requiring fascicle stimulation, tenolysis.
+- Neligan principle: smallest dose over the longest time for maximum anesthesia and vasoconstriction[^neliganv2-6]
+- At the first sign of toxicity, stop injecting and start treatment[^neliganv2-6]
 
 ## Postop
 - Routine block, no event → discharge from the clinic or ED once the procedure is done and distal perfusion and sensation are re-documented.
@@ -417,3 +419,4 @@ Confirm the current ASRA checklist card and your institution's kit location at t
 [^doses]: Maximum recommended doses and duration of local anesthetics. Iowa Head and Neck Protocols, University of Iowa. Source of the conservative lidocaine 4.5 mg/kg plain figure; values vary slightly between references. *[Confirm agent-specific ceilings locally.]* https://iowaprotocols.medicine.uiowa.edu/protocols/maximum-recommended-doses-and-duration-local-anesthetics
 [^klein]: Klein JA. Tumescent technique for local anesthesia. The original description of large-volume dilute lidocaine with epinephrine in the subcutaneous plane, and the basis for tumescent-specific dose ceilings far above conventional infiltration limits. Specialized use only; confirm institutional protocol.
 [^walant]: Lalonde D, Bell M, Benoit P, Sparkes G, Denkler K, Chang P. A multicenter prospective study of 3,110 consecutive cases of elective epinephrine use in the fingers and hand: the Dalhousie Project clinical phase. *J Hand Surg Am.* 2005;30(5):1061–1067. 3,110 elective low-dose (≤1:100,000) epinephrine injections in the hand and fingers with zero digital infarctions and no phentolamine rescues — the evidentiary basis for epinephrine in the digits and for WALANT. [DOI](https://doi.org/10.1016/j.jhsa.2005.05.006)
+[^neliganv2-6]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 6, Local anesthesia.

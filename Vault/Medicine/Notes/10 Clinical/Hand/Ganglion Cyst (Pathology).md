@@ -88,6 +88,7 @@ tags:
 - Green's distribution: dorsal wrist **60–70%**, volar wrist **18–20%**, volar retinacular **10–12%** (3–8 mm, firm, under the MCP crease)[^greens59]
 - One-way valve from the joint is the postulated mechanism; aspiration gives long-term relief in only **20–30%**[^greens59]
 - Incomplete excision → >50% recurrence; carpal boss coexists in ~30% of dorsal cases; start wrist motion within 2 weeks after excision[^greens59]
+- Presumed cause: synovial herniation and trauma; dorsal carpal ganglia are 60–70%[^neliganv6-16]
 
 ## Related
 - Pathology: [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
@@ -103,3 +104,4 @@ tags:
 
 [^janis96]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 96, Benign and Malignant Masses of the Hand. Ganglion epidemiology, types and locations, exam, imaging, nonoperative recurrence rates, surgical principles, recurrence, mucous cyst, giant cell tumor.
 [^greens59]: *Green's Operative Hand Surgery*, 8th ed. Ch. 59, Bone and Soft Tissue Tumors. Ganglion distribution, mechanism, aspiration, recurrence, postoperative motion.
+[^neliganv6-16]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 16, Tumors of the hand.

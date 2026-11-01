@@ -212,6 +212,7 @@ tags:
 - Ligate the DIEA near its origin on a superior flap; the length allows supercharging.[^optech503]
 
 - Irradiated APR: VRAM cuts perineal abscess 9% vs 37% and dehiscence 9% vs 30%.[^butler]
+- Set expectations preoperatively: the defect is often larger than predicted until resection is done[^neliganv4-17]
 
 ## Postop
 - Monitor flap perfusion (color, temperature, turgor, refill, Doppler): a tight inset causes arterial or venous compromise even though it is a pedicled flap.[^optech503]
@@ -259,3 +260,4 @@ tags:
 [^optech522]: Kapur SK, Butler CE. Vertical Rectus Abdominis Myocutaneous Flap for Perineal Reconstruction. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 5 Ch. 22 — anatomy, risk factors, lithotomy and two-team approach, fascial-sparing harvest, extended paddle, inset, drains, donor closure with component separation or mesh, postoperative abduction pillow and sitting restriction, outcome figures.
 [^optech503]: Beederman M, Song DH. Rectus Abdominis Flap for Thoracic Reconstruction. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 5 Ch. 3 — origin (xiphoid, 5th–8th costal cartilages), IMA harvest and 8th-intercostal collaterals, positioning, musculocutaneous and muscle-only harvest, DIEA ligation and supercharging, drains removed <30 mL/24 h ×2, complications, superiority over pectoralis advancement for the inferior central chest.
 [^flaps37]: Ferreira MC, Ishida LH, Millan LS. Rectus Abdominis Flap. In: Wei F-C, Mardini S, eds. *Flaps and Reconstructive Surgery*, 2nd ed., Ch. 37 — pedicle lengths and diameters, DIEA course and arcuate line, supra-umbilical choke anastomosis, history (Holmström 1979, Hartrampf, Koshima 1989).
+[^neliganv4-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 17, Perineal reconstruction.

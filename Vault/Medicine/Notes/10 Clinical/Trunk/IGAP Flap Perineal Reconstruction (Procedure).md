@@ -202,6 +202,9 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 - De-epithelialize, don't just advance skin: the dead-space fill is what prevents the pelvic abscess.
 - Stop at the ischial tuberosity; perforators cluster **medial-inferior**.
 - V-IGAP reconstructs the posterior vaginal wall from the same donor; one flap, two jobs.[^johal]
+- Do not start reconstruction until the primary process is controlled (repeat debridement or resection); anticipate defect size before resection[^neliganv4-17]
+- Discuss vaginal versus simple perineal reconstruction and sexual function preoperatively[^neliganv4-17]
+- Primary closure of irradiated perineal wounds has >50% wound complications; abdominal flaps do better[^neliganv4-17]
 
 ## Postop
 ##### Sitting Protocol
@@ -255,3 +258,4 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 [^wee]: Wee JT, Joseph VT. A new technique of vaginal reconstruction using neurovascular pudendal-thigh flaps: a preliminary report. *Plast Reconstr Surg.* 1989;83(4):701–709. Bilateral axial fasciocutaneous groin-crease flaps on the posterior labial (internal pudendal) vessels, transposed to form a sensate skin-lined vaginal cul-de-sac; the "Singapore" flap. PMID 2648427. (According to PubMed.) [DOI](https://doi.org/10.1097/00006534-198904000-00018)
 [^yii]: Yii NW, Niranjan NS. Lotus petal flaps in vulvo-vaginal reconstruction. *Br J Plast Surg.* 1996;49(8):547–554. Perineal perforator (internal pudendal territory) fasciocutaneous flaps resembling lotus petals; 13 flaps in 8 patients with no flap loss for vulvo-vaginal defects. PMID 8976747. (According to PubMed.) [DOI](https://doi.org/10.1016/s0007-1226(96)90132-0)
 [^gs111]: Patel A, Sisk GC. Perineal Reconstruction. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part IX, Ch. 111. Source for the gluteal V-Y and gluteal-fold flap indications, the radiation caveat for local tissue, omentum as reinforcement, and postoperative considerations (no consensus on bed rest or sitting; pressure-relieving beds; side-lying; gradual sitting).
+[^neliganv4-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 17, Perineal reconstruction.

@@ -88,6 +88,8 @@ Chronic deformity after closed injury[^janis81]
 - Splint the PIP, not the DIP; keep the DIP moving to pull the lateral bands dorsal
 - Every dorsal PIP laceration: Elson test before you close
 - PIP arthroplasty in a boutonnière often disappoints[^greens55]
+- Neligan: splint central slip injuries 6–8 weeks; repair central slip lacerations under WALANT to confirm full active extension[^neliganv6-10]
+- Boutonnière forms as the proximal phalanx head herniates through the central slip defect[^neliganv6-10]
 
 ## Related
 - Pathology: [[Mallet Finger (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Swan-Neck Deformity (Pathology)]]
@@ -108,3 +110,4 @@ Chronic deformity after closed injury[^janis81]
 [^janis81]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 81. Elson test, zone III management, chronic stages and treatment.
 [^janis98]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 98, Rheumatoid Arthritis. Mechanism, function vs swan-neck, staged treatment, thumb type I.
 [^greens55]: *Green's Operative Hand Surgery*, 8th ed. Ch. 55. Correction of boutonnière deformity is difficult; PIP arthroplasty with boutonnière gives poor results.
+[^neliganv6-10]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 10, Extensor tendon injuries.

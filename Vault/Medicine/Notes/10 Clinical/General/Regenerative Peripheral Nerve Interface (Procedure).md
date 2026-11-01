@@ -148,6 +148,8 @@ tags:
 
 - Originally developed for myoelectric prosthetic control, then applied to neuroma pain.[^gs9]
 - Traditional burial in muscle: good–excellent ~82%, inconsistent.[^gs8]
+- RPNI muscle graft: ~3–4 cm long, 1.5–2 cm wide, ≤0.5 cm thick[^neliganv4-6.3]
+- Prophylactic RPNI at major amputation: dissect out each major nerve for its own graft; 88% of patients would strongly recommend it[^neliganv4-6.3]
 
 ## Postop
 ##### Activity Restrictions
@@ -198,3 +200,4 @@ tags:
 [^hooper]: Hooper RC, Cederna PS, Brown DL, et al. Regenerative peripheral nerve interfaces for the management of symptomatic hand and digital neuromas. *Plast Reconstr Surg Glob Open.* 2020;8(6):e2792. Graft ~1.0 × 1.0 × 0.3 cm; nerve fixed to the center and the graft wrapped to envelop it; 30 RPNIs in 14 patients, 85% pain-free or considerably improved, 71% negative Tinel. (Checked against the PMC full text.) [DOI](https://doi.org/10.1097/GOX.0000000000002792)
 [^gs8]: Gfrerer L, Eberlin KR. Principles of Nerve Repair and Reconstruction and Neuroma Management. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 8. Neuroma biology, neuroma-prone nerves, symptomatic-neuroma criteria, diagnostic blocks, imaging, early intervention, neuroma in continuity vs end-stump, excision principles, historical burial outcomes, RPNI and TMR concept.
 [^gs9]: Irwin TJ, Valerio IL. Management of Neuroma Pain. In: *Grabb & Smith's Plastic Surgery*, 9th ed., Ch. 9. Nerve caps, end-to-side neurorrhaphy, RPNI (origin in prosthetic control; disadvantages), VDMT, TMR (size mismatch), TMR with vascularized RPNI (Valerio 2020), prophylaxis at amputation, and no head-to-head comparison.
+[^neliganv4-6.3]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 6.3, Lower extremity pain: regenerative peripheral nerve interfaces.

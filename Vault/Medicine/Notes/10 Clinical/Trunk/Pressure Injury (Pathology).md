@@ -275,6 +275,8 @@ tags:
 
 - Unique consideration in flap choice: ability to re-elevate and re-advance (Q5).[^grabb113]
 - Albumin <3.5 g/dL predicts recurrence within 1 year.[^janis66]
+- ~2.5 million US patients develop pressure injuries each year; 14.8% prevalence in acute care (1999)[^neliganv4-16]
+- In acute spinal cord injury the sacrum is the most common early site[^neliganv4-16]
 
 ## Attending Preferences
 ### Open Questions
@@ -299,3 +301,4 @@ tags:
 [^npuap]: Edsberg LE, Black JM, Goldberg M, McNichol L, Moore L, Sieggreen M. Revised National Pressure Ulcer Advisory Panel Pressure Injury Staging System. *J Wound Ostomy Continence Nurs.* 2016;43(6):585–597. PMID 27749790. [DOI](https://doi.org/10.1097/WON.0000000000000281). The 2016 revision defining Stages 1–4, Unstageable, Deep Tissue Pressure Injury, and device/mucosal categories (term "injury," Arabic numerals). *(According to PubMed.)*
 [^grabb113]: Brown DA, Lane W. Pressure Injury Management and Reconstruction. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 9, Ch. 113 — key points, epidemiology, pathophysiology (Figures 113.1–113.2), staging (Table 113.1), nonoperative optimization (Table 113.2), pressure relief, nutrition, medical optimization, infection control, dressings (Table 113.3), NPWT, reconstruction principles and site-specific flaps (Figures 113.3–113.6), complications (Table 113.4), mortality; review questions 1–5. Cited studies named as printed in the chapter's reference list.
 [^janis66]: Janis JE, Rendon JL. Pressure Sores. In: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 66 — demographics, susceptible areas, etiologic factors, Braden scale, NPUAP stages, prevention and support surfaces, patient evaluation, medical management, surgical guidelines, goals of reconstruction, reconstruction by site, postoperative management, complications, key points. Cited studies named as printed in the chapter's reference list.
+[^neliganv4-16]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 16, Pressure sores.

@@ -211,6 +211,8 @@ tags:
 
 - Dural tack-ups prevent epidural collection.[^optech13]
 - Superior sagittal sinus = midline danger zone for screws and drilling.[^optech13]
+- Any midline scalp or forehead mass in a child → MRI first (intracranial extension)[^neliganv3-2]
+- Free flap scalp coverage: recipient vessels of similar caliber close to the defect[^neliganv3-2]
 
 ## Postop
 - Serial **neuro checks**; watch for change in hemodynamics or mental status.[^optech13]
@@ -264,3 +266,4 @@ tags:
 [^janis15]: *Essentials of Plastic Surgery*, 3rd ed. (Janis JE, ed.), Ch. 15, Table 15.1. Cranioplasty complications by method: autologous resorption; alloplastic infection and exposure; caution with alloplast after preoperative infection.
 [^malcolm]: Malcolm JG, Mahmooth Z, Rindler RS, et al. Autologous cranioplasty is associated with increased reoperation rate: a systematic review and meta-analysis. *World Neurosurg.* 2018;116:60–68. Autologous vs. synthetic across 1586 implants: more reoperations with autologous (OR ~1.9), ~20% resorption, no significant infection difference. [DOI](https://doi.org/10.1016/j.wneu.2018.05.009)
 [^st]: Christenson E, Figy S, Upadhyay U, Tracy J. Syndrome of the trephined: a rare challenge in head & neck reconstruction. *Am J Otolaryngol.* 2021;42(1):102781. Defines syndrome of the trephined / sinking skin flap syndrome (reversible neurologic decline after craniectomy, corrected by cranioplasty) and illustrates free-flap coverage for a chronically infected/exposed implant. [DOI](https://doi.org/10.1016/j.amjoto.2020.102781)
+[^neliganv3-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 2, Scalp and forehead reconstruction.

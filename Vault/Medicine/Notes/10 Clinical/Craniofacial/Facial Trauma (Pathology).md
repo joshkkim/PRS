@@ -234,6 +234,7 @@ tags:
 - **Pitanguy line** (frontal branch): 5 mm below the tragus to 15 mm above the lateral brow[^songcharoen]
 - Frontal sinus takes the greatest force of any facial bone to fracture (800–1600 lb)[^songcharoen] [verify]
 - **Angle occlusion:** Class I = mesiobuccal cusp of the maxillary first molar in the buccal groove of the mandibular first molar; II = cusp anterior to the groove (retrognathic); III = posterior (prognathic)[^songcharoen]
+- Pediatric facial fractures: complications were 24% surgery-related and 76% injury-related; plan long-term follow-up for growth[^neliganv3-22]
 
 ## Related
 - Pathology: [[Frontal Sinus Fracture (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
@@ -258,3 +259,4 @@ tags:
 [^michigan28]: Gast KM. Facial Trauma. In: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28 — facial nerve injuries medial to the lateral canthus do not require repair.
 [^dan]: Dan AEB, Thygesen TH, Pinholt EM. Corticosteroid administration in oral and orthognathic surgery: a systematic review of the literature and meta-analysis. *J Oral Maxillofac Surg.* 2010;68(9):2207–2220. PMID 20591548. Source of the significant edema and pain reduction (P < .0001), the absence of increased infection risk (RR 1.0041, P = .89), the methylprednisolone ≥ 25 mg local / ≥ 85 mg IV thresholds, and the side-effect profile including adrenal suppression, steroid psychosis, and avascular osteonecrosis. [DOI](https://doi.org/10.1016/j.joms.2010.04.019)
 [^jean]: Jean S, Dionne PL, Bouchard C, Giasson L, Turgeon AF. Perioperative systemic corticosteroids in orthognathic surgery: a systematic review and meta-analysis. *J Oral Maxillofac Surg.* 2017;75(12):2638–2649. PMID 28732219. Randomized-trials-only meta-analysis (8 trials, n = 234): facial edema decreased (SMD −1.07, 95% CI −1.99 to −0.16, I² = 67%), no evidence of effect on reintubation or length of stay, all trials at unclear risk of bias, and the conclusion that systemic steroid use in orthognathic surgery is not supported by strong evidence. [DOI](https://doi.org/10.1016/j.joms.2017.06.014)
+[^neliganv3-22]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 22, Pediatric facial fractures.

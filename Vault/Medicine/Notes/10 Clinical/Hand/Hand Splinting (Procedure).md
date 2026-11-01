@@ -265,6 +265,7 @@ tags:
 - Mallet classification (Doyle): I closed ± small avulsion (<20% articular surface); II open with tendon laceration; III open with tissue loss; IV mallet fracture: IVA transphyseal, IVB 20–50%, IVC >50% with subluxation.[^grabb90]
 - Fracture immobilization rarely needs >3 weeks and should not include the PIP when it is not injured[^greens7]
 - Do not splint in the Jahss position (both joints 90°)[^greens7]
+- Zone II early motion (Neligan): template orthosis from 48 h allowing PIP flexion to 30° and DIP to 25°; or midrange active flexion (~45° at each joint) with full extension in the orthosis[^neliganv6-43]
 
 ## Postop
 - Admit or discharge: most splinted injuries go home the same day after a normal post-splint neurovascular exam and satisfactory films.
@@ -313,3 +314,4 @@ tags:
 [^grabb89]: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 89 — Flexor Tendon Repair and Reconstruction. Postoperative rehabilitation: early gliding over immobilization; 3–5 mm zone II excursion; modified Duran vs early active motion by repair strength (≥4 strands, no gapping).
 [^grabb90]: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 90 — Extensor Tendon Injuries. Zone I (mallet) classification (Table 90.1), splinting in slight hyperextension 24/7 for ≥6 weeks with PIP free, prefabricated or therapist-made splints, buried K-wire alternative, ~10% residual lag, Cochrane review of type IV fractures; chapter answer: hyperextension splinting 6–8 weeks, casts and dorsal blocking splints not indicated.
 [^greens7]: *Green's Operative Hand Surgery*, 8th ed. Ch. 7, Fractures of the Metacarpals and Phalanges. Immobilization duration, Jahss position, PIP exclusion.
+[^neliganv6-43]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 43, Hand therapy.

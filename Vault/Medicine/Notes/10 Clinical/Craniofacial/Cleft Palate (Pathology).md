@@ -92,6 +92,8 @@ tags:
 ## Pearls
 - Isolated CP: look for a syndrome[^janis30]
 - Early repair favors speech; late repair favors growth[^janis30]
+- Otitis media with effusion in **96–100%** → coordinate myringotomy tubes with palatoplasty[^neliganv3-21.1]
+- Pierre Robin: the small mandible holds the tongue up, blocking shelf elevation → wide U-shaped cleft[^neliganv3-21.1]
 
 ## Related
 - Pathology: [[Cleft Lip (Pathology)]] · [[Craniofacial Clefts (Pathology)]] · [[Velopharyngeal Insufficiency (Pathology)]]
@@ -105,3 +107,4 @@ tags:
 
 [^janis30]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 30, Cleft Palate. Embryology, anatomy, incidence, recurrence risks, associated syndromes, feeding, otitis, timing, repair techniques.
 [^vpi]: See [[Velopharyngeal Insufficiency (Pathology)]] (Calnan triad from Grabb Ch. 32).
+[^neliganv3-21.1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 21.1, Cleft palate: introduction.

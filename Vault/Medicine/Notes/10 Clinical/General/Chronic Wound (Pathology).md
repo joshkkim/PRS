@@ -227,6 +227,8 @@ tags:
 - Venous → compress (after checking arteries); arterial → revascularize; diabetic → offload + control glucose.
 - Protein and smoking cessation move the needle; nutrition and perfusion are prerequisites, not afterthoughts.
 - Swabs lie: culture tissue or bone.
+- Topical oxygen raises tissue oxygen only ~2 mm into the wound bed[^neliganv1-15]
+- Flap closure of chronic pressure wounds recurs often if offloading fails: confirm compliance first[^neliganv1-15]
 
 ## Related
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Hidradenitis Suppurativa (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Pressure Injury (Pathology)]]
@@ -247,6 +249,7 @@ tags:
 [^grabb2]: Giatsidis G. Basic Science of Wound Healing and Management of Chronic Wounds. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 1, Ch. 2 — impaired healing, chronic wound etiologies (venous, arterial, diabetic), infection and biofilm, prevention, diagnosis and staging, nonsurgical care (dressings, adjuncts), debridement, surgical coverage; review questions 1–5.
 [^janis2]: Janis JE, Harrison B, Barker JC. General Management of Complex Wounds. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 2 — wound evaluation, labs (glucose, albumin, prealbumin), imaging, diagnostic tests (ABI, TBI, TcPO2), cultures, biopsy (Marjolin), wound bed preparation, reconstructive ladder.
 [^janis68]: Stranix JT, Reddy G. Foot Ulcers. In: *Essentials of Plastic Surgery*, 3rd ed. Ch. 68 — probe-to-bone test (Lavery et al., *Diabetes Care* 2007;30(2):270–274, as printed in the chapter's reference list).
+[^neliganv1-15]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 15, Wound healing.
 
 #### Further Reading
 - Schultz GS, Sibbald RG, Falanga V, et al. Wound bed preparation: a systematic approach to wound management. *Wound Repair Regen.* 2003;11(Suppl 1):S1–S28. PMID 12654015. [DOI](https://doi.org/10.1046/j.1524-475X.11.s2.1.x)

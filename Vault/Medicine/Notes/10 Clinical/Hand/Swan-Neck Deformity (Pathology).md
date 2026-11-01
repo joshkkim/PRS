@@ -77,6 +77,8 @@ tags:
 - A chronic mallet left alone becomes a swan-neck[^janis81]
 - In RA, treat the wrist and MCP first: wrist involvement reaches 95% by 11 years and drives the finger deformities[^greens55]
 - Fusion positions (Green's): PIP 30–60° from index to small (more flexion ulnarly); MCP ~20°[^greens55][^greens11]
+- Thumb type III (swan-neck) is the second most common rheumatoid thumb deformity: MCP hyperextension, IP flexion, metacarpal adduction[^neliganv6-19]
+- Swan neck is more disabling than boutonnière: do not overcorrect a boutonnière into a swan neck[^neliganv6-19]
 
 ## Related
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Mallet Finger (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]]
@@ -96,3 +98,4 @@ tags:
 [^janis98]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 98, Rheumatoid Arthritis. Origins at MCP, PIP, DIP; disability vs boutonnière; staged treatment; thumb type III.
 [^greens55]: *Green's Operative Hand Surgery*, 8th ed. Ch. 55, Rheumatoid Arthritis and Other Inflammatory Arthropathies. Rheumatoid hand deformities and wrist disease; reconstruction timing; arthrodesis positions.
 [^greens11]: *Green's Operative Hand Surgery*, 8th ed. Ch. 11, Treatment of the Osteoarthritic Hand and Thumb. Finger arthrodesis angles.
+[^neliganv6-19]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 19, Rheumatologic conditions of the hand and wrist.

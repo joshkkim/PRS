@@ -180,6 +180,7 @@ Items carried from the earlier version of [[Morel-Lavallée Lesion (Pathology)|M
 - Aspiration is diagnostic and sometimes therapeutic, never a series.
 - Capsule out, roof down, drain in, wrap on.
 - Undermined, tunneling cavity: matrix under the undermined edges plus NPWT is the service's workaround when the roof cannot be quilted.
+- Postpone coverage while the bed is still inflamed; serial debridement and antibiotics first[^neliganv4-2]
 
 ## Postop
 - Compression over the treated area; limit shear; activity per the fracture and orthopaedics.
@@ -216,3 +217,4 @@ Postoperative items carried from the earlier version of [[Morel-Lavallée Lesion
 [^nickerson]: Nickerson TP, Zielinski MD, Jenkins DH, Schiller HJ. The Mayo Clinic experience with Morel-Lavallée lesions: establishment of a practice management guideline. *J Trauma Acute Care Surg.* 2014;76(2):493–497. PMID 24458056. [DOI](https://doi.org/10.1097/TA.0000000000000111)
 [^mellado]: Mellado JM, Bencardino JT. Morel-Lavallée lesion: review with emphasis on MR imaging. *Magn Reson Imaging Clin N Am.* 2005. PMID 16275583.
 [^bansal]: Bansal, Bhatia, et al. Doxycycline sclerodesis as a treatment option for persistent Morel-Lavallée lesions. *Injury.* PMID 22204771. (Dosing and outcomes not transcribed — abstract not accessible from this environment.)
+[^neliganv4-2]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 2, Management of lower extremity trauma.

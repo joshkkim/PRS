@@ -238,6 +238,7 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 - VSP meeting attendees: ablative surgeon, reconstructive surgeon, restorative dentist, engineer. The vendor is optional; the patient is not present.
 - Postoperative fever + neck erythema + a flap with a good Doppler signal = fistula, not flap failure. Open and drain.
 - Loss of one gastrocnemius head is well tolerated; loss of scapular stabilizers is not. Counsel and rehabilitate the shoulder deliberately.
+- Defect assessment: size, volume, and soft-tissue components; mandible defect length and location; recipient vessels[^neliganv3-12]
 
 ## Postop
 ##### Monitoring
@@ -339,6 +340,7 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 [^panchal]: Panchal H, Shamsunder MG, Petrovic I, Rosen EB, Allen RJ, Hernandez M, Ganly I, Boyle JO, Matros E, Nelson JA. Dental implant survival in vascularized bone flaps: a systematic review and meta-analysis. *Plast Reconstr Surg.* 2020;146(3):637-648. PMID 32459736. Systematic review of 42 studies, 1084 patients, 3636 implants. **Weighted implant survival 92.2%** at median 36 months. **Immediate implants 97.0%** (269 implants, 60 patients, 14-month follow-up) versus **delayed implants 89.9%** (1897 implants, 597 patients, 40-month follow-up). **Without radiotherapy 95.3% versus 84.6% with radiotherapy (*P* < 0.01)**; meta-analysis showed radiation significantly increased implant failure risk (**risk ratio 4.74, *P* < 0.01**), and implants placed *before* radiotherapy trended toward better survival (88.9% vs 83.4%, *P* = 0.07). *Grabb & Smith 9th ed., Ch. 42 paraphrases these as "up to 92%… reduces to 83%"; the primary-source figures are 92.2% overall and 84.6% post-radiotherapy.* (Via PubMed.) [DOI](https://doi.org/10.1097/PRS.0000000000007077)
 [^bui]: Bui DT, Cordeiro PG, Hu QY, Disa JJ, Pusic A, Mehrara BJ. Free flap reexploration: indications, treatment, and outcomes in 1193 free flaps. *Plast Reconstr Surg.* 2007;119(7):2092-2100. PMID 17519706. Source of the 6% reexploration rate, 98.8% survival, thrombosis 53% / hematoma 30% causes, venous 74% vs arterial 26%, salvage 71% vs 40%, and the 4 h vs 9 h timing difference. (Via PubMed.) [DOI](https://doi.org/10.1097/01.prs.0000260598.24376.e1)
 [^chen]: Chen KT, Mardini S, Chuang DC, et al. Timing of presentation of the first signs of vascular compromise dictates the salvage outcome of free flap transfers. *Plast Reconstr Surg.* 2007;120(1):187-195. PMID 17572562. Source of the 82% within 24 h / 96% within 72 h figures and the 41% vs 69% salvage difference for flaps abnormal on ICU arrival. (Via PubMed.) [DOI](https://doi.org/10.1097/01.prs.0000264077.07779.50)
+[^neliganv3-12]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 12, Oral cavity, tongue, and mandibular reconstructions.
 
 #### Further Reading
 - Teot L, Bosse JP, Moufarrege R, Papillon J, Beauregard G. The scapular crest pedicled bone graft. *Int J Microsurg.* 1981;3:257-262. First report of vascularized bone from the scapula — the origin of the osseous scapular flap. (Cited in Grabb & Smith 9th ed., Ch. 42, ref. 24.)

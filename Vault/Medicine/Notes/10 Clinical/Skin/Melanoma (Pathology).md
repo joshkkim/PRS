@@ -93,6 +93,8 @@ tags:
 - Never shave a lesion you suspect is melanoma
 - Plan WLE and SLNB together; lymphoscintigraphy before rearranging local tissue
 - Do not close a large flap before margins and SLN mapping are done
+- Wide excision cures ~80% of primary melanomas; margins refer to clinical margins taken before excision, not pathologic ones[^neliganv1-30]
+- MELMART-II (1 vs 2 cm for higher-risk melanoma) is ongoing[^neliganv1-30]
 
 ## Related
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Lymphedema (Pathology)]]
@@ -105,3 +107,4 @@ tags:
 - Michigan Manual 2e, Ch 13: Malignant Skin and Soft Tissue Lesions
 
 [^janis20]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 20. Melanoma risk factors, subtypes, ABCDs, biopsy, microstaging, imaging, WLE margins, SLNB indications, lymphadenectomy, in-transit disease.
+[^neliganv1-30]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 30, Melanoma.

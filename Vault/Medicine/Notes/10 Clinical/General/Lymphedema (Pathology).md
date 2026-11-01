@@ -93,6 +93,8 @@ tags:
 - Compression after liposuction is lifelong; stopping it loses the result[^janis69]
 - ICG staging guides the operation: patent channels → LVA; none → VLNT or excision
 - Filariasis worldwide, cancer treatment in the US[^janis69]
+- Obesity is a risk factor for lymphedema after breast cancer surgery[^neliganv1-28]
+- Acute swelling after lymphadenectomy usually resolves within weeks and does not recur; persistent swelling is the warning sign[^neliganv1-28]
 
 ## Related
 - Pathology: [[Melanoma (Pathology)]]
@@ -110,3 +112,4 @@ tags:
 - Michigan Manual 2e, Ch 15: Vascular Anomalies, Lymphedema, and Tattoos
 
 [^janis69]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 69, Lymphedema. Epidemiology, incidence after treatment, staging, primary types, Stemmer sign, volume criteria, lymphoscintigraphy, ICG staging, CDT, liposuction, Charles, VLNT donors and benefits, Stewart-Treves.
+[^neliganv1-28]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 28, Lymphedema: pathophysiology and basic science.

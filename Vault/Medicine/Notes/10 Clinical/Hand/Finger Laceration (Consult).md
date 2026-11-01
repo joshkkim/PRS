@@ -114,6 +114,8 @@ tags:
 - Perfusion, 2PD, FDS, FDP, extensor function before local
 - XR for fracture or foreign body
 - Plan: bedside repair vs OR for tendon, nerve, or vessel injury
+- Neligan repair targets: core purchase 7–10 mm per end; vent the sheath and pulleys ≤1.5–2 cm over the middle phalanx[^neliganv6-9]
+- Two-strand repairs rupture in up to 17%; six-strand repairs reduce rupture[^neliganv6-9]
 
 ## Procedure
 #### Consent
@@ -289,3 +291,4 @@ tags:
 [^janis94]: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 94 — Nerve Injuries: open injury with nerve deficit (primary and secondary repair), principles of nerve repair, epineurial repair, factors influencing outcome, key points.
 [^michigan38]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 38 — Hand and Wrist Anatomy and Examination: tourniquet use.
 [^michigan40]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 40 — Tendon Injuries and Tendonitis: flexor tendon injuries (general considerations, partial lacerations, management by zones).
+[^neliganv6-9]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 9, Flexor tendon injuries and reconstruction.

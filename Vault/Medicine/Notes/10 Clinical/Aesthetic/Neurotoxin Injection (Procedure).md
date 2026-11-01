@@ -94,6 +94,8 @@ tags:
 - Mixing brand units[^janis104]
 - Injecting the forehead without the glabella → brow ptosis[^janis104]
 - Spread near the levator or zygomaticus
+- Glabella is the most common neurotoxin site[^neliganv2-8.3]
+- Inject above the "C-line" (lateral brow) to reduce brow ptosis; avoid diffusion into the zygomatics (asymmetric smile)[^neliganv2-8.3]
 
 ## Postop
 - Stay upright for a few hours; avoid rubbing the area [verify]
@@ -124,3 +126,4 @@ tags:
 - Michigan Manual 2e, Ch 32: Non-Operative Facial Rejuvenation
 
 [^janis104]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 104, Neurotoxins. Mechanism, products and dilutions, FDA dosing, contraindications, antibodies, onset and duration, injection sites and doses by area, danger zones, complications.
+[^neliganv2-8.3]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 8.3, Injectables and resurfacing techniques: Botulinum toxin/neurotoxins.

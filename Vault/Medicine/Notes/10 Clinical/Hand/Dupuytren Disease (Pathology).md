@@ -228,6 +228,8 @@ tags:
 - Normal palmar fascia = type I collagen (Grabb Ch. 98, Q1); Dupuytren tissue gains type III.[^grabb]
 - Collagenase works best on less severe MP contractures (Q3); recurrence 66% PIP vs 39% MP.[^grabb]
 - Cleland ligament is spared.[^grabb][^janis97]
+- Heritability ~80% (Danish twin study)[^neliganv6-17]
+- Collagenase or needle: ADLs next day; avoid manual work 2 weeks[^neliganv6-17]
 
 ## Attending Preferences
 ### Open Questions
@@ -249,3 +251,4 @@ tags:
 [^grabb]: Giladi AM, Daugherty T. Dupuytren Disease. In: Grabb & Smith, *Plastic Surgery,* 9th ed., Part 8, Ch. 098 — key points, basic science, epidemiology, diathesis, normal and pathologic anatomy (Table 98.1, Figures 98.1–98.5), evaluation and staging, nodule treatment, radiation, collagenase, needle fasciotomy, fasciectomy, adjuncts, outcomes and comparative outcomes; review questions 1–3. Cited studies named as printed in the chapter's reference list. (Local text: `Texts/`.)
 [^green]: Eaton C. Dupuytren Disease. In: *Green's Operative Hand Surgery*, 8th ed. Ch. 4 — Luck staging, cord patterns (Fig. 4.11), biopsy, flare reaction and CRPS, nerve injury rates, windows for correction, Table 4.2 (historical points), Table 4.3 (comparison of procedures). (Local text: `Texts/`.)
 [^janis97]: Sammer DM. Dupuytren's Disease. In: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 97 — history, demographics, diathesis, genetics, fascial anatomy and cords, examination, indications, collagenase, needle aponeurotomy, fasciotomy and fasciectomy, incisions (Fig. 97.2), PIP capsulotomy, finger ischemia, postoperative care, complications, outcomes, key points.
+[^neliganv6-17]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 17, Dupuytren’s disease.

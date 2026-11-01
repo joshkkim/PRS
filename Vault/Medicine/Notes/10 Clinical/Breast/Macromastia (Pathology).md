@@ -71,6 +71,8 @@ tags:
 ## Pearls
 - Document symptoms; the payer cares more about symptoms and resection weight than cup size
 - Smoking and high BMI raise wound complications
+- Breastfeeding after reduction: ~60% able in both pedicle groups studied (25% needed supplementation)[^neliganv5-8]
+- Tumescent: ~300–500 cc per side (~40 cc lidocaine with epinephrine per side)[^neliganv5-8]
 
 ## Related
 - Pathology: [[Gynecomastia (Pathology)]]
@@ -85,3 +87,4 @@ tags:
 - Michigan Manual 2e, Ch 36: Reduction, Augmentation, and Mastopexy
 
 [^janis54]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 54, Breast Reduction. Aesthetics and NAC measurements, pathophysiology, symptoms, gigantomastia, Kerrigan data, goals, liposuction reduction, pedicle designs.
+[^neliganv5-8]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 8, Short scar breast reduction.

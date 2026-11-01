@@ -210,6 +210,7 @@ tags:
 - Prognosis by NCS: slow CV with **normal CMAP** (demyelination) → fast recovery; conduction block → motor recovery 2–3 months after surgery; **low CMAP** (axonal) → slow, possibly incomplete; low FDI CMAP predicts grip and key pinch weakness[^greens28]
 - Nonop 2–4 months (≥3 months if CMAP normal and no block): towel roll at night (better tolerated than rigid splints), soft elbow pad up to 24 h a day, nerve gliding[^greens28]
 - Decompression = submuscular transposition (meta-analysis of 10 studies; 4-year RCT in severe disease); advanced disease: 52% resolved, 24% revised, trend toward more revision after in situ or subcutaneous[^greens28]
+- Localize by exam: FDP to the small finger and ADM weak → elbow level; check the Allen test for ulnar artery thrombosis (hypothenar hammer)[^neliganv6-21]
 
 ## Attending Preferences
 ### Open Questions
@@ -234,3 +235,4 @@ tags:
 [^optech28]: Manske MC, Ko JH. Cubital Tunnel Syndrome. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 6 Ch. 28 — definition, anatomy, pathogenesis, history and physical findings, imaging and electrodiagnostic criteria, differential diagnosis, nonoperative management, indications, in situ decompression, subcutaneous and submuscular transposition, pearls and pitfalls, postoperative care, outcomes, complications. Cited studies named as printed in the chapter's reference list.
 [^janis92]: *Essentials of Plastic Surgery* (Janis), 3rd ed. Ch. 92 — Upper Extremity Compression Syndromes: ulnar nerve anatomy, cubital tunnel syndrome (causes, diagnosis, treatment, five sites of decompression, five surgical options), recurrent cubital tunnel syndrome.
 [^greens28]: *Green's Operative Hand Surgery*, 8th ed. Ch. 28, Compression Neuropathies. Cubital tunnel pressure with flexion, wrist extension and shoulder abduction; electrodiagnostic prognosis; MABC branches; nonoperative regimen; decompression vs transposition evidence; revision outcomes.
+[^neliganv6-21]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 21, Nerve entrapment syndromes.

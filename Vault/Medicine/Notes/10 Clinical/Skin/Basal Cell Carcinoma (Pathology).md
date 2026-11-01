@@ -92,6 +92,7 @@ High risk for recurrence (BCC and SCC)[^janis20]
 - Morpheaform BCC looks like a scar and has the widest subclinical spread
 - Never close with a flap before the margin is confirmed
 - Gorlin patients: avoid radiation[^janis20]
+- Dermoscopy aids diagnosis of BCC, seborrheic keratosis, and vascular lesions; differentiate BCC from SCC, which can mimic it[^neliganv1-29]
 
 ## Related
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Melanoma (Pathology)]]
@@ -105,3 +106,4 @@ High risk for recurrence (BCC and SCC)[^janis20]
 - Michigan Manual 2e, Ch 13: Malignant Skin and Soft Tissue Lesions
 
 [^janis20]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 20. BCC epidemiology, Gorlin syndrome, recurrence risk table (NCCN), subtypes, treatment modalities, margins, Mohs indications.
+[^neliganv1-29]: *Plastic Surgery* (Neligan), 5th ed. Vol 1, Ch. 29, Benign and malignant nonmelanocytic tumors of the skin and soft tissue.

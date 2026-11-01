@@ -81,6 +81,8 @@ tags:
 - **Telephone deformity:** upper and lower thirds prominent with an overcorrected middle third [verify]
 - Overcorrection or a sharp, unnatural antihelix
 - Not addressing the lobule
+- Most common indication: prominent but normally shaped ears; many present at ~18 years when independent[^neliganv2-23]
+- Correct the upper two-thirds first, then reassess the lobule: it can become prominent afterward[^neliganv2-23]
 
 ## Postop
 - Bulky dressing; check at 1–2 days for **hematoma**
@@ -109,3 +111,4 @@ tags:
 - Michigan Manual 2e, Ch 22: Congenital Ear and Ear Reconstruction
 
 [^janis33]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 33, Prominent Ear. Ear growth, molding, aesthetic proportions, etiology, evaluation, goals, timing, techniques (Stenström, Mustardé, Furnas, conchal resection), posterior approach, suture technique.
+[^neliganv2-23]: *Plastic Surgery* (Neligan), 5th ed. Vol 2, Ch. 23, Otoplasty and ear reduction.

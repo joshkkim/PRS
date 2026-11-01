@@ -178,6 +178,8 @@ tags:
 - Counsel that a subset will need **secondary septorhinoplasty**; manage expectations before reduction.
 
 - Post-treatment deformity up to 50%.
+- The caudal septum is often injured with nasal bone fractures; if it is displaced off the anterior nasal spine, reduce it and secure with suture or wire[^neliganv3-1]
+- Synechiae: lyse and place internal nasal splints for 10–14 days[^neliganv3-1]
 
 ## Postop
 - Admit or discharge: **discharge** after a closed reduction under local or sedation; admit only for associated injuries.
@@ -229,3 +231,4 @@ tags:
 [^grabb35]: Grabb & Smith's Plastic Surgery, 9th ed., Ch. 35 — Nasal fractures: treat the same day or at 5–7 days; inspect for septal hematoma (saddle nose); pre-injury photos; local anesthesia works best in the ED before swelling, needs cooperation and an adequate block; block of infratrochlear and infraorbital nerves plus columella base, nasal floor, septum; oxymetazoline or cocaine cottonoids; Boies elevator with depth measured externally; Asch forceps for the septum; Doyle splints sutured in place (also prevent septal hematoma); Denver or thermoplastic splint for 2 weeks; >4 weeks poor candidates; rhinoplasty 6–12 months.
 [^janis35]: Janis JE, ed. *Essentials of Plastic Surgery*, 3rd ed. Ch. 35 — Nasal fractures most common facial fracture; post-traumatic deformity up to 50%; septal fractures often missed; CT unnecessary for isolated injuries; Fig. 35.5 algorithm adapted from Rohrich RJ, Adams WP. Nasal fracture management: minimizing secondary deformities. *Plast Reconstr Surg.* 2000;106:266; Figs. 35.6–35.7 elevator measurement and Goldman septal repositioning.
 [^ot]: *Operative Techniques in Plastic Surgery* — "Closed Nasal Fracture Correction." Observation for minimal deformity; reduce within 3–4 h or defer until edema resolves (7–10 days); comminuted fractures may need open reduction; supine, arms tucked, shoulder roll; pledgets of 4% lidocaine with oxymetazoline or phenylephrine on septum, middle turbinate, nasal floor for 7–10 min; 1% lidocaine with epinephrine along septum and nasal-bone undersurface plus dorsal and infraorbital blocks, limited volume; measure alar rim to nasion; Boies elevator upward and outward with external pressure; Asch/Walsham for septum; elevator along the floor to the nasopharynx; speculum exam; thermoplastic splint 1–2 weeks; ice 24 h, head elevation 48–72 h.
+[^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.

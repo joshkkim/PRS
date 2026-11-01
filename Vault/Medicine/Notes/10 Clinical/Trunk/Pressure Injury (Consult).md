@@ -68,6 +68,8 @@ tags:
 - Continence, diversion, spasm control, mobility
 - Goals of care and surgical candidacy
 - Plan: bedside debridement now, optimization targets, OR timing
+- Delay reconstruction until optimized; debride infected soft tissue and bone first[^neliganv4-16]
+- Mattresses lose pressure dispersion with the head of bed at ≥45°: limit prolonged elevation[^neliganv4-16]
 
 ## Procedure
 #### Bedside Debridement
@@ -108,3 +110,4 @@ tags:
 - Michigan Manual 2e, Ch 50: Pressure Sores
 
 [^janis66]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 66, Pressure Sores. Sites, staging, nutrition markers, osteomyelitis workup, offloading surfaces, turning, NPWT, operative timing.
+[^neliganv4-16]: *Plastic Surgery* (Neligan), 5th ed. Vol 4, Ch. 16, Pressure sores.
