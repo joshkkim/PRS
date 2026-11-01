@@ -28,6 +28,7 @@ attendings:
 - Lewis
 tags:
 - aesthetic/eyelid
+long: "[[Blepharoplasty (Procedure, Long Form)]]"
 ---
 ## Indications
 - Functional upper blepharoplasty: visually significant dermatochalasis with **superior visual field limitation** affecting reading, television, and driving; documented with **formal visual field testing**, photographs, MRD1, and levator excursion.
@@ -364,6 +365,7 @@ tags:
 > All rows from `KLBLEPHBUL` / `KLORBLEPHBUL` (surgeon: Kyle T. Lewis, MD; local, or local with IV sedation; EBL <6 mL). `CFOPBROWBLEPH` and `CFOPTARSALSTRIPCANTHOPLASTY` are resident (`CF*`) dictations and `LEBBLEPH` is signed by Michael Lebhar, MD, who is not on the attending list; all folded into [[#Steps]]. No Hoppe-labeled blepharoplasty phrase exists.
 
 ## Related
+- Long form: [[Blepharoplasty (Procedure, Long Form)]]
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Facial Paralysis (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Brow Lift (Procedure)]] · [[Congenital Nevus Excision (Procedure)]] · [[Eyelid Reconstruction (Procedure)]] · [[Facelift (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Neurotoxin Injection (Procedure)]] · [[Rhinoplasty (Procedure)]]
 - Pre-reorganization version: [[Blepharoplasty (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
