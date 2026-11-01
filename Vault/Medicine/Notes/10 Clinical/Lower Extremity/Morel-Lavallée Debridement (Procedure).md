@@ -18,6 +18,7 @@ source:
 attendings: []
 tags:
 - lower-extremity
+long: "[[Morel-Lavallée Debridement (Procedure, Long Form)]]"
 ---
 ## Indications
 **Bedside aspiration ± sclerodesis**
@@ -206,6 +207,7 @@ Postoperative items carried from the earlier version of [[Morel-Lavallée Lesion
 | Contour deformity | Residual depression or bag | Later revision or fat grafting |
 
 ## Related
+- Long form: [[Morel-Lavallée Debridement (Procedure, Long Form)]]
 - Pathology: [[Chronic Wound (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]]
 - Procedures: [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]

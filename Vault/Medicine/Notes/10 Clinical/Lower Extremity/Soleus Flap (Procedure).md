@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - lower-extremity
+long: "[[Soleus Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Middle-third tibia wounds with exposed bone, plate/nail hardware, or tendon; **open tibia fractures (Gustilo IIIB)** of the middle third.
@@ -232,6 +233,7 @@ Perforator preservation as the determinant of hemisoleus reliability: Pu.[^pumid
 | Amputation after failed salvage | — | Multidisciplinary decision |
 
 ## Related
+- Long form: [[Soleus Flap (Procedure, Long Form)]]
 - Procedures: [[Gastrocnemius Flap (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Reverse Sural Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
 - Pre-reorganization version: [[Soleus Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
