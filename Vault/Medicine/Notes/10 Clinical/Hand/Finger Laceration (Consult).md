@@ -103,7 +103,8 @@ tags:
 | Both arteries divided, finger pale | Revascularize |
 | Nail bed involved | Remove the plate, repair the bed, stent the fold |
 
-##### Partial flexor tendon laceration: The Repair Threshold Differs by Source
+##### Partial Laceration Threshold
+*Differs by source*
 - Michigan: repair if **>60%** of tendon width; leave it alone if less; repair may impair blood supply and create adhesions.[^michigan40]
 - Green's author: repair with core and circumferential suture if **>50%** of cross-sectional area; below 50%, repair or debride to prevent triggering.[^greens6]
 - Janis: >50% traditionally repaired, but lacerations up to **90%** of cross-sectional area withstand protected active motion; excise a small oblique flap that catches, and run an epitendinous suture on a larger one.[^janis80]

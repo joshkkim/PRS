@@ -29,7 +29,7 @@ tags:
 - Closed reduction of a distal radius fracture can be definitive treatment for **stable** patterns; unstable patterns need operative fixation.[^grabb88]
 
 #### Decision Making
-##### Splint vs cast (and why acute = splint)
+##### Splint vs Cast
 | | Splint | Cast |
 |---|---|---|
 | Circumference | **Non-circumferential** (accommodates swelling) | Circumferential |
@@ -73,7 +73,7 @@ tags:
 
 *Safe-position rationale: Green's Operative Hand Surgery[^safe].*
 
-##### Pressure points and nerves to pad
+##### Padding
 | Site | Structure at risk | Consequence |
 |---|---|---|
 | Olecranon / cubital tunnel | Skin, **ulnar nerve** | Pressure sore, ulnar neuropathy |

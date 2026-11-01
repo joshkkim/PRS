@@ -117,7 +117,8 @@ Techniques from Grabb Ch. 22 and Operative Techniques Part 8.[^grabb22][^optech8
 - Mark before infiltrating: epinephrine blanches the white roll and Cupid's bow.
 
 ## Steps
-#### Unilateral Repair, Fisher Anatomical Subunit (Dr. Hoppe)
+#### Unilateral Fisher Repair
+*Dr. Hoppe*
 
 1. Mark the medial element
 	- Mark the vermilion–mucosa junction on both elements.[^optech801]
@@ -179,7 +180,8 @@ Techniques from Grabb Ch. 22 and Operative Techniques Part 8.[^grabb22][^optech8
 	- Clean; Mastisol; Steri-Strips over the cutaneous closure.[^hoppelip]
 	- ⚠ A stent that compresses the columella.
 
-#### Unilateral Rotation-advancement, Millard with Mohler/Cutting Modifications
+#### Millard Rotation-Advancement
+*Mohler and Cutting modifications*
 
 1. Mark the medial element
 	- Points 1–3: Cupid's bow low point (1), non-cleft peak (2), and cleft-side peak (3) at the same distance from 1; where the white roll begins to fade.[^optech802]
@@ -237,7 +239,8 @@ Techniques from Grabb Ch. 22 and Operative Techniques Part 8.[^grabb22][^optech8
 	- Vestibular web sutures out the nasofacial groove.[^optech802]
 	- ⚠ No overcorrection: relapse.
 
-#### Bilateral Repair (Dr. Hoppe, Fisher-style with Mulliken Principles)
+#### Bilateral Repair
+*Dr. Hoppe; Fisher-style with Mulliken principles*
 
 1. Measure and mark
 	- Fisher-style bilateral markings; record each hemicolumellar base width, each half-Cupid's-bow length, and philtral height from usable prolabial skin.[^hoppebi]
@@ -285,7 +288,8 @@ Techniques from Grabb Ch. 22 and Operative Techniques Part 8.[^grabb22][^optech8
 	- Size 1 stents in both nostrils secured to the septum with 4-0 Prolene; Mastisol and Steri-Strips.[^hoppebi]
 	- ⚠ Columellar pressure necrosis.
 
-#### Bilateral Lip Adhesion (Dr. Hoppe)
+#### Bilateral Lip Adhesion
+*Dr. Hoppe*
 
 1. Mark the definitive repair first
 	- Mark and tattoo a bilateral Fisher-type repair on the prolabium and lateral elements.[^hoppeadh]
@@ -349,7 +353,7 @@ Techniques from Grabb Ch. 22 and Operative Techniques Part 8.[^grabb22][^optech8
 - Discharge readiness is functional, not temporal: the family must be able to perform lip care and the child must be **feeding adequately by mouth**.[^parenthandout]
 - Return to school or daycare at 2–3 weeks; the **first week is the roughest** (Dr. Humphries).
 
-##### Service protocol: The Actual Numbers
+##### Service Protocol
 
 | Domain | Protocol |
 |---|---|
@@ -368,7 +372,7 @@ Techniques from Grabb Ch. 22 and Operative Techniques Part 8.[^grabb22][^optech8
 
 Protocol from `CLEFTPROTOCOL` / `HOPPEPATHWAYCLEFTLIP`.[^cleftprotocol]
 
-##### No-no (elbow restraint) mechanics: What to Teach the Parents
+##### Arm Restraints
 - Remove every 2 hours while the child is awake and **range the elbow** through full flexion/extension to preserve motion.[^parenthandout]
 - Do not wrap them tightly. Inspect the arm skin frequently for **redness or pressure injury** from the restraint.
 - They may be **removed entirely while a parent is directly watching the child**.
@@ -385,7 +389,8 @@ Protocol from `CLEFTPROTOCOL` / `HOPPEPATHWAYCLEFTLIP`.[^cleftprotocol]
 - After adhesion: conformers are cleaned and replaced daily by parents and upsized over the months until definitive repair.[^optech804]
 - Keep the lip **out of direct sunlight for several months**; scars mature over **12–18 months**; massage and silicone once healed.
 
-##### Dehydration: The Most Common Reason a Family Should Call
+##### Dehydration
+*Most common reason a family should call*
 - Expect the child to drink **somewhat less on the day of surgery** but to return to normal feeding **within 6–8 hours**.[^parenthandout]
 - Call for: refusal to drink, fewer wet diapers (an infant under 6 months should not go longer than 4–6 hours without urinating), a child who is difficult to soothe or appears weak, or few/no tears when crying.
 

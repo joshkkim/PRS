@@ -43,7 +43,7 @@ tags:
 - "Rule of 10s" applies to *lip* repair, **not** palate; palate timing is driven by **speech-development milestones**, not weight/age/Hgb thresholds.
 
 #### Decision Making
-##### Veau classification (the exam-tested system)
+##### Veau Classification
 
 | Veau | Cleft | Key point |
 |---|---|---|
@@ -197,7 +197,8 @@ tags:
 - 22q11.2 deletion: highest VPI risk; **medialized internal carotids**: image before a pharyngeal flap.
 
 ## Postop
-##### Discharge protocol: Dr. Hoppe (`HOPPEINSTRUCTIONSPALATE`, `CFDCPALATOPLASTY`)
+##### Discharge Protocol
+*Dr. Hoppe · Service phrases:* `HOPPEINSTRUCTIONSPALATE`, `CFDCPALATOPLASTY`
 - Diet: POD 0 liquid diet → POD 1 full liquids/soft × 3 weeks; may breastfeed on POD 0; parent may spoon-feed (tip of spoon only) or bottle-feed per routine; may drink from a cup. No straws, forks, or fingers in mouth at any time; pacifier OK.
 - Antibiotics: in-house only.
 - Activity: **elbow (arm) restraints at all times × 2 weeks when unsupervised**, then **nights only × 1 more week**; may sleep on back or side; may use an infant seat.
@@ -206,7 +207,7 @@ tags:
 - Dispo: **admit overnight, discharge POD 1** if meeting SPIT criteria; **follow-up in 3 weeks**.
 - Return precautions: fever >100.4 °F, increased pain, redness or drainage, abnormal swelling, nausea or vomiting → call and go to the ED.
 
-##### Inpatient orders: What to Actually Write
+##### Inpatient Orders
 
 - The overnight inpatient stay after a palatoplasty succeeds or fails on four order sets: **analgesia**, **fluids**, **restraints**, and **diet**.
 - Write all four before leaving the PACU.

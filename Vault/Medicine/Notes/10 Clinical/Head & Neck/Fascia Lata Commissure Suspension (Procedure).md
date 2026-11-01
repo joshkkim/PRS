@@ -47,7 +47,7 @@ tags:
 - Sunnybrook Facial Grading System: a **100-point** scale assessing resting symmetry, voluntary movement, and synkinesis; more granular and more responsive to change. **Composite = voluntary movement score (total × 4) − resting symmetry score (total × 5) − synkinesis score** (`HUMPHRIESFACIALNERVE`).
 - eFACE and the patient-reported **Facial Clinimetric Evaluation (FaCE)** score: modern clinician-graded and patient-reported instruments.
 
-##### Static versus dynamic: The Decision
+##### Static vs Dynamic
 > [!info] Where static suspension fits
 > - Static procedures are an essential tool but should not be used instead of dynamic solutions (reinnervation, local or free functional muscle transfer). They are **adjuncts**, and are most useful in **long-standing flaccid facial paralysis**.
 > - In **acute or subacute paralysis** where reinnervation is planned, static support may serve as a **bridge** while reinnervation takes effect; the decision depends on surgeon experience, patient understanding and compliance, and which facial subunit is at issue (corneal protection has the lowest threshold).
@@ -65,7 +65,7 @@ tags:
 | ePTFE (Gore-Tex) | Off-the-shelf, minimal stretch | **Extrusion and infection risk**; foreign body in a mobile field |
 | **Suture suspension alone** (multivector, Keith needle, PTFE pledget at the orbital rim) | Minimal morbidity, quick | **Relapses early**; suitable only for the frail or as a temporizing measure |
 
-##### Choosing the vectors and insertion points
+##### Vectors and Insertion
 The most common construct uses **three strips or three arms of a single strip**:
 
 | Insertion point | Purpose | Vector |
@@ -78,11 +78,11 @@ The most common construct uses **three strips or three arms of a single strip**:
 
 **Alternative splits described:** Klebuc divides the graft into **three segments for the upper lip, commissure, and lower lip**;[^klebuc] Janis splits the **inferior portion into upper- and lower-lip extensions that run to the lip midline** and are sutured to orbicularis oris there.[^janis47]
 
-##### Over versus under the zygomatic arch
+##### Over vs Under the Arch
 - Over the arch: simpler and quicker; the fascia lies subcutaneously across the arch. Risk of a **palpable or visible band or bulge** over the arch, particularly in thin patients.
 - Under the arch, through Bichat's buccal fat pad (retrozygomatic tunnel): a deeper, smoother course with better contour; technically more demanding and closer to the deep facial structures. This is the route favored when contour matters or when a **free functional muscle transfer** occupies the subcutaneous plane.
 
-##### Related static procedures to consider in the same setting
+##### Adjunct Static Procedures
 - Brow: paralytic brow ptosis is the rule even after reinnervation, because the frontal branch does not recover reliably. Direct brow lift is generally the most effective and durable solution outside the very young. Perform the brow lift late; after reinnervation is complete and after all other periorbital procedures; because too aggressive or too early a brow lift worsens paralytic lagophthalmos and puts the cornea at risk.
 - Upper eyelid: gold or platinum weight. A postseptal, supratarsal position (secured to the cranial tarsal plate caudally and to the levator aponeurosis cranially, then covered with postseptal fat) has lower extrusion, better camouflage, less awake ptosis, and possibly less diplopia than the traditional pretarsal position.
 - Lower eyelid: the requirements for any technique are; (1) elevate both the medial and lateral lid without lateralizing the medial punctum, (2) maintain lid apposition to the globe, (3) elevate the mid lower lid to 1–2 mm cranial to the lower limbus, (4) address excess horizontal lid length, and (5) preserve lid aesthetics. Lateral canthoplasty suits younger patients without horizontal excess; tarsal strip is indicated with horizontal excess (older patients) but should be used cautiously if the medial punctum is already lateralized; a fascia lata sling: tunnelled under the orbicularis just caudal to the lid margin between the medial and lateral canthal ligaments, tied circumferentially around the medial canthal ligament and secured to the lateral orbital rim; provides both medial and lateral support without lateralizing the punctum, alone or combined with a tarsal strip.[^sanchez]
@@ -297,7 +297,7 @@ The most common construct uses **three strips or three arms of a single strip**:
 - Thigh dressing changed at 48 h; **drain out when output is low**; **sutures or staples out at 10–14 days**.
 - Scar care from ~3 weeks; silicone, massage of the incision lines only (not the suspended tissue), sun protection.
 
-##### Monitoring and early warning signs
+##### Monitoring
 | Sign | Meaning | Action |
 |---|---|---|
 | **Sudden loss of commissure elevation** in the first weeks | **Suture pull-through** at the modiolus | Urgent review; re-exploration and re-fixation |

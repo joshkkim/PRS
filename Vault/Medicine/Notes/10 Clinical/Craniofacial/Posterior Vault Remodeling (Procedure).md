@@ -96,7 +96,8 @@ tags:
 - Grabb's Ch. 26 senior author prefers **supine on a cerebellar head holder** for open vault work; full cranial exposure by turning the head, avoiding prone complications.[^gs26]
 
 ## Steps
-#### Posterior Vault Distraction Osteogenesis (PVDO): `OPNOTEPVDO`
+#### PVDO
+*Service phrases:* `OPNOTEPVDO`
 
 1. Open the coronal incision
 	- Incise the marked stealth coronal incision.
@@ -144,7 +145,7 @@ tags:
 	- Dry sterile dressing to head and neck; recover in the **ICU**.
 	- ⚠ Tension over the device: scalp breakdown and exposure during distraction.
 
-#### Open Posterior Vault Remodeling (PVR)
+#### Open PVR
 
 1. Position and incise
 	- Prone (or supine on a cerebellar head holder); **coronal wavy/zig-zag incision**.
@@ -217,7 +218,8 @@ tags:
 - Imaging: PA/lateral skull X-ray **POD 1**, then **every Monday** during distraction (then on clinic days).
 - Dispo: PICU; floor POD 1 if midnight labs are stable; home POD 4–5; weekly follow-up during distraction; book distractor removal 8 weeks after the end of distraction.
 
-##### Open PVR: `CKPOCPVR` (service Protocol)
+##### Open PVR
+*Service phrases:* `CKPOCPVR`
 - Diet as tolerated; Ancef × 72 hours; head wrap down POD 2, then bacitracin BID; JP stripped, recorded, and emptied q4h on bulb suction, usually out before discharge.
 
 ##### Monitoring and warning signs

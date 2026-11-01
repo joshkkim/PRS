@@ -35,7 +35,7 @@ tags:
 - Timing: elective, after imaging and after embolization or sclerotherapy where planned. Postpone resection until **≥6 months of age** where possible to reduce anesthetic risk.[^optech21]
 
 #### Decision Making
-##### Tumor vs malformation, slow- vs fast-flow
+##### Tumor vs Malformation
 
 | Category | Prototype | Behavior | Flow |
 |---|---|---|---|
@@ -45,7 +45,8 @@ tags:
 
 - Handheld Doppler at the bedside sorts flow: fast-flow = infantile hemangioma, congenital hemangioma, kaposiform hemangioendothelioma, AVM; slow-flow = capillary, lymphatic, venous malformation.[^optech21]
 
-##### The four major tumors and four major malformations (Grabb Table 25.1)
+##### Major Tumors and Malformations
+*Source:* Grabb Table 25.1
 
 | Lesion | Mutation | Treatment |
 |---|---|---|

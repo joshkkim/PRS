@@ -33,7 +33,8 @@ tags:
 - Diagnostic uncertainty: any lesion that cannot be confidently called benign (e.g., pyogenic granuloma vs amelanotic melanoma, keratoacanthoma vs SCC) gets a full-thickness excisional biopsy.[^gs17]
 
 #### Decision Making
-##### CMN size categories (projected adult size)
+##### CMN Size
+*Projected adult size*
 | Category | Greatest dimension |
 |---|---|
 | Small | < 1.5 cm |
@@ -53,7 +54,7 @@ tags:
 | Large or giant; like-for-like skin needed | **Tissue expansion** of adjacent skin, then excision and advancement: often several cycles, with real morbidity[^gs24] |
 | No usable adjacent laxity | **Skin graft** or local flap |
 
-##### Common skin lesions: What to Do with Them
+##### Common Skin Lesions
 
 | Lesion | Key feature | Treatment |
 |---|---|---|

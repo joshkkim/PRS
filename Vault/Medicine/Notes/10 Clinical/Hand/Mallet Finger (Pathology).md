@@ -118,7 +118,7 @@ tags:
 - Indications: **Doyle IVC** (fragment > ~50% articular surface **with volar DIP subluxation**), open injuries (Doyle II/III), irreducible fractures, and selected chronic/failed cases.
 - Options: **extension-block K-wire pinning** (Ishiguro technique) for the subluxating bony mallet; open repair/tenodermodesis or reconstruction (e.g., **Fowler central-slip tenotomy** for chronic swan-neck); DIP arthrodesis for salvage.
 
-##### Transarticular pin as an internal splint
+##### Transarticular Pin
 - For the patient who cannot wear a splint (the surgeon in Grabb Q1).[^grabb]
 - 0.045- or 0.035-in. K-wire across the DIP in extension, buried; 0.062 for a large finger or thumb.[^green]
 - Oblique beats axial: a wire through the far cortex of the middle phalanx can be retrieved if it breaks.[^green]

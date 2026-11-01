@@ -159,7 +159,7 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 - Magnification: loupes for the neurovascular dissection.
 
 ## Steps
-#### Bedside: Revision Amputation of a Demarcated Stump
+#### Bedside: Demarcated Stump
 
 1. Confirm before you touch anything
 	- Re-confirm the level against the demarcation line, not against the consent form. Tissue declares itself over days; the plan may be stale.
@@ -227,7 +227,7 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 	- If the tip blanches, the dressing comes off now and goes back on looser.
 	- ⚠ Documenting the pre-dressing exam and walking away.
 
-#### Operating room: Revision or Ray Amputation
+#### OR: Revision or Ray Amputation
 
 1. Position and time out
 	- Supine, arm on a hand table, surgeon seated on the axillary side.
@@ -351,7 +351,7 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 - 6 weeks: assess stump maturity, sensitivity, function; screen for neuroma and cold intolerance.
 - Expect **return to work around 7 weeks** on average after revision amputation at or distal to the DIP.[^wang]
 
-##### Early warning signs to teach the patient
+##### Warning Signs for Patient
 - Spreading redness, fever, or new purulent drainage → infection.
 - Pain that **increases** after day 3 rather than decreasing → infection, hematoma, or a constricting dressing.
 - The stump turning dark → necrosis.

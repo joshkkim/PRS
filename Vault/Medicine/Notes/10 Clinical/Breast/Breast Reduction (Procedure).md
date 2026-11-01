@@ -248,7 +248,8 @@ tags:
 - Counsel that **sensation changes may persist**; **review final pathology** with the patient.
 - Small skin revisions after vertical reductions at **6–12 months**.[^grabb63]
 
-##### Dr. Humphries: Postoperative Instructions (`HUMPBBR`, `HUMPBBRFNG`)
+##### Dr. Humphries: Postop
+*Service phrases:* `HUMPBBR`, `HUMPBBRFNG`
 - PECS block with liposomal bupivacaine lasts ~24–48 h.
 - Scheduled ibuprofen 600 mg and acetaminophen 650 mg q6h, staggered; **3 doses of oxycodone 5 mg** only.
 - No postoperative antibiotics; Zofran as needed; **scopolamine patch 72 h**.

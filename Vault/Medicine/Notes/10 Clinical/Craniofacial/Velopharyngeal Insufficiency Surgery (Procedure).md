@@ -127,19 +127,20 @@ tags:
 - Bovie electrocautery on the field before the first cut; buccinator and pharyngeal wall bleed, and the retromolar region is no place to chase bleeding with pressure.
 - Local anesthetic: 50:50 1% lidocaine with epinephrine and 0.25% Marcaine, infiltrated on the field into the soft palate and each planned flap before incision; allow ~7–10 minutes for full epinephrine effect.
 
-##### Dr. Hoppe: Palatal and Buccal Setup (`OPNOTEBUCCALFLAPS`)
+##### Dr. Hoppe: Buccal Flap Setup
+*Service phrases:* `OPNOTEBUCCALFLAPS`
 - Dingman placed and the palate formally inspected and documented (characteristically **"very short"** in this population).
 - Transverse release incision **designed before infiltration**.
 - Local into the soft palate first, then into each buccal flap immediately before elevating it.
 
-##### Dr. Hoppe: Stage-2 Division Setup
+##### Dr. Hoppe: Stage 2 Setup
 - Local anesthetic opened onto the sterile field and drawn up under direct vision once the gag is seated and the pedicles are visible, rather than injected off the field; stage 2 is short enough that an off-field injection wastes the epinephrine window.
 - Betadine prep; Elastikon on the tube; bed turned; Bovie on the field: in that order.
 
 ## Steps
 *Eight operations share this page. Track A (buccal myomucosal lengthening) and Track B (pedicle division) are written to full depth; the others follow the same format.*
 
-#### Palatal Lengthening with Double-opposing Buccal Myomucosal Flaps: Stage 1
+#### Buccal Flaps: Stage 1
 
 1. Expose and inspect the palate
 	- Seat the Dingman gag with a tongue blade that clears the RAE tube.
@@ -200,7 +201,7 @@ tags:
 	- Extubate with the airway inspected.
 	- ⚠ A forgotten throat pack.
 
-#### Second-stage Division of the Buccal Flap Pedicles
+#### Buccal Flaps: Stage 2
 
 1. Decide whether division is needed
 	- Divide at about 1 month, and only "if deemed necessary"; the pedicle bridging the retromolar/alveolar region tethers the velum, interferes with occlusion or hygiene, restricts opening, or bulks the lateral palate. Single-stage and "no-bridge" variants exist to avoid this operation.[^termanini]
@@ -230,7 +231,8 @@ tags:
 	- ⚠ Residual tether you would have caught on a final check.
 	- *[verify: an intraoral "delay"/clamp test before division is described in tubed-pedicle surgery generally but is not standard for buccal myomucosal flaps; Grabb & Smith specifies only the ~1-month interval.]*
 
-#### Furlow Double-opposing Z-plasty (palatal Re-repair / Conversion Furlow)
+#### Furlow Re-Repair
+*Conversion Furlow*
 
 1. Design
 	- Medial incisions along the palatal tissue from the alveolar region to the tip of the uvula.
@@ -267,7 +269,8 @@ tags:
 	- Close oral mucosa.
 	- ⚠ Choosing IVV for a short velum; use Furlow when length is also lacking.
 
-#### Superiorly Based Posterior Pharyngeal Flap (Argamaso, Unlined)
+#### Pharyngeal Flap (Argamaso)
+*Superiorly based, unlined*
 
 1. Plan the flap and the ports
 	- Stay stitch in the uvula.
@@ -288,7 +291,8 @@ tags:
 	- Leave the oral surface raw and the donor site open (unlined technique).
 	- ⚠ A coiled flap: a midline plug that obstructs without closing.
 
-#### Hogan-style Lined Posterior Pharyngeal Flap
+#### Pharyngeal Flap (Hogan)
+*Lined*
 
 1. Raise the pharyngeal flap
 	- Design and elevate as in Track E.
@@ -303,7 +307,8 @@ tags:
 	- Size the ports deliberately; Hogan's "lateral port control."
 	- ⚠ Ignoring port size: the lining does not rescue a mis-sized port.
 
-#### Sphincter Pharyngoplasty: Orticochea (three Ports)
+#### Orticochea Pharyngoplasty
+*Three ports*
 
 1. Raise the pillar flaps
 	- Elevate both posterior tonsillar pillars (palatopharyngeus) caudal to cranial.
@@ -315,7 +320,8 @@ tags:
 	- Medialize the pillar flaps and inset their caudal tips into the central flap, just below the adenoid at the presumptive level of closure.
 	- ⚠ Insetting too low: below the level of closure, where it bulks without sealing.
 
-#### G2. Sphincter pharyngoplasty: Hynes (one Central Port)
+#### Hynes Pharyngoplasty
+*One central port*
 
 1. Raise long pillar flaps
 	- Dissect each pillar further cranially, almost to the Eustachian tube orifice, including tissue posterior to the palatopharyngeus.
@@ -361,7 +367,8 @@ tags:
 - 22q11.2 (velocardiofacial/Shprintzen): conotruncal cardiac defect, thymic hypoplasia/immunodeficiency, hypocalcemia from hypoparathyroidism, submucous cleft, learning/psychiatric disease, platybasia, medially displaced carotids: MRA before pharyngeal surgery. Kabuki syndrome also has carotid medialization.
 
 ## Postop
-##### Protocol: Palate and Pharyngeal Flap (`HOPPEINSTRUCTIONSPALATE`, `HOPPEINSTRUCTIONSPOSTERIORPHARYNGEALFLAP`, `HOPPEPATHWAYPHARYNGEALFLAP`, `CFDCPHARYNGEALFLAPS`)
+##### Pharyngeal Flap Protocol
+*Service phrases:* `HOPPEINSTRUCTIONSPALATE`, `HOPPEINSTRUCTIONSPOSTERIORPHARYNGEALFLAP`, `HOPPEPATHWAYPHARYNGEALFLAP`, `CFDCPHARYNGEALFLAPS`
 - Diet: POD 0 liquids → POD 1 full liquids/soft, continued 3 weeks. No straws, forks, or fingers in the mouth at any time; a pacifier is permitted after palate surgery.
 - Restraints (palate): elbow ("no-no") restraints **at all times when unsupervised for 2 weeks, then at night for 1 more week**.
 - Peridex swish-and-spit **4 times daily** (after meals and at bedtime) after pharyngeal flap.

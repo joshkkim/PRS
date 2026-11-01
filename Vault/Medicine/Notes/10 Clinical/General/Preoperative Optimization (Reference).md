@@ -33,7 +33,8 @@ tags:
 
 ## Indications
 #### Decision Making
-##### ASA physical status (Grabb Table 13.1)
+##### ASA Class
+*Source:* Grabb Table 13.1
 | ASA | Definition | Examples |
 |---|---|---|
 | I | Healthy | — |
@@ -50,7 +51,7 @@ tags:
 ##### 5-factor modified frailty index
 - One point each: **hypertension, diabetes, COPD, CHF, functional dependence** (0–5; higher = more complications).[^grabb13]
 
-##### Caprini (2005): The VTE Decision
+##### Caprini Score
 | Points | Examples (Grabb Table 13.2) |
 |---|---|
 | 1 | Age 41–60, minor surgery, **BMI >25**, varicose veins, swollen legs, **OCPs or HRT**, pregnancy or ≤1 month postpartum, recent major surgery, COPD, CHF, sepsis |

@@ -51,7 +51,7 @@ tags:
 - Total autologous fat reconstruction: serial sessions (± external pre-expansion) to build a mound without an implant, in selected patients.
 - Cosmetic augmentation (composite with implant, or hybrid): technique-dependent, staged, modest per-session gains.
 
-##### Indications by type of reconstruction
+##### Indications by Reconstruction
 
 | Reconstruction | What fat grafting is treating |
 |---|---|
@@ -67,7 +67,7 @@ tags:
 ##### Breast reconstruction: Source
 - Grabb & Smith gives secondary fat grafting for breast reconstruction its own chapter (**Part 6, Ch. 71**), the principal source for the breast-reconstruction subsections throughout this page.[^gs71]
 
-##### Harvest and processing: What the Evidence Supports
+##### Harvest and Processing
 
 - No harvest method has been shown clinically superior. Across comparative studies of cell counts, viability, adipogenic potential, and in vivo retention, **no clinically significant differences** between harvesting methods have been demonstrated.[^gs71]
 - Cannula size at harvest: viability is greatest with **larger liposuction cannulas (4–6 mm)** versus small (2 mm), and this does translate to improved in vivo retention.[^gs71]
@@ -82,7 +82,7 @@ tags:
 
 - Minimal-manipulation rules, CAL/IDE, and flash-freezing per Grabb & Smith Ch. 71.[^gs71]
 
-##### Donor-site strategy in the thin reconstructive patient
+##### Donor Site in Thin Patients
 
 - This is the planning problem unique to breast reconstruction: the patients who most need fat are frequently the ones with least of it, and the sites are a finite resource across a multi-session course.
 
@@ -96,7 +96,8 @@ tags:
 
 - Overgrafting and donor-site-preservation rules per Grabb & Smith Ch. 71.[^gs71]
 
-##### Preconversion ("preemptive") fat grafting before a plane change
+##### Preconversion Grafting
+*Preemptive grafting before a plane change*
 
 - A patient converting from a subpectoral to a prepectoral pocket presents a specific trap: the flap was put under muscle in the first place **because it was thin**, expansion has thinned it further, and the conversion operation itself opens the subcutaneous plane; which means you **cannot reliably fat graft at the time of conversion**, because the recipient bed has just been disrupted.[^gs71] The solution is to graft **first**:
 
@@ -112,7 +113,7 @@ tags:
 - Adding fat grafting to implant exchange plus capsular release materially improves the outcome. Of 48 breasts with post-irradiation capsular contracture treated by exchange with capsular release, 72.9% achieved long-term resolution overall; fat grafting raised resolution to ~86% when used initially and consecutively. 12.5% were offered a further round of grafting and 14.5% were ultimately offered autologous reconstruction for lack of improvement.[^haran]
 - Expect the worst retention here: **fat necrosis occurs around 34% of the time in the setting of radiation**.[^gs71]
 
-##### Off-the-shelf adipose allograft: Why It Is Not Yet an Answer Here
+##### Adipose Allograft
 
 - A decellularized injectable adipose allograft (e.g.
 - **Renuva**) preserves the extracellular matrix as a scaffold for cellular repopulation and vascularization, conceptually analogous to acellular dermal matrix.
@@ -132,7 +133,7 @@ tags:
 > - Gluteal region: the **inferior/superior gluteal veins** in the deep/intramuscular plane can be cannulated → **macroscopic fat embolism → fatal pulmonary embolism**. Keep the cannula **subcutaneous, angled up/tangential**, always moving, with a **larger-bore blunt cannula**.
 > - Anywhere: inject **on withdrawal**, never a stationary bolus into a vessel.
 
-##### Why this is not the same operation as facial or aesthetic grafting
+##### Not Facial Grafting
 
 The variable that governs everything is **recipient-bed compliance and thickness**, and in breast reconstruction it differs wildly across the four beds you will actually meet:
 
@@ -143,7 +144,7 @@ The variable that governs everything is **recipient-bed compliance and thickness
 | Irradiated tissue | Fibrotic, poorly vascularized, low compliance | Highest fat-necrosis rates; the regenerative rationale is strongest here and the retention worst |
 | Lumpectomy scar / BCT bed | Tethered and non-compliant at the scar itself | **Release the scar, then layer around it**: see below |
 
-##### The physiology that sets the volume ceiling
+##### Volume Ceiling
 
 - A spherical fat graft is conventionally described as having **three zones** determined by distance from the nearest microvasculature: an outer **surviving zone** with sufficient oxygen delivery, an inner zone of **central necrosis**, and between them a **zone of regeneration** where adipocytes are lost to hypoxia and replaced either by adipose-derived stem cell differentiation **or by fibrosis**.
 - Maximizing take therefore means minimizing the fraction of every graft parcel that lies in a necrotic zone; the mechanistic argument for small parcels rather than a stylistic preference.
@@ -277,7 +278,8 @@ The variable that governs everything is **recipient-bed compliance and thickness
 - (Breast reconstruction) the interval between sessions is ≥ 3 months; long enough for the graft to incorporate undisturbed and for retention to be judged honestly before planning the next harvest.[^gs71]
 - (Breast reconstruction) the nodule algorithm belongs in the discharge conversation: a lump found in the first weeks is managed with gentle massage; a lump still present beyond 3 months gets imaging before anything else. Tell the patient this before she finds one.[^gs71]
 
-##### Service discharge instructions: Breast Fat Grafting with Abdominal Harvest (`PBDCFATGRAFTING`)
+##### Discharge Instructions
+*Breast fat grafting with abdominal harvest · Service phrases:* `PBDCFATGRAFTING`
 > [!note] Sourcing
 > Service discharge phrase `PBDCFATGRAFTING` in `SmartPhrases.pdf` (breast recipient, abdominal donor). Author-tag is a note-writer prefix, not a confirmed attending.
 
@@ -306,7 +308,7 @@ The variable that governs everything is **recipient-bed compliance and thickness
 - (Rare, fatal) fat embolism: notably gluteal augmentation.
 - (Breast) imaging changes: benign fat necrosis/oil cysts/calcification on mammography/US/MRI. Most are BI-RADS 2 (lucent-centered/"eggshell" calcifications, oil cysts); indeterminate/suspicious lesions warrant short-interval follow-up or core biopsy; grafting must not be allowed to mask a recurrence.
 
-##### The palpable nodule after grafting: The Algorithm
+##### Palpable Nodule
 
 1. Immediate postoperative period, soft and non-tender → **gentle massage** for contour; reassess.
 2. Persistent beyond ~3 months in a patient with a cancer history → **imaging first**. Ultrasound of the area, with **ultrasound-guided biopsy** for diagnosis.
@@ -316,7 +318,7 @@ The variable that governs everything is **recipient-bed compliance and thickness
 
 **any palpable abnormality after breast cancer treatment warrants diagnostic consideration to rule out recurrence**; exactly as it would if the patient had never been grafted. Fat grafting does not raise the recurrence risk; it raises the number of benign things you must prove are benign.[^gs71]
 
-##### Complication rates: The GRAFT Registry
+##### GRAFT Registry Rates
 
 - The **General Registry of Autologous Fat Transfer (GRAFT)**, launched by ASPS and the Plastic Surgery Foundation in October 2015, is the prospective dataset behind the current complication figures; **7052 procedures from 247 plastic surgery practices** in the first analysis:[^kaur]
 

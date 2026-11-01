@@ -86,7 +86,7 @@ tags:
 	- ⚠ Tethers the common FDP belly → **quadriga** (adjacent fingers lose flexion)
 6. Close skin loosely with nonabsorbable or chromic suture; nonadherent dressing
 
-#### Part Care for Possible Replant
+#### Replant Part Care
 - Clean gently, wrap in **saline-moistened gauze**, sealed bag, bag on **saline-ice bath (4°C)**[^michigan41]
 - ⚠ Never put the part directly on ice; freezing is worse than warm ischemia[^michigan41]
 

@@ -43,7 +43,8 @@ tags:
 | Smooth vs textured | **Smooth** dominates in the US after BIA-ALCL: natural mobility, low wrinkling; settles with the breast. **Textured**: more pocket stability, less lower-pole stretch; **BIA-ALCL** association[^grabb62] |
 | Nanosurface (Motiva) | Behaves as smooth; very low contracture, more lower-pole expansion; not US-available at Grabb's writing[^grabb62] |
 
-##### Nipple-to-fold requirement (smooth round implants)
+##### Nipple-to-Fold
+*Smooth round implants*
 | Base / volume | N-IMF on stretch needed |
 |---|---|
 | 11 cm / 200 mL | 7 cm |

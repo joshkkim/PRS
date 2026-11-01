@@ -136,7 +136,7 @@ tags:
 - Postoperative diplopia from swelling → patching while it resolves.[^gs35]
 - Definitive operative technique: see [[Facial Fracture ORIF (Procedure)|Craniomaxillofacial Fracture Open Reduction and Internal Fixation]].
 
-##### Principles that decide the result
+##### Key Principles
 - Vision first. *Failure:* a missed globe or optic-nerve injury, or a retrobulbar hematoma, ends in permanent vision loss.
 - Treat pediatric entrapment as an emergency. *Failure:* muscle ischemia → fibrosis → permanent diplopia.
 - Decide on volume restoration within the 2-week window. *Failure:* cicatricial healing makes late enophthalmos correction harder.

@@ -40,7 +40,7 @@ tags:
 - Coverage of **exposed hardware, great vessels, or osteoradionecrosis** in the chest/neck.
 
 #### Decision Making
-##### Sternal wound complications: The Timing Classification
+##### Sternal Wound Timing
 | Type | Timing | Findings | Treatment |
 |---|---|---|---|
 | Type 1 | **First few days** after sternotomy | **Mild erythema with serosanguinous incisional drainage**; no purulence | **Conservative**: local wound care and oral antibiotics |
@@ -49,14 +49,14 @@ tags:
 
 *(Timing classification as presented in Grabb & Smith Ch. 108; commonly attributed to Pairolero and Arnold.)*[^gs108]
 
-##### Deep sternal wound infection: The Operative Algorithm
+##### DSWI Algorithm
 1. Debride to healthy bleeding tissue; all nonviable bone, muscle, cartilage, and soft tissue. **Remove every indwelling sternal wire and any other hardware**; retained wire is a biofilm scaffold.
 2. Culture the fluid, the soft tissue, and the bone separately, and treat by culture with ID input.
 3. If grossly infected, temporize with NPWT and stage the reconstruction rather than closing over contamination.
 4. Reconstruct up the ladder: locoregional first. The **pectoralis major is the workhorse**.
 5. Stabilize the sternum only for a specific mechanical indication. There is **no consensus**; most reconstructive surgeons prefer **soft-tissue flaps alone** because plates are foreign bodies in a formerly infected field. **Sternal stabilization is reserved for instability of the sternomanubrial or sternoclavicular joints**, which destabilizes the shoulder and upper extremity. (Studies report less long-term pain with stabilization, against a real concern for recurrent infection.)
 
-##### Flap options for the sternum and anterior chest
+##### Sternal Flap Options
 | Flap | Pedicle / type | Niche | Caveat |
 |---|---|---|---|
 | Pectoralis major advancement | **Thoracoacromial** (pectoral branch); **Mathes–Nahai V** | **Workhorse**; covers the **superior two-thirds**; bilateral for large defects | Needs the humeral insertion released for real medial excursion |
@@ -66,7 +66,7 @@ tags:
 | Latissimus dorsi | **Thoracodorsal**: **Mathes–Nahai V** | Large lateral chest wall defects; salvage when pectoralis is unavailable | Repositioning; donor seroma is common |
 | Free tissue transfer | Various | Exhausted locoregional options | Recipient vessels in a re-do chest are scarce; needs monitoring and expertise |
 
-##### Pectoralis major in head and neck reconstruction
+##### Head and Neck Use
 - Why it persists in the free-flap era: it is **one-stage, in the same field, does not need microsurgery, and tolerates a hostile neck** (irradiated, vessel-depleted, previously dissected).
 - Best indications: salvage after free-flap failure, pharyngocutaneous fistula repair, carotid coverage after neck dissection or in an irradiated neck, oral/oropharyngeal lining, and coverage of exposed mandibular hardware or osteoradionecrosis.
 - Design points: the skin paddle sits over the inferomedial muscle, ideally within the inframammary fold in women; the flap tunnels over the clavicle into the neck (a subcutaneous tunnel wide enough not to compress the pedicle; a common cause of congestion).
@@ -128,7 +128,7 @@ tags:
 - Arm position differs by source: Operative Techniques (chest wall) tucks the arm on the harvest side so the muscle is not on stretch and the humeral insertion is reachable, with the opposite arm out; Operative Techniques (sternal debridement) abducts both arms on boards.[^optech51][^optech52]
 
 ## Steps
-#### Sternal Debridement and Bilateral Pectoralis Major Advancement
+#### Sternal Debridement and Pec Advancement
 
 1. Confirm the setup with cardiac surgery
 	- Cardiothoracic surgery evaluated and available; standby for re-entry bleeding; discuss groin prep or bypass if the heart or grafts are exposed.[^optech52]
@@ -196,7 +196,8 @@ tags:
 	- Mepilex and a chest binder; biopatch and Tegaderm at drain sites.
 	- ⚠ A binder so tight it compresses a unilateral rotation flap pedicle.
 
-#### Pectoralis Major Turnover Flap (IMA Perforators Intact)
+#### Pec Turnover Flap
+*IMA perforators intact*
 
 1. Confirm the IMA is intact on that side
 	- Read the cardiac operative note for IMA harvest.
@@ -235,7 +236,7 @@ tags:
 	- Drains above and below the muscle, off the right ventricle; layered closure as in Track A.[^optech51]
 	- ⚠ An undrained donor space: seroma.
 
-#### Pedicled Pectoralis Major Myocutaneous Flap to the Head and Neck
+#### Pedicled Pec to Head and Neck
 
 1. Measure reach
 	- Mark the pedicle: a line from the **acromioclavicular joint (or acromion) to the xiphoid**.[^optech347]
@@ -334,7 +335,7 @@ tags:
 - Sudden swelling with rising drain output or a falling hematocrit → **hematoma**; return to the OR.
 - Saliva in the neck drain (head/neck cases) → **pharyngocutaneous fistula**.
 
-##### Head and neck (Track C)
+##### Head and Neck (Track C)
 - Chest and neck drains out at <30 mL/24 h; compression for prolonged output, but never over the pedicle.[^optech347]
 - Ipsilateral arm: passive motion at 1–2 days, progressive active motion at 7–10 days, unrestricted at 4–6 weeks.[^optech347]
 - NPO 7–10 days on tube feeds; saline or chlorhexidine mouth rinses; **contrast swallow** before liquids, then soft diet; swallow therapy.[^optech347]

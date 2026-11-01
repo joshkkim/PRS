@@ -26,7 +26,8 @@ tags:
 - Symptomatic or enlarging inguinal or femoral hernia; pediatric inguinal hernia (patent processus vaginalis) [verify: indications summarized from the parent page]
 
 ## Steps
-#### Adult Open Inguinal Hernia Repair (tension-free Mesh)
+#### Adult Open Repair
+*Tension-free mesh*
 
 1. Mark
 	- Mark the ASIS and pubic tubercle; the line between them is the inguinal ligament.
@@ -68,7 +69,8 @@ tags:
 	- Confirm both testes are in the scrotum.
 	- ⚠ A testis left high in the canal.
 
-#### Pediatric Open Inguinal Hernia (high Ligation)
+#### Pediatric Open Repair
+*High ligation*
 
 1. Incise
 	- 15-blade, ~3 cm transverse incision just above the inguinal fold.

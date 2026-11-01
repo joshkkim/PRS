@@ -75,7 +75,8 @@ tags:
 3. Reposition; elevate (venous) or keep level (arterial)
 4. Recheck in minutes, not hours
 
-#### Leech Therapy (Venous, After Exploration)
+#### Leech Therapy
+*Venous congestion, after exploration*
 - Prophylaxis for *Aeromonas hydrophila* (fluoroquinolone or third-generation cephalosporin per antibiogram); transfusion availability[^takeback]
 - Not for arterial insufficiency or infected sites[^takeback]
 

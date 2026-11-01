@@ -166,7 +166,8 @@ tags:
 	- **Volar resting splint**.[^grabb88]
 	- ⚠ Leaving the plate uncovered distally; flexor irritation.
 
-#### Dorsal Spanning Bridge Plate (second Metacarpal)
+#### Dorsal Bridge Plate
+*To the second metacarpal*
 
 1. Reduce and template
 	- Closed (rarely open) reduction by traction and ligamentotaxis.[^grabb88]

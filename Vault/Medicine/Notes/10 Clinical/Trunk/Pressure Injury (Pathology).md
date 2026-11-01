@@ -114,7 +114,8 @@ tags:
 - Deep Tissue Pressure Injury (DTPI): persistent **non-blanchable deep red/maroon/purple** discoloration or a **blood-filled blister** from deep damage.
 - Also: **Medical Device–Related** and **Mucosal Membrane** pressure injuries.
 
-##### Treatment by stage (Grabb Table 113.1)
+##### Treatment by Stage
+*Source:* Grabb Table 113.1
 | Stage | Treatment |
 |---|---|
 | 1 | Pressure relief |
@@ -127,7 +128,7 @@ tags:
 
 *Source:* [^grabb113]
 
-##### Is this patient a flap candidate?
+##### Flap Candidacy
 - Stage 1–2: nonoperative. Stage 3–4: nonoperative first; flap only when optimized.[^grabb113][^janis66]
 - Required before reconstruction: nutrition at target, glucose controlled, nicotine stopped, spasm controlled, infection and osteomyelitis plan in place, and a postoperative offloading plan.[^grabb113]
 - A clean, granulating wound without exposed bone in a patient who is now mobilizing needs nutrition and wound care, not a flap.[^grabb113]
@@ -141,13 +142,14 @@ tags:
 - No free flaps as a rule; recurrence demands re-advancement.[^grabb113]
 
 ## Management
-##### Prevention / nonsurgical (foundation of care: All Stages)
+##### Prevention and Nonsurgical
+*Foundation of care at all stages*
 - Pressure offload: **low-air-loss mattress**, cushions, and **q2h turns / repositioning**; heel float.
 - Nutritional optimization with a high-protein diet (adequate calories/protein, correct deficiencies); glycemic control.
 - Moisture/incontinence management and friction/shear reduction; **treat spasticity and contractures**.
 - ID consultation for infection/osteomyelitis; culture-directed antibiotics for true infection.
 
-##### Offloading: What the Sources Say
+##### Offloading
 - Kosiak's principle (Janis): supine patients turned every 2 hours; seated patients lifted 10 seconds every 10 minutes.[^janis66]
 - Grabb: the 2-hour rule rests on outdated literature; no evidence fixes a frequency or position; offloading and mobility still matter.[^grabb113]
 - Any alternative mattress beats a standard hospital mattress; none is proven superior to another.[^grabb113][^janis66]
@@ -155,7 +157,8 @@ tags:
 - Foam: at least 4 inches for modest protection.[^janis66]
 - Head of bed low: shear begins above 30° (Grabb); keep below 45° (Janis).[^grabb113][^janis66]
 
-##### Optimization targets (Grabb Table 113.2)
+##### Optimization Targets
+*Source:* Grabb Table 113.2
 | Domain | Target |
 |---|---|
 | Calories | 30–35 kcal/kg/day |
@@ -196,7 +199,8 @@ tags:
 - Usual organisms: *Staphylococcus*, *Streptococcus*, *Proteus*, *E. coli*, *Pseudomonas*.[^grabb113][^janis66]
 - Osteomyelitis: debride to healthy bone at the time of coverage, send post-debridement bone cultures, and give culture-directed antibiotics: no evidence supports more than 6 weeks after closure, and antibiotics are supported only for patients undergoing closure.[^grabb113]
 
-##### Surgical reconstruction (Stage 3/4, optimized patient)
+##### Surgical Reconstruction
+*Stage 3–4, optimized patient*
 - Radical excision of the ulcer and its bursa/pseudocapsule, ostectomy of the prominent bone, thorough debridement, and durable, padded flap coverage:
   - Sacral: **gluteus maximus** (rotation/V-Y advancement) musculocutaneous flap.
   - Ischial: **inferior gluteal/hamstring V-Y, gluteal thigh, or gracilis** flap (preserve options: ischial recurrence is high).
@@ -254,7 +258,8 @@ tags:
 | Autonomic dysreflexia | In high SCI during debridement/manipulation | Stop the stimulus |
 | Death | 3% 30-day mortality after reconstruction; 48% mortality among patients who develop an ICU pressure injury; a marker of underlying disease | Weigh comorbidity before offering surgery[^grabb113] |
 
-##### Risk factors for failure (Grabb Table 113.4)
+##### Failure Risk Factors
+*Source:* Grabb Table 113.4
 - Recurrence or reoperation: age <45, albumin <3.5 g/dL, African American race, ischial location, V-Y thigh flap (controversial), smoking, premature sitting, perioperative transfusion, infection, diabetes, ASA class >3, longer operative time.[^grabb113]
 - Dehiscence or flap failure: ischial location, albumin <3.5 g/dL, perioperative transfusion, longer operative time, acute osteomyelitis, HbA1c >6%.[^grabb113]
 

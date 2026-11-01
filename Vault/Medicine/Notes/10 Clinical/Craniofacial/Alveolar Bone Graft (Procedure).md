@@ -183,7 +183,8 @@ tags:
 - Orthognathics after ABG: maxillary hypoplasia affects nearly half of unilateral and up to 70% of bilateral CLP patients.[^gs22]
 
 ## Postop
-##### ABG protocol: Dr. Hoppe (`HOPPEINSTRUCTIONSALVEOLARBONEGRAFTING`, `HOPPEPATHWAYALVEOLARBONEGRAFT`)
+##### ABG Protocol
+*Dr. Hoppe · Service phrases:* `HOPPEINSTRUCTIONSALVEOLARBONEGRAFTING`, `HOPPEPATHWAYALVEOLARBONEGRAFT`
 - Diet: POD 0 **liquid diet** → POD 1 **full liquids/soft × 3 weeks; no chewy or hard foods**.
 - Antibiotics × 1 week; **Peridex rinses 4 times daily** (after meals and at bedtime).
 - Splint: worn at all times for the first 5 days, including meals and rinses; then removed only for cleaning and rinses (worn for meals and sleep); then nights only for 3–6 months.

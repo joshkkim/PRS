@@ -38,7 +38,8 @@ tags:
 - Melanoma in situ (MIS): malignant melanocytes confined to the epidermis; **lentigo maligna** is the subtype on chronically sun-damaged skin.
 - Invasive melanoma: dermal invasion; Breslow thickness is the key criterion for prognosis, margins, and SLNB; ulceration marks poor prognosis. AJCC 8 (2017) dropped mitotic rate from T staging and records thickness to the nearest 0.1 mm.[^gs17]
 
-##### Margin by diagnosis (measured from the lesion or biopsy-scar edge)
+##### Margins by Diagnosis
+*Measured from the lesion or biopsy-scar edge*
 
 | Diagnosis | Clinical margin |
 |---|---|
@@ -58,7 +59,7 @@ Narrower margins are acceptable on the face or where wide margins would cost fun
 - Consider for <1.0 mm with additional risk factors; ulceration, young age.[^gs17]
 - Coordinate before or at WLE. Completion node dissection is considered after a positive node.
 
-##### Congenital melanocytic nevus: Size and Risk
+##### CMN Size and Risk
 
 | Class (projected adult size, Grabb) | Greatest dimension |
 |---|---|
@@ -75,7 +76,7 @@ Narrower margins are acceptable on the face or where wide margins would cost fun
 - Surgery is often for cosmesis and psychosocial reasons, not proven melanoma prevention: excision **reduces but does not eliminate** risk (deep and CNS melanocytes remain), and routine prophylactic excision has **not** been shown to reduce mortality; many centers individualize and may delay or observe.[^kinsler]
 - "Congenital pattern, extends to margins" on a staged case means **residual nevus remains**; the plan is **complete removal over the planned stages**, not urgent re-excision for malignancy (correlate with any atypia).
 
-##### Large CMN: Choosing the Technique
+##### Large CMN Technique
 
 | Technique | Use | Trade-off |
 |---|---|---|
@@ -93,7 +94,7 @@ Narrower margins are acceptable on the face or where wide margins would cost fun
 
 On the face, think in **aesthetic subunits** and reach for **tissue expansion earlier**.
 
-##### Differential: Pigmented Lesions That Are Not the Usual Nevus
+##### Pigmented Lesion Differential
 - Nevus of Ota: gray-blue V1/V2 dermal melanocytosis; ocular involvement → glaucoma, ocular melanoma; Q-switched laser.[^gs24]
 - Nevus of Ito: same, along the lateral brachial cutaneous and posterior supraclavicular nerves.[^gs24]
 - Mongolian spot: lumbosacral blue-gray macule; resolves; no melanoma risk; can be mistaken for abuse bruising.[^gs24]
@@ -237,7 +238,8 @@ On the face, think in **aesthetic subunits** and reach for **tissue expansion ea
 - Review final pathology and margins → **re-excision** if positive or close; **oncologic follow-up and SLNB** if melanoma is confirmed.
 - Staged CMN: book the next stage: the Hassanein series averaged **~8 months** between stages, **~3.5 stages** total.[^hassanein]
 
-##### Scar care: `HOPPEPOSTOPSCARCARE` (Dr. Hoppe's Handout)
+##### Scar Care
+*Dr. Hoppe's handout · Service phrases:* `HOPPEPOSTOPSCARCARE`
 - Start **~2 weeks** after surgery if healed.
 - Sunscreen SPF ≥30 on the scar.
 - Massage several times a day.

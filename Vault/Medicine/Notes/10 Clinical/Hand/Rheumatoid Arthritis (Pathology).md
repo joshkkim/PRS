@@ -108,7 +108,7 @@ tags:
 - Swan-neck: **PIP hyperextension with DIP flexion** (see [[Swan-Neck Deformity (Pathology)|Swan-Neck Deformity]]).
 - Boutonnière: **PIP flexion with DIP hyperextension** from central slip attenuation (see [[Boutonnière Deformity (Pathology)|Boutonnière Deformity]]).
 
-##### Swan neck: Nalebuff Types (fingers)
+##### Swan Neck (Nalebuff)
 | Type | Finding | Treatment direction |
 |---|---|---|
 | I | Full PIP flexibility, no intrinsic tightness | Oval-8 splint; FDS tenodesis; DIP fusion if mallet-driven |
@@ -142,7 +142,7 @@ tags:
 - Proximal to distal: wrist before fingers; an uncorrected wrist "platform" lets finger deformity recur.[^grabb105][^janis98]
 - Souter's "winning" procedures (1979): thumb MCP fusion, caput ulnae resection, total wrist fusion, tendon reconstruction, wrist synovectomy.[^grabb105]
 
-##### DRUJ and wrist procedure choice
+##### DRUJ and Wrist
 | Problem | Procedure | Caveat |
 |---|---|---|
 | DRUJ arthritis, **no ulnar carpal translocation** | **Darrach** (distal ulna resection) ± **ECU tenodesis** | Do not Darrach with ulnar translocation; carpus slides further ulnar[^grabb105] |
@@ -156,7 +156,8 @@ tags:
 - DMARDs (methotrexate anchor drug) and biologics (anti-TNF, IL-6, JAK inhibitors) control synovitis and have markedly reduced the need for reconstructive surgery.[^grabb105][^janis98]
 - NSAIDs relieve symptoms but do not halt destruction; **corticosteroids** are used in ~65% of RA patients.[^grabb105]
 
-##### Perioperative medications (Grabb Table 105.1, after Goodman 2015)
+##### Perioperative Medications
+*Source:* Grabb Table 105.1, after Goodman 2015
 | Drug | Preoperative hold | Continue? |
 |---|---|---|
 | Methotrexate | None | **Yes** (monitor renal function) |
@@ -210,7 +211,7 @@ tags:
 - Swan neck PIP: **FDS tenodesis** (sublimis sling): radial FDS slip anchored to the metacarpal neck for ~20° PIP flexion; dorsal blocking splint 4–6 weeks.[^grabb105][^janis98]
 - Thumb type I: EPL reroute to the MCP dorsal capsule when the joint is preserved; MCP fusion when destroyed. **Type III:** treat like CMC OA (LRTI), MCP fusion if hyperextension severe, adductor release.[^grabb105][^janis98]
 
-##### Principles that decide the result
+##### Key Principles
 - Remove the bony prominence with every extensor transfer. *Failure:* the transfer ruptures over the same ulnar head.
 - Wrist before fingers. *Failure:* finger rebalancing drifts back on an uncorrected wrist.
 - Clear the cervical spine and airway before anesthesia. *Failure:* cord injury on intubation.

@@ -149,7 +149,8 @@ Wire sizes and backup-set advice from Operative Techniques Ch. 6, 7, 10 and 23 a
 - Pre-induction time out; SCDs; antibiotics before incision; standard upper-extremity prep and drape; final time out.
 
 ## Steps
-#### Proximal Phalanx, Transverse or Short Oblique Shaft (transarticular IM Wires Through the Flexed MCP)
+#### Proximal Phalanx, Transverse
+*Transverse or short oblique shaft: transarticular IM wires through the flexed MCP*
 
 1. Confirm the plan
 	- Re-read the films: location, transverse vs oblique, comminution, apex-volar angle, shortening.
@@ -201,7 +202,8 @@ Wire sizes and backup-set advice from Operative Techniques Ch. 6, 7, 10 and 23 a
 	- Splint MCP 70° flexion, PIP in full extension. A wire crossing the MCP requires about **3 weeks** of immobilization.[^optech6][^greens7]
 	- ⚠ Sharp unbent ends that catch dressings and migrate.
 
-#### Proximal Phalanx, Long Oblique or Spiral (wires Perpendicular to the Fracture)
+#### Proximal Phalanx, Oblique
+*Long oblique or spiral: wires perpendicular to the fracture*
 
 1. Confirm the pattern
 	- Measure the fracture length against the bone width. A long oblique fracture at least twice the width is the lag-screw pattern if opened; closed, it is ideal for perpendicular wires.[^optech6]
@@ -242,7 +244,8 @@ Wire sizes and backup-set advice from Operative Techniques Ch. 6, 7, 10 and 23 a
 	- Intrinsic-plus splint. Green and Anderson removed pins at **3 weeks** and buddy taped for **3 more weeks**.[^greens7]
 	- ⚠ PIP immobilized in flexion: the joint that stiffens first.
 
-#### Metacarpal Neck ("boxer's"): Jahss Reduction and Retrograde Wires
+#### Metacarpal Neck
+*Boxer's fracture: Jahss reduction and retrograde wires*
 
 1. Confirm the indication
 	- Absolute: malrotation, pseudoclawing, open fracture.[^greens7]
@@ -288,7 +291,8 @@ Wire sizes and backup-set advice from Operative Techniques Ch. 6, 7, 10 and 23 a
 	- Never immobilize the small finger in the Jahss position (MCP and PIP both at 90°); PIP stiffness and dorsal PIP skin necrosis.[^greens7]
 	- ⚠ Casting in the Jahss position.
 
-#### Metacarpal Shaft: Antegrade "bouquet" Intramedullary Wires
+#### Metacarpal Shaft
+*Antegrade bouquet intramedullary wires*
 
 1. Confirm closed reduction is possible first
 	- Reduce closed under fluoroscopy before any incision. If an adequate closed reduction cannot be obtained, abandon the technique.[^optech7]
@@ -329,7 +333,7 @@ Wire sizes and backup-set advice from Operative Techniques Ch. 6, 7, 10 and 23 a
 	- Splint with the MCP at 60–70°, PIP and DIP extended or free.[^optech7]
 	- ⚠ Cutting flush with the bone; removal becomes an operation. Bouquet wires can migrate proximally or distally.[^greens7]
 
-#### Bennett Fracture (thumb Metacarpal Base)
+#### Bennett Fracture
 
 1. Confirm the indication on true views
 	- Robert's and Bett's views; measure step-off and subluxation.[^optech10]
@@ -371,7 +375,7 @@ Wire sizes and backup-set advice from Operative Techniques Ch. 6, 7, 10 and 23 a
 	- Short-arm thumb spica (splint, then cast at 2 weeks).[^optech10]
 	- ⚠ A spica that pushes the thumb into adduction.
 
-#### Distal Radius: Kapandji Intrafocal Pinning
+#### Kapandji Pinning
 
 1. Confirm the pattern
 	- Unstable extra-articular or simple intra-articular fracture with adequate bone stock.[^gs88][^optech23]

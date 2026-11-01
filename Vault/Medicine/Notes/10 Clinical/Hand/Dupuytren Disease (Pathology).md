@@ -69,7 +69,8 @@ tags:
 - Grayson ligament is volar to the bundle and is involved; its contracture is what pulls the bundle centrally. **Cleland ligament** is dorsal and is **not** involved.[^grabb][^janis97]
 - ADM cord: small-finger cords often insert on the abductor digiti minimi tendon; abducted finger, cord palpable only on the ulnar side; leaving it is a cause of recurrence.[^grabb]
 
-##### Cords and their contractures (Grabb Table 98.1)
+##### Cords
+*Source:* Grabb Table 98.1
 | Cord | Contracture |
 |---|---|
 | Pretendinous (palm) | MCP |

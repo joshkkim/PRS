@@ -166,7 +166,8 @@ tags:
 	- No splint routinely: fingers free for immediate motion.[^optech26]
 	- ⚠ A tight circumferential wrap: swelling and pain.
 
-#### Endoscopic Carpal Tunnel Release (Agee Single-portal)
+#### Endoscopic Release
+*Agee single-portal*
 
 1. Prepare the scope
 	- Warm the lens in saline or apply defogger; monitor at the distal end of the table.[^optech26]

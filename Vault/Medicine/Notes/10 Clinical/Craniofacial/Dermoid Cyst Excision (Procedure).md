@@ -148,7 +148,8 @@ Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid
 	- Dermabond and Steri-Strips.[^opnote]
 	- ⚠ Glue in the eye: shield the globe while applying it.
 
-#### Midline Nasal Dermoid Sinus Cyst (extracranial ± Transcranial)
+#### Nasal Dermoid Sinus Cyst
+*Extracranial ± transcranial*
 
 1. Confirm the plan from imaging
 	- CT and MRI reviewed with neurosurgery; decide extracranial, intracranial, or dual approach.[^optech819]
@@ -223,7 +224,7 @@ Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid
 - No sutures to remove (all absorbable).
 ##### Medication
 - Over-the-counter acetaminophen and ibuprofen as needed.[^pbdc]
-##### Early warning signs: Contact the Surgical Team
+##### Warning Signs
 - Increasing pain or swelling, redness or drainage at the incision, changes in vision, or fever/chills.[^pbdc]
 - Late: a **new firm nodule at the scar** → suspect **recurrence** from a retained cyst wall.
 ##### Follow-up

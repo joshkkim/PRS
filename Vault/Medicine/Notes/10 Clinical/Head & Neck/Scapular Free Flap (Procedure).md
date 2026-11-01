@@ -38,7 +38,7 @@ tags:
 - Delayed reconstruction is acceptable for benign disease, trauma with contamination, or when the patient cannot tolerate a prolonged first operation; but expect scar, contracture, and worse occlusal restoration.
 
 #### Decision Making
-##### Mandibular defect classification: Boyd (HCL)
+##### Boyd (HCL) Classification
 The **most-tested** system. Uppercase letters denote **bone**, lowercase denote **soft tissue**.
 
 | Letter | Bone segment |
@@ -57,7 +57,7 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 - Cordeiro (2018): 20-year, 202-defect classification with an explicit flap-selection algorithm.[^cordeiro]
 - Brown (2016, *Lancet Oncol*): class I–IV, designed to translate directly into a reconstructive choice.[^brown]
 
-##### Choosing scapula over the alternatives
+##### Why Scapula
 
 > [!info] Reconstructive algorithm for segmental mandibular defects
 > 1. Is bone needed at all? Non-segmental / marginal mandibulectomy with intact continuity → soft-tissue flap only (**radial forearm**, **ALT**) or primary closure.
@@ -246,7 +246,7 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 - Compromise is overwhelmingly early. In a 1142-flap series, 82% of compromised flaps declared within 24 h and 96% within 72 h; 85% of flaps compromised within that window were salvaged, and flaps already abnormal on ICU arrival had significantly lower complete salvage (41% vs 69%).[^chen] This is why the monitoring schedule is front-loaded; and why anything abnormal on arrival demands immediate attention rather than observation.
 - Buried bone flaps are hard to monitor. Use the implantable Doppler, and if the skin paddle is intraoral, **pinprick** it to confirm viability when there is any doubt.
 
-##### Early warning signs to teach the bedside nurse
+##### Warning Signs for Nursing
 | Finding | Likely problem | Action |
 |---|---|---|
 | Flap **dusky/blue, swollen, brisk refill, dark blood on pinprick** | Venous thrombosis | Call immediately; release constricting sutures/dressing; prepare for OR |
@@ -279,7 +279,7 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 
 #### Outcomes
 - Flap survival: overall free-flap failure in mandibular reconstruction is <5% in modern high-volume centers, and most failing flaps are salvageable if detected early. In a 1193-flap series, overall survival was 98.8% with a 6% emergent reexploration rate.[^bui]
-- Reexploration causes: pedicle thrombosis 53%, hematoma/bleeding 30%. Venous thrombosis is more common than arterial (74% vs 26%) and has a higher salvage rate (71% vs 40%). Salvaged flaps were reexplored faster than failed flaps (4 h vs 9 h from detection, p = 0.01). Notably, secondary vein grafting or thrombolysis did not change salvage rates compared with anastomotic revision alone.[^bui]
+- Reexploration causes: pedicle thrombosis 53%, hematoma/bleeding 30%. Venous thrombosis is more common than arterial (74% vs 26%) and has a higher salvage rate (71% vs 40%). Salvaged flaps were reexplored faster than failed flaps (4 h vs 9 h from detection, p = 0.01). Secondary vein grafting or thrombolysis did not change salvage rates compared with anastomotic revision alone.[^bui]
 
 #### Notes
 - **Marjolin ulcer** (SCC in a chronic wound/burn scar) — mean latency **29 years**; up to **32%** nodal disease at presentation.
@@ -306,7 +306,8 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 - Osteoradionecrosis (ORN): pain, swelling, exposed bone, late fistula/abscess, or pathological fracture. Workup: panorex, labs, biopsy to exclude recurrence, dental review. Initial management is medical (antibiotics, pentoxifylline ± tocopherol), but the majority ultimately require debridement, hardware removal, or a revision flap.
 - Dental implant failure: weighted implant survival in vascularized bone is 92.2% overall, but 95.3% without radiotherapy versus 84.6% with it, and radiation raises the failure risk roughly fivefold (RR 4.74); scapular bone underperforms both fibula and iliac crest as a substrate.[^panchal]
 
-##### Donor site (up to ~30% of patients; most managed conservatively)
+##### Donor Site
+*Up to ~30% of patients; most managed conservatively*
 - Decreased shoulder range of motion and power; the characteristic scapular donor morbidity; formal physiotherapy from the early postoperative period materially improves it.
 - Scapular winging (long thoracic injury), seroma, hematoma, wound dehiscence, hypertrophic scar, chronic shoulder pain.
 

@@ -49,7 +49,7 @@ tags:
 - Why BIGAP here (proctocolectomy + end ileostomy): the rectus abdominis is preserved for the stoma and abdominal-wall integrity; the flap is outside the radiation field, local, and avoids a laparotomy-based donor.
 - Reconstructive goals (all must be met): (1) obliterate pelvic dead space with vascularized tissue; (2) tension-free, durable perineal skin; (3) separate abdominal viscera from the perineum; (4) preserve sitting function and, when relevant, vaginal/sexual function.
 
-#### APR vs Extralevator APE (ELAPE): The Oncologic Defect Drives the Reconstruction
+#### APR vs ELAPE
 The **size of the perineal defect is set by how radical the extirpation is**, so the reconstructive plan follows the oncologic operation:
 
 - Conventional APR dissects the mesorectum down onto the levators and "cones in" at the pelvic floor; a **narrower waisted specimen** with a **higher rate of a positive circumferential resection margin (CRM) and intraoperative tumour perforation** at the level of the levators, both of which worsen local recurrence.
@@ -124,7 +124,7 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 - Tourniquet: not applicable.
 
 ## Steps
-#### Bilateral IGAP Fasciocutaneous Flaps After APR
+#### Bilateral IGAP Flaps
 
 1. Mark before the operation
 	- Mark in the preoperative area, with the colorectal plan and stoma site known; the stoma away from the flaps and the belt line.
@@ -183,7 +183,8 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 	- Enter the offloading protocol (see [[#Postop]]) as nursing orders before the patient leaves the OR.
 	- ⚠ The patient sitting up in PACU and shearing the inset.
 
-#### V-IGAP variant (posterior vaginal wall resected)
+#### V-IGAP Variant
+*Posterior vaginal wall resected*
 - Johal and colleagues modified the IGAP to reconstruct the posterior vaginal wall and perineum from the same flap.[^johal] The earlier version of this page recorded one step: tubularize or inset one flap's skin paddle to the posterior vaginal wall before completing the perineal inset. `[verify: operative detail for V-IGAP is not in Grabb, Janis, Operative Techniques, or the service dictations available here; read Johal 2021 before relying on it.]`
 
 ## Pitfalls
@@ -203,7 +204,8 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 - V-IGAP reconstructs the posterior vaginal wall from the same donor; one flap, two jobs.[^johal]
 
 ## Postop
-##### Sitting / offloading protocol (service standard: `BIGAPSITTINGPROTOCOL`)
+##### Sitting Protocol
+*Service phrases:* `BIGAPSITTINGPROTOCOL`
 - POD 0–2: lie flat, tilted to one side at all times. No sitting up; no lying flat on the back. Avoid all pressure/shearing on the gluteal area, even when eating (may raise up on arms while tilted to avoid aspiration). Rotate sides every 2 hours. Place a foam wedge behind the patient (without pressure on the buttock) to maintain tilt.
 - POD 3–4: may **sit up 15 minutes at a time, ×3/day**; otherwise remain flat as above.
 - POD 5 and beyond: two service versions: `BIGAPSITTINGPROTOCOL` allows sitting and activity as tolerated, no shearing with transfers; `BIGAPPOSTOPSITTINGPROTOCOL24` limits sitting to 30-minute intervals followed by 30 minutes of offloading (lying flat or standing), no shearing, until cleared: likely 2–4 weeks. Confirm which the attending wants.

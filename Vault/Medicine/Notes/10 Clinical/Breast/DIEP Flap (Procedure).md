@@ -43,14 +43,14 @@ tags:
 | SIEA | Nothing: fascia untouched | Small, variable artery; **higher thrombosis, reoperation, and total loss, poorer salvage**[^grabb68] |
 | Bipedicled | Both DIE pedicles (or one DIE + one SIEA) | Whole abdomen to one breast; delayed cases needing skin or larger breasts; IM antegrade + retrograde recipients[^grabb68] |
 
-##### Secondary donors when the abdomen is unavailable
+##### Secondary Donors
 - PAP (profunda artery perforator, medial/posterior thigh): most popular secondary option; often **stacked** or combined; smaller artery suits a **retrograde IMA or IMP**.[^grabb68]
 - TUG (transverse upper gracilis): pedicle usually **<8 cm**, artery **≤2 mm**.[^grabb68]
 - SGAP / IGAP: firmer fat, shorter smaller pedicle, **position changes**, **higher flap loss than abdominal**.[^grabb68]
 - LAP (lumbar artery perforator): short pedicle, vein grafts (often DIE vessels) recommended; higher total loss; seroma common.[^grabb68]
 - Pedicled latissimus: lifeboat when free tissue transfer is not an option; usually needs an implant or fat grafting for volume.[^grabb68]
 
-##### Immediate vs delayed; flap side
+##### Timing and Side
 - Immediate vs delayed / staged: at mastectomy a **tissue expander** can hold the skin envelope; the DIEP is done later; a common **delayed-immediate** pathway when radiation is likely.
 - Ipsilateral hemi-flap is preferred, all else equal: it places the least-perfused tissue **lateral and inferior** in the breast.[^ot22]
 - Hemi-flap or across the midline? Decide from the volume and skin needed; the single largest perforator usually perfuses Zone 1, but most reconstructions need Zones 1–2.[^ot22]
@@ -177,7 +177,7 @@ tags:
 	- Consider **ciNPT** on the donor incision.[^cinpt]
 	- ⚠ A loose fascial closure: bulge or hernia.
 
-#### Take-back for a Collection: Flap Washout
+#### Washout Take-Back
 
 1. Rule out a vascular problem first
 	- Check flap **Doppler signals**, colour, turgor, refill.
@@ -234,7 +234,7 @@ tags:
 
 *Sources: service postoperative templates[^svc_post].*
 
-##### Medications and milestones (service templates)
+##### Medications and Milestones
 - Toradol q6h ×48 h; **Dilaudid PCA**, then PO; scheduled acetaminophen.
 - Enoxaparin daily from POD 1; SCDs. At discharge **enoxaparin once daily ×7 days** (`CFDCDIEP`, `PBDCDIEP`).
 - Antibiotic ×24 h: **clindamycin** (`CFDIEPPOSTOP`) or **cefazolin** (`PBDIEPPOD1`, `PBPOSTDIEP`); the templates differ.

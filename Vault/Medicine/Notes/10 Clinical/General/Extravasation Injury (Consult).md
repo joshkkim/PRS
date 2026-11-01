@@ -64,7 +64,7 @@ tags:
 - Antidote doses written from memory; pharmacy sets agent, dose, and dilution.
 
 #### Decision Making
-### Infiltration vs. extravasation: The Distinction That Drives Everything
+### Infiltration vs Extravasation
 
 |                        | Infiltration | Extravasation |
 | ---------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------- |
@@ -75,7 +75,7 @@ tags:
 
 **Every extravasation is an infiltration; not every infiltration is an extravasation.** Management overlaps almost entirely in the first hour; the difference is what happens over the following week.
 
-### Mechanisms of vesicant tissue injury
+### Vesicant Mechanisms
 Knowing the mechanism tells you which antidote, if any, applies.[^stefanos]
 
 | Mechanism | Representative agents | Why it injures |
@@ -87,7 +87,8 @@ Knowing the mechanism tells you which antidote, if any, applies.[^stefanos]
 | Cytotoxic | Anthracyclines, vinca alkaloids, other chemotherapeutics | Direct cellular toxicity; DNA-binding agents persist and cause progressive, indolent ulceration |
 | Absorption-refractory | Propofol, lipid emulsions | The agent **persists in the extravasated space** rather than absorbing → necrosis or **compartment syndrome** |
 
-### Antidotes: Narrow Indications, Short Windows
+### Antidotes
+*Narrow indications, short windows*
 | Antidote | For | Notes |
 |---|---|---|
 | Phentolamine | **Vasopressor / adrenergic** extravasation | Historically the preferred agent; **α-blockade reverses the local vasoconstriction.** Infiltrated into the affected tissue, and effective only if given promptly. Supply shortages are frequent |
@@ -98,7 +99,7 @@ Knowing the mechanism tells you which antidote, if any, applies.[^stefanos]
 > [!warning] Antidote decisions are time-critical and pharmacy-dependent
 > **Involve pharmacy immediately.** Doses, dilutions, and administration technique vary by agent, by institutional protocol, and by patient weight, and several antidotes have windows measured in hours. **Do not write an antidote dose from memory**; this page deliberately does not list doses. Extravasation management is otherwise **largely supportive** and depends on a protocolized multidisciplinary approach for early detection, treatment, and timely surgical referral (Stefanos 2023).
 
-### Compresses: Get the Direction Right
+### Compresses
 - Warm compresses promote dispersion and absorption; for **hyperosmolar and pH-mediated** infiltrates, and alongside hyaluronidase.
 - Cold compresses cause local vasoconstriction and limit spread; for most **cytotoxic** extravasations.
 - Neither for vasopressor extravasation, where the problem already *is* vasoconstriction; the treatment is vasodilation, not temperature.
@@ -127,7 +128,7 @@ Most extravasations need **no imaging at all**. Image when **underlying structur
 - The scenario to stay alert for is a pseudoaneurysm after complex vasopressor extravasation or a central line-related injury: a **pulsatile, expanding, or disproportionately painful mass** at or near an access site. That is a vascular problem, not a wound problem: image it and involve vascular surgery before any bedside manipulation.
 - Otherwise, resist imaging a demarcating wound. It rarely changes the plan, and the plan is to wait.
 
-### Operate after demarcation, not before
+### Operate After Demarcation
 > [!warning] The core principle
 > **Primary management is to allow the wound to completely demarcate before operative intervention.** Debriding early produces one of two errors: you excise viable tissue that would have survived, or you leave tissue that goes on to necrose and forces a second operation.
 > - The only things that override waiting are **compartment syndrome** (emergent fasciotomy), **necrotizing infection** (emergent debridement), and an **expanding vascular injury**. None of these are wound-appearance decisions.

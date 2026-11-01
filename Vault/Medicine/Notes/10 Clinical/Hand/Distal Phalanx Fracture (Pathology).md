@@ -108,7 +108,7 @@ tags:
 
 ![[Allens-classification-of-fingertip-injury-Type-I-Only-finger-pulp-is-injured-Type-II_W640.jpg|400]][^1]
 
-##### Wehbe and Schneider (mallet fractures)
+##### Wehbe and Schneider
 | Type | Finding | Subtype | Articular surface |
 |---|---|---|---|
 | I | No DIP subluxation | A | <1/3 |
@@ -141,7 +141,8 @@ tags:
 | Seymour | Antibiotics, washout, remove the interposed matrix, reduce, repair the nail bed, stent the fold ± K-wire[^grabb86][^janis76][^optech5] |
 | Simple subungual hematoma, intact plate and margins, no displaced fracture | Trephination if painful; observe if not[^janis79] |
 
-##### Articular threshold for operating on a bony mallet: Sources Differ
+##### Bony Mallet Threshold
+*Sources differ*
 - Grabb: >30% is traditionally called unstable; but nonoperative long-term results show remodeling to full painless DIP motion even with fibrous union or articular malunion; reserve surgery for nonadherent patients, late presentation, or residual deformity.[^grabb86]
 - Operative Techniques: >40% of the articular surface, volar subluxation, or open fracture.[^optech5]
 - Janis: more than a third to half of the articular surface displaced, or volar subluxation.[^janis76]
@@ -164,7 +165,8 @@ tags:
 - Then: saline irrigation, nonadherent dressing, protective splint 1 week.[^janis79]
 - Remove the plate and explore when the plate or margin is disrupted or the fracture is displaced.[^janis79]
 
-##### Nail-bed repair (service phrases `CKNAILBED`, `PBNAILBEDREPAIR`)
+##### Nail-Bed Repair
+*Service phrases:* `CKNAILBED`, `PBNAILBEDREPAIR`
 - Digital block: 1% lidocaine without epinephrine.
 - Irrigate with saline and betadine.
 - Remove the nail plate with iris scissors.
@@ -181,7 +183,8 @@ tags:
 - Surgical fixation for: displaced/unstable shaft or base fractures, **large intra-articular mallet fragments (> ~1/3 articular surface) with volar DIP subluxation** (CRPP / extension-block pinning), **jersey finger** (FDP reinsertion), and open/contaminated injuries.
 - Relative indication: a patient who cannot wear a splint continuously for 6 weeks; buried axial pin, removed at 6 weeks.[^optech5]
 
-##### Closed reduction and pinning of a bony mallet (Operative Techniques)
+##### Bony Mallet CRPP
+*Source:* Operative Techniques
 - Position: supine, radiolucent hand table; sit so the dominant hand drives wires retrograde from the fingertip.[^optech5]
 - Reduce under live fluoroscopy by hyperextending the DIP 5–10°.[^optech5]
 - Fragment apposes → one **0.045-in. K-wire** from the fingertip, through the distal phalanx, across the DIP.[^optech5]
@@ -190,7 +193,8 @@ tags:
 - Stay percutaneous: open approaches risk dorsal skin necrosis.[^optech5]
 - Open reduction, when chosen: dorsal H incision over the DIP, thick flaps, provisional 0.035-in. wire, two 1.3–1.5 mm screws.[^optech5]
 
-##### Seymour fracture: Open Treatment (Operative Techniques)
+##### Seymour Fracture
+*Open treatment · Source:* Operative Techniques
 - Remove the nail plate with a Freer elevator and hemostat without injuring the bed.[^optech5]
 - Expect a transverse nail-bed laceration at the germinal matrix.[^optech5]
 - Lift the eponychium "like a car hood" through a longitudinal incision at each edge when exposure is poor.[^optech5]

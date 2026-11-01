@@ -99,7 +99,7 @@ tags:
 - Radiographs: rule out **fracture, foreign body (tooth fragment), gas, and early osteomyelitis**; joint-space changes are late.
 - Procalcitonin is comparatively **resistant to blunting by immunosuppression**; an elevated value raises the probability of infection; **but a low value does not exclude it.**
 
-##### Synovial fluid and serum thresholds
+##### Fluid and Serum Thresholds
 | Test | Threshold | Source |
 |---|---|---|
 | Synovial WBC | **>50,000/mm³** suggests sepsis | Janis; Green's[^janis95][^greens2] |
@@ -142,7 +142,8 @@ tags:
 | Monoarthritis in a healthy adult, no wound | Suspect gonococcus: and gout[^janis95] |
 
 ## Management
-##### Nonoperative (adjunctive / early, low-suspicion only)
+##### Nonoperative
+*Adjunctive, early, low suspicion only*
 - Reserve for the truly equivocal, early case: splint immobilization, elevation, empiric IV antibiotics, and serial exams, with a low threshold to operate if not improving in ~24 hours.
 - Established septic arthritis is not treated by antibiotics alone.
 

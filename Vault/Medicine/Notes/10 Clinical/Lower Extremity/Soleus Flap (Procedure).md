@@ -147,7 +147,7 @@ Perforator preservation as the determinant of hemisoleus reliability: Pu.[^pumid
 	- Thigh donor: Mastisol with Ioban or Xeroform/Tegaderm.
 	- ⚠ A tight wrap over the rotated muscle.
 
-#### Distally Based (reversed) Medial Hemisoleus
+#### Reversed Medial Hemisoleus
 
 1. Confirm the indication
 	- A small distal-third wound, often near the medial malleolus, in a healthy, compliant patient when a free flap is undesirable.[^optech726][^pulower]

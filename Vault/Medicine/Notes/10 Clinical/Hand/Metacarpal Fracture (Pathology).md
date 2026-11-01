@@ -137,7 +137,8 @@ tags:
 - Service teaching: activity restriction ~10–20 lb, reassess at ~1 month; ulnar gutter (ring, small) or radial gutter (index, long) in the intrinsic-plus position (MCP flexed ~70–90°, IPs extended) to prevent collateral-ligament contracture.
 - Avoid prolonged immobilization: stiffness is harder to treat than nonunion.[^grabb86]
 
-##### Closed reduction: Jahss Maneuver (service Phrases `PBJAHSSMANEUVER`, `KCBJAHSS`)
+##### Jahss Maneuver
+*Service phrases:* `PBJAHSSMANEUVER`, `KCBJAHSS`
 - Hematoma block with 1% lidocaine at the fracture.
 - Longitudinal traction.
 - Flex the MCP and PIP to 90°.
@@ -145,7 +146,8 @@ tags:
 - Ulnar gutter splint; repeat films.
 - Caveat: reduction improves early angulation, but final angulation is the same with or without it (Pace 2015).[^optech7]
 
-##### CMC dislocation and thumb-base reduction (service phrase `LGREDUCTION`)
+##### CMC Dislocation
+*Thumb-base reduction · Service phrases:* `LGREDUCTION`
 - Hematoma block → **finger traps 15 min** → longitudinal traction + **volar pressure over the metacarpal bases** → volar resting splint → films.
 - Bennett reduction: axial traction, palmar and radial abduction of the shaft, thumb pronation, pressure on the metacarpal base; never adduction.[^grabb86]
 

@@ -123,7 +123,8 @@ No single system orders fractures by severity, instability, and prognosis while 
 | Chauffeur (Hutchinson) | Radial **styloid** fracture: look for a perilunate injury |
 | Die-punch | Depressed **lunate-facet** articular fragment |
 
-##### Acceptable alignment: Two Thresholds in Grabb Ch. 88
+##### Acceptable Alignment
+*Two thresholds in Grabb Ch. 88*
 - Continue nonoperative: extra-articular with **<5 mm radial shortening** and **dorsal angulation <5° or within 20° of the contralateral side**.[^grabb88]
 - Unacceptable after closed treatment (operate): radial shortening >5 mm (chapter text; the chapter's Key Points give >3 mm), dorsal tilt >10°, articular step-off >2 mm.[^grabb88]
 
@@ -159,7 +160,8 @@ Loss of reduction is more likely with **≥3** of:[^grabb88]
 - Physiologic age matters: active, healthy patients >60 do better short-term with ORIF (WRIST secondary analysis). Decide with the patient and family.[^grabb88]
 
 ## Management
-##### Initial management: Every Displaced Fracture
+##### Initial Management
+*Every displaced fracture*
 - Closed reduction + rigid splint. Reduction relieves pain and pressure on the median nerve and soft tissues.[^grabb88]
 - Analgesia:[^grabb88]
 	- Hematoma block: **1% lidocaine without epinephrine** into the fracture **dorsally**; ± a benzodiazepine for muscle relaxation.
@@ -189,7 +191,7 @@ Loss of reduction is more likely with **≥3** of:[^grabb88]
 - CRPP: 0.062" K-wires; Kapandji intrafocal pins dorsally restore volar tilt, volar-radial pins restore height and inclination, then a radial styloid pin to the volar-ulnar cortex; splint 2 weeks → thermoplastic splint; **pins out at ~6 weeks**.[^grabb88]
 - Wrist-spanning external fixator: 2 radial shaft pins placed under direct vision (superficial radial nerve), 2 pins in the second metacarpal; keep carpal distraction <5 mm and full finger flexion and extension; remove at ~8 weeks.[^grabb88]
 
-##### Refracture or hardware failure (existing plate)
+##### Refracture or Hardware Failure
 - Read the films for chronic vs acute plate failure: chronic → bent hardware; acute → split or broken hardware (e.g., broken screws).
 - Examine for deformity: e.g., **volar plate protrusion** after re-fracture: wrist extension strains the extensors, then flexor-tendon tension pulls the hand into flexion. **Be wary of carpal tunnel.**
 - These patients need **hardware removal, replacement plate, possible carpal tunnel release, and possible bridge plating.**

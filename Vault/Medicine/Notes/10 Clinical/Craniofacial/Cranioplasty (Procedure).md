@@ -50,7 +50,8 @@ tags:
 - Janis: alloplastic materials carry **higher infection and exposure** rates; autologous grafts carry **resorption**: be careful with alloplast after preoperative infection.[^janis15]
 - The Malcolm meta-analysis found **no significant infection difference** between autologous and synthetic; see [[#Postop]].[^malcolm]
 
-##### Scalp closure: Neuroplastic Classification (Gordon)
+##### Neuroplastic Classification
+*Gordon*
 
 | Type | Defect | Reconstruction |
 |---|---|---|

@@ -140,7 +140,7 @@ tags:
 | Infected | Debride, then **systemic antibiotics ~10 days**; **osteomyelitis ≥6 weeks**[^grabb2] |
 
 ## Management
-##### Conservative / optimize the host
+##### Optimize the Host
 - Encourage cessation of polysubstance use (tobacco especially: nicotine impairs perfusion and healing).
 - Nutritional optimization with a high-protein diet (target adequate protein/calories; correct deficiencies).
 - Glycemic control: perioperative glucose >180 mg/dL raises infection risk; a single >200 mg/dL raises dehiscence risk; each 40 mg/dL above 110 raises SSI ~30%; avoid hypoglycemia <70.[^janis2]
@@ -192,7 +192,7 @@ tags:
 - Exposed bone, tendon, vessel, or nerve → vascularized flap: V–Y, rotation, transposition; pedicled abductor hallucis (medial foot), hemigastrocnemius (knee), soleus (mid-tibia), PTA perforator, medial plantar "instep" (heel), propeller or cross-leg.[^grabb2]
 - Free tissue transfer in vasculopaths is no longer contraindicated; limb salvage beats amputation for morbidity and mortality (Grabb Q5: revascularize, debride, staged free flap).[^grabb2]
 
-##### Principles that decide the result
+##### Key Principles
 - Correct the underlying cause before or with local care. *Failure:* the best dressing and debridement fail on an ischemic or unoffloaded wound; it recurs or never heals.
 - Assess arterial inflow (ABI) before aggressive debridement. *Failure:* debriding an ischemic limb enlarges the wound and can precipitate tissue loss/amputation.
 - Biopsy the non-healing wound. *Failure:* a missed **Marjolin ulcer (SCC)** or atypical etiology is treated as a benign ulcer while cancer progresses.

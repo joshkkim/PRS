@@ -245,13 +245,15 @@ tags:
 ## Postop
 ##### Activity / precautions
 - HOB elevated; cold compresses; sinus precautions (no nose-blowing, sneeze open-mouth) after maxillary/orbital work; soft diet; avoid pressure on the malar region; no contact/heavy activity ~6 weeks.
-##### Vision / orbit monitoring (critical early)
+##### Vision Checks
+*Critical early*
 - Gross vision check in PACU, then **serial visual-acuity and pain checks** over the first 24 h; **rising pain + proptosis + vision loss = retrobulbar hematoma → emergent canthotomy/cantholysis**.
 - Track **diplopia/EOM**; ophthalmology follow-up if any globe concern.
 ##### Wound / imaging
 - Postoperative CT face to confirm reduction/hardware; incision care (bacitracin to lid, Steri-Strips); lubricate the eye; watch lower lid for **malposition** (lid taping/massage prophylaxis).
 - Antibiotics per protocol (sinus involvement); analgesia.
-##### Service postoperative plan (`CKCFORIF`, resident template)
+##### Service Postop Plan
+*Service phrases:* `CKCFORIF`
 - Admit; postop CT face; postop labs; if airway edema is a concern, keep intubated and consider steroids; ENT consult for airway concerns.
 - If in MMF: **keep MMF in place, wire cutters at bedside at all times**.
 - TID Peridex; bacitracin to incisions; **all absorbable sutures except the stitch securing the nasal tube**.

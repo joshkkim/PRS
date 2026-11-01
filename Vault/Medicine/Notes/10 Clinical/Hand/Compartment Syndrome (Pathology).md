@@ -78,7 +78,8 @@ tags:
 - Arm: anterior (biceps, brachialis, brachial artery, median nerve) and posterior (triceps, ulnar and radial nerves).[^janis91]
 - Median nerve is most superficial in the distal third of the forearm; plan a skin flap to cover it after release.[^grabb102]
 
-##### Upper extremity compartments (Janis Table 91.1)
+##### UE Compartments
+*Source:* Janis Table 91.1
 | Region | Compartment | Contents |
 |---|---|---|
 | Forearm | Volar: superficial | FCR, palmaris longus, pronator teres, FCU, FDS |
@@ -109,7 +110,8 @@ tags:
 - Janis six P's: pain, pallor, poikilothermia, pressure (firm, noncompressible), paralysis/paresthesia, pulselessness.[^janis91]
 - Compare with the unaffected limb at every check.[^janis91]
 
-##### Performance of the clinical signs (Grabb Table 102.1, per McQueen)
+##### Clinical Sign Accuracy
+*Source:* Grabb Table 102.1, per McQueen
 | Sign | Sensitivity | Specificity | PPV | NPV |
 |---|---|---|---|---|
 | Swollen compartment (palpation) | 54% | 76% | 70% | 63% |
@@ -123,7 +125,8 @@ tags:
 - Absent signs exclude the diagnosis better than present signs confirm it.[^grabb102]
 - Signs add up: sources differ: Grabb: one sign 25%, two 68%, three 98%.[^grabb102] Janis: two 68%, three 93%, four 98%.[^janis91]
 
-##### Serial compartment check (service phrase `CKCOMPARTMENT`)
+##### Serial Checks
+*Service phrases:* `CKCOMPARTMENT`
 - Sensation to light touch in median, radial, and ulnar distributions.
 - Motor: AIN, PIN, ulnar.
 - Pain with passive stretch of each compartment.
@@ -173,7 +176,8 @@ tags:
 - Late presentation (>12 h): role of fasciotomy is debated; muscle is already dead and opening it risks infection and reperfusion injury.[^grabb102]
 - Prophylactic fasciotomy after revascularization following prolonged warm ischemia.[^grabb102][^janis91]
 
-##### Volkmann ischemic contracture: Tsuge Classification (Grabb Table 102.2)
+##### Volkmann Contracture (Tsuge)
+*Source:* Grabb Table 102.2
 | Grade | Muscle involved | Hand | Treatment |
 |---|---|---|---|
 | Mild (localized) | Part of the deep flexors; usually ring and long fingers | Contracture of 1–several digits; no or slight sensory change; tenodesis effect intact | <1 month: dynamic splinting, therapy. Chronic: excisional debridement, muscle slide if ≥3 fingers, neurolysis; splint afterward |
@@ -188,7 +192,8 @@ tags:
 - Removing a cast drops compartment pressure by as much as 40%.[^janis91]
 - Correct coagulopathy, electrolytes, and myoglobinemia.[^janis91]
 
-##### Extravasation injury (low-suspicion / evolving)
+##### Extravasation
+*Low suspicion or evolving*
 - Stop the infusion; do not flush; aspirate residual drug through the catheter before removal per protocol.
 - Reversing agents: e.g., **subcutaneous phentolamine** for **vasopressor extravasation** (alpha-blockade reverses vasoconstriction); hyaluronidase for select agents.
 - Serial neurovascular exams for worsening pain/numbness; **elevation with a gentle compressive wrap**; warm or cool compresses per agent.

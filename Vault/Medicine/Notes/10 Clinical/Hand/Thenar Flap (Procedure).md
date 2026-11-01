@@ -61,7 +61,8 @@ tags:
 
 *Source:* [^green49]
 
-##### Variant: Thenar "H"-flap (Smith & Albin)
+##### Thenar H-Flap
+*Smith and Albin*
 - An **"H"** drawn over the contact area creates proximal and distal flaps; the proximal flap covers the tip, and at division the distal flap advances into the thenar defect; the donor closes primarily without a graft.[^green49]
 
 ## Contraindications
@@ -120,7 +121,7 @@ tags:
 - Local anesthetic only allows active motion testing of flap tension on the table.[^optech45]
 
 ## Steps
-#### Stage 1: Flap Creation and Inset
+#### Stage 1: Creation and Inset
 
 1. Prepare the recipient bed
 	- Debride all nonviable and contaminated tissue.[^optech45]
@@ -161,7 +162,7 @@ tags:
 	- Leave uninvolved joints free where their motion does not stress the flap.[^optech45]
 	- ⚠ No splint: the patient extends the finger and avulses the flap.
 
-#### Stage 2: Division and Inset (~2 Weeks)
+#### Stage 2: Division (~2 Weeks)
 
 1. Time it
 	- Divide at 2 weeks (10–14 days per Melone; Grabb gives 2–3 weeks): longer immobilization worsens stiffness.[^optech45][^green49][^grabb81]

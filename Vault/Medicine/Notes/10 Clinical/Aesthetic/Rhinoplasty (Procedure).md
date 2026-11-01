@@ -59,7 +59,7 @@ tags:
 - Any **change in tip projection** is best done **open**, for maximal control of tip position and support.[^ot59]
 - Grabb author prefers the **inverted-V** transcolumellar incision for the better columellar scar (randomized comparison, Grabb ref 19).[^grabb55]
 
-##### Dorsal reduction: A Spectrum, Not a Binary
+##### Dorsal Reduction
 | Method | What happens to the keystone | Mechanics |
 |---|---|---|
 | Composite resection | Resected | En bloc removal of dorsal bone + cartilage |
@@ -304,7 +304,7 @@ tags:
 - Follow-up at 1, 3, 6, and 12 months.[^grabb55]
 - Counsel that **swelling resolves over ~12 months** (tip last, especially thick skin), numbness usually improves, and **revision is not uncommon**; reassess no sooner than ~1 year.
 
-##### Dr. Hoppe: Tip Rhinoplasty Protocol
+##### Dr. Hoppe: Tip Protocol
 - Nasal conformers stay 4–6 weeks.
 - Follow-up at 1 week for suture and/or splint removal; **Doyle splints out at 1 week**.
 - Source: `HOPPEINSTRUCTIONSTIPRHINO`, `HOPPEPATHWAYTIPRHINOPLASTY` (usually with alveolar bone graft).

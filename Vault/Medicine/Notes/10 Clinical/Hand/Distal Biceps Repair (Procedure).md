@@ -115,7 +115,7 @@ Nerve and vessel relationships from Green's Ch. 25.[^greens25]
 - Pre-induction time out, antibiotics, standard upper-extremity prep and drape, final time out.
 
 ## Steps
-#### Single Anterior Incision, Cortical Button
+#### Single Incision, Button
 
 1. Localize and incise
 	- Palpate the tuberosity while pronating and supinating the forearm; confirm on fluoroscopy in large patients.
@@ -172,7 +172,8 @@ Nerve and vessel relationships from Green's Ch. 25.[^greens25]
 	- Layered closure.[^greens25]
 	- ⚠ Retained bone debris in the interosseous space.
 
-#### Two Incisions (anterior + Posterolateral Muscle-splitting), Transosseous Tunnels
+#### Two Incisions, Tunnels
+*Anterior plus posterolateral muscle-splitting; transosseous tunnels*
 
 1. Anterior incision
 	- Supine, arm board, sterile tourniquet.

@@ -75,7 +75,8 @@ tags:
 > [!warning] Do not miss
 > Proptosis + pain + decreased vision + a tense orbit and afferent pupillary defect = **orbital compartment syndrome**. This is a **sight-saving emergency** requiring immediate **lateral canthotomy and inferior cantholysis**; do not wait for imaging.
 
-##### Grabb Table 35.1: What to Look For, by Third
+##### Exam by Third
+*Source:* Grabb Table 35.1
 | Third | Skeletal | Soft tissue | Emergency |
 |---|---|---|---|
 | Upper | Skull | Scalp | Intracranial hematoma |
@@ -140,7 +141,8 @@ tags:
 | Mandible | Malocclusion, trismus, mucosal laceration/step | See [[Mandible Fracture (Pathology)\|Mandibular Fracture]] |
 | Frontal sinus | Anterior/posterior table and **nasofrontal duct** decide; posterior-table injury → CSF leak, meningitis | Duct occluded → obliteration; posterior table + dural injury → cranialization (Grabb Q2)[^gs35] |
 
-##### Emergencies: Act Before the CT Is Read
+##### Emergencies
+*Act before the CT is read*
 | Emergency | Action |
 |---|---|
 | Airway compromise | Secure airway; panfacial → submental intubation or tracheostomy[^gs35] |
@@ -166,7 +168,7 @@ tags:
 - It **obscures the exam**, **delays operative reduction** (repair is deferred until swelling resolves at ~7–10 days), threatens the **airway** in the midface and floor of mouth, and: around the orbit: can be hard to distinguish from the swelling that matters (retrobulbar hematoma).
 - Two measures are used.
 
-#### Steroid taper for significant facial edema
+#### Steroid Taper
 - Significant facial edema may be treated with a steroid taper. The intent is to shorten the window during which the face cannot be examined or operated on, and to relieve the functional problems swelling causes (trismus, lid closure, oral intake).
 - Know the strength of the evidence, because it is mixed and you will be asked.
   - The strongest supporting data come from oral and orthognathic surgery, not from facial trauma. A systematic review and meta-analysis found corticosteroids in oral surgery significantly decrease edema and pain (P < .0001) with no increased infection risk (RR 1.0041, P = .89), and reported that methylprednisolone ≥ 25 mg locally in oral surgery and ≥ 85 mg IV in orthognathic surgery were sufficient to produce a significant reduction in edema.[^dan]
@@ -175,7 +177,8 @@ tags:
 - Weigh against real downsides: hyperglycemia, mood and sleep disturbance and frank steroid psychosis, gastric irritation and bleeding at the surgical site, adrenal suppression with repeated courses, and avascular osteonecrosis (reported in the orthognathic literature).[^dan] **Wound healing impairment and increased infection have not been demonstrated** at these short courses.
 - Do not give steroids reflexively in the patient with concurrent head injury, uncontrolled diabetes, active infection, or GI bleeding without discussing it with the primary team. *[verify: the service's preferred agent, starting dose, and taper schedule for facial trauma edema are not documented in a written protocol; confirm with the attending before writing it.]*
 
-#### Ice: 20 Minutes On, 20 Minutes Off
+#### Ice
+*20 minutes on, 20 minutes off*
 - Advise ice packs to reduce swelling: 20 minutes on, then 20 minutes off. Cycling is the point of the instruction.
 - The reason for the 20-off is cold injury. Continuous application produces sustained vasoconstriction and progressive skin cooling, which risks **non-freezing cold injury and frostbite of thin facial skin and the eyelids**; a self-inflicted second injury on skin that is already compromised. The off-interval lets the skin rewarm and reperfuse while preserving the anti-inflammatory benefit.
 - Practical instructions to give the patient:
@@ -187,7 +190,7 @@ tags:
 > [!warning] Do not let "it's just swelling" hide the emergency
 > Progressive periorbital swelling with **pain, proptosis, decreasing vision, and an afferent pupillary defect is retrobulbar hematoma**, not edema, and it needs canthotomy/cantholysis now; not ice and steroids. Similarly, expanding submandibular or floor-of-mouth swelling is an **airway** problem. Treat edema only after you have excluded the things that mimic it.
 
-##### Principles that decide the result
+##### Key Principles
 - Clear ATLS and the airway before the face. *Failure:* a expanding neck/oropharyngeal hematoma or displaced midface occludes the airway during your facial exam.
 - Diagnose retrobulbar hematoma clinically and decompress immediately. *Failure:* delay → permanent **blindness** from optic nerve/retinal ischemia.
 - Recognize CSF rhinorrhea and posterior-table/skull-base involvement. *Failure:* missed dural injury → meningitis; unaddressed frontal outflow → mucocele.

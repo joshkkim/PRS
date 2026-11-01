@@ -138,7 +138,8 @@ Items from Operative Techniques Part 2 Ch. 29 and Part 7 Ch. 11, and Green's Ch.
 - Pre-induction time out; antibiotics; final time out.
 
 ## Steps
-#### Distal Radius, Dorsal (through Lister Tubercle)
+#### Distal Radius, Dorsal
+*Through Lister tubercle*
 
 1. Expose
 	- Through the dorsal wrist incision already used for the recipient work, identify **Lister tubercle** by palpation.
@@ -169,7 +170,8 @@ Items from Operative Techniques Part 2 Ch. 29 and Part 7 Ch. 11, and Green's Ch.
 	- Close the retinaculum over the EPL if opened; layered skin closure.
 	- ⚠ EPL left subcutaneous and unprotected.
 
-#### Distal Radius, Volar Window (during a Volar Scaphoid Approach)
+#### Distal Radius, Volar
+*During a volar scaphoid approach*
 
 1. Extend the exposure proximally
 	- Retract FCR ulnarly.
@@ -197,7 +199,8 @@ Items from Operative Techniques Part 2 Ch. 29 and Part 7 Ch. 11, and Green's Ch.
 	- Repair pronator quadratus over the window where possible; close the capsule and skin.
 	- ⚠ An unrepaired PQ that leaves the flexor tendons on raw bone.
 
-#### Anterior Iliac Crest, Cancellous (through the Cartilage Cap)
+#### Iliac Crest, Cancellous
+*Through the cartilage cap*
 
 1. Mark before prep
 	- Mark the ASIS.
@@ -235,7 +238,8 @@ Items from Operative Techniques Part 2 Ch. 29 and Part 7 Ch. 11, and Green's Ch.
 	- Layered closure; sterile dressing.[^optech229]
 	- ⚠ An unclosed cap that leaves a palpable, tender gutter.
 
-#### Anterior Iliac Crest, Tricortical or Inner-table (structural)
+#### Iliac Crest, Structural
+*Tricortical or inner table*
 
 1. Position and mark
 	- Padded bump under the ipsilateral hip; prep the crest; optional iodine barrier.

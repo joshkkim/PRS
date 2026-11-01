@@ -33,7 +33,7 @@ tags:
 
 - Operative Techniques placement: a **2 cm incision 1 cm proximal to the distal extent of the radial styloid**.[^optech44]
 
-##### If the tendons sublux after release (~9%)
+##### Tendon Subluxation (~9%)
 - Splint for a few weeks, or **suture a flap of retinaculum** to stabilize the tendons.[^grabb91]
 
 ## Contraindications

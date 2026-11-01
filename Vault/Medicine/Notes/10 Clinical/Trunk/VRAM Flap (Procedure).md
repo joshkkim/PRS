@@ -92,7 +92,7 @@ tags:
 - Two-team choreography (perineal): for a fascial-sparing harvest the reconstructive team opens the abdomen first, then returns after the resection; the ostomy is matured after reconstruction and closure.[^optech522]
 
 ## Steps
-#### Inferiorly Based VRAM for Perineal Reconstruction
+#### Inferiorly Based VRAM (Perineum)
 
 1. Open with the fascial-sparing laparotomy
 	- Midline skin incision to the linea alba.[^optech522]
@@ -157,7 +157,7 @@ tags:
 	- The resecting team matures the ostomy.[^optech522]
 	- ⚠ A stoma appliance overlying the donor incision.
 
-#### Superiorly Based Rectus Flap for the Chest
+#### Superiorly Based Rectus (Chest)
 
 1. Design
 	- Template the defect; VRAM or TRAM orientation by defect location and size, capturing periumbilical perforators; Doppler them preoperatively.[^optech503]

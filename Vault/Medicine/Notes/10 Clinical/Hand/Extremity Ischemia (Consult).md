@@ -84,7 +84,8 @@ tags:
 - Taking a Doppler signal as proof of perfusion; a signal alone does not mean adequate distal (nutritive) flow.[^janis100][^greens60]
 
 #### Decision Making
-##### Signs of arterial injury (Thal)
+##### Arterial Injury Signs
+*Thal*
 | Hard signs | Soft signs |
 |---|---|
 | Distal circulatory deficit: ischemia, absent or diminished pulses | Small or moderate hematoma |

@@ -51,7 +51,8 @@ tags:
 - ~50% involve multiple sites; roughly half are bilateral.[^janis36]
 - Common pairings: bilateral condyles from a fall on the chin; body or angle + contralateral angle or condyle from a lateral blow.[^gs35][^janis36]
 
-##### Incidence by site: The Sources Disagree
+##### Incidence by Site
+*Sources disagree*
 | Source | Ranking or frequency |
 |---|---|
 | Janis text | Angle > symphysis > body > condyle > coronoid > ramus |
@@ -116,7 +117,8 @@ tags:
 - Soft-tissue chin injury alone: still CT both condyles (see below).
 
 ## Classification
-##### By site: Grabb Table 35.2
+##### By Site
+*Source:* Grabb Table 35.2
 | Site | Consideration | Fixation options |
 |---|---|---|
 | Condyle | External access risks facial nerve | MMF; miniplate |
@@ -155,7 +157,7 @@ tags:
 - Operative sequence: extract indicated teeth → expose and reduce all fractures → MMF → fixation → release MMF and recheck occlusion before closing.[^janis36]
 - Intraoperative occlusal discrepancies do not resolve postoperatively.[^janis36]
 
-##### Teeth in the line of fracture
+##### Teeth in the Fracture Line
 - Extract (Janis): grossly mobile teeth with periapical pathology or advanced periodontal disease; teeth in a comminuted or displaced segment; **teeth preventing reduction**; **fractured roots**; exposed root apices.[^janis36]
 - Grabb: extract if the tooth **prevents reduction into centric occlusion or the root is fractured**.[^gs35]
 - Third molar at the angle: remove if it blocks reduction or is fractured; at the cost of a bony gap.[^gs35]
@@ -198,7 +200,7 @@ tags:
 - Bilateral: **anterior open bite** with bilateral posterior premature contact and loss of posterior facial height; the classic "**fall on the chin**" pattern (bilateral condyles ± symphysis).
 - Chin laceration or symphyseal fracture is a condylar fracture until CT proves otherwise.
 
-##### Closed vs open: The Actual Argument
+##### Closed vs Open
 > [!info] The reasoning
 > The **primary goal of all mandibular fracture treatment is restoration of premorbid occlusion**; anatomic reduction is a *secondary* goal. **Closed treatment achieves occlusion** with MMF followed by **guiding elastics and functional therapy**; but often at the cost of **shortened ramus height on the injured side**, so that the jaw **deviates toward the fractured side on opening** even though the bite is corrected. **Open treatment re-establishes posterior mandibular height more reliably**, at the cost of an external approach through the **facial nerve and parotid**.
 
@@ -249,7 +251,8 @@ tags:
 
 *(The anterior mandible is where the ring is struck, and it is the one site whose defining problem is **transverse**, not vertical. Everywhere else in the mandible you are fighting elevator-versus-depressor forces in the sagittal plane. Here the fracture is usually reducible on the anterior surface within seconds; and the failure mode is that you reduce the surface you can see while the surface you cannot see gapes open. Fixation constructs for this site are on **[[Mandible ORIF and MMF (Procedure)|Mandibular Fixation]]**; this section covers the injury itself.)*
 
-##### Where the regions begin and end: The Sources Disagree, and Both Definitions Get Used
+##### Region Boundaries
+*Sources disagree; both definitions are in use*
 
 - There is no single accepted boundary between "symphysis" and "parasymphysis," and operative notes, textbooks, and trauma registries use different ones.
 - State which you mean rather than assuming.
@@ -263,7 +266,7 @@ tags:
 
 - Janis's definitions: parasymphysis = mental foramen to distal lateral incisor; symphysis = incisor region.[^janis36]
 
-##### Mechanism: And Why This Fracture Drags a Condyle with It
+##### Mechanism
 
 - A direct anterior blow to the chin (assault, fall, dashboard, sports) loads the mandibular ring at its most anterior point.
 - The force is transmitted **backwards through both rami into both condyles**, which is why **a chin laceration or a symphyseal fracture is a bilateral condylar fracture until CT proves otherwise**; the classic "fall on the chin" pattern of symphysis ± bilateral condyles.[^gs35] Roughly half of all mandible fractures are multiple, and this is the most reliable pairing.
@@ -274,7 +277,7 @@ tags:
 | Symphyseal or parasymphyseal fracture | **Both condyles**; posterior facial height; anterior open bite |
 | Bilateral condylar fractures | The **anterior mandible**: the impact point |
 
-##### The muscles that matter here attach to the lingual surface
+##### Lingual Muscle Attachments
 
 > [!info] Anterior mandibular muscle attachments
 > - Genioglossus → **superior genial tubercle** (mental spine), lingual surface of the midline.
@@ -285,7 +288,7 @@ tags:
 >
 > Every depressor of the anterior mandible therefore pulls from **behind the bone you are looking at**. In a midline or paramedian fracture their net effect is not to slide the fragments apart in the sagittal plane but to **rotate them about the anterior contact point**, opening the lingual and inferior cortices while the labial cortex stays apposed.
 
-##### Lingual splay: The Defining Pitfall of This Site
+##### Lingual Splay
 
 > [!warning] You can reduce this fracture perfectly and still get it wrong
 > Through a vestibular approach **only the anterior (labial) surface of the mandible is visualized**. Anatomic reduction of that surface is entirely compatible with **gapping of the posterior (lingual) cortex**: a curved bone plated flat on its convexity behaves like a hinge. Because the mandible is a ring closed posteriorly at the condyles, a lingual gap at the symphysis translates into **widening of the mandibular arch**, and the bite that follows is a **posterior crossbite / lingual cusps failing to seat** rather than the open bite you would expect from a vertical problem. The countermeasures are all mechanical: **overbend the plate slightly** relative to the mandibular curvature, verify the lingual cortex by direct palpation and by seating the occlusion before final tightening, and consider a construct that compresses across the full thickness of the bone; which is the argument for a **lag screw** at this site (see [[Mandible ORIF and MMF (Procedure)|Mandibular Fixation]]).
@@ -310,7 +313,7 @@ tags:
 - Panorex remains useful for tooth roots, the fracture's relationship to the mental foramen, and third molars.
 - Where available, a postoperative CT documents both the reduction and the arch width.
 
-##### Operative indications specific to this site
+##### Site-Specific Indications
 
 - Displacement with malocclusion: the general indication.
 - Any transverse instability / demonstrable arch widening, even if the labial cortex looks reduced, because it will not correct itself.
@@ -318,7 +321,7 @@ tags:
 - Concurrent bilateral condylar fractures: the anterior fracture becomes the vertical and transverse reference for the whole mandible, which raises the threshold for treating it closed.
 - Loss of anterior projection / chin contour, an aesthetic indication that is real here in a way it is not at the angle.
 
-##### Tooth in the line of fracture
+##### Tooth in the Fracture Line
 
 - Every effort is made to keep permanent dentition, but **extract the tooth if it prevents reduction into centric occlusion or if the root is fractured**; a displaced or fractured tooth left in the line is both a mechanical obstacle and a source of infection.[^gs35] Anterior teeth devitalized by the fracture or by a screw may declare themselves weeks later; document mobility and vitality at each visit and refer to dentistry.
 
@@ -334,7 +337,7 @@ tags:
 | Non-/malunion at the inferior border | Persistent tenderness, mobility, radiolucent line beyond 8–12 weeks | Revise to a **load-bearing** construct ± bone graft |
 | Vestibular wound dehiscence over hardware | Exposed plate or screw eyelet in a shallow buccal sulcus | Local care and Peridex if the plate is stable; remove hardware once united |
 
-### Body, Angle, and Ramus Fractures
+### Body, Angle, Ramus
 
 ##### Body
 - Intraoral buccal sulcus approach; dissect the **mental nerve** at the foramen.[^gs35]

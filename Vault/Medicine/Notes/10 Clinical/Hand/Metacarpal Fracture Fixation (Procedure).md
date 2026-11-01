@@ -107,7 +107,7 @@ tags:
 - Drape so the whole hand can be **flexed into a fist** to check rotation.
 
 ## Steps
-#### Closed Reduction and K-wire Pinning: Metacarpal Neck
+#### Neck CRPP
 
 1. Reduce with the Jahss maneuver
 	- Longitudinal traction.
@@ -141,7 +141,8 @@ tags:
 	- Ulnar or radial gutter, MCP flexed, IPs free or extended; Kerlix, ACE; final films.
 	- ⚠ Immobilizing MCPs in extension: collateral ligament contracture.
 
-#### Antegrade "bouquet" Pinning: Neck and Shaft
+#### Bouquet Pinning
+*Neck and shaft*
 
 1. Reduce closed first
 	- Closed reduction confirmed on orthogonal films; abandon the technique if it will not reduce.[^optech7]
@@ -168,7 +169,8 @@ tags:
 	- Nylon skin sutures; splint.[^optech7]
 	- ⚠ Wire ends tenting the extensor tendons.
 
-#### Retrograde Intramedullary Headless Compression Screw
+#### IM Headless Screw
+*Retrograde*
 
 1. Expose the head
 	- 1 cm dorsal incision over the metacarpal head.[^optech7]
@@ -197,7 +199,8 @@ tags:
 	- Remove the guide wire; close the extensor split with buried 4-0 Vicryl, skin with 4-0 nylon; splint.[^optech7]
 	- ⚠ An unrepaired extensor split: extensor lag.
 
-#### Open Reduction and Internal Fixation: Lag Screws or Mini-fragment Plate
+#### ORIF
+*Lag screws or mini-fragment plate*
 
 1. Incise
 	- Single fracture: longitudinal dorsal incision over the metacarpal. Adjacent fractures: one incision midway between them.[^optech7]

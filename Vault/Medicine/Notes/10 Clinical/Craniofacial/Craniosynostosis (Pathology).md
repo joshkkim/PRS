@@ -137,7 +137,7 @@ tags:
 - Deformity: correct shape before secondary craniofacial changes progress.
 - Multisuture disease: earlier intervention when two or more sutures threaten brain and head growth.
 
-##### Timing and choice of operation
+##### Timing and Operation
 
 | Operation | Typical age | Notes |
 |---|---|---|
@@ -160,16 +160,19 @@ tags:
 ##### Team
 Interdisciplinary care: craniofacial surgery, neurosurgery, anesthesia, ophthalmology, genetics, neuropsychology.[^gs26]
 
-##### Suture-specific operative plans (Grabb Ch. 26)
+##### Plans by Suture
+*Source:* Grabb Ch. 26
 - Sagittal: endoscopic suturectomy + helmet under ~5 months; springs later (>7 months). Open (>6 months): subtotal or total vault remodeling; supine on a cerebellar head holder; low temporal and parietal barrel staves, out-fractured; radial osteotomies of the cone-shaped occiput and the bifrontal segment; frontal bossing corrects with growth; resorbable plates; **particulate bone graft over exposed dura**.[^gs26] See [[Posterior Vault Remodeling (Procedure)|Posterior Cranial Vault Reconstruction]].
 - Metopic: endoscopic + orthosis under 4 months; springs at 4–7 months; most centres use **open fronto-orbital advancement**; V-shaped bandeau expanded and **overcorrected temporally**, a rectangular vertex graft in the coronal gap, particulate inner-table graft, parietal barrel staves, temporalis advanced and resuspended; score galea without entering fat.[^gs26]
 - Unicoronal: early endoscopic suturectomy lowers ocular torticollis and astigmatism and may improve symmetry, but most centres use **FOA** with **ipsilateral overadvancement** and sagittal overcorrection; endocortical resorbable plate on the bandeau; lateral canthopexy for fissure asymmetry.[^gs26]
 - Lambdoid: minimally invasive under ~7 months; distraction for older children; open parieto-occipital remodeling with bilateral basal occipital barrel staves.[^gs26]
 
-##### Endoscopic / open strip craniectomy + molding helmet (early)
+##### Strip Craniectomy and Helmet
+*Endoscopic or open; early*
 - Small scalp incisions; endoscopic subperiosteal dissection; strip craniectomy of the fused suture ± barrel-stave osteotomies (no proven advantage; wider strips risk a persistent defect[^gs26]); meticulous hemostasis; postoperative molding helmet to guide remodeling over months.
 
-##### Spring-assisted expansion after sagittal strip craniectomy: Technique (`OPNOTESPRINGS`, Dr. Hoppe)
+##### Spring Placement
+*Dr. Hoppe · Service phrases:* `OPNOTESPRINGS`
 1. Consent: bleeding, infection, hardware malfunction, CSF leak, death, need for more procedures. Performed **jointly with neurosurgery**, who dictate the craniectomy separately.
 2. Access: induce; **2 large-bore IVs and an arterial line**.
 3. Mark a small midline portion of a stealth coronal incision; shave the surrounding hair.
@@ -184,7 +187,8 @@ Interdisciplinary care: craniofacial surgery, neurosurgery, anesthesia, ophthalm
 12. Close galea with interrupted 3-0 Vicryl; skin with 4-0 plain gut, interrupted and running.
 13. Dressing: bacitracin, Xeroform, gauze, ABDs, Kerlix; turn supine; recover in the **PICU**.
 
-##### Spring removal (~12 weeks): Technique (`OPNOTESPRINGSREMOVAL`, Dr. Hoppe)
+##### Spring Removal (~12 Weeks)
+*Dr. Hoppe · Service phrases:* `OPNOTESPRINGSREMOVAL`
 1. Supine; pad; **table turned**; shave a small amount of hair.
 2. Infiltrate 50:50 1% lidocaine with epinephrine and 0.25% Marcaine; prep; time-out.
 3. Separate incision over each spring; blunt dissection to the **subgaleal plane**; expose the spring along its outer surface with electrocautery.
@@ -192,7 +196,8 @@ Interdisciplinary care: craniofacial surgery, neurosurgery, anesthesia, ophthalm
 5. Inspect the springs to confirm complete removal; count them.
 6. Irrigate; **Surgiflo** for hemostasis; **buried 3-0 Vicryl galea, 4-0 plain skin**; head wrap; PACU.
 
-##### Open cranial vault remodeling / fronto-orbital advancement (later)
+##### Open CVR and FOA
+*Later*
 - Bicoronal incision; subperiosteal exposure; craniotomies; remodel the vault and/or advance the fronto-orbital bandeau; fixation (usually resorbable plates); particulate bone graft over exposed dura; Grabb's authors report this has brought their secondary cranioplasty rate to nearly zero.[^gs26] Dr. Hoppe's open-procedure templates: `OPNOTESAGFOA`, `OPNOTEMETOPICFOA`, `OPNOTECORONALFOA`, `OPNOTEBICORONALFOA`.
 
 ##### Equipment

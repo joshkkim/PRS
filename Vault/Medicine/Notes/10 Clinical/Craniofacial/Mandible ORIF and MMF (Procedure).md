@@ -60,7 +60,7 @@ tags:
 - Nonoperative: nondisplaced or minimally displaced, favorable pattern, patient maintaining the preinjury occlusion; soft, no-chew diet for **4–6 weeks** in a reliable patient.[^gs35]
 
 #### Decision Making
-##### Closed vs open: How the Decision Is Actually Made
+##### Closed vs Open
 | Situation | Treatment |
 |---|---|
 | Nondisplaced or minimally displaced, favorable pattern, patient maintaining preinjury occlusion | **Nonoperative**: soft, no-chew diet **4–6 weeks**. Requires a reliable patient; noncompliance → malunion/nonunion and malocclusion |
@@ -80,7 +80,8 @@ tags:
 | Requires | Nothing of the bone | **Adequate bone quality**: fails in comminution and atrophic bone |
 | Locking vs non-locking screws | Locking screws achieve stability **even if the plate is not perfectly adapted** to the curved mandible; ideal for load-bearing | Non-locking screws rely on **compressing the plate to the bone** |
 
-##### Site-specific fixation (Grabb & Smith Ch. 35)
+##### Fixation by Site
+*Source:* Grabb Ch. 35
 | Site | Consideration | Typical fixation |
 |---|---|---|
 | Symphysis | **Resuspend the mentalis**; lingual splay is the pitfall | Superior tension band + inferior border plate; **lag screws**; geometric plate |
@@ -90,7 +91,7 @@ tags:
 | Ramus | Rarest site; external access risks the facial nerve (Risdon/retromandibular) | Large reconstruction border plate or geometric plate |
 | Condyle | External access risks the facial nerve; see **[[Mandible Fracture (Pathology)\|Mandibular Fracture]]** for the open-vs-closed argument | MMF ± miniplate |
 
-##### Maxillomandibular fixation: What It Is For, and for How Long
+##### MMF Indications and Duration
 
 *(MMF is both a **tool** used inside an ORIF and a **definitive treatment** in its own right. It is also the reason patients come back to the OR a second time; arch bar removal is a discrete operation with its own indications, hazards, and timing.)*
 
@@ -113,7 +114,7 @@ tags:
 | Gunning splint / patient's dentures | Splint wired or circum-mandibular-fixed | **Edentulous** patients | Needs fabrication; used with rigid reconstruction plating |
 | Guiding elastics | Elastic bands between arches on any of the above | **Preferred over rigid wires** after most ORIF | Requires patient cooperation |
 
-##### Arch bar and MMF removal: Timing and Setup
+##### Arch Bar Removal
 
 **Indications and timing**
 - Routine removal after closed treatment: at the **end of the fixation period (typically 4–6 weeks)**, once clinical union is present; no mobility on bimanual manipulation, no pain at the fracture, and a stable, reproducible occlusion; radiographs are supportive but the **clinical exam governs**.
@@ -125,7 +126,7 @@ tags:
 - Can often be done in clinic under local for cooperative adults; general anaesthesia for children, anxious or developmentally delayed patients, and for large multi-segment or screw-fixed constructs. In the OR: supine, table turned, oral or nasal intubation (oral is fine: there is no reduction to perform), throat pack, Peridex.
 - Local: infiltrate the vestibule and gingiva; a **bilateral inferior alveolar nerve block ± infraorbital/posterior superior alveolar blocks** makes an awake removal tolerable.
 
-##### Absolute vs relative stability: The Tension Band and the Lag Screw
+##### Absolute vs Relative Stability
 
 *(The **Load-bearing vs load-sharing** table above answers "how much of the force does the plate take." This section answers the different, more fundamental question the AO asks: **how much motion is there at the fracture line, and therefore how does the bone heal?** They are not the same axis, and mixing them up is why residents mis-describe constructs. A thick reconstruction plate is load-bearing but still only **relative** stability; two lag screws are load-sharing but give **absolute** stability.)*
 
@@ -141,7 +142,7 @@ tags:
 
 - Grabb & Smith states the principle bluntly in its fracture-fixation material: **lag screws impart absolute stability and allow for primary bone healing, whereas locking plates, K-wires, external fixators, and intramedullary nails all impart relative stability** and heal secondarily.[^gs95] A locking plate is the standing counterexample residents get wrong; a locking screw **threads into the plate**, so it cannot draw bone to plate or fragment to fragment; it produces a fixed-angle internal-external fixator, not compression.
 
-##### Why the superior border is the tension side
+##### Superior Border Tension
 
 - Under masticatory load the mandible behaves as a curved beam: the **alveolar (superior) border is loaded in tension** and the **inferior border in compression**.
 - A plate placed at the superior border therefore does not "hold the bone together" so much as **neutralize the distracting force**, converting it into compression at the inferior border; the classical **tension band**.
@@ -152,7 +153,7 @@ tags:
 
 Both of those readings come from Grabb & Smith's mandibular fracture treatment table and its accompanying text.[^gs35]
 
-##### What a lag screw actually is
+##### Lag Screw Basics
 
 A lag screw is defined by **technique, not by the screw**. Any fully threaded cortical screw becomes a lag screw when the near cortex is over-drilled:
 
@@ -170,7 +171,7 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 
 **Pattern.** Lag screws are for **oblique fractures** with enough overlap to accept a screw across the plane. A **transverse** fracture cannot be lagged (the screw would lie in the fracture plane), and a **comminuted** fracture must not be; compressing comminution collapses and devascularizes the intercalary fragments. Where bending or torsion will exceed what the screws can hold, protect them with a **neutralization plate** (lag screw first for the compression, plate second to absorb everything else).
 
-##### Lag screws at the symphysis: The One Mandibular Site That Suits Them
+##### Symphyseal Lag Screws
 
 - The anterior mandible is thick, its two cortices are widely separated, and its defining failure mode is a **lingual gap** that a plate on the anterior surface cannot close (see [[Mandible Fracture (Pathology)|Mandibular Fracture]]).
 - A screw run from the labial cortex through to the lingual cortex compresses across **exactly the axis that is gaping**, which is why this is the site the textbook lists it for.
@@ -181,7 +182,7 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 - Biomechanics. In a synthetic-mandible model of symphysis/parasymphysis constructs (arch bar + lingual splint, two 2.4 mm lag screws, two 2.0 mm 4-hole locking miniplates, two 2.0 mm 6-hole nonlocking miniplates, two 2.4 mm 6-hole LC-DCPs), all systems met functional requirements under incisal-edge loading; under molar loading: the torsional condition: the lag screw construct outperformed every other group on both yield load and stiffness.[^madsen]
 - Clinically. In a 64-fracture cohort comparing single mini-locking plates, double miniplates, double lag screws, and double microplates for anterior mandibular fractures, the double lag screw and the single mini-locking plate were the constructs associated with primary bone healing (no extra callus at one month), and the lag screw was the fastest technique to apply. Miniplates and microplates gave functionally adequate fixation with better adaptability and lower cost.[^elsayed]
 
-##### Construct menu at the symphysis/parasymphysis
+##### Symphyseal Constructs
 
 | Construct | When | Trade-off |
 |---|---|---|
@@ -192,7 +193,7 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 | Load-bearing reconstruction plate at the inferior border | Comminution, atrophic bone, defect, infected field after debridement | Bicortical locking screws; **do not lag** into comminution |
 | Geometric / strut plate | Anterior fractures where a single implant handling both borders is preferred | Less adaptable to the mandibular curve |
 
-##### Lagging through a plate: And Why the Screw Has to Be Non-locking
+##### Lagging Through a Plate
 
 - A separate lingual or oblique fragment can be pulled into reduction by lagging **through a hole in a reconstruction plate**, with the remaining screws placed as locking screws for fixed-angle stability.
 - This is exactly what is documented in the service's Risdon dictation for a three-segment mandible: *"Two of the central fragment screws were bone screws in attempt to lag the oblique lingual fragment closer to anatomic reduction.
@@ -235,12 +236,13 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 - Draping: head drape and split sheet; face left exposed **including both ears and the whole mandibular border** so symmetry and any external approach are available; keep the eyes visible if orbital fractures coexist.
 - Local anesthetic: infiltrate the oral mucosa and planned screw sites on the field; commonly ~15 cc of 1% lidocaine with epinephrine, or a 50:50 mix of 1% lidocaine w/ epi and 0.25% Marcaine. Weight-appropriate cefazolin (re-dose for long cases); SCDs ± subcutaneous anticoagulant for VTE prophylaxis.
 
-##### Dr. Humphries: Multi-site ORIF Setup
+##### Dr. Humphries: Multi-Site Setup
 - DVT prophylaxis: subcutaneous anticoagulant with **SCDs activated before induction**.
 - Nasal intubation with the ETT sutured to the cartilaginous septum and secured to a headwrap; face prepped with betadine paint; weight-appropriate Ancef.
 - Oral mucosa infiltrated with **50:50 1% lidocaine-epinephrine / 0.25% Marcaine**.
 
-##### Service setup (mandible ORIF, `CFOPMANDIBLE`)
+##### Service Setup
+*Service phrases:* `CFOPMANDIBLE`
 - Nasal intubation, tube secured to the columella with **2-0 silk**; **bed turned 180°**.
 - ~15 cc 1% lidocaine with epinephrine injected into the mouth and nose.
 - Face prepped with **betadine**, mouth with **Peridex**.
@@ -248,7 +250,7 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 ## Steps
 *Four tracks. The ORIF track follows the service dictation `CFOPMANDIBLE` (transoral symphysis and parasymphysis, hybrid arch bars, inferior border plate), with the angle and subcondylar steps from Dr. Humphries' `OPNOTEORIFMANDIBLE` and site principles from Grabb Ch. 35.*[^gs35]
 
-#### Transoral ORIF: Symphysis and Parasymphysis
+#### Transoral Symphysis ORIF
 
 1. Secure the airway and turn the table
 	- Nasally intubate; suture the tube to the columella or cartilaginous septum with **2-0 silk**.
@@ -348,7 +350,7 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 	- Release MMF and re-check the occlusion before closing an ORIF.
 	- ⚠ Closing over a plated malocclusion.
 
-#### Lag screw at the symphysis
+#### Symphyseal Lag Screw
 
 1. Expose and reduce
 	- Vestibular approach, mentalis cuff preserved, mental nerve dissected out.
@@ -380,7 +382,7 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 	- Close, resuspending the mentalis.
 	- ⚠ Missed crossbite: it declares itself after discharge.
 
-#### Arch bar and MMF removal
+#### Arch Bar Removal
 
 *Timing, setup, and anesthesia are in [[#Indications]].*
 
@@ -447,7 +449,8 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 - physical examination for facial nerve damage
 - Occlusion checks, oral hygiene/chlorhexidine rinses, and follow-up imaging; release/adjust MMF per plan.
 
-##### While the patient is in MMF (service protocol: `AEMMF`, `CFDCMMF`, `CKCFORIF`)
+##### During MMF
+*Service phrases:* `AEMMF`, `CFDCMMF`, `CKCFORIF`
 - Wire cutters with the patient at all times; at the bedside in hospital, on their person at discharge. **If they are about to vomit or are actively vomiting, they cut the wires and notify the plastic surgery team immediately.**
 - PRN antiemetic ordered up front (e.g., ondansetron): prevention beats cutting wires.
 - Full liquids only; protein supplementation (e.g., Boost/Ensure) to prevent malnutrition; **monitor for dehydration** (decreased urine output) and contact the team if intake is inadequate; nutrition consult for long courses.
@@ -457,7 +460,7 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 - MMF duration specified in the discharge plan ("MMF to remain in place for ___ weeks"), with the removal appointment made at discharge.
 - No driving or heavy machinery on narcotics; return precautions for **fever > 100.4 °F**, increasing pain, drainage, or airway difficulty.
 
-##### After arch bar / MMF removal
+##### After MMF Removal
 - Soft, no-chew diet for a further 2–4 weeks, advancing as comfort allows; full chewing only once the occlusion is stable and pain-free.
 - Jaw range-of-motion exercises and, if opening is restricted, formal stretching (tongue blades or a commercial device); early motion prevents fibrosis.
 - Dental follow-up for cleaning, restoration of caries, and assessment of any tooth injured at a wire or screw site.
@@ -489,7 +492,7 @@ https://www.youtube.com/watch?v=E_EhDO_eB_g ("")
 | Root or nerve injury | Devitalized incisor, mental paresthesia | Plan the trajectory on imaging; roots run ~twice the crown height |
 | Head prominence under thin mucosa | Palpable/exposed head in a shallow buccal sulcus | Countersink |
 
-##### Hazards of arch bar and MMF removal
+##### Removal Hazards
 
 - Sharps injury: arch bar wires are the highest glove-perforation exposure in facial trauma; double-glove and use instruments, not fingers.[^chao]
 - Retained wire fragment: count in, count out; get a film if a piece is unaccounted for.

@@ -130,7 +130,8 @@ Hand items from Green's Ch. 56; scar concentration from Grabb Ch. 3; syringe and
 - Time out: patient, side, digit, agent.
 
 ## Steps
-#### Trigger Digit (intrasheath at A1)
+#### Trigger Digit
+*Intrasheath at A1*
 
 1. Mark the landmark
 	- Palpate the A1 pulley and the tendon nodule at the palmodigital crease.
@@ -171,7 +172,8 @@ Hand items from Green's Ch. 56; scar concentration from Grabb Ch. 3; syringe and
 	- Diabetics: check glucose for several days.[^greens56]
 	- ⚠ A patient who returns in 3 days calling it a failure.
 
-#### De Quervain (first Dorsal Compartment)
+#### De Quervain
+*First dorsal compartment*
 
 1. Mark
 	- Palpate the tip of the radial styloid and the tender, often swollen first dorsal compartment 1–2 cm proximal to it.[^greens56]
@@ -234,7 +236,8 @@ Hand items from Green's Ch. 56; scar concentration from Grabb Ch. 3; syringe and
 	- Bandage; document relief at the follow-up; temporary relief is a good prognostic sign for release.[^greens28][^janis]
 	- ⚠ No record of whether the injection worked.
 
-#### Keloid or Hypertrophic Scar (intralesional)
+#### Keloid or Hypertrophic Scar
+*Intralesional*
 
 1. Classify and choose therapy
 	- Keloid grows beyond the wound boundary; **hypertrophic** stays within it.[^janis]

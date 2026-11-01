@@ -49,7 +49,7 @@ tags:
 **Monitoring is the indication engine.** q15 min ×4 → q30 min ×4 → q1h for the PACU/ICU stay → q4h on the floor. Compromise almost always announces itself inside that window.
 
 #### Decision Making
-##### Reading the flap: The Fundamental Discrimination
+##### Reading the Flap
 
 | Feature | Arterial insufficiency | Venous congestion |
 |---|---|---|
@@ -297,7 +297,7 @@ tags:
 - Ischemia tolerance: bone > fasciocutaneous > muscle.
 
 ## Postop
-##### Treat a salvaged flap as higher risk than a primary
+##### Salvaged Flap Is Higher Risk
 
 - ICU with q1h checks for at least 48–72 h, then step down slowly. Do not follow the standard de-escalation schedule.
 - The same complete exam every time: color, capillary refill, temperature, turgor, pinprick where accessible, implantable Doppler, handheld Doppler at the Prolene mark, drain character and volume, wound tension.
@@ -317,7 +317,7 @@ tags:
 > - `PRSFLAPCHECK` / `PBFLAPCHECK` / `PBFLAPQ1`; admit **SICU** for q1h checks; **NPO with IVF overnight**; **bedrest, HOB elevated, flap or extremity elevated**; AM labs; **continue IV antibiotics**; **ASA 81 mg daily**; **Lovenox and SCDs** for DVT prophylaxis; drains to bulb suction. On every note: "If any changes, please call plastic surgery on-call immediately."
 > - `RISKSFREEFLAP` already names the take-back in the primary consent: "…need for reoperation, orocutaneous fistula, **partial or total free flap failure**, the need for **emergent flap exploration due to microvascular compromise**, the need for **alternative flaps if initial reconstructive efforts fail**, and other catastrophic events."
 
-##### Brief the bedside team on these
+##### Bedside Team Briefing
 
 | Sign | Meaning | Action |
 |---|---|---|

@@ -135,14 +135,16 @@ tags:
 - Also: stop triceps exercises, pad the medial elbow, nerve gliding.[^optech28][^grabb82]
 - Steroid injection also risks nerve injury.[^optech28]
 
-##### Surgical (for persistent/progressive symptoms, weakness, or atrophy)
+##### Surgical
+*Persistent or progressive symptoms, weakness, or atrophy*
 - In situ (simple) decompression: release Osborne's ligament/cubital retinaculum and the FCU aponeurosis; least morbid; requires a **non-subluxating** nerve.
 - Anterior transposition (subcutaneous or submuscular): move the nerve anterior to the epicondyle; consider when the nerve subluxates or after prior trauma/valgus.
 - Medial epicondylectomy: removes the bony prominence; addresses subluxation without formal transposition.
 - Evidence: RCTs and systematic review show **no significant difference between simple decompression and transposition**, so choose the **least-morbid adequate operation** (subluxation/deformity may tip toward transposition).[^gervasio][^rinkel]
 - Five options (Janis): in situ decompression (open or endoscopic); medial epicondylectomy with in situ decompression; anterior subcutaneous, intramuscular, or submuscular transposition.[^janis92]
 
-##### In situ decompression: Technique (Operative Techniques)
+##### In Situ Decompression
+*Source:* Operative Techniques
 - Position: supine, hand table, shoulder close to the table. **Sterile** tourniquet placed high (250 mmHg), or local with epinephrine: a nonsterile tourniquet crowds the field if transposition is needed.[^optech28]
 - Mark the medial epicondyle, olecranon, and medial intermuscular septum.[^optech28]
 - 3–5 cm incision midway between the medial epicondyle and olecranon, through dermis only.[^optech28]
@@ -154,7 +156,8 @@ tags:
 - Range the elbow fully. Subluxation or perching → convert to transposition. Kinking on the septum → excise that segment, cauterizing the profunda brachii branches.[^optech28]
 - Hemostasis with bipolar; close dermis with 3-0 absorbable, skin with absorbable monofilament; bulky soft dressing.[^optech28]
 
-##### Anterior transposition: Technique (Operative Techniques)
+##### Anterior Transposition
+*Source:* Operative Techniques
 - 10-cm incision centered between the epicondyle and olecranon, along the septum proximally and between the FCU heads distally.[^optech28]
 - Decompress as above, then pass a **half-inch Penrose** around the nerve; no vessel loop, no clamp on the Penrose.[^optech28]
 - Free the nerve circumferentially with tenotomy scissors, keeping the superior ulnar collateral vessels on it as far distally as possible.[^optech28]

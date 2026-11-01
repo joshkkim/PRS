@@ -50,7 +50,8 @@ tags:
 | **NOE** (Markowitz 1 single fragment · 2 comminuted, tendon attached · 3 comminuted, tendon detached) | **Coronal + upper buccal sulcus** ± orbital incision; type 1 sometimes Lynch incision or an existing laceration | **Reduce before ZMC**; restore intercanthal distance |
 | **Nonreducible maxilla** (cannot reach premorbid occlusion) | — | **Le Fort I-level osteotomy** at the time of fracture repair |
 
-##### Panfacial sequence (Janis / Grabb)
+##### Panfacial Sequence
+*Source:* Janis, Grabb
 - No stable reference exists: build from whatever is stable, systematically: **top-to-bottom, bottom-to-top, back-to-front**.[^janis35]
 - 1. Mandible first: anatomic reconstruction gives the base; with **bilateral condyle fractures, reconstruct at least one condyle** to set vertical height.
 - 2. Zygomas: AP projection (arches, coronal) to set projection.

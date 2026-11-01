@@ -39,7 +39,7 @@ tags:
 - Timing: first revision at 3–6 months; vestibuloplasty at 4–6 weeks when implants were placed; further stages at 3–6 month intervals. If implants were not placed at the index operation, wait at least 6 months after completion of radiotherapy before considering them, because osseointegration in irradiated bone is significantly worse.
 
 #### Decision Making
-##### What problem are you actually solving?
+##### Define the Problem
 Debulking is a category, not a diagnosis. Name the specific problem first:
 
 | Problem | Typical solution |

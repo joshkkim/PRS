@@ -125,7 +125,7 @@ Items carried from the earlier version of [[Morel-Lavallée Lesion (Pathology)|M
 	- Re-examine for re-accumulation; ultrasound if uncertain.
 	- ⚠ No follow-up: recurrence found at a fixation operation.
 
-#### Operating room: Open Debridement and Dead-space Obliteration
+#### OR: Debridement and Dead-Space Closure
 
 1. Plan the incision
 	- Incise over the cavity, or through an existing wound, placed to avoid orthopaedics' future incision where possible.

@@ -164,7 +164,8 @@ tags:
 | Chronic instability with DRUJ arthritis? | Salvage: hemiresection arthroplasty, ulnar head resection, implant arthroplasty[^grabb94] |
 
 ## Management
-##### Conservative (first-line for most acute tears)
+##### Conservative
+*First-line for most acute tears*
 - 4–6 months of immobilization (e.g., **FastForm/short-arm** brace controlling forearm rotation for foveal tears). [verify with attending]; the textbooks give **weeks**, not months (below).
 - Corticosteroid injection at ~1 month; repeat once if partial relief.
 - MRI if no resolution after injection, then **wrist arthroscopy**.
@@ -176,7 +177,7 @@ tags:
 - Steroid caveat: injection relieves symptoms but may inhibit healing of a peripheral tear.[^janis74]
 - Ulnar-positive wrists respond less to conservative care.[^greens14]
 
-##### With a distal radius fracture
+##### With DRF
 - Reduce and fix the radius anatomically, then re-examine the DRUJ.[^grabb94]
 - Stable → long-arm splint in supination.[^grabb94]
 - Unstable + ulnar styloid base fracture → fix the styloid.[^grabb94]
@@ -193,7 +194,8 @@ tags:
 - Diaphyseal vs distal osteotomy: a diaphyseal shortening proximal to the distal oblique bundle tensions the secondary DRUJ stabilizers; a distal (metaphyseal) one does not: choose diaphyseal when subtle instability coexists.[^greens14]
 - Address **concomitant ECU or lunotriquetral pathology** as found.
 
-##### Open foveal repair, class 1B (Green's)
+##### Open Foveal Repair (1B)
+*Source:* Green's
 - 5-cm dorsal incision over the ulnar head between the fifth and sixth compartments; open the EDM sheath and retract the tendon.[^greens14]
 - L-shaped DRUJ capsulotomy, preserving the dorsal radioulnar ligament origin; do not open the ECU sheath.[^greens14]
 - 0.045-in. K-wire: two or three holes from the dorsal ulnar neck to the fovea.[^greens14]

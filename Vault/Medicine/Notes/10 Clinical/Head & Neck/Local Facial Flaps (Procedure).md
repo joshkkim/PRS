@@ -86,7 +86,8 @@ tags:
 3. Transpose; close the donor first (it carries the tension)
 	- ⚠ Choose the design whose donor closure follows the line of maximal extensibility
 
-#### Bilobed (Zitelli) for the Lower Nose
+#### Bilobed (Zitelli)
+*Lower nose*
 1. Pivot point lateral or medial to the defect; total rotation ~90–100° across two lobes of ~45–50° each [verify: Zitelli angles]
 2. First lobe the defect's size; second lobe smaller (half)
 3. **Wide undermining** in the submuscular (nasalis) plane over perichondrium and periosteum[^optech333]

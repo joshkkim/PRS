@@ -35,7 +35,7 @@ tags:
 - Belt lipectomy (lower body lift): **circumferential** truncal skin excess after massive weight loss; abdominoplasty + lateral thigh lift + buttock lift.[^grabb75]
 
 #### Decision Making
-##### Choose by skin excess, fat, and wall deformity
+##### Choosing the Operation
 | Operation | Candidate | Key technical points |
 |---|---|---|
 | Liposuction alone | Excess fat, good skin tone, no diastasis | Tumescent or superwet; cannot tighten skin or muscle[^grabb75] |

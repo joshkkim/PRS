@@ -90,7 +90,7 @@ tags:
 - Incision choice drives nipple survival. The IMF incision is the modern standard; good access, low complication rate, hidden scar. A lateral radial incision also gives excellent access with low ischemic rates but can lateralize the NAC. Periareolar incisions are avoided; highest rate of nipple necrosis.[^grabb66]
 - Ptotic or macromastic patients: either a **Wise-pattern / mastopexy-type skin reduction at the time of mastectomy**, or **Spear's staged approach**: mastopexy or reduction first, then NSM through those incisions ≥3–4 weeks later, then reconstruction.[^spear-staged] If cancer is present in a patient who is not an NSM candidate, oncoplastic reduction can be done first and NSM later.[^grabb66]
 
-##### Genetic risk and prophylactic mastectomy
+##### Genetic Risk
 | Mutation | Syndrome | Lifetime breast cancer risk |
 |---|---|---|
 | BRCA1 | Hereditary Breast and Ovarian Cancer | 55–65% by age 70 |

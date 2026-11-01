@@ -79,7 +79,8 @@ tags:
 
 *Sources:* [^janis18][^neligan16]
 
-##### Treatment ladder (Neligan Fig. 16.8, after Ud-Din & Bayat)
+##### Treatment Ladder
+*Source:* Neligan Fig. 16.8, after Ud-Din & Bayat
 | Keloid | First line | Second line | Third line |
 |---|---|---|---|
 | Minor | Silicone gel, compression | Intralesional steroid, 5-FU, cryotherapy, laser | — |
@@ -113,7 +114,8 @@ tags:
 - Laser (pulsed-dye for erythema/pruritus) as adjunct; PDL vs. YAG showed no difference in a 20-patient RCT.[^neligan16]
 - Inject roughly every 2 months until the lesion softens/flattens; prior page note; the sources above give **4–6 weeks**.
 
-##### Surgical (for refractory/large lesions: Always Combine with Adjuvant)
+##### Surgical
+*Refractory or large lesions; always combine with adjuvant therapy*
 - Indication: keloid unresponsive to conservative therapy; **excision + radiotherapy** is most effective (Grabb Q1).[^grabb3]
 - Excision alone is discouraged: it leaves a larger wound and can produce a **larger** keloid.[^grabb3][^neligan16]
 - Counsel first: assume recurrence after excision alone; adjuvant therapy will be needed (Lorenz protocol, Neligan).[^neligan16] Service consent `RBAKELOID` lists recurrent keloid, need for serial steroid injection, and need for further surgery.

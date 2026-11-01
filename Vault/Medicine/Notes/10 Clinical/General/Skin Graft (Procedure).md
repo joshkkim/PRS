@@ -241,7 +241,7 @@ tags:
 - Service discharge instructions (`DCSTSG`): change the graft dressing daily; bacitracin + Adaptic, gauze, loose Kerlix; thigh donor dressing **open to air**; sponge baths only; splint at all times; elevate; no nicotine.
 - Burn-service instructions (`BURNWOUNDCARE`): graft sites: bacitracin, Xeroform, Kerlix, then ACE; donor sites: **miconazole powder** to encourage drying; the Xeroform **peels away on its own; do not peel it**; trim lifting edges.
 
-##### Early warning signs to track
+##### Warning Signs
 - Fluctuance/expanding dusky area → **hematoma/seroma** (evacuate / re-bolster).
 - Increasing pain, erythema, purulence, malodor → **infection** (culture, antibiotics; suspect strep with rapid lysis).
 - Graft slippage/rolled edges → **shear** (re-secure, re-immobilize).

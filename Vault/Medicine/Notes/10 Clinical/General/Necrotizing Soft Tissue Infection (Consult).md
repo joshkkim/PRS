@@ -66,7 +66,8 @@ tags:
 - Anesthesia and OR notified; consent includes amputation and repeat debridements
 
 ## Procedure
-#### Bedside Finger Test (Equivocal Cases)
+#### Bedside Finger Test
+*Equivocal cases*
 1. Local anesthetic; 2 cm incision down to fascia
 2. Sweep a gloved finger along the fascia: **easy blunt separation of planes** is positive[^nsti]
 3. Look for dishwater fluid, absent bleeding, gray fascia; send Gram stain and culture

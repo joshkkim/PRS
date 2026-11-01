@@ -97,7 +97,8 @@ tags:
 - Local anesthetic drawn up before the time-out.
 
 ## Steps
-#### Intermediate tip rhinoplasty (± ABG, ± lip revision)
+#### Intermediate Tip Rhinoplasty
+*± ABG, ± lip revision*
 
 1. Mark and infiltrate
 	- Mark the columellar incision.
@@ -144,7 +145,8 @@ tags:
 	- Turn over to anesthesia for emergence.
 	- ⚠ Forgetting the stent in the op note; it must be removed or managed at follow-up.
 
-#### Definitive septorhinoplasty at skeletal maturity
+#### Definitive Septorhinoplasty
+*At skeletal maturity*
 
 1. Confirm the prerequisites
 	- Confirm skeletal maturity and a grafted alveolus.
@@ -206,7 +208,8 @@ tags:
 - Anticipate revision and counsel accordingly; slight **overcorrection** offsets relapse.
 
 ## Postop
-##### Tip rhinoplasty protocol: Dr. Hoppe (`HOPPEINSTRUCTIONSTIPRHINO`, `HOPPEPATHWAYTIPRHINOPLASTY`)
+##### Tip Rhinoplasty Protocol
+*Dr. Hoppe · Service phrases:* `HOPPEINSTRUCTIONSTIPRHINO`, `HOPPEPATHWAYTIPRHINOPLASTY`
 - Nasal conformers stay 4–6 weeks.
 - Follow-up at 1 week for suture and splint removal; **Doyle splints removed at 1 week**.
 

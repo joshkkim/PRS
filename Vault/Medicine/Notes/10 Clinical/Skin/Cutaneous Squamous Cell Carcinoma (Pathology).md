@@ -155,7 +155,9 @@ Standard views with a scale, before marking.
 | Keratoacanthoma | Sharply circumscribed, **rapidly enlarging** papule with a **central keratotic core**; vermilion of the lower lip and hair-bearing skin; may grow 1–2 cm over weeks. Considered by many a **subtype of SCC** | May involute over months but **typically requires excision**; larger or atypical lesions are treated as SCC. Multiple KAs → **Ferguson-Smith, Muir-Torre, Witten-Zak, Grzybowski** syndromes[^gs17][^janis20] |
 | Marjolin ulcer | SCC arising in a **chronic wound or burn scar**; also venous/arterial ulcers, osteomyelitis, pressure ulcers, fistulae | **Mean latency 29 years** (Grabb) / **32.5 years** (Janis). **Up to 32%** nodal disease at presentation; **27%** distant metastasis (liver, lung, brain, bone)[^gs17][^janis20] |
 
-##### Clinical and histologic types (Janis)[^janis20]
+##### Types
+*Source:* Janis
+*Sources:* [^janis20]
 
 | Type | Behavior |
 |---|---|
@@ -167,7 +169,7 @@ Standard views with a scale, before marking.
 
 **Recurrence by differentiation:** well **7%**, moderately **23%**, poorly **28%**.[^janis20]
 
-##### BWH T-staging: The System to Know Cold
+##### BWH T-Staging
 
 Four risk factors:
 1. Tumor diameter ≥ 2 cm
@@ -186,7 +188,8 @@ Four risk factors:
 
 - By contrast, in AJCC 7th and UICC staging, **T3 and T4 were indistinct** with overlapping confidence intervals, high-stage tumors were vanishingly rare (0.3% and 3%), and **most poor outcomes occurred in low-stage disease** (AJCC 86%, UICC 70%): a heterogeneous, unhelpful stage grouping.[^karia]
 
-##### AJCC 8th edition (head and neck cSCC only)
+##### AJCC 8th Edition
+*Head and neck cSCC only*
 
 | T | Criteria |
 |---|---|
@@ -198,14 +201,14 @@ Four risk factors:
 
 *AJCC 8 defines perineural invasion for T3 as tumor within the nerve sheath of a nerve lying deeper than the dermis, or measuring ≥ 0.1 mm, or with clinical/radiographic named-nerve involvement without skull base foramen invasion.*
 
-##### National consensus (NCCN) risk stratification
+##### NCCN Risk Groups
 - Built to **direct management** rather than prognosticate; sorts lesions into **low risk**, **high risk** (elevated local recurrence), and, since 2022, **very high risk** (elevated recurrence and metastasis).[^gs17] **Any single high-risk or very-high-risk feature places the tumor in that group.** The features cluster into: **size and location** (area H/M/L), **borders** (poorly defined), **primary vs recurrent**, **immunosuppression**, **prior radiation or chronic inflammation at the site**, **rapid growth**, **neurologic symptoms**, **histologic differentiation and subtype** (acantholytic, adenosquamous, desmoplastic, metaplastic), **depth**, and **perineural, lymphatic, or vascular involvement**.
 
 > [!warning] Two Janis cautions
 > - Treat every recurrent SCC as perineural until proven otherwise.
 > - Tumors that penetrate the dermis or are thicker than 8 mm carry a high risk of death. Most SCC-related deaths come from **ear** lesions.
 
-##### Indications for Mohs micrographic surgery
+##### Mohs Indications
 - Recurrent or **high-risk** cSCC and BCC.
 - Cosmetically sensitive or functionally critical locations, particularly the **head and neck** (H-zone), genitalia, hands, feet.
 - Aggressive histologic subtypes: poorly differentiated, acantholytic, adenosquamous, desmoplastic, basosquamous/metatypical, infiltrating.
@@ -218,7 +221,7 @@ Four risk factors:
 > [!danger] Do not reconstruct across an unconfirmed margin
 > **Reconstruction with flaps or extensive undermining should be avoided until clear margins are obtained**, and should be **delayed if sentinel lymph node biopsy is being considered** (flap elevation disrupts lymphatic drainage and invalidates mapping). **Temporary dressings, negative-pressure therapy, dermal templates, and skin grafts are acceptable interim measures.** This is both an oncologic principle and a recurring exam stem.
 
-##### Reconstructive ladder for the resulting defect
+##### Reconstructive Ladder
 - Secondary intention (concave, non-critical surfaces) → primary closure → **skin graft (FTSG/STSG)** → **dermal regeneration template (Integra) as a staged bed over bare bone or tendon** → **local/regional flap (rotation, advancement, transposition, bilobed, cervicofacial, paramedian forehead)** → **tissue expansion** (staged, for hair-bearing scalp) → **free tissue transfer** (very large defects, irradiated fields, calvarial resection).
 - See [[Scalp Reconstruction (Procedure)|Scalp Reconstruction]], [[Skin Graft (Procedure)|Skin Graft]], [[Tissue Expander Placement (Procedure)|Tissue Expander]].
 

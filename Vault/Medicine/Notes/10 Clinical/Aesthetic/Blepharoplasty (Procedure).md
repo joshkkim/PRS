@@ -39,7 +39,7 @@ tags:
 - Defer in active thyroid eye disease until stable for ≥6 months, in uncontrolled hypertension, and until anticoagulation can be safely managed.
 
 #### Decision Making
-##### The three-way discrimination: The Most Important Preoperative Task
+##### Three-Way Discrimination
 
 | Diagnosis | Definition | Key findings | Correct operation |
 |---|---|---|---|
@@ -50,13 +50,13 @@ tags:
 > [!info] Assessing asymmetry correctly
 > **Facial asymmetry is a nearly universal feature of the human face.** It is extremely common for one brow to sit slightly higher, and for palpebral fissure heights to differ by a millimetre or two; because the **bony orbital volumes differ between sides**. **If each brow or each lid would independently be considered normal, this is not unilateral ptosis**, and it should not be treated as such. Look for corroborating signs (frontalis strain for brow ptosis; elevated supratarsal fold and reduced MRD1 for blepharoptosis) before diagnosing a unilateral problem.
 
-##### Functional versus cosmetic upper blepharoplasty
+##### Functional vs Cosmetic
 - Functional indication: visually significant dermatochalasis: excess upper lid skin limiting the superior visual fields and thereby activities of daily living such as reading, viewing television, and driving. This is the documented medical-necessity language (`KLBLEPHBUL`, Dr. Lewis).
 - Formal visual field testing should be performed when superior field loss is suspected; **practically, this is mostly done to establish insurance coverage**, but it is also the objective record of benefit.
 - The operation is technically identical; what differs is the documentation, the emphasis on the superior field, and often the willingness to excise slightly more skin laterally where the hooding is.
 - Concurrent lesion excision (e.g. a seborrheic keratosis on the upper lid) can be performed at the same sitting; see [[#Steps]].
 
-##### Lower lid: Choosing the Approach
+##### Lower Lid Approach
 
 | Approach | Indication | Advantage | Risk |
 |---|---|---|---|
@@ -304,7 +304,7 @@ tags:
 | Scar care | Silicone and gentle massage from ~3 weeks |
 | Revision | Defer **≥6 months** |
 
-##### Early warning signs: Teach These Explicitly
+##### Warning Signs
 | Sign | Meaning | Action |
 |---|---|---|
 | **Severe pain + proptosis + decreasing vision** (esp. first 0–24 h) | Retrobulbar hemorrhage | Emergency: return immediately. Lateral canthotomy and inferior cantholysis; lower IOP; urgent ophthalmology. Do not wait for imaging |

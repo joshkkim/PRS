@@ -31,7 +31,8 @@ tags:
 - Diagnostic uncertainty: rule out other soft-tissue masses; malignant soft-tissue tumors are frequently misdiagnosed as ganglia.[^greens59]
 
 #### Decision Making
-##### Hand and wrist ganglia by frequency[^greens59]
+##### Ganglia by Frequency
+*Sources:* [^greens59]
 
 | Type | Share | Key point |
 |---|---|---|

@@ -37,10 +37,11 @@ tags:
 - Timing: operate for infection/dehiscence promptly once diagnosed; **temporize with debridement + NPWT** between stages if the wound is not yet clean; definitive flap closure when tissue/cultures are controlled.
 
 #### Decision Making
-#### The Instrumented Spine Wound: Pathology, Risk, and Classification
+#### Instrumented Spine Wound
 *(The disease the flap treats. The plastic surgeon is almost never the first surgeon in this wound; understanding why it failed determines whether the reconstruction holds.)*
 
-##### Who breaks down: the neuromuscular / pediatric deformity population
+##### High-Risk Population
+*Neuromuscular and pediatric deformity patients*
 - Long-segment posterior spinal fusion to the pelvis for **neuromuscular scoliosis** (cerebral palsy, spastic di-/tri-/quadriplegia, myelomeningocele, muscular dystrophy, spinal muscular atrophy) is the highest-risk spine wound in plastic surgery.
 - In a 30-year single-institution series of **428 neuromuscular posterior fusions**, **deep surgical site infection occurred in 44 patients (10.3%)**, against a literature range of **6%–24%**.[^ramo]
 
@@ -53,7 +54,8 @@ tags:
 > - Dysraphism: **spina bifida carries the highest rate: 21.5% vs 8.3%** for all other neuromuscular diagnoses (OR 3.0, p = 0.001) (Ramo 2014).
 > - Modifiable factors matter: **inadequate prophylactic antibiotic dosing (cefazolin ≤ 20 mg/kg) carried OR 3.3 (p = 0.0002)**: the single largest modifiable risk in that series; **BMI > 25 kg/m² (OR 2.4)**; and **subfascial vs. superficial drain use** (superficial drains were *protective* in non–spina bifida patients, OR 0.5, p = 0.046) (Ramo 2014).
 
-##### Classifying the wound: Timing Drives the Hardware Decision
+##### Wound Classification
+*Timing drives the hardware decision*
 | Axis | Categories | Why it matters |
 |---|---|---|
 | Depth (CDC) | **Superficial incisional** (skin/subcutaneous) · **deep incisional** (fascia/muscle) · **organ/space** (here: subfascial, around instrumentation and dura) | Superficial wounds may be managed with local care; anything reaching the fascia in an instrumented spine is an **implant infection** until proven otherwise |
@@ -67,7 +69,8 @@ tags:
 - Secondary closure without addressing dead space or muscle coverage re-approximates skin over the same cavity and is the commonest reason a wound is on its third operation.
 - When the wound reopens after a secondary closure, assume a subfascial collection until imaging says otherwise and plan to open the fascia.
 
-##### Adjacent hardware: VP Shunts and Other Implants
+##### Adjacent Hardware
+*VP shunts and other implants*
 - Many of these children carry a **ventriculoperitoneal shunt** for hydrocephalus (near-universal in myelomeningocele, common in severe CP), and the **distal catheter is tunneled subcutaneously over the trunk**.
 - Know where the catheter runs before you incise or undermine; review prior imaging/shunt series; a flap elevation that crosses the tract can transect or expose it.
 - A deep spinal wound infection adjacent to shunt tubing is a neurosurgical problem as well as a plastic one: involve neurosurgery early, and treat culture growth as potentially relevant to the shunt rather than assuming the two are independent.
@@ -75,7 +78,7 @@ tags:
 - *[verify: there is no high-quality series quantifying shunt-infection risk specifically from an adjacent instrumented-spine SSI; the above are operative principles rather than cited outcome data. The related, well-documented fact is that **spina bifida; the classically shunted population: has the highest neuromuscular spine SSI rate (21.5%)**.[^ramo]]*
 
 #### Hardware and Flap Decisions
-##### Retain vs. remove spinal hardware in an infected wound
+##### Retain vs Remove Hardware
 - The central decision in an instrumented-spine wound is **whether the hardware stays**.
 - Reconstruction can succeed *over retained hardware* if the construct is providing needed stability and the infection is controlled.
 
@@ -89,14 +92,14 @@ tags:
 - Reconstructive ladder for the wound: debridement + NPWT (often silver-impregnated) to temporize → paraspinous advancement for definitive dead-space obliteration/coverage → latissimus / trapezius / gluteal / free flap if muscle reach is inadequate.
 - Prophylactic (immediate) closure is a distinct indication: plastic closure at the *index* spine operation for high-risk incisions reduces breakdown.[^dumanian]
 
-##### Evidence behind the retain-vs-remove rule
+##### Retain-vs-Remove Evidence
 The timing split is not arbitrary; it is the best-supported decision in this whole topic:
 - Early-onset implant infection → debride and RETAIN. In a contemporary cohort of 81 spinal implant infections, 28 of 30 early-onset infections were managed with debridement + implant retention + antimicrobials, giving a 2-year probability of survival free of treatment failure of 71% (95% CI 51%–85%). Oral suppressive antimicrobial therapy was the factor that improved survival (HR 0.2, 95% CI 0.1–0.7): i.e., *if you keep the hardware, you must keep the antibiotics.*[^kowalski]
 - Late-onset infection → REMOVE. 32 of 51 late-onset infections were treated with implant removal, with a 2-year failure-free survival of 84% (95% CI 66%–93%); removal itself was associated with success (HR 0.3, 95% CI 0.1–0.7).[^kowalski]
 - Expect that some constructs will still come out. In the neuromuscular deformity series, implant removal was ultimately required in 58% of infected patients.[^ramo] In the multicenter neuromuscular study, debridement and closure alone succeeded in only 11 of 25; of the 14 failures, 2 granulated over the rods and 7 required rod removal for persistent drainage, and there were 3 symptomatic pseudarthroses.[^sponseller]
 - Counsel accordingly: in a child with an incompletely fused long construct, the honest consent is "**we will try to save the hardware, and roughly half of these eventually need it removed; and infection itself raises the risk of pseudarthrosis.**"
 
-##### When the paraspinous columns are not enough: The Neuromuscular Caveat
+##### Beyond Paraspinous Flaps
 - The one place the standard algorithm breaks down is the **cachectic neuromuscular child**: the erector spinae columns that the operation depends on are often **thin, fatty-replaced, and already stripped** by the index exposure, and the worst dead space sits at the **lumbosacral/pelvic-fixation prominence** where the columns taper into the fusion mass.
 
 | Situation | Option | Notes |
@@ -108,7 +111,7 @@ The timing split is not arbitrary; it is the best-supported decision in this who
 | Exhausted local options, irradiated or multiply-operated | **Free tissue transfer**: but recipient vessels are scarce; the **dorsal branch of the 4th lumbar artery** or **superior gluteal artery** have been used and usually need an **AV loop** | Last resort in the lumbosacral spine |
 | Nothing regional left | **Pedicled omental flap** tunneled retroperitoneally on the gastroepiploic vessels + skin graft | Requires laparotomy; genuine last resort |
 
-##### Perioperative levers specific to this population
+##### Perioperative Levers
 - Weight-based prophylactic antibiotic dosing: under-dosed cefazolin (**≤ 20 mg/kg**) tripled infection risk; re-dose for long cases and blood loss.[^ramo]
 - Nutrition: albumin/prealbumin, G-tube feeds; malnutrition is the commonest correctable driver of dehiscence.
 - Spasticity control: untreated tone repeatedly stresses a midline closure; coordinate baclofen (oral or intrathecal pump: another implant to locate) with the treating team.

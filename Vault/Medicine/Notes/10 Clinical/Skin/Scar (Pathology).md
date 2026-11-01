@@ -121,7 +121,7 @@ tags:
 - Geometric broken line: random **5–6 mm** triangles, squares, trapezoids, semicircles with reciprocal shapes opposite.[^neligan16]
 
 ## Management
-##### Prevention at the first operation
+##### Prevention
 - Place incisions in natural creases, at transitions, and within RSTL.[^grabb3]
 - Close the deep layers (fascia, subcutaneous) to unload the dermis.[^grabb3]
 - Evert the skin edges: flatter, finer scars than planar closure.[^janis18]
@@ -146,7 +146,8 @@ tags:
 - Massage protocol (prior page note): tension across the scar for **10–15 seconds, three times daily**. [verify: protocol not found in Grabb, Janis, or Neligan]
 - Allow maturation (12–18 months) before elective revision of a cosmetically poor but non-contractile scar.
 
-##### Postoperative scar care: Dr. Hoppe's Handout (`HOPPEPOSTOPSCARCARE`)
+##### Scar Care
+*Dr. Hoppe's handout · Service phrases:* `HOPPEPOSTOPSCARCARE`
 > [!note] Sourcing
 > Dr. Hoppe's documented scar-care handout **`HOPPEPOSTOPSCARCARE`** in `SmartPhrases.pdf` (see dotphrases-and-attendings). Use this regimen when finalizing patient instructions.
 
@@ -170,14 +171,15 @@ tags:
 - Serial excision: excise within the scar margin, undermine and advance normal tissue; 2–3 stages.[^neligan16]
 - Dermabrasion as a finishing adjunct ~6–8 weeks after revision. [verify: timing: Janis gives 6 weeks only in the context of nasal flap reconstruction]
 
-##### Surgical: Reconstructive (tissue-deficient / Chronic Scar)
+##### Reconstructive Surgery
+*Tissue-deficient or chronic scar*
 - Contracture release then resurface the resulting defect: **skin graft** or **local/regional flap**; release to full ROM and overgraft the original deficit.[^grabb8_3]
 - Hypertrophic contracture across a joint → release with Z-plasty ± flap or graft (Grabb Q3).[^grabb3]
 - Dermal matrix then delayed skin graft over poorly vascularized beds.[^grabb8_3]
 - For chronic scar with unstable coverage, reconstructive options include healing by secondary intention and free-flap or locoregional coverage where excision leaves an unclosable or poorly vascularized bed.
 - Burn head and neck: resurface the cervicofacial region before the ectropion; larger areas first.[^neligan16]
 
-##### Principles that decide the result
+##### Key Principles
 - Orient the scar along RSTL / borders of aesthetic subunits. *Failure:* a scar crossing tension lines widens, hypertrophies, and stays conspicuous.
 - Close tension-free (undermining, layered deep-dermal support). *Failure:* residual tension → spread scar, dehiscence, or hypertrophy: the commonest revision failure.
 - Add tissue for a true contracture; don't just excise. *Failure:* re-approximating a tissue-deficient contracture reproduces the deformity and the motion loss.

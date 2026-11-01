@@ -41,14 +41,15 @@ tags:
 - Do not defer a changing lesion at any age.
 
 #### Decision Making
-##### Clinical stages: The Three-phase Natural History
+##### Clinical Stages
+*Three-phase natural history*
 | Phase | Age | Appearance |
 |---|---|---|
 | Infantile | Birth to childhood | **Flat or slightly raised, smooth, waxy, yellow-orange, hairless** plaque; often mistaken for aplasia cutis or an epidermal nevus |
 | Pubertal | Adolescence | **Thickens, becomes verrucous, nodular, and greasy** (Grabb: "oily or crusty," cobblestone) under androgen drive; the phase in which parents most often re-present, alarmed by change[^gs24] |
 | Adulthood | Third decade onward | Risk of **secondary neoplasm** rises; new **nodules, papules, ulceration, or bleeding** signal a tumor arising within the nevus |
 
-##### Secondary neoplasms: The Data That Should Drive Counselling
+##### Secondary Neoplasms
 
 **Idriss & Elston, 707 specimens:**[^idriss]
 
@@ -78,7 +79,7 @@ tags:
 > [!info] The trichoblastoma caveat
 > **Trichoblastoma is a benign follicular neoplasm that closely mimics basal cell carcinoma histologically.** A substantial proportion of historically reported "BCCs in nevus sebaceus" are now recognized as trichoblastomas. This reclassification is the main reason modern malignancy estimates (~1–2.5%) are far lower than older figures. **Janis still quotes 10–15% transformation to BCC**; Grabb Ch. 24 gives **<1%**. Know both; the older number may still appear on an exam.
 
-##### Timing of excision: Decision Algorithm
+##### Excision Timing
 1. Confirm the diagnosis clinically. A congenital, solitary, oval, yellow-orange, **hairless** plaque on the scalp is nevus sebaceus. Biopsy is not routinely required for a typical lesion.
 2. Screen for extracutaneous disease if the lesion is **large, linear, extensive, or follows Blaschko's lines**, or if there are neurologic or ocular findings → consider **Schimmelpenning (epidermal nevus) syndrome**.
 3. Young child, typical stable lesion: **close monitoring is legitimate**: "reasonable to delay surgical management until adolescence" (Idriss & Elston).
@@ -284,7 +285,7 @@ tags:
 - Head of bed elevated; avoid straining and bending for the first week.
 - Swimming deferred until fully epithelialized (typically 2 weeks).
 
-##### Early warning signs to give the patient or family
+##### Warning Signs for Family
 | Sign | Meaning | Action |
 |---|---|---|
 | Rapid boggy swelling, pain, bruising in 24–48 h | Subgaleal **hematoma** | Call urgently; evacuation |

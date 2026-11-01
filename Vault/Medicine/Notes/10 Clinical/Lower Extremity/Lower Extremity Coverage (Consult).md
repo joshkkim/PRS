@@ -117,7 +117,7 @@ These are the questions that make or break the consult. Get them **before** comm
 - In the diabetic/vasculopathic leg: fasciocutaneous flaps harvested **from the ipsilateral or contralateral lower extremity** are discouraged because of the risk of partial flap loss from diabetic vasculopathy; local **perforator** flaps are likewise cautioned against.
 
 #### Decision Making
-##### Gustilo-Anderson classification of open fractures
+##### Gustilo-Anderson
 | Type | Definition | Typical plastic surgery role |
 |---|---|---|
 | I | Open fracture, wound **< 1 cm** | **Generally no coverage needed**: usually closes primarily |
@@ -129,7 +129,7 @@ These are the questions that make or break the consult. Get them **before** comm
 > [!warning] These are patterns, not rules
 > **Type I and II generally do not require plastic surgery coverage; but they can**, and the classification is notoriously unreliable at the bedside. A small skin wound can hide a high-energy degloving; the "1 cm" is a proxy for energy, not a measurement of need. **Grade the wound after debridement, not before**, and let *what is exposed after debridement*; not the number: decide whether we flap. Conversely, a nominal IIIB with intact periosteum may take a graft. Type IIIB and IIIC carry the worst prognosis and are the ones that most commonly involve a reconstructive surgeon.
 
-##### Byrd classification of open tibial fractures (the plastic-surgery-facing scheme)
+##### Byrd Classification
 - Byrd's key contribution is the **biologic phase of the wound**, not just its anatomy: coverage of an **acute** wound does best; coverage of a **subacute, colonized** wound invites invasive infection with additional tissue loss; that wound should be managed open until it becomes a **chronic localized** wound, when flap coverage is again indicated.
 - Byrd also concluded that **type IV wounds need free tissue transfer** because local tissue is too ischemic and devitalized to transfer.[^byrd]
 
@@ -138,7 +138,7 @@ These are the questions that make or break the consult. Get them **before** comm
 - Insensate plantar foot is not an absolute contraindication to salvage; LEAP specifically found lack of tibial sensation at presentation did not correlate with functional outcome.[^leap]
 - Reconstruction costs less than amputation over a lifetime in cost-utility analysis and gives better psychological outcomes in some series, but the decision remains **case-by-case and multidisciplinary** (orthopedics, trauma, vascular, plastics, PT, and the patient).
 
-##### Reconstructive ladder in the leg: What the Wound Bed Will Accept
+##### Reconstructive Ladder
 | Wound bed | Option |
 |---|---|
 | Granulating, **paratenon or periosteum intact** | STSG, or dermal template + STSG |
@@ -170,7 +170,7 @@ These are the questions that make or break the consult. Get them **before** comm
 > [!warning] The most important recipient-vessel principle
 > **Anastomose outside the zone of injury.** In practice this means going **proximal** to the trauma, into vessel that has not been stripped, contused, or spasm-affected: even at the cost of pedicle length or a vein graft. An anastomosis inside the zone of injury is the classic cause of the flap that looks fine in the room and thromboses on the floor.
 
-##### The anterior tibial vessel: Service Preference, and the Caveat
+##### Anterior Tibial Recipient
 - Service teaching: the AT is generally the easiest and most commonly used recipient. In the **distal third it lies most superficially**, which makes exposure and an end-to-side anastomosis straightforward; and when the AT is already injured distally, it can be **transected and transposed out of the wound for a practical end-to-end anastomosis**; a common and efficient situation in Gustilo IIIB/IIIC when peroneal and PT flow are intact.
 - The caveat you must hold at the same time: that same superficial position is why the AT is the most frequently injured vessel in these fractures. Grabb & Smith Ch. 110 explicitly calls the AT "the most damaged vessel in Gustilo 3B and 3C fractures," and Haddock et al. (222 free flaps, 191 patients, 26 years) found AT injury in 31.9%, peroneal in 15.7%, and PT in only 8.9%, concluding that "the anterior tibial artery is most commonly injured and the posterior tibial artery is most likely to be spared and used as a recipient."[^haddock10] In that same series, 57.1% of angiograms were abnormal and only 42.9% showed normal three-vessel runoff.
 - Reconcile them this way: *the AT is the vessel you reach for first because it is the easiest to expose and often already expendable; but it is also the vessel most likely to be injured, so its patency must be proven (Doppler, LEAT, CTA, direct inspection) before you plan around it.* If the AT is unusable, or the defect is more medial, **PT end-to-side is the standard next choice.**
@@ -194,7 +194,7 @@ These are the questions that make or break the consult. Get them **before** comm
 - Patient factors: smoking, diabetes, ambulatory status
 
 ## Procedure
-#### Bedside: The Coverage Consult
+#### Bedside: Coverage Consult
 
 1. Get the four answers before you see the patient
 	- Hardware now in the leg; ex-fix (where are the pins?), nail, plate, spanning frame, none.
@@ -247,7 +247,7 @@ These are the questions that make or break the consult. Get them **before** comm
 	- Book the coverage case with orthopedics' next return to the OR so fixation and coverage share an anesthetic.
 	- ⚠ An uncoordinated trip to the OR that adds days to coverage.
 
-#### Operating room: Debridement and Free-flap Coverage
+#### OR: Debridement and Free Flap
 
 1. Huddle with orthopedics in the room
 	- Confirm the definitive construct, the pin and frame footprint, and whether a spacer goes in today.

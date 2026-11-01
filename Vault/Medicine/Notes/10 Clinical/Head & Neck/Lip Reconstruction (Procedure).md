@@ -76,7 +76,7 @@ tags:
 - Nasal intubation helps for lip work [verify]
 
 ## Steps
-#### Wedge Excision and Primary Closure
+#### Wedge Excision
 1. V or W excision perpendicular to the vermilion, not crossing the mental crease
 2. Three-layer closure: mucosa, **orbicularis**, skin
 3. Align the **white roll** first with a marking stitch

@@ -109,7 +109,8 @@ tags:
 - Stage IV is the only stage with STT involvement; the fourth stage was revised by Eaton and Glickel.[^grabb]
 - Janis Table 99.1 prints five stages; IV = narrowed scaphotrapezial joint with sclerosis and cysts; V = pantrapezial arthritis: and assigns *more* than one-third subluxation to stage II.[^janis99]
 
-##### Operation by stage (Grabb Table 106.4)
+##### Operation by Stage
+*Source:* Grabb Table 106.4
 | Stage | Options |
 |---|---|
 | I–II | Ligament reconstruction; metacarpal base (extension) osteotomy; denervation, arthroscopy, fat grafting (early disease, limited data) |

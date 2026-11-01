@@ -42,7 +42,7 @@ tags:
   - A closed, durable scalp protecting a craniotomy site takes priority over everything else; including hair-bearing quality, except anteriorly and frontotemporally.
 
 #### Decision Making
-##### Neuroplastic surgery classification of scalp closure and reconstruction
+##### Neuroplastic Classification
 Four types, by **defect size and surgical complexity**, in ascending order of wound-healing risk:
 
 | Type | Defect | Reconstruction |
@@ -54,7 +54,7 @@ Four types, by **defect size and surgical complexity**, in ascending order of wo
 | IIIb | Large | **Unipedicle rotation-advancement flap** with **skin graft closure of the donor site** |
 | IV | Any, with cranial defect | Unipedicle scalp flap reconstruction + concomitant cranioplasty |
 
-##### The reconstructive ladder for the scalp
+##### Reconstructive Ladder
 - Secondary intention → primary closure (± wide subgaleal undermining) → **galeal scoring** → **local flaps / adjacent tissue transfer (ATT)** → **skin graft** (needs pericranium or burred bone) → **dermal regeneration template + delayed graft** → **tissue expansion** (staged) → **regional flap** → **free tissue transfer**.
 
 > [!info] Choosing the rung
@@ -72,7 +72,7 @@ Four types, by **defect size and surgical complexity**, in ascending order of wo
 > [!danger] Do not reconstruct across an unconfirmed margin
 > **Reconstruction with flaps or extensive undermining should be avoided until clear margins are obtained**, and should be **delayed if sentinel lymph node biopsy is being considered**. Temporary dressings, NPWT, dermal templates, and skin grafts are acceptable interim measures. See [[Cutaneous Squamous Cell Carcinoma (Pathology)|Cutaneous Squamous Cell Carcinoma]].
 
-##### Managing the dehisced or previously operated scalp wound
+##### Dehisced or Reoperative Scalp
 A common and specific clinical problem; the wound that opens after excision or after cranioplasty:
 1. Assess the bed: exposed bone? exposed hardware or implant? viable pericranium? infection? culture.
 2. Debride (in-office or in the OR) to healthy, bleeding tissue; excise the scarred, non-viable wound edges: **do not simply re-suture necrotic edges**, they will fail again.
@@ -263,7 +263,7 @@ A common and specific clinical problem; the wound that opens after excision or a
 | Staples / sutures | **10–14 days** on hair-bearing scalp (it tolerates later removal); **5–7 days** on the forehead |
 | Antibiotics | Perioperative; **72 hours** per the service's craniofacial protocol, or culture-directed for an infected wound |
 
-##### Monitoring and early warning signs
+##### Monitoring
 | Sign | Meaning | Action |
 |---|---|---|
 | Rapid boggy swelling, pain, bruising in 24–48 h | Subgaleal **hematoma** | Urgent evaluation; evacuation |
@@ -283,7 +283,8 @@ A common and specific clinical problem; the wound that opens after excision or a
 - Sun protection: hats and broad-spectrum sunscreen on any grafted or alopecic area, indefinitely.
 - Plan revision deliberately: contour, alopecia, and scar revision are best deferred **3–6 months** until the reconstruction has softened and settled.
 
-##### Service craniofacial scalp aftercare (`PBFOAPOD0`, `PBFOAPOD2`)
+##### Scalp Aftercare
+*Service phrases:* `PBFOAPOD0`, `PBFOAPOD2`
 - Scalp wound aftercare (service craniofacial protocol, `PBFOAPOD2`): "Turban dressing removed this morning; bacitracin to scalp incision BID, okay to wash scalp gently with baby soap (do not scrub near incisions, pat dry)." Turban dressing off POD#2; JP drain usually out prior to discharge pending decreased output; antibiotics for 72 hours only for the plastic surgery portion.
 
 #### Outcomes

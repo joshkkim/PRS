@@ -65,7 +65,7 @@ tags:
 **Block proximal to the problem, not into it.** In an infected or grossly contaminated wound, acidic tissue leaves more drug ionized and infiltration fails; a proximal block works where local infiltration would not, and does not spread the infection.
 
 #### Decision Making
-##### Two classes: This Drives Allergy and Metabolism
+##### Esters vs Amides
 
 | | Amino-amides | Amino-esters |
 |---|---|---|
@@ -102,7 +102,7 @@ tags:
 > A **70 kg** adult on **lidocaine 1% plain** at 4.5 mg/kg → 315 mg, **capped at 300 mg = 30 mL**.
 > Dose on **lean body weight**, not measured weight: this is the ASRA recommendation for well-vascularized, low-adipose planes.
 
-##### Minor nerve block dosing: Usual Volumes
+##### Minor Block Volumes
 
 | Drug | Usual concentration | Usual volume | Dose (mg) | Duration plain (min) | Duration +epi (min) |
 |---|---|---|---|---|---|
@@ -119,7 +119,7 @@ Grabb & Smith Ch. 11, Table 11.3 (minor nerve blocks, e.g. median nerve at the w
 - "No epi in fingers, nose, ears, penis" is obsolete for the digit. Current evidence shows epinephrine is safe near end arteries with extremely low complication rates.[^grabb11] The Dalhousie series of **3,110 consecutive elective epinephrine injections in the hand and fingers recorded zero digital infarctions and no phentolamine rescues**.[^walant] Keep **phentolamine** available anyway, and still exercise judgement in severe vascular or vasospastic disease.
 - Buffering: **~1 mL of 8.4% sodium bicarbonate per 10 mL** of lidocaine-with-epi. Do not over-buffer bupivacaine; it precipitates.
 
-##### Which block for which job
+##### Block Selection
 
 | Task | Block |
 |---|---|

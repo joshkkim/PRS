@@ -49,7 +49,7 @@ tags:
 - The last two rows are **[verify: attribution: commonly credited to Brink's classification rather than Regnault's original three grades]**.
 - Regnault grading ignores tissue quality, parenchymal quantity, and **vertical skin excess**: which is what actually drives pattern choice.[^grabb62]
 
-##### Pedicle first, then skin pattern
+##### Pedicle, Then Pattern
 Choose the **pedicle** first, then the **skin excision** from the amount of vertical and horizontal excess.[^grabb62]
 
 | Pedicle | Use when | Note |
@@ -73,7 +73,7 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 - Mastopexy = lift with volume preserved; add an implant if the upper pole is deficient (augmentation-mastopexy); convert to [[Breast Reduction (Procedure)|Breast Reduction]] if the breast is too large/heavy. *A patient with macromastia who wants a lift without size reduction is a candidate for mastopexy; if symptomatic macromastia is the problem, reduction is usually the better operation; clarify goals.*
 - Upper-pole volume loss is a common late finding after any mastopexy; an implant is the most reliable source of stable upper-pole volume (immediately or staged ≥6 months later). Fat grafting improves cleavage and upper-pole volume but adds little projection.[^grabb62]
 
-##### Augmentation-mastopexy: one stage or two
+##### Augmentation-Mastopexy Staging
 - Significant data now support **single-stage** safety and efficacy (e.g., 1192 simultaneous procedures in 615 patients; 332 consecutive cases over 5 years; Grabb Ch. 62 refs 23–24); stage the patients in Table 62.1 (see [[#Contraindications]]).[^grabb62]
 - Implant: usually a **lower-profile** device (taller, wider, less projecting): adds upper-pole volume with less load on a lax envelope; high-profile devices raise **lower-pole stretch** risk.[^grabb62]
 - Pocket: dual-plane is the Grabb authors' choice for most; lax tissue risks a waterfall deformity otherwise. Subglandular/subfascial only with upper-pole pinch ≥2 cm. The subpectoral pocket preserves musculocutaneous perforators.[^grabb62]

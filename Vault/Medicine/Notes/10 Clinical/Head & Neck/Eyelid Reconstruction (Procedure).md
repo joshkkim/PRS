@@ -83,12 +83,12 @@ tags:
 #### Tenzel
 - Semicircular musculocutaneous flap from the lateral canthus, convex upward for lower lid defects (inverted for upper)[^janis40]
 
-#### Hughes (Lower Lid, Two Stages)
+#### Hughes (Lower Lid)
 1. Tarsoconjunctival flap from the upper lid (preserve ≥4 mm of upper tarsus at the margin) advanced into the lower lid defect [verify]
 2. Cover with FTSG or myocutaneous advancement
 3. Divide the bridge at **~4–6 weeks** [verify]
 
-#### Cutler-Beard (Upper Lid, Two Stages)
+#### Cutler-Beard (Upper Lid)
 - Full-thickness lower-lid bridge flap advanced under the lower lid margin into the upper defect; divide at ~6–8 weeks; no lashes; ectropion risk[^janis40]
 
 ## Pitfalls
