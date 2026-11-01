@@ -23,6 +23,7 @@ attendings:
 - Humphries
 tags:
 - skin/lesion
+long: "[[Melanocytic Lesion Excision (Procedure, Long Form)]]"
 ---
 ## Indications
 - Biopsy showing melanoma or severe atypia, or **positive/close margins** after a prior partial (shave/punch) biopsy.
@@ -277,6 +278,7 @@ On the face, think in **aesthetic subunits** and reach for **tissue expansion ea
 > `LSHLESIONEXCISION` (Laura S. Humphries). Dr. Hoppe's lesion notes (`OPNOTELESION`, `OPNOTELESIONCOMPLEX`, `OPNOTEDERMOID`) match Steps 4, 9, 12, and 13. The long/short-tail 3-0 Prolene orientation in Step 7 comes from a resident excisional-biopsy phrase (`CKLESION`) and is service technique, not an attending preference.
 
 ## Related
+- Long form: [[Melanocytic Lesion Excision (Procedure, Long Form)]]
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Melanoma (Pathology)]] · [[Microtia (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Postauricular Mass Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Pre-reorganization version: [[Melanocytic Lesion Excision (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
