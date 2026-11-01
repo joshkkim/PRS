@@ -35,6 +35,7 @@ attendings:
 - Davis
 tags:
 - breast/recon
+long: "[[Mastectomy (Procedure, Long Form)]]"
 ---
 ## Indications
 - Therapeutic mastectomy: for the indications listed above (multicentric, extensive DCIS, prior RT, persistently positive margins, unfavourable size ratio, T4/inflammatory disease, mutation carrier, patient choice).
@@ -432,6 +433,7 @@ Clinically node-positive at presentation ──► core/FNA confirmation ──�
 > No plastic-surgery attending performs the ablative portion, and no attending-labeled mastectomy phrase exists. The oncologic surgeon's periareolar orientation documented in `DTI` (a single dictation) is recorded as a variant in Step 2, not as a preference. Dr. Davis's reconstructive half of `DTI` is on [[Implant-Based Breast Reconstruction (Procedure)|Breast Implant (Prosthetic Reconstruction)]].
 
 ## Related
+- Long form: [[Mastectomy (Procedure, Long Form)]]
 - Pathology: [[Lymphedema (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Latissimus Dorsi Flap (Procedure)]] · [[Nipple-Areolar Reconstruction (Procedure)]] · [[Tissue Expander Exchange (Procedure)]]
 - Consults: [[Breast Hematoma (Consult)]]
