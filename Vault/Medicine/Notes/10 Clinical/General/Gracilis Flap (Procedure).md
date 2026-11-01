@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - microsurgery
+long: "[[Gracilis Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - **Functional muscle transfer:** facial reanimation (most common FFMT), elbow and finger flexion[^flaps49][^janis47]
@@ -89,6 +90,7 @@ tags:
 | Medial thigh numbness | Anterior obturator cutaneous territory | Counsel |
 
 ## Related
+- Long form: [[Gracilis Flap (Procedure, Long Form)]]
 - Pathology: [[Facial Paralysis (Pathology)]]
 - Procedures: [[Free Flap Take-Back (Procedure)]] · [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[VRAM Flap (Procedure)]]
 

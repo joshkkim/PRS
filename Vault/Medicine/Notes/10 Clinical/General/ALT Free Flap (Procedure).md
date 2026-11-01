@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - microsurgery
+long: "[[ALT Free Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Workhorse soft-tissue free flap: head and neck (tongue, pharynx, cheek, scalp), lower extremity, upper extremity, trunk[^flaps59]
@@ -96,6 +97,7 @@ tags:
 | Quadriceps weakness (if muscle or nerve taken) | Weak knee extension | Usually minor; therapy |
 
 ## Related
+- Long form: [[ALT Free Flap (Procedure, Long Form)]]
 - Procedures: [[Fibula Free Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Reverse Sural Flap (Procedure)]]
 - Consults: [[Flap Compromise (Consult)]] · [[Lower Extremity Coverage (Consult)]]
 
