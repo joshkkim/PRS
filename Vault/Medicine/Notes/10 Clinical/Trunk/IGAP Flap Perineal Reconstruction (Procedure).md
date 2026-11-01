@@ -29,6 +29,7 @@ source:
 attendings: []
 tags:
 - trunk/perineum
+long: "[[IGAP Flap Perineal Reconstruction (Procedure, Long Form)]]"
 ---
 ## Indications
 - Immediate (single-stage) reconstruction at the time of APR/proctocolectomy is standard for the **irradiated** perineum; the extirpative and reconstructive teams operate sequentially in one anesthetic.
@@ -241,6 +242,7 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 | **Venous congestion** (island or propeller variants) | Dusky flap, brisk refill, dark pinprick bleeding | Check for pedicle kink or compression; release sutures |
 
 ## Related
+- Long form: [[IGAP Flap Perineal Reconstruction (Procedure, Long Form)]]
 - Pathology: [[Hidradenitis Suppurativa (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[Gracilis Flap (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Pre-reorganization version: [[IGAP Flap Perineal Reconstruction (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
