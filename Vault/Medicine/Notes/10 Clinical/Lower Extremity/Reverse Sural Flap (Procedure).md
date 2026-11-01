@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - lower-extremity/flap
+long: "[[Reverse Sural Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Small to moderate defects of the **distal third of the leg, ankle, heel and Achilles, dorsal and lateral hindfoot** not suited to skin grafting[^optechp7-15]
@@ -96,6 +97,7 @@ tags:
 - **82%** heal without flap-related complications (meta-analysis); higher rates with vascular comorbidity[^optechp7-15]
 
 ## Related
+- Long form: [[Reverse Sural Flap (Procedure, Long Form)]]
 - Pathology: [[Chronic Wound (Pathology)]] · [[Osteomyelitis (Pathology)]]
 - Procedures: [[ALT Free Flap (Procedure)]] · [[Gastrocnemius Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[Soleus Flap (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]

@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - lower-extremity
+long: "[[Gastrocnemius Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Coverage of the knee, patellar tendon, and proximal-third tibia with exposed bone, plate/nail hardware, tendon, or joint: including **exposed total knee arthroplasty (TKA) hardware** after debridement.
@@ -232,6 +233,7 @@ Dimensions from Flaps and Reconstructive Surgery Ch. 50.[^flaps50]
 | DVT / VTE | Calf swelling, dyspnea | Prophylaxis; duplex |
 
 ## Related
+- Long form: [[Gastrocnemius Flap (Procedure, Long Form)]]
 - Procedures: [[Pectoralis Major Flap (Procedure)]] · [[Reverse Sural Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[Soleus Flap (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
 - Pre-reorganization version: [[Gastrocnemius Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
