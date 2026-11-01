@@ -1,0 +1,30 @@
+{
+ "title": "Diagnosis and Treatment of Lymphedema",
+ "update_run": {
+  "status": "DONE",
+  "date": "2026-10-04",
+  "existing_notes": 61,
+  "new_cards": 37,
+  "notes_updated": 17,
+  "text_corrected": 1,
+  "figures_added": 3,
+  "package": "Cards/packages/ch112_Pressure_Injury_tag112_Grabb9e_ch113_update.apkg",
+  "tsv": "Cards/ch112_Pressure_Injury_tag112_Grabb9e_ch113_update.txt",
+  "log": "_ClaudeProject/updates/ch112_changes.md",
+  "needs_review": [],
+  "needs_figure": [],
+  "sources": [
+   "Grabb 9e ch113 (Pressure Injury Management and Reconstruction; the user's cards carry the (112) tag)",
+   "ISE Pressure ulcers deck (2010-2024)",
+   "Hoppe in-service review: Pressure Sores"
+  ],
+  "test_import": {
+   "new": 38,
+   "updated": 16,
+   "duplicate": 0,
+   "conflicting": 0,
+   "notetypes_same": true,
+   "wrong_deck": 0
+  }
+ }
+}
