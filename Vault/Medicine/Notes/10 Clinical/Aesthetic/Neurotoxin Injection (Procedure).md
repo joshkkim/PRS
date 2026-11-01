@@ -26,6 +26,7 @@ source:
 attendings: []
 tags:
 - aesthetic/face
+long: "[[Neurotoxin Injection (Procedure, Long Form)]]"
 ---
 ## Indications
 - Dynamic rhytids: glabella, forehead, lateral canthal lines (on-label for Botox), bunny lines, perioral lines, DAO, platysmal bands, gummy smile[^janis104]
@@ -119,6 +120,7 @@ tags:
 *Sources:* [^janis104]
 
 ## Related
+- Long form: [[Neurotoxin Injection (Procedure, Long Form)]]
 - Pathology: [[Facial Paralysis (Pathology)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Brow Lift (Procedure)]] · [[Facelift (Procedure)]] · [[Filler Injection (Procedure)]]
 - Consults: [[Filler Vascular Occlusion (Consult)]]
