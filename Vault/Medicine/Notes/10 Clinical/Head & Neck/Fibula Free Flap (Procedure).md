@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - microsurgery
+long: "[[Fibula Free Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Segmental mandible defects, especially **>6 cm**, irradiated beds, or failed nonvascularized grafts[^janis45]
@@ -114,6 +115,7 @@ tags:
 | Donor: ankle instability, FHL contracture (clawed great toe), graft loss | | Therapy; release; regraft |
 
 ## Related
+- Long form: [[Fibula Free Flap (Procedure, Long Form)]]
 - Pathology: [[Mandible Fracture (Pathology)]]
 - Procedures: [[ALT Free Flap (Procedure)]] · [[Bone Graft (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scapular Free Flap (Procedure)]]
 - Consults: [[Flap Compromise (Consult)]]
