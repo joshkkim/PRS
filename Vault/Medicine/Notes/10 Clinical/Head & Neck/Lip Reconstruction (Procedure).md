@@ -25,6 +25,7 @@ source:
 attendings: []
 tags:
 - head-neck/recon
+long: "[[Lip Reconstruction (Procedure, Long Form)]]"
 ---
 ## Indications
 - Lip defects after cancer excision (SCC most common on the lower lip; **BCC most common on the upper lip**) or trauma[^janis44]
@@ -121,6 +122,7 @@ tags:
 | Abbe flap loss | Dark pedicle | Rare; debride |
 
 ## Related
+- Long form: [[Lip Reconstruction (Procedure, Long Form)]]
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]]
 - Procedures: [[Local Facial Flaps (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]]
