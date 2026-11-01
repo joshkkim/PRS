@@ -30,6 +30,7 @@ attendings:
 - Humphries
 tags:
 - wound
+long: "[[NSTI Debridement (Procedure, Long Form)]]"
 ---
 ## Indications
 - Debridement: emergent. To the OR within hours of diagnosis; **delay increases mortality**. Any patient in whom NSTI is strongly suspected goes to the OR **regardless of the LRINEC score**.[^gs80]
@@ -277,6 +278,7 @@ tags:
 > `OPNOTEMUSCLEDEBRIDE` (Hoppe-signed) for the irrigation entry; `OPNOTEDBT` and `OPNOTEPEDSTSG` (Humphries-signed) for the culture, irrigation, hemostasis, and grafting entries. These are general wound-debridement and grafting phrases, not NSTI-specific ones. The service's `AEOPDEBRIDE` / `AEOPSTSG` phrases are resident (Elver) dictations and are distilled into Steps 8, 12, 13, and 14 rather than attributed here.
 
 ## Related
+- Long form: [[NSTI Debridement (Procedure, Long Form)]]
 - Pathology: [[Cellulitis (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Compartment Syndrome (Pathology)]]
 - Procedures: [[Negative Pressure Wound Therapy (Procedure)]] · [[Paraspinous Flap (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Extravasation Injury (Consult)]] · [[Hand Infection (Consult)]] · [[Lower Extremity Coverage (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]]

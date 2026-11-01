@@ -20,6 +20,7 @@ attendings:
 - Humphries
 tags:
 - nerve
+long: "[[Regenerative Peripheral Nerve Interface (Procedure, Long Form)]]"
 ---
 ## Indications
 - Prophylaxis of neuroma at the time of **amputation** (acute), for both major-limb and digital nerves.
@@ -185,6 +186,7 @@ tags:
 > `OPNOTERFFF` (Humphries-signed radial forearm free flap; the RPNI paragraph is an optional block in the template). Service technique from resident dictations; `CFOPBKARPNI` (three RPNIs at BKA from anterior tibial muscle, 7-0 Prolene, 2.5× loupes, tucked into the lateral or deep posterior compartments), `CFOPBKATMR` (thin muscle sheets around sural branches, 8-0 nylon), `AEOPNERVETENDON` (two thin muscle sheets, 4-0 Monocryl; Dr. Arnold present), `LGOPTMR` (TMR with vascularized RPNIs; Dr. Arnold present): is distilled into Steps rather than attributed here.
 
 ## Related
+- Long form: [[Regenerative Peripheral Nerve Interface (Procedure, Long Form)]]
 - Procedures: [[Digital Nerve Repair (Procedure)]] · [[Line Removal (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
 - Pre-reorganization version: [[Regenerative Peripheral Nerve Interface (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
