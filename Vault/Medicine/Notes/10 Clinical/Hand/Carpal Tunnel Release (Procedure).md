@@ -281,7 +281,7 @@ tags:
 
 ## Related
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[Cubital Tunnel Syndrome (Pathology)]] · [[Distal Radius Fracture (Pathology)]]
-- Procedures: [[De Quervain Release (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Trigger Finger Release (Procedure)]]
+- Procedures: [[De Quervain Release (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Fasciotomy (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Trigger Finger Release (Procedure)]]
 - Pre-reorganization version: [[Carpal Tunnel Release (Procedure) (Long Form)|Long Form]]
 
 ## Sources

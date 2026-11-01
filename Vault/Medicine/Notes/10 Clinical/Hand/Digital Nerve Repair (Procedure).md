@@ -231,7 +231,7 @@ tags:
 > `AEOPNERVETENDON` (forearm wound exploration with FCR, radial nerve branch, and RPNI; Dr. Arnold present for the critical portions) is a resident (Elver) dictation. Its technique: 250 mmHg tourniquet, extending the incision, trimming to bleeding fascicles, interrupted 8-0 nylon epineurial repair of a larger branch, RPNI with two thin muscle sheets and 4-0 Monocryl, 10 mL 0.25% Marcaine with epinephrine, 3-0 Monocryl deep / 4-0 nylon skin, dorsal blocking splint to the fingertips; is distilled into Steps 1, 2, 6, 14, and 15 rather than attributed here.
 
 ## Related
-- Procedures: [[Fascia Lata Commissure Suspension (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Revision Amputation (Procedure)]]
+- Procedures: [[Fascia Lata Commissure Suspension (Procedure)]] · [[Flexor Tendon Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Regenerative Peripheral Nerve Interface (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Flexor Tendon Laceration (Consult)]]
 - Pre-reorganization version: [[Digital Nerve Repair (Procedure) (Long Form)|Long Form]]
 

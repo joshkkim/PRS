@@ -185,7 +185,7 @@ tags:
 - 1 mm of lengthening = 25° lag.[^green]
 
 ## Related
-- Pathology: [[Distal Phalanx Fracture (Pathology)]] · [[Swan-Neck Deformity (Pathology)]]
+- Pathology: [[Boutonnière Deformity (Pathology)]] · [[Distal Phalanx Fracture (Pathology)]] · [[Swan-Neck Deformity (Pathology)]]
 - Procedures: [[Extensor Tendon Repair (Procedure)]] · [[Hand Splinting (Procedure)]]
 - Consults: [[Extensor Tendon Laceration (Consult)]] · [[Finger Laceration (Consult)]] · [[Nail Bed Injury (Consult)]]
 - Pre-reorganization version: [[Mallet Finger (Pathology) (Long Form)|Long Form]]

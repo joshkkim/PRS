@@ -96,7 +96,7 @@ tags:
 - Dot phrases: `CKPRSCONSULT`, `PRSCONSULT`, `CFWOUND`, `BLWOUNDCHECK`
 
 ## Related
-- Pathology: [[Chronic Wound (Pathology)]] · [[Pressure Injury (Pathology)]]
+- Pathology: [[Chronic Wound (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[Negative Pressure Wound Therapy (Procedure)]] · [[Pressure Injury Debridement (Procedure)]]
 
 ## Sources

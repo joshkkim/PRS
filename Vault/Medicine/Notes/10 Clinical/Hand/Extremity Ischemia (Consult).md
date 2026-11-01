@@ -256,6 +256,7 @@ tags:
 
 ## Related
 - Pathology: [[Compartment Syndrome (Pathology)]]
+- Procedures: [[Fasciotomy (Procedure)]]
 - Consults: [[Compartment Syndrome (Consult)]] · [[Extravasation Injury (Consult)]]
 - Pre-reorganization version: [[Extremity Ischemia (Consult) (Long Form)|Long Form]]
 

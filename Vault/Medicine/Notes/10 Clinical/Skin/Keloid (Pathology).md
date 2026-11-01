@@ -164,7 +164,7 @@ tags:
 
 ## Related
 - Pathology: [[Scar (Pathology)]]
-- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
+- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Z-Plasty (Procedure)]]
 - Pre-reorganization version: [[Keloid (Pathology) (Long Form)|Long Form]]
 
 ## Sources

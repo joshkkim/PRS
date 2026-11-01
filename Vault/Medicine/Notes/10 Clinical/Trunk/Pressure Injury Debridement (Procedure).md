@@ -205,7 +205,7 @@ Targets from Grabb Ch. 113 and Operative Techniques Part 5 Ch. 29; the protein f
 > Dr. Hoppe's generic excisional debridement op note, `OPNOTEMUSCLEDEBRIDE`. His positioning and prep notes are under [[#Setup]]. A tetanus-shot entry in the earlier version was specific to the index case and was removed.
 
 ## Related
-- Pathology: [[Chronic Wound (Pathology)]] · [[Pressure Injury (Pathology)]]
+- Pathology: [[Chronic Wound (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[DermaClose Placement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Paraspinous Flap (Procedure)]]
 - Consults: [[Pressure Injury (Consult)]]
 - Pre-reorganization version: [[Pressure Injury Debridement (Procedure) (Long Form)|Long Form]]

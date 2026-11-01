@@ -218,7 +218,7 @@ tags:
 > Steps follow Dr. Hoppe's `OPNOTEAICBGTIPRHINOLIPREVISION`, so they already are his technique. Where Kirschner's chapter differs (e.g., 5-0 Vicryl on a P-2 for the nasal lining; opening the cartilaginous cap without elevating it), the difference is noted in the step. Nothing is recorded here yet.
 
 ## Related
-- Pathology: [[Cleft Lip (Pathology)]] · [[Craniosynostosis (Pathology)]]
+- Pathology: [[Cleft Lip (Pathology)]] · [[Craniofacial Clefts (Pathology)]] · [[Craniosynostosis (Pathology)]]
 - Procedures: [[Bone Graft (Procedure)]] · [[Cleft Lip Repair (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 - Pre-reorganization version: [[Alveolar Bone Graft (Procedure) (Long Form)|Long Form]]
 

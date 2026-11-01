@@ -1,11 +1,13 @@
 ---
 type: pathology
 region: skin
-status: stub
+status: complete
 created: 2026-11-01
 updated: 2026-11-01
 aliases:
 - Melanoma
+- Cutaneous Melanoma
+- Wide Local Excision and SLNB
 source:
 - Grabb 17
 - Neligan V1-30
@@ -16,29 +18,90 @@ tags:
 - skin/lesion
 ---
 ## Overview
+- Malignant tumor of melanocytes; most skin-cancer deaths
+- **Breslow thickness** is the main prognostic factor; ulceration upstages[^janis20]
+- Treatment: wide local excision by thickness, SLNB for staging when indicated[^janis20]
 
-## Anatomy
+#### Epidemiology
+- Risk: UV exposure, fair skin, many or atypical nevi, family history, immunosuppression, xeroderma pigmentosum, large congenital nevi[^janis20]
 
 ## Presentation
+- ABCDE: Asymmetry, Border irregularity, Color variation, Diameter, Evolution[^janis20]
+
+| Subtype | Features |
+|---|---|
+| Superficial spreading | Most common (**50–70%**); flat, asymmetric, variegated; trunk |
+| Nodular | Dome-shaped 1–2 cm; vertical growth early; ~5% amelanotic |
+| Lentigo maligna | Sun-damaged face of the elderly |
+| Acral lentiginous | Palms, soles, subungual; most common in darker skin [verify] |
+| Amelanotic | Diagnosed by immunohistochemistry |
+
+*Sources:* [^janis20]
 
 ## Physical Exam
+- Lesion size, satellites, in-transit nodules
+- Regional nodes; full skin exam
 
 ## Workup
+- Biopsy[^janis20]
+	- **Excisional with 1–3 mm margins** preferred; orient longitudinally on extremities
+	- Punch 5–7 mm adequate but may miss the thickest part
+	- Incisional for large or cosmetically sensitive lesions
+	- **Shave biopsy forfeits thickness staging**
+	- Do not cauterize (distorts margins)
+- Pathology report: Breslow thickness, ulceration, mitotic rate, margins, microsatellites, desmoplasia[^janis20]
+- Imaging[^janis20]
+	- Stage I–II: no routine CT, PET, MRI; ultrasound for equivocal nodes
+	- Stage III: consider baseline CT chest, abdomen, pelvis; brain MRI ± PET
+	- Stage IV: confirm by FNA or biopsy; LDH
 
 ## Classification
+- AJCC TNM: T by Breslow thickness, subcategory b if ulcerated; stage IV substaged by metastatic site and **LDH**[^janis20]
 
 ## Management
+#### Wide Local Excision[^janis20]
+| Thickness | Margin |
+|---|---|
+| In situ | 0.5–1 cm |
+| ≤1 mm | 1 cm |
+| 1–2 mm | 1–2 cm |
+| 2–4 mm | 2 cm |
+| >4 mm | 2 cm |
+
+- Depth to but **not including fascia**[^janis20]
+- **Subungual:** amputate proximal to the DIP (IP for thumb)[^janis20]
+- Nonsurgical candidate with in situ or lentigo maligna: imiquimod or radiation[^janis20]
+
+#### Nodes[^janis20]
+- **SLNB** (staging, not therapy) with the WLE for stage IB–II: **0.76–1 mm with ulceration or mitoses ≥1/mm², or >1 mm**
+- No elective node dissection when SLNB negative
+- Janis: therapeutic lymphadenectomy for positive SLNB or palpable nodes (MSLT-I)
+- MSLT-II (2017): nodal ultrasound surveillance instead of completion dissection for most SLNB-positive patients [verify]
+
+#### Systemic
+- Immunotherapy and BRAF-targeted therapy for advanced disease per oncology [verify]
+- In-transit disease: resection; isolated limb perfusion (melphalan); intralesional therapy[^janis20]
 
 ## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Local recurrence | Nodule at the scar | Re-excision; restage |
+| Lymphedema after node dissection | Limb swelling | Compression; see [[Lymphedema (Pathology)]] |
+| Seroma, wound breakdown (inguinal) | | Drains, wound care |
 
 ## Pearls
+- Never shave a lesion you suspect is melanoma
+- Plan WLE and SLNB together; lymphoscintigraphy before rearranging local tissue
+- Do not close a large flap before margins and SLN mapping are done
 
 ## Related
-- Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]]
-- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]]
+- Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Lymphedema (Pathology)]]
+- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Skin Graft (Procedure)]]
 
 ## Sources
 - Grabb 9e, Ch 17: Benign and Malignant Dermatologic Conditions
 - Neligan 5e, Ch V1-30: Melanoma
 - Janis 3e, Ch 20: Basal Cell Carcinoma, Squamous Cell Carcinoma, and Melanoma
 - Michigan Manual 2e, Ch 13: Malignant Skin and Soft Tissue Lesions
+
+[^janis20]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 20. Melanoma risk factors, subtypes, ABCDs, biopsy, microstaging, imaging, WLE margins, SLNB indications, lymphadenectomy, in-transit disease.

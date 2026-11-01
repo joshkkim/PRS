@@ -1,43 +1,112 @@
 ---
 type: pathology
 region: head-neck
-status: stub
+status: complete
 created: 2026-11-01
 updated: 2026-11-01
 aliases:
 - Facial Paralysis
+- Facial Nerve Palsy
+- Facial Reanimation
+- Bell's Palsy
 source:
 - Grabb 41
 - Neligan V3-15
 - Janis 47
-- OpTech P3-49
-- OpTech P8-49
-- OpTech P8-51
-- OpTech P8-52
 - Flaps 15
 - Flaps 23
+- OpTech P3-49
+- OpTech P3-50
+- OpTech P3-51
+- OpTech P3-52
+- OpTech P3-53
+- OpTech P8-49
+- OpTech P8-50
+- OpTech P8-51
+- OpTech P8-52
 - Michigan 24
 attendings: []
 tags:
 - head-neck/facial-paralysis
 ---
 ## Overview
+- Loss of facial nerve function: eye exposure, oral incompetence, asymmetry, loss of smile
+- **Eye first:** corneal protection is the urgent problem[^janis47]
+- Reconstruction is chosen by **duration of denervation**; muscles undergo denervation atrophy by ~**3 years**[^janis47]
+- Static procedures restore symmetry at rest; dynamic procedures restore movement[^janis47]
+
+#### Etiology
+- **Bell's palsy** (idiopathic): most common; recovery begins within 3 weeks in 85%; all begin recovering within 6 months[^janis47]
+- **Ramsay Hunt:** VZV, ear pain, vesicles in the external canal (~12%)[^janis47]
+- Trauma, tumor (parotid, acoustic neuroma), iatrogenic, infection
+- Congenital: **Möbius** (CN VI and VII), developmental[^janis47]
 
 ## Anatomy
+> [!info] Facial nerve
+> - Exits the stylomastoid foramen; branches to stapedius and posterior digastric; enters the parotid; divides into temporal, zygomatic, buccal, marginal mandibular, cervical[^janis47]
+> - Temporal branch: consistent course from **0.5 cm below the tragus to 1.5 cm above the lateral brow**; no cross-connections to other branches[^janis47]
+> - Marginal mandibular: above the inferior mandibular border posterior to the facial artery; frontal and marginal branches have the fewest interconnections[^janis47]
+
+| Muscle | Branch | Action |
+|---|---|---|
+| Frontalis | Temporal | Raises brow |
+| Orbicularis oculi | Temporal, zygomatic | Closes eye |
+| Zygomaticus major | Zygomatic, buccal | Elevates oral commissure (smile) |
+| Levator labii superioris | Buccal | Elevates upper lip |
+| Depressor anguli oris | Buccal, marginal | Depresses commissure |
+| Depressor labii inferioris | Marginal | Depresses lower lip |
+
+*Sources:* [^janis47]
 
 ## Presentation
+- Brow ptosis, **lagophthalmos**, ectropion, epiphora, nasal valve collapse, drooling, flat nasolabial fold, asymmetric smile
+- Synkinesis after aberrant regeneration
 
 ## Physical Exam
+- Each branch separately; House-Brackmann or similar grading
+- Eye: lagophthalmos, **Bell's phenomenon**, eyelid laxity, ectropion, corneal exposure[^janis47]
+- Smile vector and excursion on the normal side
+- Bell's palsy is ruled out by: no recovery within 6 months, ipsilateral lateral rectus palsy (Möbius), slowly progressive weakness (tumor)[^janis47]
 
 ## Workup
+- Cause: history (onset, duration), imaging (MRI of the nerve course, CT temporal bone)
+- EMG and nerve conduction to show reinnervation potential
+- Key questions: nerve transected or intact? Proximal stump available? Eye status? Duration?[^janis47]
 
 ## Classification
+- By duration and nerve status (drives treatment below)
 
 ## Management
+#### Eye
+- Lubrication, taping, moisture chamber, botulinum toxin ptosis
+- Static: **gold or platinum upper-lid weight**, tarsorrhaphy, canthoplasty or lid shortening for ectropion, brow lift for brow ptosis[^janis47]
+
+#### By Duration[^janis47]
+| Denervation | Options |
+|---|---|
+| <12 months | Primary repair; ipsilateral nerve graft; cross-face nerve graft |
+| 12–24 months | Nerve graft; **hypoglossal–facial transfer** or jump graft |
+| >24 months | Static reconstruction; **cross-face nerve graft + delayed free functional muscle transfer**; FFMT neurotized by CN XII or **CN V (masseteric)** |
+
+- Nerve graft when any tension prevents primary repair: sural, great auricular, LABC or MABC[^janis47]
+- **Cross-face nerve graft:** sural graft from contralateral facial branches; second stage at **9–12 months** after a positive Tinel at the distal end[^janis47]
+- **Babysitter:** partial hypoglossal-to-facial transfer when denervation >6 months, to keep motor endplates while the cross-face graft grows[^janis47]
+- **FFMT:** **gracilis** most common; one stage if ipsilateral facial or masseteric nerve available; two stages after cross-face graft[^janis47]
+- **Static:** fascial sling from zygomatic arch to the commissure, split into upper and lower lips; temporalis transfer (Labbé lengthening)[^janis47] → [[Fascia Lata Commissure Suspension (Procedure)]]
+- Synkinesis: botulinum toxin, therapy; selective neurectomy or myectomy[^janis47]
 
 ## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Exposure keratopathy | Red, painful eye | Lubricate, tarsorrhaphy, weight; ophthalmology |
+| Synkinesis | Eye closes with smile | Botulinum toxin, therapy |
+| FFMT failure or weak excursion | Little movement | Revise; static adjuncts |
+| Donor deficits (CN XII transfer) | Tongue weakness | Split or jump graft to reduce |
 
 ## Pearls
+- Steroids within 24 h improve Bell's palsy recovery in adults; not routine in children[^janis47]
+- Masseter-driven smile is strong but not spontaneous; cross-face drives spontaneity
+- Combine static and dynamic procedures as needed[^janis47]
 
 ## Related
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Gracilis Flap (Procedure)]]
@@ -46,10 +115,9 @@ tags:
 - Grabb 9e, Ch 41: Facial Paralysis
 - Neligan 5e, Ch V3-15: Facial paralysis
 - Janis 3e, Ch 47: Facial Reanimation
-- Operative Techniques 3e, Ch P3-49: Facial Reanimation in the Oncologic Patient Using Nerve Grafts and Nerve Transfers
-- Operative Techniques 3e, Ch P8-49: Cross Face Nerve Graft
-- Operative Techniques 3e, Ch P8-51: Masseter-to-Facial Nerve Transfer
-- Operative Techniques 3e, Ch P8-52: Pediatric Facial Reanimation Using a Functional Gracilis Muscle Transfer
-- Flaps & Reconstructive Surgery 2e, Ch 15: Facial Reanimation
-- Flaps & Reconstructive Surgery 2e, Ch 23: Functional Muscle Transfers for Various Purposes
+- Flaps & Reconstructive Surgery 2e, Ch 15: Facial Reanimation; Ch 23: Functional Muscle Transfers
+- Operative Techniques 3e, Ch P3-49 to P3-53: Nerve Grafts and Transfers, Temporalis, Labbé, Babysitter, Gold Weight
+- Operative Techniques 3e, Ch P8-49 to P8-52: Cross Face Nerve Graft, Masseter Nerve, Masseter-to-Facial Transfer, Gracilis Transfer
 - Michigan Manual 2e, Ch 24: Facial Paralysis
+
+[^janis47]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 47, Facial Reanimation. Anatomy, Bell's palsy, Ramsay Hunt, exam, eye management, reconstruction by duration, nerve grafts, cross-face, babysitter, hypoglossal transfer, FFMT, static slings, synkinesis.

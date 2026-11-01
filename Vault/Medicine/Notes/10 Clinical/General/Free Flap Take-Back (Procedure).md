@@ -360,7 +360,7 @@ tags:
 
 ## Related
 - Pathology: [[Chronic Wound (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]]
-- Procedures: [[ALT Free Flap (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]]
+- Procedures: [[ALT Free Flap (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Gracilis Flap (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
 - Pre-reorganization version: [[Free Flap Take-Back (Procedure) (Long Form)|Long Form]]
 

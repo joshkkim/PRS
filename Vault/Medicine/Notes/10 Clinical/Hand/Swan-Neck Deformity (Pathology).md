@@ -1,11 +1,12 @@
 ---
 type: pathology
 region: hand
-status: stub
+status: complete
 created: 2026-11-01
 updated: 2026-11-01
 aliases:
 - Swan-Neck Deformity
+- Swan Neck Deformity
 source:
 - Grabb 90
 - Grabb 105
@@ -20,25 +21,62 @@ tags:
 - hand/tendon
 ---
 ## Overview
+- **PIP hyperextension with DIP flexion**[^janis98]
+- Can start at the **MCP, PIP, or DIP**, unlike the boutonnière (PIP only)[^janis98]
+- When stiff, more disabling than a boutonnière: grip and pinch become difficult or impossible[^janis98]
+- Main causes: chronic **mallet finger**, rheumatoid arthritis, volar plate laxity, intrinsic tightness
 
 ## Anatomy
+> [!info] Mechanisms
+> - **DIP origin (chronic mallet):** terminal tendon fails → extensor force concentrates on the central slip → PIP hyperextends on a lax volar plate[^janis81]
+> - **PIP origin (RA):** pannus erodes the volar plate → PIP hyperextension[^janis98]
+> - **MCP origin (RA):** volar MCP subluxation → intrinsic tightness → secondary PIP hyperextension[^janis98]
+> - Lateral bands migrate **dorsal** to the PIP axis
 
 ## Presentation
+- Fingers "snap" or lock in hyperextension; difficulty initiating flexion
+- Rheumatoid hand: often with MCP ulnar drift and volar subluxation[^janis98]
 
 ## Physical Exam
+- PIP passive flexion with MCP extended vs flexed (**intrinsic tightness test**: less PIP flexion with MCP extended) [verify]
+- Passive correctability of the PIP (supple vs stiff)
+- DIP: extensor lag (mallet)
 
 ## Workup
+- XR: PIP joint surface, mallet fragment, MCP subluxation
 
 ## Classification
+- Clinically by PIP mobility, which drives treatment[^janis98]
+	- Supple PIP (early)
+	- Stiff PIP (late)
+	- Stiff PIP with joint destruction → arthrodesis or arthroplasty
 
 ## Management
+#### Nonoperative
+- Treat the cause: DIP extension splint for an acute mallet[^janis81]
+- Figure-of-eight (PIP hyperextension block) splint for a supple deformity [verify]
+
+#### Operative (after failed splinting)[^janis98]
+- Supple PIP
+	- **Intrinsic release** when MCP-driven
+	- **Sublimis sling:** FDS slip as a static block to PIP hyperextension
+- Chronic mallet origin: **Fowler central slip tenotomy** or **oblique retinacular ligament reconstruction**[^janis81]
+- Stiff PIP: restore suppleness first (serial splinting or casting, or surgical release), then treat as early[^janis98]
+- Thumb (Nalebuff type III): treat the CMC as for CMC arthritis (LRTI); MCP arthrodesis if MCP hyperextension is severe; adductor release for contracture[^janis98]
 
 ## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Recurrence | Hyperextension returns | Revise sling or tenodesis |
+| Overcorrection | PIP flexion contracture | Splinting, release |
 
 ## Pearls
+- Find the level where it starts (MCP, PIP, DIP); treating the wrong joint fails
+- A chronic mallet left alone becomes a swan-neck[^janis81]
 
 ## Related
-- Pathology: [[Mallet Finger (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]]
+- Pathology: [[Boutonnière Deformity (Pathology)]] · [[Mallet Finger (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]]
+- Procedures: [[Extensor Tendon Repair (Procedure)]] · [[Hand Splinting (Procedure)]]
 
 ## Sources
 - Grabb 9e, Ch 90: Extensor Tendon Repair and Reconstruction
@@ -48,4 +86,7 @@ tags:
 - Neligan 5e, Ch V6-19: Rheumatologic conditions of the hand and wrist
 - Janis 3e, Ch 81: Extensor Tendon Injuries
 - Janis 3e, Ch 98: Rheumatoid Arthritis
-- Michigan Manual 2e, Ch 43: Rheumatoid Arthritis, Osteoarthritis, and Dupuytren’s Contracture
+- Michigan Manual 2e, Ch 43: Rheumatoid Arthritis, Osteoarthritis, and Dupuytren's Contracture
+
+[^janis81]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 81. Chronic mallet → swan-neck; Fowler tenotomy; ORL reconstruction.
+[^janis98]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 98, Rheumatoid Arthritis. Origins at MCP, PIP, DIP; disability vs boutonnière; staged treatment; thumb type III.

@@ -210,7 +210,7 @@ tags:
 - [verify with attending] preferred operation (LRTI vs APL suspensionplasty vs suture button); FCR half vs whole; pinning; spica duration; MCP hyperextension threshold for capsulodesis vs fusion.
 
 ## Related
-- Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[De Quervain Tenosynovitis (Pathology)]] · [[Dupuytren Disease (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
+- Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[De Quervain Tenosynovitis (Pathology)]] · [[Dupuytren Disease (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Swan-Neck Deformity (Pathology)]] · [[Trigger Finger (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]]
 - Pre-reorganization version: [[Thumb CMC Arthritis (Pathology) (Long Form)|Long Form]]
 

@@ -239,6 +239,7 @@ Interdisciplinary care: craniofacial surgery, neurosurgery, anesthesia, ophthalm
 - Particulate bone graft over exposed dura after open vault surgery nearly eliminates secondary cranioplasty.[^gs26]
 
 ## Related
+- Pathology: [[Craniofacial Clefts (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cranioplasty (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Posterior Vault Remodeling (Procedure)]]
 - Pre-reorganization version: [[Craniosynostosis (Pathology) (Long Form)|Long Form]]
 

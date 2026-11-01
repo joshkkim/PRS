@@ -112,7 +112,7 @@ tags:
 - Dot phrases: `CKHANDCONSULT`, `CKHANDEXAM`, `CKOPABSCESS`, `DPABSCESS`, `FOLLOWUPHAND`
 
 ## Related
-- Pathology: [[Cellulitis (Pathology)]] · [[Septic Arthritis (Pathology)]]
+- Pathology: [[Cellulitis (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Septic Arthritis (Pathology)]]
 - Procedures: [[Hand Splinting (Procedure)]] · [[NSTI Debridement (Procedure)]]
 - Consults: [[Extensor Tendon Laceration (Consult)]] · [[Hand Fracture (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]]
 

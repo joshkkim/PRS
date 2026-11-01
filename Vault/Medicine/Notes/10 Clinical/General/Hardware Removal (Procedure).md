@@ -275,7 +275,7 @@ tags:
 > `OPNOTEPVDOREMOVAL` (Hoppe-signed posterior cranial vault distractor removal) for the dissection, liberation, regenerate, and closure entries; `OPNOTEPVR` for the craniofacial injection solution recorded in [[#Setup]]. Entries not documented in a phrase are marked as such.
 
 ## Related
-- Pathology: [[Craniosynostosis (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
+- Pathology: [[Craniosynostosis (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]] · [[Osteomyelitis (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[Cranioplasty (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Facial Fracture ORIF (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Mastectomy (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[Posterior Vault Remodeling (Procedure)]] · [[Tissue Expander Exchange (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]
 - Pre-reorganization version: [[Hardware Removal (Procedure) (Long Form)|Long Form]]

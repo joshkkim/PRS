@@ -1,16 +1,20 @@
 ---
 type: procedure
 region: skin
-status: stub
-setting: or
+status: complete
+setting: both
 created: 2026-11-01
 updated: 2026-11-01
 aliases:
 - Z-Plasty
+- Four-Flap Z-Plasty
+- Five-Flap Z-Plasty
+- W-Plasty
 source:
 - Grabb 3
 - Grabb 4
 - Neligan V1-16
+- Janis 4
 - Janis 18
 - OpTech P7-50
 - Michigan 4
@@ -19,29 +23,93 @@ tags:
 - scar
 ---
 ## Indications
+- Lengthen a linear scar contracture (web space, flexion crease, neck, axilla, epicanthal fold)
+- Reorient a scar into relaxed skin tension lines
+- Break up a straight scar to make it less conspicuous
+
+#### Decision Making
+- Z-plasty: a transposition of two triangular flaps that lengthens the central limb and rotates it ~90°[^janis4]
+- Need lateral laxity: the gain in length is borrowed from the width
+- Long contracture: serial (multiple) Z-plasties give the same length with less lateral tension than one large Z [verify]
+- Scar to irregularize without lengthening: W-plasty or geometric broken-line closure (see [[Scar (Pathology)]])
+- Tissue-deficient contracture: graft or flap instead
 
 ## Contraindications
+- Insufficient lateral laxity; unstable or immature scar (wait **12–18 months** for maturation unless functional)[^scar]
+- Active infection
 
 ## Anatomy
+> [!info] Geometry
+> - Three limbs of equal length; both lateral limbs at the same angle to the central limb (the scar)[^janis4]
+> - Theoretical gain in central-limb length by angle[^janis4]
+>
+> | Angle | Gain |
+> |---|---|
+> | 30° | 25% |
+> | 45° | 50% |
+> | **60°** | **75%** |
+> | 75° | 100% |
+> | 90° | 120% |
+>
+> - Real gain is only **55–84%** of predicted and depends on local skin tension[^janis4]
+> - **60°** is the most effective: good length without excess lateral tension[^janis4]
 
 ## Setup
+#### Preop
+- Mark the contracture line as the central limb; check laxity by pinching perpendicular to it
+- Photograph; consent for flap tip necrosis and incomplete release
+
+#### Equipment
+- 15 blade, skin hooks, fine scissors, 5-0/6-0 sutures (face), 4-0/5-0 elsewhere
+
+#### Bedside
+- Small facial or digital Z-plasty under local
+
+#### OR
+- Large or multiple Z-plasties, burn contractures
 
 ## Steps
+1. Mark the central limb along the scar or contracture
+2. Draw two lateral limbs of the same length at **60°**, from opposite ends and opposite sides
+	- ⚠ Unequal limbs → dog-ears and distortion
+3. Incise; excise the scar along the central limb if needed
+4. Raise both triangular flaps full thickness with their subcutaneous fat; undermine the bases
+	- ⚠ Thin flaps → tip necrosis
+5. Transpose the flaps; the central limb now lies perpendicular to its original direction
+6. Tip stitch (half-buried horizontal mattress) to protect tip perfusion
+7. Close the limbs without tension
+
+#### Variants
+- **Four-flap:** 90° Z split into four 45° flaps; first web space contracture [verify]
+- **Five-flap (jumping man):** two opposed Z-plasties with a central V-Y; web spaces, epicanthal folds [verify]
+- **Double opposing semicircular flaps:** closes circular defects[^janis4]
 
 ## Pitfalls
+- Using 30° flaps for a tight band: little gain[^janis4]
+- Expecting the theoretical gain: plan for ~55–84%[^janis4]
+- Placing limbs across a hair-bearing border or free margin without planning the transposed position
 
 ## Postop
+- Dressing, elevation; sutures out by site (face 4–7 days)
+- Scar care: silicone, massage, sun protection; splinting for joint contractures
 
 ## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| Flap tip necrosis | Dusky tip | Local wound care |
+| Recurrent contracture | Tight band returns | Additional Z-plasties; graft or flap |
+| Trapdoor or pincushion | Bulging flap | Massage, steroid, revision |
 
 ## Related
-- Pathology: [[Scar (Pathology)]]
+- Pathology: [[Keloid (Pathology)]] · [[Scar (Pathology)]]
 - Consults: [[Burns (Consult)]]
 
 ## Sources
-- Grabb 9e, Ch 3: Management of Scars
-- Grabb 9e, Ch 4: Principles of Flap Design and Application
+- Grabb 9e, Ch 3: Management of Scars; Ch 4: Principles of Flap Design and Application
 - Neligan 5e, Ch V1-16: Scar prevention, treatment, and revision
-- Janis 3e, Ch 18: Scars and Scar Management
-- Operative Techniques 3e, Ch P7-50: Reconstruction of Contractures: Z-Plasty, SkinGrafting, and Flaps
+- Janis 3e, Ch 4: Basics of Flaps; Ch 18: Scars and Scar Management
+- Operative Techniques 3e, Ch P7-50: Reconstruction of Contractures: Z-Plasty, Skin Grafting, and Flaps
 - Michigan Manual 2e, Ch 4: Flaps
+
+[^janis4]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 4, Basics of Flaps. Z-plasty definition, equal limbs and angles, Table 4.1 gain by angle, 60° most effective, real gain 55–84%, double opposing semicircular flap.
+[^scar]: See [[Scar (Pathology)]]: scars remodel for 12–18 months; revise early only for function.

@@ -249,7 +249,7 @@ tags:
 > Service phrases distilled into [[#Steps]] and [[#Postop]] rather than attributed: `TISSUEEXPANSION` (clinic fill: port located with a magnet, accessed with a 21G butterfly, running totals per side); breast-reconstruction consult language (direct-to-implant vs staged chosen on flap quality; subpectoral ± ADM); `DCTISSUEEXPANDER` (discharge instructions for Dr. McIntyre's breast patients; a service template, not a technique preference). The second-stage exchange technique (`CFOPTETOIMPLANT`, `EXPANDERTOIMPLANT`) lives on [[Tissue Expander Exchange (Procedure)|Tissue Expander Removal - Exchange]].
 
 ## Related
-- Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]]
+- Pathology: [[Craniofacial Clefts (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Cranioplasty (Procedure)]] · [[DermaClose Placement (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Exchange (Procedure)]]
 - Pre-reorganization version: [[Tissue Expander Placement (Procedure) (Long Form)|Long Form]]
 
