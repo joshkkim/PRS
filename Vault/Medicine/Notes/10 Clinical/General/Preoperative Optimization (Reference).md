@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - periop
+long: "[[Preoperative Optimization (Reference, Long Form)]]"
 ---
 ## Overview
 - Lower modifiable perioperative risk before the OR; wound healing and flap survival are physiology-sensitive
@@ -133,6 +134,7 @@ tags:
 | Postoperative dissatisfaction, litigation | Unrealistic expectations, BDD | Screen and decline[^grabb13] |
 
 ## Related
+- Long form: [[Preoperative Optimization (Reference, Long Form)]]
 - Pathology: [[Chronic Wound (Pathology)]]
 - Procedures: [[Abdominoplasty and Panniculectomy (Procedure)]] · [[DIEP Flap (Procedure)]] · [[NSTI Debridement (Procedure)]]
 - Pre-reorganization version: [[Preoperative Optimization (Reference) (Pre-2026-11)|Pre-2026-11 copy]]

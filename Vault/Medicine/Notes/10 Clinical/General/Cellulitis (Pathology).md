@@ -17,6 +17,7 @@ source:
 attendings: []
 tags:
 - hand/infection
+long: "[[Cellulitis (Pathology, Long Form)]]"
 ---
 ## Overview
 - Acute skin and subcutaneous infection, usually *S. aureus* or group A strep; pain, swelling, erythema **without abscess**
@@ -123,6 +124,7 @@ tags:
 - Cellulitis with drainage in the first 12–24 h after an animal bite suggests *Pasteurella multocida*[^greens2]
 
 ## Related
+- Long form: [[Cellulitis (Pathology, Long Form)]]
 - Pathology: [[Septic Arthritis (Pathology)]]
 - Procedures: [[NSTI Debridement (Procedure)]]
 - Consults: [[Extravasation Injury (Consult)]] · [[Hand Infection (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]]

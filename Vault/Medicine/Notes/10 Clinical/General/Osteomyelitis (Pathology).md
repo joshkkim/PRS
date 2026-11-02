@@ -25,6 +25,7 @@ source:
 attendings: []
 tags:
 - wound
+long: "[[Osteomyelitis (Pathology, Long Form)]]"
 ---
 ## Overview
 - Bone infection from **direct trauma, contiguous spread** (wound, pressure injury, open fracture), or hematogenous seeding[^michigan48]
@@ -67,12 +68,12 @@ tags:
 ## Classification
 - By route: hematogenous, contiguous, direct inoculation
 - By time: acute vs chronic (sequestrum, involucrum)
-- Cierny–Mader for long bones (anatomic type + host class) [verify]
+- Cierny–Mader for long bones: four anatomic types and three physiologic host classes give 12 clinical stages[^greens2]
 
 ## Management
 #### Operative
 - Debride necrotic bone and sequestrum to bleeding bone[^michigan48][^michigan51]
-- Remove infected hardware when possible; stabilize (external fixation, antibiotic beads or spacer) [verify]
+- Remove infected hardware; fill dead space with antibiotic beads, cement, or soft tissue; stabilize with plates, screws, or external fixation[^optechp7-10]
 - Cover with well-vascularized tissue (muscle or fasciocutaneous flap) once clean
 - Severe disease in poor reconstructive candidates: amputation (toe, ray, midfoot, BKA, digit)[^michigan51]
 
@@ -98,6 +99,7 @@ tags:
 - Tendon sheath interconnections vary in ~15%; repeat I&D if no improvement in 24–48 h; pin-tract infections 0.5–17%[^greens2]
 
 ## Related
+- Long form: [[Osteomyelitis (Pathology, Long Form)]]
 - Pathology: [[Chronic Wound (Pathology)]] · [[Pressure Injury (Pathology)]] · [[Septic Arthritis (Pathology)]]
 - Procedures: [[Hardware Removal (Procedure)]] · [[Pressure Injury Debridement (Procedure)]] · [[Reverse Sural Flap (Procedure)]]
 - Consults: [[Hand Infection (Consult)]] · [[Lower Extremity Coverage (Consult)]] · [[Pressure Injury (Consult)]]
