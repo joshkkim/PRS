@@ -33,6 +33,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Facial Fracture ORIF (Procedure, Long Form)]]"
 ---
 ## Indications
 - Displaced/unstable midface and upper-face fractures: Le Fort I–III, zygomaticomaxillary complex (ZMC), naso-orbito-ethmoid (NOE), frontal sinus and orbital fractures needing reduction/stabilization, and panfacial trauma.
@@ -229,6 +230,7 @@ tags:
 > No attending-labeled Le Fort or panfacial **fracture** op note exists in `SmartPhrases.pdf`. `OPNOTELEFORTIII` (Humphries) is an elective Le Fort III advancement, not trauma. `CFOPMANDIBLE` is a resident template (MMF technique in [[#Steps]]); `HOPPEFACIALFX` is an exam template (in [[#Setup]]). For ZMC-specific attending deviations see [[ZMC Fracture ORIF (Procedure)|Zygomaticomaxillary Complex Fracture ORIF]].
 
 ## Related
+- Long form: [[Facial Fracture ORIF (Procedure, Long Form)]]
 - Pathology: [[Facial Trauma (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Bone Graft (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Orbital Floor Repair (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]]
