@@ -22,6 +22,7 @@ attendings:
 - Hoppe
 tags:
 - cmf/cranio
+long: "[[Posterior Vault Remodeling (Procedure, Long Form)]]"
 ---
 ## Indications
 - Craniosynostosis with elevated or at-risk ICP requiring volume expansion (multisuture/syndromic, or single-suture with a morphologic or ICP indication).
@@ -252,6 +253,7 @@ tags:
 > Tracks A and C follow Dr. Hoppe's own templates (`OPNOTEPVDO`, `OPNOTEPVDOREMOVAL`), so there is nothing to record as a deviation. `CKPOCPVR` is a resident post-operative note; its protocol is in [[#Postop]].
 
 ## Related
+- Long form: [[Posterior Vault Remodeling (Procedure, Long Form)]]
 - Pathology: [[Craniosynostosis (Pathology)]]
 - Procedures: [[Cranioplasty (Procedure)]] · [[Hardware Removal (Procedure)]]
 - Pre-reorganization version: [[Posterior Vault Remodeling (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
