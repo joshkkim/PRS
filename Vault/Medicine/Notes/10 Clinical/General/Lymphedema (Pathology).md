@@ -26,6 +26,7 @@ source:
 attendings: []
 tags:
 - lymphedema
+long: "[[Lymphedema (Pathology, Long Form)]]"
 ---
 ## Overview
 - Interstitial accumulation of protein-rich fluid from failed lymphatic clearance → fat deposition and fibrosis
@@ -102,6 +103,7 @@ tags:
 - Groin lymph node flap: short pedicle (1–2 cm), vessels 1–1.5 mm, donor-limb lymphedema risk; most effective early in BCRL; harvest contralateral for arm lymphedema[^flaps8]
 
 ## Related
+- Long form: [[Lymphedema (Pathology, Long Form)]]
 - Pathology: [[Melanoma (Pathology)]]
 - Procedures: [[Brachioplasty (Procedure)]] · [[Liposuction (Procedure)]] · [[Mastectomy (Procedure)]]
 
