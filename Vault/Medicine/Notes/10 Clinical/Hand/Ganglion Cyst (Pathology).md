@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - hand/mass
+long: "[[Ganglion Cyst (Pathology, Long Form)]]"
 ---
 ## Overview
 - **Most common hand mass (50–70%)**; 2–3× more common in women, ages 20s–40s[^janis96]
@@ -71,7 +72,7 @@ tags:
 - Dorsal: transverse incision; trace the stalk to the SL ligament; protect the ligament
 - Volar: protect the **radial artery**; dissect it off the cyst
 - Mucous cyst: excise cyst **and remove DIP osteophytes**; look for occult cysts; local flap for thin skin[^janis96]
-- Arthroscopic dorsal ganglion excision is an alternative [verify]
+- Arthroscopic dorsal ganglion excision is an alternative: comparative studies show similar recurrence and outcomes to open excision[^greens59]
 - Technique: [[Cyst Excision (Procedure)]]
 
 ## Complications
@@ -94,6 +95,7 @@ tags:
 - Volar wrist ganglia: confirm the palmar arch with an Allen test; open excision recurrence ~21%[^optechp6-71]
 
 ## Related
+- Long form: [[Ganglion Cyst (Pathology, Long Form)]]
 - Pathology: [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
 - Procedures: [[Cyst Excision (Procedure)]]
 

@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Scaphoid Fracture (Pathology, Long Form)]]"
 ---
 ## Overview
 - **Most fractured carpal bone (~70%)**; usually young patients, FOOSH[^janis73]
@@ -103,6 +104,7 @@ tags:
 - Untreated nonunion progresses to SNAC in a predictable pattern[^optechp6-19]
 
 ## Related
+- Long form: [[Scaphoid Fracture (Pathology, Long Form)]]
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[TFCC Injury (Pathology)]]
 - Procedures: [[Bone Graft (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hardware Removal (Procedure)]]
 
