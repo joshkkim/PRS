@@ -24,4 +24,4 @@
 - Keep flaps thick and inset without tension to limit flap loss; release tight sutures if needed[^optechp3-31]
 
 ## Rehabilitation
-- Re-pierce later, away from the scar (unless a Pardue channel was made) [verify: timing per attending]
+- Re-pierce away from the scar after full healing (~6–8 weeks, see Postoperative Care) unless a Pardue channel was made

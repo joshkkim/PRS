@@ -138,7 +138,7 @@ short: "[[Earlobe Repair (Procedure)]]"
 - Re-pierce off the scar after full healing (~6–8 weeks) if desired.
 
 ## Rehabilitation
-- Re-pierce later, away from the scar (unless a Pardue channel was made) [verify: timing per attending]
+- Re-pierce away from the scar after full healing (~6–8 weeks, see Postoperative Care) unless a Pardue channel was made
 
 ## Complications
 - Inferior-rim notching or contour irregularity; the commonest aesthetic problem.[^reiter] **Management:** Z-plasty revision after the scar matures.
