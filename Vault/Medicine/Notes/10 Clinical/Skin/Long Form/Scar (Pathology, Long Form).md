@@ -18,6 +18,7 @@ source:
 attendings: []
 tags:
 - scar
+long: "[[Scar (Pathology, Long Form)]]"
 short: "[[Scar (Pathology)]]"
 ---
 ## Overview
@@ -130,6 +131,33 @@ short: "[[Scar (Pathology)]]"
 - Prophylactic Z-plasty for high-risk incisions across joints.[^grabb3]
 - Tension-offloading device (e.g., Embrace) for truncal incisions such as abdominoplasty.[^grabb8_3][^neligan16]
 
+##### Scar Care
+*Dr. Hoppe's handout · Service phrases:* `HOPPEPOSTOPSCARCARE`
+> [!note] Sourcing
+> Dr. Hoppe's documented scar-care handout **`HOPPEPOSTOPSCARCARE`** in `SmartPhrases.pdf` (see dotphrases-and-attendings). Use this regimen when finalizing patient instructions.
+
+- Start ~2 weeks post-op, once the incision has healed.
+- Sunscreen SPF ≥30.
+- Massage several times a day.
+- Silicone sheet as often as possible (nights only if exposed or irritated) or **gel twice daily**, each for **≥3–4 months**.
+- Steri-Strips or paper tape pulling the edges together, almost constantly, up to a year: stop 1–2 weeks for an adhesive reaction.
+- Kenalog (triamcinolone) for hypertrophic or keloid scars, **every 4–6 weeks** in a series.
+- Compression garments ≥6 months for burn-type scars; silicone underneath for thick areas.
+- Counsel that scars **mature over 12–18 months**.
+
+##### Key Principles
+- Orient the scar along RSTL / borders of aesthetic subunits. *Failure:* a scar crossing tension lines widens, hypertrophies, and stays conspicuous.
+- Close tension-free (undermining, layered deep-dermal support). *Failure:* residual tension → spread scar, dehiscence, or hypertrophy: the commonest revision failure.
+- Add tissue for a true contracture; don't just excise. *Failure:* re-approximating a tissue-deficient contracture reproduces the deformity and the motion loss.
+- Wait for maturation before elective revision. *Failure:* revising an inflamed immature scar yields an equally poor or worse result; revise early **only** for function.
+
+##### After revision
+- Begin **scar massage, silicone, and sun protection** once the incision is sealed; continue through **scar maturation**.
+- Splint contracture releases in the corrected position; **hand/OT therapy** to maintain motion after joint-crossing revisions; aggressive therapy prevents recurrence.[^neligan16]
+- Set expectations: the revised scar **looks worst early and improves for a year**.
+- Watch **early warning signs**: re-thickening/erythema beyond a few months (hypertrophy), recurrent tightness/motion loss (recurrent contracture), margin overgrowth (keloid).
+
+## Operative Management
 ##### Conservative / nonsurgical
 | Modality | Protocol | Evidence |
 |---|---|---|
@@ -147,20 +175,6 @@ short: "[[Scar (Pathology)]]"
 
 - Massage protocol (prior page note): tension across the scar for **10–15 seconds, three times daily**. [verify: protocol not found in Grabb, Janis, or Neligan]
 - Allow maturation (12–18 months) before elective revision of a cosmetically poor but non-contractile scar.
-
-##### Scar Care
-*Dr. Hoppe's handout · Service phrases:* `HOPPEPOSTOPSCARCARE`
-> [!note] Sourcing
-> Dr. Hoppe's documented scar-care handout **`HOPPEPOSTOPSCARCARE`** in `SmartPhrases.pdf` (see dotphrases-and-attendings). Use this regimen when finalizing patient instructions.
-
-- Start ~2 weeks post-op, once the incision has healed.
-- Sunscreen SPF ≥30.
-- Massage several times a day.
-- Silicone sheet as often as possible (nights only if exposed or irritated) or **gel twice daily**, each for **≥3–4 months**.
-- Steri-Strips or paper tape pulling the edges together, almost constantly, up to a year: stop 1–2 weeks for an adhesive reaction.
-- Kenalog (triamcinolone) for hypertrophic or keloid scars, **every 4–6 weeks** in a series.
-- Compression garments ≥6 months for burn-type scars; silicone underneath for thick areas.
-- Counsel that scars **mature over 12–18 months**.
 
 ##### Surgical revision: Geometric
 - Z-plasty: transposes two triangular flaps to lengthen the scar and reorient it toward RSTL; the standard is equal limbs at 60° (best balance of length vs. lateral tension).[^neligan16][^grabb8_3]
@@ -181,19 +195,6 @@ short: "[[Scar (Pathology)]]"
 - For chronic scar with unstable coverage, reconstructive options include healing by secondary intention and free-flap or locoregional coverage where excision leaves an unclosable or poorly vascularized bed.
 - Burn head and neck: resurface the cervicofacial region before the ectropion; larger areas first.[^neligan16]
 
-##### Key Principles
-- Orient the scar along RSTL / borders of aesthetic subunits. *Failure:* a scar crossing tension lines widens, hypertrophies, and stays conspicuous.
-- Close tension-free (undermining, layered deep-dermal support). *Failure:* residual tension → spread scar, dehiscence, or hypertrophy: the commonest revision failure.
-- Add tissue for a true contracture; don't just excise. *Failure:* re-approximating a tissue-deficient contracture reproduces the deformity and the motion loss.
-- Wait for maturation before elective revision. *Failure:* revising an inflamed immature scar yields an equally poor or worse result; revise early **only** for function.
-
-##### After revision
-- Begin **scar massage, silicone, and sun protection** once the incision is sealed; continue through **scar maturation**.
-- Splint contracture releases in the corrected position; **hand/OT therapy** to maintain motion after joint-crossing revisions; aggressive therapy prevents recurrence.[^neligan16]
-- Set expectations: the revised scar **looks worst early and improves for a year**.
-- Watch **early warning signs**: re-thickening/erythema beyond a few months (hypertrophy), recurrent tightness/motion loss (recurrent contracture), margin overgrowth (keloid).
-
-## Operative Management
 - Step-by-step technique: [[Z-Plasty (Procedure, Long Form)|Z-Plasty]] · [[Fat Grafting (Procedure, Long Form)|Fat Grafting]]
 
 ## Complications

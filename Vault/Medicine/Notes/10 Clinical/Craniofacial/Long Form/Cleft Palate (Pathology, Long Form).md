@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - cmf/cleft
+long: "[[Cleft Palate (Pathology, Long Form)]]"
 short: "[[Cleft Palate (Pathology)]]"
 ---
 ## Overview
@@ -71,22 +72,23 @@ short: "[[Cleft Palate (Pathology)]]"
 - Genetics when syndromic features are present (22q11 FISH or microarray)[^janis30]
 - Airway assessment (sleep study) in Robin sequence
 
-## Operative Management
+## Nonoperative Management
 #### Infant Care
 - Specialized bottles (cannot generate negative pressure); feeding specialist early[^janis30]
 - Middle ear tubes as needed
 
+#### Later
+- Speech therapy; VPI evaluation and surgery → [[Velopharyngeal Insufficiency (Pathology)]]
+- Alveolar bone graft in mixed dentition → [[Alveolar Bone Graft (Procedure)]]
+- Orthognathic surgery for maxillary hypoplasia at maturity
+
+## Operative Management
 #### Repair (9–12 months)[^janis30]
 - Goals: watertight separation of oral and nasal cavities, **transverse levator sling**, adequate velar length
 - Soft palate: **intravelar veloplasty** (detach LVP from the hard palate and reorient) or **Furlow double-opposing Z-plasty** (lengthens and reorients)
 - Hard palate: **von Langenbeck** (bipedicled flaps), **Bardach two-flap** (on greater palatine vessels), Veau-Wardill-Kilner push-back
 - Associated anomalies (Robin) raise airway risk and may delay repair[^janis30]
 - Technique: [[Cleft Palate Repair (Procedure)]]
-
-#### Later
-- Speech therapy; VPI evaluation and surgery → [[Velopharyngeal Insufficiency (Pathology)]]
-- Alveolar bone graft in mixed dentition → [[Alveolar Bone Graft (Procedure)]]
-- Orthognathic surgery for maxillary hypoplasia at maturity
 
 - Technique: [[Cleft Palate Repair (Procedure, Long Form)|Cleft Palate Repair long form]] (Furlow, two-flap, Sommerlad); speech surgery: [[Velopharyngeal Insufficiency Surgery (Procedure, Long Form)|VPI Surgery]]
 

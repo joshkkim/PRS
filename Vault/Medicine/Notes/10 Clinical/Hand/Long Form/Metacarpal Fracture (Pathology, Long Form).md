@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Metacarpal Fracture (Pathology, Long Form)]]"
 short: "[[Metacarpal Fracture (Pathology)]]"
 ---
 ## Overview
@@ -132,13 +133,6 @@ short: "[[Metacarpal Fracture (Pathology)]]"
 - Scaphoid or carpal fracture with a fall mechanism.
 
 ## Nonoperative Management
-##### Nonoperative (most closed fractures)
-- Reduce and splint, or buddy tape; recheck at 1 week: operate only for loss of a functional reduction.[^grabb86]
-- Neck fractures: buddy taping, compression bandage, or early mobilization give non-inferior results to immobilization or surgery for ring and small-finger neck fractures, **regardless of angulation**.[^grabb86]
-- Splint (Operative Techniques): hand-based ulnar gutter (neck) or forearm-based (shaft), **PIPs free**, full time for **4 weeks**, then stop if non-tender; cast the noncompliant patient.[^optech7]
-- Service teaching: activity restriction ~10–20 lb, reassess at ~1 month; ulnar gutter (ring, small) or radial gutter (index, long) in the intrinsic-plus position (MCP flexed ~70–90°, IPs extended) to prevent collateral-ligament contracture.
-- Avoid prolonged immobilization: stiffness is harder to treat than nonunion.[^grabb86]
-
 ##### Jahss Maneuver
 *Service phrases:* `PBJAHSSMANEUVER`, `KCBJAHSS`
 - Hematoma block with 1% lidocaine at the fracture.
@@ -153,10 +147,17 @@ short: "[[Metacarpal Fracture (Pathology)]]"
 - Hematoma block → **finger traps 15 min** → longitudinal traction + **volar pressure over the metacarpal bases** → volar resting splint → films.
 - Bennett reduction: axial traction, palmar and radial abduction of the shaft, thumb pronation, pressure on the metacarpal base; never adduction.[^grabb86]
 
+## Operative Management
+##### Nonoperative (most closed fractures)
+- Reduce and splint, or buddy tape; recheck at 1 week: operate only for loss of a functional reduction.[^grabb86]
+- Neck fractures: buddy taping, compression bandage, or early mobilization give non-inferior results to immobilization or surgery for ring and small-finger neck fractures, **regardless of angulation**.[^grabb86]
+- Splint (Operative Techniques): hand-based ulnar gutter (neck) or forearm-based (shaft), **PIPs free**, full time for **4 weeks**, then stop if non-tender; cast the noncompliant patient.[^optech7]
+- Service teaching: activity restriction ~10–20 lb, reassess at ~1 month; ulnar gutter (ring, small) or radial gutter (index, long) in the intrinsic-plus position (MCP flexed ~70–90°, IPs extended) to prevent collateral-ligament contracture.
+- Avoid prolonged immobilization: stiffness is harder to treat than nonunion.[^grabb86]
+
 ##### Operative
 - See [[Metacarpal Fracture Fixation (Procedure)|Metacarpal Fracture Management]] and [[Hand Fracture CRPP (Procedure)|Closed Reduction and Percutaneous Pinning (CRPP)]].
 
-## Operative Management
 - Step-by-step technique: [[Metacarpal Fracture Fixation (Procedure, Long Form)|Metacarpal Fracture Fixation]] · [[Hand Fracture CRPP (Procedure, Long Form)|Hand Fracture CRPP]]
 
 ## Complications

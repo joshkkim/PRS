@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - hand/nerve
+long: "[[Carpal Tunnel Syndrome (Pathology, Long Form)]]"
 short: "[[Carpal Tunnel Syndrome (Pathology)]]"
 ---
 ## Overview
@@ -149,12 +150,12 @@ short: "[[Carpal Tunnel Syndrome (Pathology)]]"
 - Diagnostic as well as therapeutic: temporary relief predicts benefit from release.[^grabb82]
 - Durability: 53% symptom-free at 6 months, **31% at 12 months**; only 44% of those who recur have another intervention.[^grabb82]
 
+## Operative Management
 ##### Surgical: Carpal Tunnel Release
 - Indicated for **moderate-to-severe or chronic** symptoms or failed nonoperative care.[^grabb82]
 - Open vs endoscopic: no consensus on superiority; endoscopic carries more **self-limited** nerve injury. Choose the technique that gives the clearest view of the nerve.[^grabb82][^optech26]
 - Technique, setup, and aftercare: [[Carpal Tunnel Release (Procedure)|Carpal Tunnel Release]].
 
-## Operative Management
 - Step-by-step technique: [[Carpal Tunnel Release (Procedure, Long Form)|Carpal Tunnel Release]]
 
 ## Complications

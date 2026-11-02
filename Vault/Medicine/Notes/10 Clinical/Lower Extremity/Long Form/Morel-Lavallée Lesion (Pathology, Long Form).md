@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - lower-extremity
+long: "[[Morel-Lavallée Lesion (Pathology, Long Form)]]"
 short: "[[Morel-Lavallée Lesion (Pathology)]]"
 ---
 ## Overview

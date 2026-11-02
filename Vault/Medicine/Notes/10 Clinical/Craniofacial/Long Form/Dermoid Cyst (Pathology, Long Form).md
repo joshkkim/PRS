@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - skin/lesion
+long: "[[Dermoid Cyst (Pathology, Long Form)]]"
 short: "[[Dermoid Cyst (Pathology)]]"
 ---
 ## Overview

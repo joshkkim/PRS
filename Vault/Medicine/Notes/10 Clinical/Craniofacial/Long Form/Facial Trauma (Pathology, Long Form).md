@@ -24,6 +24,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Facial Trauma (Pathology, Long Form)]]"
 short: "[[Facial Trauma (Pathology)]]"
 ---
 ## Overview
@@ -172,7 +173,6 @@ short: "[[Facial Trauma (Pathology)]]"
 - It **obscures the exam**, **delays operative reduction** (repair is deferred until swelling resolves at ~7–10 days), threatens the **airway** in the midface and floor of mouth, and: around the orbit: can be hard to distinguish from the swelling that matters (retrobulbar hematoma).
 - Two measures are used.
 
-## Operative Management
 #### Steroid Taper
 - Significant facial edema may be treated with a steroid taper. The intent is to shorten the window during which the face cannot be examined or operated on, and to relieve the functional problems swelling causes (trismus, lid closure, oral intake).
 - Know the strength of the evidence, because it is mixed and you will be asked.
@@ -201,6 +201,7 @@ short: "[[Facial Trauma (Pathology)]]"
 - Recognize CSF rhinorrhea and posterior-table/skull-base involvement. *Failure:* missed dural injury → meningitis; unaddressed frontal outflow → mucocele.
 - Restore occlusion and the buttresses. *Failure:* malunion → **malocclusion, facial widening/flattening, enophthalmos, and diplopia**.
 
+## Operative Management
 ##### After surgery
 - Head-of-bed elevation, sinus precautions (no nose-blowing) for midface/sinus/orbital fractures; **soft/no-chew or MMF** diet for mandible/occlusal fixation.
 - Serial vision checks after orbital work (watch for retrobulbar hematoma); **antibiotics** as indicated; **oral hygiene** for intraoral wounds.

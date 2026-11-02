@@ -28,6 +28,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Orbital Fracture (Pathology, Long Form)]]"
 short: "[[Orbital Fracture (Pathology)]]"
 ---
 ## Overview
@@ -130,6 +131,13 @@ short: "[[Orbital Fracture (Pathology)]]"
 - Most adult blowouts without significant entrapment, enophthalmos, or persistent diplopia are observed; ice, head elevation, nasal precautions (no nose-blowing), ± short antibiotics per practice (minimal evidence); reassess as edema resolves (Grabb: 1–4 weeks; Janis: 2 weeks).[^gs35][^janis35]
 - Surgery remains an **option** even when not mandatory (e.g., a large defect likely to produce late enophthalmos).
 
+##### Key Principles
+- Vision first. *Failure:* a missed globe or optic-nerve injury, or a retrobulbar hematoma, ends in permanent vision loss.
+- Treat pediatric entrapment as an emergency. *Failure:* muscle ischemia → fibrosis → permanent diplopia.
+- Decide on volume restoration within the 2-week window. *Failure:* cicatricial healing makes late enophthalmos correction harder.
+- Forced ductions after implant placement. *Failure:* iatrogenic entrapment under the implant.
+
+## Operative Management
 ##### Surgical repair (principles)
 - Approach via transconjunctival (± lateral canthotomy) or subciliary/subtarsal; release herniated tissue, free the entrapped muscle, and reconstruct the wall with an implant (titanium mesh, porous polyethylene, or resorbable/bone) restoring orbital volume/contour.[^gs35]
 - Contour the implant to restore shape and volume; malposition → persistent diplopia, enophthalmos, or dystopia; navigation or intraoperative CT (O-arm) for complex cases.[^gs35]
@@ -138,13 +146,6 @@ short: "[[Orbital Fracture (Pathology)]]"
 - Postoperative diplopia from swelling → patching while it resolves.[^gs35]
 - Definitive operative technique: see [[Facial Fracture ORIF (Procedure)|Craniomaxillofacial Fracture Open Reduction and Internal Fixation]].
 
-##### Key Principles
-- Vision first. *Failure:* a missed globe or optic-nerve injury, or a retrobulbar hematoma, ends in permanent vision loss.
-- Treat pediatric entrapment as an emergency. *Failure:* muscle ischemia → fibrosis → permanent diplopia.
-- Decide on volume restoration within the 2-week window. *Failure:* cicatricial healing makes late enophthalmos correction harder.
-- Forced ductions after implant placement. *Failure:* iatrogenic entrapment under the implant.
-
-## Operative Management
 - Step-by-step technique: [[Orbital Floor Repair (Procedure, Long Form)|Orbital Floor Repair]]
 
 ## Complications

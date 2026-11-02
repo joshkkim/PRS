@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - hand/arthritis
+long: "[[Thumb CMC Arthritis (Pathology, Long Form)]]"
 short: "[[Thumb CMC Arthritis (Pathology)]]"
 ---
 ## Overview
@@ -133,18 +134,6 @@ short: "[[Thumb CMC Arthritis (Pathology)]]"
 - Treat symptomatically, regardless of radiographic findings: activity modification, a **thumb spica/CMC splint**, NSAIDs, and hand therapy (thenar strengthening, joint protection).
 - Topical NSAIDs relieve pain similarly to oral with fewer side effects; avoid opioids; DMARDs do not help hand OA.[^janis99]
 
-##### Nonsurgical Management
-- Corticosteroid injections —
-	- Can **continue administering if relief is provided**; effects **likely wear off and become less potent** over time.
-	- No fixed limit on the number of injections, particularly if efficacious; **radiography is required to bill**, and injection **can be done by landmarks (though challenging)** or under fluoroscopic/ultrasound guidance.
-- No activity restrictions: activity **does not impact the osteoarthritis** itself (symptom management only).
-- One injection in stage I disease: 80% had relief beyond 18 months.[^janis99]
-- Hyaluronate (hylan G-F 20) and autologous fat; limited data.[^janis99]
-
-##### Surgical Management
-- For refractory, functionally limiting disease: trapeziectomy alone, trapeziectomy + ligament reconstruction and tendon interposition (LRTI) (commonly using FCR or APL slip), suspensionplasty/suture-button, or TM arthrodesis (younger, high-demand laborers); implant/hemiarthroplasty in selected cases.
-- Address **MCP hyperextension** concurrently (volar capsulodesis, sesamoidesis, or MCP fusion): an untreated Z-deformity compromises the result.
-
 ##### Procedures (Grabb)
 | Procedure | What is done |
 |---|---|
@@ -170,6 +159,18 @@ short: "[[Thumb CMC Arthritis (Pathology)]]"
 - Weilby suspension: full recovery takes up to 6 months.[^janis99]
 
 ## Operative Management
+##### Nonsurgical Management
+- Corticosteroid injections —
+	- Can **continue administering if relief is provided**; effects **likely wear off and become less potent** over time.
+	- No fixed limit on the number of injections, particularly if efficacious; **radiography is required to bill**, and injection **can be done by landmarks (though challenging)** or under fluoroscopic/ultrasound guidance.
+- No activity restrictions: activity **does not impact the osteoarthritis** itself (symptom management only).
+- One injection in stage I disease: 80% had relief beyond 18 months.[^janis99]
+- Hyaluronate (hylan G-F 20) and autologous fat; limited data.[^janis99]
+
+##### Surgical Management
+- For refractory, functionally limiting disease: trapeziectomy alone, trapeziectomy + ligament reconstruction and tendon interposition (LRTI) (commonly using FCR or APL slip), suspensionplasty/suture-button, or TM arthrodesis (younger, high-demand laborers); implant/hemiarthroplasty in selected cases.
+- Address **MCP hyperextension** concurrently (volar capsulodesis, sesamoidesis, or MCP fusion): an untreated Z-deformity compromises the result.
+
 - Step-by-step technique: [[Thumb CMC Arthroplasty (Procedure, Long Form)|Thumb CMC Arthroplasty]] · [[Hand Steroid Injection (Procedure, Long Form)|Hand Steroid Injection]]
 
 ## Complications

@@ -24,6 +24,7 @@ source:
 attendings: []
 tags:
 - cmf/cranio
+long: "[[Craniosynostosis (Pathology, Long Form)]]"
 short: "[[Craniosynostosis (Pathology)]]"
 ---
 ## Overview
@@ -214,13 +215,13 @@ Interdisciplinary care: craniofacial surgery, neurosurgery, anesthesia, ophthalm
 - Commit the family to helmet therapy after endoscopy. *Failure:* without disciplined **helmet molding** the result **relapses**; the strip alone does not remodel the vault.
 - Achieve durable correction and union. *Failure:* **nonunion or persistent calvarial defect** (metopic: just above the frontonasal suture) or **relapse**.
 
+## Operative Management
 ##### Postoperative care
 - Helmet: standard of care after endoscopic strip craniectomy; worn **4–6 months**, usually two or more helmets.[^gs26]
 - Springs (`HOPPEPATHWAYCARNIALSPRINGS`): NPO POD 0, liquids and advance POD 1; antibiotics 24 hours only; no activity restrictions; turban off POD 2 (parents may remove); bacitracin BID; PA/lateral skull X-ray POD 1 and before the 3-week visit; admit to PICU, floor POD 1 if midnight labs stable; home POD 1–2; book spring removal for 12 weeks. No helmet.
 - Open craniosynostosis repair (`HOPPEPATHWAYCRANIOSYNOSTOSIS`): NPO POD 0, liquids POD 1; antibiotics 72 hours only; no gym, contact sports, or swimming × 3 weeks; turban off POD 2, then bacitracin BID (10 days total); JP usually out before discharge; CT head with 3D reconstruction after drain removal, before discharge; PICU, floor POD 1 if labs stable; home POD 4–5; follow-up 3 weeks.
 - All: monitor hematocrit and transfusion needs, scalp swelling, fluid status; serial follow-up for head shape (cephalic index) and growth; watch for late nonunion and, in multisuture disease, raised ICP.
 
-## Operative Management
 - Step-by-step technique: [[Posterior Vault Remodeling (Procedure, Long Form)|Posterior Vault Remodeling]] · [[Cranioplasty (Procedure, Long Form)|Cranioplasty]]
 
 ## Complications

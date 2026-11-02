@@ -24,6 +24,7 @@ source:
 attendings: []
 tags:
 - hand/arthritis
+long: "[[Rheumatoid Arthritis (Pathology, Long Form)]]"
 short: "[[Rheumatoid Arthritis (Pathology)]]"
 ---
 ## Overview
@@ -158,6 +159,13 @@ short: "[[Rheumatoid Arthritis (Pathology)]]"
 - DMARDs (methotrexate anchor drug) and biologics (anti-TNF, IL-6, JAK inhibitors) control synovitis and have markedly reduced the need for reconstructive surgery.[^grabb105][^janis98]
 - NSAIDs relieve symptoms but do not halt destruction; **corticosteroids** are used in ~65% of RA patients.[^grabb105]
 
+##### Key Principles
+- Remove the bony prominence with every extensor transfer. *Failure:* the transfer ruptures over the same ulnar head.
+- Wrist before fingers. *Failure:* finger rebalancing drifts back on an uncorrected wrist.
+- Clear the cervical spine and airway before anesthesia. *Failure:* cord injury on intubation.
+- Plan medications with rheumatology. *Failure:* infection from an unheld biologic, or a flare that stops rehabilitation.
+
+## Operative Management
 ##### Perioperative Medications
 *Source:* Grabb Table 105.1, after Goodman 2015
 | Drug | Preoperative hold | Continue? |
@@ -213,19 +221,12 @@ short: "[[Rheumatoid Arthritis (Pathology)]]"
 - Swan neck PIP: **FDS tenodesis** (sublimis sling): radial FDS slip anchored to the metacarpal neck for ~20° PIP flexion; dorsal blocking splint 4–6 weeks.[^grabb105][^janis98]
 - Thumb type I: EPL reroute to the MCP dorsal capsule when the joint is preserved; MCP fusion when destroyed. **Type III:** treat like CMC OA (LRTI), MCP fusion if hyperextension severe, adductor release.[^grabb105][^janis98]
 
-##### Key Principles
-- Remove the bony prominence with every extensor transfer. *Failure:* the transfer ruptures over the same ulnar head.
-- Wrist before fingers. *Failure:* finger rebalancing drifts back on an uncorrected wrist.
-- Clear the cervical spine and airway before anesthesia. *Failure:* cord injury on intubation.
-- Plan medications with rheumatology. *Failure:* infection from an unheld biologic, or a flare that stops rehabilitation.
-
 ##### Postoperative care
 - Dynamic extension splinting after MCP arthroplasty; therapy from **week 1** (Grabb); prior page note: typically ~6 weeks: with a hand therapist to guide the healing capsule and prevent recurrent ulnar drift.[^grabb105]
 - Protect tendon transfers per the specific reconstruction; **early protected motion** under therapy.
 - Continue **medical disease control**: the operation manages the mechanical result, not the disease.
 - Track recurrence of synovitis/deformity, wound healing (thin skin, immunosuppression), and implant integrity.
 
-## Operative Management
 - Step-by-step technique: [[Hand Steroid Injection (Procedure, Long Form)|Hand Steroid Injection]] · [[Hand Splinting (Procedure, Long Form)|Hand Splinting]]
 
 ## Complications

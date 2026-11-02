@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - breast/aesthetic
+long: "[[Gynecomastia (Pathology, Long Form)]]"
 short: "[[Gynecomastia (Pathology)]]"
 ---
 ## Overview
@@ -72,13 +73,12 @@ short: "[[Gynecomastia (Pathology)]]"
 - Male breast cancer (<1% of breast cancers; 75% ductal; risk with family history, Klinefelter, exogenous estrogen)[^janis55]
 - Pseudogynecomastia, lipoma, dermoid
 
-## Nonoperative Management
+## Operative Management
 #### Nonoperative
 - Stop offending drugs; treat the cause; weight loss for pseudogynecomastia[^janis55]
 - Pubertal: reassurance and observation 12–18 months[^janis55]
 - Medical (early, painful phase): tamoxifen or raloxifene; little benefit once fibrotic[^janis55]
 
-## Operative Management
 #### Operative[^janis55]
 - **Liposuction** (SAL, PAL, UAL) for mild–moderate, fatty or mixed tissue without skin excess
 - **Direct excision** of residual subareolar fibrous tissue (periareolar or pull-through)

@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - hand/infection
+long: "[[Septic Arthritis (Pathology, Long Form)]]"
 short: "[[Septic Arthritis (Pathology)]]"
 ---
 ## Overview
@@ -144,17 +145,6 @@ short: "[[Septic Arthritis (Pathology)]]"
 - Infection mimickers: pyoderma gangrenosum (pathergy: do not operate), Sweet syndrome, eosinophilic myositis.[^grabb80]
 
 ## Nonoperative Management
-##### Nonoperative
-*Adjunctive, early, low suspicion only*
-- Reserve for the truly equivocal, early case: splint immobilization, elevation, empiric IV antibiotics, and serial exams, with a low threshold to operate if not improving in ~24 hours.
-- Established septic arthritis is not treated by antibiotics alone.
-
-##### Surgical (definitive)
-- Urgent surgical drainage and copious irrigation; open arthrotomy (dorsal for MCP/PIP) or arthroscopic lavage for the wrist; debride necrotic synovium/cartilage debris and any foreign body.
-- Bite wounds are never closed primarily; leave open, dress, and re-look; consider serial washouts.
-- Empiric antibiotics covering MRSA (vancomycin) plus organism-specific additions: ampicillin-sulbactam for human/animal bites (covers *Eikenella*, *Pasteurella*, anaerobes); ceftriaxone for suspected gonococcal disease. De-escalate to culture-directed therapy.
-- Tetanus prophylaxis and, for animal bites, **rabies risk assessment**.
-
 ##### Arthrotomy by joint
 | Joint | Approach |
 |---|---|
@@ -184,12 +174,6 @@ short: "[[Septic Arthritis (Pathology)]]"
 - Duration (Green's): IV through symptom resolution, then oral for **4–6 weeks**; older regimens used 3–4 weeks IV; newer ones switch to oral after 10–14 days.[^greens2]
 - MRSA: treat empirically where resistance is common; many strains are susceptible to TMP-SMX, clindamycin, doxycycline.[^janis95]
 
-##### Operative principles
-- Recognize joint penetration in a fight bite. *Downside of failure:* a "cleaned and sutured" dorsal MCP laceration becomes a closed septic joint; the patient returns days later with a hot, stiff, purulent MCP, cartilage loss, and possible extensor rupture or osteomyelitis.
-- Aspirate/culture before antibiotics when possible, and always send crystals. *Downside:* missing crystal arthropathy leads to an unnecessary washout, or masking a true infection with premature antibiotics yields sterile cultures and undirected therapy.
-- Achieve a thorough drainage and debridement, not a token washout. *Downside:* retained purulence/necrotic cartilage sustains chondrolysis → recurrent sepsis, ankylosis, and a functionless joint.
-- Do not close bite wounds. *Downside:* primary closure traps anaerobes → abscess, ascending infection, and possible amputation.
-
 ##### After drainage
 - Splint in a safe/intrinsic-plus position, **elevate**, and begin **early protected motion** once the acute infection is controlled to limit stiffness.
 - IV antibiotics per ID, transitioning to culture-directed therapy; monitor **CRP/ESR trend** and the wound.
@@ -199,6 +183,23 @@ short: "[[Septic Arthritis (Pathology)]]"
 - Janis alternatives: loose closure over a Penrose removed in a few days, or closure over an irrigation catheter and drain run for 48–72 h.[^janis95]
 
 ## Operative Management
+##### Nonoperative
+*Adjunctive, early, low suspicion only*
+- Reserve for the truly equivocal, early case: splint immobilization, elevation, empiric IV antibiotics, and serial exams, with a low threshold to operate if not improving in ~24 hours.
+- Established septic arthritis is not treated by antibiotics alone.
+
+##### Surgical (definitive)
+- Urgent surgical drainage and copious irrigation; open arthrotomy (dorsal for MCP/PIP) or arthroscopic lavage for the wrist; debride necrotic synovium/cartilage debris and any foreign body.
+- Bite wounds are never closed primarily; leave open, dress, and re-look; consider serial washouts.
+- Empiric antibiotics covering MRSA (vancomycin) plus organism-specific additions: ampicillin-sulbactam for human/animal bites (covers *Eikenella*, *Pasteurella*, anaerobes); ceftriaxone for suspected gonococcal disease. De-escalate to culture-directed therapy.
+- Tetanus prophylaxis and, for animal bites, **rabies risk assessment**.
+
+##### Operative principles
+- Recognize joint penetration in a fight bite. *Downside of failure:* a "cleaned and sutured" dorsal MCP laceration becomes a closed septic joint; the patient returns days later with a hot, stiff, purulent MCP, cartilage loss, and possible extensor rupture or osteomyelitis.
+- Aspirate/culture before antibiotics when possible, and always send crystals. *Downside:* missing crystal arthropathy leads to an unnecessary washout, or masking a true infection with premature antibiotics yields sterile cultures and undirected therapy.
+- Achieve a thorough drainage and debridement, not a token washout. *Downside:* retained purulence/necrotic cartilage sustains chondrolysis → recurrent sepsis, ankylosis, and a functionless joint.
+- Do not close bite wounds. *Downside:* primary closure traps anaerobes → abscess, ascending infection, and possible amputation.
+
 - Step-by-step technique: [[Hand Splinting (Procedure, Long Form)|Hand Splinting]]
 
 ## Complications

@@ -24,6 +24,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Frontal Sinus Fracture (Pathology, Long Form)]]"
 short: "[[Frontal Sinus Fracture (Pathology)]]"
 ---
 ## Overview

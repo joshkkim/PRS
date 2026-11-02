@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - breast/aesthetic
+long: "[[Macromastia (Pathology, Long Form)]]"
 short: "[[Macromastia (Pathology)]]"
 ---
 ## Overview
@@ -59,7 +60,7 @@ short: "[[Macromastia (Pathology)]]"
 - Age-appropriate **mammography** (screening by 35–40 or per guideline before reduction) [verify]
 - Insurance documentation: symptoms, duration, failed conservative care, planned resection weight (often Schnur sliding scale) [verify: payer criteria]
 
-## Nonoperative Management
+## Operative Management
 - Goals: relieve symptoms, reduce volume with a stable shape, keep NAC blood supply and sensation, keep parenchymal support, tension-free closure[^janis54]
 - **Liposuction-only reduction:** NAC already well positioned, mostly fatty breasts; up to ~835 cc removed; flatter shape with residual ptosis[^janis54]
 - **Pedicle reduction** (inferior, superomedial, central, superior) with **Wise** (inverted-T) or **vertical** pattern → [[Breast Reduction (Procedure)]]

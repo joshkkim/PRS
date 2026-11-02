@@ -25,11 +25,11 @@ def split(body):
         else:
             out.append(['_pre', [l]]) if not out else None
     return out
-def subsplit(lines):
-    """split a section body at #### headings -> list of (heading or None, lines)"""
+def subsplit(lines, level=4):
+    """split a section body at #### (or #####) headings -> list of (heading or None, lines)"""
     parts = [[None, []]]
     for l in lines:
-        m = re.match(r'^#### (.+?)\s*$', l)
+        m = re.match(r'^' + '#' * level + r' (.+?)\s*$', l)
         if m: parts.append([m.group(1), [l]])
         else: parts[-1][1].append(l)
     return parts
@@ -71,11 +71,20 @@ def scaffold(short):
                 for sh, sl in subsplit(lines):
                     add('Differential' if (sh or '').lower() == 'differential' else 'Workup', sl[1:] if (sh or '').lower() == 'differential' else sl)
             elif h == 'Management':
-                for sh, sl in subsplit(lines):
+                OPR = r'surg|operat|release|repair|excis|recon|fixat|orif|flap|graft|arthroplast|fusion|osteotom|capsulect|cranial|oblit|resect|debrid|amput|reduction|mammaplast|palatoplast|liposuc|transfer|decompress'
+                NOP = r'nonop|non-op|conserv|medical|splint|observ|prevent|optimi|initial|all stages|offload|host|injection|therapy|infant'
+                def cls(k, sl, default='Nonoperative Management'):
+                    if not k: return add(default, sl)
+                    if re.search(NOP, k, re.I) and not re.search(OPR, k, re.I): return add('Nonoperative Management', sl)
+                    if re.search(OPR, k, re.I): return add('Operative Management', sl)
+                    return add(default, sl)
+                for sh, sl in subsplit(lines, 4):
                     k = (sh or '')
-                    if k.lower() == 'outcomes': add('Prognosis', sl[1:])
-                    elif sh is None or re.search(r'nonop|conserv|medical|splint|observ|prevent|optimi|initial|all stages|offload|host', k, re.I): add('Nonoperative Management', sl)
-                    else: add('Operative Management', sl)
+                    if k.lower() == 'outcomes': add('Prognosis', sl[1:]); continue
+                    parent = 'Nonoperative Management' if not sh else ('Operative Management' if re.search(OPR, k, re.I) and not re.search(NOP, k, re.I) else 'Nonoperative Management')
+                    if any(l.startswith('##### ') for l in sl):
+                        for s5, l5 in subsplit(sl, 5): cls(s5, l5, parent)
+                    else: cls(sh, sl)
             elif h in secs and h not in ('Attending Preferences', 'Related', 'Sources'): add(h, lines)
         elif typ == 'consult':
             mp = {'Urgency': 'Triage', 'Procedure': 'Bedside Procedure', 'Note Template': 'Documentation'}
@@ -86,7 +95,7 @@ def scaffold(short):
             if hh not in ('Related', 'Sources'): add(hh, lines)
     rel = dict(split(body)).get('Related', [])
     src = dict(split(body)).get('Sources', [])
-    rel = [l for l in rel if l.strip() and 'Pre-2026-11 copy' not in l]
+    rel = [l for l in rel if l.strip() and 'Pre-2026-11 copy' not in l and not l.startswith('- Long form:')]
     pre = [l for l in dict(split(body)).get('Related', []) if 'Pre-2026-11 copy' in l]
     has_ap = '## Attending Preferences' in body
     out = []

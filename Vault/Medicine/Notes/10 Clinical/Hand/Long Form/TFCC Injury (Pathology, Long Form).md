@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - hand/wrist
+long: "[[TFCC Injury (Pathology, Long Form)]]"
 short: "[[TFCC Injury (Pathology)]]"
 ---
 ## Overview
@@ -186,6 +187,7 @@ short: "[[TFCC Injury (Pathology)]]"
 - Unstable, no styloid fracture → repair the TFCC; pin the DRUJ **4–6 weeks**.[^grabb94]
 - Radioulnar pinning (Green's): one or two pins of at least 0.062 in. placed proximal to the DRUJ through all four cortices, so a broken pin can be retrieved.[^greens14]
 
+## Operative Management
 ##### Surgical (refractory or unstable)
 - Central (1A) tear → arthroscopic debridement of the unstable flap (leave the peripheral rim; do not destabilize).
 - Preserve the peripheral 1–2 mm of the disc to protect the radioulnar ligaments.[^greens14]
@@ -217,7 +219,6 @@ short: "[[TFCC Injury (Pathology)]]"
 - Ulnar shortening osteotomy: protect until **radiographic union**; monitor the plate site.
 - Track **DRUJ stability, grip recovery, and dorsal-ulnar sensation**; recurrent instability or click warrants re-evaluation.
 
-## Operative Management
 - Step-by-step technique: [[Hand Splinting (Procedure, Long Form)|Hand Splinting]]
 
 ## Complications

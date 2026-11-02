@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - scar
+long: "[[Keloid (Pathology, Long Form)]]"
 short: "[[Keloid (Pathology)]]"
 ---
 ## Overview
@@ -103,6 +104,19 @@ short: "[[Keloid (Pathology)]]"
 - Chondrodermatitis nodularis chronica helicis (helix, not lobe): painful nodule; 4:1 male.[^janis43]
 
 ## Nonoperative Management
+##### Principles that decide recurrence
+- Never excise a keloid without a planned adjuvant. *Failure:* excision alone frequently recurs: often **larger** than the original; because the wound is now under fresh tension in a keloid-prone host.
+- Deliver adjuvant radiation early (within ~24–48 h). *Failure:* late radiation loses efficacy and the keloid reforms.
+- Keep steroid injections inside the lesion. *Failure:* spillover into normal skin causes **atrophy, telangiectasia, and hypopigmentation**.
+- Close under minimal tension. *Failure:* a high-tension closure re-triggers the mechanotransductive fibrosis that made the keloid.
+
+##### Follow-up
+- Steroid/silicone/pressure maintenance after excision to suppress recurrence; **arrange adjuvant radiation immediately** if used.
+- Serial follow-up through ~2 years; the recurrence window (prior page note: recurrence typically declares itself within ~2 years). [verify: anecdotal]
+- Re-inject early lesions before they mature; track **pruritus, firmness, and margin extension**.
+- Counsel patients that keloids are a **chronic, recurrence-prone condition** requiring maintenance, not a one-time excision.
+
+## Operative Management
 ##### Nonsurgical (first-line)
 - Intralesional triamcinolone: the mainstay.
   - Concentration: **10–40 mg/mL** (Grabb); start at **10 mg/mL**, escalate to 40 mg/mL (Neligan).[^grabb3][^neligan16]
@@ -132,19 +146,6 @@ short: "[[Keloid (Pathology)]]"
   - Service workflow (`PBKELOID`): discuss Kenalog, excision, and XRT; refer to radiation oncology **before** booking; patient schedules after the rad-onc consult.
 - Earlobe after excision (`LSHKELOIDINSTRUCTIONS`): silicone tape on both sides of the lobe, then a pressure earring; if the earlobe buttons come off, pressure 24 h/day, 7 days/week for 1 year.
 
-##### Principles that decide recurrence
-- Never excise a keloid without a planned adjuvant. *Failure:* excision alone frequently recurs: often **larger** than the original; because the wound is now under fresh tension in a keloid-prone host.
-- Deliver adjuvant radiation early (within ~24–48 h). *Failure:* late radiation loses efficacy and the keloid reforms.
-- Keep steroid injections inside the lesion. *Failure:* spillover into normal skin causes **atrophy, telangiectasia, and hypopigmentation**.
-- Close under minimal tension. *Failure:* a high-tension closure re-triggers the mechanotransductive fibrosis that made the keloid.
-
-##### Follow-up
-- Steroid/silicone/pressure maintenance after excision to suppress recurrence; **arrange adjuvant radiation immediately** if used.
-- Serial follow-up through ~2 years; the recurrence window (prior page note: recurrence typically declares itself within ~2 years). [verify: anecdotal]
-- Re-inject early lesions before they mature; track **pruritus, firmness, and margin extension**.
-- Counsel patients that keloids are a **chronic, recurrence-prone condition** requiring maintenance, not a one-time excision.
-
-## Operative Management
 - Step-by-step technique: [[Z-Plasty (Procedure, Long Form)|Z-Plasty]]
 
 ## Complications

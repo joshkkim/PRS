@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - breast/aesthetic
+long: "[[Capsular Contracture (Pathology, Long Form)]]"
 short: "[[Capsular Contracture (Pathology)]]"
 ---
 ## Overview
@@ -66,9 +67,6 @@ short: "[[Capsular Contracture (Pathology)]]"
 - Submuscular or dual-plane pocket; textured surfaces lower contracture subglandularly (but BIA-ALCL)
 - **Triple antibiotic irrigation**, minimal touch (Keller funnel), nipple shields, IMF incision to avoid ductal contamination[^neliganv5-12]
 
-- Early or evolving contracture: manual displacement and massage, anti-inflammatories or vitamin E, external ultrasound, or leukotriene antagonists; little effect once established[^neliganv5-7]
-
-## Operative Management
 #### Treatment
 - Baker I–II: observe
 - Leukotriene antagonists (montelukast, zafirlukast) for early contracture: some benefit, but use with caution (side effects); less effective once established[^neliganv5-7]
@@ -79,6 +77,9 @@ short: "[[Capsular Contracture (Pathology)]]"
 - Closed capsulotomy is abandoned (rupture, hematoma) [verify]
 - Implant removal without replacement for patient preference
 
+- Early or evolving contracture: manual displacement and massage, anti-inflammatories or vitamin E, external ultrasound, or leukotriene antagonists; little effect once established[^neliganv5-7]
+
+## Operative Management
 #### Timing and Pocket (Neligan)
 - Operate once the contracture has stabilized: intervening during active inflammation makes surgery harder and recurrence likelier[^neliganv5-7]
 - Options: total capsulectomy with implant exchange, or a neosubpectoral pocket (or conversion from subglandular to subpectoral), ± ADM in the inferior pocket[^neliganv5-7]

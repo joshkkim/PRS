@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[De Quervain Tenosynovitis (Pathology, Long Form)]]"
 short: "[[De Quervain Tenosynovitis (Pathology)]]"
 ---
 ## Overview
@@ -119,10 +120,10 @@ short: "[[De Quervain Tenosynovitis (Pathology)]]"
 - Follow-up within ~1 month; telehealth follow-up is acceptable (service practice).
 - Durability: ~80% improve after one injection; about half stay symptom-free at 1 year (Earp 2015, as printed in Operative Techniques ref 4).[^optech44]
 
+## Operative Management
 ##### Surgery
 - First dorsal compartment release for refractory disease; incise the retinaculum dorsally, find and release the EPB subsheath, protect the SBRN. See [[De Quervain Release (Procedure)|de Quervain's Release]].[^grabb91][^optech44]
 
-## Operative Management
 - Step-by-step technique: [[De Quervain Release (Procedure, Long Form)|De Quervain Release]] · [[Hand Steroid Injection (Procedure, Long Form)|Hand Steroid Injection]]
 
 ## Complications

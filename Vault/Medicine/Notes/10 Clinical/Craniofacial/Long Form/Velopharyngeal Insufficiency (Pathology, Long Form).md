@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - cmf/cleft
+long: "[[Velopharyngeal Insufficiency (Pathology, Long Form)]]"
 short: "[[Velopharyngeal Insufficiency (Pathology)]]"
 ---
 ## Overview

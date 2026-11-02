@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - breast/recon
+long: "[[BIA-ALCL (Pathology, Long Form)]]"
 short: "[[BIA-ALCL (Pathology)]]"
 ---
 ## Overview

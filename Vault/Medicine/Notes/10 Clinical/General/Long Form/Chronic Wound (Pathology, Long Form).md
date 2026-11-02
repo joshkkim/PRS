@@ -24,6 +24,7 @@ source:
 attendings: []
 tags:
 - wound
+long: "[[Chronic Wound (Pathology, Long Form)]]"
 short: "[[Chronic Wound (Pathology)]]"
 ---
 ## Overview
@@ -187,14 +188,6 @@ short: "[[Chronic Wound (Pathology)]]"
 - Skin substitutes: Apligraf, Dermagraft (allogeneic neonatal cells), Epicel (autologous): second line; acellular scaffolds (Integra) need an uninfected bed.[^grabb2]
 - PRP, ESWT, photobiomodulation, stem cells, exosomes: limited or conflicting evidence.[^grabb2]
 
-##### Definitive closure: Reconstructive Ladder
-- Close only once the patient is optimized, the cause addressed, the bed debrided, and infection treated.[^grabb2]
-- Ladder (Janis modification): secondary intention → skin graft → dermal matrix → tissue expansion → local flap → distant flap → free tissue transfer; the reconstructive elevator (Gottlieb & Krieger) allows a direct jump.[^janis2]
-- Primary closure: tension-free, obliterate dead space, handle fragile edges gently.[^grabb2]
-- Skin graft: ideal for large superficial **venous** wounds; PAD lowers take; biofilm impairs take.[^grabb2]
-- Exposed bone, tendon, vessel, or nerve → vascularized flap: V–Y, rotation, transposition; pedicled abductor hallucis (medial foot), hemigastrocnemius (knee), soleus (mid-tibia), PTA perforator, medial plantar "instep" (heel), propeller or cross-leg.[^grabb2]
-- Free tissue transfer in vasculopaths is no longer contraindicated; limb salvage beats amputation for morbidity and mortality (Grabb Q5: revascularize, debride, staged free flap).[^grabb2]
-
 ##### Key Principles
 - Correct the underlying cause before or with local care. *Failure:* the best dressing and debridement fail on an ischemic or unoffloaded wound; it recurs or never heals.
 - Assess arterial inflow (ABI) before aggressive debridement. *Failure:* debriding an ischemic limb enlarges the wound and can precipitate tissue loss/amputation.
@@ -208,6 +201,14 @@ short: "[[Chronic Wound (Pathology)]]"
 - Watch **early warning signs**: increasing pain (ischemia/infection), spreading erythema/odor (infection), and non-advancing or heaped edges (malignancy).
 
 ## Operative Management
+##### Definitive closure: Reconstructive Ladder
+- Close only once the patient is optimized, the cause addressed, the bed debrided, and infection treated.[^grabb2]
+- Ladder (Janis modification): secondary intention → skin graft → dermal matrix → tissue expansion → local flap → distant flap → free tissue transfer; the reconstructive elevator (Gottlieb & Krieger) allows a direct jump.[^janis2]
+- Primary closure: tension-free, obliterate dead space, handle fragile edges gently.[^grabb2]
+- Skin graft: ideal for large superficial **venous** wounds; PAD lowers take; biofilm impairs take.[^grabb2]
+- Exposed bone, tendon, vessel, or nerve → vascularized flap: V–Y, rotation, transposition; pedicled abductor hallucis (medial foot), hemigastrocnemius (knee), soleus (mid-tibia), PTA perforator, medial plantar "instep" (heel), propeller or cross-leg.[^grabb2]
+- Free tissue transfer in vasculopaths is no longer contraindicated; limb salvage beats amputation for morbidity and mortality (Grabb Q5: revascularize, debride, staged free flap).[^grabb2]
+
 - Step-by-step technique: [[Negative Pressure Wound Therapy (Procedure, Long Form)|Negative Pressure Wound Therapy]] · [[Skin Graft (Procedure, Long Form)|Skin Graft]] · [[NSTI Debridement (Procedure, Long Form)|NSTI Debridement]]
 
 ## Complications

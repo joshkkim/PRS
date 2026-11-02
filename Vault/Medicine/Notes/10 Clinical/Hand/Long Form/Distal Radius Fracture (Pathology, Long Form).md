@@ -24,6 +24,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Distal Radius Fracture (Pathology, Long Form)]]"
 short: "[[Distal Radius Fracture (Pathology)]]"
 ---
 ## Overview
@@ -182,6 +183,12 @@ Loss of reduction is more likely with **≥3** of:[^grabb88]
 > [!note] Service bedside technique (dot phrases `CKDRF`, `PBDSRADIUS`, `CFDRFCLOSEDREDUCTION`, `DRFREDUCTION`)
 > Hematoma block (1% lidocaine without epinephrine; one template uses ropivacaine) or ED sedation → **finger traps 10–20 min** → traction and manipulation → **well-padded sugar-tong or volar resting splint** → post-reduction films → neurovascular status documented **before and after**. Consent notes that definitive fixation may follow.
 
+##### Refracture or Hardware Failure
+- Read the films for chronic vs acute plate failure: chronic → bent hardware; acute → split or broken hardware (e.g., broken screws).
+- Examine for deformity: e.g., **volar plate protrusion** after re-fracture: wrist extension strains the extensors, then flexor-tendon tension pulls the hand into flexion. **Be wary of carpal tunnel.**
+- These patients need **hardware removal, replacement plate, possible carpal tunnel release, and possible bridge plating.**
+
+## Operative Management
 ##### Nonoperative definitive care
 - Nondisplaced: splint, cast, or removable brace, depending on pattern.[^grabb88]
 - Splint first to allow for swelling; elevate; move the fingers.[^grabb88]
@@ -194,12 +201,6 @@ Loss of reduction is more likely with **≥3** of:[^grabb88]
 - CRPP: 0.062" K-wires; Kapandji intrafocal pins dorsally restore volar tilt, volar-radial pins restore height and inclination, then a radial styloid pin to the volar-ulnar cortex; splint 2 weeks → thermoplastic splint; **pins out at ~6 weeks**.[^grabb88]
 - Wrist-spanning external fixator: 2 radial shaft pins placed under direct vision (superficial radial nerve), 2 pins in the second metacarpal; keep carpal distraction <5 mm and full finger flexion and extension; remove at ~8 weeks.[^grabb88]
 
-##### Refracture or Hardware Failure
-- Read the films for chronic vs acute plate failure: chronic → bent hardware; acute → split or broken hardware (e.g., broken screws).
-- Examine for deformity: e.g., **volar plate protrusion** after re-fracture: wrist extension strains the extensors, then flexor-tendon tension pulls the hand into flexion. **Be wary of carpal tunnel.**
-- These patients need **hardware removal, replacement plate, possible carpal tunnel release, and possible bridge plating.**
-
-## Operative Management
 - Step-by-step technique: [[Distal Radius ORIF (Procedure, Long Form)|Distal Radius ORIF]] · [[Hand Splinting (Procedure, Long Form)|Hand Splinting]]
 
 ## Complications

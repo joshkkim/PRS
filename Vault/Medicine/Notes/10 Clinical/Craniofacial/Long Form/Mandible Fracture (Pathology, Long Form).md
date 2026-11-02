@@ -36,6 +36,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Mandible Fracture (Pathology, Long Form)]]"
 short: "[[Mandible Fracture (Pathology)]]"
 ---
 ## Overview
@@ -165,24 +166,11 @@ short: "[[Mandible Fracture (Pathology)]]"
 - Third molar at the angle: remove if it blocks reduction or is fractured; at the cost of a bony gap.[^gs35]
 - Nonrestorable teeth may stay if removal would compromise reduction; avoid removing complete bony impactions unless necessary.[^janis36]
 
-##### Nonoperative / closed
-- Selected **nondisplaced/favorable** fractures with intact occlusion: **soft, no-chew diet for 4–6 weeks** in a reliable patient; noncompliance → malunion or nonunion.[^gs35][^janis36]
-- Many condylar fractures are managed closed (soft/no-chew diet ± a period of MMF, then early functional therapy) to avoid open condylar complications.
-- Coronoid-process and high-ramus fractures are frequently treated nonoperatively when nondisplaced and occlusion is intact; the coronoid is splinted by the temporalis and rarely needs fixation; a nondisplaced line running from the angle up to the coronoid/mandibular notch with a stable bite is typically managed with a soft diet and observation, reserving ORIF for displacement, malocclusion, or trismus from a displaced coronoid impinging on the zygoma.
-
 ##### MMF
 - Arch bars (wires or screws), hybrid arch bars, IMF screws, circummandibular wires: no system proven superior.[^janis36]
 - MMF alone requires stable teeth on both sides of the fracture.[^gs35]
 - Limit MMF to 4–6 weeks in adults (TMJ ankylosis); **2–3 weeks in children**.[^gs35][^janis36]
 - For most patients ORIF + postoperative guiding elastics is preferred over MMF as definitive treatment.[^gs35]
-
-##### ORIF
-- ORIF re-establishes occlusion (arch bars/MMF) then plates along the Champy ideal lines (load-sharing miniplates) or a load-bearing reconstruction plate for comminuted/defect fractures; see [[Mandible ORIF and MMF (Procedure)|Mandibular Fixation]] for technique.
-- AO principles (1958): anatomic reduction, functionally stable fixation, atraumatic technique, early pain-free motion.[^janis36]
-- Bilateral fractures: fix at least one rigidly; commonly plate the body/symphysis/angle and treat the condyle closed.[^janis36]
-
-### Condylar Fractures
-*(The most contested topic in mandibular trauma, and the one most often examined. The condyle is the commonest mandibular fracture site in many series (25–35% per Janis) and the commonest fracture to be **missed**; a body or symphyseal fracture obligates a look at both condyles.)*
 
 ##### Anatomic subclassification
 | Level | Definition | Behaviour and default treatment |
@@ -225,13 +213,6 @@ short: "[[Mandible Fracture (Pathology)]]"
 - Janis adds: open fracture with potential for fibrosis (absolute); combined **bilateral condylar + midface** fractures and **comminuted symphysis + condyle with tooth loss** (relative).[^janis36]
 - Neck fracture without malocclusion: soft diet and close observation; if malocclusion develops → arch bars and elastics. **With malocclusion, closed:** arch bars and a **single class II elastic** on the affected side.[^janis36]
 - No high-level evidence favors open or closed (Janis); **early active ROM** is the most important tenet either way.[^janis36]
-
-##### Operative approaches (when open)
-- Retromandibular: through/around the parotid tail; identify, stimulate, and preserve the marginal mandibular and cervical branches and the greater auricular nerve; protect the retromandibular vein; open the pterygomasseteric sling; best exposure for base/subcondylar fractures.
-- Preauricular / endaural (± temporal extension): for **high neck and intracapsular** fractures; risk to the **frontal branch**.
-- Submandibular (Risdon): extended access; **stay ≥ 2 cm below the mandibular border**.
-- Transoral endoscopically assisted: avoids an external scar and the facial nerve, at the cost of a demanding plating angle (often needs a **percutaneous trocar** for screws).
-- Fixation: commonly a **hexagonal/trapezoidal or two-miniplate construct with 2.0 mm monocortical screws**, placed along the two "strain trajectories" (posterior border and along the sigmoid notch); a traction screw or wire on the proximal fragment helps disimpact and control it.
 
 ##### Special populations
 - Children: treat closed almost always: the condyle is a growth centre with enormous remodelling capacity, and fixation threatens tooth buds. Use a short period of MMF with early functional therapy; follow long-term for growth disturbance, facial asymmetry, and ankylosis.
@@ -363,6 +344,26 @@ short: "[[Mandible Fracture (Pathology)]]"
 - Panfacial: submental intubation or tracheostomy; build from stable bone; restore width and projection: see [[Facial Trauma (Pathology)|Facial Injuries]].[^gs35]
 
 ## Operative Management
+##### Nonoperative / closed
+- Selected **nondisplaced/favorable** fractures with intact occlusion: **soft, no-chew diet for 4–6 weeks** in a reliable patient; noncompliance → malunion or nonunion.[^gs35][^janis36]
+- Many condylar fractures are managed closed (soft/no-chew diet ± a period of MMF, then early functional therapy) to avoid open condylar complications.
+- Coronoid-process and high-ramus fractures are frequently treated nonoperatively when nondisplaced and occlusion is intact; the coronoid is splinted by the temporalis and rarely needs fixation; a nondisplaced line running from the angle up to the coronoid/mandibular notch with a stable bite is typically managed with a soft diet and observation, reserving ORIF for displacement, malocclusion, or trismus from a displaced coronoid impinging on the zygoma.
+
+##### ORIF
+- ORIF re-establishes occlusion (arch bars/MMF) then plates along the Champy ideal lines (load-sharing miniplates) or a load-bearing reconstruction plate for comminuted/defect fractures; see [[Mandible ORIF and MMF (Procedure)|Mandibular Fixation]] for technique.
+- AO principles (1958): anatomic reduction, functionally stable fixation, atraumatic technique, early pain-free motion.[^janis36]
+- Bilateral fractures: fix at least one rigidly; commonly plate the body/symphysis/angle and treat the condyle closed.[^janis36]
+
+### Condylar Fractures
+*(The most contested topic in mandibular trauma, and the one most often examined. The condyle is the commonest mandibular fracture site in many series (25–35% per Janis) and the commonest fracture to be **missed**; a body or symphyseal fracture obligates a look at both condyles.)*
+
+##### Operative approaches (when open)
+- Retromandibular: through/around the parotid tail; identify, stimulate, and preserve the marginal mandibular and cervical branches and the greater auricular nerve; protect the retromandibular vein; open the pterygomasseteric sling; best exposure for base/subcondylar fractures.
+- Preauricular / endaural (± temporal extension): for **high neck and intracapsular** fractures; risk to the **frontal branch**.
+- Submandibular (Risdon): extended access; **stay ≥ 2 cm below the mandibular border**.
+- Transoral endoscopically assisted: avoids an external scar and the facial nerve, at the cost of a demanding plating angle (often needs a **percutaneous trocar** for screws).
+- Fixation: commonly a **hexagonal/trapezoidal or two-miniplate construct with 2.0 mm monocortical screws**, placed along the two "strain trajectories" (posterior border and along the sigmoid notch); a traction screw or wire on the proximal fragment helps disimpact and control it.
+
 - Step-by-step technique: [[Mandible ORIF and MMF (Procedure, Long Form)|Mandible ORIF and MMF]]
 
 ## Complications

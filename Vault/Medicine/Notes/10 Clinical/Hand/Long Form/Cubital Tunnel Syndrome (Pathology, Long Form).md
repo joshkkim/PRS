@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - hand/nerve
+long: "[[Cubital Tunnel Syndrome (Pathology, Long Form)]]"
 short: "[[Cubital Tunnel Syndrome (Pathology)]]"
 ---
 ## Overview
@@ -137,6 +138,18 @@ short: "[[Cubital Tunnel Syndrome (Pathology)]]"
 - Also: stop triceps exercises, pad the medial elbow, nerve gliding.[^optech28][^grabb82]
 - Steroid injection also risks nerve injury.[^optech28]
 
+##### Anterior Transposition
+*Source:* Operative Techniques
+- 10-cm incision centered between the epicondyle and olecranon, along the septum proximally and between the FCU heads distally.[^optech28]
+- Decompress as above, then pass a **half-inch Penrose** around the nerve; no vessel loop, no clamp on the Penrose.[^optech28]
+- Free the nerve circumferentially with tenotomy scissors, keeping the superior ulnar collateral vessels on it as far distally as possible.[^optech28]
+- Excise the distal medial intermuscular septum from the humerus.[^optech28]
+- FCU motor branches may be separated from the main trunk for 6–8 cm to gain excursion.[^optech28]
+- Subcutaneous: raise an anteriorly based ~3-cm flap of flexor-pronator fascia off the epicondyle; lay the nerve anterior to it; suture the flap's free edge to the deep dermis of the anterior skin flap as a hammock.[^optech28]
+- Submuscular: step-cut the flexor-pronator fascia (anterior flap distally based, posterior flap proximally based, ~3 cm each); elevate the anterior musculofascial flap full thickness; excise the intramuscular septa; lay the nerve in the trough; coapt the flap ends in a lengthened position with nonabsorbable braided suture.[^optech28]
+- Range the elbow and confirm no kink at the septum, the fascial flap, or the flexor-pronator fascia.[^optech28]
+
+## Operative Management
 ##### Surgical
 *Persistent or progressive symptoms, weakness, or atrophy*
 - In situ (simple) decompression: release Osborne's ligament/cubital retinaculum and the FCU aponeurosis; least morbid; requires a **non-subluxating** nerve.
@@ -158,17 +171,6 @@ short: "[[Cubital Tunnel Syndrome (Pathology)]]"
 - Range the elbow fully. Subluxation or perching → convert to transposition. Kinking on the septum → excise that segment, cauterizing the profunda brachii branches.[^optech28]
 - Hemostasis with bipolar; close dermis with 3-0 absorbable, skin with absorbable monofilament; bulky soft dressing.[^optech28]
 
-##### Anterior Transposition
-*Source:* Operative Techniques
-- 10-cm incision centered between the epicondyle and olecranon, along the septum proximally and between the FCU heads distally.[^optech28]
-- Decompress as above, then pass a **half-inch Penrose** around the nerve; no vessel loop, no clamp on the Penrose.[^optech28]
-- Free the nerve circumferentially with tenotomy scissors, keeping the superior ulnar collateral vessels on it as far distally as possible.[^optech28]
-- Excise the distal medial intermuscular septum from the humerus.[^optech28]
-- FCU motor branches may be separated from the main trunk for 6–8 cm to gain excursion.[^optech28]
-- Subcutaneous: raise an anteriorly based ~3-cm flap of flexor-pronator fascia off the epicondyle; lay the nerve anterior to it; suture the flap's free edge to the deep dermis of the anterior skin flap as a hammock.[^optech28]
-- Submuscular: step-cut the flexor-pronator fascia (anterior flap distally based, posterior flap proximally based, ~3 cm each); elevate the anterior musculofascial flap full thickness; excise the intramuscular septa; lay the nerve in the trough; coapt the flap ends in a lengthened position with nonabsorbable braided suture.[^optech28]
-- Range the elbow and confirm no kink at the septum, the fascial flap, or the flexor-pronator fascia.[^optech28]
-
 ##### After surgery
 - Short period of soft dressing/splint (protocol varies by operation: transposition often immobilized briefly, then early ROM); **early motion** is favored over prolonged immobilization.[^rinkel]
 - Track sensory recovery and intrinsic strength; counsel that longstanding atrophy may not fully reverse.
@@ -176,7 +178,6 @@ short: "[[Cubital Tunnel Syndrome (Pathology)]]"
 - Submuscular transposition: soft dressing or long-arm posterior splint for 2 weeks; gentle elbow motion from the start to limit scarring around the nerve.[^optech28]
 - Unrestricted activity at 2 weeks once the incision has healed.[^optech28]
 
-## Operative Management
 - Step-by-step technique: [[Cubital Tunnel Release (Procedure, Long Form)|Cubital Tunnel Release]]
 
 ## Complications

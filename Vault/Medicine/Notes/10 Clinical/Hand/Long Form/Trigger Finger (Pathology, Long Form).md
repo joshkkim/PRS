@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[Trigger Finger (Pathology, Long Form)]]"
 short: "[[Trigger Finger (Pathology)]]"
 ---
 ## Overview
@@ -131,12 +132,12 @@ short: "[[Trigger Finger (Pathology)]]"
 - Warn before injecting: infection, steroid flare, tendon rupture.[^grabb91]
 - Post-injection (service teaching): **no routine splint**: only for severe night locking; routine splinting may reduce the injection's effect.
 
+## Operative Management
 ##### Surgery
 - Open A1 pulley release is the standard for failed splinting and injections. See [[Trigger Finger Release (Procedure)|Trigger Finger Release]].[^grabb91]
 - Percutaneous A1 release with a large-bore needle under local while the patient triggers the finger; reported safe and effective (Ha 2001, as printed in Operative Techniques ref 7). Avoid in the thumb (radial digital nerve).[^optech43]
 - Rheumatoid: annular-pulley-sparing flexor tenosynovectomy through windows in the sheath, nodule excision, carpal tunnel release; resect the ulnar slip of FDS from the middle phalanx to debulk.[^optech43][^optechra]
 
-## Operative Management
 - Step-by-step technique: [[Trigger Finger Release (Procedure, Long Form)|Trigger Finger Release]] · [[Hand Steroid Injection (Procedure, Long Form)|Hand Steroid Injection]]
 
 ## Complications

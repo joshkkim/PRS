@@ -26,6 +26,7 @@ source:
 attendings: []
 tags:
 - skin/lesion
+long: "[[Cutaneous Squamous Cell Carcinoma (Pathology, Long Form)]]"
 short: "[[Cutaneous Squamous Cell Carcinoma (Pathology)]]"
 ---
 ## Overview
@@ -283,6 +284,12 @@ Surgery is the standard. Destructive therapies are reserved for **low-risk** les
 - Sutures: deep dermal 3-0/4-0 Vicryl or PDS (body), 4-0/5-0 (face); 3-0 nylon or staples for scalp; 5-0/6-0 nylon, Prolene, or fast-absorbing gut on the face; chromic for graft fixation.
 - Dressings: Xeroform/Adaptic, bolster materials, Mastisol/Steri-Strips, Dermabond for low-tension facial closures.
 
+##### Surveillance
+- Grabb: every 3–12 months × 2 years, then 6–12 months × 3 years, then annually for life.[^gs17]
+- Janis (local disease): H&P with skin and nodal exam every 3–6 months × 2 years, then 6–12 months × 3 years, then yearly. Regional disease: every 1–3 months × 1 year, 2–4 months × 1 year, 4–6 months × 3 years, then 6–12 months for life.[^janis20]
+- Transplant and other immunosuppressed patients need shorter intervals.
+
+## Operative Management
 ##### Excision: Technique
 *The full step-by-step operation lives in [[Congenital Nevus Excision (Procedure)|Lesion Removal]]; this is the cSCC-specific version, including the service's documented workflow (`CFOPLESION`, `OPNOTELESIONCOMPLEX`, `AEOPLESIONEXCISION`, `OPNOTELOCALFLAP`).*
 
@@ -357,12 +364,6 @@ Surgery is the standard. Destructive therapies are reserved for **low-risk** les
 - Deliver the pathology result explicitly; document margin status and BWH/AJCC stage in the chart.
 - Refer to dermatology for field therapy of actinic damage and to **medical/radiation oncology** for high-risk or node-positive disease.
 
-##### Surveillance
-- Grabb: every 3–12 months × 2 years, then 6–12 months × 3 years, then annually for life.[^gs17]
-- Janis (local disease): H&P with skin and nodal exam every 3–6 months × 2 years, then 6–12 months × 3 years, then yearly. Regional disease: every 1–3 months × 1 year, 2–4 months × 1 year, 4–6 months × 3 years, then 6–12 months for life.[^janis20]
-- Transplant and other immunosuppressed patients need shorter intervals.
-
-## Operative Management
 - Step-by-step technique: [[Local Facial Flaps (Procedure, Long Form)|Local Facial Flaps]] · [[Skin Graft (Procedure, Long Form)|Skin Graft]] · [[Paramedian Forehead Flap (Procedure, Long Form)|Paramedian Forehead Flap]]
 
 ## Complications

@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[Mallet Finger (Pathology, Long Form)]]"
 short: "[[Mallet Finger (Pathology)]]"
 ---
 ## Overview
@@ -111,15 +112,6 @@ short: "[[Mallet Finger (Pathology)]]"
 - No casts; no dorsal blocking splint; do not immobilize the PIP; active PIP motion is encouraged.[^grabb][^green]
 - After the splint: active flexion only; no passive DIP flexion: it stretches the healed tendon. Full DIP flexion may take 4 more months.[^green]
 
-##### Nonsurgical (bony mallet)
-- Most **bony mallets without volar subluxation**, including many with sizeable fragments, do well with the **same extension-splinting protocol**; surgery does not reliably outperform splinting for these.
-- Green's author: extension splint 5–6 weeks unless volar subluxation is present.[^green]
-- Do not hyperextend a DIP with a large fragment; it may encourage volar subluxation.[^green]
-
-##### Surgical Management
-- Indications: **Doyle IVC** (fragment > ~50% articular surface **with volar DIP subluxation**), open injuries (Doyle II/III), irreducible fractures, and selected chronic/failed cases.
-- Options: **extension-block K-wire pinning** (Ishiguro technique) for the subluxating bony mallet; open repair/tenodermodesis or reconstruction (e.g., **Fowler central-slip tenotomy** for chronic swan-neck); DIP arthrodesis for salvage.
-
 ##### Transarticular Pin
 - For the patient who cannot wear a splint (the surgeon in Grabb Q1).[^grabb]
 - 0.045- or 0.035-in. K-wire across the DIP in extension, buried; 0.062 for a large finger or thumb.[^green]
@@ -154,6 +146,15 @@ short: "[[Mallet Finger (Pathology)]]"
 - Counsel: a 5–10° lag is common; a dorsal bump may be permanent; the dorsal skin stays pink and tender 1–2 months after the splint comes off.[^green]
 
 ## Operative Management
+##### Nonsurgical (bony mallet)
+- Most **bony mallets without volar subluxation**, including many with sizeable fragments, do well with the **same extension-splinting protocol**; surgery does not reliably outperform splinting for these.
+- Green's author: extension splint 5–6 weeks unless volar subluxation is present.[^green]
+- Do not hyperextend a DIP with a large fragment; it may encourage volar subluxation.[^green]
+
+##### Surgical Management
+- Indications: **Doyle IVC** (fragment > ~50% articular surface **with volar DIP subluxation**), open injuries (Doyle II/III), irreducible fractures, and selected chronic/failed cases.
+- Options: **extension-block K-wire pinning** (Ishiguro technique) for the subluxating bony mallet; open repair/tenodermodesis or reconstruction (e.g., **Fowler central-slip tenotomy** for chronic swan-neck); DIP arthrodesis for salvage.
+
 - Step-by-step technique: [[Hand Splinting (Procedure, Long Form)|Hand Splinting]] · [[Extensor Tendon Repair (Procedure, Long Form)|Extensor Tendon Repair]]
 
 ## Complications

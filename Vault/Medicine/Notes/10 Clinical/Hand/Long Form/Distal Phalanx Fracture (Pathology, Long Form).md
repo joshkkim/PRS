@@ -25,6 +25,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Distal Phalanx Fracture (Pathology, Long Form)]]"
 short: "[[Distal Phalanx Fracture (Pathology)]]"
 ---
 ## Overview
@@ -168,24 +169,6 @@ short: "[[Distal Phalanx Fracture (Pathology)]]"
 - Then: saline irrigation, nonadherent dressing, protective splint 1 week.[^janis79]
 - Remove the plate and explore when the plate or margin is disrupted or the fracture is displaced.[^janis79]
 
-##### Nail-Bed Repair
-*Service phrases:* `CKNAILBED`, `PBNAILBEDREPAIR`
-- Digital block: 1% lidocaine without epinephrine.
-- Irrigate with saline and betadine.
-- Remove the nail plate with iris scissors.
-- Repair the bed with interrupted chromic; 5-0 in one phrase, 4-0 in the other; Operative Techniques uses 5-0; the existing page says 6-0/7-0. [verify with attending]
-- Stent the eponychial fold with the cleaned nail plate or sterile foil, secured on each side with chromic.
-- Dress: bacitracin, xeroform, alumafoam splint.
-- Finger tourniquet: half-inch Penrose or a sterile glove finger at the base (Janis).[^janis79]
-
-##### Nonsurgical (bony mallet)
-- DIP extension splinting continuously for ~6–8 weeks (then nights): see [[Mallet Finger (Pathology)|Mallet Finger]]; effective even for many bony mallets without large subluxation.
-- Operative Techniques: continuous 6 weeks, then nights for 2 more.[^optech5] **Janis:** 8 weeks.[^janis76]
-
-##### Surgical Management
-- Surgical fixation for: displaced/unstable shaft or base fractures, **large intra-articular mallet fragments (> ~1/3 articular surface) with volar DIP subluxation** (CRPP / extension-block pinning), **jersey finger** (FDP reinsertion), and open/contaminated injuries.
-- Relative indication: a patient who cannot wear a splint continuously for 6 weeks; buried axial pin, removed at 6 weeks.[^optech5]
-
 ##### Bony Mallet CRPP
 *Source:* Operative Techniques
 - Position: supine, radiolucent hand table; sit so the dominant hand drives wires retrograde from the fingertip.[^optech5]
@@ -217,6 +200,24 @@ short: "[[Distal Phalanx Fracture (Pathology)]]"
 - Desensitization and therapy once soft tissue has healed.[^janis79]
 
 ## Operative Management
+##### Nail-Bed Repair
+*Service phrases:* `CKNAILBED`, `PBNAILBEDREPAIR`
+- Digital block: 1% lidocaine without epinephrine.
+- Irrigate with saline and betadine.
+- Remove the nail plate with iris scissors.
+- Repair the bed with interrupted chromic; 5-0 in one phrase, 4-0 in the other; Operative Techniques uses 5-0; the existing page says 6-0/7-0. [verify with attending]
+- Stent the eponychial fold with the cleaned nail plate or sterile foil, secured on each side with chromic.
+- Dress: bacitracin, xeroform, alumafoam splint.
+- Finger tourniquet: half-inch Penrose or a sterile glove finger at the base (Janis).[^janis79]
+
+##### Nonsurgical (bony mallet)
+- DIP extension splinting continuously for ~6–8 weeks (then nights): see [[Mallet Finger (Pathology)|Mallet Finger]]; effective even for many bony mallets without large subluxation.
+- Operative Techniques: continuous 6 weeks, then nights for 2 more.[^optech5] **Janis:** 8 weeks.[^janis76]
+
+##### Surgical Management
+- Surgical fixation for: displaced/unstable shaft or base fractures, **large intra-articular mallet fragments (> ~1/3 articular surface) with volar DIP subluxation** (CRPP / extension-block pinning), **jersey finger** (FDP reinsertion), and open/contaminated injuries.
+- Relative indication: a patient who cannot wear a splint continuously for 6 weeks; buried axial pin, removed at 6 weeks.[^optech5]
+
 - Step-by-step technique: [[Hand Fracture CRPP (Procedure, Long Form)|Hand Fracture CRPP]] · [[Revision Amputation (Procedure, Long Form)|Revision Amputation]]
 
 ## Complications

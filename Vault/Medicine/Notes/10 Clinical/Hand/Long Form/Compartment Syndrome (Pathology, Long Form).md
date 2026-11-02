@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - hand/trauma
+long: "[[Compartment Syndrome (Pathology, Long Form)]]"
 short: "[[Compartment Syndrome (Pathology)]]"
 ---
 ## Overview
@@ -222,12 +223,6 @@ short: "[[Compartment Syndrome (Pathology)]]"
 - Muscle: assess viability, debride the dead, re-explore serially when equivocal.[^grabb102]
 - Fracture present: decompress with no or limited exposure of the fracture fragments.[^janis91]
 
-##### Operative principles
-- Diagnose early on stretch pain / disproportionate pain; do not wait for the late "P's." *Downside of failure:* by the time the limb is pulseless and paralyzed, the muscle is already necrotic → Volkmann contracture or amputation.
-- Release compartments completely, including the deep volar compartment and carpal tunnel. *Downside:* a "cosmetic" superficial release leaves the deep flexors under pressure → persistent ischemia and contracture despite an operation.
-- Fully split/bivalve casts to skin before anything else. *Downside:* an intact cast padding layer can still tamponade a compartment; a preventable cause of ongoing ischemia.
-- Keep the limb at heart level, not elevated. *Downside:* elevation lowers arterial inflow and worsens the perfusion gradient in a marginal limb.
-
 ##### After fasciotomy
 - Second-look washout at 48–72 h; delayed primary closure or **split-thickness skin graft** once swelling resolves.
 - Aggressive IV hydration / renal protection for rhabdomyolysis; monitor **CK, K⁺, and urine output**.
@@ -241,6 +236,12 @@ short: "[[Compartment Syndrome (Pathology)]]"
 - First web space: with severe adductor pollicis and first dorsal interosseous injury, hold the thumb in palmar and radial abduction with a first-web external fixator (or a transverse K-wire through the first and second metacarpals with cement-filled suction tubing); remove at 6 weeks.[^grabb102]
 
 ## Operative Management
+##### Operative principles
+- Diagnose early on stretch pain / disproportionate pain; do not wait for the late "P's." *Downside of failure:* by the time the limb is pulseless and paralyzed, the muscle is already necrotic → Volkmann contracture or amputation.
+- Release compartments completely, including the deep volar compartment and carpal tunnel. *Downside:* a "cosmetic" superficial release leaves the deep flexors under pressure → persistent ischemia and contracture despite an operation.
+- Fully split/bivalve casts to skin before anything else. *Downside:* an intact cast padding layer can still tamponade a compartment; a preventable cause of ongoing ischemia.
+- Keep the limb at heart level, not elevated. *Downside:* elevation lowers arterial inflow and worsens the perfusion gradient in a marginal limb.
+
 - Step-by-step technique: [[Fasciotomy (Procedure, Long Form)|Fasciotomy]]
 
 ## Complications

@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Le Fort Fracture (Pathology, Long Form)]]"
 short: "[[Le Fort Fracture (Pathology)]]"
 ---
 ## Overview
@@ -62,7 +63,7 @@ short: "[[Le Fort Fracture (Pathology)]]"
 - Assess comminution, **sagittal palatal component**, pterygomaxillary junction, levels involved[^janis35]
 - Airway and C-spine; neurosurgery for CSF leak or skull base fracture
 
-## Operative Management
+## Nonoperative Management
 #### Dentoalveolar fractures
 - Arch bar stabilization **4–6 weeks**; dental referral for avulsed teeth[^janis35]
 
@@ -77,6 +78,7 @@ short: "[[Le Fort Fracture (Pathology)]]"
 - Higher levels: add orbital rim, ZF, nasofrontal fixation via lower lid, coronal, or laceration approaches
 - Panfacial: sequence (e.g., bottom-up/outside-in) to rebuild width and projection; see [[Facial Fracture ORIF (Procedure)]]
 
+## Operative Management
 #### Le Fort I Summary (OpTech P2-65)
 - Buccal sulcus incision with a 10 mm cuff; subperiosteal exposure to the pterygomaxillary fissure; Rowe forceps; arch bars and MMF; L-plates on the nasomaxillary and zygomaticomaxillary buttresses with three screws each side; bone graft gaps >5 mm; release MMF and check occlusion[^optechp2-65]
 - Postop: MMF not needed with internal fixation; nonchew diet 6–8 weeks; no nose blowing for 3 weeks[^optechp2-65]

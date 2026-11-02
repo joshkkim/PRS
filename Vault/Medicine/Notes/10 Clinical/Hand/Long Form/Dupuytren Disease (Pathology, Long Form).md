@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - hand/dupuytren
+long: "[[Dupuytren Disease (Pathology, Long Form)]]"
 short: "[[Dupuytren Disease (Pathology)]]"
 ---
 ## Overview
@@ -143,10 +144,6 @@ short: "[[Dupuytren Disease (Pathology)]]"
 - Radiation: may slow early disease before contracture and may be added after other treatment; used regionally, with mixed historical long-term results.[^grabb][^janis97]
 - Splinting alone is not a treatment.[^grabb]
 
-##### Nonsurgical / Minimally Invasive
-- Collagenase clostridium histolyticum (XIAFLEX) injection: enzymatically **lyses the collagen cord**, followed by finger extension/manipulation; effective for **palpable MCP (and many PIP) cords**.
-- Percutaneous needle aponeurotomy (needle procedure): divides the cord percutaneously; less durable, quicker recovery, useful for MCP cords in older patients.
-
 ##### Collagenase: Technique
 - FDA-approved 2010; a mixture of two clostridial collagenases.[^grabb]
 - Dose 0.58 mg per joint, reconstituted the same day: more concentrated for PIP, less for MP: divided among **three sites** along the cord.[^grabb]
@@ -163,11 +160,6 @@ short: "[[Dupuytren Disease (Pathology)]]"
 - In the palm, use sweeping motions; in the digit, perforations.[^grabb]
 - Finish with the same stretch used after collagenase.[^grabb]
 - Then: night extension splint for 3 months.[^janis97]
-
-##### Surgical Management
-- Indication: functional contracture, classically defined by the inability to place the palm flush with a flat surface (Hueston), MCP ≳ 30°, or any PIP contracture.
-- Options: **regional (selective) fasciectomy** (workhorse: excise diseased cord), **dermofasciectomy + skin graft** (aggressive/recurrent disease, diathesis), and salvage procedures (PIP release, arthrodesis, amputation) for severe recurrent PIP disease.
-- Options summarized: **surgical release/fasciectomy, needle procedure, or XIAFLEX injection**: **XIAFLEX targets collagen cords.**
 
 ##### Limited fasciectomy: Technique
 - Incision: longitudinal over the central and pretendinous cord, extended just proximal to the disease; or Bruner zigzags.[^grabb]
@@ -196,6 +188,15 @@ short: "[[Dupuytren Disease (Pathology)]]"
 - Long-term splinting has no proven added benefit. Soft indications: isolated PIP contracture with MP hyperextension, composite contracture ≥90°, postoperative extensor lag.[^grabb]
 
 ## Operative Management
+##### Nonsurgical / Minimally Invasive
+- Collagenase clostridium histolyticum (XIAFLEX) injection: enzymatically **lyses the collagen cord**, followed by finger extension/manipulation; effective for **palpable MCP (and many PIP) cords**.
+- Percutaneous needle aponeurotomy (needle procedure): divides the cord percutaneously; less durable, quicker recovery, useful for MCP cords in older patients.
+
+##### Surgical Management
+- Indication: functional contracture, classically defined by the inability to place the palm flush with a flat surface (Hueston), MCP ≳ 30°, or any PIP contracture.
+- Options: **regional (selective) fasciectomy** (workhorse: excise diseased cord), **dermofasciectomy + skin graft** (aggressive/recurrent disease, diathesis), and salvage procedures (PIP release, arthrodesis, amputation) for severe recurrent PIP disease.
+- Options summarized: **surgical release/fasciectomy, needle procedure, or XIAFLEX injection**: **XIAFLEX targets collagen cords.**
+
 - Step-by-step technique: [[Dupuytren Fasciectomy (Procedure, Long Form)|Dupuytren Fasciectomy]]
 
 ## Complications

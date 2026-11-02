@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - cmf/cleft
+long: "[[Craniofacial Clefts (Pathology, Long Form)]]"
 short: "[[Craniofacial Clefts (Pathology)]]"
 ---
 ## Overview

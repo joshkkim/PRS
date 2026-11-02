@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[NOE Fracture (Pathology, Long Form)]]"
 short: "[[NOE Fracture (Pathology)]]"
 ---
 ## Overview

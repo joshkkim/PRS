@@ -24,6 +24,7 @@ source:
 attendings: []
 tags:
 - cmf/cleft
+long: "[[Cleft Lip (Pathology, Long Form)]]"
 short: "[[Cleft Lip (Pathology)]]"
 ---
 ## Overview

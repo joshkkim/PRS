@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - wound/pressure
+long: "[[Pressure Injury (Pathology, Long Form)]]"
 short: "[[Pressure Injury (Pathology)]]"
 ---
 ## Overview
@@ -144,13 +145,6 @@ short: "[[Pressure Injury (Pathology)]]"
 - Arterial, venous, or diabetic ulcer at the heel or malleolus; see [[Chronic Wound (Pathology)|Chronic Wound]].
 
 ## Nonoperative Management
-##### Prevention and Nonsurgical
-*Foundation of care at all stages*
-- Pressure offload: **low-air-loss mattress**, cushions, and **q2h turns / repositioning**; heel float.
-- Nutritional optimization with a high-protein diet (adequate calories/protein, correct deficiencies); glycemic control.
-- Moisture/incontinence management and friction/shear reduction; **treat spasticity and contractures**.
-- ID consultation for infection/osteomyelitis; culture-directed antibiotics for true infection.
-
 ##### Offloading
 - Kosiak's principle (Janis): supine patients turned every 2 hours; seated patients lifted 10 seconds every 10 minutes.[^janis66]
 - Grabb: the 2-hour rule rests on outdated literature; no evidence fixes a frequency or position; offloading and mobility still matter.[^grabb113]
@@ -201,6 +195,20 @@ short: "[[Pressure Injury (Pathology)]]"
 - Usual organisms: *Staphylococcus*, *Streptococcus*, *Proteus*, *E. coli*, *Pseudomonas*.[^grabb113][^janis66]
 - Osteomyelitis: debride to healthy bone at the time of coverage, send post-debridement bone cultures, and give culture-directed antibiotics: no evidence supports more than 6 weeks after closure, and antibiotics are supported only for patients undergoing closure.[^grabb113]
 
+##### Site-specific notes
+- Sacral: gluteal flaps; using gluteus maximus limits ambulation.[^grabb113]
+- Ischial: highest complication and recurrence rate; the posterior thigh fasciocutaneous flap re-advances easily. The V-Y hamstring flap may recur more because hip flexion tensions the closure.[^grabb113]
+- Trochanteric: TFL: limited bulk, and the distal tip of a rotation design is the part that is ischemic and the part that covers the defect.[^grabb113]
+- Multiple or recalcitrant ulcers with extensive bone disease: Girdlestone resection, hemipelvectomy with fillet of thigh flap, total thigh flap.[^grabb113][^janis66]
+
+## Operative Management
+##### Prevention and Nonsurgical
+*Foundation of care at all stages*
+- Pressure offload: **low-air-loss mattress**, cushions, and **q2h turns / repositioning**; heel float.
+- Nutritional optimization with a high-protein diet (adequate calories/protein, correct deficiencies); glycemic control.
+- Moisture/incontinence management and friction/shear reduction; **treat spasticity and contractures**.
+- ID consultation for infection/osteomyelitis; culture-directed antibiotics for true infection.
+
 ##### Surgical Reconstruction
 *Stage 3–4, optimized patient*
 - Radical excision of the ulcer and its bursa/pseudocapsule, ostectomy of the prominent bone, thorough debridement, and durable, padded flap coverage:
@@ -220,12 +228,6 @@ short: "[[Pressure Injury (Pathology)]]"
 - Raise fasciocutaneous flaps with scissors, and undermine a rotation flap only until it closes without tension.[^janis66]
 - One-stage debridement, ostectomy, and flap is as successful as staged reconstruction.[^janis66]
 
-##### Site-specific notes
-- Sacral: gluteal flaps; using gluteus maximus limits ambulation.[^grabb113]
-- Ischial: highest complication and recurrence rate; the posterior thigh fasciocutaneous flap re-advances easily. The V-Y hamstring flap may recur more because hip flexion tensions the closure.[^grabb113]
-- Trochanteric: TFL: limited bulk, and the distal tip of a rotation design is the part that is ischemic and the part that covers the defect.[^grabb113]
-- Multiple or recalcitrant ulcers with extensive bone disease: Girdlestone resection, hemipelvectomy with fillet of thigh flap, total thigh flap.[^grabb113][^janis66]
-
 ##### Operative principles
 - Offload and optimize before (and after) any operation. *Downside of failure:* a technically perfect flap breaks down within weeks over the same unrelieved prominence.
 - Excise the bursa and ostectomize the bony prominence. *Downside:* leaving the bursa/bony peak reproduces the pressure point and the ulcer recurs.
@@ -239,7 +241,6 @@ short: "[[Pressure Injury (Pathology)]]"
 - Janis: pressure-relief bed 3–6 weeks; culture-directed antibiotics with ID; antispasmodics; bowel regimen or ostomy care; **seat mapping** before the sitting protocol; ostectomy changes the pressure map.[^janis66]
 - Consent (service phrase `RBAPRESSURESORE`): pain, numbness, bleeding, hematoma, seroma, infection, scar, deformity, dehiscence, recurrence, DVT/PE, postoperative positioning restrictions, further surgery.
 
-## Operative Management
 - Step-by-step technique: [[Pressure Injury Debridement (Procedure, Long Form)|Pressure Injury Debridement]]
 
 ## Complications
