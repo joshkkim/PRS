@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - head-neck/recon
+long: "[[Supercharged Jejunal Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Total / long-segment esophageal or pharyngoesophageal reconstruction when the **gastric conduit is unavailable or has failed** (prior gastrectomy/gastric surgery, caustic stricture, recurrent long-segment disease).
@@ -188,6 +189,7 @@ tags:
 - Salvage after conduit loss: end cervical esophagostomy and ligation of the distal remnant, feeding by gastrostomy or jejunostomy, and a later second attempt in select patients.[^grabb43]
 
 ## Related
+- Long form: [[Supercharged Jejunal Flap (Procedure, Long Form)]]
 - Procedures: [[DIEP Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Skin Graft (Procedure)]]
 - Pre-reorganization version: [[Supercharged Jejunal Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
 
