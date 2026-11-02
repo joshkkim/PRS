@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Distal Radius Fracture (Consult, Long Form)]]"
 ---
 ## Urgency
 - Same-day reduction for any displaced fracture[^janis75]
@@ -117,6 +118,7 @@ tags:
 - Dot phrases: `CKHANDCONSULT` (consult H&P), `CFDRFCLOSEDREDUCTION` and `DRFREDUCTION` (reduction procedure note), `PBDSRADIUS` (discharge), `FOLLOWUPHAND`
 
 ## Related
+- Long form: [[Distal Radius Fracture (Consult, Long Form)]]
 - Pathology: [[Distal Radius Fracture (Pathology)]]
 - Procedures: [[Distal Radius ORIF (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]]
 - Consults: [[Compartment Syndrome (Consult)]]

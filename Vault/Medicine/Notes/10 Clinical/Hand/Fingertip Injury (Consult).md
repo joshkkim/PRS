@@ -24,6 +24,7 @@ source:
 attendings: []
 tags:
 - hand/soft-tissue
+long: "[[Fingertip Injury (Consult, Long Form)]]"
 ---
 ## Urgency
 - First question: **replantable?** If yes, call the attending now; the clock is running
@@ -117,6 +118,7 @@ tags:
 - Dot phrases: `CKHANDCONSULT`, `CKHANDEXAM`, `CKLACREPAIR`, `FOLLOWUPHAND`
 
 ## Related
+- Long form: [[Fingertip Injury (Consult, Long Form)]]
 - Pathology: [[Distal Phalanx Fracture (Pathology)]]
 - Procedures: [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Revision Amputation (Procedure)]] · [[Skin Graft (Procedure)]] · [[Thenar Flap (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Nail Bed Injury (Consult)]]

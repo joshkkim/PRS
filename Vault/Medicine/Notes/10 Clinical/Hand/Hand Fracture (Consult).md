@@ -25,6 +25,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Hand Fracture (Consult, Long Form)]]"
 ---
 ## Urgency
 - Most are clinic problems after a bedside reduction and splint
@@ -111,6 +112,7 @@ tags:
 - Dot phrases: `CKHANDCONSULT`, `CKHANDEXAM`, `ORTHOHAND`, `PBDCHAND`, `FOLLOWUPHAND`
 
 ## Related
+- Long form: [[Hand Fracture (Consult, Long Form)]]
 - Pathology: [[Distal Phalanx Fracture (Pathology)]] · [[Metacarpal Fracture (Pathology)]]
 - Procedures: [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]]
 - Consults: [[Hand Infection (Consult)]]
