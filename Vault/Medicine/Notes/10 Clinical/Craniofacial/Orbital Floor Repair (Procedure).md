@@ -25,6 +25,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Orbital Floor Repair (Procedure, Long Form)]]"
 ---
 ## Indications
 - **Entrapment** with positive forced ductions (urgent; pediatric trapdoor with oculocardiac reflex emergently)[^optech253][^orbit]
@@ -106,6 +107,7 @@ tags:
 | Implant infection or extrusion | Swelling, drainage | Remove |
 
 ## Related
+- Long form: [[Orbital Floor Repair (Procedure, Long Form)]]
 - Pathology: [[Facial Trauma (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]]
