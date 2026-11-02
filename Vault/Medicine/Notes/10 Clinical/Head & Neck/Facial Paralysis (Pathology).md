@@ -28,6 +28,7 @@ source:
 attendings: []
 tags:
 - head-neck/facial-paralysis
+long: "[[Facial Paralysis (Pathology, Long Form)]]"
 ---
 ## Overview
 - Loss of facial nerve function: eye exposure, oral incompetence, asymmetry, loss of smile
@@ -121,6 +122,7 @@ tags:
 - Bell palsy resolves in >85%, leaving minor deficit in ~10%; intraparotid schwannoma ~0.8% of causes[^flaps15]
 
 ## Related
+- Long form: [[Facial Paralysis (Pathology, Long Form)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Brow Lift (Procedure)]] · [[Eyelid Reconstruction (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Gracilis Flap (Procedure)]] · [[Neurotoxin Injection (Procedure)]]
 
 ## Sources
