@@ -34,6 +34,7 @@ attendings:
 - Hoppe
 tags:
 - cmf/cleft
+long: "[[Cleft Palate Repair (Procedure, Long Form)]]"
 ---
 ## Indications
 - Indication: cleft of the **secondary (soft ± hard) palate**, to establish velopharyngeal competence for speech and separate the oral and nasal cavities.
@@ -284,6 +285,7 @@ tags:
 > Steps 1–14 follow `OPNOTEPALATE`, a template in Dr. Hoppe's `OPNOTE` series that carries the attending attestation; so Steps already are his technique and nothing is recorded here. Deviations by other attendings belong in a table here as they are observed.
 
 ## Related
+- Long form: [[Cleft Palate Repair (Procedure, Long Form)]]
 - Pathology: [[Cleft Lip (Pathology)]] · [[Cleft Palate (Pathology)]] · [[Craniosynostosis (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Lip Repair (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 - Pre-reorganization version: [[Cleft Palate Repair (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
