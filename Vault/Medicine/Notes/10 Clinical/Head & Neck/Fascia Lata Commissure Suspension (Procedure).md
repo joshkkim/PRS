@@ -26,6 +26,7 @@ source:
 attendings: []
 tags:
 - head-neck/facial-paralysis
+long: "[[Fascia Lata Commissure Suspension (Procedure, Long Form)]]"
 ---
 ## Indications
 - Long-standing flaccid facial paralysis with commissure droop, oral incontinence, drooling of liquids and/or solids from the affected corner, and loss of resting symmetry.
@@ -348,6 +349,7 @@ The most common construct uses **three strips or three arms of a single strip**:
 > `SmartPhrases.pdf` contains **no attending-labeled static-suspension, fascia lata, or facial reanimation operative phrase**. `HUMPHRIESFACIALNERVE` is an evaluation template (in [[#Setup]]), not an operative preference. Service facial soft-tissue habits previously listed here (`CFOPBROWBLEPH`, `OPNOTELOCALFLAP`, `AEOPLESIONEXCISION`) are resident dictations: folded into [[#Setup]] and [[#Steps]].
 
 ## Related
+- Long form: [[Fascia Lata Commissure Suspension (Procedure, Long Form)]]
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Facial Paralysis (Pathology)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Digital Nerve Repair (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Scapular Free Flap (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]]
