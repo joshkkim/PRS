@@ -18,6 +18,7 @@ source:
 attendings: []
 tags:
 - breast/recon
+long: "[[BIA-ALCL (Pathology, Long Form)]]"
 ---
 ## Overview
 - T-cell lymphoma of the capsule and peri-implant fluid associated with **textured** implants[^janis51]
@@ -42,16 +43,16 @@ tags:
 ## Workup
 - **Ultrasound-guided aspiration** of the effusion[^janis51]
 	- Send for **cytology (Wright-Giemsa)** and **cell block immunohistochemistry: CD30**, ALK (BIA-ALCL is ALK-negative)[^janis51]
-	- Flow cytometry [verify]
+	- Flow cytometry for a T-cell clone[^neliganv5-11]
 - Mass: core biopsy
-- Confirmed: PET-CT staging; oncology referral [verify]
+- Confirmed: PET-CT staging; oncology and surgical oncology referral[^neliganv5-11]
 - Report confirmed cases to the **FDA** (and registry)[^janis51]
 
 #### Differential
 - Benign late seroma, infection, capsular contracture, breast cancer
 
 ## Classification
-- Effusion-limited vs capsule-invasive vs mass-forming; TNM-based staging (MD Anderson) [verify]
+- Effusion-limited vs capsule-invasive vs mass-forming; TNM-based staging (MD Anderson) predicts prognosis better than Ann Arbor[^neliganv5-11]
 
 ## Management
 - **Complete (en bloc) capsulectomy with implant removal**, contralateral side considered
@@ -65,13 +66,14 @@ tags:
 | Residual capsule (incomplete) | Persistent disease | Complete capsulectomy |
 
 ## Pearls
-- Every late seroma (≥1 year after implant) gets an aspirate for CD30 [verify: time threshold]
+- Every late seroma (>1 year after implant) gets an aspirate for CD30[^neliganv5-11]
 - Smooth implants: no confirmed cases[^janis51]
 - High-surface-area textured implants carry the highest risk (Australia and New Zealand data)[^neliganv5-11]
 - Seroma can appear years after explantation if capsule was left: one case presented 6 years after near-total (>90%) capsulectomy; **complete** excision is essential[^neliganv5-11]
 - Since the textured-implant association, smooth implants are used in most US cases; textured devices offer more pocket stability[^grabb62]
 
 ## Related
+- Long form: [[BIA-ALCL (Pathology, Long Form)]]
 - Pathology: [[Capsular Contracture (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]]
 
