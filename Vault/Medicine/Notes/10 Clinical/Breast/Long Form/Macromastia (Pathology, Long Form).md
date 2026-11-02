@@ -76,7 +76,7 @@ short: "[[Macromastia (Pathology)]]"
 | Asymmetry, bottoming out | | Revision |
 
 ## Prognosis
-- High satisfaction and symptom relief after reduction; nipple sensation altered in ~15%[^michigan36]
+- Nipple sensation is altered in about 15% after reduction[^michigan36]
 
 ## Special Populations
 - Juvenile (virginal) hypertrophy, ≥1800 g per breast in girls 11–14, rarely regresses; reduce once growth stops, earlier for severe symptoms (see Classification)[^janis54]

@@ -9,4 +9,4 @@
 - Breastfeeding after reduction: about 60% able in both pedicle groups studied[^neliganv5-8]
 
 ## Prognosis
-- High satisfaction and symptom relief after reduction; nipple sensation altered in ~15%[^michigan36]
+- Nipple sensation is altered in about 15% after reduction[^michigan36]
