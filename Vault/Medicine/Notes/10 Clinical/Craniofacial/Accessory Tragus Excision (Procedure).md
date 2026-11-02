@@ -22,6 +22,7 @@ attendings:
 - Hoppe
 tags:
 - ear
+long: "[[Accessory Tragus Excision (Procedure, Long Form)]]"
 ---
 ## Indications
 - Appearance, patient or parent preference, chronic irritation or catching.
@@ -157,6 +158,7 @@ tags:
 > `OPNOTETRAGUS` is Dr. Hoppe's template and is already built into [[#Steps]]. No other attending's accessory-tragus phrase is on file.
 
 ## Related
+- Long form: [[Accessory Tragus Excision (Procedure, Long Form)]]
 - Pathology: [[Microtia (Pathology)]]
 - Procedures: [[Earlobe Repair (Procedure)]] · [[Otoplasty (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]]
