@@ -30,6 +30,7 @@ attendings:
 - McIntyre
 tags:
 - head-neck/scalp
+long: "[[Scalp Reconstruction (Procedure, Long Form)]]"
 ---
 ## Indications
 - Oncologic: definitive excision of biopsy-proven cutaneous malignancy; re-excision for positive or close margins; resection of pericranium ± calvarium for deep invasion.
@@ -317,6 +318,7 @@ A common and specific clinical problem; the wound that opens after excision or a
 > No attending-labeled scalp-reconstruction op note exists in `SmartPhrases.pdf`. The service templates are built into [[#Steps]]; the `AE*` templates previously listed here under Dr. McIntyre are resident dictations, so they are service technique, not his preference. `HOPPELESION` (clinic evaluation) is in [[#Setup]].
 
 ## Related
+- Long form: [[Scalp Reconstruction (Procedure, Long Form)]]
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Cranioplasty (Procedure)]] · [[DermaClose Placement (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Local Facial Flaps (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
 - Consults: [[Scalp Laceration (Consult)]]
