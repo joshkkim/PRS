@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - cmf/cleft
+long: "[[Cleft Lip (Pathology, Long Form)]]"
 ---
 ## Overview
 - Congenital discontinuity of the upper lip (skin, **orbicularis oris**, mucosa); microform notch to complete cleft through the nostril sill
@@ -153,6 +154,7 @@ Grabb Table 22.1.[^grabb22]
 - Bilateral repair adds alar base narrowing and a nasal floor wedge to narrow the floor[^michigan25]
 
 ## Related
+- Long form: [[Cleft Lip (Pathology, Long Form)]]
 - Pathology: [[Cleft Palate (Pathology)]] · [[Craniofacial Clefts (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Lip Repair (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 - Pre-reorganization version: [[Cleft Lip (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]

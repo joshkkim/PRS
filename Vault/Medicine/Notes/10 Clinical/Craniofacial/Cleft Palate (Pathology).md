@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - cmf/cleft
+long: "[[Cleft Palate (Pathology, Long Form)]]"
 ---
 ## Overview
 - Failure of fusion of the palatal shelves (secondary palate, weeks 5–12)[^janis30]
@@ -97,6 +98,7 @@ tags:
 - Distinguish isolated CP from CL/P: different genetics and syndrome associations[^michigan26]
 
 ## Related
+- Long form: [[Cleft Palate (Pathology, Long Form)]]
 - Pathology: [[Cleft Lip (Pathology)]] · [[Craniofacial Clefts (Pathology)]] · [[Velopharyngeal Insufficiency (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 

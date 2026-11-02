@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - cmf/cleft
+long: "[[Craniofacial Clefts (Pathology, Long Form)]]"
 ---
 ## Overview
 - Rare clefts of the facial skeleton and soft tissue, numbered by **Tessier** around the orbit[^janis27]
@@ -95,6 +96,7 @@ Goals: secure airway, protect vital structures, restore skeleton, separate oral,
 - Examine the orbital floor defect and zygoma position; parietal bone harvest: 7 Fr drain for 24–48 h[^optechp2-30]
 
 ## Related
+- Long form: [[Craniofacial Clefts (Pathology, Long Form)]]
 - Pathology: [[Cleft Lip (Pathology)]] · [[Cleft Palate (Pathology)]] · [[Craniosynostosis (Pathology)]] · [[Dermoid Cyst (Pathology)]] · [[Microtia (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 
