@@ -25,6 +25,7 @@ attendings:
 - Humphries
 tags:
 - cmf/trauma
+long: "[[Nasal Fracture Reduction (Procedure, Long Form)]]"
 ---
 ## Indications
 - Nasal obstruction/congestion, cosmetic deformity, or **displaced nasal bones**.
@@ -214,6 +215,7 @@ tags:
 > All rows from `OPNOTENASALBONEREDUX` (signed Laura S. Humphries, MD). `OPNOTENASALFX` is attending-authored but unsigned [verify: authorship: attestation wording matches Dr. Hoppe's signed op notes]; its 4-0 Prolene Doyle fixation is in [[#Steps]]. `PBOPCLOSEDNASALBONE` and `LEBPROCCNBR` are resident dictations.
 
 ## Related
+- Long form: [[Nasal Fracture Reduction (Procedure, Long Form)]]
 - Pathology: [[Facial Trauma (Pathology)]] · [[NOE Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Rhinoplasty (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]] · [[Facial Laceration (Consult)]]
