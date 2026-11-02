@@ -46,6 +46,9 @@ long: "[[Line Removal (Procedure, Long Form)]]"
 - Epicardial wires: the **epicardial surface** of the heart, exiting through the chest wall; the source of the (rare) bleeding/tamponade risk.
 - Central venous catheter: a tract from skin to a great vein; negative intrathoracic pressure during inspiration can **entrain air** through the open tract.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Confirm criteria met: **output trend**, imaging for chest tubes, **rhythm/pacing-dependence** for wires, ongoing need for a central line.
@@ -190,6 +193,11 @@ long: "[[Line Removal (Procedure, Long Form)]]"
 - Follow-up: post-pull chest imaging per protocol for chest tubes; exit-site check at the next visit; keep the occlusive dressing on for the interval the protocol specifies.
 - Discharged with a drain (service instructions): keep the site clean and dry; empty and record output regularly and bring the log to clinic.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Haider et al. 2023 meta-analysis: no significant difference in recurrent pneumothorax or tube reinsertion between end-inspiration and end-expiration removal.[^chesttube]
 
@@ -202,6 +210,52 @@ long: "[[Line Removal (Procedure, Long Form)]]"
 - Site infection → erythema/discharge at the healing tract. *Mgmt:* local care; antibiotics if cellulitis.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps: Chest tube** | | |
+| A1. Confirm readiness | | |
+| A2. Prepare the system | | |
+| A3. Free the tube | | |
+| A4. Coach the breath | | |
+| A5. Pull | | |
+| A6. Occlude | | |
+| A7. Inspect and image | | |
+| **Steps: Jackson-Pratt drain** | | |
+| B1. Confirm readiness | | |
+| B2. Release suction | | |
+| B3. Cut the securing suture | | |
+| B4. Test that it slides | | |
+| B5. Pull | | |
+| B6. Inspect | | |
+| B7. Dress | | |
+| **Steps: Epicardial pacing wires** | | |
+| C1. Confirm readiness | | |
+| C2. Free the wires | | |
+| C3. Pull | | |
+| C4. If a wire will not come | | |
+| C5. Monitor | | |
+| **Steps: Central venous catheter** | | |
+| D1. Confirm it is no longer needed | | |
+| D2. Position | | |
+| D3. Free the catheter | | |
+| D4. Withdraw on exhalation or Valsalva | | |
+| D5. Occlude | | |
+| D6. Inspect the catheter | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > `CKCTREMOVAL` (resident chest-tube removal note: off suction, sutures removed, pulled at end-expiration, occlusive dressing immediately, CXR ordered; Xeroform, 4×4, Tegaderm) is distilled into the chest-tube Steps rather than attributed here.
 

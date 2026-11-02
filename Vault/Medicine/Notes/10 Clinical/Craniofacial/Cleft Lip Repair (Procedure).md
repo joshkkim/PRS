@@ -88,6 +88,9 @@ Techniques from Grabb Ch. 22 and Operative Techniques Part 8.[^grabb22][^optech8
 - Infraorbital nerve: at risk in the supraperiosteal (or preperiosteal) release of the lateral element; blunt dissection and a finger on the orbital rim protect it (the infant maxilla is vertically short).[^optech801]
 - Stensen duct: the bilateral sulcus releasing incision stays medial to it.[^optech805]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Confirm feeding and weight gain, hemoglobin, and airway (rule out Robin sequence/obstruction); screen for associated syndromes (e.g., Van der Woude: lip pits; 22q11.2 deletion).
@@ -406,6 +409,11 @@ Protocol from `CLEFTPROTOCOL` / `HOPPEPATHWAYCLEFTLIP`.[^cleftprotocol]
 ##### Follow-up
 - Cleft-team follow-up for speech, hearing, dental/orthodontic, and growth; anticipate alveolar bone graft in mixed dentition ([[Alveolar Bone Graft (Procedure)|Alveolar Bone Graft]]) and definitive rhinoplasty at skeletal maturity ([[Cleft Rhinoplasty (Procedure)|Cleft Rhinoplasty]]).
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Fisher 2005: 144 consecutive anatomical subunit repairs.[^fisher]
 - Chong (Operative Techniques): 200 consecutive anatomical subunit repairs since 2008; nasolabial revision in 3 (1.5%); none for a short lip.[^optech801]
@@ -425,6 +433,79 @@ Protocol from `CLEFTPROTOCOL` / `HOPPEPATHWAYCLEFTLIP`.[^cleftprotocol]
 | Airway obstruction | Early postoperative, especially syndromic or Robin infants | Airway support |
 | Nasal airway obstruction | Noisy breathing | Stent check[^optech801] |
 | Infection, bleeding | — | Standard care |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps: Unilateral Fisher Repair** | | |
+| A1. Mark the medial element | | |
+| A2. Measure and size the triangle | | |
+| A3. Mark the lateral element | | |
+| A4. Tattoo and infiltrate | | |
+| A5. Incise | | |
+| A6. Release the orbicularis | | |
+| A7. Release the lateral element and alar base | | |
+| A8. Release the lower lateral cartilage | | |
+| A9. Hemostasis and trial | | |
+| A10. Repair the muscle | | |
+| A11. Align the white roll | | |
+| A12. Close mucosa, nasal floor, and skin | | |
+| A13. Tip rhinoplasty | | |
+| A14. Stent and dress | | |
+| **Steps: Millard Rotation-Advancement** | | |
+| B1. Mark the medial element | | |
+| B2. Mark the lateral element | | |
+| B3. Mark the back-cut | | |
+| B4. Mark the C, M, L flaps and alar base | | |
+| B5. Rotate the medial element | | |
+| B6. Raise the L flap and nasal floor flaps | | |
+| B7. Mobilize the lateral element | | |
+| B8. Close the nasal floor and mucosa | | |
+| B9. Dissect the nose | | |
+| B10. Suspend the cartilages | | |
+| B11. Set the alar base | | |
+| B12. Repair the muscle | | |
+| B13. Close skin and vermilion | | |
+| B14. Refine the nose | | |
+| **Steps: Bilateral Repair** | | |
+| C1. Measure and mark | | |
+| C2. Tattoo and infiltrate | | |
+| C3. Incise and raise the philtral flap | | |
+| C4. Build the vestibule and sulcus | | |
+| C5. Release both lateral elements | | |
+| C6. Release the lower lateral cartilages | | |
+| C7. Alar cinch | | |
+| C8. Mucosa and nasal floor | | |
+| C9. Repair the muscle | | |
+| C10. White roll and median tubercle | | |
+| C11. Inset the philtrum and close skin | | |
+| C12. Tip rhinoplasty | | |
+| C13. Stents and dressing | | |
+| **Steps: Bilateral Lip Adhesion** | | |
+| D1. Mark the definitive repair first | | |
+| D2. Design bookend flaps | | |
+| D3. Infiltrate | | |
+| D4. Release the lateral elements | | |
+| D5. Raise the bookend flaps | | |
+| D6. Pass the alar-base retention suture | | |
+| D7. Close the oral side | | |
+| D8. Muscle suture | | |
+| D9. Close the skin | | |
+| D10. Stents and taping | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Cleft Lip Repair (Procedure, Long Form)]]

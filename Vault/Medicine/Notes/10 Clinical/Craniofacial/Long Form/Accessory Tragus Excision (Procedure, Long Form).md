@@ -64,6 +64,9 @@ short: "[[Accessory Tragus Excision (Procedure)]]"
 > - Superficial temporal vessels in the preauricular subcutaneous plane.
 > - Cartilage base: the source of recurrence if left behind.
 
+## Personal Prep
+![[Accessory Tragus Excision (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Distinguish the entity (table above).[^demirseren]
@@ -145,6 +148,9 @@ short: "[[Accessory Tragus Excision (Procedure)]]"
 - Warning signs: a firm returning nodule (residual cartilage), new facial asymmetry (nerve), erythema, drainage, or fever (infection).
 - Routine follow-up to confirm healing and review **pathology**; the scar matures over **12–18 months**.
 - Scar care from 2 weeks once healed: SPF ≥30, massage, silicone gel or sheets for at least 3–4 months (`HOPPEPOSTOPSCARCARE`).
+
+#### Postop Plan
+![[Accessory Tragus Excision (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Normal activity; scar care once healed [verify]

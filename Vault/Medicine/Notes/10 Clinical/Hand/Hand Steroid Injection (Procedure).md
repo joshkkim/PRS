@@ -96,6 +96,9 @@ Landmarks from Green's Ch. 56 and Grabb Ch. 91; carpal tunnel landmark as record
 
 Rupture and nerve-injury data from Green's Ch. 56 and Ch. 28.[^greens56][^greens28]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Confirm the diagnosis.
@@ -303,6 +306,11 @@ Hand items from Green's Ch. 56; scar concentration from Grabb Ch. 3; syringe and
 - Scar-care instructions (Dr. Hoppe's handout, `HOPPEPOSTOPSCARCARE`): start scar care about 2 weeks after surgery once healed; SPF ≥30; massage several times a day; silicone gel twice daily or sheets as often as possible for at least 3–4 months; Steri-Strips or paper tape for widening; Kenalog for hypertrophic or keloid scars, spaced 4–6 weeks; compression for at least 6 months where it applies; scars mature over 12–18 months.
 - Timing questions: the earlier version of this page advised no repeat hand injection within **~2–3 months** `[verify: interval not stated in Grabb Ch. 91 or Green's Ch. 56]`.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Trigger digit: Wojahn et al., 366 first injections: resolution **56% women vs 35% men**; relief sustained past 2 years is likely permanent. Dardas et al.; second injections succeeded in **39%** of 285 digits.[^greens56]
 - de Quervain: Lane et al., 300 patients: **76% complete relief**, 7% improved. Systematic review: injection beats splinting, **NNT 2**. Ultrasound guidance reduced skin discoloration in one RCT (11 vs 3 events).[^greens56]
@@ -321,6 +329,66 @@ Hand items from Green's Ch. 56; scar concentration from Grabb Ch. 3; syringe and
 | Increased deep infection after later surgery | Infection after trigger release when injected <90 days before | Space injection and surgery |
 
 Complications from Green's Ch. 56 and Ch. 28 and Grabb Ch. 3 and 91.[^greens56][^greens28][^gs3][^gs91]
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps: Trigger Digit** | | |
+| A1. Mark the landmark | | |
+| A2. Draw up | | |
+| A3. Prep | | |
+| A4. Enter | | |
+| A5. Withdraw into the sheath | | |
+| A6. Inject | | |
+| A7. Thumb variant | | |
+| A8. Withdraw and dress | | |
+| A9. Check for paresthesia and flexion | | |
+| A10. Counsel | | |
+| **Steps: De Quervain** | | |
+| B1. Mark | | |
+| B2. Draw up | | |
+| B3. Position | | |
+| B4. Enter | | |
+| B5. Confirm sheath placement | | |
+| B6. Deliver the dose | | |
+| B7. Address the EPB subcompartment | | |
+| B8. Protect the superficial radial nerve | | |
+| B9. Dress and splint | | |
+| B10. Counsel | | |
+| **Steps: Carpal Tunnel** | | |
+| C1. Decide whether to inject at all | | |
+| C2. Mark the landmark | | |
+| C3. Angle distally | | |
+| C4. Listen for paresthesia | | |
+| C5. Inject slowly | | |
+| C6. Dress and record response | | |
+| **Steps: Keloid or Hypertrophic Scar** | | |
+| D1. Classify and choose therapy | | |
+| D2. Choose concentration | | |
+| D3. Draw up | | |
+| D4. Prep | | |
+| D5. Enter the lesion | | |
+| D6. Inject until blanching | | |
+| D7. Fan across the lesion | | |
+| D8. Record the dose | | |
+| D9. Plan the series | | |
+| D10. Pair with adjuncts | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Hand Steroid Injection (Procedure, Long Form)]]

@@ -107,6 +107,9 @@ Landmarks from Green's Ch. 56 and Grabb Ch. 91; carpal tunnel landmark as record
 
 Rupture and nerve-injury data from Green's Ch. 56 and Ch. 28.[^greens56][^greens28]
 
+## Personal Prep
+![[Hand Steroid Injection (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm the diagnosis.
@@ -298,6 +301,9 @@ Hand items from Green's Ch. 56; scar concentration from Grabb Ch. 3; syringe and
 - Scar-care instructions (Dr. Hoppe's handout, `HOPPEPOSTOPSCARCARE`): start scar care about 2 weeks after surgery once healed; SPF ≥30; massage several times a day; silicone gel twice daily or sheets as often as possible for at least 3–4 months; Steri-Strips or paper tape for widening; Kenalog for hypertrophic or keloid scars, spaced 4–6 weeks; compression for at least 6 months where it applies; scars mature over 12–18 months.
 - Timing questions: the earlier version of this page advised no repeat hand injection within **~2–3 months** `[verify: interval not stated in Grabb Ch. 91 or Green's Ch. 56]`.
 
+#### Postop Plan
+![[Hand Steroid Injection (Procedure)#Postop Plan]]
+
 ## Complications
 | Complication | How it presents | Management |
 |---|---|---|
@@ -335,6 +341,9 @@ Complications from Green's Ch. 56 and Ch. 28 and Grabb Ch. 3 and 91.[^greens56][
 - Two injections then surgery is the least costly trigger-digit strategy in Medicare modeling.[^greens56]
 
 - Trigger digit single-injection success ~45%; steroid vs placebo **60% vs 15–20%** in RCTs; **worse in diabetics**.[^greens56]
+
+## Attending Preferences
+![[Hand Steroid Injection (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Hand Steroid Injection (Procedure)]]

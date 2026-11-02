@@ -132,6 +132,9 @@ short: "[[Blepharoplasty (Procedure)]]"
 
 - Anatomy, normative values, and marking rules per Grabb & Smith Ch. 51.[^grabb51]
 
+## Personal Prep
+![[Blepharoplasty (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - General health: **anticoagulation and antiplatelet use**; **hypertension**: the leading risk factor for postoperative orbital hemorrhage; smoking; bleeding history; thyroid disease; prior eyelid, refractive, or facial surgery.[^hass][^mejia]
@@ -325,6 +328,9 @@ short: "[[Blepharoplasty (Procedure)]]"
 - Repeat formal visual field testing after functional blepharoplasty where required to document benefit.
 - Review any pathology sent from a concurrently excised lid lesion, and act on it.
 - Do not judge the result before 6 months; do not revise before then either.
+
+#### Postop Plan
+![[Blepharoplasty (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Cold compresses and head elevation; lid massage if early rounding or retraction; avoid heavy exertion for 1–2 weeks [verify]

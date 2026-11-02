@@ -55,6 +55,9 @@ short: "[[Earlobe Repair (Procedure)]]"
 
 *Sources:* [^gs31][^janis43]
 
+## Personal Prep
+![[Earlobe Repair (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Complete vs partial, **lobe thickness and shape**, skin quality, any **keloid** component.[^reiter]
@@ -136,6 +139,9 @@ short: "[[Earlobe Repair (Procedure)]]"
 - Keep clean and dry; ointment per attending; **Prolene sutures out at ~5–7 days**.
 - Scar care from 2 weeks once healed (`HOPPEPOSTOPSCARCARE`): SPF ≥30, massage several times a day, silicone gel twice daily or sheets for at least 3–4 months, Steri-Strips or paper tape against widening; Kenalog for hypertrophic or keloid scars, spaced 4–6 weeks apart. Scars mature over 12–18 months.
 - Re-pierce off the scar after full healing (~6–8 weeks) if desired.
+
+#### Postop Plan
+![[Earlobe Repair (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Re-pierce away from the scar after full healing (~6–8 weeks, see Postoperative Care) unless a Pardue channel was made

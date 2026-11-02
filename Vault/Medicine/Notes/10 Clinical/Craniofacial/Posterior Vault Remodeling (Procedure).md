@@ -70,6 +70,10 @@ long: "[[Posterior Vault Remodeling (Procedure, Long Form)]]"
 - Nerves: **greater and lesser occipital nerves**; posterior scalp sensation; injury causes occipital numbness or neuralgia.
 - Dura and brain: in PVDO the parieto-occipital bone flap is left attached to the dura to improve vascularity, limit dead space, and keep osteogenic potential; in open remodeling the bone is elevated atraumatically off the dura; tears risk CSF leak.[^gs27]
 
+## Personal Prep
+- [ ] Print CT head/face with 3D reconstructions, all views
+- [ ] 
+
 ## Setup
 #### Preop
 - Genetics / syndrome workup (FGFR2/3, TWIST1, etc. if syndromic); assess all sutures.
@@ -233,6 +237,11 @@ long: "[[Posterior Vault Remodeling (Procedure, Long Form)]]"
 - PICU/ICU: hemodynamics, serial hematocrit, neuro checks; transfuse as needed.
 - Falling hematocrit or tachycardia → occult bleeding. Clear wound drainage → CSF leak. Fever, erythema, hardware exposure → infection. Bulging fontanelle, vomiting, lethargy → recurrent ICP.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Komuro et al. (2015): posterior vault distraction with barrel-stave osteotomy; large intracranial expansion with **little relapse**, because bone regenerates in the distraction gap.[^komuro]
 - Pandey et al. (2022) systematic review, 241 patients: **~20–25% volume gain**, effective ICP prevention, overall **~30% complication rate** (most commonly wound infection), no procedure-attributable mortality.[^pandey]
@@ -249,6 +258,48 @@ long: "[[Posterior Vault Remodeling (Procedure, Long Form)]]"
 - Positioning injuries (prone: eyes, pressure points). **Management:** prevention; ophthalmology review.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps: PVDO** | | |
+| A1. Open the coronal incision | | |
+| A2. Undermine the posterior scalp | | |
+| A3. Expose the low occiput subperiosteally | | |
+| A4. Mark the osteotomy | | |
+| A5. Neurosurgery performs the vault osteotomy | | |
+| A6. Barrel-stave the low occiput | | |
+| A7. Bring in the distractors | | |
+| A8. Fix the baseplates | | |
+| A9. Set the vector | | |
+| A10. Test-activate, then reset | | |
+| A11. Irrigate and drain | | |
+| A12. Close | | |
+| **Steps: Open PVR** | | |
+| B1. Position and incise | | |
+| B2. Osteotomize with neurosurgery | | |
+| B3. Remodel and expand | | |
+| B4. Hemostasis and dura | | |
+| B5. Close | | |
+| **Steps: Distractor Removal: OPNOTEPVDOREMOVAL** | | |
+| C1. Infiltrate | | |
+| C2. Expose the right distractor | | |
+| C3. Remove the device | | |
+| C4. Inspect the regenerate and close | | |
+| C5. Repeat on the left; reconcile | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > Tracks A and C follow Dr. Hoppe's own templates (`OPNOTEPVDO`, `OPNOTEPVDOREMOVAL`), so there is nothing to record as a deviation. `CKPOCPVR` is a resident post-operative note; its protocol is in [[#Postop]].
 

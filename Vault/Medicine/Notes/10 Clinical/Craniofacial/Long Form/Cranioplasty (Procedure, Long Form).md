@@ -118,6 +118,9 @@ short: "[[Cranioplasty (Procedure)]]"
 
 *Sources:* [^gs37]
 
+## Personal Prep
+![[Cranioplasty (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: comorbidities that impair healing (irradiation, diabetes, autoimmune disease), coagulopathy, nutrition, cognitive status, tobacco, prior neurosurgery and head trauma.[^gs37]
@@ -246,6 +249,9 @@ short: "[[Cranioplasty (Procedure)]]"
 #### Custom Implant (OpTech P2-12)
 - Head dressing the first night, removed next day with any drain; IV antibiotics while inpatient, then 7 days of oral anti-staphylococcal antibiotics[^optechp2-12]
 
+#### Postop Plan
+![[Cranioplasty (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Protect the head from impact until healed; helmet if bone is incomplete [verify]
 
@@ -286,6 +292,9 @@ short: "[[Cranioplasty (Procedure)]]"
 - Free flap scalp coverage: recipient vessels of similar caliber close to the defect[^neliganv3-2]
 - Scalp replant contraindicated with ischemia >30 h or no usable vessels; avulsion occurs in the loose areolar layer[^michigan23]
 - Temporoparietal fascia flaps suit 3D defects and can carry bone for periorbital reconstruction[^michigan23]
+
+## Attending Preferences
+![[Cranioplasty (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Cranioplasty (Procedure)]]

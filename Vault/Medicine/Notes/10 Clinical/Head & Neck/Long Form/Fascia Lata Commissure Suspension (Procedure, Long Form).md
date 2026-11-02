@@ -140,6 +140,9 @@ The most common construct uses **three strips or three arms of a single strip**:
 > - Nasal valve: the alar base suture provides a **lateral pull that improves breathing through the paralyzed nostril**; excessive pull, however, distorts the ala and the nasolabial fold.
 > - Lateral femoral cutaneous nerve at the donor thigh.
 
+## Personal Prep
+![[Fascia Lata Commissure Suspension (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: cause and duration of paralysis (the most important variable); prior reanimation surgery; prior radiotherapy; specific functional complaints: drooling of liquids, solids, or both from the affected corner, biting the cheek, food pocketing, difficulty with straws and labial consonants, nasal obstruction on the paralyzed side, changes in speech, embarrassment and social withdrawal; corneal symptoms (dryness, foreign-body sensation, redness, visual change).
@@ -308,6 +311,9 @@ The most common construct uses **three strips or three arms of a single strip**:
 
 #### Notes
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC11981861/ (need to review)
+
+#### Postop Plan
+![[Fascia Lata Commissure Suspension (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Soft diet and minimal animation for 2–3 weeks; no cheek massage for at least 6 weeks; thigh: no running, jumping, or resisted abduction for 4–6 weeks (see Postoperative Care)

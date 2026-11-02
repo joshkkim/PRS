@@ -60,6 +60,9 @@ short: "[[Filler Injection (Procedure)]]"
 
 *Sources:* [^janis105]
 
+## Personal Prep
+![[Filler Injection (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Antiviral prophylaxis for patients with prior herpes eruptions[^janis105]
@@ -131,6 +134,9 @@ short: "[[Filler Injection (Procedure)]]"
 - Avoid strenuous exercise and heat for 24 h [verify]
 - Review at 2 weeks for touch-up
 
+#### Postop Plan
+![[Filler Injection (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Normal activity; avoid pressure on treated areas briefly [verify]
 
@@ -156,6 +162,9 @@ short: "[[Filler Injection (Procedure)]]"
 - Keep hyaluronidase in any clinic that injects HA; analysis decides area, depth, and volume before injecting[^grabb47]
 - Higher-concentration HA gels absorb more water and swell after injection: avoid overcorrection; duration 6–12 months[^michigan32]
 - Periorbital filler: ~0.5 mL per side in ~0.03 mL passes; preview with local anesthetic before injecting[^optechp1-09]
+
+## Attending Preferences
+![[Filler Injection (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Filler Injection (Procedure)]]

@@ -63,6 +63,9 @@ short: "[[Gracilis Flap (Procedure)]]"
 - Motor nerve: anterior division of the obturator nerve, between adductor longus and brevis, entering near the pedicle on an oblique course (the vessels run perpendicular, on the deep surface); 7–8 cm long, up to 13 cm dissected to the obturator foramen[^flaps49]
 - Sensory: anterior obturator division along the deep surface of adductor longus to the proximal medial thigh skin[^flaps49]
 
+## Personal Prep
+![[Gracilis Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Facial reanimation: plan nerve source (cross-face graft vs masseteric) and vector; see [[Facial Paralysis (Pathology)]]
@@ -120,6 +123,9 @@ short: "[[Gracilis Flap (Procedure)]]"
 - Flap monitoring; FFMT begins to move at **~3–6 months** after neurotization [verify]
 - Facial therapy (smile training)
 
+#### Postop Plan
+![[Gracilis Flap (Procedure)#Postop Plan]]
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -138,6 +144,9 @@ short: "[[Gracilis Flap (Procedure)]]"
 - Bulky facial inset: use a segment and thin the muscle
 - Free functional muscle transfer for facial paralysis (gracilis most often) aims mainly to restore the smile, and assist speech and eating[^grabb41]
 - TUG pedicle at the anterior gracilis border ~8.5 cm below the pubis; short (~6.7 cm), artery ~2.2 mm, vein ~2.3 mm[^optechp4-28]
+
+## Attending Preferences
+![[Gracilis Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Gracilis Flap (Procedure)]]

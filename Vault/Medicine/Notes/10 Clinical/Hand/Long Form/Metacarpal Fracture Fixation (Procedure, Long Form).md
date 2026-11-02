@@ -87,6 +87,9 @@ short: "[[Metacarpal Fracture Fixation (Procedure)]]"
 
 *Sources:* [^grabb86][^optech7][^optech8]
 
+## Personal Prep
+![[Metacarpal Fracture Fixation (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Mechanism: punch? **Fight bite → assume MCP joint contamination.** Dominance, occupation.
@@ -269,6 +272,9 @@ short: "[[Metacarpal Fracture Fixation (Procedure)]]"
 - External fixator: pin-site care; staged definitive fixation or bone grafting for bone loss.
 - Serial films for alignment and union; strengthening after union.
 - Watch for: rotational malalignment, extensor lag, pin-site problems.
+
+#### Postop Plan
+![[Metacarpal Fracture Fixation (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 | Time | Plan |

@@ -150,6 +150,9 @@ short: "[[Rhinoplasty (Procedure)]]"
 
 *Anatomy sources: vascular arcade and sub-SMAS plane[^toriumi]; aesthetic lines, keystone, caudal septum, posterior septal extension, and tripod[^grabb55].*
 
+## Personal Prep
+![[Rhinoplasty (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Three components: (1) nasal aesthetics in harmony with the face, (2) emotional/psychological readiness, (3) nasal function / airway.[^grabb55]
@@ -317,6 +320,9 @@ short: "[[Rhinoplasty (Procedure)]]"
 #### Closed Rhinoplasty Protocol (OpTech P1-52)
 - Discharge after 3–4 h; head elevated; cold compresses if swollen; acetaminophen with codeine; diclofenac days 5–10 for bone edema; no antibiotics after prophylaxis; saline irrigation 10 days[^optechp1-52]
 - Internal silicone (Doyle) splints out at 2–4 days; cast off at 10 days, usually no further taping[^optechp1-52]
+
+#### Postop Plan
+![[Rhinoplasty (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Avoid nose-blowing and strenuous activity for 2–3 weeks; no glasses resting on the dorsum for 4–6 weeks; sun protection (see Postoperative Care)

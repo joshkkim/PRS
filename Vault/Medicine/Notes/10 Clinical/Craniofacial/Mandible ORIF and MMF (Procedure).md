@@ -217,6 +217,10 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 - Retromandibular vein and parotid tail lie in the retromandibular approach; **greater auricular nerve** crosses the SCM.
 - Biomechanics: under masticatory load the alveolar (superior) border is in tension and the inferior border in compression; anterior to the mental foramen the mandible is also loaded in torsion (see [[#Indications]]).
 
+## Personal Prep
+- [ ] Print CT head/face with 3D reconstructions, all views
+- [ ] 
+
 ## Setup
 #### Preop
 - CT/panorex for fracture pattern; assess occlusion and dentition; plan approach (transoral vs transcutaneous), fixation strategy (load-sharing vs load-bearing), and need for MMF.
@@ -477,6 +481,11 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 - Dental follow-up for cleaning, restoration of caries, and assessment of any tooth injured at a wire or screw site.
 - Recheck the occlusion at 2 and 6 weeks after removal; a bite that drifts signals malunion, non-union, or a missed condylar problem.
 
+#### Postop Plan
+```text
+
+```
+
 #### Notes
 https://www.youtube.com/watch?v=q97Xneijb8A&t=290s (review and add information)
 https://www.youtube.com/watch?v=E_EhDO_eB_g ("")
@@ -513,6 +522,66 @@ https://www.youtube.com/watch?v=E_EhDO_eB_g ("")
 - Tooth loss / devitalization at screw sites.[^coburn]
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps: Transoral Symphysis ORIF** | | |
+| A1. Secure the airway and turn the table | | |
+| A2. Infiltrate and prep | | |
+| A3. Open the vestibule | | |
+| A4. Expose the fracture subperiosteally | | |
+| A5. Protect the mental nerve | | |
+| A6. Prepare and reduce the fracture | | |
+| A7. Place arch bars and set the occlusion | | |
+| A8. Plate the inferior border | | |
+| A9. Add the tension band | | |
+| A10. Release and check the occlusion | | |
+| A11. Close | | |
+| A12. Angle fracture (if present) | | |
+| A13. Subcondylar fracture (open, retromandibular) | | |
+| A14. Finish | | |
+| **Steps: Arch bar application** | | |
+| B1. Confirm the target occlusion | | |
+| B2. Prepare the mouth | | |
+| B3. Contour and position the bar | | |
+| B4. Wire (Erich bar) | | |
+| B5. Screw (hybrid bar) | | |
+| B6. Place into MMF | | |
+| B7. Release to check (when plating) | | |
+| **Steps: Symphyseal Lag Screw** | | |
+| C1. Expose and reduce | | |
+| C2. Plan the trajectory | | |
+| C3. Drill the glide hole | | |
+| C4. Drill the thread hole | | |
+| C5. Countersink | | |
+| C6. Insert and compress | | |
+| C7. Second screw | | |
+| C8. Release MMF and verify | | |
+| **Steps: Arch Bar Removal** | | |
+| D1. Count the hardware | | |
+| D2. Release MMF | | |
+| D3. Remove circum-dental wires | | |
+| D4. Remove screws (hybrid bars) | | |
+| D5. Lift the bar | | |
+| D6. Debride | | |
+| D7. Examine the teeth | | |
+| D8. Confirm occlusion and opening | | |
+| D9. Finish | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 ### Dr. Humphries
 #### 2026-09-26
 - ORIF Step 7, set the occlusion: Sets the occlusion first, with 4 IMF screws (between 2nd premolar and 1st molar, and between canine and 1st premolar, clear of roots), before plating; swaps them for hybrid arch bars at the end of the case

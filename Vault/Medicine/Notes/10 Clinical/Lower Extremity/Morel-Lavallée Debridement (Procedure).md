@@ -63,6 +63,9 @@ Anatomy carried from [[Morel-Lavallée Lesion (Pathology)|Morel-Lavallee Lesion]
 > - The deep fascia and what lies under it; curette the capsule, do not breach the fascia.
 > - Fracture fixation fields: plan incisions with orthopaedics.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Confirm the diagnosis on MRI or ultrasound; assign the Mellado type.[^mellado]
@@ -193,6 +196,11 @@ Items carried from the earlier version of [[Morel-Lavallée Lesion (Pathology)|M
 
 Postoperative items carried from the earlier version of [[Morel-Lavallée Lesion (Pathology)|Morel-Lavallee Lesion]].
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Nickerson 2014 (Mayo): 79 patients, 87 lesions; recurrence 56% after aspiration, 19% nonoperative, 15% operative; aspirate >50 mL in 83% of recurrences vs 33% of non-recurrences.[^nickerson]
 
@@ -205,6 +213,49 @@ Postoperative items carried from the earlier version of [[Morel-Lavallée Lesion
 | Seroma after surgery | Continued drain output or re-collection | Keep drains and compression longer; aspirate |
 | Sclerosant reaction | Pain, inflammation after instillation | Analgesia; observe |
 | Contour deformity | Residual depression or bag | Later revision or fat grafting |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps: Bedside: Aspiration ± Sclerodesis** | | |
+| A1. Confirm the indication | | |
+| A2. Map with ultrasound | | |
+| A3. Prep and anesthetize | | |
+| A4. Aspirate | | |
+| A5. Measure and send | | |
+| A6. Apply the 50 mL rule | | |
+| A7. Consider sclerodesis | | |
+| A8. Compress | | |
+| A9. Plan the recheck | | |
+| **Steps: OR: Debridement and Dead-Space Closure** | | |
+| B1. Plan the incision | | |
+| B2. Evacuate | | |
+| B3. Remove the capsule | | |
+| B4. Debride nonviable tissue | | |
+| B5. Irrigate and control bleeding | | |
+| B6. Decide: close or treat open | | |
+| B7. Quilt the skin roof down | | |
+| B8. Drain | | |
+| B9. Treat open wounds with NPWT | | |
+| B10. Graft skin loss | | |
+| B11. Compress | | |
+| B12. Coordinate fixation | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Morel-Lavallée Debridement (Procedure, Long Form)]]

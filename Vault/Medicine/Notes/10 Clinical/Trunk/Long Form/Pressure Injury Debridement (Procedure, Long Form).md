@@ -73,6 +73,9 @@ short: "[[Pressure Injury Debridement (Procedure)]]"
 > [!warning] Structures to protect
 > - The **rectum/anal sphincter** anteriorly (deep sacral/ischial wounds can communicate) and the **sciatic nerve/gluteal vessels** in the deep buttock; relevant when debriding extensive stage 4 wounds and when planning flaps.
 
+## Personal Prep
+![[Pressure Injury Debridement (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Examine manually, not just visually: size, depth, bony prominence, bursa, proximity to the rectum, tunneling (long cotton-tip applicator). An eschar prevents staging.[^optech529]
@@ -207,6 +210,9 @@ Targets from Grabb Ch. 113 and Operative Techniques Part 5 Ch. 29; the protein f
 - Control bladder and bowel; treat spasticity medically; dietitian for positive nitrogen balance; teach drain care[^optech529]
 - ID consult for positive cultures; plan long-term IV access if needed[^optech529]
 - Hospital stay 1–2 weeks, often followed by rehabilitation or extended care[^optech529]
+
+#### Postop Plan
+![[Pressure Injury Debridement (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Graduated sitting after flap healing, starting at ~10–14 days in some protocols (Foster)[^neliganv4-16] [verify: service protocol]; seating evaluation and caregiver training in pressure relief

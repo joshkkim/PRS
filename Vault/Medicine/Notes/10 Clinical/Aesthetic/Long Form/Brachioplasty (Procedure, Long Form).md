@@ -57,6 +57,9 @@ short: "[[Brachioplasty (Procedure)]]"
 *Sources:* [^janis119] [^grabb77]
 - ⚠ **Source conflict:** MABC piercing point given as **~14 cm** proximal to the medial epicondyle (Janis) vs **~8 cm** (Grabb)[^janis119][^grabb77]
 
+## Personal Prep
+![[Brachioplasty (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Pinch test, classify type; note lymphedema history; photographs[^janis119]
@@ -108,6 +111,9 @@ short: "[[Brachioplasty (Procedure)]]"
 - Arm elevation, compression wrap or garment; drains until low output
 - Limit abduction and lifting for several weeks [verify]
 
+#### Postop Plan
+![[Brachioplasty (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Arm compression garment 4–6 weeks; elevate; no shoulder abduction beyond 90° for 4 weeks, then finger-walk up the wall daily to full extension[^optechp5-20]
 - Scar massage and silicone gel or strips[^optechp5-20]
@@ -140,6 +146,9 @@ short: "[[Brachioplasty (Procedure)]]"
 - VTE risk rises with BMI >30, resections >1500 g, long combined procedures, and hormone therapy[^michigan33]
 - Brachioplasty treats axilla-to-elbow excess; median and ulnar nerves and brachial vessels lie under the brachial fascia in the bicipital groove[^optechp5-20]
 - Excise segmentally and close as you go to avoid an open, unclosable wound[^optechp5-20]
+
+## Attending Preferences
+![[Brachioplasty (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Brachioplasty (Procedure)]]

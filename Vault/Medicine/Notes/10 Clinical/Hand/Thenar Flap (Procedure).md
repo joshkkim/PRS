@@ -91,6 +91,9 @@ long: "[[Thenar Flap (Procedure, Long Form)]]"
 
 *Sources:* [^optech45]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 ###### Stage 1
@@ -229,6 +232,11 @@ long: "[[Thenar Flap (Procedure, Long Form)]]"
 - Home desensitization program; fingertip protectors while the tip is most sensitive.[^optech45]
 - Warning signs: progressive fixed PIP flexion, dusky or black flap, spreading erythema or pain.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Melone, Beasley & Carstens 1982: 150 cases: reliable when designed and placed correctly; stiffness reflects design and selection, not the method.[^melone]
 - Rinker 2006: 19 patients aged 3–48, laterally based flap: goals met in all; MCP and PIP motion not significantly reduced; good sensory recovery; no hypertrophic or tender donor scars or contractures.[^rinker]
@@ -244,6 +252,44 @@ long: "[[Thenar Flap (Procedure, Long Form)]]"
 | **Fingertip hypersensitivity** (the commonest complaint) and **cold intolerance** | Sensitive, cold-intolerant tip | Time, reassurance, massage, desensitization, cortical retraining, **fingertip protectors**[^optech45] |
 | Hook-nail deformity | Nail curves over a shortened phalanx | Excise sterile matrix 2 mm proximal to the bone end; nail bed obliteration if troublesome[^optech45] |
 | Infection, hematoma | Erythema, purulence, swelling, throbbing | Drain; antibiotics; close with tourniquet down to prevent[^optech45] |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps: Stage 1: Creation and Inset** | | |
+| A1. Prepare the recipient bed | | |
+| A2. Position the finger | | |
+| A3. Template and mark | | |
+| A4. Exsanguinate and inflate | | |
+| A5. Raise the flap | | |
+| A6. Close the donor | | |
+| A7. Inset the flap | | |
+| A8. Check tension and hemostasis | | |
+| A9. Dress and splint | | |
+| **Steps: Stage 2: Division (~2 Weeks)** | | |
+| B1. Time it | | |
+| B2. Set up | | |
+| B3. Trial clamp (marginal flaps) | | |
+| B4. Divide the pedicle | | |
+| B5. Inset the free edge | | |
+| B6. Close the donor | | |
+| B7. Dress | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Thenar Flap (Procedure, Long Form)]]

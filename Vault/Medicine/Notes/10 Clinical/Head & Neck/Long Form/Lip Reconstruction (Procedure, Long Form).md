@@ -70,6 +70,9 @@ short: "[[Lip Reconstruction (Procedure)]]"
 
 *Sources:* [^janis44]
 
+## Personal Prep
+![[Lip Reconstruction (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm margins; measure the defect as a fraction of lip width
@@ -146,6 +149,9 @@ short: "[[Lip Reconstruction (Procedure)]]"
 - Abbe: no fixation needed to keep the mouth closed; clear then full liquid diet[^optechp3-17]
 - Karapandzic: sutures out at 7–10 days; avoid stretching the mouth until healed[^optechp3-16]
 
+#### Postop Plan
+![[Lip Reconstruction (Procedure)#Postop Plan]]
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -169,6 +175,9 @@ short: "[[Lip Reconstruction (Procedure)]]"
 - Divide lip-switch pedicles at 10–14 days; support the lower lid when using cervicofacial flaps[^grabb40]
 - >90% of lip defects follow cancer resection (mostly SCC); primary closure of >30% risks microstomia; inferior labial artery 4–13 mm from the margin[^michigan21]
 - Unlike Abbe, Estlander markings must not cross the vermilion (it becomes the new commissure); realign the white roll exactly[^optechp3-15]
+
+## Attending Preferences
+![[Lip Reconstruction (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Lip Reconstruction (Procedure)]]

@@ -67,6 +67,9 @@ short: "[[Dupuytren Fasciectomy (Procedure)]]"
 
 *Sources:* [^janis97]
 
+## Personal Prep
+![[Dupuytren Fasciectomy (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Measure MCP and PIP contracture in degrees[^janis97]
@@ -159,6 +162,9 @@ short: "[[Dupuytren Fasciectomy (Procedure)]]"
 - Thermoplastic extension splint at the first visit; **night splinting up to 3 months**; active motion by day[^janis97]
 - Hand therapy from the first visit[^janis97]
 
+#### Postop Plan
+![[Dupuytren Fasciectomy (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 | Time | Fasciectomy | PNA or CCH |
 |---|---|---|
@@ -202,6 +208,9 @@ short: "[[Dupuytren Fasciectomy (Procedure)]]"
 - Limited fasciectomy: 0–5° in 94% of MCPs vs 47% of PIPs; 73% satisfied at 6 months[^optechp6-57]
 
 - Isolate and extend one joint at a time, holding the others flexed, to reduce skin tears[^optechp6-57]
+
+## Attending Preferences
+![[Dupuytren Fasciectomy (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Dupuytren Fasciectomy (Procedure)]]

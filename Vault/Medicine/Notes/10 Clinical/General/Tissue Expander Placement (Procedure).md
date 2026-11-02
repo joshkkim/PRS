@@ -79,6 +79,9 @@ long: "[[Tissue Expander Placement (Procedure, Long Form)]]"
 > - Cheek: the **marginal mandibular nerve**: stay superficial to platysma.
 > - Breast: the mastectomy flap's subdermal plexus; the IMF.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Mark the defect, planned pocket, incision, and port location.
@@ -232,6 +235,11 @@ long: "[[Tissue Expander Placement (Procedure, Long Form)]]"
 ##### Early warning signs
 - Increased pain, redness or drainage, abnormal swelling, fever or chills → call the plastic surgery team.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Complication rates fell with experience and technique (incision choice, plane, port placement); up to **39%** in one series with unchanged final outcome; highest in genital and lower-extremity expansion.[^gs10]
 - Pediatric: premature expander removal in ~**10%** in a single-surgeon series; risk factors younger age, multiple expanders, lower extremity.[^gs10]
@@ -250,6 +258,43 @@ long: "[[Tissue Expander Placement (Procedure, Long Form)]]"
 - Bony deformation under scalp expanders → *Mgmt:* none; no permanent deformation reported, including in children.[^gs10]
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | McIntyre |
+|---|---|---|---|
+| **Setup** | | | |
+| Positioning | | | |
+| Prep & drape | | | |
+| Markings | | | |
+| Antibiotics | | | |
+| Anesthesia & local | | | |
+| Equipment & implants | | | |
+| **Steps: Operating room: Expander Placement** | | | |
+| A1. Mark | | | |
+| A2. Incise | | | |
+| A3. Dissect the pocket | | | |
+| A4. Hemostasis | | | |
+| A5. Create the port tunnel | | | |
+| A6. Prepare the expander | | | |
+| A7. Insert the expander flat | | | |
+| A8. Drain | | | |
+| A9. Close in layers | | | |
+| A10. Intraoperative fill | | | |
+| A11. Dress | | | |
+| **Steps: Bedside: Clinic Fill** | | | |
+| B1. Check readiness | | | |
+| B2. Locate the port | | | |
+| B3. Prep and access | | | |
+| B4. Fill | | | |
+| B5. Back off if ischemic | | | |
+| B6. Aspirate a seroma if present | | | |
+| B7. Withdraw, dress, record | | | |
+| **Closure** | | | |
+| Deep closure | | | |
+| Skin closure | | | |
+| Drains | | | |
+| Dressing | | | |
+| Postop orders | | | |
+
 > [!note] Sourcing
 > Service phrases distilled into [[#Steps]] and [[#Postop]] rather than attributed: `TISSUEEXPANSION` (clinic fill: port located with a magnet, accessed with a 21G butterfly, running totals per side); breast-reconstruction consult language (direct-to-implant vs staged chosen on flap quality; subpectoral ± ADM); `DCTISSUEEXPANDER` (discharge instructions for Dr. McIntyre's breast patients; a service template, not a technique preference). The second-stage exchange technique (`CFOPTETOIMPLANT`, `EXPANDERTOIMPLANT`) lives on [[Tissue Expander Exchange (Procedure)|Tissue Expander Removal - Exchange]].
 

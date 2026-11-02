@@ -89,6 +89,10 @@ long: "[[Facial Fracture ORIF (Procedure, Long Form)]]"
 
 - Buttress framework and Le Fort definitions per Grabb Ch. 35 and Janis Ch. 35.[^buttress][^janis35]
 
+## Personal Prep
+- [ ] Print CT head/face with 3D reconstructions, all views
+- [ ] 
+
 ## Setup
 #### Preop
 - Maxillofacial CT (axial/coronal/3D) to map fractures and buttresses: **degree of comminution, sagittal (palatal) component, pterygomaxillary involvement, level(s) of injury**.[^janis35]
@@ -211,6 +215,11 @@ long: "[[Facial Fracture ORIF (Procedure, Long Form)]]"
 - Service discharge teaching (`PBDCLEFORTFIX`): keep wires in place; carry wire cutters everywhere: cut the wires if vomiting and call; full liquids/puréed with protein shakes; watch for dehydration; crush pills / open capsules; ice and head elevation; sinus precautions (no nose-blowing, no straws, sneeze open-mouthed, no bending); mouth rinse 4× daily.
 - Early warning signs: worsening eye pain/proptosis/vision change (retrobulbar hematoma: emergency), malocclusion, clear rhinorrhea (CSF leak), plate exposure/drainage (infection), vomiting while wired.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Buttress-directed rigid fixation is the accepted standard for Le Fort and panfacial fractures, reflecting Manson's buttress concept.[^buttress]
 - Sequencing literature: Massenburg & Lang (*Semin Plast Surg* 2021): panfacial sequencing and pitfalls, cited by Grabb Ch. 35 (ref. 22); **accept subtle malreduction at the Le Fort I level** once mandibular base, vertical height, and AP projection are set.[^janis35]
@@ -226,6 +235,39 @@ long: "[[Facial Fracture ORIF (Procedure, Long Form)]]"
 - Dental injury / devitalized teeth → from arch-bar or buttress screws. **Management:** dental referral.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Secure the airway and baseline the eyes | | |
+| 2. Apply MMF hardware to both arches | | |
+| 3. Expose the fractures | | |
+| 4. Fix the mandible first (panfacial) | | |
+| 5. Disimpact the maxilla | | |
+| 6. Set occlusion in MMF | | |
+| 7. Restore projection: Zygomas and Arches | | |
+| 8. Rebuild the upper midface downward | | |
+| 9. Set facial width at the infraorbital rims | | |
+| 10. Repair the orbits | | |
+| 11. Close the Le Fort I level last | | |
+| 12. Release MMF and check occlusion | | |
+| 13. Nose and septum | | |
+| 14. Close and prepare for emergence | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > No attending-labeled Le Fort or panfacial **fracture** op note exists in `SmartPhrases.pdf`. `OPNOTELEFORTIII` (Humphries) is an elective Le Fort III advancement, not trauma. `CFOPMANDIBLE` is a resident template (MMF technique in [[#Steps]]); `HOPPEFACIALFX` is an exam template (in [[#Setup]]). For ZMC-specific attending deviations see [[ZMC Fracture ORIF (Procedure)|Zygomaticomaxillary Complex Fracture ORIF]].
 

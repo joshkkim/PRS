@@ -123,6 +123,10 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 > - Subscapular trunk itself: short; over-dissection toward the axillary artery risks catastrophic bleeding and loss of the entire flap's inflow.
 > - Rotator cuff and scapular stabilizers (teres major/minor, infraspinatus, subscapularis): reattach what you detach; failure produces lasting shoulder weakness.
 
+## Personal Prep
+- [ ] Print CT head/face with 3D reconstructions, all views
+- [ ] 
+
 ## Setup
 #### Preop
 - Oncologic workup and staging complete; multidisciplinary tumor board; panorex, **CT and/or MRI of the mandible** to define the bone resection; PET-CT as indicated. See [[Cutaneous Squamous Cell Carcinoma (Pathology)|Cutaneous Squamous Cell Carcinoma]] and Head and Neck Cancer.
@@ -283,6 +287,11 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 - Enteral nutrition rationale (service, `DMEBSFREEFLAP`): tube feeds are routine post-op protocol for head and neck free flaps; "tenuous intraoral incisions require oral rest… to avoid infection and intraoral wound dehiscence." Documented as oral rest, not swallowing dysfunction; length of need >90 days.
 - Scapula-specific follow-up template (`LSHHNFUSCAPULA`) tracks, by name: tracheostomy removed, feeding status, donor site healing, arm range of motion, plus a structured cranial nerve VII exam by branch (frontal, zygomatic, buccal, marginal), intraoral and dental quality, and neck contour/lymphadenopathy: a good checklist for what to document at every visit.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Flap survival: overall free-flap failure in mandibular reconstruction is <5% in modern high-volume centers, and most failing flaps are salvageable if detected early. In a 1193-flap series, overall survival was 98.8% with a 6% emergent reexploration rate.[^bui]
 - Reexploration causes: pedicle thrombosis 53%, hematoma/bleeding 30%. Venous thrombosis is more common than arterial (74% vs 26%) and has a higher salvage rate (71% vs 40%). Salvaged flaps were reexplored faster than failed flaps (4 h vs 9 h from detection, p = 0.01). Secondary vein grafting or thrombolysis did not change salvage rates compared with anastomotic revision alone.[^bui]
@@ -318,6 +327,37 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 - Scapular winging (long thoracic injury), seroma, hematoma, wound dehiscence, hypertrophic scar, chronic shoulder pain.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Marking | | |
+| 2. Ablation and defect definition (concurrent where possible) | | |
+| 3. Recipient vessel preparation | | |
+| 4. Flap elevation: Skin Paddles First | | |
+| 5. Flap elevation: Bone | | |
+| 6. Pedicle dissection to the subscapular trunk | | |
+| 7. Shape and plate in situ (the key efficiency move) | | |
+| 8. Division, transfer, inset of bone | | |
+| 9. Microvascular anastomosis | | |
+| 10. Perfusion confirmation and monitoring setup | | |
+| 11. Inset of soft tissue | | |
+| 12. Closure, drains, dressing | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > No attending-labeled scapular or head-and-neck free-flap operative phrase exists in `SmartPhrases.pdf`. The service phrases (`CFOPRADIALFOREARMFREEFLAP`, `RISKSFREEFLAP`, `FLAPCHECKINSTRUCTIONS`, `FLOORFLAPCHECKS`, `PRSFLOORFLAP`, `PBFLAPCHECK`, `DMEBSFREEFLAP`) are built into [[#Steps]] and [[#Postop]]; `LSHHNFUSCAPULA` (Dr. Humphries' scapula follow-up template) is in [[#Postop]].
 

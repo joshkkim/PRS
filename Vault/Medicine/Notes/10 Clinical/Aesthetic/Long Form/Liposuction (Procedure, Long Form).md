@@ -67,6 +67,9 @@ short: "[[Liposuction (Procedure)]]"
 
 *Sources:* [^janis118] [^grabb75]
 
+## Personal Prep
+![[Liposuction (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Stand the patient; mark areas topographically and the zones of adherence[^janis118][^grabb75]
@@ -122,6 +125,9 @@ short: "[[Liposuction (Procedure)]]"
 - Early ambulation; VTE prophylaxis per risk[^grabb75]
 - Overnight observation for >5 L[^janis118][^grabb75]
 
+#### Postop Plan
+![[Liposuction (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Walk the same day; compression garment for several weeks; mild postoperative irregularities may respond to lymphatic massage[^neliganv2-25.2][^grabb75]
 
@@ -144,6 +150,9 @@ short: "[[Liposuction (Procedure)]]"
 - Ignoring zones of adherence[^janis118]
 - Fluid overload or under-resuscitation in large volumes (see Postop)
 - Suction-assisted lipectomy uses ~1 atm (760 mm Hg) vacuum through small cannulas[^michigan33]
+
+## Attending Preferences
+![[Liposuction (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Liposuction (Procedure)]]

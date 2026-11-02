@@ -112,6 +112,10 @@ long: "[[Cranioplasty (Procedure, Long Form)]]"
 
 *Sources:* [^gs37]
 
+## Personal Prep
+- [ ] Print CT head/face with 3D reconstructions, all views
+- [ ] 
+
 ## Setup
 #### Preop
 - History: comorbidities that impair healing (irradiation, diabetes, autoimmune disease), coagulopathy, nutrition, cognitive status, tobacco, prior neurosurgery and head trauma.[^gs37]
@@ -231,6 +235,11 @@ long: "[[Cranioplasty (Procedure, Long Form)]]"
 - Follow-up with Dr. Hoppe or Dr. Humphries in Sanderson Clinic in 2 weeks.
 - Call for increased pain, redness or drainage, abnormal swelling, fever, nausea or vomiting → plastic surgery team and the ED.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Malcolm et al., meta-analysis (2018; 1,586 implants): autologous cranioplasty had significantly more reoperations than synthetic implants (OR ~1.9), driven mainly by resorption (~20%), with no significant difference in infection.[^malcolm]
 - Gordon, 500 consecutive cranioplasties (2022, as reported in Grabb): complication risk rose with lower BMI, Caucasian race, >3 previous scalp operations, long-stored autologous bone, and radiation before or after cranioplasty.[^gs37]
@@ -245,6 +254,38 @@ long: "[[Cranioplasty (Procedure, Long Form)]]"
 - Hardware malposition, contour deformity, temporal hollowing.[^optech13][^gs37] **Management:** revision; onlay implant for hollowing.
 - Revision risk nearly doubles for each failed cranioplasty.[^gs37]
 - Syndrome of the trephined persisting while cranioplasty is delayed; ongoing headache or cognitive and motor decline that reverses after repair.[^st]
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Design the incision | | |
+| 2. Incise | | |
+| 3. Elevate the scalp (pericranial onlay) | | |
+| 4. Leave the temporalis on the dura | | |
+| 5. Expose the bony margin | | |
+| 6. Trial and contour the implant | | |
+| 7. Place dural tack-up sutures | | |
+| 8. Fix the implant | | |
+| 9. Augment the scalp | | |
+| 10. Hemostasis and drain | | |
+| 11. Close the galea | | |
+| 12. Close the skin | | |
+| 13. Dress | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Cranioplasty (Procedure, Long Form)]]

@@ -123,6 +123,9 @@ On the face, think in **aesthetic subunits** and reach for **tissue expansion ea
 - Relaxed skin tension lines and aesthetic subunits set the long axis of the ellipse and the staging plan on the face.
 - Ear: skin is tightly adherent to perichondrium on the anterior helix; lesions there force an early choice between **skin-only excision with graft** and a **full-thickness wedge**.
 
+## Personal Prep
+![[Melanocytic Lesion Excision (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Review the pathology report and prior biopsy site; type, depth, margin comments. **Margin comments measurably change re-excision decisions.**[^comfere]
@@ -250,6 +253,9 @@ On the face, think in **aesthetic subunits** and reach for **tissue expansion ea
 - Steri-Strips or paper tape pulling the edges together, near-constantly, for scars prone to widening.
 - Kenalog (triamcinolone) injections every **4–6 weeks** for hypertrophic or keloid scars.
 - Scars mature over **12–18 months**.
+
+#### Postop Plan
+![[Melanocytic Lesion Excision (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Limit tension on trunk and extremity closures for several weeks; begin scar care at about 2 weeks if healed

@@ -79,6 +79,9 @@ short: "[[Thumb CMC Arthroplasty (Procedure)]]"
 
 *Sources:* [^grabb106]
 
+## Personal Prep
+![[Thumb CMC Arthroplasty (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Grind test (high specificity), lever or shift test, MP extension test[^grabb106]
@@ -155,6 +158,9 @@ short: "[[Thumb CMC Arthroplasty (Procedure)]]"
 - Thumb spica splint, then cast or orthosis for about 4–6 weeks [verify]
 - Hand therapy for motion then strengthening; pinch strength improves over months
 
+#### Postop Plan
+![[Thumb CMC Arthroplasty (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 | Time | APL suspension or LRTI | Eaton-Littler | Arthrodesis |
 |---|---|---|---|
@@ -190,6 +196,9 @@ short: "[[Thumb CMC Arthroplasty (Procedure)]]"
 - Michigan: trapeziectomy alone is as effective as trapeziectomy with ligament reconstruction or tendon interposition in comparative studies[^michigan43]
 
 - Radial artery and radial sensory branches sit in the dorsoradial approach to every TM procedure[^optech625][^optechp6-13]
+
+## Attending Preferences
+![[Thumb CMC Arthroplasty (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Thumb CMC Arthroplasty (Procedure)]]

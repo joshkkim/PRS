@@ -107,6 +107,9 @@ short: "[[Pectoralis Major Flap (Procedure)]]"
 > - Innominate/brachiocephalic vein and right ventricle in a re-do sternal debridement; sharp dissection over a previously wired sternum can enter the heart or great vessels; **have blood available and the cardiac team aware.**
 > - Female breast / nipple-areolar position and the pectoral fold; the donor deformity is real; plan the skin paddle accordingly.
 
+## Personal Prep
+![[Pectoralis Major Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm pedicle integrity (history of IMA harvest, subclavian/axillary injury); plan flap design (muscle-only vs myocutaneous; turnover vs advancement) by defect and prior cardiac surgery.
@@ -349,6 +352,9 @@ short: "[[Pectoralis Major Flap (Procedure)]]"
 - Broad-spectrum antibiotics 7–10 days in the authors' practice (contaminated field, radiated and malnourished hosts).[^optech347]
 - Neck sutures out at 2–4 weeks; longer after radiation.[^optech347]
 
+#### Postop Plan
+![[Pectoralis Major Flap (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Sternal cases: binder, no pushing, pulling, or lifting over 5–10 lb and no overhead reaching for about 6 weeks (service); Operative Techniques advises 4–6 weeks of rest, then therapy for motion, flexibility, and strength from 6 weeks[^optech51]
 - Head and neck: passive arm motion at 1–2 days, active at 7–10 days, unrestricted at 4–6 weeks[^optech347]
@@ -406,6 +412,9 @@ short: "[[Pectoralis Major Flap (Procedure)]]"
 - Mediastinitis occurs in 0.2–3% after sternotomy; muscle flaps lower mortality in deep sternal wound infection[^janis61]
 - IMA veins: ~42% are unsuitable at the fifth interspace (Shaw); many bifurcate by the third rib (90% left, 40% right)[^janis61]
 - DSWI follows 1–3% of sternotomies; check IMA patency before rectus or pectoralis turnover flaps[^michigan49]
+
+## Attending Preferences
+![[Pectoralis Major Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Pectoralis Major Flap (Procedure)]]

@@ -123,6 +123,9 @@ Sources for the callout above: [^optech7][^gs86].
 
 Sources for the callout above: [^optech6][^optech10][^optech23][^greens7].
 
+## Personal Prep
+![[Hand Fracture CRPP (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Mechanism, time since injury, dominance, occupation. Delay matters most in children, where early healing can prevent closed reduction.[^optech6]
@@ -455,6 +458,9 @@ Protocols from Operative Techniques Ch. 6, 7, 10, 23 and Green's Ch. 7; distal r
 - Serial films at each visit until union.
 - Warning signs: spreading erythema or drainage at a pin, a pin that moves, new numbness, fingers that will not move in the splint.
 
+#### Postop Plan
+![[Hand Fracture CRPP (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 | Fracture | Plan |
 |---|---|
@@ -522,6 +528,9 @@ Protocols from Operative Techniques Ch. 6, 7, 10, 23 and Green's Ch. 7; distal r
 - Prefer K-wires or intramedullary fixation over plates when they suffice[^janis76]
 - Angular malunion ≥25° → correction osteotomy (loss of motion, pseudoclaw)[^janis76]
 - CRPP: hold reduction with a towel clip; if opening, enter between lateral band and central tendon and preserve the central tendon[^michigan39]
+
+## Attending Preferences
+![[Hand Fracture CRPP (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Hand Fracture CRPP (Procedure)]]

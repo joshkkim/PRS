@@ -63,6 +63,9 @@ short: "[[Eyelid Reconstruction (Procedure)]]"
 
 *Sources:* [^janis40]
 
+## Personal Prep
+![[Eyelid Reconstruction (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Snap test and distraction test for lower lid laxity (laxity predicts ectropion)[^janis40]
@@ -152,6 +155,9 @@ short: "[[Eyelid Reconstruction (Procedure)]]"
 
 - After Hughes: antibiotic-steroid ointment with a patch for 48 h, then ointment twice daily for a week; divide at 4–6 weeks[^optechp3-22]
 
+#### Postop Plan
+![[Eyelid Reconstruction (Procedure)#Postop Plan]]
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -173,6 +179,9 @@ short: "[[Eyelid Reconstruction (Procedure)]]"
 - Local flap pivot should stay ≤90°; a narrower pedicle base (~1.5 cm) loses less effective length[^neliganv3-10]
 - Normal MRD1 3.0–4.5 mm; lateral canthal tendon sits ~2 mm above the medial, at a 10–15° upward angle[^grabb38]
 - Cutler-Beard for upper lid defects >70%; upper tarsus ~30 mm long, 7–10 mm high; consider the other eye before a Hughes (occludes vision for weeks)[^optechp3-22]
+
+## Attending Preferences
+![[Eyelid Reconstruction (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Eyelid Reconstruction (Procedure)]]

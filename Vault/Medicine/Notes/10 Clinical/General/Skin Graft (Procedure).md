@@ -104,6 +104,9 @@ long: "[[Skin Graft (Procedure, Long Form)]]"
 > - Bare cortical bone without periosteum, **tendon without paratenon**, **cartilage without perichondrium**, and **exposed hardware**: all **avascular**; granulate, flap, or dermal-substitute these first.
 > - Heavily **irradiated or infected** beds; optimize before grafting.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Confirm a clean, vascular bed: clinical (and if indicated quantitative) assessment of infection; debride and optimize first: consider [[Negative Pressure Wound Therapy (Procedure)|NPWT]] or a dermal substitute (Integra) to build granulation.
@@ -253,6 +256,11 @@ long: "[[Skin Graft (Procedure, Long Form)]]"
 - Graft slippage/rolled edges → **shear** (re-secure, re-immobilize).
 - Progressive tightening across a joint over weeks → **secondary contracture** (therapy/splinting; plan release or re-graft).
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - NPWT bolstering improves take, reduces partial loss and infection, limits bed edema, and shortens length of stay.[^gs6]
 - Patient satisfaction: FTSG preferred over STSG because of the smaller donor burden; patients prefer grafting to secondary healing for speed.[^gs6]
@@ -274,6 +282,39 @@ long: "[[Skin Graft (Procedure, Long Form)]]"
 - Dyspigmentation (hyper- or hypo-), "cobblestone/alligator-hide" mesh pattern, contour mismatch, fragility and recurrent breakdown, and (rare) graft-site malignancy in chronic wounds. *Mgmt:* sun protection, laser, excision and regraft or flap for unstable scar; biopsy nonhealing areas.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Assess the bed | | |
+| 2. Prepare the bed | | |
+| 3. Measure the defect and plan the harvest | | |
+| 4. Infiltrate the donor | | |
+| 5. Set and check the dermatome | | |
+| 6. Harvest the STSG | | |
+| 7. Mesh or pie-crust | | |
+| 8. Harvest an FTSG (alternative) | | |
+| 9. Close the FTSG donor | | |
+| 10. Inset the graft | | |
+| 11. Check for hematoma before the last sutures | | |
+| 12. Bolster | | |
+| 13. Dress the donor | | |
+| 14. Immobilize | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 ### Dr. Humphries
 #### 2026-09-26
 - Step 2, prepare the bed (pediatric): Excisional debridement with knives and scissors to bleeding tissue; hemostasis with electrocautery and topical epinephrine; advances the skin edges to the deep tissue with 3-0 PDS before grafting

@@ -55,6 +55,9 @@ long: "[[Otoplasty (Procedure, Long Form)]]"
 
 *Sources:* [^janis33]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Measure helix-to-scalp distances (upper, middle, lower third); photos
@@ -93,6 +96,11 @@ long: "[[Otoplasty (Procedure, Long Form)]]"
 - Bulky dressing; check at 1–2 days for **hematoma**
 - Headband at night for several weeks [verify: duration]
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -102,6 +110,34 @@ long: "[[Otoplasty (Procedure, Long Form)]]"
 | Suture extrusion or granuloma | Exposed suture | Remove |
 | Keloid, hypertrophic scar | | Steroid; excision |
 | Telephone or reverse telephone deformity | Uneven correction | Revision |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Fold the ear to create the desired antihelix; mark suture sites with n… | | |
+| 2. Posterior skin incision in the sulcus (conceal the scar); excise a ski… | | |
+| 3. Undermine posteriorly; expose mastoid fascia if Furnas sutures are pla… | | |
+| 4. Mustardé: full-thickness cartilage mattress sutures (not through anter… | | |
+| 5. Furnas: conchomastoid sutures after excising a crescent of postauricul… | | |
+| 6. Lobule: sutures from lobule to concha as needed | | |
+| 7. Check symmetry: helix just visible behind the antihelix from the front | | |
+| 8. Close with subcuticular 4-0 nylon; molded cotton and headband | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Otoplasty (Procedure, Long Form)]]

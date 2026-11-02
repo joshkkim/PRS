@@ -52,6 +52,9 @@ short: "[[Paramedian Forehead Flap (Procedure)]]"
 
 *Sources:* [^optech334][^janis41]
 
+## Personal Prep
+![[Paramedian Forehead Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Doppler the supratrochlear artery[^optech334]
@@ -124,6 +127,9 @@ short: "[[Paramedian Forehead Flap (Procedure)]]"
 
 - Clean suture lines with soap and saline and apply ointment twice daily for 3 days; sutures out at 7–10 days; pedicle Xeroform off at POD 3–5, then ointment until healed[^optech334]
 
+#### Postop Plan
+![[Paramedian Forehead Flap (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Avoid sun on the forehead and face for 6 months (hyperpigmentation) and temperature extremes for several months (temporary flap color change)[^optech334]
 
@@ -149,6 +155,9 @@ short: "[[Paramedian Forehead Flap (Procedure)]]"
 - Septal mucoperichondrial lining: keep a ~1.2 cm pedicle near the nasal spine for the septal branch of the superior labial artery[^neliganv3-3]
 - Brow-to-hairline ≥6.5–7 cm is usually needed for reach; confirm with a reverse Gillies maneuver[^grabb39]
 - Nasal defects >1.5–2 cm → forehead flap; dorsal nasal (Rieger) flap handles up to ~2.5 cm; bevel the flap edges outward ~45°[^michigan20]
+
+## Attending Preferences
+![[Paramedian Forehead Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Paramedian Forehead Flap (Procedure)]]

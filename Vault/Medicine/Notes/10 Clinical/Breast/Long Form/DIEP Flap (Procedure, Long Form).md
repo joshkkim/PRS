@@ -78,6 +78,9 @@ short: "[[DIEP Flap (Procedure)]]"
 - Venous drainage / congestion: the deep system (DIEV) is primary, but the superficial inferior epigastric vein (SIEV) may dominate: if the flap congests, a second (superficial) venous anastomosis is added (options: second/retrograde IM vein, DIEV branch, axillary vein, or a cephalic turn-down).[^janis] Alternate outflow when the IMV is unusable: cephalic or external jugular vein.[^grabb68]
 - Donor site: the anterior rectus sheath is closed primarily (± mesh); the **umbilicus** is re-inset; **abdominal donor drains** manage dead space.
 
+## Personal Prep
+![[DIEP Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - CT angiography (CTA) of the abdomen/pelvis maps perforators (dominant row, caliber, intramuscular course) and can shorten operative time; routine for many surgeons, though some (e.g., Chevray) use no imaging.[^svc_plan][^grabb68][^ot22] A CTA is obtained at the preoperative visit on this service.
@@ -263,6 +266,9 @@ short: "[[DIEP Flap (Procedure)]]"
 - No strenuous activity/heavy lifting ×6 weeks; recovery ~2–3 months.[^janis]
 - Revision / symmetry / dog-ear / nipple reconstruction at **≥3 months**.[^ot22]
 - After a **washout:** wound checks, drain logging, culture-directed antibiotics, and follow-up for re-collection.
+
+#### Postop Plan
+![[DIEP Flap (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Early ambulation; abdominal binder; avoid heavy lifting and core strain for about 6 weeks [verify: service protocol]

@@ -70,6 +70,10 @@ Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid
 
 - Midline nasal tracts can reach the cranial base through the cribriform plate, crista galli, foramen cecum, or nasofrontal junction.[^optech819]
 
+## Personal Prep
+- [ ] Print CT head/face with 3D reconstructions, all views
+- [ ] 
+
 ## Setup
 #### Preop
 - History: when first noticed; growth; change with crying or infection; **bleeding, expressed fluid, overlying erythema** (rupture or sinus tract); visual symptoms; for nasal lesions, drainage, a hair from a pit, or meningitis. Full list on [[Dermoid Cyst (Pathology)#Presentation|Dermoid Cyst]].
@@ -235,6 +239,11 @@ Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid
 ##### Transcranial resection
 - ICU care and transfusion are planned in advance; neurosurgery co-manages.[^optech819]
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Recurrence is rare after complete excision; 1 of 49 in the Mayo series.[^pryor]
 - Intracranial extension: 4% of an unselected pediatric head-and-neck cohort; site-specific rates on [[Dermoid Cyst (Pathology)#Classification|Dermoid Cyst]].[^pryor][^overland]
@@ -254,6 +263,50 @@ Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid
 | Lacrimal gland injury | Dry eye or lacrimal fistula | Ophthalmology |
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps: Lateral Brow Dermoid Excision** | | |
+| A1. Confirm the site | | |
+| A2. Mark the incision | | |
+| A3. Infiltrate | | |
+| A4. Prep, drape, time out | | |
+| A5. Incise skin | | |
+| A6. Divide orbicularis | | |
+| A7. Dissect circumferentially | | |
+| A8. Free the deep surface last | | |
+| A9. Deliver en bloc | | |
+| A10. Inspect the bony fossa | | |
+| A11. Hemostasis | | |
+| A12. Close in layers | | |
+| A13. Dress | | |
+| **Steps: Nasal Dermoid Sinus Cyst** | | |
+| B1. Confirm the plan from imaging | | |
+| B2. Design the nasal incision | | |
+| B3. Dissect the cyst to its stalk | | |
+| B4. Frozen section of the stalk (uncertain cases) | | |
+| B5. Bicoronal incision | | |
+| B6. Raise the scalp flap and pericranial flap | | |
+| B7. Craniotomy | | |
+| B8. Keystone osteotomy | | |
+| B9. Excise the tract | | |
+| B10. Repair the cranial base | | |
+| B11. Replace the bone | | |
+| B12. Close | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 ### Dr. Humphries
 #### 2026-09-28
 - Track A, Step 2, mark the incision: Places the incision just above or just below the eyebrow, never within it, a mid-brow scar widens and notches the brow line

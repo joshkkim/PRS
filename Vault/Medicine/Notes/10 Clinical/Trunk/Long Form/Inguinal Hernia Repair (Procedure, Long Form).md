@@ -44,6 +44,9 @@ short: "[[Inguinal Hernia Repair (Procedure)]]"
 - Indirect hernia: through the internal ring, lateral to the inferior epigastric vessels, within the cord; direct: through Hesselbach's triangle, medial to them; femoral: below the inguinal ligament, medial to the femoral vein [verify]
 - Nerves at risk: ilioinguinal (on the cord, under the external oblique), iliohypogastric (above the cord, on the internal oblique), genital branch of the genitofemoral (with the cord) [verify]
 
+## Personal Prep
+![[Inguinal Hernia Repair (Procedure)#Personal Prep]]
+
 ## Operative Technique
 #### Adult Open Repair
 *Tension-free mesh*
@@ -138,6 +141,9 @@ short: "[[Inguinal Hernia Repair (Procedure)]]"
 ## Postoperative Care
 - Usually same-day discharge; oral analgesia; check the scrotum for hematoma and both testes in position [verify]
 
+#### Postop Plan
+![[Inguinal Hernia Repair (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Walking immediately; avoid heavy lifting for a few weeks after adult mesh repair [verify: duration per attending]; children resume normal activity as tolerated [verify]
 
@@ -150,6 +156,9 @@ short: "[[Inguinal Hernia Repair (Procedure)]]"
 - Avoid mesh ripples and wide suture gaps (internal herniation, incarceration)[^grabb109]
 - Porcine submucosa mesh recurs 30–39% in contaminated fields vs 0–5% in clean ones; most pediatric surgeons repair inguinal hernias when found[^michigan49]
 - Evaluate metabolic and hematologic status first; minimally invasive release incises the external oblique ~1.5 cm lateral to the linea semilunaris[^flaps18]
+
+## Attending Preferences
+![[Inguinal Hernia Repair (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Inguinal Hernia Repair (Procedure)]]

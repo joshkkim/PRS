@@ -73,6 +73,9 @@ long: "[[DermaClose Placement (Procedure, Long Form)]]"
 > - Skin under each anchor: the failure point of the device.
 > - Exposed bone, tendon, neurovascular structures in the wound base; keep them covered while the edges come together.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Assess wound dimensions (transverse gap) and trend since the last adjustment.
@@ -164,6 +167,11 @@ long: "[[DermaClose Placement (Procedure, Long Form)]]"
 - Keep anchors/skin clean and dry; check skin under anchors for ischemia/tearing.
 - Trend gap size; plan next exchange; escalate for infection, skin compromise, or signs of raised intra-abdominal pressure.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - May et al. 2022 (UMMC, 3 pediatric patients): tibial and scalp avulsion wounds from 6 × 5 cm to 15 × 8 cm closed in **10–36 days** with **1–3 reapplications**; no device-related adverse events.[^may]
 - Baird et al. 2010: first report of an external skin-closure system for a giant omphalocele; closed without grafting. [verify: the defect reduction "8.5 → 4.5 cm over 3 weeks"; abstract not re-checked this run.][^baird]
@@ -179,6 +187,37 @@ long: "[[DermaClose Placement (Procedure, Long Form)]]"
 - In the UMMC pediatric series, no device-related adverse events occurred.[^may] Evidence in children remains **limited**.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Confirm the wound is ready | | |
+| 2. Release the controller and remove the line | | |
+| 3. Assess and triage each anchor | | |
+| 4. Measure and prepare the wound | | |
+| 5. Undermine the adjacent skin | | |
+| 6. Place new anchors | | |
+| 7. Thread the tension line | | |
+| 8. Attach and set the controller | | |
+| 9. Check perfusion | | |
+| 10. Dress and document | | |
+| 11. Close when the edges meet | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 > [!note] Context
 > The UMMC pediatric algorithm in [[#Indications]] comes from a paper whose authors include Drs. Arnold, Hoppe, and McIntyre (May et al. 2022). It is a published service algorithm, not an individual attending's deviation.
 

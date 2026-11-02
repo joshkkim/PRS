@@ -67,6 +67,9 @@ There are **no absolute contraindications** in a true emergency (site can be cha
 > - Artery: pulsatile, thick-walled, non-compressible.
 > - Confirm vessel identity before the needle, and again (wire in vein) before the dilator.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Consent and verify indication/site; review imaging and prior access/stenosis.
@@ -192,6 +195,11 @@ There are **no absolute contraindications** in a true emergency (site can be cha
 - Maintenance bundle: scrub the hub before every access; sterile technique for dressing changes; **CHG-impregnated dressing**, changed on schedule or when soiled or loose; aseptic tubing changes.
 - Removal: see [[Line Removal (Procedure)|Line Removal]]: supine/Trendelenburg, Valsalva or end-expiration during withdrawal, pressure, occlusive dressing, inspect the tip for completeness.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Keystone ICU (Pronovost 2006) implemented the five insertion measures across Michigan ICUs and reduced median CLABSI rates from 2.7 to **0 per 1000 catheter-days**, sustained up to 18 months.[^pronovost]
 - Real-time ultrasound for IJ access raises first-pass success and reduces carotid puncture, hematoma, and pneumothorax compared with landmarks.[^karakitsos]
@@ -214,6 +222,39 @@ There are **no absolute contraindications** in a true emergency (site can be cha
 ##### Thrombotic
 - Catheter-associated **DVT**, fibrin sheath, catheter occlusion → arm/neck swelling, lumens that flush but will not draw. *Mgmt:* duplex; anticoagulation; line removal when no longer needed.
 - Central vein stenosis (esp. subclavian) → loss of future dialysis access; prevent by site choice.
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Confirm the site with a pre-scan | | |
+| 2. Position for the vein, not the operator | | |
+| 3. Gown, prep, and drape | | |
+| 4. Prepare the kit | | |
+| 5. Anesthetize | | |
+| 6. Puncture under real-time ultrasound | | |
+| 7. Pass the guidewire | | |
+| 8. Confirm the wire is in the vein | | |
+| 9. Nick the skin and dilate | | |
+| 10. Insert the catheter and remove the wire | | |
+| 11. Aspirate and flush every lumen | | |
+| 12. Secure and dress | | |
+| 13. Confirm tip position and exclude pneumothorax | | |
+| 14. Document | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Central Line Placement (Procedure, Long Form)]]

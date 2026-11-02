@@ -93,6 +93,9 @@ long: "[[Hardware Removal (Procedure, Long Form)]]"
 > - Hand/wrist: **digital neurovascular bundles**, flexor/extensor tendons (hardware and pins tether tendons; removal can precipitate rupture or improve gliding), radial sensory nerve at the wrist.
 > - Chest/spine: dura/spinal cord (spinal hardware), pleura, great vessels (sternal wires).
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - History: original operation (what, when, by whom), the specific complaint (pain vs cold sensitivity vs drainage vs cosmetic), fevers/drainage, prior infections, smoking (predicts bone-flap failure[^korhonen]).
@@ -248,6 +251,11 @@ long: "[[Hardware Removal (Procedure, Long Form)]]"
 - Nerve deficit: new numbness/weakness → document, expectant management for neurapraxia.
 - Bone-flap failure: progressive contour depression/mobility after autologous cranioplasty → imaging, plan alloplast[^korhonen].
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Overall removal rate low; routine removal not indicated. In a 2-year maxillofacial series, ~10% of miniplates were removed, chiefly for infection/dehiscence despite prophylactic antibiotics; arguing against routine removal[^mosbah]. A national-consultant survey found routine removal uncommon overall, though ~46% routinely removed mandibular angle plates (with third-molar extraction) for infection risk; policy tracked experience, and the most experienced removed least[^thoren].
 - Pediatric cranial metal migrates. Experimentally, 28% of microplates translocated completely intracranially by skeletal maturity, with histologic indentation of underlying brain[^yubartlett]; corroborating human case reports[^kosaka]. Resorbable PLLA-PGA fixation in 1883 infants: infection 0.2%, device instability 0.3%, foreign-body reaction 0.7%, device-related reoperation 0.3%[^eppley2004]; an earlier 100-patient/912-plate series had only screws removed for palpability, all with complete resorption and normal healing[^eppley1997].
@@ -266,6 +274,39 @@ long: "[[Hardware Removal (Procedure, Long Form)]]"
 - Wound dehiscence / contour deformity / unmet expectation → the original symptom (e.g., pain) may persist even after technically complete removal; consent for this up front.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Reconfirm the inventory and mark | | |
+| 2. Infiltrate and incise through the old scar | | |
+| 3. Dissect to the construct in a controlled plane | | |
+| 4. Unroof and expose every screw head | | |
+| 5. Remove the screws | | |
+| 6. Lift the plate, or liberate the device | | |
+| 7. Wires, K-wires, and pins | | |
+| 8. Manage the stripped or buried screw: Expect at Least One | | |
+| 9. Cultures, debridement, and dead space: Infected Fields | | |
+| 10. Assess the bone before you close | | |
+| 11. Refix or accept the defect | | |
+| 12. Reconcile the count: The Safety Step | | |
+| 13. Irrigate, hemostasis, closure | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 ### Dr. Hoppe
 #### 2026-09-19
 - Step 3, dissect to the construct (cranial distractors): Elevates the scalp off the distractor bluntly rather than sharply, working down onto the device before identifying the footplates

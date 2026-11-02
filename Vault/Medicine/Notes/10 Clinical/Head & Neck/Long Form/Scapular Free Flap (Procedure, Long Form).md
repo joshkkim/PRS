@@ -127,6 +127,9 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 > - Subscapular trunk itself: short; over-dissection toward the axillary artery risks catastrophic bleeding and loss of the entire flap's inflow.
 > - Rotator cuff and scapular stabilizers (teres major/minor, infraspinatus, subscapularis): reattach what you detach; failure produces lasting shoulder weakness.
 
+## Personal Prep
+![[Scapular Free Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Oncologic workup and staging complete; multidisciplinary tumor board; panorex, **CT and/or MRI of the mandible** to define the bone resection; PET-CT as indicated. See [[Cutaneous Squamous Cell Carcinoma (Pathology)|Cutaneous Squamous Cell Carcinoma]] and Head and Neck Cancer.
@@ -293,6 +296,9 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 
 #### Notes
 - **Marjolin ulcer** (SCC in a chronic wound/burn scar) — mean latency **29 years**; up to **32%** nodal disease at presentation.
+
+#### Postop Plan
+![[Scapular Free Flap (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Immobilize the shoulder 1 week; start careful range of motion, then shoulder girdle strengthening at 2–3 weeks; donor healing takes 3–4 weeks[^optechp3-12]

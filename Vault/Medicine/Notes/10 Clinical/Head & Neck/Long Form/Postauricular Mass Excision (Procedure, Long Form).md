@@ -56,6 +56,9 @@ short: "[[Postauricular Mass Excision (Procedure)]]"
 - Postauricular muscles and mastoid periosteum lie deep to the subcutaneous plane.
 - Epidermoid cyst: originates from the **hair follicle, not the sebaceous gland**; lined by stratified squamous epithelium, filled with keratin ("cheesy" debris and odor), often with a **central punctum**. Rupture incites foreign-body inflammation and predisposes to recurrence.[^gs24]
 
+## Personal Prep
+![[Postauricular Mass Excision (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Ultrasound review: a well-circumscribed, ovoid, avascular subcutaneous lesion favors epidermoid cyst; calcification or heterogeneity suggests pilomatrixoma; a tract suggests a branchial anomaly. [verify: these ultrasound descriptors came from an index-case report and general teaching, not a textbook source: correlate with exam and histology.]
@@ -164,6 +167,9 @@ short: "[[Postauricular Mass Excision (Procedure)]]"
 - Start ~2 weeks once healed: SPF ≥30, massage, silicone gel or sheeting 3–4 months; scars mature over 12–18 months.
 
 - Branchial anomaly excision: same-day discharge, keep dry, antibiotics only if infected at surgery; review at 10–14 days for histology and subcuticular Prolene removal; clinic at 3 months[^optechp8-46]
+
+#### Postop Plan
+![[Postauricular Mass Excision (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Normal activity; avoid pressure on the incision while sleeping for a week [verify]

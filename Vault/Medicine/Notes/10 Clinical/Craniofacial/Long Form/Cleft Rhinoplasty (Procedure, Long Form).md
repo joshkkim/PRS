@@ -81,6 +81,9 @@ short: "[[Cleft Rhinoplasty (Procedure)]]"
 
 *Sources:* [^gs22][^janis115]
 
+## Personal Prep
+![[Cleft Rhinoplasty (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Standardized photography and aesthetic and functional analysis: AP dorsal lines and deviation pattern (C-, reverse-C-, S-shaped), tip definition and projection, basal view for tip and nostril symmetry, alar base width, alar retraction or hooding (`LSHRHINOANALYSIS`).
@@ -242,6 +245,9 @@ short: "[[Cleft Rhinoplasty (Procedure)]]"
 - Final result ~12 months as edema resolves; **revision is common** in cleft rhinoplasty.
 
 - Nasal splint for 7–8 days[^optechp8-15]
+
+#### Postop Plan
+![[Cleft Rhinoplasty (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - No heavy exercise for 2–3 weeks and no eyeglasses on the nose for 4–5 weeks[^optechp8-15]

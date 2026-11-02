@@ -108,6 +108,9 @@ Level-by-level function and the FDS-tenodesis figure are from Green's Ch. 49 and
 
 Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^greens49]
 
+## Personal Prep
+![[Revision Amputation (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 ###### Consult: What to Establish Before You Walk Over
@@ -351,6 +354,9 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 - A pinpoint spot that sends an electric shock when brushed → neuroma.
 - Neighboring fingers that will not fully bend → quadriga.
 
+#### Postop Plan
+![[Revision Amputation (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Hand therapy for desensitization, stump contouring, and early motion; early motion prevents stiffness[^optechp6-03]
 
@@ -414,6 +420,9 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 - Static 2PD after revision amputation averages ~3.8 mm; the terminal tendon inserts ~1.2 mm proximal to the germinal matrix[^optechp6-03]
 
 - Gather all instruments and dressings before starting (often done in the ED or clinic)[^optechp6-03]
+
+## Attending Preferences
+![[Revision Amputation (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Revision Amputation (Procedure)]]

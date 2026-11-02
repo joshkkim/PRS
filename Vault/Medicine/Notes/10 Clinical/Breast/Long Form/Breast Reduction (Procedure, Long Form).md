@@ -102,6 +102,9 @@ short: "[[Breast Reduction (Procedure)]]"
 
 *Anatomy sources: footprint, pedicle vessels, and innervation[^grabb63].*
 
+## Personal Prep
+![[Breast Reduction (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: current and desired bra size; symptom type and duration; specialized bras; rashes needing treatment; exercise limitation; paresthesias; distress; conservative measures tried (PT, analgesics, weight loss); spinal radiographs; medications (immunosuppression, contraception, steroids, anticoagulants, supplements); smoking/drugs; parity and future pregnancy plans; weight stable ≥6 months.[^grabb63]
@@ -284,6 +287,9 @@ short: "[[Breast Reduction (Procedure)]]"
 - Call for fever >100.4 °F, significant swelling or pain, or bleeding not stopped by 10 minutes of pressure.
 
 - Mostly outpatient; free nipple graft bolster stays until the 10–14 day visit, then a protective dressing for 2 more weeks[^optechp4-09]
+
+#### Postop Plan
+![[Breast Reduction (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Supportive surgical or wireless sports bra at all times except showering for 4–6 weeks; underwire once the incisions have healed[^optechp4-09]

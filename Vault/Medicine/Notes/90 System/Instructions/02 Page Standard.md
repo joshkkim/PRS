@@ -16,9 +16,11 @@ Reader: a resident on a phone right before a case or consult. Most important inf
 - Workup ends with `#### Differential`
 - Management may end with `#### Outcomes`
 
-**Procedure:** Indications · Contraindications · Anatomy · Setup · Steps · Pitfalls · Postop · Complications · Attending Preferences · Related · Sources
+**Procedure:** Indications · Contraindications · Anatomy · Personal Prep · Setup · Steps · Pitfalls · Postop · Complications · Attending Preferences · Related · Sources
 - Indications may end with `#### Decision Making` (choosing this operation over alternatives)
+- Personal Prep: your own checklist for the case (`- [ ]` items), written by you, never filled by intake or Claude except the craniofacial skeletal line `- [ ] Print CT head/face with 3D reconstructions, all views`
 - Setup subsections: `#### Preop`, `#### Equipment`, `#### OR` and/or `#### Bedside`
+- Postop contains `#### Postop Plan`: a copy-paste plan inside a ```` ```text ```` block (Obsidian shows a copy button), written by you; it sits after the postop bullets and before `#### Outcomes`
 - Postop may end with `#### Outcomes`
 
 **Consult:** Urgency · History · Exam · Workup · Decision · Procedure · Supplies · Dispo & Follow-up · Note Template · Attending Preferences · Related · Sources
@@ -47,7 +49,7 @@ Use `####` for subsections, `#####` for a further level only when needed.
 ## Long Form
 The long form is the textbook-depth version: a resident who studies it the night before should be able to do the operation, run the consult, or manage the condition without opening another book. Same writing rules (bullets, numbers, no filler), but completeness wins over brevity.
 
-**Procedure (Long Form):** Overview · Indications · Contraindications · Anatomy · Preoperative Planning · Equipment · Anesthesia and Positioning · Operative Technique · Intraoperative Problems · Closure and Dressing · Postoperative Care · Rehabilitation · Complications · Outcomes · Pearls · Attending Preferences · Related · Sources
+**Procedure (Long Form):** Overview · Indications · Contraindications · Anatomy · Personal Prep (embedded) · Preoperative Planning · Equipment · Anesthesia and Positioning · Operative Technique · Intraoperative Problems · Closure and Dressing · Postoperative Care · Rehabilitation · Complications · Outcomes · Pearls · Attending Preferences · Related · Sources
 
 **Pathology (Long Form):** Overview · Epidemiology · Pathophysiology · Anatomy · Embryology · Classification · Presentation · Physical Exam · Workup · Differential · Nonoperative Management · Operative Management · Complications · Prognosis · Special Populations · Pearls · Attending Preferences · Related · Sources
 
@@ -68,6 +70,7 @@ What "complete" means for a long form:
 - **Pathology long forms:** every classification in full, the treatment algorithm, nonoperative and operative options with indications for each
 - **Consult long forms:** the phone script, the exact exam, decision thresholds, the full bedside procedure, medications with doses (sourced), documentation
 - Every book in `source` contributes; every fact on the short form appears here with the same footnote; archived pre-2026-11 content is folded in where still correct
+- Personal Prep, `#### Postop Plan` (end of Postoperative Care) and Attending Preferences are embeds from the short form, never copies
 
 ## Steps
 - Numbered list; one short line per step, imperative ("Incise the TCL on its ulnar side")
@@ -91,6 +94,17 @@ What "complete" means for a long form:
 ## Attending Preferences
 ```markdown
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | Davis |
+|---|---|---|---|
+| **Setup** | | | |
+| Positioning | Prone, horseshoe | | |
+| … | | | |
+| **Steps: Open Release** | | | |
+| A1. Mark the incision | | | |
+| **Closure** | | | |
+| Skin closure | | 4-0 Monocryl | |
+| Drains | | 15 Fr Blake | |
 ### Dr. Hoppe
 #### 2026-11-05
 - Step 4: 1.5 mm plate at the ZM buttress instead of 2.0
@@ -98,6 +112,8 @@ What "complete" means for a long form:
 #### 2026-09-27
 - …
 ```
+- Procedure pages open with `### By Step`: rows are the setup items (Positioning, Prep & drape, Markings, Antibiotics, Anesthesia & local, Tourniquet, Equipment & implants), every numbered step (`A1.` = track A step 1), and closure items (Deep closure, Skin closure, Drains, Dressing, Splint, Postop orders); columns are Hoppe, Humphries and the page's other attendings
+- A cell holds the short version ("4-0 Monocryl SQ"); the dated bullet under `### Dr. Name` holds the detail and the source date. Add a column for a new attending; regenerate rows after renumbering steps (`tools/vault-reorg/add_case_sections.py` adds a table only where none exists)
 - One `###` per attending, alphabetical; one `####` per date, newest first
 - Each bullet names the step or setup item it changes
 - Update the `attendings` property when adding a new attending

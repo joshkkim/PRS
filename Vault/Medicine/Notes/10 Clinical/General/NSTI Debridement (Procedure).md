@@ -95,6 +95,9 @@ long: "[[NSTI Debridement (Procedure, Long Form)]]"
 > - Tendons/joint capsule: cover exposed vital structures early (dermal template/flap) to prevent desiccation.
 > - Testes (Fournier): orchiectomy only for a nonviable testis; otherwise protect from desiccation in **subcutaneous thigh pouches**.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Recognize it: pain out of proportion, rapidly advancing erythema/edema beyond marked borders, systemic toxicity (tachycardia, hypotension, fever or hypothermia), bullae, skin necrosis, crepitus, anesthesia of overlying skin.
@@ -248,6 +251,11 @@ long: "[[NSTI Debridement (Procedure, Long Form)]]"
 - Physical/occupational therapy for range of motion and to prevent contracture; prolonged OT for hand involvement;[^janis95] scar management (pressure garments) once healed; staged revision for contracture/contour.
 - Early warning signs to teach: returning fever, increasing pain, foul/dishwater drainage, spreading redness, graft/dressing changes in color → **return immediately**.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Debridement timing is the dominant survival factor; early complete debridement (and planned re-looks) is repeatedly the strongest modifiable predictor of survival across NSTI series.
 - Acellular fish skin: in a comparative study on STSG donor sites, fish skin halved healing time (68 → 32 days) and reduced donor-site infection (60% → 0%) with lower pain, at higher material cost.[^badois] Reviews report AFS improves healing rates/amputation-free outcomes in diabetic foot ulcers with no mammalian-derived transmission risk.[^afs]
@@ -264,6 +272,41 @@ long: "[[NSTI Debridement (Procedure, Long Form)]]"
 - Death → mortality ranges 9–75%,[^janis95] markedly higher with delayed debridement and with Vibrio/clostridial disease.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Confirm the diagnosis through a test incision | | |
+| 2. Extend the incision along the disease | | |
+| 3. Excise necrotic skin and subcutaneous fat | | |
+| 4. Excise necrotic fascia | | |
+| 5. Assess and debride muscle; release compartments | | |
+| 6. Identify and protect neurovascular structures | | |
+| 7. Send cultures | | |
+| 8. Irrigate | | |
+| 9. Hemostasis | | |
+| 10. Temporize: No Primary Closure | | |
+| 11. Planned re-look every 24–48 h | | |
+| 12. Prepare the wound bed for reconstruction | | |
+| 13. Dermal template (Integra) over a poor or undermined bed | | |
+| 14. Split-thickness skin graft onto the vascularized bed | | |
+| 15. Flap for exposed bone, tendon without paratenon, joint, or hardware | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 ### Dr. Hoppe
 #### 2026-09-26
 - Step 8, irrigate: Pulse lavage with normal saline and bacitracin after excisional debridement with scissors and curettes

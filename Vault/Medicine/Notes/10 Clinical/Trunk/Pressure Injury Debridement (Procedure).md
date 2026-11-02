@@ -68,6 +68,9 @@ long: "[[Pressure Injury Debridement (Procedure, Long Form)]]"
 > [!warning] Structures to protect
 > - The **rectum/anal sphincter** anteriorly (deep sacral/ischial wounds can communicate) and the **sciatic nerve/gluteal vessels** in the deep buttock; relevant when debriding extensive stage 4 wounds and when planning flaps.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Examine manually, not just visually: size, depth, bony prominence, bursa, proximity to the rectum, tunneling (long cotton-tip applicator). An eschar prevents staging.[^optech529]
@@ -185,6 +188,11 @@ Targets from Grabb Ch. 113 and Operative Techniques Part 5 Ch. 29; the protein f
 - After flap closure: leave the dressing 48 hours; 1–2 weeks' admission, often followed by rehabilitation or extended care.[^optech529]
 - Warning signs: increasing drainage, odor, or fever (persistent infection); wound-edge separation (early recurrence or flap failure); saturated dressing or hypotension (bleeding).
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Grabb Ch. 113: osteomyelitis and HbA1c elevation independently predict reconstructive failure; no recurrence difference among muscle, musculocutaneous, and fasciocutaneous flaps; NPWT evidence is low quality overall, with better data for NPWTi-d.[^grabb113]
 
@@ -200,6 +208,37 @@ Targets from Grabb Ch. 113 and Operative Techniques Part 5 Ch. 29; the protein f
 | Fistula | Rectal or urethral communication in deep wounds | Colorectal/urology; diversion |
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Time out, antibiotics, position | | |
+| 2. Prep and drape | | |
+| 3. Probe and measure | | |
+| 4. Stain the cavity | | |
+| 5. Infiltrate | | |
+| 6. Excise eschar and necrotic soft tissue | | |
+| 7. Excise the bursa | | |
+| 8. Ostectomy | | |
+| 9. Send cultures and pathology | | |
+| 10. Irrigate | | |
+| 11. Hemostasis | | |
+| 12. Interim coverage | | |
+| 13. Plan the next stage | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 ### Dr. Hoppe
 #### 2026-09-28
 - Step 10, irrigate: Pulse lavage with normal saline and bacitracin, after excisional debridement with scissors and curettes

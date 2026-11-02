@@ -58,6 +58,9 @@ long: "[[De Quervain Release (Procedure, Long Form)]]"
 
 *Sources:* [^grabb91][^optech44]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Confirm the diagnosis: tenderness over the radial styloid, Finkelstein, Eichhoff, WHAT; the **EPB entrapment test** predicts a separate EPB tunnel.[^grabb91]
@@ -157,6 +160,11 @@ long: "[[De Quervain Release (Procedure, Long Form)]]"
 - Return to baseline function in ~4–6 weeks [verify: timeline].
 - Early warning: dorsoradial numbness or exquisite point tenderness at the scar = **SBRN irritation or neuroma**.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Release success >90% (Grabb Ch. 91 refs 36–37).[^grabb91]
 - Scheller 2009: 94 consecutive releases: 100% symptom resolution; 6 perioperative complications (1 superficial infection, 1 delayed healing, **4 transient radial sensory nerve lesions**); *Int Orthop.* 2009;33:1301–1303, as printed in Operative Techniques ref 7.[^optech44]
@@ -173,6 +181,39 @@ long: "[[De Quervain Release (Procedure, Long Form)]]"
 | Recurrence | Symptoms return | Reassess the differential (CMC arthritis, intersection syndrome, Wartenberg's) |
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Mark | | |
+| 2. Anesthetize and exsanguinate | | |
+| 3. Incise the skin | | |
+| 4. Find the nerve before anything else | | |
+| 5. Retract the right way | | |
+| 6. Expose the first compartment | | |
+| 7. Release on the dorsal edge | | |
+| 8. Inspect the tendons | | |
+| 9. Find and release the EPB subcompartment | | |
+| 10. Test the release | | |
+| 11. Manage instability | | |
+| 12. Close | | |
+| 13. Splint | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > No de Quervain's release phrase in `SmartPhrases.pdf`. [verify with attending] incision (chevron, transverse, or longitudinal), tourniquet vs wide-awake, closure.
 

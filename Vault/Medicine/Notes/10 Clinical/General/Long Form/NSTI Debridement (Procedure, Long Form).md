@@ -103,6 +103,9 @@ short: "[[NSTI Debridement (Procedure)]]"
 > - Tendons/joint capsule: cover exposed vital structures early (dermal template/flap) to prevent desiccation.
 > - Testes (Fournier): orchiectomy only for a nonviable testis; otherwise protect from desiccation in **subcutaneous thigh pouches**.
 
+## Personal Prep
+![[NSTI Debridement (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Recognize it: pain out of proportion, rapidly advancing erythema/edema beyond marked borders, systemic toxicity (tachycardia, hypotension, fever or hypothermia), bullae, skin necrosis, crepitus, anesthesia of overlying skin.
@@ -268,6 +271,9 @@ short: "[[NSTI Debridement (Procedure)]]"
 - Dressing changes daily or every other day; in the OR under sedation or anesthesia when large or painful[^optechp7-23]
 - Keep wound surfaces moist; elevate the limb; splint for comfort[^optechp7-23]
 - Treat "the whole patient, not the hole in the patient": medical optimization, nutrition, rehabilitation[^optechp7-23]
+
+#### Postop Plan
+![[NSTI Debridement (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Splint and elevate; therapy for range of motion as wounds allow; plan physical rehabilitation early[^optechp7-23]

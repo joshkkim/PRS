@@ -73,6 +73,9 @@ long: "[[DIEP Flap (Procedure, Long Form)]]"
 - Venous drainage / congestion: the deep system (DIEV) is primary, but the superficial inferior epigastric vein (SIEV) may dominate: if the flap congests, a second (superficial) venous anastomosis is added (options: second/retrograde IM vein, DIEV branch, axillary vein, or a cephalic turn-down).[^janis] Alternate outflow when the IMV is unusable: cephalic or external jugular vein.[^grabb68]
 - Donor site: the anterior rectus sheath is closed primarily (± mesh); the **umbilicus** is re-inset; **abdominal donor drains** manage dead space.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - CT angiography (CTA) of the abdomen/pelvis maps perforators (dominant row, caliber, intramuscular course) and can shorten operative time; routine for many surgeons, though some (e.g., Chevray) use no imaging.[^svc_plan][^grabb68][^ot22] A CTA is obtained at the preoperative visit on this service.
@@ -259,6 +262,11 @@ long: "[[DIEP Flap (Procedure, Long Form)]]"
 - Revision / symmetry / dog-ear / nipple reconstruction at **≥3 months**.[^ot22]
 - After a **washout:** wound checks, drain logging, culture-directed antibiotics, and follow-up for re-collection.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Autologous reconstruction gives higher long-term patient satisfaction than implant-based reconstruction (Grabb Ch. 68 refs 3–5; Hu et al., *PRS* 2009, as printed in OT Ch. 22 ref 1).[^grabb68][^ot22]
 - Neurotization (flap cutaneous nerve to the anterior intercostal or 4th lateral intercostal nerve) improves pressure and Semmes-Weinstein sensation in most studies; spontaneous recovery also occurs.[^grabb68]
@@ -281,6 +289,45 @@ long: "[[DIEP Flap (Procedure, Long Form)]]"
 - Emergent take-back rate should be ≤5% with experience; commonest reasons are venous congestion and breast hematoma.[^ot22]
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | McIntyre |
+|---|---|---|---|
+| **Setup** | | | |
+| Positioning | | | |
+| Prep & drape | | | |
+| Markings | | | |
+| Antibiotics | | | |
+| Anesthesia & local | | | |
+| Equipment & implants | | | |
+| **Steps: DIEP Flap Reconstruction** | | | |
+| A1. Confirm donor closure before cutting | | | |
+| A2. Incise and preserve the superficial system | | | |
+| A3. Free the umbilicus and elevate the upper abdominal flap | | | |
+| A4. Raise the flap to the perforators | | | |
+| A5. Select the perforators | | | |
+| A6. Open the fascia around the perforators | | | |
+| A7. Dissect the perforators through the rectus | | | |
+| A8. Dissect the DIE pedicle | | | |
+| A9. De-epithelialize in situ | | | |
+| A10. Expose the internal mammary vessels | | | |
+| A11. Control the breast footprint | | | |
+| A12. Harvest and revascularize | | | |
+| A13. Inset and shape | | | |
+| A14. Close the donor site | | | |
+| **Steps: Washout Take-Back** | | | |
+| B1. Rule out a vascular problem first | | | |
+| B2. Work up and consent | | | |
+| B3. Open and evacuate | | | |
+| B4. Debride and wash out | | | |
+| B5. Reassess the flap and inset | | | |
+| B6. Drain and close | | | |
+| **Closure** | | | |
+| Deep closure | | | |
+| Skin closure | | | |
+| Drains | | | |
+| Dressing | | | |
+| Postop orders | | | |
+
 > [!note] Sourcing
 > No attending-labeled DIEP operative phrase exists. The DIEP planning, postoperative, drain, and discharge phrases (`AEDIEPPLAN`, `CFDIEPPOSTOP`, `DIEPFLAPCHECK`, `AEDRAIN`, `PBPOSTDIEP`, `PBDIEPPOD1`, `CFDCDIEP`, `PBDCDIEP`) are service/resident templates for Dr. McIntyre's patients and are recorded under [[#Setup]] and [[#Postop]]. Dr. McIntyre's individually-labeled phrases are body-contouring notes (ICG/SPY perfusion, #15 JP drains tunneled laterally, 2-0 Vicryl Scarpa's / running 2-0 V-Loc / 3-0 Biosyn closure); whether he applies these to DIEP donor-site closure is **[verify: confirm with Dr. McIntyre]**.
 

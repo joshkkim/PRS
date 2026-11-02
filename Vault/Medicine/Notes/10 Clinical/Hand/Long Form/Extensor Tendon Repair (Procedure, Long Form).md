@@ -63,6 +63,9 @@ short: "[[Extensor Tendon Repair (Procedure)]]"
 
 *Sources:* [^janis81]
 
+## Personal Prep
+![[Extensor Tendon Repair (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Isolated extension of each joint; **Elson test** for central slip[^janis81]
@@ -159,6 +162,9 @@ short: "[[Extensor Tendon Repair (Procedure)]]"
 - Hand therapy referral for every repair
 - Zones I–IV do worse than proximal zones[^janis81]
 
+#### Postop Plan
+![[Extensor Tendon Repair (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 | Zone | Protocol |
 |---|---|
@@ -203,6 +209,9 @@ short: "[[Extensor Tendon Repair (Procedure)]]"
 - Soft-tissue mallet: splint rather than operate[^optechp6-41]
 - Always explore the MCP in open zone V injuries; culture fight bites[^optechp6-41]
 - Complications to counsel: infection, rupture, extensor lag, dehiscence, adhesions and stiffness, nail deformity[^optechp6-41]
+
+## Attending Preferences
+![[Extensor Tendon Repair (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Extensor Tendon Repair (Procedure)]]

@@ -125,6 +125,9 @@ long: "[[Free Flap Take-Back (Procedure, Long Form)]]"
 > - Vein-graft valve orientation: mark or clip the graft at harvest. Reversed valves make the graft an outflow obstruction.
 > - The airway in head and neck take-backs; an expanding neck hematoma is an airway emergency first and a flap problem second.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Surgeon bedside re-examination: color, refill, temperature, turgor, **pinprick**, implantable Doppler, handheld Doppler at the Prolene-marked site, drain character and volume, wound tension, neck or limb position.
@@ -342,6 +345,11 @@ long: "[[Free Flap Take-Back (Procedure, Long Form)]]"
 - Delay elective revision and debulking at least 3–6 months so the reconstruction declares itself and edema resolves. See [[Free Flap Debulking (Procedure)|Free Flap Debulking and Revision]].
 - Reassess the oncologic and adjuvant plan; a prolonged salvage course delays radiotherapy, which has its own oncologic cost. Coordinate explicitly with medical and radiation oncology.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Chen et al., 1142 free flaps, Chang Gung (2002–2003). 9.9% reexplored. Among the compromised: 63.7% completely salvaged, 20.4% partially, 15.9% total failure. 82.3% presented within 24 h; 95.6% within 72 h; 85.2% of those were salvaged. Flaps compromised on ICU arrival: complete salvage 40.9% vs 69.2% (p = 0.01). The authors attribute their results to a dedicated microsurgical ICU with trained nurses and surgeons.[^chen]
 - Reexploration rate across the literature: 5–25% of free flaps for circulatory compromise. In mandibular reconstruction specifically, unplanned early return to the OR runs **5–20%**, most often for hematoma, microvascular compromise, infection, or fistula.
@@ -363,6 +371,41 @@ long: "[[Free Flap Take-Back (Procedure, Long Form)]]"
 | Orocutaneous fistula | Fever POD 4–10, neck erythema and induration, **intact Doppler and healthy flap** | Open the incision **away from the anastomosis**, culture, drain, NPO. **Do not explore the pedicle** |
 | Vein graft donor-site morbidity | Saphenous harvest wound problems, sural or saphenous nerve dysesthesia, leg edema | Wound care, compression, reassurance; dysesthesia usually settles |
 | Prolonged ICU stay, pneumonia, delirium, VTE | The downstream cost of a long second anesthetic in a comorbid population | Early mobilization once flap-safe, chemoprophylaxis plus SCDs, delirium protocol |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Setup, airway, and prep | | |
+| 2. Open and evacuate | | |
+| 3. Elevate the flap to the pedicle | | |
+| 4. Assess the pedicle lie before you cut | | |
+| 5. Test the anastomoses | | |
+| 6. Clamp to contain the thrombus | | |
+| 7. Excise the anastomosis and read the technical cause | | |
+| 8. Thrombectomy | | |
+| 9. Prepare healthy vessel ends and grade the gap | | |
+| 10. Vein graft when there is any gap | | |
+| 11. Redo the anastomoses and release in order | | |
+| 12. Thrombolysis for persistent poor outflow | | |
+| 13. Confirm perfusion objectively | | |
+| 14. Close loosely and re-instrument | | |
+| 15. Leeches, or abandon the flap | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Free Flap Take-Back (Procedure, Long Form)]]

@@ -109,6 +109,9 @@ short: "[[Skin Graft (Procedure)]]"
 > - Bare cortical bone without periosteum, **tendon without paratenon**, **cartilage without perichondrium**, and **exposed hardware**: all **avascular**; granulate, flap, or dermal-substitute these first.
 > - Heavily **irradiated or infected** beds; optimize before grafting.
 
+## Personal Prep
+![[Skin Graft (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm a clean, vascular bed: clinical (and if indicated quantitative) assessment of infection; debride and optimize first: consider [[Negative Pressure Wound Therapy (Procedure)|NPWT]] or a dermal substitute (Integra) to build granulation.
@@ -265,6 +268,9 @@ short: "[[Skin Graft (Procedure)]]"
 - Progressive tightening across a joint over weeks → **secondary contracture** (therapy/splinting; plan release or re-graft).
 
 - Erythema, drainage, or foul odor at the graft means early takedown to look for infection[^optechp8-23]
+
+#### Postop Plan
+![[Skin Graft (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Splint and immobilize until the first dressing change (STSG 5–7 days, FTSG 7–10 days), then resume motion of joints under the graft[^optechp8-23]

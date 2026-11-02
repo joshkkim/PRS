@@ -221,6 +221,9 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 - Retromandibular vein and parotid tail lie in the retromandibular approach; **greater auricular nerve** crosses the SCM.
 - Biomechanics: under masticatory load the alveolar (superior) border is in tension and the inferior border in compression; anterior to the mental foramen the mandible is also loaded in torsion (see [[#Indications]]).
 
+## Personal Prep
+![[Mandible ORIF and MMF (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - CT/panorex for fracture pattern; assess occlusion and dentition; plan approach (transoral vs transcutaneous), fixation strategy (load-sharing vs load-bearing), and need for MMF.
@@ -476,6 +479,9 @@ A lag screw is defined by **technique, not by the screw**. Any fully threaded co
 #### Notes
 https://www.youtube.com/watch?v=q97Xneijb8A&t=290s (review and add information)
 https://www.youtube.com/watch?v=E_EhDO_eB_g ("")
+
+#### Postop Plan
+![[Mandible ORIF and MMF (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Soft or nonchew diet while fixation and bone heal; jaw opening exercises once MMF is released; physical therapy for persistent trismus [verify: durations by protocol]

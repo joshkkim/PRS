@@ -92,6 +92,9 @@ Dimensions from Flaps and Reconstructive Surgery Ch. 50.[^flaps50]
 > - Sural nerve / short saphenous vein between the heads.
 > - Great saphenous vein and saphenous nerve along the medial incision.
 
+## Personal Prep
+![[Gastrocnemius Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Assess wound/zone of injury (exposed structures, contamination, Gustilo grade); confirm **stable skeletal fixation** (coordinate with orthopedics).
@@ -243,6 +246,9 @@ Dimensions from Flaps and Reconstructive Surgery Ch. 50.[^flaps50]
 - Knee immobilizer reduces muscle stretch and flap edema; nonweight bearing or limited foot pressure with crutches as needed[^optech732]
 - Skin graft under NPWT or bolster for 5–7 days[^optech732]
 
+#### Postop Plan
+![[Gastrocnemius Flap (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Early ankle motion to prevent adhesions and stiffness[^flaps50]
 - Knee: immobilizer for about 2 weeks, then flexion and normal walking (OpTech); gentle knee motion from 1 week, full ROM by 4–6 weeks (Flaps)[^optech732][^flaps50]
@@ -291,6 +297,9 @@ Dimensions from Flaps and Reconstructive Surgery Ch. 50.[^flaps50]
 - Foot and ankle: fasciocutaneous flaps had fewer wound complications than muscle flaps (7.3% vs 19.1%, 165 cases)[^janis67]
 - Lateral gastrocnemius: identify and protect the common peroneal nerve[^michigan51]
 - BKA raises ambulation energy ~25% vs ~65% for AKA: length preservation matters[^michigan51]
+
+## Attending Preferences
+![[Gastrocnemius Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Gastrocnemius Flap (Procedure)]]

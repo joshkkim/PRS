@@ -101,6 +101,9 @@ short: "[[Congenital Nevus Excision (Procedure)]]"
 > - Scalp: excise to, but preserve, the **galea**; deeper closure of galea offloads the skin.
 > - Neurocutaneous melanosis: in large/giant or multiple CMN, leptomeningeal melanocytes are the concern; a surgical issue only insofar as skin excision does **not** change CNS risk.
 
+## Personal Prep
+![[Congenital Nevus Excision (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History, comorbidities, prior growth and behavior of the lesion; **photograph and measure**: document size, site, subunit, and a depth estimate.
@@ -242,6 +245,9 @@ short: "[[Congenital Nevus Excision (Procedure)]]"
 
 - Usually same-day discharge; moisturize the incision and flap twice daily (Aquaphor)[^optechp8-18]
 - Drains out at 3–7 days; antibiotics until the drains are out[^optechp8-18]
+
+#### Postop Plan
+![[Congenital Nevus Excision (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Normal activity for the child, protecting the expander from trauma; scar care after stage 2 [verify]

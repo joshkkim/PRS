@@ -284,6 +284,9 @@ That expander-fill finding is from the prospective 515-nipple-sparing-mastectomy
 > - IMF and medial pocket: over-dissection medially → **symmastia** ("uniboob"); it is far easier to prevent than to repair.
 > - Lateral intercostal perforators / long thoracic and thoracodorsal pedicles in the lateral/axillary pocket.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Oncology alignment: tumor stage, mastectomy type (simple, skin-sparing, nipple-sparing), sentinel/axillary plan, and: critically: **radiation likelihood** (drives staged vs autologous).
@@ -587,6 +590,11 @@ That expander-fill finding is from the prospective 515-nipple-sparing-mastectomy
 - Expansion timing: start ~2–3 weeks if incisions and flaps are healed; coordinate the first fill with final drain removal to limit seroma; dual-port expanders allow seroma aspiration.[^gs66]
 - Service discharge instructions (`PBDCDTI`, `DCTISSUEEXPANDER`): dressings stay on and surgical bra at all times until clinic; sponge baths only while dressings are on; record drain output every 24 h and bring the log; no heavy lifting, pushing, pulling, or arms above the head; muscle relaxer as needed; stool softener with narcotics; call for increasing pain, redness, drainage, abnormal swelling, or fever.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - NSM oncologic safety: **3.3%** recurrence at median 10-year follow-up (Boyd et al., *PRS* 2022, as printed in Grabb Ch. 66 ref 21).[^gs66]
 
@@ -715,6 +723,75 @@ If aspirating a periprosthetic collection for culture, use a technique that **wi
 > `[verify: which product]`: where an operative plan specifies "placement of an antibiotic disc," confirm which of the two families is meant before quoting elution kinetics, loading, or evidence. They are not interchangeable: the calcium-sulfate bead literature does not support the collagen sponge and vice versa. Confirm the antibiotic loading with the operating surgeon and pharmacy.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | Davis |
+|---|---|---|---|
+| **Setup** | | | |
+| Positioning | | | |
+| Prep & drape | | | |
+| Markings | | | |
+| Antibiotics | | | |
+| Anesthesia & local | | | |
+| Equipment & implants | | | |
+| **Steps: Immediate Reconstruction at Mastectomy** | | | |
+| A1. Mark standing, with the breast surgeon | | | |
+| A2. Assess the mastectomy flaps before committing | | | |
+| A3. Debride and prepare the field | | | |
+| A4. Create the pocket: Plane-specific | | | |
+| A5. Size the device | | | |
+| A6. Prepare the support material (if used) | | | |
+| A7. Irrigate and reset for device handling | | | |
+| A8. Place and secure the device | | | |
+| A9. Complete the support layer | | | |
+| A10. Place drains | | | |
+| A11. Intraoperative expander fill | | | |
+| A12. Close | | | |
+| A13. Dress | | | |
+| **Steps: Second Stage: Expander-to-implant Exchange** | | | |
+| B1. Time it correctly | | | |
+| B2. Mark standing | | | |
+| B3. Position, prep, and deflate | | | |
+| B4. Enter with a stair-step | | | |
+| B5. Inspect the pocket and capsule | | | |
+| B6. Expand the footprint with capsulotomies | | | |
+| B7. Correct vertical malposition | | | |
+| B8. Correct horizontal malposition (lateralization) | | | |
+| B9. Size and sit up | | | |
+| B10. Fat graft before the implant goes in (if indicated) | | | |
+| B11. Place the implant no-touch | | | |
+| B12. Close in layers and dress | | | |
+| **Steps: Secondary Revision: Established Reconstruction** | | | |
+| C1. Name the deformity | | | |
+| C2. Enter and remove the device | | | |
+| C3. Apply the matched maneuver | | | |
+| C4. Change the plane for animation | | | |
+| C5. Size, confirm upright, place, close | | | |
+| **Steps: Prior Augmentation** | | | |
+| D1. Mark the existing fold and the intended fold separately | | | |
+| D2. Choose the incision through the reconstructive lens | | | |
+| D3. Establish the old plane and agree who opens the capsule | | | |
+| D4. Assess the flaps before touching the pocket | | | |
+| D5. Remove the old implant and inspect the capsule | | | |
+| D6. Decide capsule preservation vs capsulectomy | | | |
+| D7. Re-establish the pocket boundaries | | | |
+| D8. Add ADM for lower-pole control | | | |
+| D9. Size with sizers, sit up, place no-touch | | | |
+| **Steps: Implant Exchange** | | | |
+| E1. Culture and cover before anything else | | | |
+| E2. Excise the nonviable skin and open through healthy tissue | | | |
+| E3. Explant, then treat the capsule as the reservoir | | | |
+| E4. Debride, lavage, irrigate | | | |
+| E5. Full re-set-up before the new device | | | |
+| E6. Local antibiotic adjunct (optional) | | | |
+| E7. New device, no-touch | | | |
+| E8. Drains, tension-free closure, culture-directed antibiotics | | | |
+| **Closure** | | | |
+| Deep closure | | | |
+| Skin closure | | | |
+| Drains | | | |
+| Dressing | | | |
+| Postop orders | | | |
+
 ### Dr. Davis
 #### 2026-09-26
 - A5, sizing (prepectoral DTI): Sizers in first; marks the breast footprint around them, then removes them

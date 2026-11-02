@@ -29,6 +29,9 @@ tags: []
 ## Anatomy
 %% Landmarks with distances, layers in order, neurovascular structures and variants with %, danger zones %%
 
+## Personal Prep
+![[<% name %> (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 %% History and exam that change the plan · imaging · markings · consent (specific risks with rates) · optimization targets %%
 
@@ -49,6 +52,9 @@ tags: []
 
 ## Postoperative Care
 %% Orders, dressings, drains, splint position and duration, follow-up schedule %%
+
+#### Postop Plan
+![[<% name %> (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 %% Week-by-week protocol; return to activity and work %%

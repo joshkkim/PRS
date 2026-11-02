@@ -64,6 +64,9 @@ short: "[[Facelift (Procedure)]]"
 
 *Sources:* [^grabb53]
 
+## Personal Prep
+![[Facelift (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Stop smoking, anticoagulants, and bleeding supplements[^grabb53]
@@ -133,6 +136,9 @@ short: "[[Facelift (Procedure)]]"
 #### Extended SMAS Protocol (OpTech P1-43)
 - Dressing off at 24 h; head elevated at all times without neck flexion; drains out at 4 days; preauricular sutures out at 5–7 days and the rest at day 10; dilute triamcinolone for induration (often over the plication) and persistent drain sites[^optechp1-43]
 
+#### Postop Plan
+![[Facelift (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Avoid neck flexion early; gradual return to activity; avoid straining and blood pressure spikes for 2 weeks [verify]
 
@@ -159,6 +165,9 @@ short: "[[Facelift (Procedure)]]"
 - Hematoma accounts for ~70% of rhytidectomy complications; marginal mandibular runs above the border in ~81%[^michigan31]
 - Facelift results last ~10 years, depending on age and tissue quality[^michigan31]
 - Thin the skin flap over the SMAS dissection zone to leave fat on the SMAS; the SMAS thins over the accessory parotid, lateral zygoma, and transverse facial perforator[^optechp1-43]
+
+## Attending Preferences
+![[Facelift (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Facelift (Procedure)]]

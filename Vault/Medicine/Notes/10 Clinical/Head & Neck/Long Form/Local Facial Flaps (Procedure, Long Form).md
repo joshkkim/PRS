@@ -71,6 +71,9 @@ short: "[[Local Facial Flaps (Procedure)]]"
 
 *Sources:* [^janis4][^optech333]
 
+## Personal Prep
+![[Local Facial Flaps (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm margins; measure the defect after Mohs
@@ -158,6 +161,9 @@ short: "[[Local Facial Flaps (Procedure)]]"
 - Head elevation, ice, ointment; sutures out at 5–7 days on the face
 - Scar care; steroid or massage for pincushioning; dermabrasion at 6–8 weeks if needed [verify]
 
+#### Postop Plan
+![[Local Facial Flaps (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Sun protection and scar massage once healed; dermabrasion or laser for contour if needed [verify]
 
@@ -178,6 +184,9 @@ short: "[[Local Facial Flaps (Procedure)]]"
 - Avoid horizontal closures near free margins; shift vertical tissue with rhomboid or rotation flaps[^neliganv3-10]
 - Design for both donor and recipient needs; replace exactly the tissue that is missing; reverse-flow flaps are an option when antegrade supply is lost[^grabb4]
 - A 60° Z-plasty lengthens the central limb ~75%; recipient beds vascularize enough for a graft in 10–21 days[^michigan4]
+
+## Attending Preferences
+![[Local Facial Flaps (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Local Facial Flaps (Procedure)]]

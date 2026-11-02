@@ -56,6 +56,9 @@ short: "[[Radial Forearm Free Flap (Procedure)]]"
 > - **Superficial radial nerve** under brachioradialis
 > - Paratenon over FCR and the flexors (graft take)
 
+## Personal Prep
+![[Radial Forearm Free Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - **Allen test** or pulse-oximetry Allen (thumb probe, release ulnar pressure; dampened waveform is a warning)[^flaps47]
@@ -115,6 +118,9 @@ short: "[[Radial Forearm Free Flap (Procedure)]]"
 ## Postoperative Care
 - Flap monitoring; donor splint 1 week; hand therapy as needed
 
+#### Postop Plan
+![[Radial Forearm Free Flap (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Wrist splint or cast 2–3 weeks; after bone harvest, an above-elbow (Munster or long-arm) cast to protect against fracture[^flaps47]
 
@@ -138,6 +144,9 @@ short: "[[Radial Forearm Free Flap (Procedure)]]"
 - Warm ischemia <2.5 h for visceral flaps; a 3 cm tube needs a ~9.4 cm wide fasciocutaneous flap[^grabb43]
 - Fasciocutaneous pharyngeal reconstruction gives better TEP speech than jejunum (fluent speech 63–89%)[^grabb43]
 - Allen test first; harvest from the nondominant arm abducted on an arm board[^optechp3-19]
+
+## Attending Preferences
+![[Radial Forearm Free Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Radial Forearm Free Flap (Procedure)]]

@@ -51,6 +51,9 @@ long: "[[Earlobe Repair (Procedure, Long Form)]]"
 
 *Sources:* [^gs31][^janis43]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Complete vs partial, **lobe thickness and shape**, skin quality, any **keloid** component.[^reiter]
@@ -123,6 +126,11 @@ long: "[[Earlobe Repair (Procedure, Long Form)]]"
 - Scar care from 2 weeks once healed (`HOPPEPOSTOPSCARCARE`): SPF ≥30, massage several times a day, silicone gel twice daily or sheets for at least 3–4 months, Steri-Strips or paper tape against widening; Kenalog for hypertrophic or keloid scars, spaced 4–6 weeks apart. Scars mature over 12–18 months.
 - Re-pierce off the scar after full healing (~6–8 weeks) if desired.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Reiter & Alford (1994), 68 cases: 4–10-year follow-up; **91% good appearance**, **1.2% recurrence**; repair and re-piercing guidelines by lobe thickness and shape.[^reiter]
 - Mondal et al. (2024): composite vs double-flap repair of traumatic split earlobes; both gave good aesthetics and preserved thickness.[^mondal]
@@ -135,6 +143,34 @@ long: "[[Earlobe Repair (Procedure, Long Form)]]"
 - Suture reaction, minor infection. **Management:** remove the offending suture; oral antibiotics.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Mark the stairstep | | |
+| 2. Infiltrate | | |
+| 3. Excise the margins | | |
+| 4. Undermine | | |
+| 5. Inset the anterior flap | | |
+| 6. Evert the inferior rim | | |
+| 7. Close the lateral surface | | |
+| 8. Close the medial surface | | |
+| 9. Channel (optional) | | |
+| 10. Record and dress | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > `OPNOTESPLITEARLOBE` is Dr. Hoppe's template and is already built into [[#Steps]].
 

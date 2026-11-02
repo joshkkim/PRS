@@ -80,6 +80,9 @@ short: "[[VRAM Flap (Procedure)]]"
 > - Posterior rectus sheath / arcuate line; below the arcuate line there is no posterior sheath, a hernia-prone zone.
 > - Abdominal wall integrity: closure must restore it (mesh if needed).
 
+## Personal Prep
+![[VRAM Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm pedicle integrity: prior scars, stoma or urostomy, CABG with IMA harvest, autologous breast reconstruction, abdominoplasty.[^optech503][^optech522]
@@ -237,6 +240,9 @@ short: "[[VRAM Flap (Procedure)]]"
 #### Source Conflict: Hip Position
 - ⚠ The short form uses a foam thigh-abduction pillow to keep the legs off the paddle; OpTech P5-26 advises avoiding hip abduction and full hip flexion because they strain or kink the pedicle[^optechp5-26]
 
+#### Postop Plan
+![[VRAM Flap (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Walk on POD 1–2 with physical therapy; no sitting for 3 weeks, then graduated sitting with proper cushioning[^optechp5-26]
 - Binder and no heavy lifting or straining early to protect the donor[^optech503]
@@ -283,6 +289,9 @@ short: "[[VRAM Flap (Procedure)]]"
 - Set expectations preoperatively: the defect is often larger than predicted until resection is done[^neliganv4-17]
 - Pedicled ALT to the perineum or mons: tunnel it deep to rectus femoris for reach[^janis64]
 - Choose the VRAM side opposite planned or existing ostomies; balance reconstructive need against donor morbidity and patient wishes[^grabb7]
+
+## Attending Preferences
+![[VRAM Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[VRAM Flap (Procedure)]]

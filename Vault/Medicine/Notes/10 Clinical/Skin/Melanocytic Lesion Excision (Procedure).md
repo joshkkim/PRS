@@ -117,6 +117,9 @@ On the face, think in **aesthetic subunits** and reach for **tissue expansion ea
 - Relaxed skin tension lines and aesthetic subunits set the long axis of the ellipse and the staging plan on the face.
 - Ear: skin is tightly adherent to perichondrium on the anterior helix; lesions there force an early choice between **skin-only excision with graft** and a **full-thickness wedge**.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Review the pathology report and prior biopsy site; type, depth, margin comments. **Margin comments measurably change re-excision decisions.**[^comfere]
@@ -252,6 +255,11 @@ On the face, think in **aesthetic subunits** and reach for **tissue expansion ea
 - Kenalog (triamcinolone) injections every **4–6 weeks** for hypertrophic or keloid scars.
 - Scars mature over **12–18 months**.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Margin width (RCT and meta-analysis): 1-cm vs 3-cm margins for melanoma ≥2 mm; the narrower margin increased locoregional recurrence with similar overall survival.[^thomas] Meta-analysis of **7 RCTs, 4579 patients**: no significant survival or recurrence difference between narrow (1–2 cm) and wide (3–5 cm) margins; wide margins increased complex reconstruction; sensitivity analysis suggested more melanoma-specific death with the narrowest margins.[^hanna]
 - Serial excision of challenging CMN (Hassanein, 21 patients): 3.5 ± 0.7 excisions, 8.2 ± 4.3 months apart; partial dehiscence 2/72, seroma 1/72, no infections; favorable linear scars; avoided graft and expander morbidity.[^hassanein]
@@ -269,6 +277,37 @@ On the face, think in **aesthetic subunits** and reach for **tissue expansion ea
 - Staged CMN: partial suture-line dehiscence (**2.7%** of operations) and seroma were the only complications in the Hassanein series; no infections.[^hassanein]
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Settle the margin from the pathology | | |
+| 2. Mark before infiltrating | | |
+| 3. Convert the circle to an ellipse | | |
+| 4. Anesthetize and prep | | |
+| 5. Incise | | |
+| 6. Excise to the diagnosis-specific depth | | |
+| 7. Orient the specimen before it leaves the field | | |
+| 8. Obtain hemostasis | | |
+| 9. Undermine | | |
+| 10. Reconstruct to fit the excision | | |
+| 11. Serial-excision stage: Take the Planned Segment | | |
+| 12. Close in layers | | |
+| 13. Dress and document | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 ### Dr. Humphries
 #### 2026-09-26
 - Step 9, undermine: Elevates skin edges at the subcutaneous level only, for minimal tension

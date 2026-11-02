@@ -115,6 +115,9 @@ Source for the callout above: [^gs107].
 
 Sources for the callout above: [^optech229][^optech711][^greens12][^greens16].
 
+## Personal Prep
+![[Bone Graft (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Why did it fail? For every nonunion: inadequate fixation, smoking, activity noncompliance, metabolic or nutritional derangement. Correct the cause or the second operation fails too.[^gs107]
@@ -376,6 +379,9 @@ Items from Operative Techniques Part 2 Ch. 29 and Part 7 Ch. 11, and Green's Ch.
 - Calvarial drain emptied daily or twice daily; remove early if output is low and there is no suspicion of CSF leak[^optechp2-10]
 - MFC flap: monitor 48 h by skin paddle or implanted Doppler; x-ray at 2 weeks, CT at 7–9 weeks to confirm healing[^flaps55]
 
+#### Postop Plan
+![[Bone Graft (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - MFC donor: ambulate the next day; knee immobilizer for comfort for 2 weeks[^flaps55]
 - Calcaneal donor: follows the nonweight-bearing course of the main procedure[^optech711]
@@ -428,6 +434,9 @@ Donor-site risks from Grabb Ch. 107 and Operative Techniques; allograft and BMP 
 - Posterior iliac harvest: stay ≥4 cm anterior to the PSIS (sacroiliac joint)[^neliganv1-20]
 - Fibula: leave ≥6 cm distally for ankle stability[^neliganv1-20]
 - Allograft is acellular after deep-freezing (−70°C) or freeze-drying[^neliganv1-20]
+
+## Attending Preferences
+![[Bone Graft (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Bone Graft (Procedure)]]

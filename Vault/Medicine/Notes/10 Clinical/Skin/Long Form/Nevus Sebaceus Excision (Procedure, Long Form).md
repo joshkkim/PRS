@@ -144,6 +144,9 @@ short: "[[Nevus Sebaceus Excision (Procedure)]]"
 > - Hair follicles at the excision margin; bevel parallel to follicles and **minimize cautery on hair-bearing edges** to avoid an alopecic scar wider than the lesion you removed.
 > - Periorbital and periauricular structures for lesions extending onto the face or ear.
 
+## Personal Prep
+![[Nevus Sebaceus Excision (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: present at birth or first noticed in infancy (two-thirds are congenital); any change in size, thickness, color, or texture; new nodules, ulceration, or bleeding; symptoms; prior treatment (particularly prior laser, curettage, or shave: which alters the field and mandates full-thickness excision); family history.
@@ -291,6 +294,9 @@ short: "[[Nevus Sebaceus Excision (Procedure)]]"
 - Observation pathway (not excised): **annual review with photographs**, and immediate return for any new nodule, ulceration, bleeding, or rapid change. **Reliable follow-up is the price of choosing observation**; if it cannot be guaranteed, revisit the decision to excise.
 - Scar revision deferred **6–12 months** for maturation.
 - Suspected Schimmelpenning syndrome: confirm neurologic, developmental, and ophthalmologic follow-up is in place.
+
+#### Postop Plan
+![[Nevus Sebaceus Excision (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Normal activity; avoid contact sports and helmets on the incision for a few weeks in children [verify]

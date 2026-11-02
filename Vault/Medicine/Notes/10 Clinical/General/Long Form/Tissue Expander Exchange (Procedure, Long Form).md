@@ -88,6 +88,9 @@ short: "[[Tissue Expander Exchange (Procedure)]]"
 > - Breast: the **pectoralis major** and its pocket, and the **inframammary fold (IMF)**: a released/violated IMF causes malposition/bottoming-out; over-medial dissection causes **symmastia**.
 > - Scalp/extremity flaps: the named **axial pedicle** feeding the advancement flap (occipital, superficial temporal, etc.) must be preserved during capsule dissection.
 
+## Personal Prep
+![[Tissue Expander Exchange (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Distinguish a **salvageable** device from one requiring removal (see above).
@@ -246,6 +249,9 @@ short: "[[Tissue Expander Exchange (Procedure)]]"
 - Spreading erythema/fever (infection), dusky skin edges (flap ischemia), rapid swelling/ecchymosis (hematoma), firm painful implant (contracture).
 
 - OpTech protocol: shower at 48 h; no postoperative antibiotics (sterile case; flaps delayed and well perfused)[^optechp4-16]
+
+#### Postop Plan
+![[Tissue Expander Exchange (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Shoulder abduction limited to 90° for 2 weeks, then full; no lifting >10 lb for 1 month[^optechp4-16]

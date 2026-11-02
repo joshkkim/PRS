@@ -104,6 +104,9 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 - Surface landmarks / design: triangular buttock flaps are centered over the inferior gluteal vessels and their cutaneous perforators; typical mediolateral base ~15 cm, with superior–inferior length set to span the perineal defect. A line from the posterior superior iliac spine to the ischial tuberosity approximates the SGA/IGA transition; perforators cluster in the medial-inferior buttock.
 - Deep/structural anatomy of the defect: after APR the **levator ani, anococcygeal body, and pelvic floor** are gone, leaving a funnel of dead space down to small bowel; the reconstruction must **obliterate this cavity** and separate peritoneal contents from the perineal skin.
 
+## Personal Prep
+![[IGAP Flap Perineal Reconstruction (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Coordination with colorectal/surgical oncology: confirm resection plan, stoma site (mark **away** from planned flaps and belt line), radiation field, and expected defect.
@@ -234,6 +237,9 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 - No consensus exists on bed-rest duration, ambulation, time before sitting, or catheter removal after perineal reconstruction; individualize to keep pressure off flaps and grafts, keep incisions clean, and limit tension.[^gs111]
 - Pressure-relieving beds let patients lie supine; otherwise side-lying with a pillow between the legs. Reintroduce sitting gradually; no strenuous or sexual activity until healed.[^gs111]
 
+#### Postop Plan
+![[IGAP Flap Perineal Reconstruction (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Follow the service sitting protocol in Postoperative Care (side-lying POD 0–2, short sits POD 3–4, then graduated sitting); no strenuous or sexual activity until healed[^gs111]
 
@@ -273,6 +279,9 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 - Discuss vaginal versus simple perineal reconstruction and sexual function preoperatively[^neliganv4-17]
 - Primary closure of irradiated perineal wounds has >50% wound complications; abdominal flaps do better[^neliganv4-17]
 - After neoadjuvant chemoradiation and APR, perineal wound complications are 41–66% without a flap[^janis64]
+
+## Attending Preferences
+![[IGAP Flap Perineal Reconstruction (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[IGAP Flap Perineal Reconstruction (Procedure)]]

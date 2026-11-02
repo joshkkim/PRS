@@ -58,6 +58,9 @@ short: "[[Nipple-Areolar Reconstruction (Procedure)]]"
 
 *Sources:* [^janis60]
 
+## Personal Prep
+![[Nipple-Areolar Reconstruction (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Mark **standing**, shoulders relaxed; let the patient help choose position (EKG lead as a trial marker)[^janis60]
@@ -128,6 +131,9 @@ short: "[[Nipple-Areolar Reconstruction (Procedure)]]"
 
 - Occlusive dressing for 5–7 days; avoid any compression of the NAC, which reduces final projection[^optechp4-29]
 
+#### Postop Plan
+![[Nipple-Areolar Reconstruction (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - No bra or garment pressure on the nipple for the first weeks [verify]; tattoo at 3–4 months[^janis60]
 
@@ -156,6 +162,9 @@ short: "[[Nipple-Areolar Reconstruction (Procedure)]]"
 - C-V flap wings ~20–22 mm from the nipple center; areola tattoo ~42–45 mm to hide scars[^grabb72]
 - Expect ≥50% loss of nipple projection by 1 year with any technique[^michigan37]
 - Areola sized to the other side with 38, 42, or 48 mm templates; time reconstruction around past or planned radiation[^optechp4-29]
+
+## Attending Preferences
+![[Nipple-Areolar Reconstruction (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Nipple-Areolar Reconstruction (Procedure)]]

@@ -288,6 +288,9 @@ That expander-fill finding is from the prospective 515-nipple-sparing-mastectomy
 > - IMF and medial pocket: over-dissection medially → **symmastia** ("uniboob"); it is far easier to prevent than to repair.
 > - Lateral intercostal perforators / long thoracic and thoracodorsal pedicles in the lateral/axillary pocket.
 
+## Personal Prep
+![[Implant-Based Breast Reconstruction (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Oncology alignment: tumor stage, mastectomy type (simple, skin-sparing, nipple-sparing), sentinel/axillary plan, and: critically: **radiation likelihood** (drives staged vs autologous).
@@ -606,6 +609,9 @@ That expander-fill finding is from the prospective 515-nipple-sparing-mastectomy
 - Overnight stay (sometimes 2 days); supportive surgical bra on POD 1 without constriction; shower allowed; oral antibiotics until drains are out[^optechp4-17]
 - Drains out at <30 mL/24 h, usually one per side at 1 week and the other at 2 weeks, never beyond 4 weeks[^optechp4-17]
 - If nipple margin pathology is positive, excise the nipple with a 2–3 mm margin[^optechp4-17]
+
+#### Postop Plan
+![[Implant-Based Breast Reconstruction (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Limit strenuous activity for 8–12 weeks after direct-to-implant; massage of smooth round implants from 1 month[^optechp4-17]

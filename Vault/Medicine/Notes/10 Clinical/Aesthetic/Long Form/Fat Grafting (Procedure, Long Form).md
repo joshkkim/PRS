@@ -167,6 +167,9 @@ short: "[[Fat Grafting (Procedure)]]"
 > [!warning] Overgrafting a thin mastectomy flap
 > Grafting beyond the defect reduces engraftment area; come back after the bed thickens
 
+## Personal Prep
+![[Fat Grafting (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Identify donor sites and estimate available volume; mark recipient zones upright; counsel on partial resorption (~30–50%; ~50–70% retention typical), likely repeat sessions, and benign breast imaging changes.
@@ -303,6 +306,9 @@ short: "[[Fat Grafting (Procedure)]]"
 - No heavy lifting, pushing, or pulling with the arms; mobilize with assistance; **move the legs while sitting** for clot prevention.
 - No driving or heavy machinery on narcotics; ≤ 3500 mg acetaminophen/24 h counting the combination analgesic; antiemetic sent to pharmacy; stool softener while on narcotics.
 - Return precautions: increased pain, redness or drainage, abnormal swelling, fevers/chills, nausea/vomiting.
+
+#### Postop Plan
+![[Fat Grafting (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Avoid pressure on grafted areas (e.g., no sitting on a grafted buttock, no tight bra over a grafted breast) for several weeks [verify: duration]; garments on donor sites

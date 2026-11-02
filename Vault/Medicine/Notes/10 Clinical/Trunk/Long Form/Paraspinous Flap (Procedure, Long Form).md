@@ -147,6 +147,9 @@ The timing split is not arbitrary; it is the best-supported decision in this who
 > - Dura and any durotomy repair; advance muscle gently over a repaired dural leak; avoid disrupting the closure or a lumbar drain.
 > - Instrumentation prominences: pad sharp hardware to prevent flap erosion.
 
+## Personal Prep
+![[Paraspinous Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Débridement history & cultures: confirm the wound is (or can be made) clean; obtain deep tissue cultures; plan **culture-directed antibiotics** with ID.
@@ -277,6 +280,9 @@ The timing split is not arbitrary; it is the best-supported decision in this who
 - Pressure-relief bed for the largest and lowest closures, so the patient can lie directly on the flaps.[^optech533]
 - Drains out at <30 mL/day for 2 consecutive days.[^optech533]
 
+#### Postop Plan
+![[Paraspinous Flap (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Walk with physical therapy from POD 1 if the spine team agrees; shoulder abduction and forward flexion limits for 6 weeks with high fusions[^optech533]
 
@@ -324,6 +330,9 @@ Presentations carried from the earlier version of this page; osteomyelitis and e
 - Retain spinal hardware: removal risks neurologic injury and destabilizes an unfused spine[^janis63]
 - Consider prophylactic flap closure for high-risk midline back wounds (prior surgery, radiation, obesity, diabetes)[^janis63]
 - Paraspinous flaps cover instrumentation prophylactically after radiation, multiple surgeries, or prior infection, even without a soft-tissue defect[^grabb108]
+
+## Attending Preferences
+![[Paraspinous Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Paraspinous Flap (Procedure)]]

@@ -96,6 +96,9 @@ long: "[[Breast Augmentation (Procedure, Long Form)]]"
 
 *Anatomy sources: IMF structure, footprint, dual-plane levels[^grabb62]; dual-plane concept[^tebbetts].*
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Measurements: base width (from 1 cm lateral to the midline to the anterior axillary fold), sternal notch–nipple, upper-pole pinch thickness, N-IMF at rest and on maximal stretch; ptosis (Regnault).[^grabb62]
@@ -196,6 +199,11 @@ long: "[[Breast Augmentation (Procedure, Long Form)]]"
 - Silicone surveillance: **MRI or high-definition ultrasound starting 5–6 years after placement, then every 2–3 years** (FDA recommendation).[^grabb62]
 - Counsel on **long-term reoperation**: implants do not last a lifetime; capsular contracture signs; **new late seroma → evaluate for BIA-ALCL**.[^grabb62][^biaalcl]
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Capsular contracture incidence up to **15–30%**; the infection/biofilm theory (*S. epidermidis*, *Propionibacterium*, *Enterobacter*, *Bacillus*) is the most-cited mechanism.[^grabb62]
 - ADM in recurrent contracture: recurrence **1–4%** (Grabb Ch. 62 refs 43–44).[^grabb62]
@@ -216,6 +224,36 @@ long: "[[Breast Augmentation (Procedure, Long Form)]]"
 | BIA-ALCL | Late seroma (≥1 yr), capsule mass, skin erosion, or lymphadenopathy; **textured** implants | Image-guided aspiration: culture, **CD30 IHC**, flow cytometry; if confirmed, **PET-CT staging**; complete surgical excision[^grabb62][^biaalcl] |
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Mark | | |
+| 2. Block and incise | | |
+| 3. Reach the lateral pectoral border | | |
+| 4. Create the subpectoral pocket | | |
+| 5. Irrigate and size | | |
+| 6. Adjust the dual-plane level | | |
+| 7. Limit superior migration (as needed) | | |
+| 8. Pre-place the fascial closure | | |
+| 9. No-touch insertion | | |
+| 10. Confirm and close | | |
+| 11. Dress and splint | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > No attending-labeled augmentation phrase exists. `GOOGEPROCBREASTAUGMENTATION` is signed Benjamin Googe, MD (resident) and is folded into [[#Steps]].
 

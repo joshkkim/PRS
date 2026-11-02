@@ -98,6 +98,9 @@ short: "[[Hardware Removal (Procedure)]]"
 > - Hand/wrist: **digital neurovascular bundles**, flexor/extensor tendons (hardware and pins tether tendons; removal can precipitate rupture or improve gliding), radial sensory nerve at the wrist.
 > - Chest/spine: dura/spinal cord (spinal hardware), pleura, great vessels (sternal wires).
 
+## Personal Prep
+![[Hardware Removal (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: original operation (what, when, by whom), the specific complaint (pain vs cold sensitivity vs drainage vs cosmetic), fevers/drainage, prior infections, smoking (predicts bone-flap failure[^korhonen]).
@@ -245,6 +248,9 @@ short: "[[Hardware Removal (Procedure)]]"
 - CSF leak (cranial): clear rhinorrhea/positional headache → neurosurgery.
 - Nerve deficit: new numbness/weakness → document, expectant management for neurapraxia.
 - Bone-flap failure: progressive contour depression/mobility after autologous cranioplasty → imaging, plan alloplast[^korhonen].
+
+#### Postop Plan
+![[Hardware Removal (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Protect the site while empty screw holes and cortical windows remodel (stress risers): site-specific loading limits and no contact activity for a period [verify: duration by site]

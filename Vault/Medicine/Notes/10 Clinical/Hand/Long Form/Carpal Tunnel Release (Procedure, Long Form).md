@@ -91,6 +91,9 @@ short: "[[Carpal Tunnel Release (Procedure)]]"
 
 *Sources:* [^optech26][^grabb82]
 
+## Personal Prep
+![[Carpal Tunnel Release (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm the diagnosis: Phalen, Tinel, **Durkan**, CTS‑6, median sensory exam and 2PD, **thenar bulk and palmar abduction**. See [[Carpal Tunnel Syndrome (Pathology)#Workup|Carpal Tunnel Syndrome]].
@@ -284,6 +287,9 @@ short: "[[Carpal Tunnel Release (Procedure)]]"
 - Expect: neuropathic pain relief often immediately; numbness and weakness recover over weeks to months; grip weakness and pillar discomfort for several weeks; earlier return to work after endoscopic release.[^grabb82]
 - Counsel: thenar atrophy and chronic axon loss may only partially recover.
 - Watch for: persistent night symptoms (incomplete release), new thenar weakness (motor-branch injury).
+
+#### Postop Plan
+![[Carpal Tunnel Release (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 | Time | Plan |

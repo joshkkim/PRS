@@ -131,6 +131,9 @@ short: "[[Free Flap Take-Back (Procedure)]]"
 > - Vein-graft valve orientation: mark or clip the graft at harvest. Reversed valves make the graft an outflow obstruction.
 > - The airway in head and neck take-backs; an expanding neck hematoma is an airway emergency first and a flap problem second.
 
+## Personal Prep
+![[Free Flap Take-Back (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Surgeon bedside re-examination: color, refill, temperature, turgor, **pinprick**, implantable Doppler, handheld Doppler at the Prolene-marked site, drain character and volume, wound tension, neck or limb position.
@@ -342,6 +345,9 @@ short: "[[Free Flap Take-Back (Procedure)]]"
 - Delay elective revision and debulking at least 3–6 months so the reconstruction declares itself and edema resolves. See [[Free Flap Debulking (Procedure)|Free Flap Debulking and Revision]].
 - Reassess the oncologic and adjuvant plan; a prolonged salvage course delays radiotherapy, which has its own oncologic cost. Coordinate explicitly with medical and radiation oncology.
 
+#### Postop Plan
+![[Free Flap Take-Back (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Lower extremity flaps: strict bed rest with elevation for 5–7 days, then a stated dangle protocol[^flaps28]
 - Head and neck: early mobilization once flap-safe; oral rest as indicated
@@ -409,6 +415,9 @@ short: "[[Free Flap Take-Back (Procedure)]]"
 - Implantable Doppler signal loss has a high false-positive rate for take-back: confirm clinically before re-exploring[^janis8]
 - Think hypercoagulable state with prior miscarriages, DVT, or PE, or with repeated thrombosis at revision[^janis8]
 - Nerve coaptation must be tension-free, or graft; plan vein grafts when vessels will not reach without tension[^michigan6]
+
+## Attending Preferences
+![[Free Flap Take-Back (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Free Flap Take-Back (Procedure)]]

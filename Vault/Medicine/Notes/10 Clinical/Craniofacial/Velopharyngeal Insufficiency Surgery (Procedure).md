@@ -105,6 +105,9 @@ long: "[[Velopharyngeal Insufficiency Surgery (Procedure, Long Form)]]"
 > - Eustachian tube orifice: the cranial limit of a **Hynes-type** pillar dissection.
 > - Adenoid pad: limits the length of an **inferiorly based** pharyngeal flap; its irregular surface can itself prevent uniform velar contact.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - History, exam, speech studies: [[Velopharyngeal Insufficiency (Pathology)#Workup]]
@@ -396,6 +399,11 @@ long: "[[Velopharyngeal Insufficiency Surgery (Procedure, Long Form)]]"
 - Decreasing urine output, lethargy → dehydration on the liquid diet; low threshold for readmission.
 - New cheek swelling with meals after a buccal flap → **Stensen's duct** problem.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Systematic review across all VPD surgery (de Blacam 2018): 83 studies, 4011 patients; pharyngeal flap was the commonest operation (64%). Overall 70.7% attained normal resonance and 65.3% normal nasal emission, with no notable difference in speech outcome, need for further surgery, or OSA across the four categories (pharyngeal flap, sphincter pharyngoplasty, palatoplasty, posterior wall augmentation). The authors' conclusion is that the literature does not tell you which operation to pick; the anatomy does.[^deblacam]
 - Grabb & Smith composite figures (all techniques): ~80% improve resonance and 70% approach normal; 70% improve nasal emission and 65% resolve it; >85% improve intelligibility. Adverse outcomes: ~10% hyponasality, ~4% OSA, 8%–9% require further speech surgery.
@@ -436,6 +444,74 @@ long: "[[Velopharyngeal Insufficiency Surgery (Procedure, Long Form)]]"
 | **Dehydration / poor intake** (all) | Reduced urine output, lethargy on a full-liquid diet | Low threshold to readmit for IV fluids, particularly in syndromic infants |
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps: Buccal Flaps: Stage 1** | | |
+| A1. Expose and inspect the palate | | |
+| A2. Mark the release incision | | |
+| A3. Mark the buccal flaps | | |
+| A4. Infiltrate | | |
+| A5. Release the velum full thickness | | |
+| A6. Reposition the levator if malpositioned (optional) | | |
+| A7. Raise the left buccal flap | | |
+| A8. Close the left donor site | | |
+| A9. Raise and close the right flap | | |
+| A10. Twist test | | |
+| A11. Inset the nasal layer | | |
+| A12. Inset the oral layer | | |
+| A13. Finish | | |
+| **Steps: Buccal Flaps: Stage 2** | | |
+| B1. Decide whether division is needed | | |
+| B2. Expose | | |
+| B3. Infiltrate and wait | | |
+| B4. Divide | | |
+| B5. Hemostasis | | |
+| B6. Inset the palatal end and close the cheek | | |
+| B7. Confirm function and leave | | |
+| **Steps: Furlow Re-Repair** | | |
+| C1. Design | | |
+| C2. Elevate | | |
+| C3. Transpose | | |
+| C4. Relax and close | | |
+| **Steps: Secondary Intravelar Veloplasty (IVV)** | | |
+| D1. Open | | |
+| D2. Repair the nasal layer | | |
+| D3. Free the levator | | |
+| D4. Retroposition and close | | |
+| **Steps: Pharyngeal Flap (Argamaso)** | | |
+| E1. Plan the flap and the ports | | |
+| E2. Elevate | | |
+| E3. Make the velar pocket | | |
+| E4. Inset | | |
+| **Steps: Pharyngeal Flap (Hogan)** | | |
+| F1. Raise the pharyngeal flap | | |
+| F2. Split the velum and raise lining flaps | | |
+| F3. Line, close, and size the ports | | |
+| **Steps: Orticochea Pharyngoplasty** | | |
+| G1. Raise the pillar flaps | | |
+| G2. Raise the central flap | | |
+| G3. Inset | | |
+| **Steps: Hynes Pharyngoplasty** | | |
+| H1. Raise long pillar flaps | | |
+| H2. Overlap and inset | | |
+| **Steps: Posterior Pharyngeal Wall Augmentation** | | |
+| I1. Place the graft | | |
+| I2. Reserve it | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 ### Dr. Hoppe
 #### 2026-09-26
 - A, Step 2, mark the release: Places the transverse release across the posterior border of the hard palate rather than 2–3 mm behind the hard–soft junction

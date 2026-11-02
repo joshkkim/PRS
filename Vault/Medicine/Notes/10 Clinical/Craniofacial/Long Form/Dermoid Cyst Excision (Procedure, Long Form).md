@@ -74,6 +74,9 @@ Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid
 
 - Midline nasal tracts can reach the cranial base through the cribriform plate, crista galli, foramen cecum, or nasofrontal junction.[^optech819]
 
+## Personal Prep
+![[Dermoid Cyst Excision (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: when first noticed; growth; change with crying or infection; **bleeding, expressed fluid, overlying erythema** (rupture or sinus tract); visual symptoms; for nasal lesions, drainage, a hair from a pit, or meningitis. Full list on [[Dermoid Cyst (Pathology)#Presentation|Dermoid Cyst]].
@@ -233,6 +236,9 @@ Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid
 - Clinic at ~2 weeks with Dr. Hoppe (as recorded on the earlier version of this page; `PBDCDERMOID` leaves the date blank), then as needed for scar assessment. Review the **pathology result** with the family.
 ##### Transcranial resection
 - ICU care and transfusion are planned in advance; neurosurgery co-manages.[^optech819]
+
+#### Postop Plan
+![[Dermoid Cyst Excision (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - No head submersion until sealed; scar massage, silicone, and sun protection once healed (see Postoperative Care)[^pbdc]

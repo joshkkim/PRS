@@ -50,6 +50,9 @@ long: "[[Cubital Tunnel Release (Procedure, Long Form)]]"
 
 *Sources:* [^optech628]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Tinel at the elbow; **elbow flexion test** (flexion, supination, wrist extension); subluxation on flexion-extension[^optech628]
@@ -102,6 +105,11 @@ long: "[[Cubital Tunnel Release (Procedure, Long Form)]]"
 - Submuscular: posterior long-arm splint 2 weeks[^optech628]
 - Sensory recovery precedes motor; atrophy may not recover
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -109,6 +117,38 @@ long: "[[Cubital Tunnel Release (Procedure, Long Form)]]"
 | Persistent or recurrent symptoms | No improvement | Transposition (subcutaneous or submuscular)[^optech628] |
 | Nerve subluxation after in situ | Snapping, pain | Transposition |
 | Hematoma, elbow stiffness | | Hemostasis; therapy |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps: In Situ Decompression** | | |
+| A1. Mark medial epicondyle, olecranon, septum; local with epinephrine | | |
+| A2. 3–5 cm incision midway between epicondyle and olecranon along the nerv… | | |
+| A3. Spread through fat; find and protect MABC branches | | |
+| A4. Release fascia over the nerve starting 8 cm proximal to the epicondyle… | | |
+| A5. Divide Osborne ligament and the deep flexor-pronator fascia between FC… | | |
+| A6. Flex and extend the elbow: if the nerve subluxates or perches → transp… | | |
+| A7. Close; soft dressing | | |
+| **Steps: Anterior Subcutaneous Transposition** | | |
+| B1. Longer incision; release as above; mobilize the nerve with its vascula… | | |
+| B2. Excise the distal medial intermuscular septum; ligate profunda brachii… | | |
+| B3. Move the nerve anterior to the epicondyle; hold with a fasciodermal sl… | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Cubital Tunnel Release (Procedure, Long Form)]]

@@ -99,6 +99,9 @@ short: "[[Cleft Palate Repair (Procedure)]]"
 > - Avoid excessive **denuded hard-palate bone / pushback**, which is linked to greater **maxillary growth restriction**.
 > - Pterygoid hamulus: many surgeons avoid routine fracture (tensor/Eustachian function); Grabb's Bardach two-flap technique infractures it for the widest clefts. [verify: the claim that fracture "offers no durable tension benefit" is unsourced.]
 
+## Personal Prep
+![[Cleft Palate Repair (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Assess feeding and growth and the airway (rule out Robin sequence/obstruction); screen for associated syndromes: 22q11.2 deletion / velocardiofacial (higher VPI risk; possible medially displaced carotids relevant to later pharyngoplasty), Stickler, Van der Woude.
@@ -283,6 +286,9 @@ short: "[[Cleft Palate Repair (Procedure)]]"
 - Diet timeline: full liquids × ~3 weeks → soft/no-chew × ~6 weeks → unrestricted at ~3 months.
 - Early warning signs: bright-red bleeding or airway distress (urgent), fever/drainage (infection/dehiscence), and: later: a **nasal voice / nasal regurgitation** (fistula or VPI) that warrants speech evaluation.
 - Longitudinal cleft-team follow-up: serial speech assessment (formal perceptual eval by ~3 years), audiology/ENT for middle-ear disease, orthodontics/surgery for the alveolus ([[Alveolar Bone Graft (Procedure)|Alveolar Bone Graft]] at mixed dentition ~8–11 y) and later orthognathics if midface hypoplasia develops.
+
+#### Postop Plan
+![[Cleft Palate Repair (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Speech evaluation and therapy as speech develops; VPI assessment if hypernasality persists → [[Velopharyngeal Insufficiency Surgery (Procedure)]]

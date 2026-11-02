@@ -25,6 +25,10 @@ tags: []
 
 ## Anatomy
 
+## Personal Prep
+%% Your own to-do list before this case (reading, images to print, things to ask). Craniofacial skeletal cases: "Print CT head/face with 3D reconstructions, all views" %%
+- [ ] 
+
 ## Setup
 %% #### Preop · #### Equipment · #### OR (or #### Bedside) %%
 
@@ -36,9 +40,35 @@ tags: []
 
 ## Postop
 
+#### Postop Plan
+%% Copy-paste postoperative plan for the note or orders; keep it inside the code block so Obsidian shows a copy button %%
+```text
+
+```
+
 ## Complications
 
 ## Attending Preferences
+### By Step
+%% One row per setup item, numbered step, and closure item; one column per attending. Add a column for a new attending. Dated detail goes under ### Dr. Name below %%
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 %% ### Dr. Name → #### YYYY-MM-DD → "Step n: what they do instead" %%
 
 ## Related

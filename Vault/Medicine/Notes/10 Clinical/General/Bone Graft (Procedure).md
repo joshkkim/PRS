@@ -108,6 +108,9 @@ Source for the callout above: [^gs107].
 
 Sources for the callout above: [^optech229][^optech711][^greens12][^greens16].
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Why did it fail? For every nonunion: inadequate fixation, smoking, activity noncompliance, metabolic or nutritional derangement. Correct the cause or the second operation fails too.[^gs107]
@@ -327,6 +330,11 @@ Items from Operative Techniques Part 2 Ch. 29 and Part 7 Ch. 11, and Green's Ch.
 - Donor-site checks: pain, sensory change, hematoma.
 - Warning signs: increasing pain or instability at the graft; progressive lucency without bridging; anterolateral thigh numbness; wound drainage.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Vascularized flaps need the fewest operations and the shortest time to union for segmental upper-extremity defects, and give the highest union rates for scaphoid nonunion with AVN.[^gs107]
 - Cancellous allograft for larger defects; low efficacy, unreliable results.[^gs107]
@@ -347,6 +355,71 @@ Items from Operative Techniques Part 2 Ch. 29 and Part 7 Ch. 11, and Green's Ch.
 | BMP | Ectopic bone, local swelling or seroma | Observation; excision if symptomatic |
 
 Donor-site risks from Grabb Ch. 107 and Operative Techniques; allograft and BMP entries carried from the earlier version of this page.[^gs107][^optech711][^optech229]
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps: Distal Radius, Dorsal** | | |
+| A1. Expose | | |
+| A2. Take the tubercle as a lid | | |
+| A3. Harvest | | |
+| A4. Compact | | |
+| A5. Backfill | | |
+| A6. Replace the tubercle | | |
+| A7. Percutaneous variant (Geissler and Slade) | | |
+| A8. Close | | |
+| **Steps: Distal Radius, Volar** | | |
+| B1. Extend the exposure proximally | | |
+| B2. Mark the window | | |
+| B3. Adolescent check | | |
+| B4. Drill the outline | | |
+| B5. Lift the cortex | | |
+| B6. Harvest cancellous bone | | |
+| B7. Fashion a strut if needed | | |
+| B8. Close | | |
+| **Steps: Iliac Crest, Cancellous** | | |
+| C1. Mark before prep | | |
+| C2. Infiltrate | | |
+| C3. Incise to the crest | | |
+| C4. Read the angle of the wing | | |
+| C5. Open the cap | | |
+| C6. Harvest | | |
+| C7. Coring-reamer alternative | | |
+| C8. Analgesia and hemostasis | | |
+| C9. Close | | |
+| **Steps: Iliac Crest, Structural** | | |
+| D1. Position and mark | | |
+| D2. Infiltrate and incise | | |
+| D3. Subperiosteal exposure | | |
+| D4. Measure | | |
+| D5. Cut | | |
+| D6. Take extra cancellous bone | | |
+| D7. Shape and fix | | |
+| D8. Hemostasis and backfill | | |
+| D9. Close | | |
+| **Steps: Proximal Tibia, Cancellous** | | |
+| E1. Tourniquet and incision | | |
+| E2. Expose the metaphysis | | |
+| E3. Outline the window | | |
+| E4. Lift a beveled lid | | |
+| E5. Harvest | | |
+| E6. Replace and close | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Bone Graft (Procedure, Long Form)]]

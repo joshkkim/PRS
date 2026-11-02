@@ -135,6 +135,9 @@ The most common construct uses **three strips or three arms of a single strip**:
 > - Nasal valve: the alar base suture provides a **lateral pull that improves breathing through the paralyzed nostril**; excessive pull, however, distorts the ala and the nasolabial fold.
 > - Lateral femoral cutaneous nerve at the donor thigh.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - History: cause and duration of paralysis (the most important variable); prior reanimation surgery; prior radiotherapy; specific functional complaints: drooling of liquids, solids, or both from the affected corner, biting the cheek, food pocketing, difficulty with straws and labial consonants, nasal obstruction on the paralyzed side, changes in speech, embarrassment and social withdrawal; corneal symptoms (dryness, foreign-body sensation, redness, visual change).
@@ -323,6 +326,11 @@ The most common construct uses **three strips or three arms of a single strip**:
 - Reassess the whole face at 3–6 months for brow, eyelid, and contour work, and coordinate with any planned **flap debulking**; see [[Free Flap Debulking (Procedure)|Free Flap Debulking and Revision]].
 - Photograph at every visit in standard views.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Static midface support is genuinely controversial among high-volume facial paralysis surgeons. Opponents argue that tone and resting symmetry can be obtained dynamically; proponents note that **whenever a non-facial nerve is the primary innervator, facial-nerve-quality tone cannot be achieved.** Both positions have merit; the decision is individual, and the need for static support **rises with age, skin laxity, and facial weight**.
 - Upper eyelid weight positioning: postseptal, supratarsal placement with coverage by postseptal fat gives complete masking of the weight and decreased extrusion rates compared with the traditional pretarsal position, which is aesthetically deforming, extrusion-prone, and often causes constant awake upper eyelid ptosis.[^rozen]
@@ -345,6 +353,40 @@ The most common construct uses **three strips or three arms of a single strip**:
 - Compromise of a future ALT flap from the harvested thigh; a planning complication rather than a surgical one; ask the question before you choose the side.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Mark the vectors: Patient Seated Upright | | |
+| 2. Infiltrate | | |
+| 3. Expose the fascia lata | | |
+| 4. Harvest the strip | | |
+| 5. Close the donor site | | |
+| 6. Prepare the graft | | |
+| 7. Expose the origin: Deep Temporal Fascia | | |
+| 8. Expose the insertion points | | |
+| 9. Tunnel from the temple to the commissure | | |
+| 10. Anchor the modiolus arm | | |
+| 11. Anchor the mid-lip and alar-base arms | | |
+| 12. Tension the construct | | |
+| 13. Fix the origin | | |
+| 14. Final inspection | | |
+| 15. Close and dress | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > `SmartPhrases.pdf` contains **no attending-labeled static-suspension, fascia lata, or facial reanimation operative phrase**. `HUMPHRIESFACIALNERVE` is an evaluation template (in [[#Setup]]), not an operative preference. Service facial soft-tissue habits previously listed here (`CFOPBROWBLEPH`, `OPNOTELOCALFLAP`, `AEOPLESIONEXCISION`) are resident dictations: folded into [[#Setup]] and [[#Steps]].
 

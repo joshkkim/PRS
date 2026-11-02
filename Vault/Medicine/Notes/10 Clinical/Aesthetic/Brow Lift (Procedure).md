@@ -63,6 +63,9 @@ long: "[[Brow Lift (Procedure, Long Form)]]"
 
 *Sources:* [^janis109]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Brow position at rest with the frontalis relaxed; forehead height and hairline; rhytids; eyelid exam and Schirmer if dry[^janis109]
@@ -103,6 +106,11 @@ long: "[[Brow Lift (Procedure, Long Form)]]"
 - Head elevation, cold compresses; drains rarely; staples or sutures out at 7–10 days
 - Expect forehead and scalp numbness for months
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -112,6 +120,33 @@ long: "[[Brow Lift (Procedure, Long Form)]]"
 | Alopecia at incisions | Hair loss in scars | Bevel incisions; revision |
 | Lagophthalmos (with bleph) | Incomplete closure | Lubricate; usually transient |
 | Hematoma | Swelling | Drain |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps: Endoscopic** | | |
+| 1. Central and paramedian/temporal incisions behind the hairline | | |
+| 2. Temporal pocket: on the deep temporal fascia to stay deep to the front… | | |
+| 3. Central subperiosteal dissection to ~2 cm above the rim blind, then un… | | |
+| 4. Join pockets by dividing the conjoint tendon (temporal fusion line) | | |
+| 5. Release the arcus marginalis and periorbital septa across the rim | | |
+| 6. Corrugator and procerus resection or myotomy as needed | | |
+| 7. Fixation: cortical tunnel, screw, or device; temporal suspension sutur… | | |
+| 8. Close incisions; light compression | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Brow Lift (Procedure, Long Form)]]

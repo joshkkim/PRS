@@ -72,6 +72,9 @@ long: "[[Cyst Excision (Procedure, Long Form)]]"
 - Mucous cyst: DIP ganglion, typically with a Heberden osteophyte; lies to one side of the terminal extensor tendon, between it and the collateral ligament, between the dorsal distal joint crease and the eponychium; dorsal to the germinal matrix.[^greens59]
 - Nerves at risk: radial sensory and dorsal ulnar sensory branches (dorsal wrist), **palmar cutaneous branch of the median nerve** and lateral antebrachial cutaneous nerve (volar wrist), digital nerves (retinacular).[^greens59]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - History: duration, size change with activity, pain, prior aspiration or rupture, trauma, nail change (mucous cyst), prior infection (EIC).
@@ -185,6 +188,11 @@ long: "[[Cyst Excision (Procedure, Long Form)]]"
 - EIC: wound care and suture removal per site.
 - All: monitor for recurrence.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Mucous cyst, transverse base-excision technique (Gingrass et al.): adopted by the chapter author with no need for skin coverage (cited in Green's Ch. 59).[^greens59]
 
@@ -198,6 +206,37 @@ long: "[[Cyst Excision (Procedure, Long Form)]]"
 - EIC: infection, wound dehiscence, scar. **Management:** drain and treat; delayed revision.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Mark the incision | | |
+| 2. Anesthetize and exsanguinate | | |
+| 3. Incise and expose | | |
+| 4. Dissect the cyst intact | | |
+| 5. Trace the stalk to its origin | | |
+| 6. Excise the capsular attachment: Dorsal Wrist | | |
+| 7. Excise the capsular attachment: Volar Wrist or Retinacular | | |
+| 8. Mucous cyst: Excise Capsule and Osteophytes | | |
+| 9. Release the tourniquet and obtain hemostasis | | |
+| 10. Close | | |
+| 11. Dress and splint | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > No attending-labeled ganglion or mucous-cyst phrase exists in `SmartPhrases.pdf`. `CKOPGANGLION` is a **resident** (Kuhrau) dictation and is distilled into Steps 3, 10, and 11. It **ligates the stalk base with a 4-0 Vicryl stick tie and excises the cyst with cautery**; Green's instead excises the capsular attachment (~1 cm) off the SL ligament. [verify with attending] which the hand attending expects.
 

@@ -59,6 +59,9 @@ short: "[[Otoplasty (Procedure)]]"
 
 *Sources:* [^janis33]
 
+## Personal Prep
+![[Otoplasty (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Measure helix-to-scalp distances (upper, middle, lower third); photos
@@ -117,6 +120,9 @@ short: "[[Otoplasty (Procedure)]]"
 
 - Keep the wound dry for 2 weeks; earlier shampooing can cause redness that mimics infection[^optechp8-37]
 
+#### Postop Plan
+![[Otoplasty (Procedure)#Postop Plan]]
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -141,6 +147,9 @@ short: "[[Otoplasty (Procedure)]]"
 - Document and discuss preexisting asymmetry before correction[^grabb56]
 - ~85% of ear growth is complete by age 3; normal projection 10–12 / 16–18 / 20–22 mm (upper / middle / lower third)[^michigan22]
 - The commonest cause of a prominent ear is an effaced antihelical fold; plan projection with a mastoid-to-helix grid[^optechp8-37]
+
+## Attending Preferences
+![[Otoplasty (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Otoplasty (Procedure)]]

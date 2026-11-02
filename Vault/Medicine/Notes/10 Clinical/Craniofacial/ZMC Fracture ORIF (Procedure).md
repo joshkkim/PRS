@@ -109,6 +109,10 @@ long: "[[ZMC Fracture ORIF (Procedure, Long Form)]]"
 - Deforming force: the masseter originates on the zygomatic arch/body and pulls a fractured segment inferomedially and posteriorly, and rotates it: this is why closed reductions are unstable and fixation is usually required.
 - Foramen and Whitnall-tubercle distances are from Ellis;[^ellis] Z-S as the key articulation and pediatric tooth-bud caution from Janis.[^janis35]
 
+## Personal Prep
+- [ ] Print CT head/face with 3D reconstructions, all views
+- [ ] 
+
 ## Setup
 #### Preop
 - History: mechanism (assault/MVC; a hands-out fall produces zygoma and lateral face fractures), vision changes/diplopia, numbness, malocclusion, trismus; syncope/bradycardia (entrapment). Ask about pre-existing enophthalmos or malocclusion.
@@ -267,6 +271,11 @@ long: "[[ZMC Fracture ORIF (Procedure, Long Form)]]"
 - Wound check ~1 week; monitor **infraorbital sensation** recovery (weeks–months), malar symmetry, lid position, occlusion; plate removal only if symptomatic. Expected bony union ~6 weeks.
 - Early warning signs to teach: worsening eye pain/vision, worsening diplopia, hard proptotic orbit → **return immediately**.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Zingg (1,025 cases): the **A/B/C** framework guides closed vs open management; three-point fixation restores contour with low rates of persistent malar asymmetry/orbital complications when reduction is anatomic.[^zingg]
 - Rahman 2020 (Zingg-classified series): ORIF/reduction had **fewer complications than conservative management** (treatment group ~29–36% vs conservative 66%, largely trismus); **number of fixation points did not independently change complication rate**; reduction quality matters more than plate count.[^rahman]
@@ -287,6 +296,39 @@ long: "[[ZMC Fracture ORIF (Procedure, Long Form)]]"
 - *On early swelling:* diffuse periorbital edema and subconjunctival hemorrhage are expected; a **hard, painful, proptotic orbit with vision change is not**; treat as retrobulbar hematoma.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Baseline eye check and protection | | |
+| 2. Mark and infiltrate | | |
+| 3. Upper buccal sulcus: ZM Buttress | | |
+| 4. Lateral orbit: FZ and Z-S Sutures | | |
+| 5. Lower lid: Infraorbital Rim and Floor (when Needed) | | |
+| 6. Mobilize the segment | | |
+| 7. Disimpact and reduce | | |
+| 8. Provisional fixation at FZ | | |
+| 9. Confirm three-dimensional reduction | | |
+| 10. Definitive fixation | | |
+| 11. Zygomatic arch | | |
+| 12. Explore and reconstruct the orbital floor | | |
+| 13. Confirm reduction | | |
+| 14. Resuspend and close | | |
+| 15. Emergence and eye check | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 ### Dr. Humphries
 #### 2026-09-26
 - Step 8, provisional FZ fixation: Plates the FZ definitively first with a curved plate, then the infraorbital rim, then the ZM buttress L-plate

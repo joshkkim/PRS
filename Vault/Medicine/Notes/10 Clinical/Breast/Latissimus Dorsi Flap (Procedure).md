@@ -49,6 +49,9 @@ long: "[[Latissimus Dorsi Flap (Procedure, Long Form)]]"
 
 *Sources:* [^janis57][^flaps41]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Confirm pedicle integrity (prior axillary surgery); pinch test for paddle size
@@ -85,6 +88,11 @@ long: "[[Latissimus Dorsi Flap (Procedure, Long Form)]]"
 - Drains until low output; limit shoulder abduction early per protocol [verify]
 - Shoulder therapy
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -92,6 +100,32 @@ long: "[[Latissimus Dorsi Flap (Procedure, Long Form)]]"
 | Flap loss (rare) | Necrotic paddle | Debride; salvage |
 | Shoulder weakness | Reduced extension, adduction | Therapy; counsel[^janis57] |
 | Wound dehiscence, infection | | Wound care |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Incise the paddle; raise skin flaps over the muscle in the plane of th… | | |
+| 2. Free the anterior border; separate from serratus | | |
+| 3. Divide the medial and inferior origins from the fascia and paraspinous… | | |
+| 4. Elevate toward the axilla; identify the thoracodorsal pedicle and serr… | | |
+| 5. Divide the humeral insertion (partially or fully) for arc of rotation;… | | |
+| 6. Tunnel high in the axilla to the mastectomy pocket; inset with or with… | | |
+| 7. Donor: quilting sutures, drains, layered closure | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Latissimus Dorsi Flap (Procedure, Long Form)]]

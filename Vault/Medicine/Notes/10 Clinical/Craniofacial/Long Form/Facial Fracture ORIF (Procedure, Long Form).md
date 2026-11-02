@@ -93,6 +93,9 @@ short: "[[Facial Fracture ORIF (Procedure)]]"
 
 - Buttress framework and Le Fort definitions per Grabb Ch. 35 and Janis Ch. 35.[^buttress][^janis35]
 
+## Personal Prep
+![[Facial Fracture ORIF (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Maxillofacial CT (axial/coronal/3D) to map fractures and buttresses: **degree of comminution, sagittal (palatal) component, pterygomaxillary involvement, level(s) of injury**.[^janis35]
@@ -218,6 +221,9 @@ short: "[[Facial Fracture ORIF (Procedure)]]"
 #### Le Fort (OpTech P2-65)
 - MMF alone needs 4 weeks; with internal fixation, MMF is not required; nonchew diet (liquids first week, then blended for 6–8 weeks)[^optechp2-65]
 - Chlorhexidine rinses; saline nasal spray; no nose blowing for 3 weeks (epistaxis); 24 h of antibiotics[^optechp2-65]
+
+#### Postop Plan
+![[Facial Fracture ORIF (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Jaw mobilization therapy; orthodontic guiding elastics if malocclusion is suspected[^optechp2-65]

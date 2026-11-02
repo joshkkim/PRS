@@ -45,6 +45,7 @@ Every Pathology, Procedure, Consult, and Reference page exists in two forms:
 | Purpose | Read on the phone minutes before the case or consult | Study the night before; detailed enough to perform the operation, run the consult, or manage the condition from the page alone |
 | Length | As short as the case allows | As long as the topic needs |
 | Attending Preferences | **Live here** (intake writes here) | Embedded from the short form: `![[<Title> (<Type>)#Attending Preferences]]` |
+| Personal Prep, Postop Plan (procedures) | **Live here** (you fill them in) | Embedded: `![[<Title> (Procedure)#Personal Prep]]`, `![[<Title> (Procedure)#Postop Plan]]` |
 | Properties | `long: "[[<Title> (<Type>, Long Form)]]"` | `form: long`, `short: "[[<Title> (<Type>)]]"` |
 
 - The short form is a strict subset of the long form: every fact on the short page is also on the long page, with the same footnote

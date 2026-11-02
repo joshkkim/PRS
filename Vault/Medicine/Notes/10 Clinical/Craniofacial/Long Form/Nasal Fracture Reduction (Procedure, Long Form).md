@@ -85,6 +85,9 @@ short: "[[Nasal Fracture Reduction (Procedure)]]"
 
 - Block nerves and elevator depth per Grabb Ch. 35 and *Operative Techniques*.[^grabb35][^ot]
 
+## Personal Prep
+![[Nasal Fracture Reduction (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Document **airway/obstruction** and deformity (compare to **pre-injury photos**: they show the patient their pre-existing asymmetry and define the goal).[^grabb35]
@@ -199,6 +202,9 @@ short: "[[Nasal Fracture Reduction (Procedure)]]"
 
 #### Open Treatment (OpTech P2-60)
 - Same-day discharge; antibiotics are often given with packing, though prophylaxis is probably unnecessary if packing stays <48 h; splints (and permanent skin sutures) out at 1 week; head elevated[^optechp2-60]
+
+#### Postop Plan
+![[Nasal Fracture Reduction (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Limited activity for about 3–4 weeks with sinus precautions (see Postoperative Care); avoid contact sports until the bones are stable [verify: return-to-sport timing]

@@ -130,6 +130,9 @@ Debulking is a category, not a diagnosis. Name the specific problem first:
 > - Any remaining intraoral suture line; an inadvertent breach creates an orocutaneous fistula in a field that has already had one chance.
 > - The implantable Doppler wire (if still in situ) and any retained clips marking the anastomosis.
 
+## Personal Prep
+![[Free Flap Debulking (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Read the index operative note. Flap type, pedicle, recipient vessels, coupler sizes, number of skin paddles, where the implantable Doppler sat, where the Prolene stitch marked the cutaneous signal, and: critically: **where the perforators entered the paddle**. Note any take-back and what was done.
@@ -285,6 +288,9 @@ Debulking is a category, not a diagnosis. Name the specific problem first:
 - Coordinate with dental and prosthodontics; the point of most of this work is a functioning prosthesis.
 - Continue oncologic surveillance on the standard schedule; the revision does not interrupt it.
 - Photograph and record objective measures (interincisal distance, prosthesis fit, speech and swallow assessment, PROMs such as **FACE-Q Head and Neck**) at each visit.
+
+#### Postop Plan
+![[Free Flap Debulking (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Compression garment for the limb or trunk per site; resume therapy once incisions heal [verify: duration]

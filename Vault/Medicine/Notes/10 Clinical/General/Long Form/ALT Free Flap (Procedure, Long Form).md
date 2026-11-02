@@ -63,6 +63,9 @@ short: "[[ALT Free Flap (Procedure)]]"
 - Lateral femoral cutaneous nerve in the proximal flap makes it sensate[^flaps59]
 - Motor nerves to vastus lateralis and rectus femoris run with the pedicle: dissect them off and preserve them[^flaps59]
 
+## Personal Prep
+![[ALT Free Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Handheld Doppler or CTA to map perforators
@@ -123,6 +126,9 @@ short: "[[ALT Free Flap (Procedure)]]"
 - Flap monitoring (clinical, Doppler) per protocol; see [[Free Flap Take-Back (Procedure)]] for compromise
 - Early ambulation as recipient site allows
 
+#### Postop Plan
+![[ALT Free Flap (Procedure)#Postop Plan]]
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -146,6 +152,9 @@ short: "[[ALT Free Flap (Procedure)]]"
 - ALT: 1–3 perforators ~5 cm apart, 1.5 cm lateral to the ASIS–superolateral patella line; "B" perforator at the midpoint[^michigan5]
 - Descending branch of the LCFA is dominant in 57–100%; pedicle 7.5–20.5 cm, ~3.3 mm diameter; can be raised adipofascial[^michigan5]
 - Single-perforator ALT up to ~35 × 15 cm; 80% of perforators lie within 3 cm of the midpoint of the ASIS–patella line[^optechp6-52]
+
+## Attending Preferences
+![[ALT Free Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[ALT Free Flap (Procedure)]]

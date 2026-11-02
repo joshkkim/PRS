@@ -64,6 +64,9 @@ long: "[[Thumb CMC Arthroplasty (Procedure, Long Form)]]"
 
 *Sources:* [^grabb106]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Grind test (high specificity), lever or shift test, MP extension test[^grabb106]
@@ -108,6 +111,11 @@ long: "[[Thumb CMC Arthroplasty (Procedure, Long Form)]]"
 - Thumb spica splint, then cast or orthosis for about 4–6 weeks [verify]
 - Hand therapy for motion then strengthening; pinch strength improves over months
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -116,6 +124,36 @@ long: "[[Thumb CMC Arthroplasty (Procedure, Long Form)]]"
 | Persistent pain from STT | Pain at STT | Excise proximal trapezoid |
 | Fusion nonunion (up to 13%) | Pain, motion at the site | Revision fusion with graft[^janis99] |
 | Implant subluxation or dislocation | Instability | Revision or conversion to trapeziectomy[^janis99] |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps: Trapeziectomy with LRTI (Weilby-type)** | | |
+| 1. Dorsoradial (or Wagner volar) incision over the CMC joint | | |
+| 2. Open the capsule longitudinally; expose the trapezium | | |
+| 3. Excise the trapezium (piecemeal or after quartering) | | |
+| 4. Inspect and treat the STT joint (excise proximal trapezoid if arthriti… | | |
+| 5. Harvest half (or all) of the FCR through forearm incisions, leaving th… | | |
+| 6. Reconstruction | | |
+| 7. Optional K-wire to hold metacarpal height [verify: per technique] | | |
+| 8. Address MCP hyperextension (volar plate capsulodesis or fusion) | | |
+| 9. Close capsule and skin; thumb spica splint | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Thumb CMC Arthroplasty (Procedure, Long Form)]]

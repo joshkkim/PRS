@@ -76,6 +76,9 @@ long: "[[Cleft Rhinoplasty (Procedure, Long Form)]]"
 
 *Sources:* [^gs22][^janis115]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Standardized photography and aesthetic and functional analysis: AP dorsal lines and deviation pattern (C-, reverse-C-, S-shaped), tip definition and projection, basal view for tip and nostril symmetry, alar base width, alar retraction or hooding (`LSHRHINOANALYSIS`).
@@ -235,6 +238,11 @@ long: "[[Cleft Rhinoplasty (Procedure, Long Form)]]"
 - Breathing checked with each nostril occluded; intranasal exam for septum and valves.
 - Final result ~12 months as edema resolves; **revision is common** in cleft rhinoplasty.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Pawar & Wang (2014): goals of secondary cleft rhinoplasty are **nasal-base and tip symmetry, airway correction, and scar repair**; the variability of the deformity explains why no single technique dominates.[^pawar]
 - Okawachi et al. (2020): extended spreader and septal extension cartilage grafting recovers and maintains tip position in definitive unilateral cleft-nose correction without over-projection, by 3D nasal form analysis.[^okawachi]
@@ -250,6 +258,48 @@ long: "[[Cleft Rhinoplasty (Procedure, Long Form)]]"
 - Bleeding, infection, columellar scar, need for revision.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps: Intermediate Tip Rhinoplasty** | | |
+| A1. Mark and infiltrate | | |
+| A2. Open the tip | | |
+| A3. Assess the tip | | |
+| A4. Harvest cartilage | | |
+| A5. Columellar strut | | |
+| A6. Refine the tip | | |
+| A7. Close the tip incisions | | |
+| A8. Release the LLC from the airway (V-Y) | | |
+| A9. Place the nasal stent | | |
+| A10. Dress | | |
+| **Steps: Definitive Septorhinoplasty** | | |
+| B1. Confirm the prerequisites | | |
+| B2. Open approach | | |
+| B3. Harvest septum | | |
+| B4. Reposition the caudal septum | | |
+| B5. Rebuild tip support | | |
+| B6. Treat the dorsum | | |
+| B7. Osteotomies | | |
+| B8. Turbinate reduction | | |
+| B9. Spreader grafts | | |
+| B10. Fine tip work | | |
+| B11. Correct the alar base | | |
+| B12. Close and splint | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > The intermediate track follows Dr. Hoppe's templates (`OPNOTETIPRHINOLIPREVISION`, `OPNOTEAICBGTIPRHINOLIPREVISION`, `HOPPEINSTRUCTIONSTIPRHINO`), so it is already his technique. The definitive track follows the order of `LSHRHINOPLAN`. Nothing is recorded here yet.
 

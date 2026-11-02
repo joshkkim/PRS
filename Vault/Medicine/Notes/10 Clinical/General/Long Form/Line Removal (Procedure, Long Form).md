@@ -50,6 +50,9 @@ short: "[[Line Removal (Procedure)]]"
 - Epicardial wires: the **epicardial surface** of the heart, exiting through the chest wall; the source of the (rare) bleeding/tamponade risk.
 - Central venous catheter: a tract from skin to a great vein; negative intrathoracic pressure during inspiration can **entrain air** through the open tract.
 
+## Personal Prep
+![[Line Removal (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm criteria met: **output trend**, imaging for chest tubes, **rhythm/pacing-dependence** for wires, ongoing need for a central line.
@@ -193,6 +196,9 @@ short: "[[Line Removal (Procedure)]]"
 - What the patient watches for: shortness of breath or chest pain (pneumothorax, air embolism), bleeding through the dressing, fever, redness or drainage at the site.
 - Follow-up: post-pull chest imaging per protocol for chest tubes; exit-site check at the next visit; keep the occlusive dressing on for the interval the protocol specifies.
 - Discharged with a drain (service instructions): keep the site clean and dry; empty and record output regularly and bring the log to clinic.
+
+#### Postop Plan
+![[Line Removal (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Resume activity as before; CVC: keep supine for about 30 minutes after removal [verify: unit protocol]

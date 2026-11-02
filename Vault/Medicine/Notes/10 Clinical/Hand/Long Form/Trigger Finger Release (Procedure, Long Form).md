@@ -87,6 +87,9 @@ short: "[[Trigger Finger Release (Procedure)]]"
 
 *Sources:* [^grabb91]
 
+## Personal Prep
+![[Trigger Finger Release (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm the **triggering digit and grade**; look for a **fixed PIP contracture** (slower recovery).[^grabb91]
@@ -195,6 +198,9 @@ short: "[[Trigger Finger Release (Procedure)]]"
 - Expect intermittent swelling for up to ~2 months (peritendinous inflammation + postoperative change).
 - Scar: massage; a symptomatic tender scar can be treated with corticosteroid injection.
 - Watch for: persistent triggering, digital-nerve symptoms, wound problems; therapy for a residual PIP contracture.
+
+#### Postop Plan
+![[Trigger Finger Release (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Immediate digital motion; dressing off day 3; sutures out at 10 days; no formal therapy[^optech43]

@@ -105,6 +105,9 @@ Nerve and vessel relationships from Green's Ch. 25.[^greens25]
 - Many crossing veins in the antecubital fossa; the radial tuberosity lies deep in the forearm and needs real exposure to see safely[^greens25]
 - Forearm-supinated MRI (flexed, abducted, supinated view) best shows the insertion[^greens25]
 
+## Personal Prep
+![[Distal Biceps Repair (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: lifting or forced extension of a flexed, loaded forearm; sudden "pop" in the antecubital fossa; dominance, occupation, demand.
@@ -255,6 +258,9 @@ Nerve and vessel relationships from Green's Ch. 25.[^greens25]
 - Resisted flexion and supination: the earlier version of this page withheld them for **~6 weeks**, with a brace for ~6 weeks after chronic reconstructions `[verify: resistance and bracing timeline not stated in Green's Ch. 25; confirm with attending]`.
 - Warning signs: weak finger or thumb extension (PIN), a firm block to rotation (HO or synostosis), recurrent deformity or pop (re-rupture), spreading erythema or fever.
 
+#### Postop Plan
+![[Distal Biceps Repair (Procedure)#Postop Plan]]
+
 ## Complications
 | Complication | How it presents | Management |
 |---|---|---|
@@ -295,6 +301,9 @@ Nerve and vessel relationships from Green's Ch. 25.[^greens25]
 
 - Classic patient: man in the fifth or sixth decade, eccentric load on a flexed, supinated elbow.[^greens25]
 - Hook test: O'Driscoll.[^odriscoll]
+
+## Attending Preferences
+![[Distal Biceps Repair (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Distal Biceps Repair (Procedure)]]

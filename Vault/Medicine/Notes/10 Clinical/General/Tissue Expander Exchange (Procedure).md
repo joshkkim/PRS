@@ -83,6 +83,9 @@ long: "[[Tissue Expander Exchange (Procedure, Long Form)]]"
 > - Breast: the **pectoralis major** and its pocket, and the **inframammary fold (IMF)**: a released/violated IMF causes malposition/bottoming-out; over-medial dissection causes **symmastia**.
 > - Scalp/extremity flaps: the named **axial pedicle** feeding the advancement flap (occipital, superficial temporal, etc.) must be preserved during capsule dissection.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Distinguish a **salvageable** device from one requiring removal (see above).
@@ -235,6 +238,11 @@ long: "[[Tissue Expander Exchange (Procedure, Long Form)]]"
 ##### Early warning signs
 - Spreading erythema/fever (infection), dusky skin edges (flap ischemia), rapid swelling/ecchymosis (hematoma), firm painful implant (contracture).
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Two-stage TE/implant (Cordeiro–McCarthy): ~88% good–excellent aesthetics, 10.4% grade III/IV contracture, ~4% permanent-implant exchange, ~95% satisfaction; satisfactory results achievable even after radiation (with higher contracture).[^cordeiro]
 - Capsular-contracture outcomes graded by the **Spear–Baker** modification.[^spearbaker]
@@ -253,6 +261,37 @@ long: "[[Tissue Expander Exchange (Procedure, Long Form)]]"
 - Animation deformity (subpectoral) → implant moves with pectoralis contraction. *Mgmt:* plane change to prepectoral.[^gs66]
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | Davis |
+|---|---|---|---|
+| **Setup** | | | |
+| Positioning | | | |
+| Prep & drape | | | |
+| Markings | | | |
+| Antibiotics | | | |
+| Anesthesia & local | | | |
+| Equipment & implants | | | |
+| **Steps** | | | |
+| 1. Confirm the plan against the markings | | | |
+| 2. Deflate the expander before opening | | | |
+| 3. Open through the scar and stair-step to the capsule | | | |
+| 4. Remove the device and all its parts | | | |
+| 5. Inspect the pocket and capsule | | | |
+| 6. Capsulotomy to open the pocket | | | |
+| 7. Capsulorrhaphy to close down the pocket | | | |
+| 8. Size and sit up | | | |
+| 9. Fat graft contour defects: Before the Implant Goes in | | | |
+| 10. Irrigate, re-glove, re-prep, place the implant no-touch | | | |
+| 11. Close in layers | | | |
+| 12. Non-breast expansion: Advance the Flap | | | |
+| 13. Explant for infection or exposure | | | |
+| **Closure** | | | |
+| Deep closure | | | |
+| Skin closure | | | |
+| Drains | | | |
+| Dressing | | | |
+| Postop orders | | | |
+
 ### Dr. Davis
 #### 2026-09-26
 - Step 10, place the implant: Irrigates the implants with half-strength Betadine; places them with no-touch technique via a Keller funnel

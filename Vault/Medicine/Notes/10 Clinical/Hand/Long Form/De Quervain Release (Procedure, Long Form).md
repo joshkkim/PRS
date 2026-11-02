@@ -63,6 +63,9 @@ short: "[[De Quervain Release (Procedure)]]"
 
 *Sources:* [^grabb91][^optech44]
 
+## Personal Prep
+![[De Quervain Release (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm the diagnosis: tenderness over the radial styloid, Finkelstein, Eichhoff, WHAT; the **EPB entrapment test** predicts a separate EPB tunnel.[^grabb91]
@@ -161,6 +164,9 @@ short: "[[De Quervain Release (Procedure)]]"
 - Sutures (if nonabsorbable) out at ~10–14 days.
 - Return to baseline function in ~4–6 weeks [verify: timeline].
 - Early warning: dorsoradial numbness or exquisite point tenderness at the scar = **SBRN irritation or neuroma**.
+
+#### Postop Plan
+![[De Quervain Release (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Splint off at 7–10 days, then immediate home ROM; formal therapy rarely needed[^optech44]

@@ -61,6 +61,9 @@ long: "[[Dupuytren Fasciectomy (Procedure, Long Form)]]"
 
 *Sources:* [^janis97]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Measure MCP and PIP contracture in degrees[^janis97]
@@ -113,6 +116,11 @@ long: "[[Dupuytren Fasciectomy (Procedure, Long Form)]]"
 - Thermoplastic extension splint at the first visit; **night splinting up to 3 months**; active motion by day[^janis97]
 - Hand therapy from the first visit[^janis97]
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -121,6 +129,39 @@ long: "[[Dupuytren Fasciectomy (Procedure, Long Form)]]"
 | Skin flap necrosis | Dark flap edge | Wound care; plan incisions[^janis97] |
 | **Flare reaction** | Swelling, redness, stiffness, worsening contracture | Early, frequent therapy; may be CRPS[^janis97] |
 | Recurrence | New cord in the operated field | Dermofasciectomy + graft |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| A1. Incision: Bruner zigzag or midline longitudinal closed with Z-plasties… | | |
+| A2. Raise skin flaps off the cord (skin is adherent) | | |
+| A3. Find the neurovascular bundles proximally in the palm where normal; fo… | | |
+| A4. Excise the diseased cords (pretendinous, natatory, central, spiral, la… | | |
+| A5. Extend the joints; if the PIP still will not straighten, release in se… | | |
+| A6. Deflate the tourniquet before closure; hemostasis | | |
+| A7. White finger in full extension: splint in the least flexion that stays… | | |
+| A8. Close with Z-plasties; leave areas open if tight (McCash) | | |
+| A9. Dermofasciectomy: excise skin with the fascia; FTSG | | |
+| **Steps: Collagenase (Clinic)** | | |
+| B1. Inject the cord at the point of maximal bowstringing, away from the fl… | | |
+| B2. Manipulate the next day (or per protocol) under local; repeat injectio… | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Dupuytren Fasciectomy (Procedure, Long Form)]]

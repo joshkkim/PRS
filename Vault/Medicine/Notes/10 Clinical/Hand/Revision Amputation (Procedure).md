@@ -103,6 +103,9 @@ Level-by-level function and the FDS-tenodesis figure are from Green's Ch. 49 and
 
 Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^greens49]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 ###### Consult: What to Establish Before You Walk Over
@@ -366,6 +369,11 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 - A pinpoint spot that sends an electric shock when brushed → neuroma.
 - Neighboring fingers that will not fully bend → quadriga.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Revision amputation at or distal to the DIP; systematic review: mean PIP arc 94°, two-point discrimination 5.6 mm, cold intolerance 24%, return to work averaging 7 weeks.[^wang]
 - FDS tenodesis at proximal-phalanx level; 12 digits in 8 patients: mean MCP flexion arc **82°**, grip strength **70% of the contralateral** hand.[^tenodesis]
@@ -388,6 +396,54 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 | Cold intolerance | Pain and dysfunction on cold exposure; **~24% after revision amputation distal to the DIP** | Counsel preoperatively; tends to improve over months. No reliable operative fix |
 | Stiffness of adjacent joints | Loss of PIP/MCP arc in neighboring digits | Early hand therapy and active motion of every joint not required to be immobilized |
 | Scissoring (ray amputation) | The transposed or adjacent digit crosses on flexion | Malrotation at the osteotomy. Prevented by closing the intermetacarpal space and checking rotation before closure; established cases need corrective osteotomy |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps: Bedside: Demarcated Stump** | | |
+| A1. Confirm before you touch anything | | |
+| A2. Digital block | | |
+| A3. Irrigate, then prep | | |
+| A4. Axial incisions | | |
+| A5. Clear the devitalized bed | | |
+| A6. Tendons | | |
+| A7. Neurovascular bundles | | |
+| A8. Bone | | |
+| A9. Assess and trim the flaps | | |
+| A10. Close | | |
+| A11. Dress | | |
+| A12. Confirm perfusion with the dressing on | | |
+| **Steps: OR: Revision or Ray Amputation** | | |
+| B1. Position and time out | | |
+| B2. Prep, drape, final time out | | |
+| B3. Exsanguinate and inflate | | |
+| B4. Incision | | |
+| B5. Extensor | | |
+| B6. Neurovascular bundles | | |
+| B7. Flexors | | |
+| B8. Bone | | |
+| B9. Ray-level additions | | |
+| B10. Specimens | | |
+| B11. Irrigate, deflate, hemostasis | | |
+| B12. Close the intermetacarpal space (ray only) | | |
+| B13. Skin closure | | |
+| B14. Dress and confirm | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Revision Amputation (Procedure, Long Form)]]

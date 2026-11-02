@@ -72,6 +72,9 @@ There are **no absolute contraindications** in a true emergency (site can be cha
 > - Artery: pulsatile, thick-walled, non-compressible.
 > - Confirm vessel identity before the needle, and again (wire in vein) before the dilator.
 
+## Personal Prep
+![[Central Line Placement (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Consent and verify indication/site; review imaging and prior access/stenosis.
@@ -193,6 +196,9 @@ There are **no absolute contraindications** in a true emergency (site can be cha
 - Maintenance bundle: scrub the hub before every access; sterile technique for dressing changes; **CHG-impregnated dressing**, changed on schedule or when soiled or loose; aseptic tubing changes.
 - Removal: see [[Line Removal (Procedure)|Line Removal]]: supine/Trendelenburg, Valsalva or end-expiration during withdrawal, pressure, occlusive dressing, inspect the tip for completeness.
 
+#### Postop Plan
+![[Central Line Placement (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - No line-specific restrictions; avoid pulling on the tubing; mobilize as the underlying illness allows
 
@@ -238,6 +244,9 @@ There are **no absolute contraindications** in a true emergency (site can be cha
 
 - Tip: lower SVC / cavoatrial junction.
 - Poiseuille: flow ∝ r⁴ / length; short, wide catheters flow fastest.
+
+## Attending Preferences
+![[Central Line Placement (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Central Line Placement (Procedure)]]

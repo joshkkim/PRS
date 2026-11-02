@@ -101,6 +101,9 @@ short: "[[Hand Splinting (Procedure)]]"
 - Stop volar and gutter slabs at the distal palmar crease so the MCPs can flex (unless the MCPs are deliberately included).
 - Ankle → neutral (90°), **knee → ~15–20° flexion**, **elbow → 90°**.
 
+## Personal Prep
+![[Hand Splinting (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Neurovascular exam before splinting, documented: capillary refill, two-point or light-touch sensation in each nerve territory, motor function.
@@ -259,6 +262,9 @@ short: "[[Hand Splinting (Procedure)]]"
 - Follow-up at **1–2 weeks** for re-imaging, splint change, or transition to a cast or removable orthosis; **hand therapy** for hand injuries.
 - Duration by injury: mallet ≥6 weeks (6–8)[^grabb90]; scaphoid ~6–12 weeks; distal radius ~6 weeks: confirm with the treating service.
 - Pin care if the splint covers K-wires (see [[Hand Fracture CRPP (Procedure)|Closed Reduction and Percutaneous Pinning (CRPP)]]); serial radiographs to confirm maintained reduction and union.
+
+#### Postop Plan
+![[Hand Splinting (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 #### Therapy Orthoses by Condition (Neligan)

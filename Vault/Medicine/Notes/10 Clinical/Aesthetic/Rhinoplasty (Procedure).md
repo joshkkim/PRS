@@ -146,6 +146,9 @@ long: "[[Rhinoplasty (Procedure, Long Form)]]"
 
 *Anatomy sources: vascular arcade and sub-SMAS plane[^toriumi]; aesthetic lines, keystone, caudal septum, posterior septal extension, and tripod[^grabb55].*
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Three components: (1) nasal aesthetics in harmony with the face, (2) emotional/psychological readiness, (3) nasal function / airway.[^grabb55]
@@ -322,6 +325,11 @@ long: "[[Rhinoplasty (Procedure, Long Form)]]"
 - Follow-up at 1 week for suture and/or splint removal; **Doyle splints out at 1 week**.
 - Source: `HOPPEINSTRUCTIONSTIPRHINO`, `HOPPEPATHWAYTIPRHINOPLASTY` (usually with alveolar bone graft).
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Revision: <10% to >15%; dissatisfaction is the #1 complication. Early evidence links dissatisfaction to preoperative mental-health diagnoses (BDD) and youth/immaturity.[^grabb55]
 - SCHNOS: validated 10-item PROM for functional and cosmetic rhinoplasty (Moubayed et al., *JAMA Facial Plast Surg* 2018;20(1):37–42, as printed in Grabb Ch. 55 ref 7); correlates with psychiatric screening and predicts revision.[^grabb55]
@@ -352,6 +360,38 @@ long: "[[Rhinoplasty (Procedure, Long Form)]]"
 - Functional failure comes from (1) over-resected alar cartilages, (2) failure to reconstruct the midvault after dorsal resection, (3) septal deformation after cartilage harvest, (4) over-medialized nasal bones. The first two can take years to appear; the last two show sooner. Revision usually needs rib or ear cartilage.[^grabb55]
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Anesthetize and vasoconstrict | | |
+| 2. Make the open-approach incisions | | |
+| 3. Deglove the nose in the correct plane | | |
+| 4. Approach the septum and harvest cartilage | | |
+| 5. Reduce the dorsum (component hump reduction) | | |
+| 6. Reconstruct the middle vault | | |
+| 7. Perform osteotomies | | |
+| 8. Stabilize the tripod in the midline | | |
+| 9. Adjust tip volume at the lateral crura | | |
+| 10. Shape the tip with sutures | | |
+| 11. Add tip and rim grafts as needed | | |
+| 12. Narrow the alar base (if indicated) | | |
+| 13. Close and splint | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 ### Dr. Hoppe
 #### 2026-09-26
 - Step 1, local: 0.25% Marcaine with epinephrine infiltrated into the nose

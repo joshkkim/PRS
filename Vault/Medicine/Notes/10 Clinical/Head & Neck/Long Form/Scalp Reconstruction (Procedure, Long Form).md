@@ -131,6 +131,9 @@ A common and specific clinical problem; the wound that opens after excision or a
 > - Hair follicles: bevel incisions parallel to follicles and **minimize cautery on hair-bearing cut edges** to avoid iatrogenic alopecia.
 > - Previously placed parallel incisions: the most preventable cause of iatrogenic scalp necrosis. **Shave and inspect enough scalp to see every prior incision** before designing a new one.
 
+## Personal Prep
+![[Scalp Reconstruction (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: comorbidities that impair healing: **prior irradiation, diabetes, autoimmune and collagen vascular disease, coagulation disorders, nutritional status, cognitive or functional deficits, and tobacco use**; **all prior neurosurgical procedures and head trauma**; anticoagulant and antiplatelet agents; current oncologic therapy.
@@ -292,6 +295,9 @@ A common and specific clinical problem; the wound that opens after excision or a
 - Scalp wound aftercare (service craniofacial protocol, `PBFOAPOD2`): "Turban dressing removed this morning; bacitracin to scalp incision BID, okay to wash scalp gently with baby soap (do not scrub near incisions, pat dry)." Turban dressing off POD#2; JP drain usually out prior to discharge pending decreased output; antibiotics for 72 hours only for the plastic surgery portion.
 
 - Free flaps: position to keep pressure off the pedicle; protocol monitoring, most often in the first 24–48 h; discuss anticoagulation with neurosurgery (intracranial bleeding); the authors give antiplatelet therapy for 5 days if safe; ambulate when safe; drains out at <30 mL/day[^optechp3-04]
+
+#### Postop Plan
+![[Scalp Reconstruction (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Avoid pressure on flaps and expanders; helmets and contact sports per neurosurgery and plastics [verify]

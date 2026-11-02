@@ -77,6 +77,9 @@ short: "[[Regenerative Peripheral Nerve Interface (Procedure)]]"
 > - Well-vascularized recipient bed: bury the RPNI in healthy muscle/soft tissue, **off pressure points** and away from the incision.
 > - Complete neuroma resection before wrapping; leaving neuroma tissue → persistent pain.
 
+## Personal Prep
+![[Regenerative Peripheral Nerve Interface (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Identify symptomatic nerve(s) for treatment cases: focal **Tinel sign**, relief with a **diagnostic local block** placed proximal to the point of maximal pain.[^gs8]
@@ -171,6 +174,9 @@ short: "[[Regenerative Peripheral Nerve Interface (Procedure)]]"
 
 ##### Early warning signs
 - New focal Tinel-positive pain (recurrent/relocated neuroma), wound breakdown over the graft (infection/non-take).
+
+#### Postop Plan
+![[Regenerative Peripheral Nerve Interface (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Amputees: residual limb shaping and prosthetic training per the amputation pathway; desensitization as needed [verify: timing]

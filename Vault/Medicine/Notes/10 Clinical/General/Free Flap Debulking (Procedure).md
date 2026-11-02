@@ -125,6 +125,9 @@ Debulking is a category, not a diagnosis. Name the specific problem first:
 > - Any remaining intraoral suture line; an inadvertent breach creates an orocutaneous fistula in a field that has already had one chance.
 > - The implantable Doppler wire (if still in situ) and any retained clips marking the anastomosis.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Read the index operative note. Flap type, pedicle, recipient vessels, coupler sizes, number of skin paddles, where the implantable Doppler sat, where the Prolene stitch marked the cutaneous signal, and: critically: **where the perforators entered the paddle**. Note any take-back and what was done.
@@ -291,6 +294,11 @@ Debulking is a category, not a diagnosis. Name the specific problem first:
 - Continue oncologic surveillance on the standard schedule; the revision does not interrupt it.
 - Photograph and record objective measures (interincisal distance, prosthesis fit, speech and swallow assessment, PROMs such as **FACE-Q Head and Neck**) at each visit.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Revision is expected, not exceptional. Contemporary practice explicitly plans for it: "if the patient has a thick fibula skin paddle it can be thinned at this time"; i.e. at the 4–6 week vestibuloplasty; and flap bulk and contour are listed among the recognized late complications of mandibular reconstruction alongside nonunion, malunion, hardware exposure, trismus, and osteoradionecrosis.
 - Fat grafting is an accepted management option for persistent **orocutaneous fistula** as well as for contour, with case-level evidence for autologous adipose-derived cell injection closing persistent fistulae.
@@ -312,6 +320,34 @@ Debulking is a category, not a diagnosis. Name the specific problem first:
 - Donor-site problems from fat grafting; contour irregularity, seroma; usually minor.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Marking (patient upright and awake) | | |
+| 2. Infiltration | | |
+| 3. Access | | |
+| 4. Debulk: Direct Excision | | |
+| 5. Debulk: Suprafascial or Subcutaneous Thinning | | |
+| 6. Debulk: Liposuction | | |
+| 7. Adjunctive procedures in the same sitting | | |
+| 8. Assessment before closing | | |
+| 9. Closure and dressing | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > No attending-labeled debulking or revision op note exists in `SmartPhrases.pdf`. Service templates (`OPNOTELOCALFLAP`, `AEOPLESIONEXCISION`, `CFOPLESION`, `RISKSFREEFLAP`, `RISKSLIP`) are in [[#Steps]] and [[#Setup]]; `LSHHNFUSCAPULA` (Dr. Humphries' scapula follow-up template) is the revision-planning checklist in [[#Setup]].
 

@@ -95,6 +95,9 @@ long: "[[Cleft Palate Repair (Procedure, Long Form)]]"
 > - Avoid excessive **denuded hard-palate bone / pushback**, which is linked to greater **maxillary growth restriction**.
 > - Pterygoid hamulus: many surgeons avoid routine fracture (tensor/Eustachian function); Grabb's Bardach two-flap technique infractures it for the widest clefts. [verify: the claim that fracture "offers no durable tension benefit" is unsourced.]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Assess feeding and growth and the airway (rule out Robin sequence/obstruction); screen for associated syndromes: 22q11.2 deletion / velocardiofacial (higher VPI risk; possible medially displaced carotids relevant to later pharyngoplasty), Stickler, Van der Woude.
@@ -269,6 +272,11 @@ long: "[[Cleft Palate Repair (Procedure, Long Form)]]"
 - Early warning signs: bright-red bleeding or airway distress (urgent), fever/drainage (infection/dehiscence), and: later: a **nasal voice / nasal regurgitation** (fistula or VPI) that warrants speech evaluation.
 - Longitudinal cleft-team follow-up: serial speech assessment (formal perceptual eval by ~3 years), audiology/ENT for middle-ear disease, orthodontics/surgery for the alveolus ([[Alveolar Bone Graft (Procedure)|Alveolar Bone Graft]] at mixed dentition ~8–11 y) and later orthognathics if midface hypoplasia develops.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Timing (TOPS RCT, 2023): 558 infants with non-syndromic isolated cleft palate randomized to surgery at 6 vs 12 months. Insufficient velopharyngeal function at age 5 occurred in 21/235 (8.9%) of the 6-month group vs 34/226 (15.0%) of the 12-month group; risk ratio 0.59 (95% CI 0.36–0.99, P=0.04): favoring earlier repair, with infrequent postoperative complications.[^tops]
 - Oronasal fistula: reported **~5–20%**, driven by cleft width, technique, and surgeon volume; most occur at the hard–soft junction.
@@ -281,6 +289,38 @@ long: "[[Cleft Palate Repair (Procedure, Long Form)]]"
 - Maxillary growth restriction: midface hypoplasia; nearly half of unilateral and up to 70% of bilateral CLP patients are affected.[^gs22] **Management:** orthodontics ± Le Fort I advancement later.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Seat the gag | | |
+| 2. Infiltrate and wait | | |
+| 3. Design the Furlow | | |
+| 4. Left side: Oral Myomucosal Flap | | |
+| 5. Left side: Nasal Mucosal Flap | | |
+| 6. Right side: Oral Mucosal Flap | | |
+| 7. Right side: Liberate the Levator | | |
+| 8. Hard palate: Relaxing Incisions and Oral Flaps | | |
+| 9. Free the greater palatine pedicles | | |
+| 10. Free the nasal mucosa off the hard palate | | |
+| 11. Close the nasal layer | | |
+| 12. Interpose Gelfoam | | |
+| 13. Close the oral layer | | |
+| 14. Pack the relaxing incisions and finish | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > Steps 1–14 follow `OPNOTEPALATE`, a template in Dr. Hoppe's `OPNOTE` series that carries the attending attestation; so Steps already are his technique and nothing is recorded here. Deviations by other attendings belong in a table here as they are observed.
 

@@ -96,6 +96,9 @@ short: "[[Distal Radius ORIF (Procedure)]]"
 
 *Anatomy sources: Table 88.1, landmarks, watershed line, three columns[^grabb88]; watershed prominence grading[^soong].*
 
+## Personal Prep
+![[Distal Radius ORIF (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: timing and mechanism, other injuries, hand dominance, occupation, prior wrist injuries, comorbidities.[^grabb88]
@@ -273,6 +276,9 @@ short: "[[Distal Radius ORIF (Procedure)]]"
 - CRPP: splint 2 weeks, then removable thermoplastic splint for pin care and finger ROM; **pins out ~6 weeks**. External fixator out **~8 weeks**; finger ROM immediately.[^grabb88]
 ##### Warning signs to teach
 - New inability to flex the thumb (FPL rupture) or extend the thumb (EPL) → urgent hand evaluation; worsening median numbness; disproportionate pain/stiffness → assess for CRPS.
+
+#### Postop Plan
+![[Distal Radius ORIF (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 | Technique | Plan |

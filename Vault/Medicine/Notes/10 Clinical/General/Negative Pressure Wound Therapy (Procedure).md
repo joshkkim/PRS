@@ -74,6 +74,9 @@ long: "[[Negative Pressure Wound Therapy (Procedure, Long Form)]]"
 - Wound bed perfusion: in the porcine model, blood flow rose about fourfold at −125 mmHg and was inhibited at much higher pressures (≥400 mmHg).[^morykwas] Janis cites maximal blood-flow increase at −80 mmHg; lower pressures for poorly perfused tissue, higher for heavy exudate.[^janis10]
 - Protective interface: over tendon, bone, nerve, vessel, or bowel, place a **non-adherent contact layer** (e.g., white polyvinyl-alcohol foam or a silicone/paraffin layer) beneath the black polyurethane foam.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Is the wound ready for NPWT? Debrided (no eschar/necrosis), hemostatic, no untreated osteomyelitis or malignancy, no exposed vessel, anastomosis, or viscera without protection.
@@ -201,6 +204,11 @@ long: "[[Negative Pressure Wound Therapy (Procedure, Long Form)]]"
 - Also report: bright blood in the canister, fever, spreading redness, foul drainage, new pain.
 - Follow-up: clinic or home-health changes on the interval above; wound measured at each change.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Argenta & Morykwas (1997): porcine blood flow increased ~4× at −125 mmHg with accelerated granulation; the companion clinical series healed chronic and complex wounds.[^morykwas][^argenta]
 - Sternal wounds: shorter stay without higher mortality (level 1), earlier rewiring, fewer flaps, faster culture clearance.[^janis10]
@@ -218,6 +226,37 @@ long: "[[Negative Pressure Wound Therapy (Procedure, Long Form)]]"
 - Enteric fistula over an open abdomen without a protective visceral layer. *Mgmt:* fistula-specific NPWT or diversion.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Pause suction and remove the old dressing | | |
+| 2. Count the foam out | | |
+| 3. Assess the wound | | |
+| 4. Cleanse and prepare the bed | | |
+| 5. Protect exposed structures | | |
+| 6. Protect the periwound skin | | |
+| 7. Cut the foam | | |
+| 8. Place the foam | | |
+| 9. Seal with the drape | | |
+| 10. Place the TRAC pad ("lily pad") | | |
+| 11. Connect and start suction | | |
+| 12. Confirm the seal | | |
+| 13. Document | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > Service technique from resident phrases; `CKWVCHANGE` (bedside exchange: suction paused, black sponge cut to size, adhesive sheets, nickel-sized hole for the lily pad, −125 mmHg), `GOOGEPROCRECTUSFEMORISFLAP` (Mastisol at the wound edges, Adaptic under the sponge, combined wound and incisional VAC at −125 mmHg), and `CFOPGASTROCFLAP` (−100 mmHg continuous over a graft for 4–5 days); is distilled into Steps 6, 10, and 11 rather than attributed here.
 

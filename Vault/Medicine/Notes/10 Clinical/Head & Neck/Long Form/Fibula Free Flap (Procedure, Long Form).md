@@ -67,6 +67,9 @@ short: "[[Fibula Free Flap (Procedure)]]"
 
 *Sources:* [^flaps52]
 
+## Personal Prep
+![[Fibula Free Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Pulses; **CTA or angiography** of the legs (peronea magna, PVD)[^flaps52]
@@ -144,6 +147,9 @@ short: "[[Fibula Free Flap (Procedure)]]"
 - Tube feeds from POD 1–2; chlorhexidine oral care every 8 h; head up with no pillows or ties around the neck; donor leg elevated[^optechp3-11]
 - Antibiotics stopped at 24 h unless high risk (radiation, heavy smoking, poor skin, prior infection); subcutaneous heparin or enoxaparin until discharge[^optechp3-11]
 
+#### Postop Plan
+![[Fibula Free Flap (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Posterior splint, then progressive weight bearing and ankle and toe range of motion as the donor heals [verify: timing]
 
@@ -165,6 +171,9 @@ short: "[[Fibula Free Flap (Procedure)]]"
 - Protect the marginal mandibular nerve at the inferior border during neck exposure[^neliganv3-12]
 - Orocutaneous fistula after mandible reconstruction ~7%: recognize and manage early[^grabb42]
 - Leave ≥6–10 cm of distal fibula for ankle stability; closing-wedge osteotomies shape the neomandible[^michigan18]
+
+## Attending Preferences
+![[Fibula Free Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Fibula Free Flap (Procedure)]]

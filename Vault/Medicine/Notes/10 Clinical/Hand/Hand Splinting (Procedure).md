@@ -93,6 +93,9 @@ long: "[[Hand Splinting (Procedure, Long Form)]]"
 - Stop volar and gutter slabs at the distal palmar crease so the MCPs can flex (unless the MCPs are deliberately included).
 - Ankle → neutral (90°), **knee → ~15–20° flexion**, **elbow → 90°**.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Neurovascular exam before splinting, documented: capillary refill, two-point or light-touch sensation in each nerve territory, motor function.
@@ -279,6 +282,11 @@ long: "[[Hand Splinting (Procedure, Long Form)]]"
 - Duration by injury: mallet ≥6 weeks (6–8)[^grabb90]; scaphoid ~6–12 weeks; distal radius ~6 weeks: confirm with the treating service.
 - Pin care if the splint covers K-wires (see [[Hand Fracture CRPP (Procedure)|Closed Reduction and Percutaneous Pinning (CRPP)]]); serial radiographs to confirm maintained reduction and union.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Mallet finger: a slight, stable extensor lag (~10%) is an expected outcome after successful nonsurgical treatment; operative vs nonoperative outcomes for type IVB/IVC fractures were equivocal in a Cochrane review, though surgery is generally preferred for IVC (Grabb Ch. 90 ref 14).[^grabb90]
 - Distal radius: closed reduction improves pain and relieves pressure on neurovascular structures; it can be definitive for stable fractures but is inadequate alone for unstable ones.[^grabb88]
@@ -296,6 +304,49 @@ long: "[[Hand Splinting (Procedure, Long Form)]]"
 | Thromboembolism / disuse | Calf swelling, pain | Prophylaxis per risk with prolonged lower-extremity immobilization |
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps: Universal Application Sequence** | | |
+| A1. Gather and measure | | |
+| A2. Stockinette and padding | | |
+| A3. Prepare the slab | | |
+| A4. Position the limb first | | |
+| A5. Apply and wrap | | |
+| A6. Mold | | |
+| A7. Let it cure safely | | |
+| A8. Check, image, document | | |
+| **Steps: Splint-by-splint** | | |
+| B1. Volar (± dorsal) wrist splint | | |
+| B2. Sugar-tong splint (forearm) | | |
+| B3. Long-arm posterior splint | | |
+| B4. Coaptation (U-slab) splint: Humeral Shaft | | |
+| B5. Ulnar gutter splint | | |
+| B6. Radial gutter splint | | |
+| B7. Thumb spica splint | | |
+| B8. Intrinsic-plus ("safe position") hand splint | | |
+| B9. Dorsal blocking splint | | |
+| B10. Finger splints | | |
+| B11. Posterior short-leg (ankle) slab | | |
+| B12. Stirrup (U-slab) and combined ankle splint | | |
+| B13. Posterior long-leg splint | | |
+| B14. Bulky (Jones-type) dressing | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > No attending-labeled splinting phrase exists. `CKDRF` and `KCBJAHSS` are resident procedure notes (folded into [[#Setup]] and [[#Steps]]); `SPLINTCAST`, `CAST`, and `KCBDCSPLINT` are service discharge templates (under [[#Postop]]).
 

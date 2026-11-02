@@ -77,6 +77,9 @@ long: "[[Trigger Finger Release (Procedure, Long Form)]]"
 
 *Sources:* [^grabb91]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Confirm the **triggering digit and grade**; look for a **fixed PIP contracture** (slower recovery).[^grabb91]
@@ -177,6 +180,11 @@ long: "[[Trigger Finger Release (Procedure, Long Form)]]"
 - Scar: massage; a symptomatic tender scar can be treated with corticosteroid injection.
 - Watch for: persistent triggering, digital-nerve symptoms, wound problems; therapy for a residual PIP contracture.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Recurrence ~3%; reoperation 1–2.4% (as printed in Operative Techniques refs 3–5).[^optech43]
 - Percutaneous release: Ha KI, Park MJ, Ha CW. *J Bone Joint Surg Br.* 2001;83:75–77 (as printed, Operative Techniques ref 7).[^optech43]
@@ -200,6 +208,39 @@ long: "[[Trigger Finger Release (Procedure, Long Form)]]"
 - Procedure-room release under local is the most cost-effective setting; expect soreness for 4–6 weeks, avoid heavy grip for 2 weeks, start scar massage once healed[^greens56]
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Mark the A1 pulley | | |
+| 2. Anesthetize (WALANT) | | |
+| 3. Prep and drape | | |
+| 4. Incise the skin | | |
+| 5. Spread down to the sheath | | |
+| 6. Retract and protect | | |
+| 7. Identify A1 | | |
+| 8. Divide A1 | | |
+| 9. Inspect the tendon | | |
+| 10. Test the release | | |
+| 11. Handle persistent triggering | | |
+| 12. Close | | |
+| 13. Dress | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > `CFOPTRIGGERFINGER` is a resident (`CF*`) procedure-note template: folded into [[#Equipment]] and [[#Steps]]. No trigger-release phrase is signed by a listed attending.
 

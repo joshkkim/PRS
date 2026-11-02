@@ -126,6 +126,9 @@ A common and specific clinical problem; the wound that opens after excision or a
 > - Hair follicles: bevel incisions parallel to follicles and **minimize cautery on hair-bearing cut edges** to avoid iatrogenic alopecia.
 > - Previously placed parallel incisions: the most preventable cause of iatrogenic scalp necrosis. **Shave and inspect enough scalp to see every prior incision** before designing a new one.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - History: comorbidities that impair healing: **prior irradiation, diabetes, autoimmune and collagen vascular disease, coagulation disorders, nutritional status, cognitive or functional deficits, and tobacco use**; **all prior neurosurgical procedures and head trauma**; anticoagulant and antiplatelet agents; current oncologic therapy.
@@ -296,6 +299,11 @@ A common and specific clinical problem; the wound that opens after excision or a
 *Service phrases:* `PBFOAPOD0`, `PBFOAPOD2`
 - Scalp wound aftercare (service craniofacial protocol, `PBFOAPOD2`): "Turban dressing removed this morning; bacitracin to scalp incision BID, okay to wash scalp gently with baby soap (do not scrub near incisions, pat dry)." Turban dressing off POD#2; JP drain usually out prior to discharge pending decreased output; antibiotics for 72 hours only for the plastic surgery portion.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Local flaps are a legitimate alternative to free tissue transfer for large cutaneous head and neck and scalp defects in selected; often elderly: patients, with minimal morbidity and short hospital stay.[^rapoport]
 - Oncologic margins: 4 mm is adequate for most low-risk cSCC; ≥6 mm or micrographic surgery for high-risk tumors (size ≥2 cm, grade ≥2, subcutaneous invasion, high-risk site).[^brodland] First-line treatment is surgical excision with margin assessment or micrographic surgery, and achieving clear margins is the most important consideration; adjuvant radiotherapy has not shown clear benefit when margins are clear and only a single high-risk factor is present.[^eado]
@@ -314,6 +322,33 @@ A common and specific clinical problem; the wound that opens after excision or a
 - Local recurrence (oncologic): new nodularity or a non-healing area in the scar. **Management:** biopsy, restaging, re-excision, adjuvant radiotherapy.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | McIntyre |
+|---|---|---|---|
+| **Setup** | | | |
+| Positioning | | | |
+| Prep & drape | | | |
+| Markings | | | |
+| Antibiotics | | | |
+| Anesthesia & local | | | |
+| Equipment & implants | | | |
+| **Steps** | | | |
+| 1. Marking | | | |
+| 2. Anesthesia and hemostasis of the field | | | |
+| 3. Excision or debridement | | | |
+| 4. Gaining laxity: In Escalating Order | | | |
+| 5. Local flap: Adjacent Tissue Transfer | | | |
+| 6. Managing the donor site and any bare bone | | | |
+| 7. Cranioplasty, if concomitant (Type IV) | | | |
+| 8. Closure | | | |
+| 9. Dressing | | | |
+| **Closure** | | | |
+| Deep closure | | | |
+| Skin closure | | | |
+| Drains | | | |
+| Dressing | | | |
+| Postop orders | | | |
+
 > [!note] Sourcing
 > No attending-labeled scalp-reconstruction op note exists in `SmartPhrases.pdf`. The service templates are built into [[#Steps]]; the `AE*` templates previously listed here under Dr. McIntyre are resident dictations, so they are service technique, not his preference. `HOPPELESION` (clinic evaluation) is in [[#Setup]].
 

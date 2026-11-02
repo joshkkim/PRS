@@ -91,6 +91,9 @@ short: "[[Abdominoplasty and Panniculectomy (Procedure)]]"
 
 *Anatomy sources: layers, umbilical supply, nerve table[^grabb75]; vascular zones[^huger].*
 
+## Personal Prep
+![[Abdominoplasty and Panniculectomy (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: pregnancies, weight changes and stability, medical conditions, prior surgeries (scars), **VTE risk factors**, smoking, anticoagulants, immunosuppressants.[^grabb75]
@@ -255,6 +258,9 @@ short: "[[Abdominoplasty and Panniculectomy (Procedure)]]"
 - First 24–48 h in a nurse-run aftercare facility: protocolized blood pressure, pain, fluids, ambulation, hygiene, and pulmonary care[^optechp5-12]
 - Remove drains as soon as volume and character allow; inspect often for seroma (untreated seroma leads to pseudobursa and contour problems)[^optechp5-12]
 - Any suspicion of VTE prompts immediate workup; good analgesia also prevents ileus and hematoma[^optechp5-12]
+
+#### Postop Plan
+![[Abdominoplasty and Panniculectomy (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Move to the stretcher in the flexed position; walk the same day bent as if using a walker, upright over the next days[^optechp5-12]

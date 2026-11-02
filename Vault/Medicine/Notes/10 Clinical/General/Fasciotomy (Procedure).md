@@ -45,6 +45,9 @@ long: "[[Fasciotomy (Procedure, Long Form)]]"
 
 *Sources:* [^optech602][^optech705][^janis91]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Equipment
 - Basic tray, cautery, vessel loops or skin staples for shoelace closure, NPWT
@@ -104,6 +107,11 @@ long: "[[Fasciotomy (Procedure, Long Form)]]"
 - Once the bed is stable: delayed primary closure (shoelace) or STSG; rarely a flap for exposed structures[^optech602]
 - Hand therapy; splint in safe position
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -111,6 +119,47 @@ long: "[[Fasciotomy (Procedure, Long Form)]]"
 | Missed compartment | Persistent tense compartment | Re-explore |
 | Rhabdomyolysis, renal failure | Dark urine, rising Cr and K | Fluids, electrolytes, dialysis |
 | Infection, nerve injury, unsightly scar | | Wound care; scar management |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps: Volar Forearm (Curvilinear)** | | |
+| A1. Incise from the medial elbow (to release the lacertus fibrosus), curvi… | | |
+| A2. Open the fascia over the superficial volar compartment along its lengt… | | |
+| A3. Open the deep volar compartment (FDP, FPL) between FCU and FDS or by a… | | |
+| A4. Release the mobile wad through this or the dorsal incision | | |
+| A5. Debride devitalized muscle | | |
+| A6. Loose sutures to cover the median nerve and tendons only; leave the re… | | |
+| **Steps: Dorsal Forearm** | | |
+| B1. Reassess after volar release; the dorsal side may be decompressed indi… | | |
+| B2. Longitudinal incision from 3–4 cm distal to the lateral epicondyle tow… | | |
+| B3. Release dorsal compartment and mobile wad fascia | | |
+| **Steps: Hand** | | |
+| C1. Dorsal: two longitudinal incisions radial to the 2nd and 4th metacarpa… | | |
+| C2. Thenar: incision along the radial border of the 1st metacarpal; open A… | | |
+| C3. Hypothenar: incision volar to the ulnar border of the 5th metacarpal;… | | |
+| C4. Carpal tunnel release in line with the radial border of the 4th ray | | |
+| C5. Fingers: midaxial on the noncontact side (ulnar for index, long, ring;… | | |
+| **Steps: Leg (Two-Incision, Four-Compartment)** | | |
+| D1. Lateral incision 6–8 cm lateral to the anterior tibial crest, from 3–4… | | |
+| D2. Identify the anterior intermuscular septum; open anterior fascia, then… | | |
+| D3. Medial incision 2 cm posterior to the medial tibial border | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Fasciotomy (Procedure, Long Form)]]

@@ -52,6 +52,9 @@ long: "[[Postauricular Mass Excision (Procedure, Long Form)]]"
 - Postauricular muscles and mastoid periosteum lie deep to the subcutaneous plane.
 - Epidermoid cyst: originates from the **hair follicle, not the sebaceous gland**; lined by stratified squamous epithelium, filled with keratin ("cheesy" debris and odor), often with a **central punctum**. Rupture incites foreign-body inflammation and predisposes to recurrence.[^gs24]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Ultrasound review: a well-circumscribed, ovoid, avascular subcutaneous lesion favors epidermoid cyst; calcification or heterogeneity suggests pilomatrixoma; a tract suggests a branchial anomaly. [verify: these ultrasound descriptors came from an index-case report and general teaching, not a textbook source: correlate with exam and histology.]
@@ -157,6 +160,11 @@ long: "[[Postauricular Mass Excision (Procedure, Long Form)]]"
 ##### Scar care (`HOPPEPOSTOPSCARCARE`)
 - Start ~2 weeks once healed: SPF ≥30, massage, silicone gel or sheeting 3–4 months; scars mature over 12–18 months.
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 - Recurrence: a new lump in the scar months later; cause: retained or ruptured wall. **Management:** re-excision including the old scar.
 - Great auricular nerve injury: lower-ear numbness or a tender neuroma. **Management:** document; most sensory loss improves; symptomatic neuroma → excision and burial.
@@ -166,6 +174,35 @@ long: "[[Postauricular Mass Excision (Procedure, Long Form)]]"
 - Unexpected deep tract (branchial anomaly): **Management:** stop, image, and convert to a formal dissection with facial nerve identification, or return electively.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Mark the incision | | |
+| 2. Infiltrate local | | |
+| 3. Incise | | |
+| 4. Find the plane on the cyst wall | | |
+| 5. Dissect circumferentially | | |
+| 6. Protect the great auricular nerve | | |
+| 7. Check for a tract | | |
+| 8. Remove en bloc | | |
+| 9. Irrigate and obtain hemostasis | | |
+| 10. Close the dead space and deep layer | | |
+| 11. Close the skin and dress | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 ### Dr. Humphries
 #### 2026-09-26
 - Step 3–5, incise and dissect (office mass excision): Incises through skin only, then dissects bluntly toward the mass before circumferential dissection, rather than carrying down with cautery

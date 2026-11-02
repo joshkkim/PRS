@@ -93,6 +93,9 @@ short: "[[Abdominal Wall Reconstruction (Procedure)]]"
 - External oblique pedicle lies on its undersurface near the posterior axillary line; preserve it during delamination.[^optech507]
 - Groin: ilioinguinal nerve on the cord beneath the external oblique; cord structures = vas deferens and testicular vessels within the cremaster.
 
+## Personal Prep
+![[Abdominal Wall Reconstruction (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Examine: peritoneal signs, reducibility, fascial edges, **every abdominal scar** (vascularity), skin graft, fistula, ostomy.[^optech507]
@@ -267,6 +270,9 @@ Targets from Operative Techniques Part 5 Ch. 7 and Grabb Ch. 109.[^optech507][^g
 - Drains used liberally, on average 1–2 weeks until <30 mL/day[^optechp5-08]
 - Follow-up: weekly for the first month, every 3 months for a year, then yearly[^optechp5-08]
 
+#### Postop Plan
+![[Abdominal Wall Reconstruction (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - No strenuous activity or isolated core exercise for at least 6–12 weeks; binder for 3 months and later for heavy activity[^optechp5-08]
 
@@ -312,6 +318,9 @@ Targets from Operative Techniques Part 5 Ch. 7 and Grabb Ch. 109.[^optech507][^g
 - Mesh repair strength peaks at ~70% of the native abdominal wall[^neliganv4-13]
 - Open sutured repair of small (<2 cm) umbilical or epigastric hernias recurs in ~5.6% within 21 months[^neliganv4-13]
 - Reinforce the whole surrounding wall rather than patching the defect; anchor mesh to stable fixation points; have multiple backup flap plans[^flaps18]
+
+## Attending Preferences
+![[Abdominal Wall Reconstruction (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Abdominal Wall Reconstruction (Procedure)]]

@@ -96,6 +96,9 @@ short: "[[Thenar Flap (Procedure)]]"
 
 *Sources:* [^optech45]
 
+## Personal Prep
+![[Thenar Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 ###### Stage 1
@@ -210,6 +213,9 @@ short: "[[Thenar Flap (Procedure)]]"
 - Home desensitization program; fingertip protectors while the tip is most sensitive.[^optech45]
 - Warning signs: progressive fixed PIP flexion, dusky or black flap, spreading erythema or pain.
 
+#### Postop Plan
+![[Thenar Flap (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Time, reassurance, massage, desensitization, cortical retraining; fingertip protectors early, weaned as sensitivity improves[^optech45]
 - Two-stage regional flaps stiffen joints, especially in older or arthritic patients: counsel about therapy; static progressive splinting for severe contracture[^optech45]
@@ -263,6 +269,9 @@ short: "[[Thenar Flap (Procedure)]]"
 - Thenar flap preserves length when homodigital flaps would require bone shortening[^janis78]
 - STSG tip results were rated good by 56% vs 90% after secondary intention[^janis78]
 - Cross-finger flaps always need second-stage division; FDMA (kite) pedicle 3–6 cm, 0.5–1.0 mm; splint off at 3 weeks[^flaps45]
+
+## Attending Preferences
+![[Thenar Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Thenar Flap (Procedure)]]

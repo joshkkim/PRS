@@ -106,6 +106,9 @@ long: "[[Vascular Malformation Excision (Procedure, Long Form)]]"
 > - Supraorbital and supratrochlear neurovascular bundles at the superomedial orbital rim; forehead sensation; also feeders.
 > - Named feeding vessels: control before entering the nidus to limit hemorrhage.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Diagnosis by history and exam in about 90%; imaging when unclear: **ultrasound first**, then **MRI with contrast**.[^optech21]
@@ -237,6 +240,11 @@ long: "[[Vascular Malformation Excision (Procedure, Long Form)]]"
 - Warning signs: expanding hematoma or brisk bleeding (return urgently); recurrent warmth, thrill, or pulsatility (residual nidus); new brow droop or forehead weakness (nerve); erythema, drainage, or fever (infection).
 - Review pathology. For AVM, **serial clinical ± imaging surveillance**; counsel that fast-flow lesions re-expand and may need further treatment.[^gs25]
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Kohout et al. (1998): retrospective review of **81 head and neck AVMs** at one institution; the midface was the commonest site, lesions were more common in females, and the paper frames the natural history and treatment outcomes of head and neck AVM.[^kohout]
 - Liu et al. (2010): natural progression and recurrence of extracranial AVM after treatment; the basis for counseling that AVMs **re-expand after resection**.[^liu]
@@ -253,6 +261,37 @@ long: "[[Vascular Malformation Excision (Procedure, Long Form)]]"
 - Forehead sensory loss (supraorbital or supratrochlear). **Management:** counsel; usually partial recovery.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Confirm the prerequisites | | |
+| 2. Mark the resection | | |
+| 3. Infiltrate | | |
+| 4. Prep, drape, and time-out | | |
+| 5. Incise and control the skin edges | | |
+| 6. Ligate the feeders from normal tissue | | |
+| 7. Protect the frontal branch (temporal lesions) | | |
+| 8. Excise the lesion | | |
+| 9. Send the specimen | | |
+| 10. Achieve hemostasis | | |
+| 11. Undermine | | |
+| 12. Close in layers | | |
+| 13. Dress | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > `OPNOTELESION` and `OPNOTELESIONCOMPLEX` are Dr. Hoppe's templates and are already built into [[#Steps]]. No vascular-anomaly-specific op-note phrase exists in `SmartPhrases.pdf`.
 

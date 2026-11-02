@@ -92,6 +92,9 @@ Techniques from Grabb Ch. 22 and Operative Techniques Part 8.[^grabb22][^optech8
 - Infraorbital nerve: at risk in the supraperiosteal (or preperiosteal) release of the lateral element; blunt dissection and a finger on the orbital rim protect it (the infant maxilla is vertically short).[^optech801]
 - Stensen duct: the bilateral sulcus releasing incision stays medial to it.[^optech805]
 
+## Personal Prep
+![[Cleft Lip Repair (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm feeding and weight gain, hemoglobin, and airway (rule out Robin sequence/obstruction); screen for associated syndromes (e.g., Van der Woude: lip pits; 22q11.2 deletion).
@@ -400,6 +403,9 @@ Protocol from `CLEFTPROTOCOL` / `HOPPEPATHWAYCLEFTLIP`.[^cleftprotocol]
 ##### Follow-up
 - Cleft-team follow-up for speech, hearing, dental/orthodontic, and growth; anticipate alveolar bone graft in mixed dentition ([[Alveolar Bone Graft (Procedure)|Alveolar Bone Graft]]) and definitive rhinoplasty at skeletal maturity ([[Cleft Rhinoplasty (Procedure)|Cleft Rhinoplasty]]).
 
+#### Postop Plan
+![[Cleft Lip Repair (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Full liquids or soft diet for 3 weeks with the parent spoon-feeding (tip only); no straws, forks, or fingers in the mouth; return to school or daycare at 2–3 weeks (see Postoperative Care)
 
@@ -447,6 +453,9 @@ Protocol from `CLEFTPROTOCOL` / `HOPPEPATHWAYCLEFTLIP`.[^cleftprotocol]
 - Release the nasal ala completely at the lip repair[^janis29]
 - Mark the noncleft philtral column peak: the cleft-side column must match its height[^michigan25]
 - Millard back-cut ~3.5 mm on the advancement side[^michigan25]
+
+## Attending Preferences
+![[Cleft Lip Repair (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Cleft Lip Repair (Procedure)]]

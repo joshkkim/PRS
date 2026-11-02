@@ -77,6 +77,9 @@ short: "[[Cyst Excision (Procedure)]]"
 - Mucous cyst: DIP ganglion, typically with a Heberden osteophyte; lies to one side of the terminal extensor tendon, between it and the collateral ligament, between the dorsal distal joint crease and the eponychium; dorsal to the germinal matrix.[^greens59]
 - Nerves at risk: radial sensory and dorsal ulnar sensory branches (dorsal wrist), **palmar cutaneous branch of the median nerve** and lateral antebrachial cutaneous nerve (volar wrist), digital nerves (retinacular).[^greens59]
 
+## Personal Prep
+![[Cyst Excision (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: duration, size change with activity, pain, prior aspiration or rupture, trauma, nail change (mucous cyst), prior infection (EIC).
@@ -208,6 +211,9 @@ short: "[[Cyst Excision (Procedure)]]"
 - All: monitor for recurrence.
 
 - Dressing and sutures off at 7–10 days[^optechp6-71]
+
+#### Postop Plan
+![[Cyst Excision (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Early finger and wrist motion after the dressing comes off to avoid stiffness [verify: timing]

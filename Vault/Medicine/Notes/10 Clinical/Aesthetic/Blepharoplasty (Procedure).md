@@ -128,6 +128,9 @@ long: "[[Blepharoplasty (Procedure, Long Form)]]"
 
 - Anatomy, normative values, and marking rules per Grabb & Smith Ch. 51.[^grabb51]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - General health: **anticoagulation and antiplatelet use**; **hypertension**: the leading risk factor for postoperative orbital hemorrhage; smoking; bleeding history; thyroid disease; prior eyelid, refractive, or facial surgery.[^hass][^mejia]
@@ -332,6 +335,11 @@ long: "[[Blepharoplasty (Procedure, Long Form)]]"
 - Review any pathology sent from a concurrently excised lid lesion, and act on it.
 - Do not judge the result before 6 months; do not revise before then either.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Orbital hemorrhage (Hass et al., 2004): survey of 269,433 cases: orbital hemorrhage in 0.055% (1 in 2,000); hemorrhage with permanent visual loss in 0.0045% (approximately 1 in 22,000). Most bleeds occur within the first 24 hours, particularly 0–3 hours postoperatively.[^hass]
 - Visual loss (Mejia et al., 2011): 752,816 cases: visual loss in approximately 0.0052% (1 in 20,000). Hypertension is the principal risk factor and retrobulbar hemorrhage the principal cause. Treated as a surgical emergency.[^mejia]
@@ -354,6 +362,37 @@ long: "[[Blepharoplasty (Procedure, Long Form)]]"
 - Temporary lid malposition and eyelash deflection; expected; resolves with edema.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | Lewis |
+|---|---|---|---|
+| **Setup** | | | |
+| Positioning | | | |
+| Prep & drape | | | |
+| Markings | | | |
+| Antibiotics | | | |
+| Anesthesia & local | | | |
+| Equipment & implants | | | |
+| **Steps** | | | |
+| 1. Mark the upper lid: Patient Seated, Primary Gaze | | | |
+| 2. Confirm on the table and anesthetize | | | |
+| 3. Excise the skin | | | |
+| 4. Manage the orbicularis | | | |
+| 5. Deliver and excise herniated nasal fat only | | | |
+| 6. Excise a concurrent lid lesion (if present) | | | |
+| 7. Final hemostasis | | | |
+| 8. Close the upper lid | | | |
+| 9. Revolumize the upper lid (as indicated) | | | |
+| 10. Lower lid: Transconjunctival | | | |
+| 11. Lower lid: Skin Pinch or Skin–muscle Flap | | | |
+| 12. Canthal support (as indicated) | | | |
+| 13. Finish | | | |
+| **Closure** | | | |
+| Deep closure | | | |
+| Skin closure | | | |
+| Drains | | | |
+| Dressing | | | |
+| Postop orders | | | |
+
 ### Dr. Lewis
 #### 2026-09-26
 - Step 1, marking: Delineates the excess skin and muscle with a double-pinch technique, outlined with the marking pen

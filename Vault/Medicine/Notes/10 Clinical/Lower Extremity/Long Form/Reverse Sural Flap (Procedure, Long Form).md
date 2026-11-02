@@ -53,6 +53,9 @@ short: "[[Reverse Sural Flap (Procedure)]]"
 
 *Sources:* [^optechp7-15] [^janis67] [^grabb110]
 
+## Personal Prep
+![[Reverse Sural Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Doppler the peroneal perforators and lesser saphenous vein; mark the axis along the vein[^optechp7-15]
@@ -106,6 +109,9 @@ short: "[[Reverse Sural Flap (Procedure)]]"
 - **Nonweight bearing 1–2 weeks**, restricted weight bearing **4–6 weeks**[^optechp7-15]
 - Dangle protocol per attending [verify]
 
+#### Postop Plan
+![[Reverse Sural Flap (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Splint off at 5–7 days for full assessment; avoid splinting beyond the first week unless the bone needs it[^optechp7-15]
 - Nonweight bearing 1–2 weeks, restricted weight bearing 4–6 weeks until healed[^optechp7-15]
@@ -133,6 +139,9 @@ short: "[[Reverse Sural Flap (Procedure)]]"
 - Godina: flap failure 26% with delayed coverage vs 4% when done within 3 days of injury[^neliganv4-2]
 - The tibia bears ~85% of body weight and has no anteromedial muscle cover[^michigan51]
 - Nonvascularized bone graft works (>90%) for gaps of a few centimeters in a well-vascularized bed, 6–12 weeks after trauma[^michigan51]
+
+## Attending Preferences
+![[Reverse Sural Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Reverse Sural Flap (Procedure)]]

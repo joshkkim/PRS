@@ -113,6 +113,9 @@ short: "[[ZMC Fracture ORIF (Procedure)]]"
 - Deforming force: the masseter originates on the zygomatic arch/body and pulls a fractured segment inferomedially and posteriorly, and rotates it: this is why closed reductions are unstable and fixation is usually required.
 - Foramen and Whitnall-tubercle distances are from Ellis;[^ellis] Z-S as the key articulation and pediatric tooth-bud caution from Janis.[^janis35]
 
+## Personal Prep
+![[ZMC Fracture ORIF (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: mechanism (assault/MVC; a hands-out fall produces zygoma and lateral face fractures), vision changes/diplopia, numbness, malocclusion, trismus; syncope/bradycardia (entrapment). Ask about pre-existing enophthalmos or malocclusion.
@@ -265,6 +268,9 @@ short: "[[ZMC Fracture ORIF (Procedure)]]"
 ##### Follow-up & recovery
 - Wound check ~1 week; monitor **infraorbital sensation** recovery (weeks–months), malar symmetry, lid position, occlusion; plate removal only if symptomatic. Expected bony union ~6 weeks.
 - Early warning signs to teach: worsening eye pain/vision, worsening diplopia, hard proptotic orbit → **return immediately**.
+
+#### Postop Plan
+![[ZMC Fracture ORIF (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Soft diet briefly; avoid pressure on the cheek and contact sports for about 6 weeks [verify]

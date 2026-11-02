@@ -47,6 +47,9 @@ long: "[[Paramedian Forehead Flap (Procedure, Long Form)]]"
 
 *Sources:* [^optech334][^janis41]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Doppler the supratrochlear artery[^optech334]
@@ -88,6 +91,11 @@ long: "[[Paramedian Forehead Flap (Procedure, Long Form)]]"
 - Petroleum gauze to the pedicle undersurface; no smoking
 - Donor wound care; secondary-intention apex heals over 6–8 weeks[^optech334]
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -96,6 +104,31 @@ long: "[[Paramedian Forehead Flap (Procedure, Long Form)]]"
 | Airway obstruction | Collapse, stenosis | Lining and cartilage support; revision |
 | Hair on the nose | | Laser; depilation |
 | Contour deformity | Bulk, trapdoor | Thinning at later stages |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps: Stage 1** | | |
+| 1. Restore lining: ipsilateral septal mucosal flap, folded flap extension… | | |
+| 2. Place support grafts now only if vascularized lining is present; other… | | |
+| 3. Design the flap from the template, upper border at the hairline; pedic… | | |
+| 4. Elevate: distal flap thinned (remove frontalis and most fat); proximal… | | |
+| 5. Rotate and inset; distal 1 cm thinned to avoid trapdoor | | |
+| 6. Close the donor in layers after undermining; leave the superior apex t… | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Paramedian Forehead Flap (Procedure, Long Form)]]

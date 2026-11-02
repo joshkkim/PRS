@@ -84,6 +84,9 @@ short: "[[Tissue Expander Placement (Procedure)]]"
 > - Cheek: the **marginal mandibular nerve**: stay superficial to platysma.
 > - Breast: the mastectomy flap's subdermal plexus; the IMF.
 
+## Personal Prep
+![[Tissue Expander Placement (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Mark the defect, planned pocket, incision, and port location.
@@ -251,6 +254,9 @@ short: "[[Tissue Expander Placement (Procedure)]]"
 - Antibiotics at least 24 h; drains at least 3 days, out when <30 mL/day, one side at a time[^optechp4-15]
 - Showering with drains allowed (author preference); seen within 1 week for infection, flap necrosis, and drains[^optechp4-15]
 - Start expansion at 2 weeks, weekly thereafter; one overexpansion, then exchange at least 1 month later[^optechp4-15]
+
+#### Postop Plan
+![[Tissue Expander Placement (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Breast: shoulder abduction limited to 90° for 2 weeks, then full motion; no lifting >10 lb for 1 month[^optechp4-15]

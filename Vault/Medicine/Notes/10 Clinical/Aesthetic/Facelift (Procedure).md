@@ -59,6 +59,9 @@ long: "[[Facelift (Procedure, Long Form)]]"
 
 *Sources:* [^grabb53]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Stop smoking, anticoagulants, and bleeding supplements[^grabb53]
@@ -105,6 +108,11 @@ long: "[[Facelift (Procedure, Long Form)]]"
 - Control BP, nausea (aprepitant, scopolamine), anxiety; opioids briefly then NSAIDs or acetaminophen at 2–3 days[^grabb53]
 - Venous congestion of the flap: **nitropaste every 6–8 h**[^grabb53]
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -114,6 +122,32 @@ long: "[[Facelift (Procedure, Long Form)]]"
 | Skin necrosis (12× in smokers) | Distal flap darkening | Nitropaste; local wound care; delay revision[^grabb53] |
 | Sialocele, parotid fistula | Fluctuant cheek swelling | Aspiration, compression, botulinum toxin [verify] |
 | Pixie ear, hairline loss, hypertrophic scar | | Revision |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Incisions | | |
+| 2. Elevate the skin flap to the planned extent (limited undermining in hi… | | |
+| 3. Treat the SMAS per technique (plication, SMASectomy, high SMAS, deep p… | | |
+| 4. Suspend SMAS with permanent sutures in a vertical or oblique vector | | |
+| 5. Neck: submental incision for platysmaplasty and fat contouring as need… | | |
+| 6. Hemostasis with blood pressure normalized; drains or fibrin sealant pe… | | |
+| 7. Redrape skin along its own vector; trim without tension at the earlobe… | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Facelift (Procedure, Long Form)]]

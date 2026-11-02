@@ -100,6 +100,9 @@ short: "[[Breast Augmentation (Procedure)]]"
 
 *Anatomy sources: IMF structure, footprint, dual-plane levels[^grabb62]; dual-plane concept[^tebbetts].*
 
+## Personal Prep
+![[Breast Augmentation (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Measurements: base width (from 1 cm lateral to the midline to the anterior axillary fold), sternal notch–nipple, upper-pole pinch thickness, N-IMF at rest and on maximal stretch; ptosis (Regnault).[^grabb62]
@@ -207,6 +210,9 @@ short: "[[Breast Augmentation (Procedure)]]"
 - Supportive surgical bra or wrap; **superior foam tape** where used to hold implants low; early activity restriction (avoid pectoral loading ~4–6 weeks if submuscular); implant-position protocol per surgeon.
 - Silicone surveillance: **MRI or high-definition ultrasound starting 5–6 years after placement, then every 2–3 years** (FDA recommendation).[^grabb62]
 - Counsel on **long-term reoperation**: implants do not last a lifetime; capsular contracture signs; **new late seroma → evaluate for BIA-ALCL**.[^grabb62][^biaalcl]
+
+#### Postop Plan
+![[Breast Augmentation (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Range of motion from the recovery room (shoulder rolls, arms out and overhead)[^optechp4-02]

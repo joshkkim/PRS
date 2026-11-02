@@ -62,6 +62,9 @@ short: "[[Supercharged Jejunal Flap (Procedure)]]"
 - Monitor segment: a small exteriorized portion of jejunum perfused by the flap, left exposed for direct perfusion checks (Doppler signal, color, capillary refill, kept moist) and removed before discharge.[^grabb43]
 - Anatomy detail per Grabb Ch. 43 (Figure 43.9 and self-assessment answer 3).[^grabb43]
 
+## Personal Prep
+![[Supercharged Jejunal Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Conduit planning: confirm the stomach/colon are unavailable; select SPJ; plan **delivery route** (retrosternal vs. posterior mediastinal).
@@ -182,6 +185,9 @@ short: "[[Supercharged Jejunal Flap (Procedure)]]"
 - Neck neutral, no pillows under the neck (a donut instead), no circumferential ties; enoxaparin; aspirin 5 days in atherosclerotic patients; tube feeds from POD 1[^optechp3-45]
 - Swallow study POD 6–8 (POD 8–12 if irradiated): no leak → remove the tube, clear liquids, advance; leak → NPO 6–8 weeks with IR gastrostomy feeds, then repeat[^optechp3-45]
 
+#### Postop Plan
+![[Supercharged Jejunal Flap (Procedure)#Postop Plan]]
+
 ## Complications
 - Cervical anastomotic leak (~19% in the sentinel series) → neck drainage/saliva, erythema, fever; usually managed with drainage/NPO, may stricture later.[^ascioti]
 - Flap-tip / partial necrosis → dusky monitor segment, loss of Doppler signal; the feared early failure needing return to OR.
@@ -221,6 +227,9 @@ short: "[[Supercharged Jejunal Flap (Procedure)]]"
 - Bowel prep: clear liquids 24 h plus magnesium citrate the day before; recipient artery and vein must lie close together (short, paired jejunal vessels)[^optechp3-45]
 - Have a backup flap plan; 86.5% discharged on an oral diet[^optechp3-45]
 - Pedicled jejunum: with ≥35 cm of jejunum, a 10 cm segment can be harvested and placed antiperistaltic[^flaps38]
+
+## Attending Preferences
+![[Supercharged Jejunal Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Supercharged Jejunal Flap (Procedure)]]

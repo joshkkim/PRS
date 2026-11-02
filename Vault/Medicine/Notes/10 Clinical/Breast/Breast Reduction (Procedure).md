@@ -97,6 +97,9 @@ long: "[[Breast Reduction (Procedure, Long Form)]]"
 
 *Anatomy sources: footprint, pedicle vessels, and innervation[^grabb63].*
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - History: current and desired bra size; symptom type and duration; specialized bras; rashes needing treatment; exercise limitation; paresthesias; distress; conservative measures tried (PT, analgesics, weight loss); spinal radiographs; medications (immunosuppression, contraception, steroids, anticoagulants, supplements); smoking/drugs; parity and future pregnancy plans; weight stable ≥6 months.[^grabb63]
@@ -270,6 +273,11 @@ long: "[[Breast Reduction (Procedure, Long Form)]]"
 - Walk from the day of surgery; **lift ≤5 lb for 6 weeks**; regular exercise at **6 weeks**.
 - Call for fever >100.4 °F, significant swelling or pain, or bleeding not stopped by 10 minutes of pressure.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - High satisfaction and symptom relief with low morbidity; one of the most common plastic surgery operations.[^grabb63]
 - Sensation (Payton et al., as printed in Grabb Ch. 63 ref 37): 19% decreased; vertical superomedial 26% vs Wise inferior 13% (P = .0025).[^grabb63]
@@ -293,6 +301,47 @@ long: "[[Breast Reduction (Procedure, Long Form)]]"
 - Risk factors for complications: larger preoperative volume, vertical incision, shoulder grooving (Cunningham); morbid obesity, tobacco, cardiac disease, secondary surgery.[^grabb63]
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | Arnold | Davis |
+|---|---|---|---|---|
+| **Setup** | | | | |
+| Positioning | | | | |
+| Prep & drape | | | | |
+| Markings | | | | |
+| Antibiotics | | | | |
+| Anesthesia & local | | | | |
+| Tourniquet | | | | |
+| Equipment & implants | | | | |
+| **Steps: Superomedial Pedicle, Wise Pattern** | | | | |
+| A1. Mark upright | | | | |
+| A2. Tumesce | | | | |
+| A3. Mark the areola and design the pedicle | | | | |
+| A4. De-epithelialize | | | | |
+| A5. Incise the IMF and undermine | | | | |
+| A6. Complete the upper incisions and free the pedicle | | | | |
+| A7. Resect | | | | |
+| A8. Rotate the pedicle | | | | |
+| A9. Cone the breast with pillar sutures | | | | |
+| A10. Tailor-tack and sit up | | | | |
+| A11. Inset the NAC | | | | |
+| A12. Close and dress | | | | |
+| **Steps: Inferior Pedicle, Wise Pattern** | | | | |
+| B1. Mark upright | | | | |
+| B2. Design the pedicle | | | | |
+| B3. Tumesce and de-epithelialize | | | | |
+| B4. Dissect the pedicle to the chest wall | | | | |
+| B5. Raise the flaps and resect | | | | |
+| B6. Prevent bottoming out | | | | |
+| B7. Tailor-tack, sit up, place the NAC | | | | |
+| B8. Close | | | | |
+| **Closure** | | | | |
+| Deep closure | | | | |
+| Skin closure | | | | |
+| Drains | | | | |
+| Dressing | | | | |
+| Splint | | | | |
+| Postop orders | | | | |
+
 ### Dr. Humphries
 #### 2026-09-26
 - A1, marking: Wise pattern with a 6-cm vertical limb (nipple to IMF)

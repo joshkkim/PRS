@@ -65,6 +65,9 @@ long: "[[Lip Reconstruction (Procedure, Long Form)]]"
 
 *Sources:* [^janis44]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Confirm margins; measure the defect as a fraction of lip width
@@ -113,6 +116,11 @@ long: "[[Lip Reconstruction (Procedure, Long Form)]]"
 - Soft diet, mouth care; avoid straws with an Abbe pedicle in place
 - Sutures out 5–7 days on skin
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -120,6 +128,33 @@ long: "[[Lip Reconstruction (Procedure, Long Form)]]"
 | Oral incompetence | Drooling | Revise muscle; sling |
 | Notching, white-roll step | Visible contour defect | Z-plasty, revision |
 | Abbe flap loss | Dark pedicle | Rare; debride |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps: Wedge Excision** | | |
+| A1. V or W excision perpendicular to the vermilion, not crossing the menta… | | |
+| A2. Three-layer closure: mucosa, orbicularis, skin | | |
+| A3. Align the white roll first with a marking stitch | | |
+| **Steps: Abbe (Lip Switch)** | | |
+| B1. Flap from the opposite lip, half the width of the defect, centered to… | | |
+| B2. Pedicle on the labial artery at the vermilion, medial or lateral | | |
+| B3. Rotate 180° into the defect; three-layer inset; close the donor primar… | | |
+| B4. Divide the pedicle at 2–3 weeks | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Lip Reconstruction (Procedure, Long Form)]]

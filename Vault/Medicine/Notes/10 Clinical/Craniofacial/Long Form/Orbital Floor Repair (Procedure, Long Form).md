@@ -54,6 +54,9 @@ short: "[[Orbital Floor Repair (Procedure)]]"
 
 *Sources:* [^optech253]
 
+## Personal Prep
+![[Orbital Floor Repair (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Visual acuity, pupils, EOM, globe position (Hertel), forced ductions; ophthalmology exam[^optech253]
@@ -119,6 +122,9 @@ short: "[[Orbital Floor Repair (Procedure)]]"
 - A significant drop in acuity suggests retrobulbar hematoma: emergency decompression[^optech253]
 - No nose blowing (pneumo-orbit); nasal spray; Lacri-Lube if lids do not fully close[^optech253]
 
+#### Postop Plan
+![[Orbital Floor Repair (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Diplopia exercises and ophthalmology follow-up if motility is limited [verify]
 
@@ -145,6 +151,9 @@ short: "[[Orbital Floor Repair (Procedure)]]"
 - Indication: >50% of a wall with displacement that will cause enophthalmos unless volume is restored[^neliganv3-1]
 - An unrepaired critical-sized floor defect with a zygoma fracture leads to late enophthalmos ± diplopia[^neliganv3-1]
 - Entrapment needs release within 24 h (ischemic muscle); forced duction in sedated or intubated patients[^michigan28]
+
+## Attending Preferences
+![[Orbital Floor Repair (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Orbital Floor Repair (Procedure)]]

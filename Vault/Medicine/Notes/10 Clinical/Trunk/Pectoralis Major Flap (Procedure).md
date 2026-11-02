@@ -102,6 +102,9 @@ long: "[[Pectoralis Major Flap (Procedure, Long Form)]]"
 > - Innominate/brachiocephalic vein and right ventricle in a re-do sternal debridement; sharp dissection over a previously wired sternum can enter the heart or great vessels; **have blood available and the cardiac team aware.**
 > - Female breast / nipple-areolar position and the pectoral fold; the donor deformity is real; plan the skin paddle accordingly.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Confirm pedicle integrity (history of IMA harvest, subclavian/axillary injury); plan flap design (muscle-only vs myocutaneous; turnover vs advancement) by defect and prior cardiac surgery.
@@ -347,6 +350,11 @@ long: "[[Pectoralis Major Flap (Procedure, Long Form)]]"
 - Broad-spectrum antibiotics 7–10 days in the authors' practice (contaminated field, radiated and malnourished hosts).[^optech347]
 - Neck sutures out at 2–4 weeks; longer after radiation.[^optech347]
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Jurkiewicz 1980 (Emory): in 3,239 sternotomies, wound infection 1.54% with mediastinal involvement 0.86%. Of 25 patients treated with debridement and closed catheter irrigation, 14 failed; 12 of those were treated with muscle flaps and 9 salvaged. A subsequent 1,052-patient cohort managed primarily by muscle flap had no deaths. Established debridement + immediate muscle-flap dead-space obliteration over closed irrigation.[^jurkiewicz]
 - Pairolero & Arnold 1984 (Mayo): 38 consecutive infected sternotomy wounds; 67 muscle transpositions (63 pectoralis major, 3 rectus abdominis, 1 latissimus), omentum in 1 (+4 combined); all required sternal debridement and 17 required sternal resection; no 30-day mortality; mean 3 operations (range 1–7) and 24.9 days in hospital; all discharged with a healed sternum; recurrent infection in 5 (13.2%), four of whom were salvaged by further debridement and transposition. *S. aureus* was the commonest organism.[^pairolero]
@@ -368,6 +376,64 @@ long: "[[Pectoralis Major Flap (Procedure, Long Form)]]"
 | Flap contraction/pull in the neck | Progressive downward tethering, trismus, or paddle retraction | Deliberate nerve division at harvest, physiotherapy, later release |
 
 - Salivary leak and fistula follow **5–35%** of pharyngeal reconstructions with this flap, most often at the proximal suture line and in irradiated smokers; reported overall complication rates run **20–50%**, mostly minor.[^optech347]
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps: Sternal Debridement and Pec Advancement** | | |
+| A1. Confirm the setup with cardiac surgery | | |
+| A2. Position and prep | | |
+| A3. Debride superficial to deep | | |
+| A4. Remove hardware, then debride bone | | |
+| A5. Cultures and irrigation | | |
+| A6. Decide: close now or temporize | | |
+| A7. Assess sternal stability | | |
+| A8. Expose the anterior muscle surface | | |
+| A9. Elevate each muscle off the chest wall | | |
+| A10. Protect the pedicle, minor, and insertion | | |
+| A11. Extend reach if needed | | |
+| A12. Address the inferior third | | |
+| A13. Advance and inset | | |
+| A14. Drains | | |
+| A15. Close and dress | | |
+| **Steps: Pec Turnover Flap** | | |
+| B1. Confirm the IMA is intact on that side | | |
+| B2. Debride as in Track A | | |
+| B3. Expose the whole muscle | | |
+| B4. Start laterally | | |
+| B5. Divide the humeral insertion | | |
+| B6. Ligate the thoracoacromial pedicle | | |
+| B7. Divide clavicular and inferior attachments | | |
+| B8. Stop at the perforators | | |
+| B9. Turn over and inset | | |
+| B10. Drains and closure | | |
+| **Steps: Pedicled Pec to Head and Neck** | | |
+| C1. Measure reach | | |
+| C2. Design the paddle | | |
+| C3. Incise and fix the paddle to the muscle | | |
+| C4. Release the sternal origin | | |
+| C5. Raise distal to proximal | | |
+| C6. Decide the muscle width | | |
+| C7. Divide the pectoral nerves | | |
+| C8. Preserve the clavicular head and narrow the pedicle | | |
+| C9. Make the tunnel | | |
+| C10. Template and de-epithelialize | | |
+| C11. Inset the pharynx | | |
+| C12. Drains and closure | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Pectoralis Major Flap (Procedure, Long Form)]]

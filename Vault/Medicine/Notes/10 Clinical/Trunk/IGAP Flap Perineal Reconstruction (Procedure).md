@@ -99,6 +99,9 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 - Surface landmarks / design: triangular buttock flaps are centered over the inferior gluteal vessels and their cutaneous perforators; typical mediolateral base ~15 cm, with superior–inferior length set to span the perineal defect. A line from the posterior superior iliac spine to the ischial tuberosity approximates the SGA/IGA transition; perforators cluster in the medial-inferior buttock.
 - Deep/structural anatomy of the defect: after APR the **levator ani, anococcygeal body, and pelvic floor** are gone, leaving a funnel of dead space down to small bowel; the reconstruction must **obliterate this cavity** and separate peritoneal contents from the perineal skin.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Coordination with colorectal/surgical oncology: confirm resection plan, stoma site (mark **away** from planned flaps and belt line), radiation field, and expected defect.
@@ -225,6 +228,11 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 - No consensus exists on bed-rest duration, ambulation, time before sitting, or catheter removal after perineal reconstruction; individualize to keep pressure off flaps and grafts, keep incisions clean, and limit tension.[^gs111]
 - Pressure-relieving beds let patients lie supine; otherwise side-lying with a pillow between the legs. Reintroduce sitting gradually; no strenuous or sexual activity until healed.[^gs111]
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - IGAP (Hainsworth 2012): 40 immediate reconstructions after APE (98% neoadjuvant CRT); **no flap necrosis**; major flap complications ~10% (deep infection, one enteroperineal fistula); median LOS 13 days (APE+IGAP).[^hainsworth]
 - V-IGAP (Johal 2021): 207 APE over 10 years; 22 vaginal reconstructions; minor complications 6/22; **~70% returned to sexual activity**; high QoL.[^johal]
@@ -240,6 +248,42 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 | Persistent perineal sinus | Non-healing tract >6 months | Re-debride and re-flap |
 | Donor-site problems | Hematoma, seroma, widened scar, asymmetry, posterior-thigh numbness | Drainage for collections; scar revision later |
 | **Venous congestion** (island or propeller variants) | Dusky flap, brisk refill, dark pinprick bleeding | Check for pedicle kink or compression; release sutures |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps: Bilateral IGAP Flaps** | | |
+| 1. Mark before the operation | | |
+| 2. Colorectal extirpation | | |
+| 3. Turn prone | | |
+| 4. Explore and measure the defect | | |
+| 5. Design the flaps | | |
+| 6. Incise to fascia | | |
+| 7. Release the fascial edges | | |
+| 8. Elevate subfascially | | |
+| 9. De-epithelialize for dead-space fill | | |
+| 10. Drain the pelvis | | |
+| 11. Irrigate | | |
+| 12. Build the midline construct | | |
+| 13. V-Y inset in layers | | |
+| 14. Close the skin | | |
+| 15. Order the sitting protocol | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[IGAP Flap Perineal Reconstruction (Procedure, Long Form)]]

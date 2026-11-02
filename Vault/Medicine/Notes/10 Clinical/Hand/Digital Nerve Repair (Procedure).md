@@ -85,6 +85,9 @@ long: "[[Digital Nerve Repair (Procedure, Long Form)]]"
 > - Flexor tendons (FDS/FDP) and the **A1–A5 pulley system**; a volar laceration deep enough to cut the nerve often injures tendons; repair concomitantly.
 > - The **proximal nerve stump** if unrepairable → risk of **painful neuroma**; bury it or perform an RPNI.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Sensory exam before any anesthetic: static/moving two-point discrimination (normal 4–6 mm),[^greens30] Semmes–Weinstein monofilaments; map the deficit to the radial or ulnar digital nerve.
@@ -216,6 +219,11 @@ long: "[[Digital Nerve Repair (Procedure, Long Form)]]"
 - Serial **two-point discrimination** to track recovery.
 - Early warning signs: a cold, dusky fingertip (vascular), a tender Tinel-positive trigger spot (neuroma), expected but improving cold intolerance, erythema/drainage/fever (infection).
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Primary digital nerve repair: good but not perfect recovery in 50–70%. A 93-repair series (3½-year follow-up): mean static 2PD 10.6 mm, sharp-dull discrimination restored in 66%, temperature in 83%, painful neuroma 2%.[^greens30]
 - Acellular nerve allograft: multicenter registry (385 subjects, 624 repairs): **82% meaningful recovery** with gaps up to 70 mm; Means et al.: 8/8 digital nerves across a mean 12 mm gap recovered S3+.[^gs8][^greens30]
@@ -233,6 +241,41 @@ long: "[[Digital Nerve Repair (Procedure, Long Form)]]"
 - Ischemia with combined artery injury → cold, pale finger. *Mgmt:* re-explore, revascularize.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | Arnold |
+|---|---|---|---|
+| **Setup** | | | |
+| Positioning | | | |
+| Prep & drape | | | |
+| Markings | | | |
+| Antibiotics | | | |
+| Anesthesia & local | | | |
+| Tourniquet | | | |
+| Equipment & implants | | | |
+| **Steps** | | | |
+| 1. Exsanguinate and inflate the tourniquet | | | |
+| 2. Extend the laceration | | | |
+| 3. Inventory every injured structure | | | |
+| 4. Repair deep structures first | | | |
+| 5. Mobilize the nerve ends | | | |
+| 6. Debride the ends to healthy fascicles | | | |
+| 7. Control epineurial bleeding | | | |
+| 8. Align | | | |
+| 9. Place the two stay sutures | | | |
+| 10. Complete the coaptation | | | |
+| 11. Test the repair through motion | | | |
+| 12. Bridge a gap that will not close | | | |
+| 13. Reinforce if the repair is unstable | | | |
+| 14. Manage an unrepairable proximal stump | | | |
+| 15. Close and splint | | | |
+| **Closure** | | | |
+| Deep closure | | | |
+| Skin closure | | | |
+| Drains | | | |
+| Dressing | | | |
+| Splint | | | |
+| Postop orders | | | |
+
 > [!note] Sourcing
 > `AEOPNERVETENDON` (forearm wound exploration with FCR, radial nerve branch, and RPNI; Dr. Arnold present for the critical portions) is a resident (Elver) dictation. Its technique: 250 mmHg tourniquet, extending the incision, trimming to bleeding fascicles, interrupted 8-0 nylon epineurial repair of a larger branch, RPNI with two thin muscle sheets and 4-0 Monocryl, 10 mL 0.25% Marcaine with epinephrine, 3-0 Monocryl deep / 4-0 nylon skin, dorsal blocking splint to the fingertips; is distilled into Steps 1, 2, 6, 14, and 15 rather than attributed here.
 

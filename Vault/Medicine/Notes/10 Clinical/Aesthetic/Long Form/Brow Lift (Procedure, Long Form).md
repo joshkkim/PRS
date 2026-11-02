@@ -68,6 +68,9 @@ short: "[[Brow Lift (Procedure)]]"
 
 *Sources:* [^janis109]
 
+## Personal Prep
+![[Brow Lift (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Brow position at rest with the frontalis relaxed; forehead height and hairline; rhytids; eyelid exam and Schirmer if dry[^janis109]
@@ -151,6 +154,9 @@ short: "[[Brow Lift (Procedure)]]"
 
 - Endoscopic: shower from POD 1 but do not scrub the forehead or scalp or submerge the head for 2 weeks; avoid strenuous activity and control blood pressure[^optechp1-21]
 
+#### Postop Plan
+![[Brow Lift (Procedure)#Postop Plan]]
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -177,6 +183,9 @@ short: "[[Brow Lift (Procedure)]]"
 - Schirmer: ~15 mm at 5 min is normal[^michigan34]
 - Coronal lift dissection stays entirely deep to the temporal branches; up to 40% have stable brows and are not candidates[^optechp1-20]
 - Consider the effect on the upper lid before lifting the brow[^optechp1-20]
+
+## Attending Preferences
+![[Brow Lift (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Brow Lift (Procedure)]]

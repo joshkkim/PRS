@@ -117,6 +117,9 @@ Sources for the callout above: [^optech7][^gs86].
 
 Sources for the callout above: [^optech6][^optech10][^optech23][^greens7].
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Mechanism, time since injury, dominance, occupation. Delay matters most in children, where early healing can prevent closed reduction.[^optech6]
@@ -462,6 +465,11 @@ Protocols from Operative Techniques Ch. 6, 7, 10, 23 and Green's Ch. 7; distal r
 - Serial films at each visit until union.
 - Warning signs: spreading erythema or drainage at a pin, a pin that moves, new numbness, fingers that will not move in the splint.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Transarticular P1 pinning (Belsky, Eaton, Lane): good/excellent results in **90%** of fractures treated within 5 days of injury.[^greens7][^belsky]
 - Hornbach and Cohen: 12 extra-articular P1 fractures pinned with two wires; mean total active motion **265°**, excellent in 10 of 12.[^optech6]
@@ -487,6 +495,96 @@ Protocols from Operative Techniques Ch. 6, 7, 10, 23 and Green's Ch. 7; distal r
 | **Posttraumatic arthritis** (Bennett, articular fractures) | CMC pain, crepitus, loss of grip | Therapy, injection; later arthroplasty or fusion |
 
 - Infection management and stiffness data from Grabb Ch. 86 and Operative Techniques Ch. 6; nonunion rate from Operative Techniques Ch. 7; migration from Green's Ch. 7.[^gs86][^optech6][^optech7][^greens7]
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps: Proximal Phalanx, Transverse** | | |
+| A1. Confirm the plan | | |
+| A2. Position and image | | |
+| A3. Reduce in the 90–90 position | | |
+| A4. Check rotation clinically | | |
+| A5. Place the first wire's starting point | | |
+| A6. Walk the wire into the P1 base | | |
+| A7. Drill across the fracture | | |
+| A8. Place the second wire on the opposite side | | |
+| A9. Service alternative: Retrograde Wires | | |
+| A10. Final images and rotation | | |
+| A11. Finish the wires and splint | | |
+| **Steps: Proximal Phalanx, Oblique** | | |
+| B1. Confirm the pattern | | |
+| B2. Position, block, image | | |
+| B3. Restore length and rotation | | |
+| B4. Compress percutaneously | | |
+| B5. Recheck rotation with the clamp on | | |
+| B6. Drive the first wire perpendicular to the fracture | | |
+| B7. Place the second wire | | |
+| B8. Add a third wire when the spike is long | | |
+| B9. Release the clamp and test | | |
+| B10. Finish and splint | | |
+| **Steps: Metacarpal Neck** | | |
+| C1. Confirm the indication | | |
+| C2. Anesthesia and tourniquet | | |
+| C3. Jahss maneuver | | |
+| C4. Correct rotation with the phalanx as a crank | | |
+| C5. Confirm the reduction | | |
+| C6. First retrograde wire | | |
+| C7. Second retrograde wire | | |
+| C8. Border-digit alternative: Transverse Pins | | |
+| C9. Confirm wire position | | |
+| C10. Recheck rotation | | |
+| C11. Finish and splint | | |
+| **Steps: Metacarpal Shaft** | | |
+| D1. Confirm closed reduction is possible first | | |
+| D2. Mark the entry | | |
+| D3. Incise | | |
+| D4. Dissect to bone | | |
+| D5. Open the canal | | |
+| D6. Prebend the wires | | |
+| D7. Reduce and pass the first wire | | |
+| D8. Pass the second and third wires | | |
+| D9. Fan the bouquet | | |
+| D10. Confirm and check rotation | | |
+| D11. Cut and close | | |
+| **Steps: Bennett Fracture** | | |
+| E1. Confirm the indication on true views | | |
+| E2. Position | | |
+| E3. Longitudinal traction | | |
+| E4. Abduct, pronate, press | | |
+| E5. Confirm the reduction | | |
+| E6. First wire | | |
+| E7. Second wire when pinning to the index | | |
+| E8. Recheck | | |
+| E9. Rolando variant | | |
+| E10. Finish and immobilize | | |
+| **Steps: Kapandji Pinning** | | |
+| F1. Confirm the pattern | | |
+| F2. Position and anesthetize | | |
+| F3. Closed reduction | | |
+| F4. Protected entry | | |
+| F5. Dorsal intrafocal wire: Restore Volar Tilt | | |
+| F6. Buttress volar tilt | | |
+| F7. Radial intrafocal wire: Restore Height and Inclination | | |
+| F8. Radial styloid wire | | |
+| F9. Dorsoulnar wire as needed | | |
+| F10. Confirm and test | | |
+| F11. Finish | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Hand Fracture CRPP (Procedure, Long Form)]]

@@ -57,6 +57,9 @@ long: "[[Z-Plasty (Procedure, Long Form)]]"
 
 *Sources:* [^janis4]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Mark the contracture line as the central limb; check laxity by pinching perpendicular to it
@@ -101,12 +104,44 @@ long: "[[Z-Plasty (Procedure, Long Form)]]"
 - Dressing, elevation; sutures out by site (face 4–7 days)
 - Scar care: silicone, massage, sun protection; splinting for joint contractures
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
 | Flap tip necrosis | Dusky tip | Local wound care |
 | Recurrent contracture | Tight band returns | Additional Z-plasties; graft or flap |
 | Trapdoor or pincushion | Bulging flap | Massage, steroid, revision |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Mark the central limb along the scar or contracture | | |
+| 2. Draw two lateral limbs of the same length at 60°, from opposite ends a… | | |
+| 3. Incise; excise the scar along the central limb if needed | | |
+| 4. Raise both triangular flaps full thickness with their subcutaneous fat… | | |
+| 5. Transpose the flaps; the central limb now lies perpendicular to its or… | | |
+| 6. Tip stitch (half-buried horizontal mattress) to protect tip perfusion | | |
+| 7. Close the limbs without tension | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Z-Plasty (Procedure, Long Form)]]

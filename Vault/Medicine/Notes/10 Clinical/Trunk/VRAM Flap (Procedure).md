@@ -75,6 +75,9 @@ long: "[[VRAM Flap (Procedure, Long Form)]]"
 > - Posterior rectus sheath / arcuate line; below the arcuate line there is no posterior sheath, a hernia-prone zone.
 > - Abdominal wall integrity: closure must restore it (mesh if needed).
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Confirm pedicle integrity: prior scars, stoma or urostomy, CABG with IMA harvest, autologous breast reconstruction, abdominoplasty.[^optech503][^optech522]
@@ -225,6 +228,11 @@ long: "[[VRAM Flap (Procedure, Long Form)]]"
 - Chest cases: chest tube if the pleura was entered; managed by thoracic surgery.[^optech503]
 - Upper-extremity restrictions after a chest inset: set by the attending for the specific pedicle and defect. [verify with attending]
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Butler 2008: immediate VRAM after chemoradiation + APR reduced perineal abscess (9% vs 37%), major dehiscence (9% vs 30%), and drainage procedures (3% vs 25%) without more abdominal-wall complications.[^butler]
 - Operative Techniques (Kapur & Butler): perineal complications after APR 25–60%; primary closure vs VRAM 44% vs 16%, healing after a complication 92 vs 65 days; fascial sparing cut hernia 11.5% → 1.5%; component separation gave threefold lower fascial dehiscence and fourfold lower hernia; underlay mesh with poor fascia 2.6% vs 5.5%; VRAM beat thigh flaps on complications.[^optech522]
@@ -242,6 +250,52 @@ long: "[[VRAM Flap (Procedure, Long Form)]]"
 
 > [!warning] Imaging pitfall
 > On postoperative **CT of the abdomen/pelvis**, the transposed **VRAM muscle can be misread as a pelvic hematoma/collection**; correlate with the operative note before intervening.
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps: Inferiorly Based VRAM (Perineum)** | | |
+| A1. Open with the fascial-sparing laparotomy | | |
+| A2. Enter the peritoneum and protect the muscle | | |
+| A3. Assess the defect | | |
+| A4. Design the paddle | | |
+| A5. Isolate the paddle | | |
+| A6. Incise the lateral anterior sheath | | |
+| A7. Free the posterior surface | | |
+| A8. Divide the muscle cranially | | |
+| A9. Free the pedicle | | |
+| A10. Transpose into the pelvis | | |
+| A11. Drain the pelvis | | |
+| A12. Inset | | |
+| A13. Close the donor site | | |
+| A14. Dress and hand back | | |
+| **Steps: Superiorly Based Rectus (Chest)** | | |
+| B1. Design | | |
+| B2. Incise | | |
+| B3. Spare fascia | | |
+| B4. Raise the muscle | | |
+| B5. Identify both pedicles | | |
+| B6. Divide inferiorly | | |
+| B7. Muscle-only variant | | |
+| B8. Transfer | | |
+| B9. Supercharge if needed | | |
+| B10. Inset | | |
+| B11. Close the donor site | | |
+| B12. Drain | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[VRAM Flap (Procedure, Long Form)]]

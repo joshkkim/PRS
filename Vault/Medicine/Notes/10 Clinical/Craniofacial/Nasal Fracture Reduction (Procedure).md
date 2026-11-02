@@ -81,6 +81,10 @@ long: "[[Nasal Fracture Reduction (Procedure, Long Form)]]"
 
 - Block nerves and elevator depth per Grabb Ch. 35 and *Operative Techniques*.[^grabb35][^ot]
 
+## Personal Prep
+- [ ] Print CT head/face with 3D reconstructions, all views
+- [ ] 
+
 ## Setup
 #### Preop
 - Document **airway/obstruction** and deformity (compare to **pre-injury photos**: they show the patient their pre-existing asymmetry and define the goal).[^grabb35]
@@ -192,6 +196,11 @@ long: "[[Nasal Fracture Reduction (Procedure, Long Form)]]"
 - Watch for: fever with nasal pain or swelling (septal hematoma or abscess), clear watery drainage (CSF), heavy bleeding, worsening obstruction.
 - Follow-up: clinic at splint removal; **reassess once edema has resolved** for persistent deformity; **~4–6 months** to judge the final result.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Overview and management summary.[^1]
 
@@ -205,6 +214,37 @@ long: "[[Nasal Fracture Reduction (Procedure, Long Form)]]"
 - CSF leak / skull-base injury from over-insertion; clear rhinorrhea. **Management:** neurosurgery.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Examine the septum first | | |
+| 2. Drain a septal hematoma if present | | |
+| 3. Topical vasoconstriction | | |
+| 4. Nasal block | | |
+| 5. Mark and measure | | |
+| 6. Reduce the depressed nasal bone | | |
+| 7. Push the contralateral bone in | | |
+| 8. Reduce the septum | | |
+| 9. Confirm the airway | | |
+| 10. Internal splints | | |
+| 11. External splint | | |
+| 12. Document | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 ### Dr. Humphries
 #### 2026-09-26
 - Step 4, nasal block: 50:50 mix of 1% lidocaine with epinephrine and 0.25% plain bupivacaine, as infiltration and a regional nasal block; GA with ETT in the OR

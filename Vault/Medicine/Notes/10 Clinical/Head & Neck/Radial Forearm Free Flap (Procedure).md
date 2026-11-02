@@ -52,6 +52,9 @@ long: "[[Radial Forearm Free Flap (Procedure, Long Form)]]"
 > - **Superficial radial nerve** under brachioradialis
 > - Paratenon over FCR and the flexors (graft take)
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - **Allen test** or pulse-oximetry Allen (thumb probe, release ulnar pressure; dampened waveform is a warning)[^flaps47]
@@ -88,6 +91,11 @@ long: "[[Radial Forearm Free Flap (Procedure, Long Form)]]"
 ## Postop
 - Flap monitoring; donor splint 1 week; hand therapy as needed
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -96,6 +104,35 @@ long: "[[Radial Forearm Free Flap (Procedure, Long Form)]]"
 | Superficial radial neuroma or numbness | Dorsal radial numbness | Counsel; neuroma surgery if painful |
 | Radius fracture (osteocutaneous) | Pain after minor trauma | Fixation |
 | Conspicuous donor scar | | Counsel[^flaps47] |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Mark the radial artery and cephalic vein; design the paddle over the d… | | |
+| 2. Exsanguinate partially (veins remain visible); inflate tourniquet | | |
+| 3. Incise the ulnar border; elevate suprafascially or subfascially toward… | | |
+| 4. Incise the radial border; protect the superficial radial nerve under b… | | |
+| 5. Identify the radial artery in the septum; ligate distally after confir… | | |
+| 6. Dissect the pedicle proximally to the bifurcation as needed; include t… | | |
+| 7. Release tourniquet; confirm flap and hand perfusion; divide and transf… | | |
+| 8. Donor: FTSG or STSG on paratenon; or ulnar-based transposition flaps;… | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Radial Forearm Free Flap (Procedure, Long Form)]]

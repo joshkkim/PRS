@@ -83,6 +83,9 @@ long: "[[Carpal Tunnel Release (Procedure, Long Form)]]"
 
 *Sources:* [^optech26][^grabb82]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Confirm the diagnosis: Phalen, Tinel, **Durkan**, CTS‑6, median sensory exam and 2PD, **thenar bulk and palmar abduction**. See [[Carpal Tunnel Syndrome (Pathology)#Workup|Carpal Tunnel Syndrome]].
@@ -252,6 +255,11 @@ long: "[[Carpal Tunnel Release (Procedure, Long Form)]]"
 - Counsel: thenar atrophy and chronic axon loss may only partially recover.
 - Watch for: persistent night symptoms (incomplete release), new thenar weakness (motor-branch injury).
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Long-term relief in up to 91%; recurrence **7–20%**, reoperation **~5%** (Grabb Ch. 82 refs 28–30).[^grabb82]
 - Surgery keeps improving to ~12 months; nonoperative gains plateau at ~3 months (Cochrane review; Shi & MacDermid 2011, as printed in Operative Techniques ref 1).[^optech26]
@@ -275,6 +283,52 @@ long: "[[Carpal Tunnel Release (Procedure, Long Form)]]"
 | Stiffness, CRPS | Disproportionate pain and swelling | Early motion; hand therapy |
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | Davis | Walker |
+|---|---|---|---|---|
+| **Setup** | | | | |
+| Positioning | | | | |
+| Prep & drape | | | | |
+| Markings | | | | |
+| Antibiotics | | | | |
+| Anesthesia & local | | | | |
+| Tourniquet | | | | |
+| Equipment & implants | | | | |
+| **Steps: Open Carpal Tunnel Release** | | | | |
+| A1. Mark the incision | | | | |
+| A2. Anesthetize and exsanguinate | | | | |
+| A3. Incise skin and subcutaneous fat | | | | |
+| A4. Divide the palmar fascia | | | | |
+| A5. Open the TCL onto the nerve | | | | |
+| A6. Release the TCL distally | | | | |
+| A7. Release the TCL proximally | | | | |
+| A8. Release the distal antebrachial fascia | | | | |
+| A9. Inspect the tunnel | | | | |
+| A10. Infiltrate long-acting local | | | | |
+| A11. Deflate and control bleeding | | | | |
+| A12. Close the skin | | | | |
+| A13. Dress for motion | | | | |
+| **Steps: Endoscopic Release** | | | | |
+| B1. Prepare the scope | | | | |
+| B2. Mark and exsanguinate | | | | |
+| B3. Enter the forearm fascia | | | | |
+| B4. Raise the L-shaped TCL flap | | | | |
+| B5. Clear the undersurface of the TCL | | | | |
+| B6. Dilate the tunnel | | | | |
+| B7. Insert and advance the scope | | | | |
+| B8. Divide the distal half | | | | |
+| B9. Divide the proximal half | | | | |
+| B10. Confirm a complete release | | | | |
+| B11. Release the antebrachial fascia | | | | |
+| B12. Close and dress | | | | |
+| **Closure** | | | | |
+| Deep closure | | | | |
+| Skin closure | | | | |
+| Drains | | | | |
+| Dressing | | | | |
+| Splint | | | | |
+| Postop orders | | | | |
+
 ### Dr. Davis
 #### 2026-09-27
 - Step A1, incision: Line along the radial aspect of the 4th ray with a 1 cm proximal Bruner extension across the wrist crease, rather than a palm-confined incision

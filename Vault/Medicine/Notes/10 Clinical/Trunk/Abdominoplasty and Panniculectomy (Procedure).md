@@ -86,6 +86,9 @@ long: "[[Abdominoplasty and Panniculectomy (Procedure, Long Form)]]"
 
 *Anatomy sources: layers, umbilical supply, nerve table[^grabb75]; vascular zones[^huger].*
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - History: pregnancies, weight changes and stability, medical conditions, prior surgeries (scars), **VTE risk factors**, smoking, anticoagulants, immunosuppressants.[^grabb75]
@@ -233,6 +236,11 @@ long: "[[Abdominoplasty and Panniculectomy (Procedure, Long Form)]]"
 - Scar massage from 4 weeks (belt lipectomy protocol).[^grabb75]
 - Early warning signs: calf pain/asymmetry or dyspnea (VTE/PE), dusky midline flap (necrosis), spreading erythema/fever (infection), fluid wave after drain removal (seroma), dark umbilicus (necrosis); small spots of dressing leak are normal early.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Outcomes and patient satisfaction after abdominoplasty are **excellent**; most complications are minor.[^grabb75]
 - Fleur-de-lis: early series had high T-junction dehiscence; **limited upper undermining** has lowered complication rates.[^grabb75]
@@ -255,6 +263,46 @@ long: "[[Abdominoplasty and Panniculectomy (Procedure, Long Form)]]"
 | Liposuction complications | Contour irregularity, volume shifts, lidocaine toxicity, **visceral injury** through the wall or an unsuspected hernia | Prevention: awareness of cannula depth, fluid balance, lidocaine limits[^grabb75] |
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | Davis | McIntyre |
+|---|---|---|---|---|
+| **Setup** | | | | |
+| Positioning | | | | |
+| Prep & drape | | | | |
+| Markings | | | | |
+| Antibiotics | | | | |
+| Anesthesia & local | | | | |
+| Equipment & implants | | | | |
+| **Steps: Traditional Abdominoplasty** | | | | |
+| A1. Tumesce and liposuction (as planned) | | | | |
+| A2. Make the low transverse incision | | | | |
+| A3. Elevate the flap to the umbilicus | | | | |
+| A4. Isolate the umbilicus | | | | |
+| A5. Confirm the resection will close | | | | |
+| A6. Undermine to the xiphoid and costal margins | | | | |
+| A7. Plicate the diastasis | | | | |
+| A8. Place progressive-tension sutures | | | | |
+| A9. Flex, advance, and resect | | | | |
+| A10. Place drains | | | | |
+| A11. Inset the umbilicus | | | | |
+| A12. Close in layers | | | | |
+| A13. Dress | | | | |
+| **Steps: Panniculectomy (± Hernia Repair)** | | | | |
+| B1. Incise the lower line | | | | |
+| B2. Elevate the pannus | | | | |
+| B3. Manage the umbilicus | | | | |
+| B4. Hernia repair (if indicated) | | | | |
+| B5. Mark and resect the upper line | | | | |
+| B6. Drain | | | | |
+| B7. Inset the umbilicus (if transposed) | | | | |
+| B8. Close and dress | | | | |
+| **Closure** | | | | |
+| Deep closure | | | | |
+| Skin closure | | | | |
+| Drains | | | | |
+| Dressing | | | | |
+| Postop orders | | | | |
+
 ### Dr. Davis
 #### 2026-09-26
 - A1, liposuction: Tumesces flanks and linea alba; PAL of the central upper abdomen and linea alba in the subdermal plane

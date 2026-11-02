@@ -2,7 +2,8 @@
 """Long-form builder.
   longform.py scaffold "<short page path>"          -> creates Long Form/<Title> (<Type>, Long Form).md from the short page
   longform.py merge "<long page path>" additions.md  -> appends (or with '## Section !replace' replaces) sections; adds footnote defs + sources
-  longform.py link "<short page path>"              -> sets long: property and Related link on the short page
+  longform.py link "<short page path>"              -> sets long: property and Related link on the short page;
+                                                       procedures: adds Personal Prep / Postop Plan / By Step and their long-form embeds
 Run from anywhere; texts.py is used to title chapters for auto footnotes.
 """
 import functools
@@ -10,7 +11,7 @@ import re, sys, pathlib, subprocess, functools, datetime
 REPO = pathlib.Path(__file__).resolve().parents[2]
 TEXTS = REPO / 'Anki/_ClaudeProject/scripts/texts.py'
 LONG = {
- 'procedure': ['Overview','Indications','Contraindications','Anatomy','Preoperative Planning','Equipment','Anesthesia and Positioning','Operative Technique','Intraoperative Problems','Closure and Dressing','Postoperative Care','Rehabilitation','Complications','Outcomes','Pearls','Attending Preferences','Related','Sources'],
+ 'procedure': ['Overview','Indications','Contraindications','Anatomy','Personal Prep','Preoperative Planning','Equipment','Anesthesia and Positioning','Operative Technique','Intraoperative Problems','Closure and Dressing','Postoperative Care','Rehabilitation','Complications','Outcomes','Pearls','Attending Preferences','Related','Sources'],
  'pathology': ['Overview','Epidemiology','Pathophysiology','Anatomy','Embryology','Classification','Presentation','Physical Exam','Workup','Differential','Nonoperative Management','Operative Management','Complications','Prognosis','Special Populations','Pearls','Attending Preferences','Related','Sources'],
  'consult': ['Overview','Triage','Phone Call','History','Exam','Workup','Decision','Bedside Procedure','Medications','Supplies','Dispo & Follow-up','Documentation','Complications','Pearls','Attending Preferences','Related','Sources'],
  'reference': ['Overview','Key Points','Detail','Pearls','Related','Sources'],
@@ -54,10 +55,12 @@ def scaffold(short):
                     k = (sh or '').lower()
                     tgt = 'Equipment' if 'equipment' in k else 'Anesthesia and Positioning' if k.startswith(('or', 'bedside')) else 'Preoperative Planning'
                     add(tgt, sl)
+            elif h == 'Personal Prep': continue  # embedded by add_case_sections (run by link)
             elif h == 'Steps': add('Operative Technique', lines)
             elif h == 'Pitfalls': add('Pearls', ['#### Pitfalls'] + [l for l in lines if not l.startswith('## ')])
             elif h == 'Postop':
                 for sh, sl in subsplit(lines):
+                    if (sh or '').lower() == 'postop plan': continue  # embedded by add_case_sections (run by link)
                     add('Outcomes' if (sh or '').lower() == 'outcomes' else 'Postoperative Care', [l for l in sl if l != '#### Outcomes'])
             elif h in secs and h not in ('Attending Preferences', 'Related', 'Sources'): add(h, lines)
         elif typ == 'pathology':
@@ -229,5 +232,8 @@ def link(short):
     if f'[[{lt}]]' not in body:
         body = re.sub(r'^## Related\n', f'## Related\n- Long form: [[{lt}]]\n', body, count=1, flags=re.M)
     short.write_text(f'---\n{fm}\n---\n' + body); print('linked', title)
+    if typ == 'procedure':
+        sys.path.insert(0, str(pathlib.Path(__file__).parent)); import add_case_sections as acs
+        print('case sections', acs.do_short(short, False), acs.do_long(short.parent / 'Long Form' / f'{lt}.md', title, False))
 if __name__ == '__main__':
     {'scaffold': lambda: scaffold(sys.argv[2]), 'merge': lambda: merge(sys.argv[2], sys.argv[3]), 'link': lambda: link(sys.argv[2])}[sys.argv[1]]()

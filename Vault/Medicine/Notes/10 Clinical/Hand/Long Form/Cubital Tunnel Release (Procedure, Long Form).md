@@ -56,6 +56,9 @@ short: "[[Cubital Tunnel Release (Procedure)]]"
 
 *Sources:* [^optech628]
 
+## Personal Prep
+![[Cubital Tunnel Release (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Tinel at the elbow; **elbow flexion test** (flexion, supination, wrist extension); subluxation on flexion-extension[^optech628]
@@ -141,6 +144,9 @@ short: "[[Cubital Tunnel Release (Procedure)]]"
 - Submuscular: posterior long-arm splint 2 weeks[^optech628]
 - Sensory recovery precedes motor; atrophy may not recover
 
+#### Postop Plan
+![[Cubital Tunnel Release (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 | Time | In situ or subcutaneous | Submuscular |
 |---|---|---|
@@ -175,6 +181,9 @@ short: "[[Cubital Tunnel Release (Procedure)]]"
 
 - First line is in situ; transposition only for instability or recurrence; submuscular mainly after failed subcutaneous[^optech628]
 - Release 8 cm above to ≥4 cm below the epicondyle and confirm by finger sweep[^optech628]
+
+## Attending Preferences
+![[Cubital Tunnel Release (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Cubital Tunnel Release (Procedure)]]

@@ -68,6 +68,9 @@ Anatomy carried from [[Morel-Lavallée Lesion (Pathology)|Morel-Lavallee Lesion]
 > - The deep fascia and what lies under it; curette the capsule, do not breach the fascia.
 > - Fracture fixation fields: plan incisions with orthopaedics.
 
+## Personal Prep
+![[Morel-Lavallée Debridement (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm the diagnosis on MRI or ultrasound; assign the Mellado type.[^mellado]
@@ -198,6 +201,9 @@ Items carried from the earlier version of [[Morel-Lavallée Lesion (Pathology)|M
 
 Postoperative items carried from the earlier version of [[Morel-Lavallée Lesion (Pathology)|Morel-Lavallee Lesion]].
 
+#### Postop Plan
+![[Morel-Lavallée Debridement (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Compression garment and limited shear over the treated area for weeks [verify: duration]; weight bearing and motion follow the fracture plan
 
@@ -228,6 +234,9 @@ Postoperative items carried from the earlier version of [[Morel-Lavallée Lesion
 - Undermined, tunneling cavity: matrix under the undermined edges plus NPWT is the service's workaround when the roof cannot be quilted.
 - Postpone coverage while the bed is still inflamed; serial debridement and antibiotics first[^neliganv4-2]
 - NPWT allows serial debridement but must not be used to delay definitive coverage[^grabb110]
+
+## Attending Preferences
+![[Morel-Lavallée Debridement (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Morel-Lavallée Debridement (Procedure)]]

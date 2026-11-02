@@ -139,6 +139,9 @@ long: "[[Nevus Sebaceus Excision (Procedure, Long Form)]]"
 > - Hair follicles at the excision margin; bevel parallel to follicles and **minimize cautery on hair-bearing edges** to avoid an alopecic scar wider than the lesion you removed.
 > - Periorbital and periauricular structures for lesions extending onto the face or ear.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - History: present at birth or first noticed in infancy (two-thirds are congenital); any change in size, thickness, color, or texture; new nodules, ulceration, or bleeding; symptoms; prior treatment (particularly prior laser, curettage, or shave: which alters the field and mandates full-thickness excision); family history.
@@ -306,6 +309,11 @@ long: "[[Nevus Sebaceus Excision (Procedure, Long Form)]]"
 - Scar revision deferred **6–12 months** for maturation.
 - Suspected Schimmelpenning syndrome: confirm neurologic, developmental, and ophthalmologic follow-up is in place.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Idriss & Elston (2014), 707 specimens from 706 patients, Ackerman Academy of Dermatopathology, 1999–2012. Trichoblastoma the most frequent benign tumor (n = 52, 7.4%), then syringocystadenoma papilliferum (n = 33, 5.2%). Malignant tumors in 2.5%; BCC commonest (n = 8, 1.1%), then SCC (n = 4, 0.57%). Secondary neoplasm incidence related to age and anatomic site (P < .05); almost all malignant tumors in adults. Possible referral bias toward unusual neoplasms; so the malignancy figures, if anything, are over-estimates. Conclusion: "As no malignant tumors were seen in children, we believe it is reasonable to delay surgical management until adolescence."[^idriss]
 - The historical overestimate of malignancy risk is largely attributable to the **histologic reclassification of trichoblastoma**, previously reported as BCC.
@@ -322,6 +330,37 @@ long: "[[Nevus Sebaceus Excision (Procedure, Long Form)]]"
 - Nerve injury: supraorbital/supratrochlear numbness for anterior lesions; frontal branch weakness for temple lesions. **Management:** document; sensory recovery is usual within ~6 months.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Mark the lesion and the margin | | |
+| 2. Design the ellipse and the reconstruction | | |
+| 3. Anesthetize and prep | | |
+| 4. Incise parallel to the follicles | | |
+| 5. Excise full thickness to the galea | | |
+| 6. Orient and send the specimen | | |
+| 7. Obtain hemostasis | | |
+| 8. Undermine in the subgaleal plane | | |
+| 9. Score the galea if still tight | | |
+| 10. Choose the closure: Climb the Ladder | | |
+| 11. Close the galea | | |
+| 12. Close the skin | | |
+| 13. Dress and document | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 ### Dr. Humphries
 #### 2026-09-26
 - Step 8, undermine: Elevates the skin edges at the subcutaneous level for minimal tension (generic lesion phrase; [verify with attending] whether she undermines subgaleally on hair-bearing scalp)

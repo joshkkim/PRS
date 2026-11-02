@@ -142,6 +142,9 @@ The timing split is not arbitrary; it is the best-supported decision in this who
 > - Dura and any durotomy repair; advance muscle gently over a repaired dural leak; avoid disrupting the closure or a lumbar drain.
 > - Instrumentation prominences: pad sharp hardware to prevent flap erosion.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Débridement history & cultures: confirm the wound is (or can be made) clean; obtain deep tissue cultures; plan **culture-directed antibiotics** with ID.
@@ -278,6 +281,11 @@ The timing split is not arbitrary; it is the best-supported decision in this who
 - Pressure-relief bed for the largest and lowest closures, so the patient can lie directly on the flaps.[^optech533]
 - Drains out at <30 mL/day for 2 consecutive days.[^optech533]
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Prophylactic muscle-flap closure (Adapa 2018, n = 26 consecutive multilevel degenerative fusions): paraspinous flap 61.5%, trapezius 3.8%, combination 34.6%; mean defect 325 cm² over 10.2 vertebral levels; all wounds healed with no wound complications at mean 9.1 months, with a single seroma (3.8%) managed by IR drainage. Wound complications otherwise occur in up to 20% after multilevel posterior fusion; the rationale for a routine team-based closure protocol.[^adapa]
 
@@ -294,6 +302,40 @@ The timing split is not arbitrary; it is the best-supported decision in this who
 | Osteomyelitis, hardware extrusion | Persistent drainage, loosening on imaging | Debridement, culture-directed therapy, hardware removal |
 
 Presentations carried from the earlier version of this page; osteomyelitis and extrusion listed by Operative Techniques Ch. 33.[^optech533][^adapa]
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Huddle with the spine team | | |
+| 2. Excise the wound | | |
+| 3. Debride around the construct | | |
+| 4. Culture and irrigate | | |
+| 5. Decide on the hardware and on staging | | |
+| 6. Raise the skin flaps | | |
+| 7. Find the lateral border | | |
+| 8. Incise the thoracolumbar fascia laterally | | |
+| 9. Dissect the medial and deep surfaces | | |
+| 10. Unfold the muscle | | |
+| 11. Debride the medial edges | | |
+| 12. Protect the dura and the prominences | | |
+| 13. Approximate the muscles in the midline | | |
+| 14. Drain and quilt | | |
+| 15. Close the skin | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Paraspinous Flap (Procedure, Long Form)]]

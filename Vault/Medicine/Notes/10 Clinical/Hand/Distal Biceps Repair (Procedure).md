@@ -88,6 +88,9 @@ Footprint, heads, and tuberosity version from Green's Ch. 25 and its cited anato
 
 Nerve and vessel relationships from Green's Ch. 25.[^greens25]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - History: lifting or forced extension of a flexed, loaded forearm; sudden "pop" in the antecubital fossa; dominance, occupation, demand.
@@ -252,6 +255,11 @@ Nerve and vessel relationships from Green's Ch. 25.[^greens25]
 - Resisted flexion and supination: the earlier version of this page withheld them for **~6 weeks**, with a brace for ~6 weeks after chronic reconstructions `[verify: resistance and bracing timeline not stated in Green's Ch. 25; confirm with attending]`.
 - Warning signs: weak finger or thumb extension (PIN), a firm block to rotation (HO or synostosis), recurrent deformity or pop (re-rupture), spreading erythema or fever.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - El-Hawary et al.: single incision vs modified Boyd-Anderson two-incision: complications **44% vs 10%**; slightly faster flexion-strength recovery with two incisions; minimal differences at final follow-up.[^greens25][^elhawary]
 - Nonoperative (Mayo, chronic tears): **40% supination and 30% flexion strength loss**; one series found persistent pain and weakness at 4.5 years, another good compensation with modest supination loss at 38 months.[^greens25]
@@ -268,6 +276,52 @@ Nerve and vessel relationships from Green's Ch. 25.[^greens25]
 | Hematoma / infection | Swelling, erythema, drainage | Evacuate, culture, antibiotics |
 
 - Complication spectrum, re-rupture rate, and the HO-prophylaxis uncertainty from Green's Ch. 25.[^greens25] PIN-palsy management follows standard nerve-injury practice `[verify: timeline not stated in Green's Ch. 25]`.
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps: Single Incision, Button** | | |
+| A1. Localize and incise | | |
+| A2. Protect the LABC | | |
+| A3. Control the veins and the leash of Henry | | |
+| A4. Retrieve and prepare the stump | | |
+| A5. Krackow the tendon | | |
+| A6. Expose the tuberosity | | |
+| A7. Hypersupinate and plan the holes | | |
+| A8. Drill | | |
+| A9. Load and pass the buttons | | |
+| A10. Flip and seat the tendon | | |
+| A11. Secure the limbs | | |
+| A12. Close | | |
+| **Steps: Two Incisions, Tunnels** | | |
+| B1. Anterior incision | | |
+| B2. Protect the LABC | | |
+| B3. Retrieve the stump | | |
+| B4. Prepare the tendon | | |
+| B5. Locate the tuberosity posterolaterally | | |
+| B6. Posterolateral muscle-splitting exposure | | |
+| B7. Pronate and clear the footprint | | |
+| B8. Bur the trough | | |
+| B9. Drill the tunnels | | |
+| B10. Pass the sutures | | |
+| B11. Seat and tie | | |
+| B12. Close | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Distal Biceps Repair (Procedure, Long Form)]]

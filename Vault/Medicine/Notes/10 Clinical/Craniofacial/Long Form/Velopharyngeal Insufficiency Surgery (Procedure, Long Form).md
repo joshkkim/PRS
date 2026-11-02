@@ -109,6 +109,9 @@ short: "[[Velopharyngeal Insufficiency Surgery (Procedure)]]"
 > - Eustachian tube orifice: the cranial limit of a **Hynes-type** pillar dissection.
 > - Adenoid pad: limits the length of an **inferiorly based** pharyngeal flap; its irregular surface can itself prevent uniform velar contact.
 
+## Personal Prep
+![[Velopharyngeal Insufficiency Surgery (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History, exam, speech studies: [[Velopharyngeal Insufficiency (Pathology)#Workup]]
@@ -405,6 +408,9 @@ short: "[[Velopharyngeal Insufficiency Surgery (Procedure)]]"
 - Overnight observation for airway obstruction; optional tongue stitch and IV dexamethasone for edema; postoperative antibiotics not routinely used[^optechp8-14]
 - Pharyngeal flap: nasopharyngeal stents (short 3 Fr ETTs sutured to the caudal septum) for 1 week to prevent synechiae; sphincter pharyngoplasty rarely needs stents[^optechp8-14]
 - Oral rinses after feeds (chlorhexidine for older compliant children, otherwise water) and clear liquids after eating; follow-up at 1–2 weeks[^optechp8-14]
+
+#### Postop Plan
+![[Velopharyngeal Insufficiency Surgery (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Soft diet for 6 weeks; cup only, no straws or suction[^optechp8-14]

@@ -54,6 +54,9 @@ short: "[[Latissimus Dorsi Flap (Procedure)]]"
 
 *Sources:* [^janis57][^flaps41]
 
+## Personal Prep
+![[Latissimus Dorsi Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Confirm pedicle integrity (prior axillary surgery); pinch test for paddle size
@@ -114,6 +117,9 @@ short: "[[Latissimus Dorsi Flap (Procedure)]]"
 - Breast drains out relatively early; back drains at least 7 days to limit seroma[^optechp4-18]
 - Expansion from about 2 weeks, weekly or every other week, about 50 mL per session[^optechp4-18]
 
+#### Postop Plan
+![[Latissimus Dorsi Flap (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Shoulder therapy; full activity by about 6 weeks[^optechp4-18]
 
@@ -140,6 +146,9 @@ short: "[[Latissimus Dorsi Flap (Procedure)]]"
 - Keep the latissimus in the algorithm even in the free-flap era; using thoracodorsal vessels as recipients eliminates it as a later option[^grabb68]
 - Donor seroma up to 50%; skin paddle up to ~13 cm wide closes primarily; the flap usually needs an implant for volume[^michigan37]
 - Mark the lower trapezius where it overlaps the upper medial latissimus; drains out after <30 mL/24 h on 2 consecutive days[^optechp5-05]
+
+## Attending Preferences
+![[Latissimus Dorsi Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Latissimus Dorsi Flap (Procedure)]]

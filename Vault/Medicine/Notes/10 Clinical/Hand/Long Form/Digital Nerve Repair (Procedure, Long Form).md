@@ -92,6 +92,9 @@ short: "[[Digital Nerve Repair (Procedure)]]"
 > - Flexor tendons (FDS/FDP) and the **A1–A5 pulley system**; a volar laceration deep enough to cut the nerve often injures tendons; repair concomitantly.
 > - The **proximal nerve stump** if unrepairable → risk of **painful neuroma**; bury it or perform an RPNI.
 
+## Personal Prep
+![[Digital Nerve Repair (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Sensory exam before any anesthetic: static/moving two-point discrimination (normal 4–6 mm),[^greens30] Semmes–Weinstein monofilaments; map the deficit to the radial or ulnar digital nerve.
@@ -201,6 +204,9 @@ short: "[[Digital Nerve Repair (Procedure)]]"
 - Early warning signs: a cold, dusky fingertip (vascular), a tender Tinel-positive trigger spot (neuroma), expected but improving cold intolerance, erythema/drainage/fever (infection).
 
 - Direct repair: splint in a position that keeps the repair tension-free for 2 weeks; reconstructions without tension: splint optional, soft dressing[^optechp6-30]
+
+#### Postop Plan
+![[Digital Nerve Repair (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - ROM from 2 weeks if immobilized[^optechp6-30]

@@ -12,7 +12,7 @@ import os, re, sys
 ORDER = {
     'pathology': ['Overview', 'Anatomy', 'Embryology', 'Presentation', 'Physical Exam', 'Workup', 'Classification',
                   'Management', 'Complications', 'Pearls', 'Attending Preferences', 'Related', 'Sources'],
-    'procedure': ['Indications', 'Contraindications', 'Anatomy', 'Setup', 'Steps', 'Pitfalls', 'Postop',
+    'procedure': ['Indications', 'Contraindications', 'Anatomy', 'Personal Prep', 'Setup', 'Steps', 'Pitfalls', 'Postop',
                   'Complications', 'Attending Preferences', 'Related', 'Sources'],
     'consult': ['Urgency', 'History', 'Exam', 'Workup', 'Decision', 'Procedure', 'Supplies', 'Dispo & Follow-up',
                 'Note Template', 'Attending Preferences', 'Related', 'Sources'],
@@ -21,7 +21,7 @@ ORDER = {
     'paper': ['Citation', 'Question', 'Design', 'Findings', 'Limitations', 'Takeaway', 'Related'],
 }
 ORDER_LONG = {
-    'procedure': ['Overview', 'Indications', 'Contraindications', 'Anatomy', 'Preoperative Planning', 'Equipment',
+    'procedure': ['Overview', 'Indications', 'Contraindications', 'Anatomy', 'Personal Prep', 'Preoperative Planning', 'Equipment',
                   'Anesthesia and Positioning', 'Operative Technique', 'Intraoperative Problems', 'Closure and Dressing',
                   'Postoperative Care', 'Rehabilitation', 'Complications', 'Outcomes', 'Pearls', 'Attending Preferences',
                   'Related', 'Sources'],
@@ -156,7 +156,14 @@ def check(path, names):
                 warns.append(f'short-page textbook footnotes missing here: {missing[:6]}')
             if '## Attending Preferences' in st and f'![[{short_title}#Attending Preferences]]' not in body:
                 warns.append('Attending Preferences not embedded from the short page')
-    elif typ in ORDER_LONG and fm.get('status') == 'complete' and long_title not in names:
+            for sec in ('Personal Prep', 'Postop Plan'):
+                if re.search(r'^#{2,4} ' + sec + r'$', st, re.M) and f'![[{short_title}#{sec}]]' not in body:
+                    warns.append(f'{sec} not embedded from the short page')
+    if typ == 'procedure' and not long:
+        for sec, pat in (('Personal Prep', r'^## Personal Prep$'), ('Postop Plan', r'^#### Postop Plan$'), ('By Step table', r'^### By Step$')):
+            if not re.search(pat, body, re.M):
+                warns.append(f'missing {sec}')
+    if typ in ORDER_LONG and fm.get('status') == 'complete' and long_title not in names:
         warns.append('no long form yet')
     paras = [l for l in body.split('\n') if len(l) > (300 if long else 220) and not re.match(r'^\s*([-*+|#>]|\d+\.|\[\^)', l)]
     if paras:

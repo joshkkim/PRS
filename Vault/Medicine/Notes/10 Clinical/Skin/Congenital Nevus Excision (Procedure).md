@@ -96,6 +96,9 @@ long: "[[Congenital Nevus Excision (Procedure, Long Form)]]"
 > - Scalp: excise to, but preserve, the **galea**; deeper closure of galea offloads the skin.
 > - Neurocutaneous melanosis: in large/giant or multiple CMN, leptomeningeal melanocytes are the concern; a surgical issue only insofar as skin excision does **not** change CNS risk.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - History, comorbidities, prior growth and behavior of the lesion; **photograph and measure**: document size, site, subunit, and a depth estimate.
@@ -223,6 +226,11 @@ long: "[[Congenital Nevus Excision (Procedure, Long Form)]]"
 ##### Surveillance
 - Long-term skin checks of any residual nevus and the whole integument; re-biopsy any new or changing focus.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Expert working group (Jahnke 2021): conservative surgical practice; size-based melanoma risk; MRI screening for neural melanosis in high-risk phenotypes.[^jahnke]
 - Size-dependent melanoma risk and individualized decision-making (Lyon 2010).[^lyon]
@@ -238,6 +246,37 @@ long: "[[Congenital Nevus Excision (Procedure, Long Form)]]"
 - Persistent melanoma risk: new or changing pigmentation anywhere, including outside the excised field.[^jahnke] **Management:** lifelong surveillance; biopsy any change.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Measure and photograph | | |
+| 2. Mark the margin | | |
+| 3. Design the ellipse | | |
+| 4. Anesthetize and prep | | |
+| 5. Incise | | |
+| 6. Excise at the correct depth | | |
+| 7. Orient and send the specimen | | |
+| 8. Obtain hemostasis | | |
+| 9. Undermine | | |
+| 10. Choose the reconstruction | | |
+| 11. Close the deep layer | | |
+| 12. Close the skin | | |
+| 13. Dress and document | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 ### Dr. Humphries
 #### 2026-09-26
 - Step 9, undermine: Elevates the skin edges at the subcutaneous level only, for minimal tension

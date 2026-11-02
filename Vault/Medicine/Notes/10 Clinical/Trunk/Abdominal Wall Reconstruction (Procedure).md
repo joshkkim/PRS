@@ -88,6 +88,9 @@ long: "[[Abdominal Wall Reconstruction (Procedure, Long Form)]]"
 - External oblique pedicle lies on its undersurface near the posterior axillary line; preserve it during delamination.[^optech507]
 - Groin: ilioinguinal nerve on the cord beneath the external oblique; cord structures = vas deferens and testicular vessels within the cremaster.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Examine: peritoneal signs, reducibility, fascial edges, **every abdominal scar** (vascularity), skin graft, fistula, ostomy.[^optech507]
@@ -247,6 +250,11 @@ Targets from Operative Techniques Part 5 Ch. 7 and Grabb Ch. 109.[^optech507][^g
 - Drain management, wound surveillance for infection/seroma; optimize glycemic control (≤160 mg/dL).[^grabb109]
 - Analgesia: neuraxial block, TAP-plane local infiltration, gabapentin, celecoxib, ibuprofen, acetaminophen: fewer opioids, faster bowel function.[^optech507]
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Minimally invasive vs. open anterior CS: Ghali: skin dehiscence 11% vs 28%, seroma 2% vs 6%, bulge 4% vs 14%, recurrence 4% vs 8%; Saulis: necrosis/infection 2% vs 20%; Lowe: infection 0% vs 40%, dehiscence 0% vs 43% (as summarized in Operative Techniques).[^optech507]
 - Low albumin: 10-fold increase in infection after AWR.[^grabb109]
@@ -264,6 +272,50 @@ Targets from Operative Techniques Part 5 Ch. 7 and Grabb Ch. 109.[^optech507][^g
 | Pulmonary | Atelectasis, pneumonia, reintubation | Incentive spirometry, ambulation[^optech507] |
 | Parastomal: post-op fluid | Superficial collection | May reflect enterotomy or failure at the stoma–skin junction; the layer of the collection helps tell them apart |
 | Groin: chronic pain, testicular atrophy | Neuralgia; small testis | Prevent by nerve protection and a non-constricting ring |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | Arnold |
+|---|---|---|---|
+| **Setup** | | | |
+| Positioning | | | |
+| Prep & drape | | | |
+| Markings | | | |
+| Antibiotics | | | |
+| Anesthesia & local | | | |
+| Equipment & implants | | | |
+| **Steps: Open Anterior Component Separation** | | | |
+| A1. Open and lyse adhesions | | | |
+| A2. Test the tension | | | |
+| A3. Expose the anterior sheath | | | |
+| A4. Find the linea semilunaris | | | |
+| A5. Incise the external oblique aponeurosis | | | |
+| A6. Extend the aponeurotomy | | | |
+| A7. Delaminate | | | |
+| A8. Repeat on the other side if needed | | | |
+| A9. Retrorectus release (optional, +2 cm) | | | |
+| A10. Place mesh | | | |
+| A11. Close the midline | | | |
+| A12. Drain and close the skin | | | |
+| **Steps: Posterior Component Separation (TAR)** | | | |
+| B1. Enter the retrorectus space | | | |
+| B2. Develop the retrorectus plane | | | |
+| B3. Reach the semilunar line | | | |
+| B4. Extend vertically | | | |
+| B5. Incise the posterior lamella of the internal oblique | | | |
+| B6. Divide the transversus abdominis | | | |
+| B7. Develop the pre-transversalis plane | | | |
+| B8. Repeat contralaterally | | | |
+| B9. Close the posterior layer | | | |
+| B10. Place the retromuscular mesh | | | |
+| B11. Close the anterior layer | | | |
+| B12. Drain and close the skin | | | |
+| **Closure** | | | |
+| Deep closure | | | |
+| Skin closure | | | |
+| Drains | | | |
+| Dressing | | | |
+| Postop orders | | | |
 
 ## Related
 - Long form: [[Abdominal Wall Reconstruction (Procedure, Long Form)]]

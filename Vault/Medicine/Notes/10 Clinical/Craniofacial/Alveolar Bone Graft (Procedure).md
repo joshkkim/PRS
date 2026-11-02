@@ -80,6 +80,10 @@ long: "[[Alveolar Bone Graft (Procedure, Long Form)]]"
 
 *Sources:* [^optech29]
 
+## Personal Prep
+- [ ] Print CT head/face with 3D reconstructions, all views
+- [ ] 
+
 ## Setup
 #### Preop
 - History: nasal regurgitation through the fistula; oral hygiene; dental and orthodontic care; prior cleft operations; other oronasal fistulae.[^optech29]
@@ -203,6 +207,11 @@ long: "[[Alveolar Bone Graft (Procedure, Long Form)]]"
 - Imaging at ~6 months: occlusal film or CBCT: once bone has had time to bridge.[^optech29]
 - Watch for **graft exposure** or regurgitation into the nose (fistula).
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Bergland, Semb & Åbyholm (1986): **450 grafted clefts**; optimal age ~9–11 years, before canine eruption; the cleft space was closed in **90%**; results clearly worse after canine eruption.[^bergland]
 - SWAG scale (Americleft): 0–1 failure, 2–3 poor graft needing regrafting, 4–5 successful but may need augmentation, 6 successful.[^optech29]
@@ -219,6 +228,38 @@ long: "[[Alveolar Bone Graft (Procedure, Long Form)]]"
 - Donor site: hip pain, gait disturbance, hematoma or seroma, iliac wing fracture, intra-abdominal injury, lateral femoral cutaneous nerve paresthesia, hypertrophic scar, scar irritated by clothing.[^optech29] Management: analgesia and early weight bearing; fracture and intra-abdominal injury prevented by protecting the cortices.
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Infiltrate | | |
+| 2. Examine the cleft | | |
+| 3. Harvest the iliac crest | | |
+| 4. Incise around the cleft | | |
+| 5. Raise the buccogingival flaps | | |
+| 6. Release the periosteum | | |
+| 7. Create nasal and oral flaps within the cleft | | |
+| 8. Close the nasal floor | | |
+| 9. Close the palatal layer | | |
+| 10. Pack the graft | | |
+| 11. Cover with collagen membrane | | |
+| 12. Close the gingival flaps | | |
+| 13. Seat the splint | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > Steps follow Dr. Hoppe's `OPNOTEAICBGTIPRHINOLIPREVISION`, so they already are his technique. Where Kirschner's chapter differs (e.g., 5-0 Vicryl on a P-2 for the nasal lining; opening the cartilaginous cap without elevating it), the difference is noted in the step. Nothing is recorded here yet.
 

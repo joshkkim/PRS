@@ -78,6 +78,9 @@ short: "[[DermaClose Placement (Procedure)]]"
 > - Skin under each anchor: the failure point of the device.
 > - Exposed bone, tendon, neurovascular structures in the wound base; keep them covered while the edges come together.
 
+## Personal Prep
+![[DermaClose Placement (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Assess wound dimensions (transverse gap) and trend since the last adjustment.
@@ -173,6 +176,9 @@ short: "[[DermaClose Placement (Procedure)]]"
 
 - Inspect daily between exchanges: anchor sites, edge color, exudate, signs of infection[^may]
 - Return to the OR about every 7 days for undermining and re-application until closure[^may]
+
+#### Postop Plan
+![[DermaClose Placement (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Extremity: splint as needed and limit motion that loads the anchors [verify]

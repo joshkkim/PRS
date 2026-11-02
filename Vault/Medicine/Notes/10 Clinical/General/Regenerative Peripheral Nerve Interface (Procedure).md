@@ -70,6 +70,9 @@ long: "[[Regenerative Peripheral Nerve Interface (Procedure, Long Form)]]"
 > - Well-vascularized recipient bed: bury the RPNI in healthy muscle/soft tissue, **off pressure points** and away from the incision.
 > - Complete neuroma resection before wrapping; leaving neuroma tissue → persistent pain.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Identify symptomatic nerve(s) for treatment cases: focal **Tinel sign**, relief with a **diagnostic local block** placed proximal to the point of maximal pain.[^gs8]
@@ -166,6 +169,11 @@ long: "[[Regenerative Peripheral Nerve Interface (Procedure, Long Form)]]"
 ##### Early warning signs
 - New focal Tinel-positive pain (recurrent/relocated neuroma), wound breakdown over the graft (infection/non-take).
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Woo et al. 2016 (pilot, major-limb amputees): neuroma pain 8.7 → 2.5 (**−71%**); phantom pain 8.0 → 3.8 (**−53%**).[^woo]
 - Hooper et al. 2020 (hand and digital neuromas, 30 RPNIs in 14 patients): **85%** pain-free or considerably improved; **71%** negative postoperative Tinel; mean follow-up 37 weeks; 2 infections.[^hooper]
@@ -178,6 +186,35 @@ long: "[[Regenerative Peripheral Nerve Interface (Procedure, Long Form)]]"
 - Delayed wound healing / infection → erythema, dehiscence over the construct. *Mgmt:* wound care, antibiotics; infection occurred in 2 of 14 patients in the hand series.[^hooper]
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries | Arnold |
+|---|---|---|---|
+| **Setup** | | | |
+| Positioning | | | |
+| Prep & drape | | | |
+| Markings | | | |
+| Antibiotics | | | |
+| Anesthesia & local | | | |
+| Tourniquet | | | |
+| Equipment & implants | | | |
+| **Steps** | | | |
+| 1. Expose the nerve | | | |
+| 2. Resect the neuroma and cut back to healthy nerve | | | |
+| 3. Choose the donor muscle | | | |
+| 4. Harvest the graft | | | |
+| 5. Secure the nerve to the center of the graft | | | |
+| 6. Wrap the graft around the nerve | | | |
+| 7. One RPNI per nerve | | | |
+| 8. Bury the construct | | | |
+| 9. Close | | | |
+| **Closure** | | | |
+| Deep closure | | | |
+| Skin closure | | | |
+| Drains | | | |
+| Dressing | | | |
+| Splint | | | |
+| Postop orders | | | |
+
 ### Dr. Humphries
 #### 2026-09-26
 - Steps 3–6, radial forearm flap donor: Prophylactic RPNI of the distal lateral antebrachial cutaneous nerve at the RFFF donor: a nearby muscle is harvested, wrapped around the nerve end, and secured with absorbable suture

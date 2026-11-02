@@ -64,6 +64,9 @@ short: "[[Z-Plasty (Procedure)]]"
 
 *Sources:* [^janis4]
 
+## Personal Prep
+![[Z-Plasty (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Mark the contracture line as the central limb; check laxity by pinching perpendicular to it
@@ -137,6 +140,9 @@ short: "[[Z-Plasty (Procedure)]]"
 - Dressing, elevation; sutures out by site (face 4–7 days)
 - Scar care: silicone, massage, sun protection; splinting for joint contractures
 
+#### Postop Plan
+![[Z-Plasty (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Splint and therapy after joint contracture release; pressure therapy after epithelialization, 12–24 h a day for at least a month[^neliganv1-16]
 
@@ -160,6 +166,9 @@ short: "[[Z-Plasty (Procedure)]]"
 - Hypertrophic scarring after surgery reaches up to 70%; consider prophylactic Z-plasty for incisions across joints and high-tension zones[^grabb3]
 - Z-plasty gain: 45° ≈ 50%, 60° ≈ 75%; base facial flaps inferiorly when possible for lymphatic and venous drainage[^michigan4]
 - Multiple Z-plasty flaps do not always interdigitate perfectly: plan and adjust limbs individually[^optechp7-50]
+
+## Attending Preferences
+![[Z-Plasty (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Z-Plasty (Procedure)]]

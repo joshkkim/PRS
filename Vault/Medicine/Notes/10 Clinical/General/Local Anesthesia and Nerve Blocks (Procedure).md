@@ -181,6 +181,9 @@ The five-nerve ear anatomy and the block sites for each are from Grabb & Smith C
 > - The foramina: supraorbital, infraorbital, and mental. Deposit **near** them, never **in** them.
 > - Digital perfusion: a tense circumferential ring of fluid compresses the digital vessels regardless of what is in the syringe.
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Weight, and the computed maximum dose in milligrams, written down before the agent is drawn up. Use **lean body weight**.
@@ -358,6 +361,11 @@ The five-nerve ear anatomy and the block sites for each are from Grabb & Smith C
 - Nerve deficit persisting beyond the expected duration → clinic review. Document the distribution and follow serially; most needle injuries are neurapraxic.
 - Follow-up interval is set by the procedure the block enabled, not by the block: laceration and nail-bed repairs per [[Laceration Repair (Consult)|Laceration Repair]], fractures per their own protocol.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - WALANT outcomes. Patient anxiety, comfort and satisfaction are equal or better with WALANT than with sedation; postoperative pain is equivalent or better controlled, with equivalent or lower narcotic use.[^grabb11] Its scope has grown from trigger finger and carpal tunnel release to finger, hand and wrist fractures, PIP and MCP arthroplasty, and spaghetti wrist.
 - Regional versus general anesthesia, upper extremity. Regional blockade gives **better immediate postoperative analgesia, shorter time to ambulation, earlier discharge, and fewer unplanned admissions**, and often allows PACU phase I to be bypassed. **Total narcotic consumption is unchanged at 24, 48 and 72 h**: the benefit is confined to the immediate postoperative period.[^grabb11]
@@ -400,6 +408,41 @@ The five-nerve ear anatomy and the block sites for each are from Grabb & Smith C
 > 7. Monitor ≥4–6 h after cardiovascular involvement, **≥2 h** after CNS-only events. Recurrence happens.
 
 Confirm the current ASRA checklist card and your institution's kit location at the point of care.[^asra]
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Dose the patient before you draw up | | |
+| 2. Prepare the solution | | |
+| 3. Position, prep, and pre-block exam | | |
+| 4. Digital block | | |
+| 5. Median nerve block at the wrist | | |
+| 6. Ulnar nerve block at the wrist | | |
+| 7. Superficial radial nerve field block | | |
+| 8. Forearm blocks under ultrasound | | |
+| 9. Supraorbital and supratrochlear block | | |
+| 10. Infraorbital block: Intraoral Approach | | |
+| 11. Mental nerve block: Intraoral Approach | | |
+| 12. Auricular block | | |
+| 13. Tumescent infiltration | | |
+| 14. Confirm the block before you cut | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Local Anesthesia and Nerve Blocks (Procedure, Long Form)]]

@@ -114,6 +114,9 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 
 *Anatomy sources: IMF structure, footprint, pedicle vessels, and medial-perforator risk in augmentation-mastopexy[^grabb62].*
 
+## Personal Prep
+![[Mastopexy (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Exam (upright): sternal-notch–to-nipple, nipple-to-IMF at rest and on maximal stretch, base width, upper-pole pinch thickness, degree/type of ptosis (Regnault), skin quality/elasticity, parenchymal volume/upper-pole fullness, asymmetry of breast, chest wall, IMF, and NAC, footprint, and any tuberous/constricted features.[^grabb62]
@@ -238,6 +241,9 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 - Early warning signs to teach: darkening areola/skin (necrosis), rapid painful swelling/ecchymosis (hematoma), spreading redness/fever (infection), a nipple that looks too high or asymmetric (position issue for later review).
 
 - 24 h or less of perioperative antibiotics[^optechp4-06]
+
+#### Postop Plan
+![[Mastopexy (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - No strenuous upper-body exercise for 4–6 weeks[^optechp4-06]

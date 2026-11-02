@@ -110,6 +110,9 @@ short: "[[Vascular Malformation Excision (Procedure)]]"
 > - Supraorbital and supratrochlear neurovascular bundles at the superomedial orbital rim; forehead sensation; also feeders.
 > - Named feeding vessels: control before entering the nidus to limit hemorrhage.
 
+## Personal Prep
+![[Vascular Malformation Excision (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Diagnosis by history and exam in about 90%; imaging when unclear: **ultrasound first**, then **MRI with contrast**.[^optech21]
@@ -242,6 +245,9 @@ short: "[[Vascular Malformation Excision (Procedure)]]"
 - Review pathology. For AVM, **serial clinical ± imaging surveillance**; counsel that fast-flow lesions re-expand and may need further treatment.[^gs25]
 
 - VM drain out within 24 h once bleeding risk passes; LM drain stays until output falls substantially, since retained lymph scars into firm bulk[^optechp6-70]
+
+#### Postop Plan
+![[Vascular Malformation Excision (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Cast or splint 2–3 weeks, then hand therapy[^optechp6-70]

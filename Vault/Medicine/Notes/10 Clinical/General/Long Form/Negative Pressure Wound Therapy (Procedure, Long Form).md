@@ -80,6 +80,9 @@ short: "[[Negative Pressure Wound Therapy (Procedure)]]"
 - Wound bed perfusion: in the porcine model, blood flow rose about fourfold at −125 mmHg and was inhibited at much higher pressures (≥400 mmHg).[^morykwas] Janis cites maximal blood-flow increase at −80 mmHg; lower pressures for poorly perfused tissue, higher for heavy exudate.[^janis10]
 - Protective interface: over tendon, bone, nerve, vessel, or bowel, place a **non-adherent contact layer** (e.g., white polyvinyl-alcohol foam or a silicone/paraffin layer) beneath the black polyurethane foam.
 
+## Personal Prep
+![[Negative Pressure Wound Therapy (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Is the wound ready for NPWT? Debrided (no eschar/necrosis), hemostatic, no untreated osteomyelitis or malignancy, no exposed vessel, anastomosis, or viscera without protection.
@@ -196,6 +199,9 @@ short: "[[Negative Pressure Wound Therapy (Procedure)]]"
 - What the patient watches for (service discharge instructions): keep the dressing on at all times; **sponge baths only: no showers or submerging**; check several times daily that the sponge is collapsed on suction; **charge the machine daily**; call the plastic surgery team if it leaks, alarms, or stops: a VAC off for more than a short time must be replaced with a moist dressing [verify: the commonly taught 2-hour limit].
 - Also report: bright blood in the canister, fever, spreading redness, foul drainage, new pain.
 - Follow-up: clinic or home-health changes on the interval above; wound measured at each change.
+
+#### Postop Plan
+![[Negative Pressure Wound Therapy (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Mobilize with a portable unit; route tubing off pressure points

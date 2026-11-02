@@ -58,6 +58,9 @@ long: "[[Supercharged Jejunal Flap (Procedure, Long Form)]]"
 - Monitor segment: a small exteriorized portion of jejunum perfused by the flap, left exposed for direct perfusion checks (Doppler signal, color, capillary refill, kept moist) and removed before discharge.[^grabb43]
 - Anatomy detail per Grabb Ch. 43 (Figure 43.9 and self-assessment answer 3).[^grabb43]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Conduit planning: confirm the stomach/colon are unavailable; select SPJ; plan **delivery route** (retrosternal vs. posterior mediastinal).
@@ -174,6 +177,11 @@ long: "[[Supercharged Jejunal Flap (Procedure, Long Form)]]"
 ##### General
 - Pulmonary toileting (aspiration/pneumonia risk), VTE prophylaxis, ICU-level early care given the magnitude of the case; expect prolonged length of stay.
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Ascioti 2005 (MD Anderson, 26 patients): **92.3% flap success**, **cervical leak 19.2%**, excellent functional swallowing when the stomach is unavailable.[^ascioti]
 - Mays 2019 (100 cases): major surgical complication ~20%; **86% of >6-month survivors tolerating solid/soft diet**.[^mays]
@@ -187,6 +195,38 @@ long: "[[Supercharged Jejunal Flap (Procedure, Long Form)]]"
 - Donor complications → prolonged ileus, small-bowel obstruction, internal hernia, cecal ischemia (reported), leak at the enteric anastomosis.[^ascioti]
 - Medical / systemic: pneumonia, prolonged length of stay, conduit redundancy needing later revision; overall major surgical complication ~20%.[^mays]
 - Salvage after conduit loss: end cervical esophagostomy and ligation of the distal remnant, feeding by gastrostomy or jejunostomy, and a later second attempt in select patients.[^grabb43]
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Prepare the recipient vessels first | | |
+| 2. Open the abdomen and map the mesentery | | |
+| 3. Divide the jejunum proximally | | |
+| 4. Release the mesentery for length | | |
+| 5. Divide distally and restore continuity | | |
+| 6. Route the conduit | | |
+| 7. Supercharge: Arterial Anastomosis | | |
+| 8. Supercharge: Venous Anastomosis | | |
+| 9. Confirm perfusion | | |
+| 10. Proximal enteric anastomosis | | |
+| 11. Create the monitor segment | | |
+| 12. Distal (jejunogastric) anastomosis | | |
+| 13. Feeding access, drains, closure | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Supercharged Jejunal Flap (Procedure, Long Form)]]

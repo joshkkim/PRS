@@ -57,6 +57,9 @@ long: "[[Extensor Tendon Repair (Procedure, Long Form)]]"
 
 *Sources:* [^janis81]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Isolated extension of each joint; **Elson test** for central slip[^janis81]
@@ -109,6 +112,11 @@ long: "[[Extensor Tendon Repair (Procedure, Long Form)]]"
 - Hand therapy referral for every repair
 - Zones I–IV do worse than proximal zones[^janis81]
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -116,6 +124,34 @@ long: "[[Extensor Tendon Repair (Procedure, Long Form)]]"
 | Rupture | Sudden extensor lag | Explore and repair immediately[^janis81] |
 | Extensor lag | Droop at DIP or PIP | Splint; revise if fixed |
 | Boutonnière or swan-neck | Late deformity | See linked pages |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Tourniquet | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Extend the wound along the tendon axis to find both ends | | |
+| 2. Irrigate; for open zone III or V, irrigate the joint | | |
+| 3. Repair by thickness | | |
+| 4. Check passive flexion | | |
+| 5. Sagittal band: repair the torn side with 4-0/5-0; chronic → repair or… | | |
+| 6. Protective pinning of DIP or PIP if repair is weak or patient unreliab… | | |
+| 7. Close; splint per zone | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Splint | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Extensor Tendon Repair (Procedure, Long Form)]]

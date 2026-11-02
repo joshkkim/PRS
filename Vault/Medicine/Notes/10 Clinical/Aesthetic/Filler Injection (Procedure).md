@@ -56,6 +56,9 @@ long: "[[Filler Injection (Procedure, Long Form)]]"
 
 *Sources:* [^janis105]
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Antiviral prophylaxis for patients with prior herpes eruptions[^janis105]
@@ -93,6 +96,11 @@ long: "[[Filler Injection (Procedure, Long Form)]]"
 - Avoid strenuous exercise and heat for 24 h [verify]
 - Review at 2 weeks for touch-up
 
+#### Postop Plan
+```text
+
+```
+
 ## Complications
 | Complication | Presentation | Management |
 |---|---|---|
@@ -103,6 +111,31 @@ long: "[[Filler Injection (Procedure, Long Form)]]"
 | Late nodules, granuloma, biofilm | Inflamed lumps weeks to months later | Antibiotics, steroids, hyaluronidase; excision |
 | Allergic reaction | Swelling, erythema | Rare with modern HA[^janis105] |
 | Herpes reactivation | Vesicles | Antivirals; prophylaxis[^janis105] |
+
+## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Mark targets; prep | | |
+| 2. Choose depth by area (supraperiosteal for cheek and chin; subcutaneous… | | |
+| 3. Needle or cannula; cannulas may be safer in deeper planes | | |
+| 4. Inject slowly, small aliquots, low pressure; techniques: linear thread… | | |
+| 5. Watch the skin continuously for blanching or livedo; stop at once if s… | | |
+| 6. Mold gently; ice | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
 
 ## Related
 - Long form: [[Filler Injection (Procedure, Long Form)]]

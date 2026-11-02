@@ -84,6 +84,9 @@ short: "[[Alveolar Bone Graft (Procedure)]]"
 
 *Sources:* [^optech29]
 
+## Personal Prep
+![[Alveolar Bone Graft (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: nasal regurgitation through the fistula; oral hygiene; dental and orthodontic care; prior cleft operations; other oronasal fistulae.[^optech29]
@@ -204,6 +207,9 @@ short: "[[Alveolar Bone Graft (Procedure)]]"
 
 #### Notes
 - Cleft lip and palate fistula: ~4 months (typical interval referenced for fistula assessment and management). *(Moved from the old Postoperative Care section during the 2026-09-26 reformat.)*
+
+#### Postop Plan
+![[Alveolar Bone Graft (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Donor hip: weight bearing as tolerated from the start[^optech29]

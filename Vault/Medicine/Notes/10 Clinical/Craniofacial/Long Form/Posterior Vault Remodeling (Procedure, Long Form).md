@@ -75,6 +75,9 @@ short: "[[Posterior Vault Remodeling (Procedure)]]"
 - Nerves: **greater and lesser occipital nerves**; posterior scalp sensation; injury causes occipital numbness or neuralgia.
 - Dura and brain: in PVDO the parieto-occipital bone flap is left attached to the dura to improve vascularity, limit dead space, and keep osteogenic potential; in open remodeling the bone is elevated atraumatically off the dura; tears risk CSF leak.[^gs27]
 
+## Personal Prep
+![[Posterior Vault Remodeling (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Genetics / syndrome workup (FGFR2/3, TWIST1, etc. if syndromic); assess all sutures.
@@ -231,6 +234,9 @@ short: "[[Posterior Vault Remodeling (Procedure)]]"
 
 #### PVDO Protocol (OpTech P2-04)
 - Activation from the day after surgery (or after 3–5 days) at 1–2 mm/day by bone thickness and age; teach and observe caregivers for symmetric turning; typical distraction 15–30 mm; remove percutaneous arms after activation, then consolidate before device removal[^optechp2-04]
+
+#### Postop Plan
+![[Posterior Vault Remodeling (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Protect the head and devices during distraction; helmet use per craniofacial team [verify]

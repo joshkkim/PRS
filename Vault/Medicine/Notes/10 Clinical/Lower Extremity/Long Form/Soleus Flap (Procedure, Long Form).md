@@ -72,6 +72,9 @@ Perforator preservation as the determinant of hemisoleus reliability: Pu.[^pumid
 
 **Operative Techniques detail:** two bellies with separate origins; **lateral from the posterior fibula, medial from the middle third of the medial tibial border**; inserting on the dorsolateral and dorsomedial Achilles. The **proximal** muscle has independent axial supply to each belly from muscular branches of the **popliteal** and the proximal two branches of the **posterior tibial and peroneal** arteries; the **distal** muscle receives **two to four segmental branches from the posterior tibial artery**. Motor supply: posterior tibial and medial popliteal nerves.[^optech726]
 
+## Personal Prep
+![[Soleus Flap (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Assess wound/zone of injury (exposed structures, contamination, Gustilo grade); confirm **stable skeletal fixation** (coordinate with orthopedics).
@@ -225,6 +228,9 @@ Perforator preservation as the determinant of hemisoleus reliability: Pu.[^pumid
 - Dressings every 2 days; drains out at 1 week (Flaps)[^flaps51]
 - Composite bone transfer: posterior splint replaced by a cast including the knee, for up to a year until union[^flaps51]
 
+#### Postop Plan
+![[Soleus Flap (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Posterior splint 2 weeks with elevation; physiotherapy during that period to limit edema and ankle stiffness[^flaps51]
 
@@ -270,6 +276,9 @@ Perforator preservation as the determinant of hemisoleus reliability: Pu.[^pumid
 - Avoid lower extremity muscle flaps in runners who wish to continue, and trunk or arm muscle flaps in paraplegic patients[^grabb7]
 - Tissue expansion in the leg performs poorly (complications >75%)[^michigan51]
 - Fasciotomy thresholds are debated: >30 mm Hg, or >40 mm Hg for >6 h, or >50 mm Hg at any time[^michigan51]
+
+## Attending Preferences
+![[Soleus Flap (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Soleus Flap (Procedure)]]

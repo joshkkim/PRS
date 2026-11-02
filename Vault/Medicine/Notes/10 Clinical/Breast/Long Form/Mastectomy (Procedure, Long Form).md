@@ -214,6 +214,9 @@ Clinically node-positive at presentation ──► core/FNA confirmation ──�
 - Boundaries of an axillary dissection: axillary vein superiorly, latissimus dorsi laterally, pectoralis major/minor medially, serratus anterior and chest wall deep, axillary tail anteriorly.
 - A standard **level I/II dissection yields ~12–15 nodes**.[^janis56]
 
+## Personal Prep
+![[Mastectomy (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - History: age, menarche/menopause, parity and age at first live birth, breastfeeding, HRT/oral contraceptive use, prior breast surgery and biopsies, prior chest-wall radiation, family history (breast, ovarian, gastric; Ashkenazi Jewish ancestry), smoking, diabetes, BMI, anticoagulation.
@@ -384,6 +387,9 @@ Clinically node-positive at presentation ──► core/FNA confirmation ──�
 - Post-mastectomy chest-wall surveillance is **clinical**; **mammography has no role in the mastectomized breast**. A new mass or nodule is biopsied.
 
 *Service phrases:* `MASTECTOMYPOSTOP` (patient handout: overnight stay, drain teaching, follow-up at 10–14 days, 10 lb for 4–6 weeks, months of chest and arm paresthesias)
+
+#### Postop Plan
+![[Mastectomy (Procedure)#Postop Plan]]
 
 ## Rehabilitation
 - Early gentle shoulder range of motion; limit abduction while drains are in per protocol [verify: service protocol]; lymphedema precautions after ALND

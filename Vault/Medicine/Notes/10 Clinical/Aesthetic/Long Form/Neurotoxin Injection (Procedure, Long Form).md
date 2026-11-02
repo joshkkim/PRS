@@ -66,6 +66,9 @@ short: "[[Neurotoxin Injection (Procedure)]]"
 
 *Sources:* [^janis104]
 
+## Personal Prep
+![[Neurotoxin Injection (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Stop aspirin, NSAIDs, and other anticoagulant supplements 10–14 days before to reduce bruising[^janis104]
@@ -141,6 +144,9 @@ short: "[[Neurotoxin Injection (Procedure)]]"
 - Stay upright for a few hours; avoid rubbing the area [verify]
 - Reassess at **14 days** for touch-up; repeat every 3–6 months[^janis104]
 
+#### Postop Plan
+![[Neurotoxin Injection (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Crow's feet: sleep on the back 1–2 days, no tight goggles for 3 days, strenuous exercise after 1–2 days[^optechp1-03]
 - Ice packs as needed for swelling or bruising[^optechp1-02]
@@ -169,6 +175,9 @@ short: "[[Neurotoxin Injection (Procedure)]]"
 - Antibody resistance in 5–15% of repeat patients: risk rises with >200 U per session or reinjection within 1 month; wait ≥12 weeks between treatments[^michigan32]
 - Botox/Dysport dilution typically 2.5 mL saline per vial (range 1–5 mL); refrigerate[^michigan32]
 - Document brow and lid position and asymmetries before periorbital toxin; patients who pluck medial brows may get brow head elevation[^optechp1-01]
+
+## Attending Preferences
+![[Neurotoxin Injection (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Neurotoxin Injection (Procedure)]]

@@ -68,6 +68,9 @@ short: "[[Fasciotomy (Procedure)]]"
 
 *Sources:* [^optech602]
 
+## Personal Prep
+![[Fasciotomy (Procedure)#Personal Prep]]
+
 ## Equipment
 #### Equipment
 - Basic tray, cautery, vessel loops or skin staples for shoelace closure, NPWT
@@ -169,6 +172,9 @@ short: "[[Fasciotomy (Procedure)]]"
 - Planned return within 48 h for debridement and reassessment[^optech602]
 - Then delayed primary closure (with vessel-loop shoelace or NPWT to bring edges together) or STSG; rarely a flap for exposed tendon or nerve[^optech602]
 
+#### Postop Plan
+![[Fasciotomy (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Elevate; loose dressings; early ROM as soon as wounds allow to prevent contracture and reduce swelling[^optech602]
 
@@ -192,6 +198,9 @@ short: "[[Fasciotomy (Procedure)]]"
 - Using absolute >30 mm Hg would cause ~43% unnecessary fasciotomies; decide on ΔP and the clinical picture[^grabb102]
 - Dorsal forearm fasciotomy should decompress the extensor compartment and the hand intrinsics[^michigan48]
 - Return to the OR for dressing changes at 24–48 h; drains and quilting reduce donor-site seroma[^greens51]
+
+## Attending Preferences
+![[Fasciotomy (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Fasciotomy (Procedure)]]

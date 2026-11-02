@@ -187,6 +187,9 @@ The five-nerve ear anatomy and the block sites for each are from Grabb & Smith C
 > - The foramina: supraorbital, infraorbital, and mental. Deposit **near** them, never **in** them.
 > - Digital perfusion: a tense circumferential ring of fluid compresses the digital vessels regardless of what is in the syringe.
 
+## Personal Prep
+![[Local Anesthesia and Nerve Blocks (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Weight, and the computed maximum dose in milligrams, written down before the agent is drawn up. Use **lean body weight**.
@@ -387,6 +390,9 @@ The five-nerve ear anatomy and the block sites for each are from Grabb & Smith C
 - Nerve deficit persisting beyond the expected duration → clinic review. Document the distribution and follow serially; most needle injuries are neurapraxic.
 - Follow-up interval is set by the procedure the block enabled, not by the block: laceration and nail-bed repairs per [[Laceration Repair (Consult)|Laceration Repair]], fractures per their own protocol.
 
+#### Postop Plan
+![[Local Anesthesia and Nerve Blocks (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - After femoral or sciatic blocks: protect the limb and expect motor weakness; fall precautions until the block resolves [verify: institutional protocol]
 
@@ -473,6 +479,9 @@ Confirm the current ASRA checklist card and your institution's kit location at t
 - Myelinated nerves need block at only a few nodes of Ranvier: lower concentrations work[^michigan10]
 - Tumescent lidocaine maximum 55 mg/kg (35 mg/kg with CYP3A4-inhibiting drugs); warm infiltrate to 37–40°C[^optechp3-01]
 - WALANT removes the need for systemic or regional anesthesia and can be done safely in an unmonitored procedure room[^greens1]
+
+## Attending Preferences
+![[Local Anesthesia and Nerve Blocks (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Local Anesthesia and Nerve Blocks (Procedure)]]

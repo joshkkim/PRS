@@ -109,6 +109,9 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 
 *Anatomy sources: IMF structure, footprint, pedicle vessels, and medial-perforator risk in augmentation-mastopexy[^grabb62].*
 
+## Personal Prep
+- [ ] 
+
 ## Setup
 #### Preop
 - Exam (upright): sternal-notch–to-nipple, nipple-to-IMF at rest and on maximal stretch, base width, upper-pole pinch thickness, degree/type of ptosis (Regnault), skin quality/elasticity, parenchymal volume/upper-pole fullness, asymmetry of breast, chest wall, IMF, and NAC, footprint, and any tuberous/constricted features.[^grabb62]
@@ -225,6 +228,11 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 - Follow-up: early wound/NAC check; then at ~6 weeks and for scar maturation; counsel that **shape continues to settle for months**. Revisions wait **≥6 months** for soft-tissue remodeling.[^grabb62]
 - Early warning signs to teach: darkening areola/skin (necrosis), rapid painful swelling/ecchymosis (hematoma), spreading redness/fever (infection), a nipple that looks too high or asymmetric (position issue for later review).
 
+#### Postop Plan
+```text
+
+```
+
 #### Outcomes
 - Single-stage augmentation-mastopexy is supported by large series; **1192 procedures in 615 patients** (Stevens et al., *Aesthet Surg J* 2014) and **332 consecutive cases** (Calobrace et al., *PRS* 2013), as printed in Grabb Ch. 62 refs 23–24.[^grabb62]
 - Short-scar (vertical) vs Wise: vertical trades a longer-lasting cone and less scar for a slower-settling lower pole; Wise gives the most reliable lift for severe ptosis/large envelopes (technique choice, not a superiority claim).
@@ -245,6 +253,36 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 | **(Augmentation-mastopexy)** implant malposition, contracture | See [[Breast Augmentation (Procedure)\|Breast Augmentation]] | Higher overall revision than either operation alone |
 
 ## Attending Preferences
+### By Step
+| Step | Hoppe | Humphries |
+|---|---|---|
+| **Setup** | | |
+| Positioning | | |
+| Prep & drape | | |
+| Markings | | |
+| Antibiotics | | |
+| Anesthesia & local | | |
+| Equipment & implants | | |
+| **Steps** | | |
+| 1. Confirm markings and choose the pattern | | |
+| 2. Open the lower pole (augmentation-mastopexy) | | |
+| 3. Create a dual-plane pocket (augmentation-mastopexy) | | |
+| 4. Size, tailor-tack, and sit up | | |
+| 5. Place the implants | | |
+| 6. Transfer the staple lines to ink | | |
+| 7. Mark the areola and de-epithelialize | | |
+| 8. Manage the parenchyma (mastopexy without implant, or heavy breasts) | | |
+| 9. Plicate the pillars and shorten the vertical | | |
+| 10. Inset the NAC | | |
+| 11. Check NAC perfusion and rescue if needed | | |
+| 12. Close and dress | | |
+| **Closure** | | |
+| Deep closure | | |
+| Skin closure | | |
+| Drains | | |
+| Dressing | | |
+| Postop orders | | |
+
 > [!note] Sourcing
 > No attending-labeled mastopexy phrase exists. `GOOGEPROCMASTOPEXYAUGABDOMINOPLASTY` and `CFOPMOMMYMAKEOVER` are resident dictations and are folded into [[#Steps]]. `MOMMYMAKEOVERRISKS` and `MOMMYMAKEOVERMASTOPEXYABDOMINOPLASTY` are unsigned consult templates (under [[#Setup]]).
 

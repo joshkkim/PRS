@@ -75,6 +75,9 @@ short: "[[Flexor Tendon Repair (Procedure)]]"
 - FPL arises from the volar middle third of the radius and interosseous membrane; innervated by the anterior interosseous nerve; blood supply mainly from the radial artery[^greens6]
 - Vincula (brevis and longus, superficialis and profundus) carry blood from the transverse digital arteries[^greens6]
 
+## Personal Prep
+![[Flexor Tendon Repair (Procedure)#Personal Prep]]
+
 ## Preoperative Planning
 #### Preop
 - Document 2PD and perfusion; XR for fracture or foreign body[^janis80]
@@ -193,6 +196,9 @@ short: "[[Flexor Tendon Repair (Procedure)]]"
 	- Early active motion (≥4-strand) improves glide and strength, with similar rupture rates
 	- Passive protocols (Duran, Kleinert) or immobilization for children and unreliable patients
 
+#### Postop Plan
+![[Flexor Tendon Repair (Procedure)#Postop Plan]]
+
 ## Rehabilitation
 - Loads: passive flexion-extension ~3 N, active ~30 N; passive excursion 3–8 mm in vivo; hook and straight fists load more than a composite fist; wrist motion adds excursion[^optechp6-37]
 - Three-week immobilization is obsolete (adhesions); use early motion[^optechp6-37]
@@ -235,6 +241,9 @@ short: "[[Flexor Tendon Repair (Procedure)]]"
 - Distinguishing rupture from adhesion can be impossible if the proximal stump scars to FDS and the proximal phalanx[^optechp6-37]
 - Tenolysis: awake or WALANT lets the patient show the motion gained; under block or GA, release beyond the zone of injury and do a traction flexor check through a wrist incision[^greens6]
 - Graft donors: palmaris longus (palm to fingertip), plantaris (forearm to fingertip); confirm presence with the Schaeffer test or ultrasound[^greens6]
+
+## Attending Preferences
+![[Flexor Tendon Repair (Procedure)#Attending Preferences]]
 
 ## Related
 - Short form: [[Flexor Tendon Repair (Procedure)]]
