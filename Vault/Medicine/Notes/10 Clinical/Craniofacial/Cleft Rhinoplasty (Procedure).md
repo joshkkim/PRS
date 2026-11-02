@@ -23,6 +23,7 @@ attendings:
 - Hoppe
 tags:
 - cmf/cleft
+long: "[[Cleft Rhinoplasty (Procedure, Long Form)]]"
 ---
 ## Indications
 - Primary rhinoplasty (at lip repair): reposition the displaced LLC and alar base; centralize the caudal septum; repair nasal floor and side wall.[^gs22]
@@ -253,6 +254,7 @@ tags:
 > The intermediate track follows Dr. Hoppe's templates (`OPNOTETIPRHINOLIPREVISION`, `OPNOTEAICBGTIPRHINOLIPREVISION`, `HOPPEINSTRUCTIONSTIPRHINO`), so it is already his technique. The definitive track follows the order of `LSHRHINOPLAN`. Nothing is recorded here yet.
 
 ## Related
+- Long form: [[Cleft Rhinoplasty (Procedure, Long Form)]]
 - Pathology: [[Cleft Lip (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Lip Repair (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Rhinoplasty (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 - Pre-reorganization version: [[Cleft Rhinoplasty (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
