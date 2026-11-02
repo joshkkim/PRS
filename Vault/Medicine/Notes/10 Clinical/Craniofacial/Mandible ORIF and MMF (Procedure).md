@@ -53,6 +53,7 @@ attendings:
 - Humphries
 tags:
 - cmf/trauma
+long: "[[Mandible ORIF and MMF (Procedure, Long Form)]]"
 ---
 ## Indications
 - Displaced/unstable **mandibular fractures** (body, angle, symphysis, parasymphysis, condylar in selected cases) and **mandibular reconstruction** fixation.
@@ -522,6 +523,7 @@ https://www.youtube.com/watch?v=E_EhDO_eB_g ("")
 > `OPNOTEORIFMANDIBLE` is signed by Dr. Laura S. Humphries (parasymphysis + angle + subcondylar). `CFOPMANDIBLE` and `CFOPMANDIBLERISDON` are resident (`CF`) dictations and are distilled into [[#Steps]] as service technique.
 
 ## Related
+- Long form: [[Mandible ORIF and MMF (Procedure, Long Form)]]
 - Pathology: [[Le Fort Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]]
