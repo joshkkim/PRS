@@ -1,0 +1,303 @@
+---
+type: procedure
+form: long
+region: craniofacial
+status: complete
+setting: or
+created: 2026-11-02
+updated: 2026-11-02
+aliases:
+- Dermoid Cyst Excision Long Form
+- Brow Mass Excision Long Form
+- Lateral Brow Dermoid Excision Long Form
+- Nasal Dermoid Excision Long Form
+source:
+- Grabb 24
+- Grabb 33
+- Neligan V3-33
+- OpTech P8-19
+- Ellis 4
+- Ellis 6
+attendings:
+- Hoppe
+- Humphries
+tags:
+- skin/lesion
+short: "[[Dermoid Cyst Excision (Procedure)]]"
+---
+## Overview
+- Complete en bloc excision of a congenital dermoid cyst (most often at the lateral brow, over the frontozygomatic suture) before it enlarges, ruptures, or erodes bone; midline nasal dermoid sinus cysts need imaging for intracranial extension and may need a combined nasal and bicoronal approach with neurosurgery[^optech819][^grabb24]
+
+## Indications
+- Any craniofacial dermoid: they do not involute; excision is the only definitive treatment.
+- Documented growth, infection or rupture risk, cosmetic or psychosocial concern, diagnostic confirmation, and prevention of orbital extension in older children.
+- Timing: elective once anesthetic risk is acceptable; commonly **about 1 year of age**; earlier for rapid enlargement or infection. Transcranial midline nasal resections at **8–12 months** or later.[^optech819]
+
+#### Decision Making
+| Site | Imaging | Operation |
+|---|---|---|
+| Lateral brow, parietal, medial canthus, postauricular | None in a young child; consider after ~2 years | **Track A**: local excision |
+| Midline nasal, glabellar | CT + MRI | **Track B**: extracranial excision; transcranial if imaging or stalk frozen section shows intracranial extension |
+| Frontal/fontanelle, temporal, occipital | MRI | Local excision if no tract; neurosurgery if a tract is shown |
+
+Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid Cyst (Pathology)#Classification|Dermoid Cyst]].[^overland][^ise]
+
+**Lateral brow incision:**
+- Lateral upper-eyelid (blepharoplasty) incision: Grabb & Smith describes it as leaving an imperceptible scar.[^grabb24]
+- Just above or just below the brow, parallel to it: never through the brow.
+
+**Midline nasal approach** (Operative Techniques algorithm):[^optech819]
+- Extracranial only: transnasal excision with elliptical skin reduction; open rhinoplasty when skin excess is minimal and there is no punctum; intranasal for intranasal masses.
+- Intracranial: frontal or limited craniotomy, or endoscopic.
+- Dual approach when a dermal tract reaches dura.
+- Aims: separate nasal from meningeal tissue and seal them apart, correct excess nasal skin, repair dura and cranial base, correct hypertelorism if present.
+
+## Contraindications
+- Absolute: proceeding with simple local excision of a **midline or high-risk-site lesion that has not been imaged**; the risk is dural violation, CSF leak, and meningitis.
+- Relative: **active infection or abscess** of the cyst (treat, allow inflammation to settle, then excise: inflamed planes raise the risk of wall rupture and recurrence); medical comorbidity making general anesthesia unsafe; a child too young for elective anesthesia when the lesion is stable.
+
+## Anatomy
+> [!info] Layers encountered at the lateral brow (superficial → deep)
+> - Skin (brow hair follicles run **obliquely**, angled inferolaterally) → **subcutaneous fat** → **orbicularis oculi** → **post-orbicularis fascia / suborbicularis fat** → **periosteum** of the frontal and zygomatic bones at the suture.
+> - The cyst sits **deep to orbicularis, adherent to periosteum**, often in a smooth **bony fossa** that remodels over time.
+
+- Periosteal adherence and bony remodeling: Grabb & Smith.[^grabb24]
+
+> [!warning] Structures to protect
+> - Supraorbital and supratrochlear nerves (V1): exit at/near the supraorbital rim medially; injury → **numbness of the forehead and anterior scalp**. Keep dissection lateral for an angular dermoid.
+> - Zygomaticotemporal and zygomaticofacial nerves (V2): small sensory branches emerging through the lateral orbital rim/zygoma.
+> - Lacrimal gland: occupies the **superolateral orbit** just deep and posterior to the rim; do not mistake it for cyst and do not dissect blindly posterior to the rim.
+> - Frontal (temporal) branch of the facial nerve; at risk in **temporal-region** dermoids, running in the temporoparietal fascia along the Pitanguy line; injury → **brow ptosis, inability to raise the brow**.
+> - Orbital septum and periorbita: violating the septum risks fat herniation and postoperative lid problems.
+> - Dura: the structure at stake in midline nasal, frontal/fontanelle, temporal, and occipital lesions. Unrecognized violation → **CSF leak and meningitis**.
+> - Brow hair follicles: an incision placed **through** the brow transects obliquely-oriented follicles and produces **alopecia plus a widened scar**.
+
+- Midline nasal tracts can reach the cranial base through the cribriform plate, crista galli, foramen cecum, or nasofrontal junction.[^optech819]
+
+## Preoperative Planning
+#### Preop
+- History: when first noticed; growth; change with crying or infection; **bleeding, expressed fluid, overlying erythema** (rupture or sinus tract); visual symptoms; for nasal lesions, drainage, a hair from a pit, or meningitis. Full list on [[Dermoid Cyst (Pathology)#Presentation|Dermoid Cyst]].
+- Exam: name the suture; size; **mobility over the deep plane (mobile = extracranial)**; skin gliding over the mass; negative compressibility, pulsatility, transillumination; intercanthal distance for midline lesions.
+- Imaging: by site: see [[#Indications]].
+- Midline nasal: plastics, **neurosurgery, and ophthalmology** (interorbital, intercanthal, interpupillary distances; motility); plan transfusion and ICU care for a transcranial resection.[^optech819]
+- Consent: excision of the mass, specimen to pathology, general anesthesia, bleeding, infection, scarring, damage to adjacent structures, recurrence if the wall ruptures, a temporary bony depression, and: for high-risk sites: a deeper or neurosurgical procedure if a tract is found.[^opnote]
+
+## Equipment
+#### Equipment
+- Marking pen; calipers if documenting size.
+- Local anesthetic: **50:50 mixture of 1% lidocaine with epinephrine and 0.25% bupivacaine**, infiltrated into the brow after marking.[^opnote]
+- #15 blade; fine tenotomy/iris scissors; fine-toothed forceps and double skin hooks; small Ragnell or Senn retractors.
+- Needle-tip monopolar and/or **bipolar** cautery.
+- Small curette or periosteal elevator for the bony fossa.
+- Suture (layered, all absorbable): 4-0 Vicryl to orbicularis; 4-0 Monocryl to deep dermis; 5-0 Monocryl subcuticular for skin.[^opnote]
+- Dressing: **Dermabond** and **Steri-Strips**.[^opnote]
+- Specimen container: the cyst always goes to **pathology**.
+- Loupe magnification.
+- Transcranial cases: craniotomy set (neurosurgery), resorbable plates for infants or rigid fixation for older children, calvarial bone graft instruments, fibrin sealant, dural substitute, subgaleal drain.[^optech819]
+
+## Anesthesia and Positioning
+#### OR
+- Anesthesia: **general anesthetic**, typically LMA or oral ETT. This is an **outpatient / ambulatory** procedure for a lateral brow lesion.
+- Positioning: supine, head neutral or turned slightly away from the operative side; small head ring or donut. Bed usually turned 90° from anesthesia for facial access.
+- Marking: **mark the incision before infiltrating**; local with epinephrine distorts and blanches the brow and obscures the follicle line.
+- Local anesthetic: the 50:50 mixture infiltrated into the brow **after induction and after marking, before prep**: i.e., **off the sterile field**. Allow time for vasoconstriction before incising.[^opnote]
+- Prep and drape: standard facial prep; head drape with towels; keep both brows visible when possible for symmetry.
+- Transcranial midline nasal: supine; coronal and nasal fields prepped together.[^optech819]
+
+## Operative Technique
+#### Lateral Brow Dermoid Excision
+
+1. Confirm the site
+	- Name the suture: frontozygomatic for a lateral brow lesion.
+	- Check mobility over the deep plane; a fixed or midline lesion goes to imaging first.
+	- ⚠ Treating a frontal or temporal lesion as a "brow" lesion.
+2. Mark the incision
+	- Outline the cyst.
+	- Lateral upper-eyelid crease incision (Grabb), or an incision **immediately above or below the brow**, parallel to its long axis; **not through the brow**.[^grabb24]
+	- Length just enough to deliver the cyst intact.
+	- ⚠ An undersized incision: the commonest cause of intraoperative rupture.
+3. Infiltrate
+	- 50:50 1% lidocaine with epinephrine and 0.25% bupivacaine into the brow after marking, before prep.[^opnote]
+	- Wait for blanching.
+	- ⚠ Infiltrating before marking: the follicle line disappears.
+4. Prep, drape, time out
+	- Facial prep; head drape; surgical time out.[^opnote]
+	- ⚠ Draping out the contralateral brow; no symmetry reference.
+5. Incise skin
+	- #15 blade, beveled **parallel to the brow hair follicles** where the incision abuts the brow.
+	- ⚠ A perpendicular bevel that transects follicles; alopecia along the scar.
+6. Divide orbicularis
+	- Carry the dissection to orbicularis; divide the muscle with electrocautery.[^opnote]
+	- ⚠ Dissecting on top of the cyst wall with cautery and burning through it.
+7. Dissect circumferentially
+	- Find the mass adjacent to periosteum.[^opnote]
+	- Dissect in the plane on the cyst wall with fine scissors and gentle spreading; retract with a hook on the tissue, not a forceps on the wall.
+	- ⚠ Grasping the wall: a tear spills keratin.
+8. Free the deep surface last
+	- Release the cyst from periosteum under direct vision; a cuff of periosteum taken with it is acceptable.
+	- ⚠ Blind sweeping posterior to the rim; torn cyst, periorbita, or lacrimal gland.
+9. Deliver en bloc
+	- Remove the cyst intact; send to **pathology**.[^opnote]
+	- ⚠ A ruptured cyst with retained wall; recurrence.
+10. Inspect the bony fossa
+	- Look for a smooth pit; curette any residual lining.
+	- A tract heading deep: stop. Do not chase it blindly; image and involve neurosurgery.
+	- ⚠ Pursuing a stalk into the skull base.
+11. Hemostasis
+	- Bipolar the bed. It is usually dry; brisk bleeding suggests you are deeper or more lateral than intended.
+	- ⚠ A periorbital hematoma overnight.
+12. Close in layers
+	- Orbicularis: 4-0 Vicryl (obliterates dead space).[^opnote]
+	- Deep dermis: 4-0 Monocryl.[^opnote]
+	- Skin: 5-0 Monocryl subcuticular: no suture removal for the child.[^opnote]
+	- ⚠ Skipping the orbicularis layer: a depressed scar over the fossa.
+13. Dress
+	- Dermabond and Steri-Strips.[^opnote]
+	- ⚠ Glue in the eye: shield the globe while applying it.
+
+#### Nasal Dermoid Sinus Cyst
+*Extracranial ± transcranial*
+
+1. Confirm the plan from imaging
+	- CT and MRI reviewed with neurosurgery; decide extracranial, intracranial, or dual approach.[^optech819]
+	- ⚠ Operating on a midline mass without imaging.
+2. Design the nasal incision
+	- Conservative dorsonasal ellipse around the punctum, for access and skin reduction; open rhinoplasty when there is no punctum and little skin excess.[^optech819]
+	- ⚠ An ellipse so wide it tents the dorsal skin.
+3. Dissect the cyst to its stalk
+	- Follow the cyst and tract down to the nasal bones.[^optech819]
+	- ⚠ Transecting the tract and losing it.
+4. Frozen section of the stalk (uncertain cases)
+	- Biopsy the deepest point of the stalk.[^optech819]
+	- No dermal elements → finish extracranially. Dermal elements → proceed intracranially.[^optech819]
+	- ⚠ Closing over a residual dermal tract; recurrence or meningitis.
+5. Bicoronal incision
+	- Zigzag incision at a symmetric point in the hairline above the helical roots.[^optech819]
+	- ⚠ A straight-line scar that parts the hair.
+6. Raise the scalp flap and pericranial flap
+	- Anterior scalp flap in the subgaleal areolar plane; preserve pericranium.[^optech819]
+	- Mark and raise a large pericranial flap in continuity with the scalp; subperiosteal dissection of the medial orbits and frontonasal defect.[^optech819]
+	- ⚠ Shredding the pericranium you need for the seal.
+7. Craniotomy
+	- Bifrontal craniotomy about 1 cm above the supraorbital bandeau (neurosurgery); retract the frontal lobes to the cranial base.[^optech819]
+	- ⚠ Frontal lobe retraction injury.
+8. Keystone osteotomy
+	- Remove the frontonasal junction with vertical parasagittal osteotomies; midline frontal bone alone, or with the nasal bones.[^optech819]
+	- ⚠ An osteotomy too narrow to see the tract.
+9. Excise the tract
+	- Resect the sinus tract from its dural connection; excise the cyst.[^optech819]
+	- Neurosurgery repairs the dura, with substitute as needed.[^optech819]
+	- ⚠ A dural leak: CSF rhinorrhea.
+10. Repair the cranial base
+	- Calvarial bone graft (full or split) shaped to the defect, usually unfixed.[^optech819]
+	- Pericranial flap over the graft; sutures where possible, **fibrin glue** at the edges.[^optech819]
+	- ⚠ A gap at the flap edge.
+11. Replace the bone
+	- Fix the keystone segment; resorbable hardware in infants, rigid in older children: without strangling the pericranial flap.[^optech819]
+	- Fill large bur holes with bone shavings; cranialize the frontal sinus in late presenters.[^optech819]
+	- ⚠ Fixation that compresses the flap pedicle.
+12. Close
+	- Subgaleal closed-suction drain; close the scalp.[^optech819]
+	- Trim redundant nasal skin; close the nose.[^optech819]
+	- ⚠ Leaving excess dorsal skin that later tents.
+
+## Intraoperative Problems
+| Problem | Fix |
+|---|---|
+| Cyst wall ruptures | Remove every fragment and irrigate (retained wall recurs; spilled keratin inflames)[^optech819] |
+| Cyst adherent to periosteum or in a bony fossa | Free the deep surface last; take periosteum with it; inspect and curette the fossa[^optech819] |
+| Brow hair follicles in the incision path | Bevel parallel to the hairs or use an upper lid crease incision [verify] |
+| Nasal stalk continues toward the skull base | Frozen section; if positive or imaging shows extension, proceed with the bicoronal and neurosurgical plan[^optech819] |
+| Frontal branch near a lateral lesion | Stay in the plane on the cyst wall; avoid dissection beyond it |
+
+## Closure and Dressing
+- Layered absorbable closure, Dermabond and Steri-Strips[^pbdc]
+
+## Postoperative Care
+##### Dressings
+- Leave the Steri-Strips in place; they flake off over several days. It is acceptable to trim the edges as they curl.
+- Dermabond sits under the Steri-Strips; do not pick at it; it flakes off over **7–14 days**.[^pbdc]
+##### Activity
+- Soap and water may run over the face starting the day after surgery. Do **not scrub** around the incision; **pat dry**.
+- Do not submerge the head (no swimming, hot tubs, or tub baths).
+- Keep the head elevated to reduce swelling; **ice pack** as needed.[^pbdc]
+##### Wound & scar care
+- Once the incision is sealed, begin **scar management**: massage, silicone, and **strict sun protection** for several months; periorbital scars in children hyperpigment readily.
+- No sutures to remove (all absorbable).
+##### Medication
+- Over-the-counter acetaminophen and ibuprofen as needed.[^pbdc]
+##### Warning Signs
+- Increasing pain or swelling, redness or drainage at the incision, changes in vision, or fever/chills.[^pbdc]
+- Late: a **new firm nodule at the scar** → suspect **recurrence** from a retained cyst wall.
+##### Follow-up
+- Clinic at ~2 weeks with Dr. Hoppe (as recorded on the earlier version of this page; `PBDCDERMOID` leaves the date blank), then as needed for scar assessment. Review the **pathology result** with the family.
+##### Transcranial resection
+- ICU care and transfusion are planned in advance; neurosurgery co-manages.[^optech819]
+
+## Rehabilitation
+- No head submersion until sealed; scar massage, silicone, and sun protection once healed (see Postoperative Care)[^pbdc]
+
+## Complications
+| Complication | How it presents | Management |
+|---|---|---|
+| Recurrence | Firm nodule at the scar months to years later; from wall rupture or incomplete excision | Wider re-excision with the scar; confirm complete wall removal |
+| CSF leak / meningitis | Clear rhinorrhea, headache, fever, meningismus | Immediate neurosurgical consultation, imaging, repair: prevented by imaging high-risk sites |
+| Hematoma | Within hours: expanding periorbital swelling, ecchymosis, tightness, occasionally proptosis | Evacuate if expanding or orbit threatened; urgent ophthalmology for vision change |
+| Wound infection | Erythema, warmth, tenderness, drainage, typically POD 3–7 | Oral antibiotics; open and drain if fluctuant |
+| Brow alopecia | Permanent gap in the brow after an incision through it | Prevent; late scar revision, micropigmentation, or hair grafting |
+| Widened / hypertrophic scar | Raised, red, spreading scar at 6–12 weeks | Silicone, massage, sun protection; steroid for true hypertrophy; revise no earlier than a year |
+| Bony contour depression | Small palpable dimple at the fossa | Reassurance: typically remodels in a growing child[^grabb24] |
+| Supraorbital / supratrochlear injury | Numbness of the forehead and anterior scalp | Expectant; most neurapraxia recovers over months |
+| **Frontal branch injury** (temporal lesions) | Brow ptosis, cannot elevate the brow | Observe for neurapraxia; late brow suspension if permanent |
+| Lacrimal gland injury | Dry eye or lacrimal fistula | Ophthalmology |
+
+## Outcomes
+- Recurrence is rare after complete excision; 1 of 49 in the Mayo series.[^pryor]
+- Intracranial extension: 4% of an unselected pediatric head-and-neck cohort; site-specific rates on [[Dermoid Cyst (Pathology)#Classification|Dermoid Cyst]].[^pryor][^overland]
+
+## Pearls
+#### Pitfalls
+- Confirm the location is low-risk before you cut; or image first. → excising a midline or frontal lesion with an unrecognized dural tract → **CSF leak, meningitis**, and an emergency neurosurgical problem. This is the one catastrophic error on this operation.
+- Excise the cyst intact, with the entire wall. → rupture spills **keratin and adnexal debris**, provoking a foreign-body inflammatory reaction and leaving epithelium behind. Presents **months to years later** as a recurrent firm nodule in a scarred field, requiring a harder re-excision.
+- Place the incision above or below the brow, or in the lid crease; never through it. → a mid-brow scar **widens** and transects obliquely-oriented follicles, producing a **visible gap/notch in the brow** that is far more conspicuous than the original lesion and is difficult to revise.
+- Free the cyst from periosteum under direct vision and curette the bony fossa. → retained lining adherent to bone → recurrence; blind sweeping → torn cyst or, at the orbital rim, injury to periorbita and orbital fat.
+- Stay superficial to the orbital septum and anterior to the rim. → septal violation with fat prolapse, or injury to the **lacrimal gland** in the superolateral orbit.
+- Frozen section of a nasal stalk when intracranial extension is uncertain. → a retained dermal tract: recurrence or meningitis.[^optech819]
+- Send the specimen to pathology. → an unexpected diagnosis (pilomatrixoma, branchial remnant, rarely a neoplasm) goes unrecognized, and the histologic confirmation that anchors follow-up is lost.
+
+- The scar is the operation the family sees. Above or below the brow, or in the lid crease; never through it.
+- Mark before you inject.
+- Free the deep surface last; that is where the wall tears.
+- A tract going deep means stop, not chase.
+- Mobility means extracranial: a fixed lesion gets imaged.
+- Frozen section of the stalk decides whether a nasal dermoid needs a craniotomy.[^optech819]
+- The cyst is usually small; median pathologic diameter about 1.2 cm.[^pryor]
+- Midline neck differential: thyroglossal duct cyst → Sistrunk (remove the central hyoid) to prevent recurrence[^neliganv3-33]
+- Ellis does not recommend the supraorbital eyebrow approach (visible scar crossing crow's feet), except perhaps in men with high lateral rim fractures[^ellis4]
+
+## Attending Preferences
+![[Dermoid Cyst Excision (Procedure)#Attending Preferences]]
+
+## Related
+- Short form: [[Dermoid Cyst Excision (Procedure)]]
+- Pathology: [[Dermoid Cyst (Pathology)]]
+- Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Cyst Excision (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
+- Pre-reorganization version: [[Dermoid Cyst Excision (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
+
+## Sources
+- Grabb 9e, Ch 24: Congenital Melanocytic Nevi and Other Common Skin Lesions
+- Grabb 9e, Ch 33: Craniofacial Tumors and Conditions
+- Neligan 5e, Ch V3-33: Pediatric tumors
+- Operative Techniques 3e, Ch P8-19: Surgical Treatment of Congenital Midline Nasal Mass
+- Ellis Surgical Approaches 3e, Ch 4: Supraorbital Eyebrow Approach
+- Ellis Surgical Approaches 3e, Ch 6: Coronal Approach
+
+[^grabb24]: Grabb & Smith, *Plastic Surgery,* 9th ed., Part 3, Ch. 024 — Congenital Melanocytic Nevi and Other Common Skin Lesions. Source for: adherence to periosteum with bony contour irregularities that resolve over time; midline lesions requiring CT or MRI before excision; lateral brow dermoids best approached through a lateral upper eyelid incision, which leaves an imperceptible scar (Figure 24.14 legend).
+[^overland]: Overland J, Hall C, Holmes A, Burge J. Risk of Intracranial Extension of Craniofacial Dermoid Cysts. *Plast Reconstr Surg.* 2020;145(4):779e–787e. PMID 32221223. (According to PubMed.) [DOI](https://doi.org/10.1097/PRS.0000000000006655)
+[^pryor]: Pryor SG, Lewis JE, Weaver AL, Orvidas LJ. Pediatric dermoid cysts of the head and neck. *Otolaryngol Head Neck Surg.* 2005;132(6):938–942. 49 patients; intracranial extension 4%; 1 recurrence; median pathologic diameter 1.2 cm. PMID 15944568. (According to PubMed.) [DOI](https://doi.org/10.1016/j.otohns.2005.03.005)
+[^ise]: ASPS In-Service Examination question bank and rationales, `Inservice/ISE questions 2024-2010/` (Craniofacial). Source for: no imaging for a lateral brow lesion in a young child; MRI before surgery for a midline glabellar mass; steroid injection contraindicated for dermoid and encephalocele.
+[^optech819]: Gerety PA, Bartlett SP. Surgical Treatment of Congenital Midline Nasal Mass. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Part 8 Ch. 19 — multidisciplinary planning, timing 8–12 months, approach algorithm, stalk frozen section, bicoronal and dorsonasal incisions, pericranial flap, bifrontal craniotomy, keystone osteotomy (Havlik), dural repair, calvarial graft and pericranial seal, fixation, drain, nasal skin reduction.
+[^opnote]: `OPNOTEDERMOID` dot phrase, `Texts/SmartPhrases.pdf` (Ian C. Hoppe, MD — Craniofacial and Pediatric Plastic Surgery). Source for: 50:50 mixture of 1% lidocaine with epinephrine and 0.25% bupivacaine infiltrated after marking and before prep; incision carried to orbicularis with the muscle divided by electrocautery; mass encountered adjacent to periosteum, dissected circumferentially and removed en bloc; specimen to pathology; closure with 4-0 Vicryl to orbicularis, 4-0 Monocryl to deep dermis, 5-0 Monocryl subcuticular skin; Dermabond and Steri-Strips; consent for bleeding, infection, scarring, and damage to adjacent structures.
+[^pbdc]: `PBDCDERMOID` discharge-instruction dot phrase, `Texts/SmartPhrases.pdf`. Source for: Steri-Strips left to flake off; Dermabond flaking over 7–14 days; soap and water over the face from the next day without scrubbing; no submerging the head; head elevation and ice; over-the-counter acetaminophen/ibuprofen; follow-up with Dr. Hoppe; warning signs (increased pain or swelling, redness or drainage, vision changes, fever/chills).
+[^neliganv3-33]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 33, Pediatric tumors.
+[^ellis4]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 4, Supraorbital Eyebrow Approach.

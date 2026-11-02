@@ -22,6 +22,7 @@ attendings:
 - Humphries
 tags:
 - skin/lesion
+long: "[[Dermoid Cyst Excision (Procedure, Long Form)]]"
 ---
 ## Indications
 - Any craniofacial dermoid: they do not involute; excision is the only definitive treatment.
@@ -261,6 +262,7 @@ Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid
 > Dr. Humphries' preference was recorded at the table; there is no dot phrase for it. Dr. Hoppe's documented technique (`OPNOTEDERMOID`) and discharge protocol (`PBDCDERMOID`) are the basis of Track A and [[#Postop]], so they appear there rather than as deviations.
 
 ## Related
+- Long form: [[Dermoid Cyst Excision (Procedure, Long Form)]]
 - Pathology: [[Dermoid Cyst (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Cyst Excision (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
 - Pre-reorganization version: [[Dermoid Cyst Excision (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
