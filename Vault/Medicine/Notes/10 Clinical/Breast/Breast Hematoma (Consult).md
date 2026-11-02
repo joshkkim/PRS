@@ -23,10 +23,11 @@ source:
 attendings: []
 tags:
 - breast/recon
+long: "[[Breast Hematoma (Consult, Long Form)]]"
 ---
 ## Urgency
 - **Expanding hematoma after breast surgery = return to the OR** (threatens mastectomy skin flaps, NAC, implants, free flaps)
-- Most present in the first 24 h [verify]
+- Most present in the first 24 h; a late hematoma at days 10–14 occasionally occurs as activity rises[^neliganv5-7]
 - Free-flap breast with swelling: also treat as possible venous congestion → [[Flap Compromise (Consult)]]
 
 ## History
@@ -91,6 +92,7 @@ tags:
 - Dot phrases: `PSUPROGERASPOD1`, `PSUFLAPCHECKBREAST` (service progress and flap check notes)
 
 ## Related
+- Long form: [[Breast Hematoma (Consult, Long Form)]]
 - Pathology: [[Capsular Contracture (Pathology)]] · [[Macromastia (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[Breast Reduction (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Mastectomy (Procedure)]]
 - Consults: [[Flap Compromise (Consult)]]
