@@ -3,7 +3,7 @@
 Branch: `claude/vault-reorg` · Backup of the untouched vault: branch `backup/vault-pre-reorg-2026-11-01` · Date: 2026-11-01
 
 ## Summary
-- 170 clinical pages: 96 Procedure, 48 Pathology, 25 Consult, 1 Reference (168 complete, 2 draft, 0 stubs)
+- 170 clinical pages: 96 Procedure, 48 Pathology, 25 Consult, 1 Reference (168 complete, 2 draft, 0 stubs), each with a short form and a long form (340 pages, all long forms complete)
 - Every page follows its type's template (0 checker errors: `python3 Anki/_ClaudeProject/scripts/verify_page.py --all`)
 - 105 original pages preserved in full in `Notes/_Archive/Long Form/` and linked from each page's Related
 - Nothing deleted; obsolete notes moved to `Notes/_Archive/`
@@ -114,9 +114,30 @@ Free flap compromise (flap check) · Postoperative hematoma (breast, face) · Hi
 - `.smart-env/` is not included (Smart Connections rebuilds it); no API keys are stored in the plugin settings
 - Link check: 0 broken links or heading anchors in clinical pages; 61 unresolved links in research, admin, and career notes predate the reorganization (their targets never existed)
 
+## Phase 9: Long Forms
+- Every clinical page now has two forms: the short form (unchanged; read on the phone before the case) and a long form in `10 Clinical/<Region>/Long Form/<Title> (<Type>, Long Form).md`, detailed enough to perform the operation, run the consult, or manage the condition from the page alone
+- Long forms contain every fact on the short form with the same footnote, plus textbook-depth tracks (OpTech, Grabb, Neligan, Green's, Flaps, Janis, Michigan, Ellis, Dallas); source conflicts are flagged inline, never overwritten
+- Attending Preferences live only on the short form; the long form embeds them
+- Built with `tools/vault-reorg/longform.py` (`scaffold`, `merge`, `link`); the per-page additions are kept in `tools/vault-reorg/longform-additions/` so any long form can be rebuilt after its short form changes
+- Checker: `verify_page.py` knows the long-form section orders and warns when a short-form footnote or embed is missing on the long form
+
+## Phase 10: Case Prep, Postop Plan, Attending Preferences by Step
+- Every procedure short form has three new places for you to write:
+	- `## Personal Prep` (before Setup): a blank checklist for your own to-dos before the case
+	- `#### Postop Plan` (in Postop, before Outcomes): a blank `text` code block; Obsidian shows a copy button, so you can paste it straight into the note or orders
+	- `### By Step` (top of Attending Preferences): a table with a row for each setup item (positioning, prep and drape, markings, antibiotics, anesthesia and local, tourniquet, equipment and implants), every numbered step (`A1.` = track A, step 1), and closure items (deep closure, skin closure, drains, dressing, splint, postop orders); columns are Hoppe, Humphries, and the page's other attendings. Add a column for a new attending. The dated `### Dr. Name` entries stay below it for detail
+- Long forms embed all three, so you only ever edit the short form
+- Craniofacial skeletal cases have `- [ ] Print CT head/face with 3D reconstructions, all views` in Personal Prep: Cranioplasty, Facial Fracture ORIF, Mandible ORIF and MMF, Nasal Fracture Reduction, Orbital Floor Repair, Posterior Vault Remodeling, ZMC Fracture ORIF, Alveolar Bone Graft, Dermoid Cyst Excision, Fibula Free Flap, Scapular Free Flap
+- `tools/vault-reorg/add_case_sections.py` adds the sections to any procedure page that lacks them (`longform.py link` runs it); templates, instructions (01, 02, 03), and both skills updated; intake writes attending preferences into the By Step table as well as the dated entry
+- Facelift short form rewritten for detail: 11 steps (incision design by region, flap plane and extent, SMAS flap, SMASectomy, plication, neck, drains, closure order with sutures), fuller setup, postop protocol, complications (OpTech P1-42); misplaced Pitfalls facts moved to Anatomy, Preop, and Outcomes. The long form adds the full deep-plane track
+- Coronal (stealth) incision tracks in the Posterior Vault Remodeling, Facial Fracture ORIF, and ZMC Fracture ORIF long forms: zigzag design and why, placement, hair, local, cutting in segments, edge bleeding without alopecia, planes, frontal branch anatomy, closure and galeal scoring (OpTech P2-01, P2-03, P2-04, P2-05, P2-46, P2-56, P2-57, P2-61; Ellis Ch 6)
+- Deeper step-by-step technique in the thinnest long forms: Liposuction, Reverse Sural Flap, Otoplasty, Brachioplasty, Radial Forearm Free Flap, Latissimus Dorsi Flap, Orbital Floor Repair, Paramedian Forehead Flap
+- `longform.py merge` accepts `## Section !prepend` to put a track first
+
 ## Not Done Yet
 - Correction to the Phase 1 report: `verify_page.py` did exist; my listing was truncated
-- 212 `[verify]` flags open
+- 190 `[verify]` flags open on short forms (249 on long forms, which repeat the short-form flags and add their own)
+- Personal Prep, Postop Plan, and the By Step tables are blank for you to fill; existing dated attending entries were not copied into the tables
 
 ## Manual Steps
 1. **Bring the changes over** (pick one; the export zip's `IMPORT.md` has the same steps)
