@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - ear
+long: "[[Microtia (Pathology, Long Form)]]"
 ---
 ## Overview
 - Congenital underdevelopment of the external ear; **0.83–4.34 per 10,000**; male 2:1; **75–93% unilateral**, 60% right[^janis32]
@@ -92,6 +93,7 @@ tags:
 - Microtia is the second most common head and neck anomaly after CL/P (more common in Southeast Asian patients); conductive loss is nearly universal, the inner ear usually normal[^optechp8-33]
 
 ## Related
+- Long form: [[Microtia (Pathology, Long Form)]]
 - Pathology: [[Craniofacial Clefts (Pathology)]]
 - Procedures: [[Accessory Tragus Excision (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Otoplasty (Procedure)]]
 - Consults: [[Auricular Hematoma (Consult)]]
