@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - microsurgery
+long: "[[Flap Compromise (Consult, Long Form)]]"
 ---
 ## Urgency
 - **Emergency.** Salvage depends on speed: detection-to-OR **4 h** in salvaged vs **9 h** in failed flaps[^takeback]
@@ -101,6 +102,7 @@ tags:
 - Dot phrases: `FLAPCHECKINSTRUCTIONS`, `PSUFLAPCHECKBREAST`, `PSUFLAPCHECKGEN`
 
 ## Related
+- Long form: [[Flap Compromise (Consult, Long Form)]]
 - Procedures: [[ALT Free Flap (Procedure)]] · [[DIEP Flap (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]]
 - Consults: [[Breast Hematoma (Consult)]]
 

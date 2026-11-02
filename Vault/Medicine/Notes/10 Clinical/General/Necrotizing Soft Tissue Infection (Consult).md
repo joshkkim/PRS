@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - wound
+long: "[[Necrotizing Soft Tissue Infection (Consult, Long Form)]]"
 ---
 ## Urgency
 - **Surgical emergency.** OR within hours of diagnosis[^michigan52]
@@ -100,6 +101,7 @@ tags:
 - Dot phrases: `CKPRSCONSULT`, `PRSCONSULT`, `CFWOUND`
 
 ## Related
+- Long form: [[Necrotizing Soft Tissue Infection (Consult, Long Form)]]
 - Pathology: [[Cellulitis (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Hidradenitis Suppurativa (Pathology)]]
 - Procedures: [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Hand Infection (Consult)]] · [[Wound Dehiscence (Consult)]]
