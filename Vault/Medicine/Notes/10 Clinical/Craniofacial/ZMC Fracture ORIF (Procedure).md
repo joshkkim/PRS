@@ -36,6 +36,7 @@ attendings:
 - Humphries
 tags:
 - cmf/trauma
+long: "[[ZMC Fracture ORIF (Procedure, Long Form)]]"
 ---
 ## Indications
 **Reduction/ORIF (any of):**
@@ -296,6 +297,7 @@ tags:
 > All three rows from `OPNOTEZMC` (signed Laura S. Humphries, MD). `OPNOTEZMCFLOOR` / `OPNOTEZMCFLOORNASAL` are attending-authored but **unsigned**; their technique is in [[#Steps]] rather than attributed here. [verify: authorship of `OPNOTEZMCFLOOR`: the attestation wording matches Dr. Hoppe's signed `OPNOTE*` notes; confirm before moving its rows here]. The midface plating narrative previously listed here under Dr. Hoppe came from resident templates (`CF*`, `CK*`) and is service technique.
 
 ## Related
+- Long form: [[ZMC Fracture ORIF (Procedure, Long Form)]]
 - Pathology: [[Facial Trauma (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Orbital Floor Repair (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]]
