@@ -26,6 +26,7 @@ source:
 attendings: []
 tags:
 - burn
+long: "[[Burns (Consult, Long Form)]]"
 ---
 ## Urgency
 - **Airway and inhalation injury first**[^janis21]
@@ -111,6 +112,7 @@ tags:
 - Dot phrases: `BURNHP`, `MKBURNHP`, `BURNPROCEDURENOTE`, `BURNWOUNDCAR`, `ADULTBURNDISCHARGEINSTRUCTIONS`, `BURNPEDSDCINSTUCTIONS`
 
 ## Related
+- Long form: [[Burns (Consult, Long Form)]]
 - Pathology: [[Scar (Pathology)]]
 - Procedures: [[Central Line Placement (Procedure)]] · [[Fasciotomy (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]] · [[Z-Plasty (Procedure)]]
 - Consults: [[Compartment Syndrome (Consult)]]

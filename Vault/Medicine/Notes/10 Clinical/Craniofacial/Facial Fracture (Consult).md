@@ -31,6 +31,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Facial Fracture (Consult, Long Form)]]"
 ---
 ## Urgency
 - **Airway first:** midface and mandible fractures, bleeding, swelling, and aspirated teeth threaten it[^janis35]
@@ -139,6 +140,7 @@ tags:
 - Dot phrases: `CKFACECONSULT`, `HOPPEFACIALFX`, `LSHFACIALFX`, `PBDCFACIALLAC`, `PBDCNASALBONE`, `PBDCORBITT`, `PBDCMANDIBLE`, `CFDCFACIALFX`
 
 ## Related
+- Long form: [[Facial Fracture (Consult, Long Form)]]
 - Pathology: [[Facial Trauma (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Eyelid Reconstruction (Procedure)]] · [[Facial Fracture ORIF (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Orbital Floor Repair (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]]

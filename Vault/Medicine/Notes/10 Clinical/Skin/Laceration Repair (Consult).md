@@ -25,6 +25,7 @@ source:
 attendings: []
 tags:
 - wound
+long: "[[Laceration Repair (Consult, Long Form)]]"
 ---
 ## Urgency
 - Bedside, same visit; acute wounds within ~**8 h** are standard for primary closure, longer on the face and scalp[^janis17]
@@ -108,6 +109,7 @@ tags:
 - Dot phrases: `LACREPAIR`, `CKLACREPAIR`, `CFLACREPAIR`, `JMSLACREPAIR`, `NHLACREPAIR`, `GOOGEPROCEDURELAC`, `PBDCFACIALLAC`
 
 ## Related
+- Long form: [[Laceration Repair (Consult, Long Form)]]
 - Pathology: [[Scar (Pathology)]]
 - Procedures: [[Hand Splinting (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]] · [[Finger Laceration (Consult)]] · [[Scalp Laceration (Consult)]] · [[Tongue Laceration (Consult)]]

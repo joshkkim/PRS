@@ -28,6 +28,7 @@ attendings: []
 tags:
 - trunk/chest
 - wound
+long: "[[Wound Dehiscence (Consult, Long Form)]]"
 ---
 ## Urgency
 - **Sternal wound with mediastinitis, sepsis, or an unstable sternum:** same-day evaluation with CT surgery; OR soon[^janis61]
@@ -112,6 +113,7 @@ tags:
 - Dot phrases: `CKPRSCONSULT`, `PRSCONSULT`, `CFWOUND`, `BLWOUNDCHECK`
 
 ## Related
+- Long form: [[Wound Dehiscence (Consult, Long Form)]]
 - Pathology: [[Chronic Wound (Pathology)]]
 - Procedures: [[Abdominal Wall Reconstruction (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pectoralis Major Flap (Procedure)]] · [[VRAM Flap (Procedure)]]
 - Consults: [[Necrotizing Soft Tissue Infection (Consult)]]

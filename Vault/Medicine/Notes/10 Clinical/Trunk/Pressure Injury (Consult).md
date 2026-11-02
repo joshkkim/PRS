@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - wound/pressure
+long: "[[Pressure Injury (Consult, Long Form)]]"
 ---
 ## Urgency
 - Usually not urgent; the job is to stage, find infection, and set up optimization
@@ -102,6 +103,7 @@ tags:
 - Dot phrases: `CKPRSCONSULT`, `PRSCONSULT`, `CFWOUND`, `BLWOUNDCHECK`
 
 ## Related
+- Long form: [[Pressure Injury (Consult, Long Form)]]
 - Pathology: [[Chronic Wound (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[Negative Pressure Wound Therapy (Procedure)]] · [[Pressure Injury Debridement (Procedure)]]
 
