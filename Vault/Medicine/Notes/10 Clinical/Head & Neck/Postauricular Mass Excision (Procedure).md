@@ -22,6 +22,7 @@ attendings:
 - Humphries
 tags:
 - skin/lesion
+long: "[[Postauricular Mass Excision (Procedure, Long Form)]]"
 ---
 ## Indications
 - Symptomatic, enlarging, recurrent, inflamed, or cosmetically bothersome post-auricular mass.
@@ -173,6 +174,7 @@ tags:
 > `LSHOPNOTEOFFICEMASS` (Laura S. Humphries). **Correction to the prior version of this page:** the incision, electrocautery dissection, 4-0 Vicryl and 5-0 Monocryl closure, and Dermabond came from `CKOPCYST`, a **resident** (Kuhrau) phrase: service technique, now in Steps, not a Dr. Hoppe preference. Dr. Hoppe's own soft-tissue mass note (`OPNOTEDERMOID`, brow) closes in more layers; **4-0 Vicryl muscle, 4-0 Monocryl deep dermis, 5-0 Monocryl subcuticular, Dermabond and Steri-Strips**: [verify with attending] whether he uses that layering for post-auricular masses.
 
 ## Related
+- Long form: [[Postauricular Mass Excision (Procedure, Long Form)]]
 - Pathology: [[Dermoid Cyst (Pathology)]]
 - Procedures: [[Accessory Tragus Excision (Procedure)]] · [[Congenital Nevus Excision (Procedure)]] · [[Cyst Excision (Procedure)]] · [[Dermoid Cyst Excision (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]]
 - Consults: [[Auricular Hematoma (Consult)]]
