@@ -16,6 +16,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Tongue Laceration (Consult, Long Form)]]"
 ---
 ## Urgency
 - Repair decision: **size**, raised flap or segment, **bleeding**, **airway**
@@ -160,6 +161,7 @@ Zurich Tongue Scheme criteria as summarized in StatPearls; Seiler et al. conclud
 - Seiler 2018 (73 children, 2010–2015): 16.4% sutured; sutured wounds were larger (21 vs 10.8 mm), took longer to heal (13 vs 6.2 days), and had more complications (25% vs 3.3%) than wounds left to heal.[^seiler]
 
 ## Related
+- Long form: [[Tongue Laceration (Consult, Long Form)]]
 - Pathology: [[Mandible Fracture (Pathology)]]
 - Procedures: [[Local Anesthesia and Nerve Blocks (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]] · [[Laceration Repair (Consult)]]

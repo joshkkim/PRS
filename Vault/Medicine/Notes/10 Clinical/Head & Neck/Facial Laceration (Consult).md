@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Facial Laceration (Consult, Long Form)]]"
 ---
 ## Urgency
 - Before local: **rule out facial nerve, parotid (Stensen) duct, lacrimal system, globe, facial fracture**; local abolishes the motor exam
@@ -252,6 +253,7 @@ tags:
 > `SmartPhrases.pdf` holds only **resident** laceration templates (`NHLACREPAIR`, `LEBLACREPAIR`, `GOOGEPROCEDURELAC`, `JMSLACREPAIR`, `KCBLACREPAIR`, `CKLACREPAIR`, `LACREPAIR`) and the consult template `PRSCONSULTFACE`. They are service technique, folded into [[#Procedure]], [[#Supplies]], and [[#Dispo & Follow-up]].
 
 ## Related
+- Long form: [[Facial Laceration (Consult, Long Form)]]
 - Pathology: [[Facial Trauma (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Accessory Tragus Excision (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Eyelid Reconstruction (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Lip Reconstruction (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Local Facial Flaps (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
 - Consults: [[Auricular Hematoma (Consult)]] · [[Facial Fracture (Consult)]] · [[Laceration Repair (Consult)]] · [[Scalp Laceration (Consult)]] · [[Tongue Laceration (Consult)]]

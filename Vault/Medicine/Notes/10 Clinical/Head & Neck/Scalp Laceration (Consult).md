@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Scalp Laceration (Consult, Long Form)]]"
 ---
 ## Urgency
 - Scalp arteries are held open by dense connective tissue and galea; brisk bleeding can cause **hemorrhagic shock**, especially in children
@@ -183,6 +184,7 @@ Tissue-loss rules per Grabb Ch. 35.[^grabb35] See [[Scalp Reconstruction (Proced
 - Staples vs sutures: staples are faster and may cause **less alopecia** (Ritchie & Rocke 1989; Brickman & Lambert 1989, cited in Janis Ch. 34).[^janis34]
 
 ## Related
+- Long form: [[Scalp Laceration (Consult, Long Form)]]
 - Procedures: [[Cranioplasty (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Vascular Malformation Excision (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]] · [[Laceration Repair (Consult)]]
 - Pre-reorganization version: [[Scalp Laceration (Consult) (Pre-2026-11)|Pre-2026-11 copy]]

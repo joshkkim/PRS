@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Auricular Hematoma (Consult, Long Form)]]"
 ---
 ## Urgency
 - **Urgent:** subperichondrial blood (usually anterolateral) after blunt or shear trauma (wrestling, boxing)
@@ -201,6 +202,7 @@ tags:
 *Comparative data on aspiration vs. incision and on bolster types belong here when sourced; none in the current textbook set.*
 
 ## Related
+- Long form: [[Auricular Hematoma (Consult, Long Form)]]
 - Pathology: [[Facial Trauma (Pathology)]] · [[Microtia (Pathology)]]
 - Procedures: [[Earlobe Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Otoplasty (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
 - Consults: [[Facial Laceration (Consult)]]
