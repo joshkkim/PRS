@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[Boutonnière Deformity (Pathology, Long Form)]]"
 ---
 ## Overview
 - **PIP flexion with DIP hyperextension**[^janis98]
@@ -96,6 +97,7 @@ Chronic deformity after closed injury[^janis81]
 - Transarticular K-wire across the PIP is an alternative to splinting[^michigan40]
 
 ## Related
+- Long form: [[Boutonnière Deformity (Pathology, Long Form)]]
 - Pathology: [[Mallet Finger (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Swan-Neck Deformity (Pathology)]]
 - Procedures: [[Extensor Tendon Repair (Procedure)]] · [[Hand Splinting (Procedure)]]
 - Consults: [[Extensor Tendon Laceration (Consult)]]

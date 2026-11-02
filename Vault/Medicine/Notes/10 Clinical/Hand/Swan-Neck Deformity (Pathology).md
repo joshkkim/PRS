@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[Swan-Neck Deformity (Pathology, Long Form)]]"
 ---
 ## Overview
 - **PIP hyperextension with DIP flexion**[^janis98]
@@ -40,7 +41,7 @@ tags:
 - Rheumatoid hand: often with MCP ulnar drift and volar subluxation[^janis98]
 
 ## Physical Exam
-- PIP passive flexion with MCP extended vs flexed (**intrinsic tightness test**: less PIP flexion with MCP extended) [verify]
+- PIP passive flexion with MCP extended vs flexed (**Finochietto-Bunnell intrinsic tightness test**: less PIP flexion with MCP extended)[^grabb105]
 - Passive correctability of the PIP (supple vs stiff)
 - DIP: extensor lag (mallet)
 
@@ -56,7 +57,7 @@ tags:
 ## Management
 #### Nonoperative
 - Treat the cause: DIP extension splint for an acute mallet[^janis81]
-- Figure-of-eight (PIP hyperextension block) splint for a supple deformity [verify]
+- Figure-of-eight or silver ring (PIP hyperextension block) splint for a supple type I deformity[^neliganv6-19]
 
 #### Operative (after failed splinting)[^janis98]
 - Supple PIP
@@ -83,6 +84,7 @@ tags:
 - RF positive in ~70%; tenosynovitis in 50–70%; avoid operating for appearance alone when function is preserved[^michigan43]
 
 ## Related
+- Long form: [[Swan-Neck Deformity (Pathology, Long Form)]]
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Mallet Finger (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]]
 - Procedures: [[Extensor Tendon Repair (Procedure)]] · [[Hand Splinting (Procedure)]]
 
@@ -101,5 +103,6 @@ tags:
 [^greens55]: *Green's Operative Hand Surgery*, 8th ed. Ch. 55, Rheumatoid Arthritis and Other Inflammatory Arthropathies. Rheumatoid hand deformities and wrist disease; reconstruction timing; arthrodesis positions.
 [^greens11]: *Green's Operative Hand Surgery*, 8th ed. Ch. 11, Treatment of the Osteoarthritic Hand and Thumb. Finger arthrodesis angles.
 [^neliganv6-19]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 19, Rheumatologic conditions of the hand and wrist.
+[^grabb105]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 105, Rheumatoid Arthritis and Inflammatory Arthropathies.
 [^grabb90]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 90, Extensor Tendon Repair and Reconstruction.
 [^michigan43]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 43, Rheumatoid Arthritis, Osteoarthritis, and Dupuytren’s Contracture.
