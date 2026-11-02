@@ -18,6 +18,7 @@ source:
 attendings: []
 tags:
 - hand/soft-tissue
+long: "[[Nail Bed Injury (Consult, Long Form)]]"
 ---
 ## Urgency
 - Same day or next day at the bedside; not an emergency unless part of a larger injury
@@ -93,6 +94,7 @@ tags:
 - Dot phrases: `CKNAILBED`, `JBNAILBED`, `PBNAILBEDREPAIR`, `CFOPNAILBED` (OR)
 
 ## Related
+- Long form: [[Nail Bed Injury (Consult, Long Form)]]
 - Pathology: [[Distal Phalanx Fracture (Pathology)]] · [[Mallet Finger (Pathology)]]
 - Procedures: [[Local Anesthesia and Nerve Blocks (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Fingertip Injury (Consult)]]

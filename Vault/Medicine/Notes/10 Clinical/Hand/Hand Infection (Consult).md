@@ -24,6 +24,7 @@ source:
 attendings: []
 tags:
 - hand/infection
+long: "[[Hand Infection (Consult, Long Form)]]"
 ---
 ## Urgency
 - **Emergent OR:** flexor tenosynovitis (most), deep space abscess, septic joint, fight bite into joint, suspected necrotizing infection[^janis95]
@@ -123,6 +124,7 @@ tags:
 - Dot phrases: `CKHANDCONSULT`, `CKHANDEXAM`, `CKOPABSCESS`, `DPABSCESS`, `FOLLOWUPHAND`
 
 ## Related
+- Long form: [[Hand Infection (Consult, Long Form)]]
 - Pathology: [[Cellulitis (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Septic Arthritis (Pathology)]]
 - Procedures: [[Hand Splinting (Procedure)]] · [[NSTI Debridement (Procedure)]]
 - Consults: [[Extensor Tendon Laceration (Consult)]] · [[Hand Fracture (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]]
