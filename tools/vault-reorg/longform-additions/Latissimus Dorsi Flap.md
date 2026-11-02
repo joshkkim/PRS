@@ -45,3 +45,27 @@
 ## Outcomes
 - Fat necrosis is uncommon (little subcutaneous fat); transient venous congestion of the paddle occurs but tissue loss is rare[^optechp4-18]
 - Exposed expander without infection: may finish expansion and exchange; exposed permanent implant or infection: usually remove[^optechp4-18]
+
+## Preoperative Planning
+#### Flap Design (Flaps 41)
+- Skin island averages 18 × 7 cm (up to 35 × 20 cm), ~2.5 cm thick; close primarily when the island is <8–9 cm wide; >5 cm of skin widens the scar[^flaps41]
+- Breast: orient the island at right angles to the chest scar (vertical island for a transverse scar, more transverse island for a vertical scar); overcorrect the target size by 15–20%[^flaps41]
+- Check the thoracodorsal vessels at the start in patients with prior axillary dissection or radiation[^flaps41]
+- Free transfer to a limb: harvest from the contralateral side for a two-team approach[^flaps41]
+
+## Anesthesia and Positioning
+- Lateral decubitus (or prone, or supine with a 45° tilt); arm abducted 90° with the elbow flexed 90°, no more (brachial plexus stretch); arm prepped free; pad the ulnar nerve at the elbow[^flaps41]
+
+## Operative Technique
+#### Free or Musculocutaneous Harvest (Flaps 41)
+1. Axis ~2 cm behind the anterior LD border; base the island on the anterior edge, where perforators concentrate (more numerous over the proximal two-thirds); always keep a monitoring island large enough to judge[^flaps41]
+2. First incision exposes the anterior LD border between the axilla and the island; standard incision from the posterior axillary fold toward the iliac crest, 3–5 cm behind the medial border; the whole muscle comes through a short incision[^flaps41]
+3. Raise the island anteriorly off serratus to the ventral LD edge; find the pedicle in the fat medial to the muscle and follow it to its entry[^flaps41]
+4. Lift the LD off serratus bluntly (sharp caudally); stay sutures stop the skin shearing off the muscle; coagulate small branches, clip or ligate larger perforators[^flaps41]
+	- ⚠ Identify the thoracodorsal artery before dividing the serratus branch; serratus is easily taken with the LD; do not confuse the circumflex scapular artery with the second muscle branch[^flaps41]
+5. The medial border is always more medial than expected: palpate it; divide the muscle inferiorly and posteriorly, leaving it attached above until the pedicle is protected; leave the tendon until the end[^flaps41]
+6. Longer, larger pedicle: include the subscapular artery (+2 cm length, up to 6 mm diameter)[^flaps41]
+7. Donor: at least two drains, progressive tension sutures against seroma, direct closure[^flaps41]
+
+## Complications
+- Seroma is the main donor problem despite suction drains; skin-grafted donor sites look poor, especially in obesity; muscle flaps shrink (contouring needed in ~50%), musculocutaneous flaps tend to sag[^flaps41]

@@ -26,6 +26,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Orbital Floor Repair (Procedure, Long Form)]]"
 short: "[[Orbital Floor Repair (Procedure)]]"
 ---
 ## Overview
@@ -103,6 +104,19 @@ short: "[[Orbital Floor Repair (Procedure)]]"
 - Parietal outer table graft outlined from imaging, cut with a bur until diploë bleeds, freed with thin osteotomes[^optechp2-58]
 - Place the graft unfixed to span the defect with posterior bony contact, stabilized on the medial and lateral shelves, not beyond the inferior rim[^optechp2-58]
 
+#### Transconjunctival Floor Repair, Step by Step (OpTech P2-54)
+1. Inject the lower lid down to the orbital rim with 1% lidocaine with 1:100,000 epinephrine[^optechp2-54]
+2. Forced duction test; palpate globe pressure as a baseline[^optechp2-54]
+3. Conjunctival incision at least 4 mm below the internal (tarsal) lid margin with a Colorado needle at 12[^optechp2-54]
+4. Preseptal dissection down to the rim without entering the septum or fat pockets; incise the rim periosteum with cautery[^optechp2-54]
+5. Elevate orbital periosteum with a periosteal elevator, without breaking up the thin floor further; keep the infraorbital nerve in view and out of the way[^optechp2-54]
+6. Tease the herniated contents out of the fracture back into the orbit[^optechp2-54]
+7. Dissect posteriorly, measuring the distance from the rim as you go to know how near the apex you are, until the hard posterior bony ledge is reached[^optechp2-54]
+	- ⚠ An implant not resting on the posterior ledge prolapses into the maxillary antrum[^optechp2-54]
+8. Choose the material, measure the defect, tailor the implant to sit on the posterior ledge and extend to the rim for fixation[^optechp2-54]
+9. Repeat forced ductions; compare both globes (the repaired side may sit higher from swelling)[^optechp2-54]
+10. Irrigate, hemostasis; approximate periosteum over the implant; close conjunctiva with interrupted buried 5-0 catgut (some leave it open; closure may avoid entropion); ophthalmic antibiotic ointment[^optechp2-54]
+
 ## Intraoperative Problems
 | Problem | Fix |
 |---|---|
@@ -169,6 +183,7 @@ short: "[[Orbital Floor Repair (Procedure)]]"
 - Ellis Surgical Approaches 3e, Ch 2: Transcutaneous Lower Eyelid Approaches; Ch 3: Transconjunctival Approaches
 - Michigan Manual 2e, Ch 28: Facial Trauma
 
+- Operative Techniques 3e, Ch P2-54: Correction of Orbital Floor Blow-Out Fractures: Variation 2
 - Operative Techniques 3e, Ch P2-56: Medial Orbital Wall Fractures
 - Operative Techniques 3e, Ch P2-58: Secondary Correction of Enophthalmos
 - Operative Techniques 3e, Ch P2-74: Pediatric Orbital Fractures
@@ -177,6 +192,7 @@ short: "[[Orbital Floor Repair (Procedure)]]"
 [^ellis]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 2, Transcutaneous Approaches Through the Lower Eyelid; Ch. 3, Transconjunctival Approaches. Incision levels, lateral extension limits, periosteal incision, canthal tendon insertion, traction sutures, extended approaches.
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
 [^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.
+[^optechp2-54]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 54, Correction of Orbital Floor Blow-Out Fractures: Variation 2.
 [^optechp2-56]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 56, Medial Orbital Wall Fractures.
 [^optechp2-58]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 58, Secondary Correction of Enophthalmos.
 [^optechp2-74]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 74, Pediatric Orbital Fractures.

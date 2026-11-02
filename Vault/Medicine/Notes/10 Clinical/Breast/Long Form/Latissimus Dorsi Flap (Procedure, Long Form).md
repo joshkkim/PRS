@@ -4,8 +4,8 @@ form: long
 region: breast
 status: complete
 setting: or
-created: 2026-11-01
-updated: 2026-11-01
+created: 2026-11-02
+updated: 2026-11-02
 aliases:
 - Latissimus Dorsi Flap Long Form
 - LD Flap Long Form
@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - breast/recon
+long: "[[Latissimus Dorsi Flap (Procedure, Long Form)]]"
 short: "[[Latissimus Dorsi Flap (Procedure)]]"
 ---
 ## Overview
@@ -65,6 +66,12 @@ short: "[[Latissimus Dorsi Flap (Procedure)]]"
 - Expander: choose by base diameter, then projection; permanent implant: fill, size (base diameter matters most), shape, and texture chosen with the patient beforehand[^optechp4-18]
 - Saline needs no surveillance; silicone feels more natural but needs regular MRI surveillance for rupture; anatomic implants are always textured[^optechp4-18]
 
+#### Flap Design (Flaps 41)
+- Skin island averages 18 × 7 cm (up to 35 × 20 cm), ~2.5 cm thick; close primarily when the island is <8–9 cm wide; >5 cm of skin widens the scar[^flaps41]
+- Breast: orient the island at right angles to the chest scar (vertical island for a transverse scar, more transverse island for a vertical scar); overcorrect the target size by 15–20%[^flaps41]
+- Check the thoracodorsal vessels at the start in patients with prior axillary dissection or radiation[^flaps41]
+- Free transfer to a limb: harvest from the contralateral side for a two-team approach[^flaps41]
+
 ## Equipment
 #### Equipment
 - Lighted retractors, long instruments, drains, quilting sutures or fibrin sealant[^janis57]
@@ -75,6 +82,8 @@ short: "[[Latissimus Dorsi Flap (Procedure)]]"
 
 - Bilateral flaps require prone harvest; unilateral can be prone or lateral decubitus on a deflatable beanbag with all pressure points padded[^optechp4-18]
 - From lateral decubitus, release the beanbag and roll nearly supine for inset; from prone, reposition and re-prep[^optechp4-18]
+
+- Lateral decubitus (or prone, or supine with a 45° tilt); arm abducted 90° with the elbow flexed 90°, no more (brachial plexus stretch); arm prepped free; pad the ulnar nerve at the elbow[^flaps41]
 
 ## Operative Technique
 1. Incise the paddle; raise skin flaps over the muscle in the plane of the superficial fascia (thicker fat for an extended LD)[^janis57]
@@ -97,6 +106,16 @@ short: "[[Latissimus Dorsi Flap (Procedure)]]"
 7. Tunnel 3–4 fingerbreadths wide, as high as possible in the axilla, to protect the IMF and avoid a lateral chest bulge; pass without torque[^optechp4-18]
 8. Back drains, irrigate, layered closure, dress; turn for inset[^optechp4-18]
 9. Inset the muscle to the chest wall recreating the IMF and far enough medially for medial fullness; place the expander under it (100–150 mL fill) or a permanent implant chosen with a sizer; drain the breast pocket; close native skin to the paddle in deep dermal and subcuticular layers[^optechp4-18]
+
+#### Free or Musculocutaneous Harvest (Flaps 41)
+1. Axis ~2 cm behind the anterior LD border; base the island on the anterior edge, where perforators concentrate (more numerous over the proximal two-thirds); always keep a monitoring island large enough to judge[^flaps41]
+2. First incision exposes the anterior LD border between the axilla and the island; standard incision from the posterior axillary fold toward the iliac crest, 3–5 cm behind the medial border; the whole muscle comes through a short incision[^flaps41]
+3. Raise the island anteriorly off serratus to the ventral LD edge; find the pedicle in the fat medial to the muscle and follow it to its entry[^flaps41]
+4. Lift the LD off serratus bluntly (sharp caudally); stay sutures stop the skin shearing off the muscle; coagulate small branches, clip or ligate larger perforators[^flaps41]
+	- ⚠ Identify the thoracodorsal artery before dividing the serratus branch; serratus is easily taken with the LD; do not confuse the circumflex scapular artery with the second muscle branch[^flaps41]
+5. The medial border is always more medial than expected: palpate it; divide the muscle inferiorly and posteriorly, leaving it attached above until the pedicle is protected; leave the tendon until the end[^flaps41]
+6. Longer, larger pedicle: include the subscapular artery (+2 cm length, up to 6 mm diameter)[^flaps41]
+7. Donor: at least two drains, progressive tension sutures against seroma, direct closure[^flaps41]
 
 ## Intraoperative Problems
 | Problem | Fix |
@@ -130,6 +149,8 @@ short: "[[Latissimus Dorsi Flap (Procedure)]]"
 | Flap loss (rare) | Necrotic paddle | Debride; salvage |
 | Shoulder weakness | Reduced extension, adduction | Therapy; counsel[^janis57] |
 | Wound dehiscence, infection | | Wound care |
+
+- Seroma is the main donor problem despite suction drains; skin-grafted donor sites look poor, especially in obesity; muscle flaps shrink (contouring needed in ~50%), musculocutaneous flaps tend to sag[^flaps41]
 
 ## Outcomes
 - Fat necrosis is uncommon (little subcutaneous fat); transient venous congestion of the paddle occurs but tissue loss is rare[^optechp4-18]

@@ -38,3 +38,21 @@
 
 ## Rehabilitation
 - Wrist splint or cast 2–3 weeks; after bone harvest, an above-elbow (Munster or long-arm) cast to protect against fracture[^flaps47]
+
+## Preoperative Planning
+#### Flap Design (Flaps 47)
+- Mark the radial artery in the middle and distal thirds; mark superficial veins with pressure on the mid-arm; plan the donor closure before harvest; non-hirsute skin for mucosal or nasal lining[^flaps47]
+- Paddle averages 12 × 5 cm (range 4–30 × 4–15 cm); primary closure only up to 1–2 cm wide; thickness ~1 cm, thinner distally; bone averages 10 × 1 × 1 cm (6–14 cm long)[^flaps47]
+- Allen test for a patent palmar arch[^flaps47]
+- Supine, arm abducted 90°, hand fully supinated on a hand table; high nonsterile tourniquet; can be raised under an axillary or supra- or infraclavicular block[^flaps47]
+
+## Operative Technique
+#### Pedicle Dissection and Donor (Flaps 47)
+1. Raise the proximal border: find the radial artery and venae comitantes between the brachioradialis and FCR bellies; the lateral antebrachial cutaneous nerve is superficial, the superficial radial nerve nearby beneath brachioradialis[^flaps47]
+2. Radial and distal border: protect the wrist venous plexus and radial sensory arborizations; find the main superficial radial nerve trunk emerging beneath the brachioradialis tendon; decide whether to keep or take the cephalic vein[^flaps47]
+3. With both borders raised, isolate the artery and venae comitantes; deflate the tourniquet to check flap and hand perfusion before ligation (usually unnecessary after a normal Allen test); ligate and divide distally[^flaps47]
+4. Raise the flap distal to proximal with upward traction, releasing the lateral intermuscular septum from the radial periosteum (keep it on bone for an osteocutaneous flap)[^flaps47]
+	- ⚠ Median nerve and its palmar cutaneous branch lie close in the middle and distal thirds[^flaps47]
+5. Extend the proximal incision for the pedicle length needed, plus at least 2 cm extra (head and neck); keep a tongue of skin over the pedicle for inset[^flaps47]
+6. Keep the wound moist and dry of blood throughout: desiccation under hot lights ruins graft take over the distal donor and FCR tendon[^flaps47]
+7. Bury proximal sensory nerve stumps in muscle (neuroma)[^flaps47]

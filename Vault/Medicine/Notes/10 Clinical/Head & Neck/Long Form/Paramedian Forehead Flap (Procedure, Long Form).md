@@ -4,8 +4,8 @@ form: long
 region: head-neck
 status: complete
 setting: or
-created: 2026-11-01
-updated: 2026-11-01
+created: 2026-11-02
+updated: 2026-11-02
 aliases:
 - Paramedian Forehead Flap Long Form
 - PMFF Long Form
@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - head-neck/recon
+long: "[[Paramedian Forehead Flap (Procedure, Long Form)]]"
 short: "[[Paramedian Forehead Flap (Procedure)]]"
 ---
 ## Overview
@@ -74,6 +75,20 @@ short: "[[Paramedian Forehead Flap (Procedure)]]"
 - GA for all stages[^optech334]
 
 ## Operative Technique
+#### Design and Elevation, Step by Step (OpTech P3-34)
+1. Mark under good light: hairline, frown lines, nasal and lip subunits, old scars, grafts and flaps, planned pedicles, excess or deficient tissue[^optech334]
+2. Pedicle: centered over the ipsilateral supratrochlear artery, usually at the medial brow border (the artery exits the orbit 1.7–2.2 cm from the midline, under orbicularis and over corrugator; ~1 cm above the brow it runs under frontalis, becoming subcutaneous mid-forehead); Doppler optional; the pedicle can be as narrow as 1.5 cm, which eases closure low on the forehead[^optech334]
+3. Template: cut the foil of a suture pack to the contralateral normal subunit (silver side out), flip it into the defect colored side out; keep it (it can be resterilized for later stages)[^optech334]
+4. Place the template on the forehead with its upper border at the hairline (unless receding or bald); for a folded lining extension add the lining template distally with a few mm of extra skin between cover and lining[^optech334]
+5. Measure the reach: suture or gauze from the distal template to the medial brow, then rotate it 180° in the coronal plane toward the midline to the most distal recipient point; adjust the template position until it reaches[^optech334]
+6. Inject 1% lidocaine with 1:100,000 epinephrine around the incision lines, sparing the lower flap and pedicle; IV antistaphylococcal antibiotic[^optech334]
+7. Lining first (septal mucosal flap based on the septal branch of the superior labial artery, or the folded flap sutured to residual lining with 5-0 Vicryl Rapide, no primary cartilage in a folded flap)[^optech334]
+	- Septal flap: two horizontal incisions as far back as ~2 cm behind the bone–cartilage junction, a posterior vertical cut joining them, subperichondrial elevation top-down and back-to-front, rotated laterally and inferiorly mucosa facing the airway[^optech334]
+8. Framework: conchal cartilage through an antihelical incision (usually the whole concha; close with 5-0 Vicryl Rapide and quilting sutures); fix grafts with 5-0 chromic to residual skeleton, each other, and lining[^optech334]
+9. Incise through skin, fat, muscle, and fascia; elevate bluntly in the subfascial plane above periosteum from superior to inferior[^optech334]
+10. At the corrugator, free it bluntly from periosteum for pedicle mobility; the artery may be seen on the deep frontalis as it exits over or through corrugator[^optech334]
+11. Short pedicle: carry the incision below the brow through skin and subcutaneous tissue only[^optech334]
+
 #### Stage 1
 1. Restore lining: ipsilateral septal mucosal flap, folded flap extension, turn-in, or septal door; primary closure if small[^optech334][^janis41]
 2. Place support grafts now only if vascularized lining is present; otherwise at stage 2[^optech334]

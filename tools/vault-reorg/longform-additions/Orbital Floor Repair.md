@@ -35,3 +35,17 @@
 
 ## Rehabilitation
 - Diplopia exercises and ophthalmology follow-up if motility is limited [verify]
+
+## Operative Technique
+#### Transconjunctival Floor Repair, Step by Step (OpTech P2-54)
+1. Inject the lower lid down to the orbital rim with 1% lidocaine with 1:100,000 epinephrine[^optechp2-54]
+2. Forced duction test; palpate globe pressure as a baseline[^optechp2-54]
+3. Conjunctival incision at least 4 mm below the internal (tarsal) lid margin with a Colorado needle at 12[^optechp2-54]
+4. Preseptal dissection down to the rim without entering the septum or fat pockets; incise the rim periosteum with cautery[^optechp2-54]
+5. Elevate orbital periosteum with a periosteal elevator, without breaking up the thin floor further; keep the infraorbital nerve in view and out of the way[^optechp2-54]
+6. Tease the herniated contents out of the fracture back into the orbit[^optechp2-54]
+7. Dissect posteriorly, measuring the distance from the rim as you go to know how near the apex you are, until the hard posterior bony ledge is reached[^optechp2-54]
+	- ⚠ An implant not resting on the posterior ledge prolapses into the maxillary antrum[^optechp2-54]
+8. Choose the material, measure the defect, tailor the implant to sit on the posterior ledge and extend to the rim for fixation[^optechp2-54]
+9. Repeat forced ductions; compare both globes (the repaired side may sit higher from swelling)[^optechp2-54]
+10. Irrigate, hemostasis; approximate periosteum over the implant; close conjunctiva with interrupted buried 5-0 catgut (some leave it open; closure may avoid entropion); ophthalmic antibiotic ointment[^optechp2-54]

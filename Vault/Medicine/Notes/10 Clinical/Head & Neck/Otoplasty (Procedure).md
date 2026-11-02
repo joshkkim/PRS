@@ -76,7 +76,7 @@ long: "[[Otoplasty (Procedure, Long Form)]]"
 4. **Mustardé:** full-thickness cartilage mattress sutures (not through anterior skin) from scapha to concha, radiating like **spokes from the conchal center**; usually 2–3; tie inferior to superior[^janis33]
 	- ⚠ Tie to the desired contour, not tight; "floating" knots avoid overcorrection[^janis33]
 5. **Furnas:** conchomastoid sutures after excising a crescent of postauricular muscle and fascia; set the concha back[^janis33]
-	- ⚠ Placing them too far anterior narrows the external canal [verify]
+	- ⚠ Placing them too close to the external auditory canal narrows it[^neliganv2-23]
 6. Lobule: sutures from lobule to concha as needed[^janis33]
 7. Check symmetry: helix just visible behind the antihelix from the front
 8. Close with subcuticular 4-0 nylon; molded cotton and headband[^janis33]

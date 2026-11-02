@@ -38,3 +38,20 @@
 ## Complications
 #### OpTech Management
 - Seroma (usually near the elbow): serial office aspiration; superficial axillary dehiscence: dressings; poor scars: steroid injection; axillary banding: Z-plasty[^optechp5-20]
+
+## Operative Technique
+#### Axillary Fascial Suspension (Grabb 77)
+- Lockwood: anchor the superficial fascial system of the arm flap to the clavipectoral fascia at the axilla to treat the fascial laxity behind arm ptosis and hold the axillary contour; Rubin uses this suspension in place of an axillary Z-plasty[^grabb77]
+
+#### Minimal Incision Brachioplasty (Grabb 77)
+1. Select: minimal laxity and fat, good skin (thin or older patients), excess in the proximal third; shortens the arm's skin but does not narrow it[^grabb77]
+2. Reed: oval excision in the axillary hollow, generally 6–8 × 13–18 cm, taking only a thin layer of fat; liposuction of triceps, deltoid, and anterior axilla[^grabb77]
+3. Incise the marked medial axillary skin fold; stay very superficial in the subcutaneous plane (lymphatics, nerves), deeper posteriorly where fat is thick; minimal undermining distally and medially[^grabb77]
+4. Grabb's author: skip liposuction (it can worsen laxity), excise skin only with a posterior extension, suspend the flap; do not bury the incision in the axillary dome (loses distal pull)[^grabb77]
+
+#### Extended Brachioplasty onto the Chest Wall (Grabb 77)
+1. Massive weight loss with upper truncal laxity: carry the excision from the axilla down the lateral chest wall (Strauch: axillary Z-plasty against contracture; Hurwitz: L-shaped elbow-to-axilla-to-chest excision)[^grabb77]
+2. Aly double ellipse: an outer ellipse over the whole deformity (across the axilla, onto the chest or elbow) and an inner ellipse sized by pinch so the cylinder still closes; the chest portion can be undermined instead[^grabb77]
+3. Segmental resection from distal, hatch mark to hatch mark, with staples as you go; superficial plane at the axilla (lymphatics)[^grabb77]
+4. After closure: axillary Z-plasty against linear contracture (Aly notes healing problems with these flaps); suction drain[^grabb77]
+5. Liposuction: Hurwitz suctions under the skin to be removed to protect vessels and nerves; Rubin suctions only adjacent areas, not the excision zone[^grabb77]
