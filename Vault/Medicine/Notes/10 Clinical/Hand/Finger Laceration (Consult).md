@@ -27,6 +27,7 @@ source:
 attendings: []
 tags:
 - hand/soft-tissue
+long: "[[Finger Laceration (Consult, Long Form)]]"
 ---
 ## Urgency
 - Common in the ED; knives, glass, saws, crush, avulsion
@@ -263,6 +264,7 @@ tags:
 - Dot phrases: `KCBLACREPAIR`, `PBDCFINGER`, `PBFINGERINSTRUCTIONS`
 
 ## Related
+- Long form: [[Finger Laceration (Consult, Long Form)]]
 - Pathology: [[Distal Phalanx Fracture (Pathology)]] · [[Mallet Finger (Pathology)]] · [[Septic Arthritis (Pathology)]]
 - Procedures: [[Digital Nerve Repair (Procedure)]] · [[Flexor Tendon Repair (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Revision Amputation (Procedure)]] · [[Thenar Flap (Procedure)]]
 - Consults: [[Extensor Tendon Laceration (Consult)]] · [[Fingertip Injury (Consult)]] · [[Flexor Tendon Laceration (Consult)]] · [[Laceration Repair (Consult)]] · [[Nail Bed Injury (Consult)]]

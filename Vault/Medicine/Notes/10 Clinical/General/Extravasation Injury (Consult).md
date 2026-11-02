@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - burn
+long: "[[Extravasation Injury (Consult, Long Form)]]"
 ---
 ## Urgency
 - Infiltration = non-vesicant; **extravasation = vesicant**, tissue-injury potential
@@ -269,6 +270,7 @@ Most extravasations need **no imaging at all**. Image when **underlying structur
 - Dot phrases: `PRSCONSULTIVINFILTRATE`
 
 ## Related
+- Long form: [[Extravasation Injury (Consult, Long Form)]]
 - Pathology: [[Cellulitis (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Compartment Syndrome (Pathology)]] · [[Scar (Pathology)]]
 - Procedures: [[Central Line Placement (Procedure)]] · [[Line Removal (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Compartment Syndrome (Consult)]] · [[Extremity Ischemia (Consult)]]

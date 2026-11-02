@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - hand/vascular
+long: "[[Extremity Ischemia (Consult, Long Form)]]"
 ---
 ## Urgency
 - First: **whose problem**, vascular surgery or plastics (institution-dependent; confirm the local pathway)
@@ -257,6 +258,7 @@ tags:
 - Dot phrases: `PRSCONSULTHAND`
 
 ## Related
+- Long form: [[Extremity Ischemia (Consult, Long Form)]]
 - Pathology: [[Compartment Syndrome (Pathology)]]
 - Procedures: [[Fasciotomy (Procedure)]]
 - Consults: [[Compartment Syndrome (Consult)]] · [[Extravasation Injury (Consult)]]
