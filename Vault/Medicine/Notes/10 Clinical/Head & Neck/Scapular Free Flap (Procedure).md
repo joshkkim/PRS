@@ -26,6 +26,7 @@ attendings:
 - Humphries
 tags:
 - head-neck/recon
+long: "[[Scapular Free Flap (Procedure, Long Form)]]"
 ---
 ## Indications
 - Immediate reconstruction at the time of ablation is standard for oncologic segmental mandibulectomy; it precedes radiotherapy, avoids the scarred/contracted secondary field, and permits immediate dental implant placement.
@@ -321,6 +322,7 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 > No attending-labeled scapular or head-and-neck free-flap operative phrase exists in `SmartPhrases.pdf`. The service phrases (`CFOPRADIALFOREARMFREEFLAP`, `RISKSFREEFLAP`, `FLAPCHECKINSTRUCTIONS`, `FLOORFLAPCHECKS`, `PRSFLOORFLAP`, `PBFLAPCHECK`, `DMEBSFREEFLAP`) are built into [[#Steps]] and [[#Postop]]; `LSHHNFUSCAPULA` (Dr. Humphries' scapula follow-up template) is in [[#Postop]].
 
 ## Related
+- Long form: [[Scapular Free Flap (Procedure, Long Form)]]
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]]
 - Procedures: [[Fascia Lata Commissure Suspension (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[Radial Forearm Free Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]] · [[Supercharged Jejunal Flap (Procedure)]]
 - Pre-reorganization version: [[Scapular Free Flap (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
