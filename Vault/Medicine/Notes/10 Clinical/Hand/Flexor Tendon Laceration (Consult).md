@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[Flexor Tendon Laceration (Consult, Long Form)]]"
 ---
 ## Urgency
 - Not an emergency unless the digit is **ischemic** or there is a major associated injury (spaghetti wrist)[^janis80]
@@ -103,6 +104,7 @@ tags:
 - Dot phrases: `CKHANDCONSULT`, `CKHANDEXAM`, `CKHANDMOTOR`, `AEOPNERVETENDON` (OR), `FOLLOWUPHAND`
 
 ## Related
+- Long form: [[Flexor Tendon Laceration (Consult, Long Form)]]
 - Procedures: [[Digital Nerve Repair (Procedure)]] · [[Flexor Tendon Repair (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]]
 - Consults: [[Extensor Tendon Laceration (Consult)]] · [[Finger Laceration (Consult)]]
 

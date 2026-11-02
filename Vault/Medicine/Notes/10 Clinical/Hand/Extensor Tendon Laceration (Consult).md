@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[Extensor Tendon Laceration (Consult, Long Form)]]"
 ---
 ## Urgency
 - Usually repaired at the bedside or in the next available OR
@@ -99,6 +100,7 @@ tags:
 - Dot phrases: `CKHANDCONSULT`, `CKHANDEXAM`, `CKLACREPAIR`, `AEOPNERVETENDON`, `FOLLOWUPHAND`
 
 ## Related
+- Long form: [[Extensor Tendon Laceration (Consult, Long Form)]]
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Mallet Finger (Pathology)]]
 - Procedures: [[Extensor Tendon Repair (Procedure)]] · [[Hand Splinting (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Flexor Tendon Laceration (Consult)]] · [[Hand Infection (Consult)]]
