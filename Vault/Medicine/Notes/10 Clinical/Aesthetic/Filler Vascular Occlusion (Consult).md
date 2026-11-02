@@ -18,6 +18,7 @@ source:
 attendings: []
 tags:
 - aesthetic/face
+long: "[[Filler Vascular Occlusion (Consult, Long Form)]]"
 ---
 ## Urgency
 - **Medical emergency**: intravascular filler can cause large areas of **skin necrosis** and **blindness**[^janis105]
@@ -81,6 +82,7 @@ tags:
 - Procedure note: product, site, timeline, hyaluronidase total dose, adjuncts, exams, ophthalmology involvement
 
 ## Related
+- Long form: [[Filler Vascular Occlusion (Consult, Long Form)]]
 - Procedures: [[Filler Injection (Procedure)]] · [[Neurotoxin Injection (Procedure)]]
 
 ## Sources
