@@ -24,6 +24,7 @@ source:
 attendings: []
 tags:
 - cmf/cranio
+long: "[[Cranioplasty (Procedure, Long Form)]]"
 ---
 ## Indications
 - Calvarial defect after **craniectomy** (trauma, malignant MCA infarct, infection), tumor resection, sterile resorption of a replaced bone graft, or congenital or acquired skull defect.[^gs37]
@@ -246,6 +247,7 @@ tags:
 - Syndrome of the trephined persisting while cranioplasty is delayed; ongoing headache or cognitive and motor decline that reverses after repair.[^st]
 
 ## Related
+- Long form: [[Cranioplasty (Procedure, Long Form)]]
 - Pathology: [[Craniosynostosis (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]]
 - Procedures: [[Hardware Removal (Procedure)]] · [[Posterior Vault Remodeling (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Consults: [[Scalp Laceration (Consult)]]
