@@ -102,7 +102,7 @@ short: "[[Flexor Tendon Laceration (Consult)]]"
 #### ED Management
 1. Document sensation (2PD) and perfusion before any block[^janis80]
 2. Irrigate; close skin; do not explore the sheath at the bedside
-3. Dorsal blocking splint (wrist flexed, MCPs flexed, IPs extended) to limit retraction[^janis80]
+3. Dorsal blocking splint to limit retraction[^janis80] (wrist and MCPs flexed, IPs extended [verify: angles per service])
 
 ## Medications
 - Tetanus; antibiotics for contaminated wounds or bites [verify: agent per protocol]
