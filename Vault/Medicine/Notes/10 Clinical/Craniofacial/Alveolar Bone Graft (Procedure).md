@@ -22,6 +22,7 @@ attendings:
 - Hoppe
 tags:
 - cmf/cleft
+long: "[[Alveolar Bone Graft (Procedure, Long Form)]]"
 ---
 ## Indications
 - Bony cleft of the maxillary alveolus; patent alveolar fistula, dental arch collapse, piriform rim deficiency, support of adjacent teeth, completion of orthodontic and prosthodontic habilitation.[^optech29]
@@ -222,6 +223,7 @@ tags:
 > Steps follow Dr. Hoppe's `OPNOTEAICBGTIPRHINOLIPREVISION`, so they already are his technique. Where Kirschner's chapter differs (e.g., 5-0 Vicryl on a P-2 for the nasal lining; opening the cartilaginous cap without elevating it), the difference is noted in the step. Nothing is recorded here yet.
 
 ## Related
+- Long form: [[Alveolar Bone Graft (Procedure, Long Form)]]
 - Pathology: [[Cleft Lip (Pathology)]] · [[Cleft Palate (Pathology)]] · [[Craniofacial Clefts (Pathology)]] · [[Craniosynostosis (Pathology)]]
 - Procedures: [[Bone Graft (Procedure)]] · [[Cleft Lip Repair (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 - Pre-reorganization version: [[Alveolar Bone Graft (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
