@@ -331,35 +331,8 @@ long: "[[Nevus Sebaceus Excision (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Mark the lesion and the margin | | |
-| 2. Design the ellipse and the reconstruction | | |
-| 3. Anesthetize and prep | | |
-| 4. Incise parallel to the follicles | | |
-| 5. Excise full thickness to the galea | | |
-| 6. Orient and send the specimen | | |
-| 7. Obtain hemostasis | | |
-| 8. Undermine in the subgaleal plane | | |
-| 9. Score the galea if still tight | | |
-| 10. Choose the closure: Climb the Ladder | | |
-| 11. Close the galea | | |
-| 12. Close the skin | | |
-| 13. Dress and document | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
+- **8 Undermine** · Humphries: subcutaneous level (scalp plane unconfirmed)
+- **12 Skin closure** · Humphries: all-Monocryl; Mastisol + Steri-Strips (scalp unconfirmed)
 
 ### Dr. Humphries
 #### 2026-09-26

@@ -125,19 +125,24 @@ Free flap compromise (flap check) · Postoperative hematoma (breast, face) · Hi
 - Every procedure short form has three new places for you to write:
 	- `## Personal Prep` (before Setup): a blank checklist for your own to-dos before the case
 	- `#### Postop Plan` (in Postop, before Outcomes): a blank `text` code block; Obsidian shows a copy button, so you can paste it straight into the note or orders
-	- `### By Step` (top of Attending Preferences): a table with a row for each setup item (positioning, prep and drape, markings, antibiotics, anesthesia and local, tourniquet, equipment and implants), every numbered step (`A1.` = track A, step 1), and closure items (deep closure, skin closure, drains, dressing, splint, postop orders); columns are Hoppe, Humphries, and the page's other attendings. Add a column for a new attending. The dated `### Dr. Name` entries stay below it for detail
+	- `### By Step` (top of Attending Preferences): a list of only the steps an attending does differently, one line each: `- **A12 Closure** · Davis: 3-0 PDS + 4-0 Monocryl, no drain`. Pages with no recorded preferences have none. The dated `### Dr. Name` entries stay below it for detail (replaced the original blank step × attending table; see Phase 10b)
 - Long forms embed all three, so you only ever edit the short form
 - Craniofacial skeletal cases have `- [ ] Print CT head/face with 3D reconstructions, all views` in Personal Prep: Cranioplasty, Facial Fracture ORIF, Mandible ORIF and MMF, Nasal Fracture Reduction, Orbital Floor Repair, Posterior Vault Remodeling, ZMC Fracture ORIF, Alveolar Bone Graft, Dermoid Cyst Excision, Fibula Free Flap, Scapular Free Flap
-- `tools/vault-reorg/add_case_sections.py` adds the sections to any procedure page that lacks them (`longform.py link` runs it); templates, instructions (01, 02, 03), and both skills updated; intake writes attending preferences into the By Step table as well as the dated entry
+- `tools/vault-reorg/add_case_sections.py` adds the sections to any procedure page that lacks them (`longform.py link` runs it); templates, instructions (01, 02, 03), and both skills updated; intake writes attending preferences into the By Step list as well as the dated entry
 - Facelift short form rewritten for detail: 11 steps (incision design by region, flap plane and extent, SMAS flap, SMASectomy, plication, neck, drains, closure order with sutures), fuller setup, postop protocol, complications (OpTech P1-42); misplaced Pitfalls facts moved to Anatomy, Preop, and Outcomes. The long form adds the full deep-plane track
 - Coronal (stealth) incision tracks in the Posterior Vault Remodeling, Facial Fracture ORIF, and ZMC Fracture ORIF long forms: zigzag design and why, placement, hair, local, cutting in segments, edge bleeding without alopecia, planes, frontal branch anatomy, closure and galeal scoring (OpTech P2-01, P2-03, P2-04, P2-05, P2-46, P2-56, P2-57, P2-61; Ellis Ch 6)
 - Deeper step-by-step technique in the thinnest long forms: Liposuction, Reverse Sural Flap, Otoplasty, Brachioplasty, Radial Forearm Free Flap, Latissimus Dorsi Flap, Orbital Floor Repair, Paramedian Forehead Flap
 - `longform.py merge` accepts `## Section !prepend` to put a track first
 
+## Phase 10b: By Step as a List
+- The 96 By Step tables (all blank, ~3,300 lines) are gone; By Step is now a list of only the steps with an attending preference, one line per attending per step, in case order
+- Filled from the existing dated entries on the 21 pages that have them (87 lines); the dated `### Dr. Name` entries are unchanged
+- Template (`cProcedure`), `02 Page Standard`, `03 Note Intake`, both skills, `add_case_sections.py` (no longer adds a table), and `verify_page.py` (warns when a page has dated entries but no By Step list, or a line breaks the format) updated
+
 ## Not Done Yet
 - Correction to the Phase 1 report: `verify_page.py` did exist; my listing was truncated
 - 190 `[verify]` flags open on short forms (249 on long forms, which repeat the short-form flags and add their own)
-- Personal Prep, Postop Plan, and the By Step tables are blank for you to fill; existing dated attending entries were not copied into the tables
+- Personal Prep and Postop Plan are blank for you to fill
 
 ## Manual Steps
 1. **Bring the changes over** (pick one; the export zip's `IMPORT.md` has the same steps)

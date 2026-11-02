@@ -297,37 +297,9 @@ long: "[[ZMC Fracture ORIF (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Baseline eye check and protection | | |
-| 2. Mark and infiltrate | | |
-| 3. Upper buccal sulcus: ZM Buttress | | |
-| 4. Lateral orbit: FZ and Z-S Sutures | | |
-| 5. Lower lid: Infraorbital Rim and Floor (when Needed) | | |
-| 6. Mobilize the segment | | |
-| 7. Disimpact and reduce | | |
-| 8. Provisional fixation at FZ | | |
-| 9. Confirm three-dimensional reduction | | |
-| 10. Definitive fixation | | |
-| 11. Zygomatic arch | | |
-| 12. Explore and reconstruct the orbital floor | | |
-| 13. Confirm reduction | | |
-| 14. Resuspend and close | | |
-| 15. Emergence and eye check | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
+- **8 Fixation order** · Humphries: FZ curved plate first, then infraorbital rim, then ZM L-plate
+- **13 Confirm reduction** · Humphries: routine intraoperative CT
+- **14 Closure** · Humphries: orbicularis 5-0 Vicryl; skin running locking 5-0 Prolene; intraoral 3-0 Vicryl + running 4-0 chromic
 
 ### Dr. Humphries
 #### 2026-09-26

@@ -258,48 +258,6 @@ long: "[[Posterior Vault Remodeling (Procedure, Long Form)]]"
 - Positioning injuries (prone: eyes, pressure points). **Management:** prevention; ophthalmology review.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: PVDO** | | |
-| A1. Open the coronal incision | | |
-| A2. Undermine the posterior scalp | | |
-| A3. Expose the low occiput subperiosteally | | |
-| A4. Mark the osteotomy | | |
-| A5. Neurosurgery performs the vault osteotomy | | |
-| A6. Barrel-stave the low occiput | | |
-| A7. Bring in the distractors | | |
-| A8. Fix the baseplates | | |
-| A9. Set the vector | | |
-| A10. Test-activate, then reset | | |
-| A11. Irrigate and drain | | |
-| A12. Close | | |
-| **Steps: Open PVR** | | |
-| B1. Position and incise | | |
-| B2. Osteotomize with neurosurgery | | |
-| B3. Remodel and expand | | |
-| B4. Hemostasis and dura | | |
-| B5. Close | | |
-| **Steps: Distractor Removal: OPNOTEPVDOREMOVAL** | | |
-| C1. Infiltrate | | |
-| C2. Expose the right distractor | | |
-| C3. Remove the device | | |
-| C4. Inspect the regenerate and close | | |
-| C5. Repeat on the left; reconcile | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > Tracks A and C follow Dr. Hoppe's own templates (`OPNOTEPVDO`, `OPNOTEPVDOREMOVAL`), so there is nothing to record as a deviation. `CKPOCPVR` is a resident post-operative note; its protocol is in [[#Postop]].
 

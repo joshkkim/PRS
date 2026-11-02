@@ -210,52 +210,6 @@ long: "[[Line Removal (Procedure, Long Form)]]"
 - Site infection → erythema/discharge at the healing tract. *Mgmt:* local care; antibiotics if cellulitis.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: Chest tube** | | |
-| A1. Confirm readiness | | |
-| A2. Prepare the system | | |
-| A3. Free the tube | | |
-| A4. Coach the breath | | |
-| A5. Pull | | |
-| A6. Occlude | | |
-| A7. Inspect and image | | |
-| **Steps: Jackson-Pratt drain** | | |
-| B1. Confirm readiness | | |
-| B2. Release suction | | |
-| B3. Cut the securing suture | | |
-| B4. Test that it slides | | |
-| B5. Pull | | |
-| B6. Inspect | | |
-| B7. Dress | | |
-| **Steps: Epicardial pacing wires** | | |
-| C1. Confirm readiness | | |
-| C2. Free the wires | | |
-| C3. Pull | | |
-| C4. If a wire will not come | | |
-| C5. Monitor | | |
-| **Steps: Central venous catheter** | | |
-| D1. Confirm it is no longer needed | | |
-| D2. Position | | |
-| D3. Free the catheter | | |
-| D4. Withdraw on exhalation or Valsalva | | |
-| D5. Occlude | | |
-| D6. Inspect the catheter | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > `CKCTREMOVAL` (resident chest-tube removal note: off suction, sutures removed, pulled at end-expiration, occlusive dressing immediately, CXR ordered; Xeroform, 4×4, Tegaderm) is distilled into the chest-tube Steps rather than attributed here.
 

@@ -252,50 +252,6 @@ long: "[[VRAM Flap (Procedure, Long Form)]]"
 > On postoperative **CT of the abdomen/pelvis**, the transposed **VRAM muscle can be misread as a pelvic hematoma/collection**; correlate with the operative note before intervening.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: Inferiorly Based VRAM (Perineum)** | | |
-| A1. Open with the fascial-sparing laparotomy | | |
-| A2. Enter the peritoneum and protect the muscle | | |
-| A3. Assess the defect | | |
-| A4. Design the paddle | | |
-| A5. Isolate the paddle | | |
-| A6. Incise the lateral anterior sheath | | |
-| A7. Free the posterior surface | | |
-| A8. Divide the muscle cranially | | |
-| A9. Free the pedicle | | |
-| A10. Transpose into the pelvis | | |
-| A11. Drain the pelvis | | |
-| A12. Inset | | |
-| A13. Close the donor site | | |
-| A14. Dress and hand back | | |
-| **Steps: Superiorly Based Rectus (Chest)** | | |
-| B1. Design | | |
-| B2. Incise | | |
-| B3. Spare fascia | | |
-| B4. Raise the muscle | | |
-| B5. Identify both pedicles | | |
-| B6. Divide inferiorly | | |
-| B7. Muscle-only variant | | |
-| B8. Transfer | | |
-| B9. Supercharge if needed | | |
-| B10. Inset | | |
-| B11. Close the donor site | | |
-| B12. Drain | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[VRAM Flap (Procedure, Long Form)]]

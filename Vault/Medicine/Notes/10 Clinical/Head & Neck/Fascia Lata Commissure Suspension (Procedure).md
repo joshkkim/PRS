@@ -353,40 +353,6 @@ The most common construct uses **three strips or three arms of a single strip**:
 - Compromise of a future ALT flap from the harvested thigh; a planning complication rather than a surgical one; ask the question before you choose the side.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Mark the vectors: Patient Seated Upright | | |
-| 2. Infiltrate | | |
-| 3. Expose the fascia lata | | |
-| 4. Harvest the strip | | |
-| 5. Close the donor site | | |
-| 6. Prepare the graft | | |
-| 7. Expose the origin: Deep Temporal Fascia | | |
-| 8. Expose the insertion points | | |
-| 9. Tunnel from the temple to the commissure | | |
-| 10. Anchor the modiolus arm | | |
-| 11. Anchor the mid-lip and alar-base arms | | |
-| 12. Tension the construct | | |
-| 13. Fix the origin | | |
-| 14. Final inspection | | |
-| 15. Close and dress | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > `SmartPhrases.pdf` contains **no attending-labeled static-suspension, fascia lata, or facial reanimation operative phrase**. `HUMPHRIESFACIALNERVE` is an evaluation template (in [[#Setup]]), not an operative preference. Service facial soft-tissue habits previously listed here (`CFOPBROWBLEPH`, `OPNOTELOCALFLAP`, `AEOPLESIONEXCISION`) are resident dictations: folded into [[#Setup]] and [[#Steps]].
 

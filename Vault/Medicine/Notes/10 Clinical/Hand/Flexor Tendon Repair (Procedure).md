@@ -140,36 +140,6 @@ long: "[[Flexor Tendon Repair (Procedure, Long Form)]]"
 | Bowstringing | Prominence, weak flexion | Pulley reconstruction |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Incision | | |
-| 2. Open the sheath between pulleys (C-pulley windows); vent A2 or A4 only… | | |
-| 3. Retrieve the proximal end | | |
-| 4. Core suture | | |
-| 5. Epitendinous running suture, 2–3 mm bites; adds 10–50% strength | | |
-| 6. Test glide through the pulleys; WALANT: active flexion and extension,… | | |
-| 7. Zone I stump <7–10 mm: tendon-to-bone (pull-out over dorsal button wit… | | |
-| 8. Zone I: irrigate the DIP and repair the volar plate if open | | |
-| 9. Zone IV: repair the TCL (step-lengthen if tight) to prevent bowstringi… | | |
-| 10. Repair digital nerves and arteries | | |
-| 11. Close skin; dorsal blocking splint | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Flexor Tendon Repair (Procedure, Long Form)]]

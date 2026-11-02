@@ -175,33 +175,7 @@ long: "[[Postauricular Mass Excision (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Mark the incision | | |
-| 2. Infiltrate local | | |
-| 3. Incise | | |
-| 4. Find the plane on the cyst wall | | |
-| 5. Dissect circumferentially | | |
-| 6. Protect the great auricular nerve | | |
-| 7. Check for a tract | | |
-| 8. Remove en bloc | | |
-| 9. Irrigate and obtain hemostasis | | |
-| 10. Close the dead space and deep layer | | |
-| 11. Close the skin and dress | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
+- **3–5 Incise and dissect** · Humphries: skin only, then blunt dissection to the mass, not cautery
 
 ### Dr. Humphries
 #### 2026-09-26

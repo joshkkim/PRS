@@ -128,29 +128,6 @@ long: "[[Neurotoxin Injection (Procedure, Long Form)]]"
 *Sources:* [^janis104]
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: Glabella (Botox units)** | | |
-| A1. Five points, 4 U each = 20 U: procerus, two medial corrugators, two la… | | |
-| **Steps: Forehead** | | |
-| B1. Five points, 4 U each (20 U) with glabella (total 40 U) | | |
-| B2. Stay below the upper frontalis limit (1 cm above the top line) and ≥2… | | |
-| **Steps: Lateral Canthal Lines** | | |
-| C1. Three points per side, 4 U each (24 U total), first 1.5–2 cm lateral t… | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Neurotoxin Injection (Procedure, Long Form)]]

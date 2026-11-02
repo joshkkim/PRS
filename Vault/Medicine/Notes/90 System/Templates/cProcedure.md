@@ -49,27 +49,7 @@ tags: []
 ## Complications
 
 ## Attending Preferences
-### By Step
-%% One row per setup item, numbered step, and closure item; one column per attending. Add a column for a new attending. Dated detail goes under ### Dr. Name below %%
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
-
-%% ### Dr. Name → #### YYYY-MM-DD → "Step n: what they do instead" %%
+%% ### By Step: one line per step or setup item an attending does differently; leave out steps with no preference. Format: - **A12 Closure** · Hoppe: 4-0 Monocryl SQ, no drain. Then ### Dr. Name → #### YYYY-MM-DD → "Step n, item: what they do instead" for the detail %%
 
 ## Related
 - Pathology:

@@ -275,37 +275,10 @@ long: "[[Hardware Removal (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Reconfirm the inventory and mark | | |
-| 2. Infiltrate and incise through the old scar | | |
-| 3. Dissect to the construct in a controlled plane | | |
-| 4. Unroof and expose every screw head | | |
-| 5. Remove the screws | | |
-| 6. Lift the plate, or liberate the device | | |
-| 7. Wires, K-wires, and pins | | |
-| 8. Manage the stripped or buried screw: Expect at Least One | | |
-| 9. Cultures, debridement, and dead space: Infected Fields | | |
-| 10. Assess the bone before you close | | |
-| 11. Refix or accept the defect | | |
-| 12. Reconcile the count: The Safety Step | | |
-| 13. Irrigate, hemostasis, closure | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
+- **3 Dissect to the construct** · Hoppe: distractors: scalp elevated bluntly
+- **6 Liberate the device** · Hoppe: periosteal elevator, distractor removed whole with a needle driver
+- **10 Assess the bone** · Hoppe: documents the regenerate on each side before closing
+- **13 Scalp closure** · Hoppe: Surgiflo; 3-0 Vicryl galea, 4-0 plain gut skin; head wrap; no drain
 
 ### Dr. Hoppe
 #### 2026-09-19

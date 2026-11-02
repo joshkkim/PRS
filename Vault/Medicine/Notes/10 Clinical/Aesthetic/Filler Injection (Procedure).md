@@ -113,29 +113,6 @@ long: "[[Filler Injection (Procedure, Long Form)]]"
 | Herpes reactivation | Vesicles | Antivirals; prophylaxis[^janis105] |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Mark targets; prep | | |
-| 2. Choose depth by area (supraperiosteal for cheek and chin; subcutaneous… | | |
-| 3. Needle or cannula; cannulas may be safer in deeper planes | | |
-| 4. Inject slowly, small aliquots, low pressure; techniques: linear thread… | | |
-| 5. Watch the skin continuously for blanching or livedo; stop at once if s… | | |
-| 6. Mold gently; ice | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Filler Injection (Procedure, Long Form)]]

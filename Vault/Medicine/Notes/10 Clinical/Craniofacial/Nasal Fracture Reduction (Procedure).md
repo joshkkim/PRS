@@ -215,35 +215,9 @@ long: "[[Nasal Fracture Reduction (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Examine the septum first | | |
-| 2. Drain a septal hematoma if present | | |
-| 3. Topical vasoconstriction | | |
-| 4. Nasal block | | |
-| 5. Mark and measure | | |
-| 6. Reduce the depressed nasal bone | | |
-| 7. Push the contralateral bone in | | |
-| 8. Reduce the septum | | |
-| 9. Confirm the airway | | |
-| 10. Internal splints | | |
-| 11. External splint | | |
-| 12. Document | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
+- **4 Nasal block** · Humphries: 50:50 1% lidocaine with epi + 0.25% bupivacaine; GA with ETT
+- **10 Internal splints** · Humphries: bacitracin-coated Doyles, 2-0 Prolene to septum and each other
+- **11 External splint** · Humphries: Mastisol, Steri-Strips, thermoplastic splint, mustache dressing
 
 ### Dr. Humphries
 #### 2026-09-26

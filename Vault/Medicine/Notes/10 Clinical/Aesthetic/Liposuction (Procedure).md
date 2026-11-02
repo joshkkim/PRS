@@ -123,30 +123,6 @@ long: "[[Liposuction (Procedure, Long Form)]]"
 | Infection | Cellulitis; rare necrotizing infection | Antibiotics; debridement[^grabb75] |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Small access incisions in hidden locations; skin protectors | | |
-| 2. Infiltrate wetting solution slowly; wait for vasoconstriction (~7–10 m… | | |
-| 3. Stage II (UAL only): treat until loss of tissue resistance; cannula ke… | | |
-| 4. Aspirate in long radial, criss-crossing strokes from at least two acce… | | |
-| 5. Endpoints: final contour, symmetric pinch test, volume removed, blood… | | |
-| 6. SAFE variant: Separation (40% of time), Aspiration (40%), Fat equaliza… | | |
-| 7. Close or leave incisions open to drain; foam and compression garment | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Liposuction (Procedure, Long Form)]]

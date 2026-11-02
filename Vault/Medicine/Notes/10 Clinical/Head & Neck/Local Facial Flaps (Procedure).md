@@ -137,40 +137,6 @@ long: "[[Local Facial Flaps (Procedure, Long Form)]]"
 | Hematoma | Swelling, pain | Evacuate |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: Rhomboid (Limberg)** | | |
-| A1. Convert the defect to a rhombus with 60° and 120° angles [verify: angl… | | |
-| A2. Extend the short diagonal its own length; drop a parallel limb at 60° | | |
-| A3. Transpose; close the donor first (it carries the tension) | | |
-| **Steps: Bilobed (Zitelli)** | | |
-| B1. Pivot point lateral or medial to the defect; total rotation ~90–100° a… | | |
-| B2. First lobe the defect's size; second lobe smaller (half) | | |
-| B3. Wide undermining in the submuscular (nasalis) plane over perichondrium… | | |
-| B4. Excise the standing cone at the pivot; transpose; close the second-lob… | | |
-| **Steps: Banner** | | |
-| C1. Single transposition lobe based near the defect on the upper nose; myo… | | |
-| C2. Expect a standing cone at the pivot | | |
-| **Steps: Nasolabial** | | |
-| D1. Harvest from the nasolabial fold fat lateral to the crease; donor scar… | | |
-| D2. Transposition (one stage) or interpolated (divide pedicle at a second… | | |
-| D3. Preserve or recreate the alar-facial sulcus | | |
-| **Steps: V-Y Advancement** | | |
-| E1. Triangle with its base at the defect; incise skin only; release subcut… | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Local Facial Flaps (Procedure, Long Form)]]

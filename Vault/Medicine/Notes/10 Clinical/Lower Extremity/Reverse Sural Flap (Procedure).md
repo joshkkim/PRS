@@ -105,32 +105,6 @@ long: "[[Reverse Sural Flap (Procedure, Long Form)]]"
 - **82%** heal without flap-related complications (meta-analysis); higher rates with vascular comorbidity[^optechp7-15]
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Mark the pivot point (5 cm above the malleolus), the defect template,… | | |
-| 2. Incise the proximal skin island; identify and ligate the sural nerve,… | | |
-| 3. Elevate the island subfascially off the gastrocnemius toward the pivot | | |
-| 4. Raise the pedicle as a fasciocutaneous strip ≥2–3 cm wide (≥4 cm impro… | | |
-| 5. Rotate into the defect through an opened skin bridge (preferred) or a… | | |
-| 6. Close the donor primarily or with STSG; STSG over an adipofascial pedi… | | |
-| 7. Nonadherent dressings; posterior splint with a window for checks | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Reverse Sural Flap (Procedure, Long Form)]]

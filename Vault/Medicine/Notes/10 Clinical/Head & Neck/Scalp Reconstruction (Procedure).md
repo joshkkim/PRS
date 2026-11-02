@@ -322,33 +322,6 @@ A common and specific clinical problem; the wound that opens after excision or a
 - Local recurrence (oncologic): new nodularity or a non-healing area in the scar. **Management:** biopsy, restaging, re-excision, adjuvant radiotherapy.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries | McIntyre |
-|---|---|---|---|
-| **Setup** | | | |
-| Positioning | | | |
-| Prep & drape | | | |
-| Markings | | | |
-| Antibiotics | | | |
-| Anesthesia & local | | | |
-| Equipment & implants | | | |
-| **Steps** | | | |
-| 1. Marking | | | |
-| 2. Anesthesia and hemostasis of the field | | | |
-| 3. Excision or debridement | | | |
-| 4. Gaining laxity: In Escalating Order | | | |
-| 5. Local flap: Adjacent Tissue Transfer | | | |
-| 6. Managing the donor site and any bare bone | | | |
-| 7. Cranioplasty, if concomitant (Type IV) | | | |
-| 8. Closure | | | |
-| 9. Dressing | | | |
-| **Closure** | | | |
-| Deep closure | | | |
-| Skin closure | | | |
-| Drains | | | |
-| Dressing | | | |
-| Postop orders | | | |
-
 > [!note] Sourcing
 > No attending-labeled scalp-reconstruction op note exists in `SmartPhrases.pdf`. The service templates are built into [[#Steps]]; the `AE*` templates previously listed here under Dr. McIntyre are resident dictations, so they are service technique, not his preference. `HOPPELESION` (clinic evaluation) is in [[#Setup]].
 

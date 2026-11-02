@@ -262,35 +262,8 @@ long: "[[Tissue Expander Exchange (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries | Davis |
-|---|---|---|---|
-| **Setup** | | | |
-| Positioning | | | |
-| Prep & drape | | | |
-| Markings | | | |
-| Antibiotics | | | |
-| Anesthesia & local | | | |
-| Equipment & implants | | | |
-| **Steps** | | | |
-| 1. Confirm the plan against the markings | | | |
-| 2. Deflate the expander before opening | | | |
-| 3. Open through the scar and stair-step to the capsule | | | |
-| 4. Remove the device and all its parts | | | |
-| 5. Inspect the pocket and capsule | | | |
-| 6. Capsulotomy to open the pocket | | | |
-| 7. Capsulorrhaphy to close down the pocket | | | |
-| 8. Size and sit up | | | |
-| 9. Fat graft contour defects: Before the Implant Goes in | | | |
-| 10. Irrigate, re-glove, re-prep, place the implant no-touch | | | |
-| 11. Close in layers | | | |
-| 12. Non-breast expansion: Advance the Flap | | | |
-| 13. Explant for infection or exposure | | | |
-| **Closure** | | | |
-| Deep closure | | | |
-| Skin closure | | | |
-| Drains | | | |
-| Dressing | | | |
-| Postop orders | | | |
+- **10 Place the implant** · Davis: half-strength Betadine, Keller funnel
+- **11 Close** · Davis: capsule and dermis 3-0 PDS, 4-0 Monocryl subcuticular; Marcaine with epi; Mepilex Ag
 
 ### Dr. Davis
 #### 2026-09-26

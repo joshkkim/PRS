@@ -264,44 +264,19 @@ long: "[[Abdominoplasty and Panniculectomy (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries | Davis | McIntyre |
-|---|---|---|---|---|
-| **Setup** | | | | |
-| Positioning | | | | |
-| Prep & drape | | | | |
-| Markings | | | | |
-| Antibiotics | | | | |
-| Anesthesia & local | | | | |
-| Equipment & implants | | | | |
-| **Steps: Traditional Abdominoplasty** | | | | |
-| A1. Tumesce and liposuction (as planned) | | | | |
-| A2. Make the low transverse incision | | | | |
-| A3. Elevate the flap to the umbilicus | | | | |
-| A4. Isolate the umbilicus | | | | |
-| A5. Confirm the resection will close | | | | |
-| A6. Undermine to the xiphoid and costal margins | | | | |
-| A7. Plicate the diastasis | | | | |
-| A8. Place progressive-tension sutures | | | | |
-| A9. Flex, advance, and resect | | | | |
-| A10. Place drains | | | | |
-| A11. Inset the umbilicus | | | | |
-| A12. Close in layers | | | | |
-| A13. Dress | | | | |
-| **Steps: Panniculectomy (± Hernia Repair)** | | | | |
-| B1. Incise the lower line | | | | |
-| B2. Elevate the pannus | | | | |
-| B3. Manage the umbilicus | | | | |
-| B4. Hernia repair (if indicated) | | | | |
-| B5. Mark and resect the upper line | | | | |
-| B6. Drain | | | | |
-| B7. Inset the umbilicus (if transposed) | | | | |
-| B8. Close and dress | | | | |
-| **Closure** | | | | |
-| Deep closure | | | | |
-| Skin closure | | | | |
-| Drains | | | | |
-| Dressing | | | | |
-| Postop orders | | | | |
+- **Setup** · McIntyre: ChloraPrep; inverted-T marking with a hernia repair
+- **A1 Liposuction** · Davis: tumesce flanks and linea alba; subdermal PAL of the central upper abdomen
+- **A6 Undermining** · Davis: to subxiphoid and costal margins; mons pexy with 2-0 Vicryl
+- **A7 Plication** · Davis: bed flexed 30°; looped #1 PDS + #1 nylon figure-of-eights
+- **A9–A11 Closure setup** · Davis: towel clamps; oval umbilicus, 3-0 Vicryl + 4-0 plain gut; 2-0 Vicryl PTS
+- **A10 Drains** · Davis: one 19 Fr JP, right flank
+- **A12 Closure** · Davis: 2-0 Vicryl Scarpa’s and dermis, running 3-0 Monocryl subcuticular
+- **B2 Elevation** · McIntyre: minimal undermining; perforators doubly ligated with 2-0 Vicryl
+- **B2–B7 Panniculectomy** · Davis: limited undermining; transposes umbilicus; 2-0 Vicryl PTS; one 19 Fr JP; silver Mepilex; TAP block
+- **B3 Umbilicus** · McIntyre: with hernia repair: superior stalk divided, ICG/SPY perfusion check
+- **B5 Resection** · McIntyre: flexed, redraped, serial bisection
+- **B6 Drains** · McIntyre: two #15 JP tunneled laterally
+- **B8 Closure** · McIntyre: vertical 2-0 Vicryl + running 2-0 V-Loc; horizontal 2-0 Vicryl + 3-0 Biosyn; umbilicus 5-0 nylon
 
 ### Dr. Davis
 #### 2026-09-26

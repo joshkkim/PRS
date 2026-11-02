@@ -241,41 +241,6 @@ long: "[[Digital Nerve Repair (Procedure, Long Form)]]"
 - Ischemia with combined artery injury → cold, pale finger. *Mgmt:* re-explore, revascularize.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries | Arnold |
-|---|---|---|---|
-| **Setup** | | | |
-| Positioning | | | |
-| Prep & drape | | | |
-| Markings | | | |
-| Antibiotics | | | |
-| Anesthesia & local | | | |
-| Tourniquet | | | |
-| Equipment & implants | | | |
-| **Steps** | | | |
-| 1. Exsanguinate and inflate the tourniquet | | | |
-| 2. Extend the laceration | | | |
-| 3. Inventory every injured structure | | | |
-| 4. Repair deep structures first | | | |
-| 5. Mobilize the nerve ends | | | |
-| 6. Debride the ends to healthy fascicles | | | |
-| 7. Control epineurial bleeding | | | |
-| 8. Align | | | |
-| 9. Place the two stay sutures | | | |
-| 10. Complete the coaptation | | | |
-| 11. Test the repair through motion | | | |
-| 12. Bridge a gap that will not close | | | |
-| 13. Reinforce if the repair is unstable | | | |
-| 14. Manage an unrepairable proximal stump | | | |
-| 15. Close and splint | | | |
-| **Closure** | | | |
-| Deep closure | | | |
-| Skin closure | | | |
-| Drains | | | |
-| Dressing | | | |
-| Splint | | | |
-| Postop orders | | | |
-
 > [!note] Sourcing
 > `AEOPNERVETENDON` (forearm wound exploration with FCR, radial nerve branch, and RPNI; Dr. Arnold present for the critical portions) is a resident (Elver) dictation. Its technique: 250 mmHg tourniquet, extending the incision, trimming to bleeding fascicles, interrupted 8-0 nylon epineurial repair of a larger branch, RPNI with two thin muscle sheets and 4-0 Monocryl, 10 mL 0.25% Marcaine with epinephrine, 3-0 Monocryl deep / 4-0 nylon skin, dorsal blocking splint to the fingertips; is distilled into Steps 1, 2, 6, 14, and 15 rather than attributed here.
 

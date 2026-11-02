@@ -124,35 +124,6 @@ long: "[[Fibula Free Flap (Procedure, Long Form)]]"
 | Donor: ankle instability, FHL contracture (clawed great toe), graft loss | | Therapy; release; regraft |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Mark fibular head, lateral malleolus, posterior border of the fibula;… | | |
-| 2. Skin paddle centered on the septum over the distal half to two-thirds | | |
-| 3. Incise anteriorly; dissect suprafascially then subfascially over the l… | | |
-| 4. Identify perforators in the septum; elevate the peronei off the fibula… | | |
-| 5. Open the anterior compartment; incise the interosseous membrane | | |
-| 6. Osteotomize proximally and distally (leaving 4 cm and 6 cm) | | |
-| 7. Rotate the bone; dissect the peroneal pedicle up to the tibioperoneal… | | |
-| 8. Inset: osteotomize to shape (segments ≥2–3 cm); fix to plate; position… | | |
-| 9. Anastomose (facial artery, superior thyroid; IJ branches or EJ) | | |
-| 10. Donor: close; STSG if the paddle is >4 cm wide; posterior splint | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Fibula Free Flap (Procedure, Long Form)]]

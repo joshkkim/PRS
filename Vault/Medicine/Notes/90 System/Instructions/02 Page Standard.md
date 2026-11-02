@@ -95,25 +95,21 @@ What "complete" means for a long form:
 ```markdown
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries | Davis |
-|---|---|---|---|
-| **Setup** | | | |
-| Positioning | Prone, horseshoe | | |
-| … | | | |
-| **Steps: Open Release** | | | |
-| A1. Mark the incision | | | |
-| **Closure** | | | |
-| Skin closure | | 4-0 Monocryl | |
-| Drains | | 15 Fr Blake | |
+- **Setup** · Hoppe: bed turned 180°
+- **Positioning** · Davis: prone, horseshoe
+- **4 Fixation** · Hoppe: 1.5 mm plate at the ZM buttress
+- **12 Skin closure** · Humphries: 4-0 Monocryl SQ
+- **12 Skin closure** · Davis: 5-0 fast gut
 ### Dr. Hoppe
 #### 2026-11-05
-- Step 4: 1.5 mm plate at the ZM buttress instead of 2.0
+- Step 4, fixation: 1.5 mm plate at the ZM buttress instead of 2.0
 - Setup: wants the bed turned 180°
 #### 2026-09-27
 - …
 ```
-- Procedure pages open with `### By Step`: rows are the setup items (Positioning, Prep & drape, Markings, Antibiotics, Anesthesia & local, Tourniquet, Equipment & implants), every numbered step (`A1.` = track A step 1), and closure items (Deep closure, Skin closure, Drains, Dressing, Splint, Postop orders); columns are Hoppe, Humphries and the page's other attendings
-- A cell holds the short version ("4-0 Monocryl SQ"); the dated bullet under `### Dr. Name` holds the detail and the source date. Add a column for a new attending; regenerate rows after renumbering steps (`tools/vault-reorg/add_case_sections.py` adds a table only where none exists)
+- `### By Step` (procedures; top of the section) is a list, not a table: one line per attending per step or setup item that differs from the page, in case order (Setup and setup items, then steps, then closure and postop). Leave out every step with no preference; no `### By Step` at all when there are none
+- Line format: `- **<Step> <label>** · <Attending>: <short version>`. Step is the page's number (`4`, `A12` for track A step 12, `A6–A8` for a range) or a setup/closure item (Setup, Positioning, Markings, Antibiotics, Tourniquet, Drains, Dressing, Splint, Postop orders); label is 1–4 words. Two attendings on one step get two lines
+- The By Step line is the short version ("4-0 Monocryl SQ, no drain"); the dated bullet under `### Dr. Name` holds the detail and the source date. Renumber By Step lines when the steps are renumbered
 - One `###` per attending, alphabetical; one `####` per date, newest first
 - Each bullet names the step or setup item it changes
 - Update the `attendings` property when adding a new attending

@@ -256,36 +256,6 @@ long: "[[Cranioplasty (Procedure, Long Form)]]"
 - Syndrome of the trephined persisting while cranioplasty is delayed; ongoing headache or cognitive and motor decline that reverses after repair.[^st]
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Design the incision | | |
-| 2. Incise | | |
-| 3. Elevate the scalp (pericranial onlay) | | |
-| 4. Leave the temporalis on the dura | | |
-| 5. Expose the bony margin | | |
-| 6. Trial and contour the implant | | |
-| 7. Place dural tack-up sutures | | |
-| 8. Fix the implant | | |
-| 9. Augment the scalp | | |
-| 10. Hemostasis and drain | | |
-| 11. Close the galea | | |
-| 12. Close the skin | | |
-| 13. Dress | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Cranioplasty (Procedure, Long Form)]]

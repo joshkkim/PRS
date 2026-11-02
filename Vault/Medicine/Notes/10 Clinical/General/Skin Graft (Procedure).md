@@ -283,37 +283,11 @@ long: "[[Skin Graft (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Assess the bed | | |
-| 2. Prepare the bed | | |
-| 3. Measure the defect and plan the harvest | | |
-| 4. Infiltrate the donor | | |
-| 5. Set and check the dermatome | | |
-| 6. Harvest the STSG | | |
-| 7. Mesh or pie-crust | | |
-| 8. Harvest an FTSG (alternative) | | |
-| 9. Close the FTSG donor | | |
-| 10. Inset the graft | | |
-| 11. Check for hematoma before the last sutures | | |
-| 12. Bolster | | |
-| 13. Dress the donor | | |
-| 14. Immobilize | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
+- **2 Prepare the bed** · Humphries: pediatric: sharp debridement, cautery + topical epi, edges advanced with 3-0 PDS
+- **5 Thickness** · Humphries: pediatric: 0.010″
+- **10 Inset** · Humphries: 3-0 chromic + fibrin glue
+- **12 Bolster** · Humphries: Nterface under a silver VAC sponge
+- **13 Donor** · Humphries: Mepilex Ag
 
 ### Dr. Humphries
 #### 2026-09-26

@@ -116,31 +116,6 @@ long: "[[Orbital Floor Repair (Procedure, Long Form)]]"
 | Implant infection or extrusion | Swelling, drainage | Remove |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Baseline forced duction test | | |
-| 2. Incision | | |
-| 3. Incise periosteum on the anterior face of the rim (below the arcus mar… | | |
-| 4. Subperiosteal dissection along the floor; free herniated tissue and mu… | | |
-| 5. Identify the posterior ledge all around the defect | | |
-| 6. Shape the implant slightly larger than the defect; place it on the pos… | | |
-| 7. Repeat forced ductions; check globe position | | |
-| 8. Close periosteum with 3-0 or 4-0 Vicryl; resuspend orbicularis lateral… | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Orbital Floor Repair (Procedure, Long Form)]]

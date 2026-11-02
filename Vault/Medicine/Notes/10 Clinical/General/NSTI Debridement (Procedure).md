@@ -273,39 +273,10 @@ long: "[[NSTI Debridement (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Confirm the diagnosis through a test incision | | |
-| 2. Extend the incision along the disease | | |
-| 3. Excise necrotic skin and subcutaneous fat | | |
-| 4. Excise necrotic fascia | | |
-| 5. Assess and debride muscle; release compartments | | |
-| 6. Identify and protect neurovascular structures | | |
-| 7. Send cultures | | |
-| 8. Irrigate | | |
-| 9. Hemostasis | | |
-| 10. Temporize: No Primary Closure | | |
-| 11. Planned re-look every 24–48 h | | |
-| 12. Prepare the wound bed for reconstruction | | |
-| 13. Dermal template (Integra) over a poor or undermined bed | | |
-| 14. Split-thickness skin graft onto the vascularized bed | | |
-| 15. Flap for exposed bone, tendon without paratenon, joint, or hardware | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
+- **7–8 Cultures and irrigation** · Humphries: pre- and post-debridement cultures; 3 L low pressure
+- **8 Irrigate** · Hoppe: pulse lavage, saline + bacitracin
+- **9 Hemostasis** · Humphries: cautery + topical epinephrine
+- **14 STSG** · Humphries: pediatric: 0.010″, 1:1.5 mesh, 3-0 chromic + fibrin glue; Nterface + silver VAC; Mepilex Ag donor
 
 ### Dr. Hoppe
 #### 2026-09-26

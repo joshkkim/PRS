@@ -304,38 +304,6 @@ The timing split is not arbitrary; it is the best-supported decision in this who
 Presentations carried from the earlier version of this page; osteomyelitis and extrusion listed by Operative Techniques Ch. 33.[^optech533][^adapa]
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Huddle with the spine team | | |
-| 2. Excise the wound | | |
-| 3. Debride around the construct | | |
-| 4. Culture and irrigate | | |
-| 5. Decide on the hardware and on staging | | |
-| 6. Raise the skin flaps | | |
-| 7. Find the lateral border | | |
-| 8. Incise the thoracolumbar fascia laterally | | |
-| 9. Dissect the medial and deep surfaces | | |
-| 10. Unfold the muscle | | |
-| 11. Debride the medial edges | | |
-| 12. Protect the dura and the prominences | | |
-| 13. Approximate the muscles in the midline | | |
-| 14. Drain and quilt | | |
-| 15. Close the skin | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Paraspinous Flap (Procedure, Long Form)]]

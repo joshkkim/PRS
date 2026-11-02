@@ -3,7 +3,7 @@
   longform.py scaffold "<short page path>"          -> creates Long Form/<Title> (<Type>, Long Form).md from the short page
   longform.py merge "<long page path>" additions.md  -> appends (or with '## Section !replace' replaces, '## Section !prepend' puts first) sections; adds footnote defs + sources
   longform.py link "<short page path>"              -> sets long: property and Related link on the short page;
-                                                       procedures: adds Personal Prep / Postop Plan / By Step and their long-form embeds
+                                                       procedures: adds Personal Prep / Postop Plan / Attending Preferences and their long-form embeds
 Run from anywhere; texts.py is used to title chapters for auto footnotes.
 """
 import functools

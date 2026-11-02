@@ -197,36 +197,6 @@ long: "[[Supercharged Jejunal Flap (Procedure, Long Form)]]"
 - Salvage after conduit loss: end cervical esophagostomy and ligation of the distal remnant, feeding by gastrostomy or jejunostomy, and a later second attempt in select patients.[^grabb43]
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Prepare the recipient vessels first | | |
-| 2. Open the abdomen and map the mesentery | | |
-| 3. Divide the jejunum proximally | | |
-| 4. Release the mesentery for length | | |
-| 5. Divide distally and restore continuity | | |
-| 6. Route the conduit | | |
-| 7. Supercharge: Arterial Anastomosis | | |
-| 8. Supercharge: Venous Anastomosis | | |
-| 9. Confirm perfusion | | |
-| 10. Proximal enteric anastomosis | | |
-| 11. Create the monitor segment | | |
-| 12. Distal (jejunogastric) anastomosis | | |
-| 13. Feeding access, drains, closure | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Supercharged Jejunal Flap (Procedure, Long Form)]]

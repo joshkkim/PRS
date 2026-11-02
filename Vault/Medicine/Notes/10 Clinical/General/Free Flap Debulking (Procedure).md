@@ -320,34 +320,6 @@ Debulking is a category, not a diagnosis. Name the specific problem first:
 - Donor-site problems from fat grafting; contour irregularity, seroma; usually minor.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Marking (patient upright and awake) | | |
-| 2. Infiltration | | |
-| 3. Access | | |
-| 4. Debulk: Direct Excision | | |
-| 5. Debulk: Suprafascial or Subcutaneous Thinning | | |
-| 6. Debulk: Liposuction | | |
-| 7. Adjunctive procedures in the same sitting | | |
-| 8. Assessment before closing | | |
-| 9. Closure and dressing | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > No attending-labeled debulking or revision op note exists in `SmartPhrases.pdf`. Service templates (`OPNOTELOCALFLAP`, `AEOPLESIONEXCISION`, `CFOPLESION`, `RISKSFREEFLAP`, `RISKSLIP`) are in [[#Steps]] and [[#Setup]]; `LSHHNFUSCAPULA` (Dr. Humphries' scapula follow-up template) is the revision-planning checklist in [[#Setup]].
 

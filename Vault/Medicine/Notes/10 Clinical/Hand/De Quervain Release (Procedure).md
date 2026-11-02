@@ -181,39 +181,6 @@ long: "[[De Quervain Release (Procedure, Long Form)]]"
 | Recurrence | Symptoms return | Reassess the differential (CMC arthritis, intersection syndrome, Wartenberg's) |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Mark | | |
-| 2. Anesthetize and exsanguinate | | |
-| 3. Incise the skin | | |
-| 4. Find the nerve before anything else | | |
-| 5. Retract the right way | | |
-| 6. Expose the first compartment | | |
-| 7. Release on the dorsal edge | | |
-| 8. Inspect the tendons | | |
-| 9. Find and release the EPB subcompartment | | |
-| 10. Test the release | | |
-| 11. Manage instability | | |
-| 12. Close | | |
-| 13. Splint | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > No de Quervain's release phrase in `SmartPhrases.pdf`. [verify with attending] incision (chevron, transverse, or longitudinal), tourniquet vs wide-awake, closure.
 

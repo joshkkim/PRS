@@ -241,51 +241,6 @@ Perforator preservation as the determinant of hemisoleus reliability: Pu.[^pumid
 | Amputation after failed salvage | — | Multidisciplinary decision |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps: Proximally Based Medial Hemisoleus** | | |
-| A1. Position and prep | | |
-| A2. Debride the wound first | | |
-| A3. Confirm the flap fits | | |
-| A4. Incise | | |
-| A5. Handle the great saphenous vein | | |
-| A6. Open the superficial posterior compartment | | |
-| A7. Free the distal muscle from the Achilles | | |
-| A8. Free the deep surface | | |
-| A9. Split the muscle | | |
-| A10. Manage the perforators | | |
-| A11. Repair the donor tendon | | |
-| A12. Rotate and inset | | |
-| A13. Drain and close the access incision | | |
-| A14. Skin graft the muscle | | |
-| A15. Bolster and immobilize | | |
-| **Steps: Reversed Medial Hemisoleus** | | |
-| B1. Confirm the indication | | |
-| B2. Image the perforators | | |
-| B3. Position, prep, debride | | |
-| B4. Expose the soleus | | |
-| B5. Identify the pivot perforator | | |
-| B6. Divide proximally | | |
-| B7. Limit perforator division | | |
-| B8. Turn over and inset | | |
-| B9. Graft immediately | | |
-| B10. Bolster, immobilize, elevate | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Soleus Flap (Procedure, Long Form)]]

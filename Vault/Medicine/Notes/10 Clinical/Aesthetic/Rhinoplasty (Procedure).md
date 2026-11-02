@@ -361,36 +361,11 @@ long: "[[Rhinoplasty (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Anesthetize and vasoconstrict | | |
-| 2. Make the open-approach incisions | | |
-| 3. Deglove the nose in the correct plane | | |
-| 4. Approach the septum and harvest cartilage | | |
-| 5. Reduce the dorsum (component hump reduction) | | |
-| 6. Reconstruct the middle vault | | |
-| 7. Perform osteotomies | | |
-| 8. Stabilize the tripod in the midline | | |
-| 9. Adjust tip volume at the lateral crura | | |
-| 10. Shape the tip with sutures | | |
-| 11. Add tip and rim grafts as needed | | |
-| 12. Narrow the alar base (if indicated) | | |
-| 13. Close and splint | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
+- **1 Local** · Hoppe: 0.25% Marcaine with epinephrine
+- **2 Incisions** · Hoppe: columellar + bilateral infracartilaginous (open)
+- **8 Tip support** · Hoppe: columellar strut (iliac crest cap or ear cartilage), 5-0 PDS to medial crura; transdomal + interdomal sutures
+- **12 Lining** · Hoppe: LLC in the airway: lateral back-cut, V-Y closure with 5-0 chromic
+- **13 Closure and splint** · Hoppe: intranasal 5-0 chromic, columella 5-0 Prolene; stent sutured to septum with 3-0 Prolene
 
 ### Dr. Hoppe
 #### 2026-09-26

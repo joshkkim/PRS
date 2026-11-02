@@ -124,44 +124,6 @@ long: "[[Inguinal Hernia Repair (Procedure, Long Form)]]"
 ```
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: Adult Open Repair** | | |
-| A1. Mark | | |
-| A2. Incise | | |
-| A3. Open the external oblique | | |
-| A4. Mobilize the cord | | |
-| A5. Separate the sac | | |
-| A6. Open and ligate the sac | | |
-| A7. Cut the mesh | | |
-| A8. Secure the mesh | | |
-| A9. Recreate the internal ring | | |
-| A10. Close | | |
-| **Steps: Pediatric Open Repair** | | |
-| B1. Incise | | |
-| B2. Reach the external oblique | | |
-| B3. Open the canal | | |
-| B4. Isolate the cord and sac | | |
-| B5. Isolate the sac peritoneum | | |
-| B6. Inspect the contralateral side (optional) | | |
-| B7. High ligation | | |
-| B8. Close the external oblique | | |
-| B9. Close the skin | | |
-| B10. Confirm testicular position | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Inguinal Hernia Repair (Procedure, Long Form)]]

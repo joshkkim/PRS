@@ -106,29 +106,6 @@ long: "[[Paramedian Forehead Flap (Procedure, Long Form)]]"
 | Contour deformity | Bulk, trapdoor | Thinning at later stages |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: Stage 1** | | |
-| 1. Restore lining: ipsilateral septal mucosal flap, folded flap extension… | | |
-| 2. Place support grafts now only if vascularized lining is present; other… | | |
-| 3. Design the flap from the template, upper border at the hairline; pedic… | | |
-| 4. Elevate: distal flap thinned (remove frontalis and most fat); proximal… | | |
-| 5. Rotate and inset; distal 1 cm thinned to avoid trapdoor | | |
-| 6. Close the donor in layers after undermining; leave the superior apex t… | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Paramedian Forehead Flap (Procedure, Long Form)]]

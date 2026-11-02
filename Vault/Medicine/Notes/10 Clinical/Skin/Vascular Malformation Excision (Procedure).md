@@ -261,37 +261,6 @@ long: "[[Vascular Malformation Excision (Procedure, Long Form)]]"
 - Forehead sensory loss (supraorbital or supratrochlear). **Management:** counsel; usually partial recovery.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Confirm the prerequisites | | |
-| 2. Mark the resection | | |
-| 3. Infiltrate | | |
-| 4. Prep, drape, and time-out | | |
-| 5. Incise and control the skin edges | | |
-| 6. Ligate the feeders from normal tissue | | |
-| 7. Protect the frontal branch (temporal lesions) | | |
-| 8. Excise the lesion | | |
-| 9. Send the specimen | | |
-| 10. Achieve hemostasis | | |
-| 11. Undermine | | |
-| 12. Close in layers | | |
-| 13. Dress | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > `OPNOTELESION` and `OPNOTELESIONCOMPLEX` are Dr. Hoppe's templates and are already built into [[#Steps]]. No vascular-anomaly-specific op-note phrase exists in `SmartPhrases.pdf`.
 

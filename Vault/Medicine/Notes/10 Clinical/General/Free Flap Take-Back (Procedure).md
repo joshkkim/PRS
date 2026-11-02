@@ -373,39 +373,6 @@ long: "[[Free Flap Take-Back (Procedure, Long Form)]]"
 | Prolonged ICU stay, pneumonia, delirium, VTE | The downstream cost of a long second anesthetic in a comorbid population | Early mobilization once flap-safe, chemoprophylaxis plus SCDs, delirium protocol |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Setup, airway, and prep | | |
-| 2. Open and evacuate | | |
-| 3. Elevate the flap to the pedicle | | |
-| 4. Assess the pedicle lie before you cut | | |
-| 5. Test the anastomoses | | |
-| 6. Clamp to contain the thrombus | | |
-| 7. Excise the anastomosis and read the technical cause | | |
-| 8. Thrombectomy | | |
-| 9. Prepare healthy vessel ends and grade the gap | | |
-| 10. Vein graft when there is any gap | | |
-| 11. Redo the anastomoses and release in order | | |
-| 12. Thrombolysis for persistent poor outflow | | |
-| 13. Confirm perfusion objectively | | |
-| 14. Close loosely and re-instrument | | |
-| 15. Leeches, or abandon the flap | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Free Flap Take-Back (Procedure, Long Form)]]

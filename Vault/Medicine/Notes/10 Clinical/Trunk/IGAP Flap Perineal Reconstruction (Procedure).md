@@ -250,40 +250,6 @@ The **size of the perineal defect is set by how radical the extirpation is**, so
 | **Venous congestion** (island or propeller variants) | Dusky flap, brisk refill, dark pinprick bleeding | Check for pedicle kink or compression; release sutures |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps: Bilateral IGAP Flaps** | | |
-| 1. Mark before the operation | | |
-| 2. Colorectal extirpation | | |
-| 3. Turn prone | | |
-| 4. Explore and measure the defect | | |
-| 5. Design the flaps | | |
-| 6. Incise to fascia | | |
-| 7. Release the fascial edges | | |
-| 8. Elevate subfascially | | |
-| 9. De-epithelialize for dead-space fill | | |
-| 10. Drain the pelvis | | |
-| 11. Irrigate | | |
-| 12. Build the midline construct | | |
-| 13. V-Y inset in layers | | |
-| 14. Close the skin | | |
-| 15. Order the sitting protocol | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[IGAP Flap Perineal Reconstruction (Procedure, Long Form)]]

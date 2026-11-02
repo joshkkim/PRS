@@ -254,42 +254,6 @@ long: "[[Thenar Flap (Procedure, Long Form)]]"
 | Infection, hematoma | Erythema, purulence, swelling, throbbing | Drain; antibiotics; close with tourniquet down to prevent[^optech45] |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps: Stage 1: Creation and Inset** | | |
-| A1. Prepare the recipient bed | | |
-| A2. Position the finger | | |
-| A3. Template and mark | | |
-| A4. Exsanguinate and inflate | | |
-| A5. Raise the flap | | |
-| A6. Close the donor | | |
-| A7. Inset the flap | | |
-| A8. Check tension and hemostasis | | |
-| A9. Dress and splint | | |
-| **Steps: Stage 2: Division (~2 Weeks)** | | |
-| B1. Time it | | |
-| B2. Set up | | |
-| B3. Trial clamp (marginal flaps) | | |
-| B4. Divide the pedicle | | |
-| B5. Inset the free edge | | |
-| B6. Close the donor | | |
-| B7. Dress | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Thenar Flap (Procedure, Long Form)]]

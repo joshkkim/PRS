@@ -187,33 +187,7 @@ long: "[[Regenerative Peripheral Nerve Interface (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries | Arnold |
-|---|---|---|---|
-| **Setup** | | | |
-| Positioning | | | |
-| Prep & drape | | | |
-| Markings | | | |
-| Antibiotics | | | |
-| Anesthesia & local | | | |
-| Tourniquet | | | |
-| Equipment & implants | | | |
-| **Steps** | | | |
-| 1. Expose the nerve | | | |
-| 2. Resect the neuroma and cut back to healthy nerve | | | |
-| 3. Choose the donor muscle | | | |
-| 4. Harvest the graft | | | |
-| 5. Secure the nerve to the center of the graft | | | |
-| 6. Wrap the graft around the nerve | | | |
-| 7. One RPNI per nerve | | | |
-| 8. Bury the construct | | | |
-| 9. Close | | | |
-| **Closure** | | | |
-| Deep closure | | | |
-| Skin closure | | | |
-| Drains | | | |
-| Dressing | | | |
-| Splint | | | |
-| Postop orders | | | |
+- **3–6 RFFF donor** · Humphries: prophylactic RPNI of the distal LABC nerve
 
 ### Dr. Humphries
 #### 2026-09-26

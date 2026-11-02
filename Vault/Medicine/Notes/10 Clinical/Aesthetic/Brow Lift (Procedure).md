@@ -122,31 +122,6 @@ long: "[[Brow Lift (Procedure, Long Form)]]"
 | Hematoma | Swelling | Drain |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: Endoscopic** | | |
-| 1. Central and paramedian/temporal incisions behind the hairline | | |
-| 2. Temporal pocket: on the deep temporal fascia to stay deep to the front… | | |
-| 3. Central subperiosteal dissection to ~2 cm above the rim blind, then un… | | |
-| 4. Join pockets by dividing the conjoint tendon (temporal fusion line) | | |
-| 5. Release the arcus marginalis and periorbital septa across the rim | | |
-| 6. Corrugator and procerus resection or myotomy as needed | | |
-| 7. Fixation: cortical tunnel, screw, or device; temporal suspension sutur… | | |
-| 8. Close incisions; light compression | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Brow Lift (Procedure, Long Form)]]

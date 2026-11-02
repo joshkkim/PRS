@@ -264,48 +264,7 @@ Site-specific intracranial risk and the imaging rules are tabulated on [[Dermoid
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: Lateral Brow Dermoid Excision** | | |
-| A1. Confirm the site | | |
-| A2. Mark the incision | | |
-| A3. Infiltrate | | |
-| A4. Prep, drape, time out | | |
-| A5. Incise skin | | |
-| A6. Divide orbicularis | | |
-| A7. Dissect circumferentially | | |
-| A8. Free the deep surface last | | |
-| A9. Deliver en bloc | | |
-| A10. Inspect the bony fossa | | |
-| A11. Hemostasis | | |
-| A12. Close in layers | | |
-| A13. Dress | | |
-| **Steps: Nasal Dermoid Sinus Cyst** | | |
-| B1. Confirm the plan from imaging | | |
-| B2. Design the nasal incision | | |
-| B3. Dissect the cyst to its stalk | | |
-| B4. Frozen section of the stalk (uncertain cases) | | |
-| B5. Bicoronal incision | | |
-| B6. Raise the scalp flap and pericranial flap | | |
-| B7. Craniotomy | | |
-| B8. Keystone osteotomy | | |
-| B9. Excise the tract | | |
-| B10. Repair the cranial base | | |
-| B11. Replace the bone | | |
-| B12. Close | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
+- **A2 Mark the incision** · Humphries: just above or below the brow, never within it
 
 ### Dr. Humphries
 #### 2026-09-28

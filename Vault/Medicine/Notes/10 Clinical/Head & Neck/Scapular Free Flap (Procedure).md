@@ -327,37 +327,6 @@ The **most-tested** system. Uppercase letters denote **bone**, lowercase denote 
 - Scapular winging (long thoracic injury), seroma, hematoma, wound dehiscence, hypertrophic scar, chronic shoulder pain.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Marking | | |
-| 2. Ablation and defect definition (concurrent where possible) | | |
-| 3. Recipient vessel preparation | | |
-| 4. Flap elevation: Skin Paddles First | | |
-| 5. Flap elevation: Bone | | |
-| 6. Pedicle dissection to the subscapular trunk | | |
-| 7. Shape and plate in situ (the key efficiency move) | | |
-| 8. Division, transfer, inset of bone | | |
-| 9. Microvascular anastomosis | | |
-| 10. Perfusion confirmation and monitoring setup | | |
-| 11. Inset of soft tissue | | |
-| 12. Closure, drains, dressing | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > No attending-labeled scapular or head-and-neck free-flap operative phrase exists in `SmartPhrases.pdf`. The service phrases (`CFOPRADIALFOREARMFREEFLAP`, `RISKSFREEFLAP`, `FLAPCHECKINSTRUCTIONS`, `FLOORFLAPCHECKS`, `PRSFLOORFLAP`, `PBFLAPCHECK`, `DMEBSFREEFLAP`) are built into [[#Steps]] and [[#Postop]]; `LSHHNFUSCAPULA` (Dr. Humphries' scapula follow-up template) is in [[#Postop]].
 

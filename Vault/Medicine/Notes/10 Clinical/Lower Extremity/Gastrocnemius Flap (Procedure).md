@@ -241,40 +241,6 @@ Dimensions from Flaps and Reconstructive Surgery Ch. 50.[^flaps50]
 | DVT / VTE | Calf swelling, dyspnea | Prophylaxis; duplex |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Debride and prepare the recipient bed | | |
-| 2. Mark the incision | | |
-| 3. Incise to the superficial posterior compartment | | |
-| 4. Free the superficial surface | | |
-| 5. Identify the sural nerve and lesser saphenous vein | | |
-| 6. Develop the gastrocnemius–soleus plane | | |
-| 7. Divide the distal insertion | | |
-| 8. Separate the two heads, distal to proximal | | |
-| 9. Protect the pedicle when proximal dissection is needed | | |
-| 10. Gain reach | | |
-| 11. Tunnel or transpose | | |
-| 12. Inset | | |
-| 13. Drain and close the donor site | | |
-| 14. Skin graft the muscle | | |
-| 15. Bolster and immobilize | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Gastrocnemius Flap (Procedure, Long Form)]]

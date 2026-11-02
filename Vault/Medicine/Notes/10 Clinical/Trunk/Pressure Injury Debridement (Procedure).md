@@ -209,35 +209,8 @@ Targets from Grabb Ch. 113 and Operative Techniques Part 5 Ch. 29; the protein f
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Time out, antibiotics, position | | |
-| 2. Prep and drape | | |
-| 3. Probe and measure | | |
-| 4. Stain the cavity | | |
-| 5. Infiltrate | | |
-| 6. Excise eschar and necrotic soft tissue | | |
-| 7. Excise the bursa | | |
-| 8. Ostectomy | | |
-| 9. Send cultures and pathology | | |
-| 10. Irrigate | | |
-| 11. Hemostasis | | |
-| 12. Interim coverage | | |
-| 13. Plan the next stage | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
+- **Setup** · Hoppe: Betadine prep; methylene blue; ample specimen cups
+- **10 Irrigate** · Hoppe: pulse lavage, saline + bacitracin
 
 ### Dr. Hoppe
 #### 2026-09-28

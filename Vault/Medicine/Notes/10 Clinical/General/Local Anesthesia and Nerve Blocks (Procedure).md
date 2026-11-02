@@ -410,39 +410,6 @@ The five-nerve ear anatomy and the block sites for each are from Grabb & Smith C
 Confirm the current ASRA checklist card and your institution's kit location at the point of care.[^asra]
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Dose the patient before you draw up | | |
-| 2. Prepare the solution | | |
-| 3. Position, prep, and pre-block exam | | |
-| 4. Digital block | | |
-| 5. Median nerve block at the wrist | | |
-| 6. Ulnar nerve block at the wrist | | |
-| 7. Superficial radial nerve field block | | |
-| 8. Forearm blocks under ultrasound | | |
-| 9. Supraorbital and supratrochlear block | | |
-| 10. Infraorbital block: Intraoral Approach | | |
-| 11. Mental nerve block: Intraoral Approach | | |
-| 12. Auricular block | | |
-| 13. Tumescent infiltration | | |
-| 14. Confirm the block before you cut | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Local Anesthesia and Nerve Blocks (Procedure, Long Form)]]

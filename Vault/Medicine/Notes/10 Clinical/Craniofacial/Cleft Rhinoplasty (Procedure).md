@@ -258,48 +258,6 @@ long: "[[Cleft Rhinoplasty (Procedure, Long Form)]]"
 - Bleeding, infection, columellar scar, need for revision.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: Intermediate Tip Rhinoplasty** | | |
-| A1. Mark and infiltrate | | |
-| A2. Open the tip | | |
-| A3. Assess the tip | | |
-| A4. Harvest cartilage | | |
-| A5. Columellar strut | | |
-| A6. Refine the tip | | |
-| A7. Close the tip incisions | | |
-| A8. Release the LLC from the airway (V-Y) | | |
-| A9. Place the nasal stent | | |
-| A10. Dress | | |
-| **Steps: Definitive Septorhinoplasty** | | |
-| B1. Confirm the prerequisites | | |
-| B2. Open approach | | |
-| B3. Harvest septum | | |
-| B4. Reposition the caudal septum | | |
-| B5. Rebuild tip support | | |
-| B6. Treat the dorsum | | |
-| B7. Osteotomies | | |
-| B8. Turbinate reduction | | |
-| B9. Spreader grafts | | |
-| B10. Fine tip work | | |
-| B11. Correct the alar base | | |
-| B12. Close and splint | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > The intermediate track follows Dr. Hoppe's templates (`OPNOTETIPRHINOLIPREVISION`, `OPNOTEAICBGTIPRHINOLIPREVISION`, `HOPPEINSTRUCTIONSTIPRHINO`), so it is already his technique. The definitive track follows the order of `LSHRHINOPLAN`. Nothing is recorded here yet.
 

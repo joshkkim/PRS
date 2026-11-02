@@ -224,37 +224,6 @@ There are **no absolute contraindications** in a true emergency (site can be cha
 - Central vein stenosis (esp. subclavian) → loss of future dialysis access; prevent by site choice.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Confirm the site with a pre-scan | | |
-| 2. Position for the vein, not the operator | | |
-| 3. Gown, prep, and drape | | |
-| 4. Prepare the kit | | |
-| 5. Anesthetize | | |
-| 6. Puncture under real-time ultrasound | | |
-| 7. Pass the guidewire | | |
-| 8. Confirm the wire is in the vein | | |
-| 9. Nick the skin and dilate | | |
-| 10. Insert the catheter and remove the wire | | |
-| 11. Aspirate and flush every lumen | | |
-| 12. Secure and dress | | |
-| 13. Confirm tip position and exclude pneumothorax | | |
-| 14. Document | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Central Line Placement (Procedure, Long Form)]]

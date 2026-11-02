@@ -724,73 +724,16 @@ If aspirating a periprosthetic collection for culture, use a technique that **wi
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries | Davis |
-|---|---|---|---|
-| **Setup** | | | |
-| Positioning | | | |
-| Prep & drape | | | |
-| Markings | | | |
-| Antibiotics | | | |
-| Anesthesia & local | | | |
-| Equipment & implants | | | |
-| **Steps: Immediate Reconstruction at Mastectomy** | | | |
-| A1. Mark standing, with the breast surgeon | | | |
-| A2. Assess the mastectomy flaps before committing | | | |
-| A3. Debride and prepare the field | | | |
-| A4. Create the pocket: Plane-specific | | | |
-| A5. Size the device | | | |
-| A6. Prepare the support material (if used) | | | |
-| A7. Irrigate and reset for device handling | | | |
-| A8. Place and secure the device | | | |
-| A9. Complete the support layer | | | |
-| A10. Place drains | | | |
-| A11. Intraoperative expander fill | | | |
-| A12. Close | | | |
-| A13. Dress | | | |
-| **Steps: Second Stage: Expander-to-implant Exchange** | | | |
-| B1. Time it correctly | | | |
-| B2. Mark standing | | | |
-| B3. Position, prep, and deflate | | | |
-| B4. Enter with a stair-step | | | |
-| B5. Inspect the pocket and capsule | | | |
-| B6. Expand the footprint with capsulotomies | | | |
-| B7. Correct vertical malposition | | | |
-| B8. Correct horizontal malposition (lateralization) | | | |
-| B9. Size and sit up | | | |
-| B10. Fat graft before the implant goes in (if indicated) | | | |
-| B11. Place the implant no-touch | | | |
-| B12. Close in layers and dress | | | |
-| **Steps: Secondary Revision: Established Reconstruction** | | | |
-| C1. Name the deformity | | | |
-| C2. Enter and remove the device | | | |
-| C3. Apply the matched maneuver | | | |
-| C4. Change the plane for animation | | | |
-| C5. Size, confirm upright, place, close | | | |
-| **Steps: Prior Augmentation** | | | |
-| D1. Mark the existing fold and the intended fold separately | | | |
-| D2. Choose the incision through the reconstructive lens | | | |
-| D3. Establish the old plane and agree who opens the capsule | | | |
-| D4. Assess the flaps before touching the pocket | | | |
-| D5. Remove the old implant and inspect the capsule | | | |
-| D6. Decide capsule preservation vs capsulectomy | | | |
-| D7. Re-establish the pocket boundaries | | | |
-| D8. Add ADM for lower-pole control | | | |
-| D9. Size with sizers, sit up, place no-touch | | | |
-| **Steps: Implant Exchange** | | | |
-| E1. Culture and cover before anything else | | | |
-| E2. Excise the nonviable skin and open through healthy tissue | | | |
-| E3. Explant, then treat the capsule as the reservoir | | | |
-| E4. Debride, lavage, irrigate | | | |
-| E5. Full re-set-up before the new device | | | |
-| E6. Local antibiotic adjunct (optional) | | | |
-| E7. New device, no-touch | | | |
-| E8. Drains, tension-free closure, culture-directed antibiotics | | | |
-| **Closure** | | | |
-| Deep closure | | | |
-| Skin closure | | | |
-| Drains | | | |
-| Dressing | | | |
-| Postop orders | | | |
+- **Setup** · Davis: PECS blocks by anesthesia before prep; arms out and secured
+- **A5 Sizing** · Davis: sizers first, footprint marked around them
+- **A6 Support material** · Davis: AlloDerm anterior wrap, edge wedges closed with 2-0 PDS
+- **A7 Irrigation** · Davis: betadine to skin edges, top gloves changed, dilute betadine, Keller funnel
+- **A9 Securing the matrix** · Davis: 2-0 PDS at footprint periphery; lateral sutures tied after the implant is in
+- **A10 Drains** · Davis: 19 Fr each side, 2-0 nylon at anterior axillary line
+- **A12 Closure** · Davis: tailor-tack with staples, de-epithelialize excess; 3-0 PDS + 4-0 Monocryl; Tegaderm, surgical bra
+- **B3 Deflation** · Davis: 16 G needle, 10 mL syringe, suction
+- **B11 Implant placement** · Davis: half-strength betadine, top gloves changed, skin re-prepped, Keller funnel; Marcaine with epi to incisions
+- **B12 Closure** · Davis: capsule and dermis 3-0 PDS, 4-0 Monocryl subcuticular; Mepilex Ag, surgical bra
 
 ### Dr. Davis
 #### 2026-09-26

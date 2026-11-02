@@ -117,31 +117,6 @@ long: "[[Z-Plasty (Procedure, Long Form)]]"
 | Trapdoor or pincushion | Bulging flap | Massage, steroid, revision |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Mark the central limb along the scar or contracture | | |
-| 2. Draw two lateral limbs of the same length at 60°, from opposite ends a… | | |
-| 3. Incise; excise the scar along the central limb if needed | | |
-| 4. Raise both triangular flaps full thickness with their subcutaneous fat… | | |
-| 5. Transpose the flaps; the central limb now lies perpendicular to its or… | | |
-| 6. Tip stitch (half-buried horizontal mattress) to protect tip perfusion | | |
-| 7. Close the limbs without tension | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Z-Plasty (Procedure, Long Form)]]

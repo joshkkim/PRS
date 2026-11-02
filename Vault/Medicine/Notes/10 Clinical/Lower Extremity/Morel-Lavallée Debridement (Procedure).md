@@ -215,47 +215,6 @@ Postoperative items carried from the earlier version of [[Morel-Lavallée Lesion
 | Contour deformity | Residual depression or bag | Later revision or fat grafting |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps: Bedside: Aspiration ± Sclerodesis** | | |
-| A1. Confirm the indication | | |
-| A2. Map with ultrasound | | |
-| A3. Prep and anesthetize | | |
-| A4. Aspirate | | |
-| A5. Measure and send | | |
-| A6. Apply the 50 mL rule | | |
-| A7. Consider sclerodesis | | |
-| A8. Compress | | |
-| A9. Plan the recheck | | |
-| **Steps: OR: Debridement and Dead-Space Closure** | | |
-| B1. Plan the incision | | |
-| B2. Evacuate | | |
-| B3. Remove the capsule | | |
-| B4. Debride nonviable tissue | | |
-| B5. Irrigate and control bleeding | | |
-| B6. Decide: close or treat open | | |
-| B7. Quilt the skin roof down | | |
-| B8. Drain | | |
-| B9. Treat open wounds with NPWT | | |
-| B10. Graft skin loss | | |
-| B11. Compress | | |
-| B12. Coordinate fixation | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Morel-Lavallée Debridement (Procedure, Long Form)]]

@@ -278,35 +278,8 @@ On the face, think in **aesthetic subunits** and reach for **tissue expansion ea
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Settle the margin from the pathology | | |
-| 2. Mark before infiltrating | | |
-| 3. Convert the circle to an ellipse | | |
-| 4. Anesthetize and prep | | |
-| 5. Incise | | |
-| 6. Excise to the diagnosis-specific depth | | |
-| 7. Orient the specimen before it leaves the field | | |
-| 8. Obtain hemostasis | | |
-| 9. Undermine | | |
-| 10. Reconstruct to fit the excision | | |
-| 11. Serial-excision stage: Take the Planned Segment | | |
-| 12. Close in layers | | |
-| 13. Dress and document | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
+- **9 Undermine** · Humphries: subcutaneous level only
+- **13 Dressing** · Humphries: Mastisol + Steri-Strips, not Dermabond; all-Monocryl closure
 
 ### Dr. Humphries
 #### 2026-09-26

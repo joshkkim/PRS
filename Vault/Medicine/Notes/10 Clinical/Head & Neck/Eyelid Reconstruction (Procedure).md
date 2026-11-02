@@ -123,31 +123,6 @@ long: "[[Eyelid Reconstruction (Procedure, Long Form)]]"
 | Epiphora | Tearing (canalicular injury) | Stent; DCR |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: Full-Thickness Margin Closure (Pentagonal)** | | |
-| A1. Convert to a pentagon with vertical margin cuts perpendicular to the m… | | |
-| A2. Align the gray line; tarsal sutures (partial thickness, knots away fro… | | |
-| A3. Margin sutures (e.g., lash line, gray line, posterior line) with tails… | | |
-| A4. Close orbicularis and skin | | |
-| **Steps: Hughes (Lower Lid)** | | |
-| B1. Tarsoconjunctival flap from the upper lid (preserve ≥4 mm of upper tar… | | |
-| B2. Cover with FTSG or myocutaneous advancement | | |
-| B3. Divide the bridge at ~4–6 weeks | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Eyelid Reconstruction (Procedure, Long Form)]]

@@ -308,62 +308,6 @@ long: "[[Metacarpal Fracture Fixation (Procedure, Long Form)]]"
 | Neurovascular injury near the small-finger base | Intrinsic weakness, bleeding | Avoid with careful base fixation |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps: Neck CRPP** | | |
-| A1. Reduce with the Jahss maneuver | | |
-| A2. Hold the reduction | | |
-| A3. First longitudinal wire | | |
-| A4. Second longitudinal wire | | |
-| A5. Alternative: Transverse Pinning (border Digits) | | |
-| A6. Check rotation clinically | | |
-| A7. Confirm on orthogonal views | | |
-| A8. Manage the pins | | |
-| A9. Splint | | |
-| **Steps: Bouquet Pinning** | | |
-| B1. Reduce closed first | | |
-| B2. Expose the base | | |
-| B3. Open the canal | | |
-| B4. Prepare the wires | | |
-| B5. Pass and fan the wires | | |
-| B6. Confirm and cut | | |
-| B7. Close | | |
-| **Steps: IM Headless Screw** | | |
-| C1. Expose the head | | |
-| C2. Place the guide wire | | |
-| C3. Reduce and cross | | |
-| C4. Measure and ream | | |
-| C5. Insert the screw | | |
-| C6. Check rotation and films | | |
-| C7. Remove the wire and close | | |
-| **Steps: ORIF** | | |
-| D1. Incise | | |
-| D2. Reach the extensor | | |
-| D3. Expose the fracture | | |
-| D4. Reduce provisionally | | |
-| D5. Check rotation before fixing | | |
-| D6. Lag screws (long oblique or spiral) | | |
-| D7. Or plate (transverse, not holdable) | | |
-| D8. Confirm on fluoroscopy | | |
-| D9. Close the periosteum | | |
-| D10. Close and splint | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > No metacarpal-fixation phrase is signed by a listed attending. `JMSOPIMSCREW` (retrograde Exomed intramedullary screw) is unsigned and is folded into [[#Steps]] track C; `PBOPCRPP` and `CFOPCRPP` are phalangeal CRPP templates; `PBJAHSSMANEUVER` and `KCBJAHSS` are bedside reductions (see [[Metacarpal Fracture (Pathology)|Metacarpal Fracture]]). [verify with attending] preferred construct by pattern, frame and pin protocol for external fixation, splint, and motion and removal timeline.
 

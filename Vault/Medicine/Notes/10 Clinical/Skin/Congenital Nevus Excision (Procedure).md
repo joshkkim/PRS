@@ -247,35 +247,8 @@ long: "[[Congenital Nevus Excision (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Measure and photograph | | |
-| 2. Mark the margin | | |
-| 3. Design the ellipse | | |
-| 4. Anesthetize and prep | | |
-| 5. Incise | | |
-| 6. Excise at the correct depth | | |
-| 7. Orient and send the specimen | | |
-| 8. Obtain hemostasis | | |
-| 9. Undermine | | |
-| 10. Choose the reconstruction | | |
-| 11. Close the deep layer | | |
-| 12. Close the skin | | |
-| 13. Dress and document | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
+- **9 Undermine** · Humphries: subcutaneous level only
+- **13 Dressing** · Humphries: Mastisol + Steri-Strips over an all-Monocryl closure
 
 ### Dr. Humphries
 #### 2026-09-26

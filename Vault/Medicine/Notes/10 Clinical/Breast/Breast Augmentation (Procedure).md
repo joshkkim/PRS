@@ -224,36 +224,6 @@ long: "[[Breast Augmentation (Procedure, Long Form)]]"
 | BIA-ALCL | Late seroma (≥1 yr), capsule mass, skin erosion, or lymphadenopathy; **textured** implants | Image-guided aspiration: culture, **CD30 IHC**, flow cytometry; if confirmed, **PET-CT staging**; complete surgical excision[^grabb62][^biaalcl] |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Mark | | |
-| 2. Block and incise | | |
-| 3. Reach the lateral pectoral border | | |
-| 4. Create the subpectoral pocket | | |
-| 5. Irrigate and size | | |
-| 6. Adjust the dual-plane level | | |
-| 7. Limit superior migration (as needed) | | |
-| 8. Pre-place the fascial closure | | |
-| 9. No-touch insertion | | |
-| 10. Confirm and close | | |
-| 11. Dress and splint | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > No attending-labeled augmentation phrase exists. `GOOGEPROCBREASTAUGMENTATION` is signed Benjamin Googe, MD (resident) and is folded into [[#Steps]].
 

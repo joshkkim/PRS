@@ -332,35 +332,6 @@ long: "[[Fat Grafting (Procedure, Long Form)]]"
 **Breast-specific breakdown:** oil cysts **2.68%**, infection **1.64%**, fat necrosis **1.2%**, palpable mass **1.0%**, wound healing **0.5%**, seroma **0.3%**.[^kaur][^gs71] Fat necrosis and palpable mass were **lower** than earlier literature reports. In the 2022 registry report, **0.67%** of patients grafted for a reconstructive breast indication developed a new breast cancer or recurrence; at the **low end** of the reported 0.4–2.4% range, with the caveat that registry follow-up is short.[^gs71]
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries | McIntyre |
-|---|---|---|---|
-| **Setup** | | | |
-| Positioning | | | |
-| Prep & drape | | | |
-| Markings | | | |
-| Antibiotics | | | |
-| Anesthesia & local | | | |
-| Equipment & implants | | | |
-| **Steps** | | | |
-| 1. Mark upright | | | |
-| 2. Tumesce the donor site | | | |
-| 3. Harvest | | | |
-| 4. Process | | | |
-| 5. Prepare the recipient | | | |
-| 6. Inject | | | |
-| 7. Stop at the volume ceiling | | | |
-| 8. Gluteal recipient (when grafting the buttock) | | | |
-| 9. Contour | | | |
-| 10. Close the access incisions | | | |
-| 11. Dress and garment | | | |
-| **Closure** | | | |
-| Deep closure | | | |
-| Skin closure | | | |
-| Drains | | | |
-| Dressing | | | |
-| Postop orders | | | |
-
 > [!note] Sourcing
 > `FATGRAFT` (breast fat grafting with C-V nipple reconstruction) is attending-authored but **unsigned** [verify: authorship: the "present and scrubbed for the operation" attestation and C-V nipple technique match Dr. McIntyre's labeled phrases]; its technique is in [[#Steps]]. `PBDCFATGRAFTING` is a service discharge template, in [[#Postop]].
 

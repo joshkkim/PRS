@@ -274,48 +274,6 @@ Targets from Operative Techniques Part 5 Ch. 7 and Grabb Ch. 109.[^optech507][^g
 | Groin: chronic pain, testicular atrophy | Neuralgia; small testis | Prevent by nerve protection and a non-constricting ring |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries | Arnold |
-|---|---|---|---|
-| **Setup** | | | |
-| Positioning | | | |
-| Prep & drape | | | |
-| Markings | | | |
-| Antibiotics | | | |
-| Anesthesia & local | | | |
-| Equipment & implants | | | |
-| **Steps: Open Anterior Component Separation** | | | |
-| A1. Open and lyse adhesions | | | |
-| A2. Test the tension | | | |
-| A3. Expose the anterior sheath | | | |
-| A4. Find the linea semilunaris | | | |
-| A5. Incise the external oblique aponeurosis | | | |
-| A6. Extend the aponeurotomy | | | |
-| A7. Delaminate | | | |
-| A8. Repeat on the other side if needed | | | |
-| A9. Retrorectus release (optional, +2 cm) | | | |
-| A10. Place mesh | | | |
-| A11. Close the midline | | | |
-| A12. Drain and close the skin | | | |
-| **Steps: Posterior Component Separation (TAR)** | | | |
-| B1. Enter the retrorectus space | | | |
-| B2. Develop the retrorectus plane | | | |
-| B3. Reach the semilunar line | | | |
-| B4. Extend vertically | | | |
-| B5. Incise the posterior lamella of the internal oblique | | | |
-| B6. Divide the transversus abdominis | | | |
-| B7. Develop the pre-transversalis plane | | | |
-| B8. Repeat contralaterally | | | |
-| B9. Close the posterior layer | | | |
-| B10. Place the retromuscular mesh | | | |
-| B11. Close the anterior layer | | | |
-| B12. Drain and close the skin | | | |
-| **Closure** | | | |
-| Deep closure | | | |
-| Skin closure | | | |
-| Drains | | | |
-| Dressing | | | |
-| Postop orders | | | |
 
 ## Related
 - Long form: [[Abdominal Wall Reconstruction (Procedure, Long Form)]]

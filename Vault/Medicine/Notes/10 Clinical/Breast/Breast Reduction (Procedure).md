@@ -302,45 +302,17 @@ long: "[[Breast Reduction (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries | Arnold | Davis |
-|---|---|---|---|---|
-| **Setup** | | | | |
-| Positioning | | | | |
-| Prep & drape | | | | |
-| Markings | | | | |
-| Antibiotics | | | | |
-| Anesthesia & local | | | | |
-| Tourniquet | | | | |
-| Equipment & implants | | | | |
-| **Steps: Superomedial Pedicle, Wise Pattern** | | | | |
-| A1. Mark upright | | | | |
-| A2. Tumesce | | | | |
-| A3. Mark the areola and design the pedicle | | | | |
-| A4. De-epithelialize | | | | |
-| A5. Incise the IMF and undermine | | | | |
-| A6. Complete the upper incisions and free the pedicle | | | | |
-| A7. Resect | | | | |
-| A8. Rotate the pedicle | | | | |
-| A9. Cone the breast with pillar sutures | | | | |
-| A10. Tailor-tack and sit up | | | | |
-| A11. Inset the NAC | | | | |
-| A12. Close and dress | | | | |
-| **Steps: Inferior Pedicle, Wise Pattern** | | | | |
-| B1. Mark upright | | | | |
-| B2. Design the pedicle | | | | |
-| B3. Tumesce and de-epithelialize | | | | |
-| B4. Dissect the pedicle to the chest wall | | | | |
-| B5. Raise the flaps and resect | | | | |
-| B6. Prevent bottoming out | | | | |
-| B7. Tailor-tack, sit up, place the NAC | | | | |
-| B8. Close | | | | |
-| **Closure** | | | | |
-| Deep closure | | | | |
-| Skin closure | | | | |
-| Drains | | | | |
-| Dressing | | | | |
-| Splint | | | | |
-| Postop orders | | | | |
+- **Setup** · Arnold: Pec II blocks by anesthesia after prep
+- **Setup** · Humphries: arms 90°; breasts and abdomen prepped; weight-based cefazolin; PECS block with liposomal bupivacaine
+- **A1 Marking** · Humphries: Wise pattern, 6-cm vertical limb
+- **A2 Tumescence** · Humphries: 150 mL into the flaps
+- **A6–A7 Dissection and resection** · Humphries: 2-cm lateral flap to fascia; leaves breast tissue on pectoralis fascia
+- **A11 NAC inset** · Humphries: 38-mm areola, 4 cm to IMF; de-epithelialized, cruciate dermis; 3-0 Monocryl + 3-0 Stratafix
+- **A12 Closure** · Humphries: 2-0 Monocryl + 3-0 Stratafix; flank liposuction before transverse closure; no drains
+- **B2 Pedicle** · Arnold: 10-cm-wide inferior pedicle
+- **B3 Tumescence** · Arnold: 250 mL via 18 G spinal; breast tourniquet; de-epithelialize with a 10 blade
+- **B5 Resection** · Arnold: medial, lateral, then superior, to (not including) fascia; superior flaps ≥3 cm
+- **B8 Closure** · Arnold: IMF 2-0 PDS + 3-0 barbed; vertical 3-0 Monocryl; 42-mm NAC placed after closure
 
 ### Dr. Humphries
 #### 2026-09-26

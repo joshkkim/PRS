@@ -284,50 +284,11 @@ long: "[[Carpal Tunnel Release (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries | Davis | Walker |
-|---|---|---|---|---|
-| **Setup** | | | | |
-| Positioning | | | | |
-| Prep & drape | | | | |
-| Markings | | | | |
-| Antibiotics | | | | |
-| Anesthesia & local | | | | |
-| Tourniquet | | | | |
-| Equipment & implants | | | | |
-| **Steps: Open Carpal Tunnel Release** | | | | |
-| A1. Mark the incision | | | | |
-| A2. Anesthetize and exsanguinate | | | | |
-| A3. Incise skin and subcutaneous fat | | | | |
-| A4. Divide the palmar fascia | | | | |
-| A5. Open the TCL onto the nerve | | | | |
-| A6. Release the TCL distally | | | | |
-| A7. Release the TCL proximally | | | | |
-| A8. Release the distal antebrachial fascia | | | | |
-| A9. Inspect the tunnel | | | | |
-| A10. Infiltrate long-acting local | | | | |
-| A11. Deflate and control bleeding | | | | |
-| A12. Close the skin | | | | |
-| A13. Dress for motion | | | | |
-| **Steps: Endoscopic Release** | | | | |
-| B1. Prepare the scope | | | | |
-| B2. Mark and exsanguinate | | | | |
-| B3. Enter the forearm fascia | | | | |
-| B4. Raise the L-shaped TCL flap | | | | |
-| B5. Clear the undersurface of the TCL | | | | |
-| B6. Dilate the tunnel | | | | |
-| B7. Insert and advance the scope | | | | |
-| B8. Divide the distal half | | | | |
-| B9. Divide the proximal half | | | | |
-| B10. Confirm a complete release | | | | |
-| B11. Release the antebrachial fascia | | | | |
-| B12. Close and dress | | | | |
-| **Closure** | | | | |
-| Deep closure | | | | |
-| Skin closure | | | | |
-| Drains | | | | |
-| Dressing | | | | |
-| Splint | | | | |
-| Postop orders | | | | |
+- **Setup** · Davis: OR, sedation or GA; brachial tourniquet 250 mmHg; 4.5× loupes
+- **Whole operation** · Walker: ultrasound-guided release with the SX-One MicroKnife (replaces tracks A and B)
+- **A1 Incision** · Davis: radial aspect of the 4th ray + 1 cm Bruner across the wrist crease
+- **A6–A8 Release** · Davis: ulnar to the nerve, arch to antebrachial fascia; protects palmar sensory branch
+- **A13 Dressing** · Davis: Xeroform, 4×4, Kerlix, ACE
 
 ### Dr. Davis
 #### 2026-09-27

@@ -108,28 +108,6 @@ long: "[[Brachioplasty (Procedure, Long Form)]]"
 - Overall complication rates up to **40%**, highest in MWL patients[^janis119]
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Liposuction (if needed) of the medial and posterior proximal arm, inte… | | |
-| 2. Incise the anterior (superior) line; dissect superficial to the deep f… | | |
-| 3. Pull the flap and confirm the posterior line with tailor-tacks; redraw… | | |
-| 4. Close the SFS first, then dermis and skin; Z-plasty across the axilla… | | |
-| 5. Drains; dress and wrap with an elastic bandage from distal to proximal | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Brachioplasty (Procedure, Long Form)]]

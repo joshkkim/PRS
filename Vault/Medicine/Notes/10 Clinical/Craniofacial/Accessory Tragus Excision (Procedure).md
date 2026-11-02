@@ -162,34 +162,6 @@ long: "[[Accessory Tragus Excision (Procedure, Long Form)]]"
 - Unfavorable scar: hypertrophic or widened scar; **skin dimpling** if dead space was left. **Management:** scar care; revision after maturation.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Count and mark | | |
-| 2. Measure and infiltrate | | |
-| 3. Incise | | |
-| 4. Follow the stalk | | |
-| 5. Stay out of the nerve plane | | |
-| 6. Excise the cartilage completely | | |
-| 7. Send pathology | | |
-| 8. Hemostasis | | |
-| 9. Close the deep layer | | |
-| 10. Close the skin | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > `OPNOTETRAGUS` is Dr. Hoppe's template and is already built into [[#Steps]]. No other attending's accessory-tragus phrase is on file.
 

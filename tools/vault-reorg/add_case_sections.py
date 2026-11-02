@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Add Personal Prep, Postop Plan and the By Step attending table to every procedure page.
+"""Add Personal Prep, Postop Plan and the Attending Preferences section to every procedure page.
 
 Short page (single source of truth, user-editable):
   ## Personal Prep            blank checklist, before ## Setup
   #### Postop Plan            blank copy-paste block, end of ## Postop (before #### Outcomes)
-  ## Attending Preferences
-  ### By Step                 table: setup items, every numbered step, closure items x attendings
+  ## Attending Preferences    added empty if absent. ### By Step is a list written only when an attending
+                              preference exists (one line per step that varies); this script never adds it
 Long form: embeds all three from the short page.
 
 Idempotent: skips anything already present.
@@ -20,7 +20,6 @@ LONG_ORDER = ['Overview', 'Indications', 'Contraindications', 'Anatomy', 'Person
               'Equipment', 'Anesthesia and Positioning', 'Operative Technique', 'Intraoperative Problems',
               'Closure and Dressing', 'Postoperative Care', 'Rehabilitation', 'Complications', 'Outcomes', 'Pearls',
               'Attending Preferences', 'Related', 'Sources']
-DEFAULT_ATT = ['Hoppe', 'Humphries']
 CT_LINE = '- [ ] Print CT head/face with 3D reconstructions, all views'
 CT_PAGES = {'Cranioplasty', 'Facial Fracture ORIF', 'Mandible ORIF and MMF', 'Nasal Fracture Reduction',
             'Orbital Floor Repair', 'Posterior Vault Remodeling', 'ZMC Fracture ORIF', 'Alveolar Bone Graft',
@@ -62,64 +61,12 @@ def insert_section(lines, name, order, body):
     return lines[:at] + block + rest
 
 
-def clean(s):
-    s = re.sub(r'\[\^[^\]]+\]', '', s)
-    s = re.sub(r'\[\[([^\]|]+)(?:\\?\|([^\]]+))?\]\]', lambda m: m.group(2) or m.group(1).split('#')[-1], s)
-    s = s.replace('**', '').replace('|', '/').replace('`', '').strip().rstrip(':;.').strip()
-    return s[:70].rstrip() + ('…' if len(s) > 70 else '')
-
-
-def steps_rows(lines):
-    sp = section_span(lines, 'Steps')
-    if not sp:
-        return []
-    tracks, cur = [], None
-    for l in lines[sp[0] + 1:sp[1]]:
-        m = re.match(r'^#{4,5} (.+)$', l)
-        if m:
-            cur = [clean(m.group(1)), []]
-            tracks.append(cur)
-            continue
-        m = re.match(r'^(\d+)\. (.+)$', l)
-        if m:
-            if cur is None:
-                cur = ['', []]
-                tracks.append(cur)
-            cur[1].append((m.group(1), clean(m.group(2))))
-    tracks = [t for t in tracks if t[1]]
-    rows, multi = [], len(tracks) > 1
-    for k, (name, items) in enumerate(tracks):
-        letter = chr(65 + k) if multi else ''
-        rows.append(f'**Steps{": " + name if name else ""}**')
-        rows += [f'{letter}{n}. {txt}' for n, txt in items]
-    return rows
-
-
-def by_step(lines, fm, region):
-    att = list(DEFAULT_ATT)
-    m = re.search(r'^attendings:\n((?:- .*\n?)*)', fm + '\n', re.M)
-    if m:
-        att += [a[2:].strip() for a in m.group(1).strip().split('\n') if a.strip()[2:].strip() not in att]
-    text = '\n'.join(lines).lower()
-    limb = region in ('hand', 'lower-extremity') or 'tourniquet' in text
-    setup = ['**Setup**', 'Positioning', 'Prep & drape', 'Markings', 'Antibiotics', 'Anesthesia & local']
-    setup += ['Tourniquet'] if limb else []
-    setup += ['Equipment & implants']
-    close = ['**Closure**', 'Deep closure', 'Skin closure', 'Drains', 'Dressing']
-    close += ['Splint'] if limb or 'splint' in text else []
-    close += ['Postop orders']
-    rows = setup + steps_rows(lines) + close
-    out = ['### By Step', '| Step | ' + ' | '.join(att) + ' |', '|---|' + '---|' * len(att)]
-    out += [f'| {r} |' + ' |' * len(att) for r in rows]
-    return out
-
 
 def do_short(p, dry):
     t = p.read_text()
     head, body, fm = split_fm(t)
     lines = body.rstrip('\n').split('\n')
     name = p.stem[:p.stem.rindex(' (')]
-    region = (re.search(r'^region: (.+)$', fm, re.M) or [None, ''])[1].strip()
     did = []
     if not section_span(lines, 'Personal Prep'):
         lines = insert_section(lines, 'Personal Prep', SHORT_ORDER, [CT_LINE, '- [ ] '] if name in CT_PAGES else ['- [ ] '])
@@ -134,14 +81,9 @@ def do_short(p, dry):
                 at -= 1
             lines = lines[:at] + [''] + POSTOP_PLAN + [''] + [l for l in lines[at:]][(1 if at < len(lines) and not lines[at].strip() else 0):]
         did.append('plan')
-    if '### By Step' not in lines:
-        tbl = by_step(lines, fm, region)
-        sp = section_span(lines, 'Attending Preferences')
-        if not sp:
-            lines = insert_section(lines, 'Attending Preferences', SHORT_ORDER, tbl)
-        else:
-            lines = lines[:sp[0] + 1] + tbl + [''] + lines[sp[0] + 1:]
-        did.append('bystep')
+    if not section_span(lines, 'Attending Preferences'):
+        lines = insert_section(lines, 'Attending Preferences', SHORT_ORDER, [])
+        did.append('ap')
     if did and not dry:
         p.write_text(head + '\n'.join(lines) + '\n')
     return did

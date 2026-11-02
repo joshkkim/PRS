@@ -105,31 +105,6 @@ long: "[[ALT Free Flap (Procedure, Long Form)]]"
 | Quadriceps weakness (if muscle or nerve taken) | Weak knee extension | Usually minor; therapy |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Draw the ASIS–patella line; mark perforators near its midpoint; design… | | |
-| 2. Medial incision first; subfascial (or suprafascial for a thin flap) di… | | |
-| 3. Open the rectus femoris–vastus lateralis septum; identify the descendi… | | |
-| 4. Trace musculocutaneous perforators through vastus lateralis (intramusc… | | |
-| 5. Dissect the pedicle proximally to needed length and caliber | | |
-| 6. Complete the lateral incision; isolate the flap on the pedicle; check… | | |
-| 7. Divide, transfer, anastomose; inset | | |
-| 8. Donor: primary closure if ≤8–9 cm; otherwise STSG | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[ALT Free Flap (Procedure, Long Form)]]

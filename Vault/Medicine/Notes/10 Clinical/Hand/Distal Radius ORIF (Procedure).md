@@ -274,48 +274,6 @@ long: "[[Distal Radius ORIF (Procedure, Long Form)]]"
 | Bridge plate | Extensor impingement, hardware failure after union, infection, nonunion | Timely removal[^grabb88] |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps: Volar Locking Plate** | | |
-| A1. Mark and incise over FCR | | |
-| A2. Open the FCR sheath | | |
-| A3. Expose pronator quadratus | | |
-| A4. Elevate PQ | | |
-| A5. Release brachioradialis (as needed) | | |
-| A6. Clean the fracture | | |
-| A7. Reduce | | |
-| A8. Hold provisionally | | |
-| A9. Seat the plate proximal to the watershed | | |
-| A10. Fix the plate to the shaft | | |
-| A11. Place distal locking screws | | |
-| A12. Check on fluoroscopy | | |
-| A13. Close and splint | | |
-| **Steps: Dorsal Bridge Plate** | | |
-| B1. Reduce and template | | |
-| B2. Expose the second metacarpal | | |
-| B3. Expose the radial shaft | | |
-| B4. Tunnel and pass the plate | | |
-| B5. Fix and fine-tune | | |
-| B6. Adjunct fixation and volar work (as needed) | | |
-| B7. Check extensors and close | | |
-| B8. Plan removal | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > No distal-radius-ORIF phrase in `SmartPhrases.pdf` is signed by a listed attending. `LGOPDRF` (volar plating with a Geminus system, brachioradialis release, styloid K-wire, PQ repair with 3-0 Monocryl) is **[verify: author: "LG" prefix not on the attending list]** and is folded into [[#Steps]]. `CKDRF` and `PBDSRADIUS` are bedside reduction notes (see [[Hand Splinting (Procedure)|Splinting]]). **[Confirm attending preference: plate system, routine PQ repair, bridge-plate removal timing, and early ROM protocol.]**
 

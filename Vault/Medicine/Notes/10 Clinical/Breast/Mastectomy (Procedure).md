@@ -437,37 +437,6 @@ Clinically node-positive at presentation ──► core/FNA confirmation ──�
 - Delayed wound healing: a persistently open or slowly epithelializing incision, most often at the lateral flap tip or a T-junction. Its real cost is **delay of adjuvant chemotherapy or radiation**. *Management:* aggressive local wound care, debridement of non-viable edges, early closure or grafting rather than prolonged observation, and **explicit communication with medical and radiation oncology about the expected date of readiness**. Chemotherapy typically delays but does not prevent healing; targeted and hormonal therapies have little effect; immunotherapy has limited data and warrants vigilance.[^grabb65]
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries | Davis |
-|---|---|---|---|
-| **Setup** | | | |
-| Positioning | | | |
-| Prep & drape | | | |
-| Markings | | | |
-| Antibiotics | | | |
-| Anesthesia & local | | | |
-| Equipment & implants | | | |
-| **Steps** | | | |
-| 1. Mark and time out | | | |
-| 2. Incise | | | |
-| 3. Raise the mastectomy flaps in the correct plane | | | |
-| 4. Define the periphery | | | |
-| 5. Take the breast off the chest wall | | | |
-| 6. Manage the nipple | | | |
-| 7. Sentinel lymph node biopsy | | | |
-| 8. Axillary dissection, levels I–II (when indicated) | | | |
-| 9. Orient and send the specimen | | | |
-| 10. Hemostasis | | | |
-| 11. Assess the flaps before reconstruction | | | |
-| 12. Drain | | | |
-| 13. Close and dress | | | |
-| **Closure** | | | |
-| Deep closure | | | |
-| Skin closure | | | |
-| Drains | | | |
-| Dressing | | | |
-| Postop orders | | | |
-
 > [!note] Sourcing
 > No plastic-surgery attending performs the ablative portion, and no attending-labeled mastectomy phrase exists. The oncologic surgeon's periareolar orientation documented in `DTI` (a single dictation) is recorded as a variant in Step 2, not as a preference. Dr. Davis's reconstructive half of `DTI` is on [[Implant-Based Breast Reconstruction (Procedure)|Breast Implant (Prosthetic Reconstruction)]].
 

@@ -235,39 +235,6 @@ long: "[[Facial Fracture ORIF (Procedure, Long Form)]]"
 - Dental injury / devitalized teeth → from arch-bar or buttress screws. **Management:** dental referral.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Secure the airway and baseline the eyes | | |
-| 2. Apply MMF hardware to both arches | | |
-| 3. Expose the fractures | | |
-| 4. Fix the mandible first (panfacial) | | |
-| 5. Disimpact the maxilla | | |
-| 6. Set occlusion in MMF | | |
-| 7. Restore projection: Zygomas and Arches | | |
-| 8. Rebuild the upper midface downward | | |
-| 9. Set facial width at the infraorbital rims | | |
-| 10. Repair the orbits | | |
-| 11. Close the Le Fort I level last | | |
-| 12. Release MMF and check occlusion | | |
-| 13. Nose and septum | | |
-| 14. Close and prepare for emergence | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > No attending-labeled Le Fort or panfacial **fracture** op note exists in `SmartPhrases.pdf`. `OPNOTELEFORTIII` (Humphries) is an elective Le Fort III advancement, not trauma. `CFOPMANDIBLE` is a resident template (MMF technique in [[#Steps]]); `HOPPEFACIALFX` is an exam template (in [[#Setup]]). For ZMC-specific attending deviations see [[ZMC Fracture ORIF (Procedure)|Zygomaticomaxillary Complex Fracture ORIF]].
 

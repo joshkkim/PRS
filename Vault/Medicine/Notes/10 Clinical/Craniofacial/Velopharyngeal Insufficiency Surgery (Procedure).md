@@ -445,72 +445,10 @@ long: "[[Velopharyngeal Insufficiency Surgery (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: Buccal Flaps: Stage 1** | | |
-| A1. Expose and inspect the palate | | |
-| A2. Mark the release incision | | |
-| A3. Mark the buccal flaps | | |
-| A4. Infiltrate | | |
-| A5. Release the velum full thickness | | |
-| A6. Reposition the levator if malpositioned (optional) | | |
-| A7. Raise the left buccal flap | | |
-| A8. Close the left donor site | | |
-| A9. Raise and close the right flap | | |
-| A10. Twist test | | |
-| A11. Inset the nasal layer | | |
-| A12. Inset the oral layer | | |
-| A13. Finish | | |
-| **Steps: Buccal Flaps: Stage 2** | | |
-| B1. Decide whether division is needed | | |
-| B2. Expose | | |
-| B3. Infiltrate and wait | | |
-| B4. Divide | | |
-| B5. Hemostasis | | |
-| B6. Inset the palatal end and close the cheek | | |
-| B7. Confirm function and leave | | |
-| **Steps: Furlow Re-Repair** | | |
-| C1. Design | | |
-| C2. Elevate | | |
-| C3. Transpose | | |
-| C4. Relax and close | | |
-| **Steps: Secondary Intravelar Veloplasty (IVV)** | | |
-| D1. Open | | |
-| D2. Repair the nasal layer | | |
-| D3. Free the levator | | |
-| D4. Retroposition and close | | |
-| **Steps: Pharyngeal Flap (Argamaso)** | | |
-| E1. Plan the flap and the ports | | |
-| E2. Elevate | | |
-| E3. Make the velar pocket | | |
-| E4. Inset | | |
-| **Steps: Pharyngeal Flap (Hogan)** | | |
-| F1. Raise the pharyngeal flap | | |
-| F2. Split the velum and raise lining flaps | | |
-| F3. Line, close, and size the ports | | |
-| **Steps: Orticochea Pharyngoplasty** | | |
-| G1. Raise the pillar flaps | | |
-| G2. Raise the central flap | | |
-| G3. Inset | | |
-| **Steps: Hynes Pharyngoplasty** | | |
-| H1. Raise long pillar flaps | | |
-| H2. Overlap and inset | | |
-| **Steps: Posterior Pharyngeal Wall Augmentation** | | |
-| I1. Place the graft | | |
-| I2. Reserve it | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
+- **A2 Mark the release** · Hoppe: across the posterior border of the hard palate
+- **A7 Raise the first flap** · Hoppe: left side first, then right
+- **B6 Inset and close** · Hoppe: two 4-0 Vicryl stitches at each end
+- **C1 Furlow design** · Hoppe: starts anteriorly, saw-toothing posteriorly
 
 ### Dr. Hoppe
 #### 2026-09-26

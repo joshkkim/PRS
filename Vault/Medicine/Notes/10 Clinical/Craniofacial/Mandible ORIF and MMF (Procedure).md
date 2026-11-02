@@ -523,64 +523,9 @@ https://www.youtube.com/watch?v=E_EhDO_eB_g ("")
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: Transoral Symphysis ORIF** | | |
-| A1. Secure the airway and turn the table | | |
-| A2. Infiltrate and prep | | |
-| A3. Open the vestibule | | |
-| A4. Expose the fracture subperiosteally | | |
-| A5. Protect the mental nerve | | |
-| A6. Prepare and reduce the fracture | | |
-| A7. Place arch bars and set the occlusion | | |
-| A8. Plate the inferior border | | |
-| A9. Add the tension band | | |
-| A10. Release and check the occlusion | | |
-| A11. Close | | |
-| A12. Angle fracture (if present) | | |
-| A13. Subcondylar fracture (open, retromandibular) | | |
-| A14. Finish | | |
-| **Steps: Arch bar application** | | |
-| B1. Confirm the target occlusion | | |
-| B2. Prepare the mouth | | |
-| B3. Contour and position the bar | | |
-| B4. Wire (Erich bar) | | |
-| B5. Screw (hybrid bar) | | |
-| B6. Place into MMF | | |
-| B7. Release to check (when plating) | | |
-| **Steps: Symphyseal Lag Screw** | | |
-| C1. Expose and reduce | | |
-| C2. Plan the trajectory | | |
-| C3. Drill the glide hole | | |
-| C4. Drill the thread hole | | |
-| C5. Countersink | | |
-| C6. Insert and compress | | |
-| C7. Second screw | | |
-| C8. Release MMF and verify | | |
-| **Steps: Arch Bar Removal** | | |
-| D1. Count the hardware | | |
-| D2. Release MMF | | |
-| D3. Remove circum-dental wires | | |
-| D4. Remove screws (hybrid bars) | | |
-| D5. Lift the bar | | |
-| D6. Debride | | |
-| D7. Examine the teeth | | |
-| D8. Confirm occlusion and opening | | |
-| D9. Finish | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
+- **A7 Set the occlusion** · Humphries: 4 IMF screws before plating; hybrid arch bars at the end
+- **A8–A9 Plate the parasymphysis** · Humphries: 4-hole locking inferior-border plate + 4-hole superior tension band, not one 6-hole plate
+- **A11 Close** · Humphries: watertight 4-0 chromic mucosa over 3-0 Vicryl
 
 ### Dr. Humphries
 #### 2026-09-26

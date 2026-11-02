@@ -98,31 +98,6 @@ long: "[[Gracilis Flap (Procedure, Long Form)]]"
 | Medial thigh numbness | Anterior obturator cutaneous territory | Counsel |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Line from the pubic tubercle to the medial femoral condyle; muscle lie… | | |
-| 2. Identify the great saphenous vein; gracilis lies posterior | | |
-| 3. Expose the muscle; find the pedicle ~10 cm below the pubic tubercle un… | | |
-| 4. Retract adductor longus; dissect the pedicle to the profunda for lengt… | | |
-| 5. Identify the obturator nerve branch above the pedicle; stimulate; diss… | | |
-| 6. Segmental harvest for face: take the needed width and length; divide d… | | |
-| 7. Divide pedicle and nerve; transfer; anastomose (facial vessels for the… | | |
-| 8. Close in layers over a drain | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Gracilis Flap (Procedure, Long Form)]]

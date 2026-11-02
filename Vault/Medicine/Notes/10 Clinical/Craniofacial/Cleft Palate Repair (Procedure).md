@@ -289,38 +289,6 @@ long: "[[Cleft Palate Repair (Procedure, Long Form)]]"
 - Maxillary growth restriction: midface hypoplasia; nearly half of unilateral and up to 70% of bilateral CLP patients are affected.[^gs22] **Management:** orthodontics ± Le Fort I advancement later.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Seat the gag | | |
-| 2. Infiltrate and wait | | |
-| 3. Design the Furlow | | |
-| 4. Left side: Oral Myomucosal Flap | | |
-| 5. Left side: Nasal Mucosal Flap | | |
-| 6. Right side: Oral Mucosal Flap | | |
-| 7. Right side: Liberate the Levator | | |
-| 8. Hard palate: Relaxing Incisions and Oral Flaps | | |
-| 9. Free the greater palatine pedicles | | |
-| 10. Free the nasal mucosa off the hard palate | | |
-| 11. Close the nasal layer | | |
-| 12. Interpose Gelfoam | | |
-| 13. Close the oral layer | | |
-| 14. Pack the relaxing incisions and finish | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > Steps 1–14 follow `OPNOTEPALATE`, a template in Dr. Hoppe's `OPNOTE` series that carries the attending attestation; so Steps already are his technique and nothing is recorded here. Deviations by other attendings belong in a table here as they are observed.
 

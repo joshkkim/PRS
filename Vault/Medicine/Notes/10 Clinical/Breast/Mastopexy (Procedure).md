@@ -253,36 +253,6 @@ Choose the **pedicle** first, then the **skin excision** from the amount of vert
 | **(Augmentation-mastopexy)** implant malposition, contracture | See [[Breast Augmentation (Procedure)\|Breast Augmentation]] | Higher overall revision than either operation alone |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Confirm markings and choose the pattern | | |
-| 2. Open the lower pole (augmentation-mastopexy) | | |
-| 3. Create a dual-plane pocket (augmentation-mastopexy) | | |
-| 4. Size, tailor-tack, and sit up | | |
-| 5. Place the implants | | |
-| 6. Transfer the staple lines to ink | | |
-| 7. Mark the areola and de-epithelialize | | |
-| 8. Manage the parenchyma (mastopexy without implant, or heavy breasts) | | |
-| 9. Plicate the pillars and shorten the vertical | | |
-| 10. Inset the NAC | | |
-| 11. Check NAC perfusion and rescue if needed | | |
-| 12. Close and dress | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > No attending-labeled mastopexy phrase exists. `GOOGEPROCMASTOPEXYAUGABDOMINOPLASTY` and `CFOPMOMMYMAKEOVER` are resident dictations and are folded into [[#Steps]]. `MOMMYMAKEOVERRISKS` and `MOMMYMAKEOVERMASTOPEXYABDOMINOPLASTY` are unsigned consult templates (under [[#Setup]]).
 

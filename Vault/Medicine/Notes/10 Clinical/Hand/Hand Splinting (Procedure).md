@@ -304,49 +304,6 @@ long: "[[Hand Splinting (Procedure, Long Form)]]"
 | Thromboembolism / disuse | Calf swelling, pain | Prophylaxis per risk with prolonged lower-extremity immobilization |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps: Universal Application Sequence** | | |
-| A1. Gather and measure | | |
-| A2. Stockinette and padding | | |
-| A3. Prepare the slab | | |
-| A4. Position the limb first | | |
-| A5. Apply and wrap | | |
-| A6. Mold | | |
-| A7. Let it cure safely | | |
-| A8. Check, image, document | | |
-| **Steps: Splint-by-splint** | | |
-| B1. Volar (± dorsal) wrist splint | | |
-| B2. Sugar-tong splint (forearm) | | |
-| B3. Long-arm posterior splint | | |
-| B4. Coaptation (U-slab) splint: Humeral Shaft | | |
-| B5. Ulnar gutter splint | | |
-| B6. Radial gutter splint | | |
-| B7. Thumb spica splint | | |
-| B8. Intrinsic-plus ("safe position") hand splint | | |
-| B9. Dorsal blocking splint | | |
-| B10. Finger splints | | |
-| B11. Posterior short-leg (ankle) slab | | |
-| B12. Stirrup (U-slab) and combined ankle splint | | |
-| B13. Posterior long-leg splint | | |
-| B14. Bulky (Jones-type) dressing | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > No attending-labeled splinting phrase exists. `CKDRF` and `KCBJAHSS` are resident procedure notes (folded into [[#Setup]] and [[#Steps]]); `SPLINTCAST`, `CAST`, and `KCBDCSPLINT` are service discharge templates (under [[#Postop]]).
 

@@ -363,35 +363,10 @@ long: "[[Blepharoplasty (Procedure, Long Form)]]"
 
 ## Attending Preferences
 ### By Step
-| Step | Hoppe | Humphries | Lewis |
-|---|---|---|---|
-| **Setup** | | | |
-| Positioning | | | |
-| Prep & drape | | | |
-| Markings | | | |
-| Antibiotics | | | |
-| Anesthesia & local | | | |
-| Equipment & implants | | | |
-| **Steps** | | | |
-| 1. Mark the upper lid: Patient Seated, Primary Gaze | | | |
-| 2. Confirm on the table and anesthetize | | | |
-| 3. Excise the skin | | | |
-| 4. Manage the orbicularis | | | |
-| 5. Deliver and excise herniated nasal fat only | | | |
-| 6. Excise a concurrent lid lesion (if present) | | | |
-| 7. Final hemostasis | | | |
-| 8. Close the upper lid | | | |
-| 9. Revolumize the upper lid (as indicated) | | | |
-| 10. Lower lid: Transconjunctival | | | |
-| 11. Lower lid: Skin Pinch or Skin–muscle Flap | | | |
-| 12. Canthal support (as indicated) | | | |
-| 13. Finish | | | |
-| **Closure** | | | |
-| Deep closure | | | |
-| Skin closure | | | |
-| Drains | | | |
-| Dressing | | | |
-| Postop orders | | | |
+- **1 Marking** · Lewis: double-pinch, outlined with the marking pen
+- **2 Anesthesia** · Lewis: ~2.5 mL 2% lidocaine with epinephrine per upper lid
+- **3–4 Skin and orbicularis** · Lewis: en bloc skin–orbicularis flap; contours bed and fat with sharp dissection and cautery
+- **8 Closure** · Lewis: 7-0 Prolene, simple interrupted and running; antibiotic ointment
 
 ### Dr. Lewis
 #### 2026-09-26

@@ -204,34 +204,6 @@ long: "[[Facelift (Procedure, Long Form)]]"
 | Pixie ear, hairline loss, hypertrophic scar | | Revision |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps: SMAS Face and Neck Lift** | | |
-| 1. Mark and infiltrate | | |
-| 2. Make the incisions (no. 10 blade) | | |
-| 3. Start the flap sharply | | |
-| 4. Elevate the skin flap (limited undermining in higher-risk patients and… | | |
-| 5. Treat the SMAS per technique (plication, SMASectomy, high SMAS, deep p… | | |
-| 6. Fix the SMAS | | |
-| 7. Neck: submental incision for platysmaplasty and fat contouring as need… | | |
-| 8. Hemostasis with blood pressure normalized; drains or fibrin sealant pe… | | |
-| 9. Redrape skin along its own vector; trim without tension at the earlobe… | | |
-| 10. Chin implant (if planned) | | |
-| 11. Check the flaps and dress | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Facelift (Procedure, Long Form)]]

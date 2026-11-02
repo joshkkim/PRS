@@ -126,32 +126,6 @@ long: "[[Extensor Tendon Repair (Procedure, Long Form)]]"
 | Boutonnière or swan-neck | Late deformity | See linked pages |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Extend the wound along the tendon axis to find both ends | | |
-| 2. Irrigate; for open zone III or V, irrigate the joint | | |
-| 3. Repair by thickness | | |
-| 4. Check passive flexion | | |
-| 5. Sagittal band: repair the torn side with 4-0/5-0; chronic → repair or… | | |
-| 6. Protective pinning of DIP or PIP if repair is weak or patient unreliab… | | |
-| 7. Close; splint per zone | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Extensor Tendon Repair (Procedure, Long Form)]]

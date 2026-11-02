@@ -102,30 +102,6 @@ long: "[[Latissimus Dorsi Flap (Procedure, Long Form)]]"
 | Wound dehiscence, infection | | Wound care |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Incise the paddle; raise skin flaps over the muscle in the plane of th… | | |
-| 2. Free the anterior border; separate from serratus | | |
-| 3. Divide the medial and inferior origins from the fascia and paraspinous… | | |
-| 4. Elevate toward the axilla; identify the thoracodorsal pedicle and serr… | | |
-| 5. Divide the humeral insertion (partially or fully) for arc of rotation;… | | |
-| 6. Tunnel high in the axilla to the mastectomy pocket; inset with or with… | | |
-| 7. Donor: quilting sutures, drains, layered closure | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Latissimus Dorsi Flap (Procedure, Long Form)]]

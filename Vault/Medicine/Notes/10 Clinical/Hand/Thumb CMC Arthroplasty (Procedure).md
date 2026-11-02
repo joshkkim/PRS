@@ -126,34 +126,6 @@ long: "[[Thumb CMC Arthroplasty (Procedure, Long Form)]]"
 | Implant subluxation or dislocation | Instability | Revision or conversion to trapeziectomy[^janis99] |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps: Trapeziectomy with LRTI (Weilby-type)** | | |
-| 1. Dorsoradial (or Wagner volar) incision over the CMC joint | | |
-| 2. Open the capsule longitudinally; expose the trapezium | | |
-| 3. Excise the trapezium (piecemeal or after quartering) | | |
-| 4. Inspect and treat the STT joint (excise proximal trapezoid if arthriti… | | |
-| 5. Harvest half (or all) of the FCR through forearm incisions, leaving th… | | |
-| 6. Reconstruction | | |
-| 7. Optional K-wire to hold metacarpal height [verify: per technique] | | |
-| 8. Address MCP hyperextension (volar plate capsulodesis or fusion) | | |
-| 9. Close capsule and skin; thumb spica splint | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Thumb CMC Arthroplasty (Procedure, Long Form)]]

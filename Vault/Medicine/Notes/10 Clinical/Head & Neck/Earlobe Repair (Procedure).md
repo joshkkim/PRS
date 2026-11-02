@@ -143,34 +143,6 @@ long: "[[Earlobe Repair (Procedure, Long Form)]]"
 - Suture reaction, minor infection. **Management:** remove the offending suture; oral antibiotics.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Mark the stairstep | | |
-| 2. Infiltrate | | |
-| 3. Excise the margins | | |
-| 4. Undermine | | |
-| 5. Inset the anterior flap | | |
-| 6. Evert the inferior rim | | |
-| 7. Close the lateral surface | | |
-| 8. Close the medial surface | | |
-| 9. Channel (optional) | | |
-| 10. Record and dress | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
-
 > [!note] Sourcing
 > `OPNOTESPLITEARLOBE` is Dr. Hoppe's template and is already built into [[#Steps]].
 

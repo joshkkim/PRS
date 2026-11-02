@@ -398,52 +398,6 @@ Metacarpal-base preservation at ray level is a Green's Ch. 49 critical point.[^g
 | Scissoring (ray amputation) | The transposed or adjacent digit crosses on flexion | Malrotation at the osteotomy. Prevented by closing the intermetacarpal space and checking rotation before closure; established cases need corrective osteotomy |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps: Bedside: Demarcated Stump** | | |
-| A1. Confirm before you touch anything | | |
-| A2. Digital block | | |
-| A3. Irrigate, then prep | | |
-| A4. Axial incisions | | |
-| A5. Clear the devitalized bed | | |
-| A6. Tendons | | |
-| A7. Neurovascular bundles | | |
-| A8. Bone | | |
-| A9. Assess and trim the flaps | | |
-| A10. Close | | |
-| A11. Dress | | |
-| A12. Confirm perfusion with the dressing on | | |
-| **Steps: OR: Revision or Ray Amputation** | | |
-| B1. Position and time out | | |
-| B2. Prep, drape, final time out | | |
-| B3. Exsanguinate and inflate | | |
-| B4. Incision | | |
-| B5. Extensor | | |
-| B6. Neurovascular bundles | | |
-| B7. Flexors | | |
-| B8. Bone | | |
-| B9. Ray-level additions | | |
-| B10. Specimens | | |
-| B11. Irrigate, deflate, hemostasis | | |
-| B12. Close the intermetacarpal space (ray only) | | |
-| B13. Skin closure | | |
-| B14. Dress and confirm | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Revision Amputation (Procedure, Long Form)]]

@@ -111,30 +111,6 @@ long: "[[Nipple-Areolar Reconstruction (Procedure, Long Form)]]"
 | Nipple sharing donor: pain, numbness, cysts | | Counsel[^janis60] |
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Mark the nipple position and areolar circle | | |
-| 2. Design the chosen flap (e.g., C-V: C = nipple diameter; V = 2× project… | | |
-| 3. Incise and raise flaps with a dermal-fat pedicle on the subdermal plex… | | |
-| 4. Wrap the limbs around the central core; suture | | |
-| 5. Close donor sites primarily or graft within the future areola | | |
-| 6. Protective nipple shield dressing | | |
-| 7. Tattoo at 3–4 months: darker than desired (fades); 3D technique for pr… | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Postop orders | | |
 
 ## Related
 - Long form: [[Nipple-Areolar Reconstruction (Procedure, Long Form)]]

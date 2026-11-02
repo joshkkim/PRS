@@ -187,37 +187,6 @@ long: "[[DermaClose Placement (Procedure, Long Form)]]"
 - In the UMMC pediatric series, no device-related adverse events occurred.[^may] Evidence in children remains **limited**.
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries |
-|---|---|---|
-| **Setup** | | |
-| Positioning | | |
-| Prep & drape | | |
-| Markings | | |
-| Antibiotics | | |
-| Anesthesia & local | | |
-| Tourniquet | | |
-| Equipment & implants | | |
-| **Steps** | | |
-| 1. Confirm the wound is ready | | |
-| 2. Release the controller and remove the line | | |
-| 3. Assess and triage each anchor | | |
-| 4. Measure and prepare the wound | | |
-| 5. Undermine the adjacent skin | | |
-| 6. Place new anchors | | |
-| 7. Thread the tension line | | |
-| 8. Attach and set the controller | | |
-| 9. Check perfusion | | |
-| 10. Dress and document | | |
-| 11. Close when the edges meet | | |
-| **Closure** | | |
-| Deep closure | | |
-| Skin closure | | |
-| Drains | | |
-| Dressing | | |
-| Splint | | |
-| Postop orders | | |
-
 > [!note] Context
 > The UMMC pediatric algorithm in [[#Indications]] comes from a paper whose authors include Drs. Arnold, Hoppe, and McIntyre (May et al. 2022). It is a published service algorithm, not an individual attending's deviation.
 

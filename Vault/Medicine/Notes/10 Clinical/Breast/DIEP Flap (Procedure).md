@@ -289,45 +289,6 @@ long: "[[DIEP Flap (Procedure, Long Form)]]"
 - Emergent take-back rate should be ≤5% with experience; commonest reasons are venous congestion and breast hematoma.[^ot22]
 
 ## Attending Preferences
-### By Step
-| Step | Hoppe | Humphries | McIntyre |
-|---|---|---|---|
-| **Setup** | | | |
-| Positioning | | | |
-| Prep & drape | | | |
-| Markings | | | |
-| Antibiotics | | | |
-| Anesthesia & local | | | |
-| Equipment & implants | | | |
-| **Steps: DIEP Flap Reconstruction** | | | |
-| A1. Confirm donor closure before cutting | | | |
-| A2. Incise and preserve the superficial system | | | |
-| A3. Free the umbilicus and elevate the upper abdominal flap | | | |
-| A4. Raise the flap to the perforators | | | |
-| A5. Select the perforators | | | |
-| A6. Open the fascia around the perforators | | | |
-| A7. Dissect the perforators through the rectus | | | |
-| A8. Dissect the DIE pedicle | | | |
-| A9. De-epithelialize in situ | | | |
-| A10. Expose the internal mammary vessels | | | |
-| A11. Control the breast footprint | | | |
-| A12. Harvest and revascularize | | | |
-| A13. Inset and shape | | | |
-| A14. Close the donor site | | | |
-| **Steps: Washout Take-Back** | | | |
-| B1. Rule out a vascular problem first | | | |
-| B2. Work up and consent | | | |
-| B3. Open and evacuate | | | |
-| B4. Debride and wash out | | | |
-| B5. Reassess the flap and inset | | | |
-| B6. Drain and close | | | |
-| **Closure** | | | |
-| Deep closure | | | |
-| Skin closure | | | |
-| Drains | | | |
-| Dressing | | | |
-| Postop orders | | | |
-
 > [!note] Sourcing
 > No attending-labeled DIEP operative phrase exists. The DIEP planning, postoperative, drain, and discharge phrases (`AEDIEPPLAN`, `CFDIEPPOSTOP`, `DIEPFLAPCHECK`, `AEDRAIN`, `PBPOSTDIEP`, `PBDIEPPOD1`, `CFDCDIEP`, `PBDCDIEP`) are service/resident templates for Dr. McIntyre's patients and are recorded under [[#Setup]] and [[#Postop]]. Dr. McIntyre's individually-labeled phrases are body-contouring notes (ICG/SPY perfusion, #15 JP drains tunneled laterally, 2-0 Vicryl Scarpa's / running 2-0 V-Loc / 3-0 Biosyn closure); whether he applies these to DIEP donor-site closure is **[verify: confirm with Dr. McIntyre]**.
 
