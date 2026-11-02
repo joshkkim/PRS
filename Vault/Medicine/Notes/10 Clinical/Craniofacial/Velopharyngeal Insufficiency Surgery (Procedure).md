@@ -45,6 +45,7 @@ attendings:
 - Hoppe
 tags:
 - cmf/cleft
+long: "[[Velopharyngeal Insufficiency Surgery (Procedure, Long Form)]]"
 ---
 ## Indications
 - Longitudinal SLP surveillance after every palatoplasty; perceptual speech evaluation typically **yearly**, more often (**every 3–6 months**) during active therapy or after palate/VPI surgery.
@@ -446,6 +447,7 @@ tags:
 > `OPNOTEBUCCALFLAPS` (Hoppe) for the stage-1 rows; the stage-2 row and the Furlow row are recorded from observed cases, not a dot phrase.
 
 ## Related
+- Long form: [[Velopharyngeal Insufficiency Surgery (Procedure, Long Form)]]
 - Pathology: [[Cleft Lip (Pathology)]] · [[Cleft Palate (Pathology)]] · [[Velopharyngeal Insufficiency (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Lip Repair (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]]
 - Pre-reorganization version: [[Velopharyngeal Insufficiency Surgery (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
