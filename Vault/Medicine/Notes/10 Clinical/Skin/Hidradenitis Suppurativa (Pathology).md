@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - skin/inflammatory
+long: "[[Hidradenitis Suppurativa (Pathology, Long Form)]]"
 ---
 ## Overview
 - Chronic inflammatory disease of **follicular occlusion** → painful recurrent nodules, abscesses, **interconnected draining sinus tracts**, and scarring[^grabb111]
@@ -69,6 +70,7 @@ tags:
 - Chronic disease → SCC[^janis2]
 
 ## Related
+- Long form: [[Hidradenitis Suppurativa (Pathology, Long Form)]]
 - Pathology: [[Chronic Wound (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]]
 - Procedures: [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]] · [[Z-Plasty (Procedure)]]
 - Consults: [[Necrotizing Soft Tissue Infection (Consult)]]

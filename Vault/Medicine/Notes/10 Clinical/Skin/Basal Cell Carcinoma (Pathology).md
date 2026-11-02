@@ -16,6 +16,7 @@ source:
 attendings: []
 tags:
 - skin/lesion
+long: "[[Basal Cell Carcinoma (Pathology, Long Form)]]"
 ---
 ## Overview
 - **Most common skin cancer**; 4–5× more common than SCC; most common eyelid malignancy[^janis20]
@@ -98,6 +99,7 @@ High risk for recurrence (BCC and SCC)[^janis20]
 - Only 2–3% of BCCs arise on the upper extremity; BCC metastasis ~0.1%[^optechp6-76]
 
 ## Related
+- Long form: [[Basal Cell Carcinoma (Pathology, Long Form)]]
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Melanoma (Pathology)]]
 - Procedures: [[Eyelid Reconstruction (Procedure)]] · [[Lip Reconstruction (Procedure)]] · [[Local Facial Flaps (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Paramedian Forehead Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]]
 

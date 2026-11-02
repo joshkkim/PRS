@@ -16,6 +16,7 @@ source:
 attendings: []
 tags:
 - skin/lesion
+long: "[[Melanoma (Pathology, Long Form)]]"
 ---
 ## Overview
 - Malignant tumor of melanocytes; most skin-cancer deaths
@@ -33,7 +34,7 @@ tags:
 | Superficial spreading | Most common (**50–70%**); flat, asymmetric, variegated; trunk |
 | Nodular | Dome-shaped 1–2 cm; vertical growth early; ~5% amelanotic |
 | Lentigo maligna | Sun-damaged face of the elderly |
-| Acral lentiginous | Palms, soles, subungual; most common in darker skin [verify] |
+| Acral lentiginous | Palms, soles, subungual; 35–60% of melanomas in Black, Hispanic, and Asian patients[^michigan13] |
 | Amelanotic | Diagnosed by immunohistochemistry |
 
 *Sources:* [^janis20]
@@ -76,10 +77,10 @@ tags:
 - **SLNB** (staging, not therapy) with the WLE for stage IB–II: **0.76–1 mm with ulceration or mitoses ≥1/mm², or >1 mm**
 - No elective node dissection when SLNB negative
 - Janis: therapeutic lymphadenectomy for positive SLNB or palpable nodes (MSLT-I)
-- MSLT-II (2017): nodal ultrasound surveillance instead of completion dissection for most SLNB-positive patients [verify]
+- MSLT-II and DeCOG-SLT: nodal ultrasound surveillance instead of completion dissection for most SLNB-positive patients (ultrasound is operator-dependent)[^neliganv1-30]
 
 #### Systemic
-- Immunotherapy and BRAF-targeted therapy for advanced disease per oncology [verify]
+- Immunotherapy (nivolumab, pembrolizumab, ipilimumab; adjuvant and neoadjuvant trials) for advanced disease per oncology[^neliganv1-30]; BRAF-targeted therapy for BRAF-mutant disease [verify]
 - In-transit disease: resection; isolated limb perfusion (melphalan); intralesional therapy[^janis20]
 
 ## Complications
@@ -99,6 +100,7 @@ tags:
 - Lentigo maligna melanoma is 10–15% of cutaneous melanoma; acral lentiginous is 2–8% in white patients but 35–60% in Black, Hispanic, and Asian patients[^michigan13]
 
 ## Related
+- Long form: [[Melanoma (Pathology, Long Form)]]
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Lymphedema (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Local Facial Flaps (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Paramedian Forehead Flap (Procedure)]] · [[Skin Graft (Procedure)]]
 
