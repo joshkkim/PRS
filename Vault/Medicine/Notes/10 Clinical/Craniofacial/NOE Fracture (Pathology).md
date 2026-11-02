@@ -18,6 +18,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[NOE Fracture (Pathology, Long Form)]]"
 ---
 ## Overview
 - Fracture of the nasal bones, frontal process of the maxilla, medial orbital walls, and ethmoids where the **medial canthal tendon** attaches[^janis35]
@@ -86,6 +87,7 @@ tags:
 - Fine-cut (0.3–0.5 mm) CT with axial and coronal views is required[^optechp2-61]
 
 ## Related
+- Long form: [[NOE Fracture (Pathology, Long Form)]]
 - Pathology: [[Facial Trauma (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]]

@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Le Fort Fracture (Pathology, Long Form)]]"
 ---
 ## Overview
 - Midface fractures that separate the maxilla from the cranial base at three classic levels; **all pass through the pterygoid plates**[^janis35]
@@ -94,6 +95,7 @@ tags:
 - Le Fort I runs above the root apices, across the sinus base, to the pterygoid plates; postop V2 numbness from traction usually returns over 8–12 weeks[^optechp2-65]
 
 ## Related
+- Long form: [[Le Fort Fracture (Pathology, Long Form)]]
 - Pathology: [[Facial Trauma (Pathology)]] · [[Frontal Sinus Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]]

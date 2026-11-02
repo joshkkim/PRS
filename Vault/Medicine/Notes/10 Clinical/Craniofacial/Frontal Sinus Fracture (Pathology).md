@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Frontal Sinus Fracture (Pathology, Long Form)]]"
 ---
 ## Overview
 - High-energy fracture of the anterior and/or posterior table of the frontal sinus[^janis35]
@@ -85,6 +86,7 @@ tags:
 - Consider cranialization if >25% of the posterior table is disrupted; mucocele ~6% in one series of 72 patients[^optechp2-48]
 
 ## Related
+- Long form: [[Frontal Sinus Fracture (Pathology, Long Form)]]
 - Pathology: [[Facial Trauma (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[NOE Fracture (Pathology)]]
 - Procedures: [[Cranioplasty (Procedure)]] · [[Facial Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]]
