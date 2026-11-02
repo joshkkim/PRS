@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - hand/trauma
+long: "[[Compartment Syndrome (Consult, Long Form)]]"
 ---
 ## Urgency
 - **Emergency.** Muscle necrosis can begin by **3 h**; **6 h** is the upper limit of muscle viability[^janis91]
@@ -72,7 +73,7 @@ tags:
 
 #### Fasciotomy (Reference)
 - Forearm: volar (carpal tunnel release, superficial and deep volar) and dorsal (mobile wad, extensor)[^janis91]
-- Hand: dorsal incisions over 2nd and 4th MCs for interossei; thenar and hypothenar incisions; carpal tunnel release [verify: incision plan per OpTech P6-02]
+- Hand: dorsal incisions over 2nd and 4th MCs for interossei; thenar and hypothenar incisions; carpal tunnel release[^optechp6-02]
 - Leg: two-incision, four-compartment[^janis91]
 - Leave open; NPWT or delayed closure or graft
 
@@ -90,6 +91,7 @@ tags:
 - Dot phrases: `CKCOMPARTMENT`, `JBCOMPCHECK` (compartment check note)
 
 ## Related
+- Long form: [[Compartment Syndrome (Consult, Long Form)]]
 - Pathology: [[Compartment Syndrome (Pathology)]]
 - Procedures: [[Fasciotomy (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Burns (Consult)]] · [[Distal Radius Fracture (Consult)]] · [[Extravasation Injury (Consult)]] · [[Extremity Ischemia (Consult)]]
