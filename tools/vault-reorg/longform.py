@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Long-form builder.
   longform.py scaffold "<short page path>"          -> creates Long Form/<Title> (<Type>, Long Form).md from the short page
-  longform.py merge "<long page path>" additions.md  -> appends (or with '## Section !replace' replaces) sections; adds footnote defs + sources
+  longform.py merge "<long page path>" additions.md  -> appends (or with '## Section !replace' replaces, '## Section !prepend' puts first) sections; adds footnote defs + sources
   longform.py link "<short page path>"              -> sets long: property and Related link on the short page;
                                                        procedures: adds Personal Prep / Postop Plan / By Step and their long-form embeds
 Run from anywhere; texts.py is used to title chapters for auto footnotes.
@@ -156,13 +156,16 @@ def merge(longp, addp):
     adds = re.split(r'^## (.+?)\s*$', pathlib.Path(addp).read_text(), flags=re.M)
     extra_defs = []
     for i in range(1, len(adds), 2):
-        h = adds[i].strip(); replace = h.endswith('!replace'); h = h.replace('!replace', '').strip()
+        h = adds[i].strip(); replace = h.endswith('!replace'); prepend = h.endswith('!prepend'); h = h.replace('!replace', '').replace('!prepend', '').strip()
         lines = adds[i + 1].strip('\n').split('\n')
         if h == 'Footnotes': extra_defs += [l for l in lines if l.strip()]; continue
         if h not in LONG[typ]: sys.exit(f'unknown section {h}')
         if h in names:
             sec = secs[names.index(h)]
             if replace: sec[1] = lines + ['']
+            elif prepend:
+                while sec[1] and not sec[1][0].strip(): sec[1].pop(0)
+                sec[1] = lines + [''] + sec[1]
             else:
                 while sec[1] and not sec[1][-1].strip(): sec[1].pop()
                 sec[1] += [''] + lines + ['']

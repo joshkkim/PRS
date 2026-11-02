@@ -21,6 +21,15 @@
 3. SMAS incision at the arch level (high enough to carry the midface) and in front of the ear; elevate to the limit of the skin dissection[^optechp1-46]
 4. Behind the ear go below the superficial fascia, exposing postauricular muscle, great auricular nerve, and SCM fascia; connect around the lobule[^optechp1-46]
 5. Expose parotid fascia, then extend sub-SMAS beyond the parotid onto masseteric fascia (avascular), then over the midface to zygomaticus major and the inferior orbicularis oculi; release the retaining ligament at the anterior parotid border[^optechp1-46]
+6. Carry the sub-SMAS dissection up over the midface: release the zygomatic and masseteric retaining ligaments, expose zygomaticus major, and pass under the inferior edge of orbicularis oculi so the flap carries the cheek mass and tightens the orbicularis[^optechp1-46]
+	- Minimal midface descent: stop at the posterior edge of the zygoma (less swelling, avoids the riskier part of the dissection)[^optechp1-46]
+7. Extend below and beyond the anteroinferior parotid: release the neck retaining ligaments; expose the external jugular vein and the inferior great auricular nerve; the cervical branch is seen leaving the anteroinferior parotid into the deep surface of the platysma[^optechp1-46]
+	- Inferior extent follows neck laxity: generally to where the great auricular nerve crosses the posterior SCM border, over the investing fascia of the whole SCM; capture all the SMAS around the lobule to help closure[^optechp1-46]
+8. Fix: two 3-0 PDS sutures from the midface (above zygomaticus major into the inferior orbicularis edge and cheek fat) back to the temple; then the superolateral SMAS corner posterosuperiorly to the deep tissue just above the anterior helical rim[^optechp1-46]
+9. Rotate the skin superiorly (a more posterior vector than the SMAS if lax); excise excess without a dog-ear at the anterior sideburn; behind the ear, two or more sutures from the SMAS-skin composite flap to the mastoid fascia (also quilting, closing dead space)[^optechp1-46]
+10. Close posteriorly first, controlling incision length with cuts into the hair and a variable extension along the hairline (short scar confined to the sulcus with some pleating when neck laxity is minimal); trim and defat along the tragus; excise the posterior skin; all tension on the SMAS, none on the skin[^optechp1-46]
+11. Submental liposuction with a fine handheld cannula (subplatysmal too if fat is significant), undermining the whole neck to the sternal notch to free skin-platysma attachments, always, even without submental fat; then repeat on the other side[^optechp1-46]
+	- ⚠ Obtain hemostasis several times before closure[^optechp1-46]
 
 ## Intraoperative Problems
 | Problem | Fix |
@@ -38,5 +47,14 @@
 #### Extended SMAS Protocol (OpTech P1-43)
 - Dressing off at 24 h; head elevated at all times without neck flexion; drains out at 4 days; preauricular sutures out at 5–7 days and the rest at day 10; dilute triamcinolone for induration (often over the plication) and persistent drain sites[^optechp1-43]
 
+#### Deep Plane Protocol (OpTech P1-46)
+- Drains optional (author does not use them; mastoid quilting sutures instead); head elevated with an extra pillow or under-mattress wedge; head wrap overnight, then shampoo; ointment to incisions twice daily; sutures out at day 7 (preauricular sutures absorbable)[^optechp1-46]
+
 ## Rehabilitation
 - Avoid neck flexion early; gradual return to activity; avoid straining and blood pressure spikes for 2 weeks [verify]
+
+## Complications
+- Deep plane series (Operative Techniques P1-46, >1,500 cases): hematoma ~1%, almost always within 24 h, linked to labile postoperative blood pressure, reduced but not prevented by preoperative clonidine; rare marginal skin necrosis behind the ear (local care); cervical branch neuropraxia ("pseudomarginal" palsy) in 1 of 200 early in the series; all neuropraxias resolved in 2–3 months[^optechp1-46]
+
+## Outcomes
+- Deep plane: final result at ~3 months; patients are told ~80% of preoperative laxity is corrected; 5–10% (older, more lax tissue) choose an early second lift within 2 years[^optechp1-46]

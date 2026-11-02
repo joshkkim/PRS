@@ -20,6 +20,10 @@ aliases:
 - Zygoma Fracture Long Form
 - Zygomatic Arch Fracture Long Form
 source:
+- OpTech P2-61
+- OpTech P2-57
+- OpTech P2-56
+- OpTech P2-46
 - Grabb 35
 - Neligan V3-1
 - Janis 35
@@ -37,6 +41,7 @@ attendings:
 - Humphries
 tags:
 - cmf/trauma
+long: "[[ZMC Fracture ORIF (Procedure, Long Form)]]"
 short: "[[ZMC Fracture ORIF (Procedure)]]"
 ---
 ## Overview
@@ -150,6 +155,37 @@ short: "[[ZMC Fracture ORIF (Procedure)]]"
 - Inject at planned incisions and allow **~10 min for vasoconstriction**.
 
 ## Operative Technique
+#### Coronal (Stealth) Incision
+*For frontal sinus, NOE, Le Fort II/III, orbital roof, and comminuted arch exposure.*
+1. Plan the incision
+	- Zigzag ("stealth") pattern: the changes of direction let hair camouflage the scar and give more scalp stretch to evert the edges; straight or slightly wavy incisions are faster but more visible[^optechp2-57]
+	- Within hair-bearing scalp gives the best long-term scar; an anterior hairline incision eases flap elevation but shows with hairline recession[^optechp2-57]
+	- Start within the temporal hairline **1 cm above and 1 cm behind the helical root**[^optechp2-61]; Operative Techniques P2-46 marks it helix to helix **≥5 cm behind the hairline**[^optechp2-46]
+	- Planned cranial bone graft: keep the parietal donor between the midline (sagittal sinus) and the temporal crest (temporalis), reachable from the same flap[^optechp2-56]
+2. Prepare the hair and mark
+	- Clips or rubber bands, or clip (not razor-shave) the hair[^optechp2-57]; or comb into twisted, banded bundles ± a 1–2 cm shaved corridor[^optechp2-46]
+	- Anchor drapes in hair-bearing scalp with staples[^optechp2-57]
+	- Palpate and mark the superficial temporal artery[^optechp2-57]
+3. Infiltrate
+	- 1% lidocaine with 1:100,000 epinephrine along the incision[^optechp2-46]
+4. Incise
+	- No. 10 blade parallel to the hair follicles through skin, subcutaneous tissue, and galea[^optechp2-46]
+	- Start above the temporal crest so the superficial and deep temporal fascia are not confused[^optechp2-57]
+	- Work in 5–10 cm segments, dissecting into the subgaleal plane before opening the next[^optechp2-57]
+	- Cauterize arteries and large galeal veins, not the dermis or subcutis (alopecia); Raney clips for dermal bleeding[^optechp2-57], or micro-tip cautery instead of Raney clips to limit alopecia[^optechp2-61]
+	- Laterally, cut through the superficial temporal (temporoparietal) fascia sparing the superficial temporal vessels; adults have well-developed periauricular muscles to divide[^optechp2-57]
+5. Raise the flap
+	- Blunt subgaleal dissection anteriorly, cauterizing transcranial emissary vessels, leaving the deep temporal fascia and temporalis on the cranium[^optechp2-57]
+	- Subgaleal to ~1 cm above the superior orbital rim, then subperiosteal to the nasofrontal junction and around the medial canthal tendon insertion (NOE)[^optechp2-61]
+	- At a fracture, incise the pericranium leaving a 5–10 mm margin on intact bone and continue subpericranially over the fragments, noting any that dislodge[^optechp2-57]
+	- Pericranial flap likely (dural lining, CSF leak, frontal sinus): go subpericranial between the temporal crests from the start, incise the pericranium at the crests, and continue laterally subgaleal[^optechp2-57]
+	- Frontal (temporal) branch of VII: runs on the deep surface of the temporoparietal fascia from 0.5 cm below the tragus to 1.5 cm above the lateral brow; crosses the arch ~2 cm (range 0.8–3.5 cm) in front of the external auditory canal, between the temporoparietal fascia and the fusion of the superficial temporalis fascia with the arch periosteum; enters frontalis ≤2 cm above the rim[^ellis6]
+	- Arch exposure: stay deep to that fusion plane (under the superficial layer of the temporalis fascia) so the branch stays in the flap [verify]
+	- ⚠ Dissection superficial to the temporoparietal fascia near the arch: frontal branch palsy[^ellis6]
+6. Document and close
+	- Photograph or sketch the fragment pattern before removing pieces for reduction[^optechp2-57]
+	- Layered scalp closure over the reduction; resuspend soft tissue (see Closure and Dressing)
+
 1. Baseline eye check and protection
 	- **Forced-duction test on both globes**; record full excursion in all four quadrants before touching the fracture.
 	- Place **corneal shields** with balanced salt solution; Lacri-Lube beneath if preferred.
@@ -346,6 +382,10 @@ short: "[[ZMC Fracture ORIF (Procedure)]]"
 - Ellis Surgical Approaches 3e, Ch 7: Approaches to the Maxilla
 - Michigan Manual 2e, Ch 28: Facial Trauma
 
+- Operative Techniques 3e, Ch P2-46: Surgical Removal of Fibrous Dysplasia From the Craniofacial Skeleton
+- Operative Techniques 3e, Ch P2-56: Medial Orbital Wall Fractures
+- Operative Techniques 3e, Ch P2-57: Correction of Orbital Roof Fractures
+- Operative Techniques 3e, Ch P2-61: Naso-Orbital-Ethmoid (NOE) Fractures
 [^zingg]: Zingg M, Laedrach K, Chen J, et al. Classification and treatment of zygomatic fractures: a review of 1,025 cases. *J Oral Maxillofac Surg.* 1992;50(8):778–790. Introduced the A (incomplete) / B (complete monofragment) / C (multifragment) classification and indications for closed vs open reduction with three-dimensional alignment and buttress fixation. PMID 1634968. (Via PubMed.) [DOI](https://doi.org/10.1016/0278-2391(92)90266-3)
 [^rahman]: Rahman RA, Ghazali NM, Rahman NA, Pohchi A, Razak NHA. Outcome of Different Treatment Modalities of Fracture Zygoma. *J Craniofac Surg.* 2020;31(4):1056–1062. Zingg-classified retrospective series; significant association between treatment type and complications (conservative 66% vs treatment ~29–36%, mostly trismus); number of fixation points not independently associated with complications. PMID 32176023. (Via PubMed.) [DOI](https://doi.org/10.1097/SCS.0000000000006297)
 [^grabb35]: Grabb & Smith's Plastic Surgery, 9th ed., Ch. 35 — Skeletal and Soft Tissue Injuries of the Face. ZMC: second most common facial fracture; tetrapod; three points of fixation (ZF, ZM, IOR); loose initial ZF fixation, ZS used to confirm reduction, then IOR and ZM with low-profile miniplates, then complete ZF; arch usually unfixed (coronal if comminuted); always evaluate the floor after reduction; reduce NOE first. Orbit: retrobulbar hematoma → lateral canthotomy and inferior cantholysis; raised pressure for 60–100 min → permanent vision loss; intraoperative O-arm CT; forced ductions at the end; early diplopia from swelling — patch.
@@ -354,4 +394,9 @@ short: "[[ZMC Fracture ORIF (Procedure)]]"
 [^neliganv3-1]: *Plastic Surgery* (Neligan), 5th ed. Vol 3, Ch. 1, Management of craniomaxillofacial fractures.
 [^michigan28]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 28, Facial Trauma.
 [^optechp2-62]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 62, Closed Reduction of Zygomatic Arch Fractures.
+[^ellis6]: *Ellis and Zide's Surgical Approaches to the Facial Skeleton*, 3rd ed. Ch. 6, Coronal Approach.
+[^optechp2-46]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 46, Surgical Removal of Fibrous Dysplasia From the Craniofacial Skeleton.
+[^optechp2-56]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 56, Medial Orbital Wall Fractures.
+[^optechp2-57]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 57, Correction of Orbital Roof Fractures.
+[^optechp2-61]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 61, Naso-Orbital-Ethmoid (NOE) Fractures.
 [^optechp2-63]: *Operative Techniques in Plastic Surgery*, 3rd ed. Part 2, Ch. 63, Open Correction of Zygomatic Fractures.
