@@ -25,6 +25,7 @@ source:
 attendings: []
 tags:
 - skin/lesion
+long: "[[Cutaneous Squamous Cell Carcinoma (Pathology, Long Form)]]"
 ---
 ## Overview
 - Second most common NMSC; keratinocyte or adnexal origin; US lifetime incidence **7–11%**, rising
@@ -398,6 +399,7 @@ Surgery is the standard. Destructive therapies are reserved for **low-risk** les
 - SCC is the most common malignant skin tumor of the hand; up to 87% arise on the dorsum between the wrist crease and metacarpal heads[^optechp6-76]
 
 ## Related
+- Long form: [[Cutaneous Squamous Cell Carcinoma (Pathology, Long Form)]]
 - Pathology: [[Basal Cell Carcinoma (Pathology)]] · [[Chronic Wound (Pathology)]] · [[Hidradenitis Suppurativa (Pathology)]] · [[Melanoma (Pathology)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Congenital Nevus Excision (Procedure)]] · [[Fascia Lata Commissure Suspension (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Free Flap Take-Back (Procedure)]] · [[Lip Reconstruction (Procedure)]] · [[Local Facial Flaps (Procedure)]] · [[Melanocytic Lesion Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Paramedian Forehead Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Scapular Free Flap (Procedure)]] · [[Skin Graft (Procedure)]] · [[Tissue Expander Placement (Procedure)]]
 - Pre-reorganization version: [[Cutaneous Squamous Cell Carcinoma (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]

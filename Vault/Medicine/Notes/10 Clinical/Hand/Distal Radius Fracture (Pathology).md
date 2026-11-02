@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Distal Radius Fracture (Pathology, Long Form)]]"
 ---
 ## Overview
 - Most common upper-extremity fracture; FOOSH; bimodal (young high-energy, elderly osteoporotic)
@@ -237,6 +238,7 @@ Loss of reduction is more likely with **≥3** of:[^grabb88]
 - No DRF-specific phrase is signed by a listed attending.
 
 ## Related
+- Long form: [[Distal Radius Fracture (Pathology, Long Form)]]
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[Compartment Syndrome (Pathology)]] · [[Scaphoid Fracture (Pathology)]] · [[TFCC Injury (Pathology)]]
 - Procedures: [[Bone Graft (Procedure)]] · [[Carpal Tunnel Release (Procedure)]] · [[Distal Radius ORIF (Procedure)]] · [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]]
 - Consults: [[Distal Radius Fracture (Consult)]]

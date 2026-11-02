@@ -27,6 +27,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Orbital Fracture (Pathology, Long Form)]]"
 ---
 ## Overview
 - Fracture of the thin internal walls, usually **floor** and **medial wall** (lamina papyracea), rim usually intact
@@ -172,6 +173,7 @@ tags:
 - Most floor fractures lie within 30–35 mm of the rim; untreated associated medial wall defects leave enophthalmos partly uncorrected[^optechp2-53]
 
 ## Related
+- Long form: [[Orbital Fracture (Pathology, Long Form)]]
 - Pathology: [[Facial Trauma (Pathology)]] · [[NOE Fracture (Pathology)]]
 - Procedures: [[Blepharoplasty (Procedure)]] · [[Facial Fracture ORIF (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Orbital Floor Repair (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]]

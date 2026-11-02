@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - hand/nerve
+long: "[[Cubital Tunnel Syndrome (Pathology, Long Form)]]"
 ---
 ## Overview
 - Ulnar nerve compression at the elbow; **second most common** compressive neuropathy
@@ -218,6 +219,7 @@ tags:
 - [verify with attending] in situ vs transposition as the default; subcutaneous vs submuscular; splint vs soft dressing; whether a service dot phrase exists for this operation (none found in SmartPhrases).
 
 ## Related
+- Long form: [[Cubital Tunnel Syndrome (Pathology, Long Form)]]
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]]
 - Procedures: [[Carpal Tunnel Release (Procedure)]] · [[Cubital Tunnel Release (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
 - Pre-reorganization version: [[Cubital Tunnel Syndrome (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]

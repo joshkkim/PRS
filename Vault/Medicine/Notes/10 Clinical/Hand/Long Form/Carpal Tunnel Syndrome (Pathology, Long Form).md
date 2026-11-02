@@ -1,0 +1,219 @@
+---
+type: pathology
+form: long
+region: hand
+status: complete
+created: 2026-11-02
+updated: 2026-11-02
+aliases:
+- Carpal Tunnel Syndrome Long Form
+- CTS Long Form
+- Median Nerve Compression at the Wrist Long Form
+source:
+- Grabb 82
+- Green's 28
+- Neligan V6-21
+- Janis 92
+- OpTech P6-26
+- Michigan 42
+attendings: []
+tags:
+- hand/nerve
+short: "[[Carpal Tunnel Syndrome (Pathology)]]"
+---
+## Overview
+- Median nerve compression under the **transverse carpal ligament**; most common compressive neuropathy of the upper extremity
+- Numbness and paresthesia in the radial 3½ digits, night symptoms; late **thenar atrophy** and weak palmar abduction
+- Diagnosis is **clinical** (CTS-6); EDX confirms, grades, excludes mimics
+- **A negative EDX does not exclude CTS**
+- Night splint → steroid injection → **carpal tunnel release** for moderate-severe, chronic, or refractory disease
+- Severity drives the plan: thenar atrophy or severe EDX → surgery
+
+## Epidemiology
+- Prevalence: sources differ by population and definition:
+	- General population (Sweden): symptomatic hand paresthesia ~14%; clinically certain CTS ~3.8%; clinically + electrophysiologically confirmed ~2.7%.[^atroshi]
+	- United States: **3.72–6.80%** (Grabb).[^grabb82]
+	- 1–3% (Operative Techniques).[^optech26]
+- Women up to 3× men; the proposed reasons (hormones, autoimmunity, narrower wrists, occupation) have not held up in the literature.[^grabb82]
+- Most cases are idiopathic.[^grabb82]
+- Metabolic and systemic: diabetes, **pregnancy**, obesity, end-stage renal disease, hypothyroidism, **amyloidosis (consider if bilateral)**, rheumatoid and other autoimmune disease, gout, acromegaly.[^grabb82][^optech26]
+- Mechanical: repetitive hand or wrist tasks, **sleeping position** (wrists flexed or under the head), trauma, tenosynovial fibrosis.[^grabb82][^optech26]
+- Mucopolysaccharidoses (e.g., Hurler syndrome): infiltrative deposition → **early, bilateral, recurrent CTS needing multiple releases**.
+- Anatomic or traumatic: distal radius fracture or malunion, wrist mass (ganglion, lipoma), persistent median artery, anomalous muscles.
+
+## Pathophysiology
+- The tunnel is an **unyielding fibro-osseous space**: any rise in volume (synovitis, edema, mass, malposition) raises pressure on the nerve.
+- Raised pressure → venous congestion → reduced intrinsic and extrinsic blood flow → endoneurial edema. An intact perineurium and no lymphatics trap the fluid; a **small-scale compartment syndrome inside the nerve**.[^grabb82]
+- Epineurial and perineurial fibrosis follows → dynamic ischemia and **reduced nerve gliding** (traction).[^grabb82]
+- Cycle of hypoxia, inflammation, fibrosis → demyelination first, then axonal degeneration.[^grabb82][^optech26]
+- Sensory fibers fail before motor fibers; numbness precedes thenar weakness.[^optech26]
+- Night symptoms: the relaxed wrist sits flexed for hours in sleep, raising tunnel pressure.[^optech26]
+- Immediate relief of neuropathic pain after release = reperfusion of an ischemic nerve; numbness and weakness recover over weeks to months as axons regenerate and remyelinate.[^grabb82]
+
+## Anatomy
+> [!info] The carpal tunnel
+> - Roof: **transverse carpal ligament (TCL, flexor retinaculum)**.
+> - Walls: radially **scaphoid tubercle and trapezium**; ulnarly **pisiform and hook of hamate** (Operative Techniques adds the triquetrum ulnarly).
+> - Floor: carpal bones: capitate and trapezoid in Grabb's description; lunate and capitate in Operative Techniques'.
+> - Contents (10): **9 flexor tendons** (4 FDS, 4 FDP, 1 FPL) + the **median nerve** (C6–T1), the most superficial (volar) structure directly under the TCL.
+
+*Sources:* [^optech26][^grabb82]
+
+> [!info] Median nerve branches (exam and surgical relevance)
+> - Palmar cutaneous branch: leaves the radial side of the median nerve **~5–8 cm proximal to the wrist crease**, runs between **FCR and palmaris longus**, superficial to the TCL → **thenar skin sensation is spared in CTS**.
+> - Recurrent (thenar) motor branch: **APB, opponens pollicis, superficial head of FPB**. Patterns: **extraligamentous 46%, subligamentous 31%, transligamentous 23%**; a branch leaving the **ulnar** side of the nerve and crossing the TCL is at highest risk.
+> - Sensory: volar thumb, index, long, radial half of ring; the proper and common digital nerves also supply the **radial two lumbricals**.
+
+*Sources:* [^optech26][^grabb82]
+
+> [!warning] Structures to protect during release
+> - Median nerve and recurrent motor branch, **superficial palmar arch** (distal to the TCL), **palmar cutaneous branch** (proximal), **sensory branch to the 3rd webspace** (superficial in the distal tunnel). See [[Carpal Tunnel Release (Procedure)|Carpal Tunnel Release]].
+
+## Classification
+| Severity | Features | Plan |
+|---|---|---|
+| Mild–moderate | Intermittent sensory symptoms, no atrophy | Splinting ± injection; many respond |
+| Moderate–severe or chronic | Constant numbness, failed conservative care | **Carpal tunnel release**[^grabb82] |
+| Severe | **Thenar atrophy**, axonal loss on EDX | **Release without delay**: thenar bulk and strength may not fully return |
+
+- Diagnosis certain → proceed to release without mandatory EDX.
+- Uncertain diagnosis → EMG; if **severe on EMG**, operate **regardless** of prior injection.
+- Service pathway: severe symptoms with no prior injection → **Medrol (methylprednisolone) course + EMG**, with plans to operate once results return.
+- Pregnancy: injection as a temporizing measure; symptoms tend to resolve postpartum.[^grabb82]
+- Acute CTS (after distal radius fracture, trauma, bleed) is a separate, urgent problem → emergent release. See [[Distal Radius Fracture (Pathology)|Distal Radius Fracture]].
+
+## Presentation
+- Numbness and tingling in the radial 3½ digits; often reported as the **whole hand**.[^optech26]
+- Nocturnal waking, relieved by shaking the hand (**flick sign**).[^grabb82]
+- Aggravated by gripping or sustained positions; steering wheel, phone, book.[^grabb82]
+- Clumsiness, weak pinch, dropping objects; **thenar atrophy** is a **late** sign.[^grabb82]
+- Ask about **occupation**, prior **splinting or injection**, and systemic associations.[^optech26]
+- Patients may deny numbness while describing paresthesias; ask about both.[^grabb82]
+
+## Physical Exam
+- Inspect: thenar bulk, temperature and sweat differences in the median distribution.[^optech26]
+- Strength: **thumb palmar abduction** isolates the median-innervated thenar muscles.[^grabb82]
+- Two-point discrimination radial and ulnar side of every digit; normal **static <6 mm, moving 2–3 mm**; worsens late (axonal loss).[^optech26]
+- Provocative tests:
+
+| Test | Technique | Positive |
+|---|---|---|
+| Durkan carpal compression | Thumb pressure over the tunnel, just enough to blanch the skin; time to symptoms[^optech26] | Reproduces symptoms; the most reliable provocative test |
+| Phalen | Wrists flexed: **90° for 20–30 s** (Grabb) or **up to 1 min** (Operative Techniques)[^grabb82][^optech26] | Reproduces paresthesia; record the time |
+| Tinel | Percuss the median nerve at the wrist | Tingling into the digits |
+| Scratch-collapse | Light scratch over the tunnel during bilateral resisted shoulder external rotation | Brief loss of resistance on that side[^grabb82] |
+
+## Workup
+- CTS‑6 (service phrase `HANDCTS6`): a validated clinical probability tool:[^graham]
+
+| Finding | Points |
+|---|---|
+| Numbness predominantly or only in the median territory | 3.5 |
+| Nocturnal numbness | 4 |
+| Thenar atrophy or weakness | 5 |
+| Positive Phalen | 5 |
+| Loss of 2PD (<5 mm threshold) in the median distribution | 4.5 |
+| Positive Tinel | 4 |
+
+- Probability as printed in `HANDCTS6`: **>5 → 0.25 · >12 → 0.80 · >17 → 0.99**.
+- Electrodiagnostics (NCS/EMG): confirm, **grade severity**, and exclude polyneuropathy or a proximal lesion.[^optech26]
+	- Sensory latency difference vs ulnar or radial **>0.3–0.5 ms** = abnormal.[^optech26]
+	- Median distal motor latency to APB **>4.5 ms** = abnormal.[^optech26]
+	- Combined sensory index ≥1 ms = abnormal; higher CSI predicts resolution after release.[^optech26]
+	- Slowed velocity or prolonged latency = demyelination; reduced CMAP or SNAP amplitude = axonal loss or conduction block.[^grabb82]
+	- A negative study does not exclude CTS; it tests only large myelinated fibers and is normal early.[^grabb82]
+	- High clinical (CTS‑6) probability → EDX changes the diagnosis little; use it for atypical cases, equivocal exams, surgical planning, or documentation.[^graham]
+	- Routine preoperative EDX adds cost and delays surgery; many hand surgeons skip it.[^optech26]
+- Radiographs to exclude bony causes; **US or MRI** for a suspected mass, anatomic anomaly, or atypical presentation.[^grabb82][^optech26]
+- Medical workup where indicated: diabetes, thyroid, autoimmune disease.[^grabb82]
+
+## Differential
+- Cervical radiculopathy (C6–C7): neck pain, dermatomal pattern beyond the median territory.
+- Proximal median (pronator) syndrome: forearm pain; palmar cutaneous territory **involved** (numb palm); no night predominance.
+- Anterior interosseous nerve syndrome: **no sensory loss**; weak FPL and FDP to index and middle.[^grabb82]
+- Polyneuropathy (diabetic), **CNS lesion** (tumor, stroke, MS).[^optech26]
+- Thoracic outlet syndrome.
+- Thumb CMC arthritis: pain-predominant, no numbness; can mimic pain and weakness.[^grabb82] See [[Thumb CMC Arthritis (Pathology)|Carpometacarpal Osteoarthritis]].
+- Cubital tunnel syndrome: small and ulnar-half ring finger. See [[Cubital Tunnel Syndrome (Pathology)|Cubital Tunnel Syndrome]].
+
+## Nonoperative Management
+##### Conservative
+- Night splint in neutral: flexion and extension both raise tunnel pressure. **Not by day:** the shoulder and elbow compensate and can develop new compression.[^grabb82][^optech26] See [[Hand Splinting (Procedure)|Splinting]].
+- Hand therapy: activity modification, nerve-glide exercises.[^grabb82]
+- NSAIDs: no clear benefit shown.[^grabb82]
+- Treat contributing systemic conditions.
+
+##### Corticosteroid injection
+- Technique: locate the palmaris longus; inject just ulnar to it, needle entering proximally and angled distally, staying superficial and ulnar to the median nerve. See [[Hand Steroid Injection (Procedure)|Corticosteroid Injection]].
+- Dexamethasone is the preferred steroid; less neurotoxic than hydrocortisone or triamcinolone if injected into the nerve.[^optech26]
+- Diagnostic as well as therapeutic: temporary relief predicts benefit from release.[^grabb82]
+- Durability: 53% symptom-free at 6 months, **31% at 12 months**; only 44% of those who recur have another intervention.[^grabb82]
+
+##### Surgical: Carpal Tunnel Release
+- Indicated for **moderate-to-severe or chronic** symptoms or failed nonoperative care.[^grabb82]
+- Open vs endoscopic: no consensus on superiority; endoscopic carries more **self-limited** nerve injury. Choose the technique that gives the clearest view of the nerve.[^grabb82][^optech26]
+- Technique, setup, and aftercare: [[Carpal Tunnel Release (Procedure)|Carpal Tunnel Release]].
+
+## Operative Management
+- Step-by-step technique: [[Carpal Tunnel Release (Procedure, Long Form)|Carpal Tunnel Release]]
+
+## Complications
+| Complication | Presentation | Management |
+|---|---|---|
+| **Progressive axonal loss** (untreated) | Thenar atrophy, fixed numbness, loss of 2PD | Release promptly; counsel that motor recovery may be incomplete |
+| Persistent symptoms after release | No improvement at all | Suspect **incomplete release, nerve injury, or a more proximal compression**; re-examine, EDX[^grabb82] |
+| **Recurrent CTS** (7–20%; reoperation ~5%) | Improvement, then return of symptoms | Suspect **scar or adhesions**; revision ± **hypothenar fat pad flap**[^grabb82][^optech26] |
+| Pillar pain | Aching at the base of the palm | Usually self-limited over weeks to months[^grabb82] |
+| Nerve-branch injury | Painful scar (palmar cutaneous), thenar weakness (recurrent motor) | See [[Carpal Tunnel Release (Procedure)#Complications\|Carpal Tunnel Release]] |
+
+## Prognosis
+- Surgery vs nonoperative: both work; surgery lasts longer and keeps improving for ~12 months, whereas nonoperative gains plateau at ~3 months (Cochrane review; Shi & MacDermid 2011, as printed in Operative Techniques ref 1).[^optech26]
+- Graham 2008: with high CTS‑6 pretest probability, EDX does not meaningfully change the diagnosis.[^graham]
+- Atroshi 1999: general-population prevalence (above).[^atroshi]
+
+## Pearls
+- The **palmar cutaneous branch is spared** in CTS; a **numb palm points proximal** (pronator syndrome).
+- Durkan compression is the most reliable provocative test.
+- Diagnosis is clinical: a high CTS‑6 score makes routine EDX low-yield, and a **normal EDX does not rule CTS out**.
+- Thenar atrophy = don't delay; motor recovery is less complete once atrophy is established.
+- Bilateral CTS → think amyloidosis; **Hurler/MPS** → early, bilateral, recurrent CTS.
+- Pregnancy CTS usually resolves postpartum; inject, don't operate, if you can.
+- Splint at night, in neutral.
+
+- Divide the TCL on its ulnar aspect, in the ring-finger axis; distal danger = superficial arch (**Kaplan's line**).
+- Steroid of choice = dexamethasone (least neurotoxic if intraneural).[^optech26]
+- Recurrence 7–20%; reoperation ~5%; long-term relief up to 91%.[^grabb82]
+- Green's: steroid injection is not routinely used (temporary relief, finite nerve-injury risk); nerve gliding and stretching avoided surgery in up to **80%** of mild–moderate cases at 18 months[^greens28]
+- SNAP amplitudes fall before CMAP amplitudes; low CMAP (axonal loss) means slower recovery after release[^greens28]
+- Postop flare (pain, stiffness, swelling from reinnervation hypersensitivity) → hand therapy, occasionally a short oral steroid burst[^greens28]
+- Positive NCS predicts a good surgical response, especially with profound findings[^neliganv6-21]
+- The median nerve may divide in the forearm or within the tunnel (bifid nerve)[^neliganv6-21]
+- Persistent symptoms after release: consider proximal median compression in the forearm or cervical disk disease[^janis92]
+- Palmar cutaneous branch arises 4–5 cm proximal to the wrist (spared in CTS); Phalen positive within 60 s[^michigan42]
+- Double crush: a proximal lesion (e.g., thoracic outlet) lowers the threshold at the carpal tunnel[^michigan42]
+
+## Attending Preferences
+![[Carpal Tunnel Syndrome (Pathology)#Attending Preferences]]
+
+## Related
+- Short form: [[Carpal Tunnel Syndrome (Pathology)]]
+- Pathology: [[Cubital Tunnel Syndrome (Pathology)]] · [[Distal Radius Fracture (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
+- Procedures: [[Carpal Tunnel Release (Procedure)]] · [[Cubital Tunnel Release (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
+- Pre-reorganization version: [[Carpal Tunnel Syndrome (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
+
+## Sources
+- Grabb 9e, Ch 82: Management of Compression Neuropathies of the Upper Extremity
+- Green's 8e, Ch 28: Compression Neuropathies
+- Neligan 5e, Ch V6-21: Nerve entrapment syndromes
+- Janis 3e, Ch 92: Upper Extremity Compression Syndromes
+- Operative Techniques 3e, Ch P6-26: Carpal Tunnel Release
+- Michigan Manual 2e, Ch 42: Nerve Injuries, Compression Syndromes, and Tendon Transfers
+
+[^atroshi]: Atroshi I, Gummesson C, Johnsson R, et al. Prevalence of carpal tunnel syndrome in a general population. *JAMA.* 1999;282(2):153–158. General-population prevalence: symptomatic 14.4%, clinically certain CTS 3.8%, clinically + electrophysiologically confirmed 2.7%. [DOI](https://doi.org/10.1001/jama.282.2.153)
+[^graham]: Graham B. The value added by electrodiagnostic testing in the diagnosis of carpal tunnel syndrome. *J Bone Joint Surg Am.* 2008;90(12):2587–2593. Uses the validated **CTS‑6** clinical aid; when pretest (clinical) probability is high, electrodiagnostic testing does not clinically meaningfully change the diagnosis. [DOI](https://doi.org/10.2106/JBJS.G.01362)
+[^grabb82]: Bechtold LJ, Currie K. Management of Compression Neuropathies of the Upper Extremity. In: *Grabb and Smith's Plastic Surgery*, 9th ed. Part 8, Ch. 82. Pathophysiology of entrapment, history and examination (Phalen, Durkan, scratch-collapse), electrodiagnostics, carpal tunnel anatomy and etiology, diagnosis, nonoperative treatment (splinting, NSAIDs, injection durability), operative treatment, outcomes and recurrence; review question 1 (pronator vs AIN vs CTS).
+[^optech26]: Lipira AB, Ko JH. Carpal Tunnel Release. In: *Operative Techniques in Plastic Surgery*, 3rd ed., Ch. 26. Anatomy (tunnel boundaries, recurrent motor branch patterns with percentages, palmar cutaneous branch), pathogenesis, history and examination, electrodiagnostic criteria, differential, nonoperative care (neutral splint, dexamethasone), open, endoscopic, and hypothenar fat flap technique, pearls and pitfalls, outcomes, complications. Cited studies named as printed in the chapter's reference list.
+[^greens28]: *Green's Operative Hand Surgery*, 8th ed. Ch. 28, Compression Neuropathies. Motor-branch patterns, palmar cutaneous branch variants, steroid neurotoxicity, nerve gliding, open vs endoscopic meta-analysis, postoperative flare and pillar pain, electrodiagnostic amplitudes.
+[^neliganv6-21]: *Plastic Surgery* (Neligan), 5th ed. Vol 6, Ch. 21, Nerve entrapment syndromes.
+[^janis92]: *Essentials of Plastic Surgery*, 3rd ed. Ch. 92, Upper Extremity Compression Syndromes.
+[^michigan42]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 42, Nerve Injuries, Compression Syndromes, and Tendon Transfers.

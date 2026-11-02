@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - hand/dupuytren
+long: "[[Dupuytren Disease (Pathology, Long Form)]]"
 ---
 ## Overview
 - Myofibroblast-driven fibromatosis of palmar and digital fascia → nodules and cords → **MCP and PIP contracture**, usually ring and small
@@ -238,6 +239,7 @@ tags:
 [verify with attending] collagenase vs needle vs fasciectomy as first line; Bruner vs longitudinal incision with Z-plasties; open-palm technique; splint protocol.
 
 ## Related
+- Long form: [[Dupuytren Disease (Pathology, Long Form)]]
 - Pathology: [[Thumb CMC Arthritis (Pathology)]]
 - Procedures: [[Dupuytren Fasciectomy (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
 - Pre-reorganization version: [[Dupuytren Disease (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]

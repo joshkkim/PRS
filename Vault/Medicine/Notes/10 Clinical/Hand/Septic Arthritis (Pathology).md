@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - hand/infection
+long: "[[Septic Arthritis (Pathology, Long Form)]]"
 ---
 ## Overview
 - Closed-space **surgical emergency**; enzymes destroy cartilage within hours to days
@@ -239,6 +240,7 @@ tags:
 [verify with attending] empiric regimen and duration; open vs arthroscopic wrist washout; drain vs wick; timing of the second look.
 
 ## Related
+- Long form: [[Septic Arthritis (Pathology, Long Form)]]
 - Pathology: [[Cellulitis (Pathology)]] · [[Osteomyelitis (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Hand Infection (Consult)]]

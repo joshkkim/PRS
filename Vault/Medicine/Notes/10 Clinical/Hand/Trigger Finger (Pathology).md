@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[Trigger Finger (Pathology, Long Form)]]"
 ---
 ## Overview
 - Stenosing flexor tenosynovitis: thickened tendon catches under a stenotic **A1 pulley** at the MCP
@@ -175,6 +176,7 @@ tags:
 - No trigger-finger phrase is signed by a listed attending.
 
 ## Related
+- Long form: [[Trigger Finger (Pathology, Long Form)]]
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[De Quervain Tenosynovitis (Pathology)]] · [[Ganglion Cyst (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]] · [[Trigger Finger Release (Procedure)]]
 - Pre-reorganization version: [[Trigger Finger (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]

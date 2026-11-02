@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Facial Trauma (Pathology, Long Form)]]"
 ---
 ## Overview
 - Soft-tissue laceration to complex facial skeletal fracture
@@ -238,6 +239,7 @@ tags:
 - Every approach to the facial skeleton balances exposure against facial nerve injury and visible scars[^ellis1]
 
 ## Related
+- Long form: [[Facial Trauma (Pathology, Long Form)]]
 - Pathology: [[Frontal Sinus Fracture (Pathology)]] · [[Le Fort Fracture (Pathology)]] · [[Mandible Fracture (Pathology)]] · [[NOE Fracture (Pathology)]] · [[Orbital Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[Nasal Fracture Reduction (Procedure)]] · [[Orbital Floor Repair (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Auricular Hematoma (Consult)]] · [[Facial Fracture (Consult)]] · [[Facial Laceration (Consult)]]

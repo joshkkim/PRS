@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[Mallet Finger (Pathology, Long Form)]]"
 ---
 ## Overview
 - Disruption of the **terminal extensor** at the DIP (Zone I) → extension lag, fingertip droop
@@ -188,6 +189,7 @@ tags:
 - Zone I disruption is tendon avulsion or a base fracture; an untreated mallet can still leave a functional hand[^optechp6-41]
 
 ## Related
+- Long form: [[Mallet Finger (Pathology, Long Form)]]
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Distal Phalanx Fracture (Pathology)]] · [[Swan-Neck Deformity (Pathology)]]
 - Procedures: [[Extensor Tendon Repair (Procedure)]] · [[Hand Splinting (Procedure)]]
 - Consults: [[Extensor Tendon Laceration (Consult)]] · [[Finger Laceration (Consult)]] · [[Nail Bed Injury (Consult)]]

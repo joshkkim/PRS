@@ -35,6 +35,7 @@ source:
 attendings: []
 tags:
 - cmf/trauma
+long: "[[Mandible Fracture (Pathology, Long Form)]]"
 ---
 ## Overview
 - Among the most commonly fractured facial bones (with nasal); assault, MVC, sports
@@ -406,6 +407,7 @@ tags:
 - Assault and MVC are the commonest causes; screw-based MMF uses 0.4 mm wires through the screw heads, tightened clockwise[^optechp2-68]
 
 ## Related
+- Long form: [[Mandible Fracture (Pathology, Long Form)]]
 - Pathology: [[Facial Trauma (Pathology)]] · [[Le Fort Fracture (Pathology)]]
 - Procedures: [[Facial Fracture ORIF (Procedure)]] · [[Fibula Free Flap (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Mandible ORIF and MMF (Procedure)]] · [[ZMC Fracture ORIF (Procedure)]]
 - Consults: [[Facial Fracture (Consult)]] · [[Facial Laceration (Consult)]] · [[Tongue Laceration (Consult)]]

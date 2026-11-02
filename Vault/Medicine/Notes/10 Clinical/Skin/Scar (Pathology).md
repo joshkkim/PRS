@@ -17,6 +17,7 @@ source:
 attendings: []
 tags:
 - scar
+long: "[[Scar (Pathology, Long Form)]]"
 ---
 ## Overview
 - Dermal endpoint of healing by fibrosis; goal is flat, pale, narrow, hidden
@@ -220,6 +221,7 @@ tags:
 - Hypertrophic scar risk rises with wounds open >21 days (e.g., burns)[^michigan1]
 
 ## Related
+- Long form: [[Scar (Pathology, Long Form)]]
 - Pathology: [[Keloid (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Free Flap Debulking (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Local Facial Flaps (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Skin Graft (Procedure)]] · [[Z-Plasty (Procedure)]]
 - Consults: [[Burns (Consult)]] · [[Extravasation Injury (Consult)]] · [[Facial Laceration (Consult)]] · [[Laceration Repair (Consult)]]

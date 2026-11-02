@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Distal Phalanx Fracture (Pathology, Long Form)]]"
 ---
 ## Overview
 - **Most common hand fracture**, usually crush
@@ -248,6 +249,7 @@ tags:
 - Pediatric Seymour (Salter-Harris I of the distal phalanx) is often missed and can shorten the digit; it looks like an open mallet (apex dorsal)[^michigan39]
 
 ## Related
+- Long form: [[Distal Phalanx Fracture (Pathology, Long Form)]]
 - Pathology: [[Mallet Finger (Pathology)]]
 - Procedures: [[Hand Fracture CRPP (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Finger Laceration (Consult)]] · [[Fingertip Injury (Consult)]] · [[Hand Fracture (Consult)]] · [[Nail Bed Injury (Consult)]]

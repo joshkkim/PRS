@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - wound/pressure
+long: "[[Pressure Injury (Pathology, Long Form)]]"
 ---
 ## Overview
 - Damage over a bony prominence or under a device from sustained **pressure + shear**
@@ -285,6 +286,7 @@ tags:
 - [verify with attending] the service's no-sitting interval and sitting protocol; bed type; drain criteria; antibiotic duration for osteomyelitis; who qualifies for a flap at this institution.
 
 ## Related
+- Long form: [[Pressure Injury (Pathology, Long Form)]]
 - Pathology: [[Chronic Wound (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Osteomyelitis (Pathology)]]
 - Procedures: [[IGAP Flap Perineal Reconstruction (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pressure Injury Debridement (Procedure)]]
 - Consults: [[Pressure Injury (Consult)]]

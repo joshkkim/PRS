@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - hand/arthritis
+long: "[[Thumb CMC Arthritis (Pathology, Long Form)]]"
 ---
 ## Overview
 - Common hand OA site; **peri- and postmenopausal women**
@@ -219,6 +220,7 @@ tags:
 - [verify with attending] preferred operation (LRTI vs APL suspensionplasty vs suture button); FCR half vs whole; pinning; spica duration; MCP hyperextension threshold for capsulodesis vs fusion.
 
 ## Related
+- Long form: [[Thumb CMC Arthritis (Pathology, Long Form)]]
 - Pathology: [[Carpal Tunnel Syndrome (Pathology)]] · [[De Quervain Tenosynovitis (Pathology)]] · [[Dupuytren Disease (Pathology)]] · [[Ganglion Cyst (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Swan-Neck Deformity (Pathology)]] · [[Trigger Finger (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]] · [[Thumb CMC Arthroplasty (Procedure)]]
 - Pre-reorganization version: [[Thumb CMC Arthritis (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]

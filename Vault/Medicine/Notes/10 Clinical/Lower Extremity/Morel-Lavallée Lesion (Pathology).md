@@ -18,6 +18,7 @@ source:
 attendings: []
 tags:
 - lower-extremity
+long: "[[Morel-Lavallée Lesion (Pathology, Long Form)]]"
 ---
 ## Overview
 - **Closed internal degloving:** shear separates skin and fat from deep fascia, tearing perforators and lymphatics; the space fills with hemolymph
@@ -141,6 +142,7 @@ Recurrence figures and the >50 mL threshold from Nickerson et al.[^nickerson]
 - Do not let NPWT delay definitive coverage once the bed is clean[^grabb110]
 
 ## Related
+- Long form: [[Morel-Lavallée Lesion (Pathology, Long Form)]]
 - Pathology: [[Chronic Wound (Pathology)]] · [[Compartment Syndrome (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[Morel-Lavallée Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Lower Extremity Coverage (Consult)]]

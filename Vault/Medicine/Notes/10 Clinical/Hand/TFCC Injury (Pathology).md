@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - hand/wrist
+long: "[[TFCC Injury (Pathology, Long Form)]]"
 ---
 ## Overview
 - Ulnar-sided load cushion (~**18–20%** of axial load) and **primary DRUJ stabilizer**
@@ -255,6 +256,7 @@ tags:
 - [verify with attending] duration and type of immobilization (the page's 4–6 months vs the textbooks' 4–6 weeks); timing of steroid injection given the peripheral-tear healing caveat; threshold for MRI vs MR arthrogram; wafer vs ulnar shortening.
 
 ## Related
+- Long form: [[TFCC Injury (Pathology, Long Form)]]
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[Scaphoid Fracture (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]]
 - Pre-reorganization version: [[TFCC Injury (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]

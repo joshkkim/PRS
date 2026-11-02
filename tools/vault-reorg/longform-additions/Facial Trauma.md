@@ -1,0 +1,2 @@
+## Operative Management
+- Step-by-step technique: [[Facial Fracture ORIF (Procedure, Long Form)|Facial Fracture ORIF]] · [[Orbital Floor Repair (Procedure, Long Form)|Orbital Floor Repair]] · [[ZMC Fracture ORIF (Procedure, Long Form)|ZMC Fracture ORIF]] · [[Mandible ORIF and MMF (Procedure, Long Form)|Mandible ORIF and MMF]] · [[Nasal Fracture Reduction (Procedure, Long Form)|Nasal Fracture Reduction]]

@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - cmf/cranio
+long: "[[Craniosynostosis (Pathology, Long Form)]]"
 ---
 ## Overview
 - Premature fusion of ≥1 cranial suture → compensatory skull deformity
@@ -251,6 +252,7 @@ Interdisciplinary care: craniofacial surgery, neurosurgery, anesthesia, ophthalm
 - Sagittal is the most common (>50%); helmets need multiple refittings as contour improves; ICU 24–48 h after open vault surgery[^michigan27]
 
 ## Related
+- Long form: [[Craniosynostosis (Pathology, Long Form)]]
 - Pathology: [[Craniofacial Clefts (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cranioplasty (Procedure)]] · [[Hardware Removal (Procedure)]] · [[Posterior Vault Remodeling (Procedure)]]
 - Pre-reorganization version: [[Craniosynostosis (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]

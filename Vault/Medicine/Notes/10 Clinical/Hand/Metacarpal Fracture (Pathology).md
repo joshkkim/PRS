@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - hand/fracture
+long: "[[Metacarpal Fracture (Pathology, Long Form)]]"
 ---
 ## Overview
 - By location: head, neck, shaft, base
@@ -196,6 +197,7 @@ tags:
 - No metacarpal-fracture phrase is signed by a listed attending.
 
 ## Related
+- Long form: [[Metacarpal Fracture (Pathology, Long Form)]]
 - Pathology: [[Compartment Syndrome (Pathology)]]
 - Procedures: [[Hand Fracture CRPP (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Metacarpal Fracture Fixation (Procedure)]]
 - Consults: [[Hand Fracture (Consult)]]

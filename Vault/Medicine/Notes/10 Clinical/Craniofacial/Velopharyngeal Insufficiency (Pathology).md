@@ -18,6 +18,7 @@ source:
 attendings: []
 tags:
 - cmf/cleft
+long: "[[Velopharyngeal Insufficiency (Pathology, Long Form)]]"
 ---
 ## Overview
 - **Velopharyngeal dysfunction (VPD):** failure to seal the port (velum anteriorly, lateral pharyngeal walls, posterior pharyngeal wall) during speech
@@ -114,6 +115,7 @@ Subtypes **coexist**; a syndromic child may be simultaneously insufficient and i
 - Look for non-cleft causes too (adenoidectomy, neuromuscular disease, 22q11.2); pharyngeal flap inset should sit at the level of velopharyngeal contact (usually high)[^optechp8-14]
 
 ## Related
+- Long form: [[Velopharyngeal Insufficiency (Pathology, Long Form)]]
 - Pathology: [[Cleft Palate (Pathology)]]
 - Procedures: [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 

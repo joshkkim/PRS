@@ -22,6 +22,7 @@ source:
 attendings: []
 tags:
 - wound
+long: "[[Chronic Wound (Pathology, Long Form)]]"
 ---
 ## Overview
 - Fails to progress through orderly, timely healing; **stuck in the inflammatory phase** (excess proteases, senescent cells, biofilm, impaired growth-factor signaling)
@@ -233,6 +234,7 @@ tags:
 - Revascularize before debriding ischemic wounds; antibiotics only for active infection[^michigan2]
 
 ## Related
+- Long form: [[Chronic Wound (Pathology, Long Form)]]
 - Pathology: [[Cutaneous Squamous Cell Carcinoma (Pathology)]] · [[Hidradenitis Suppurativa (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]] · [[Osteomyelitis (Pathology)]] · [[Pressure Injury (Pathology)]]
 - Procedures: [[Free Flap Take-Back (Procedure)]] · [[Morel-Lavallée Debridement (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Negative Pressure Wound Therapy (Procedure)]] · [[Pressure Injury Debridement (Procedure)]] · [[Reverse Sural Flap (Procedure)]] · [[Scalp Reconstruction (Procedure)]] · [[Skin Graft (Procedure)]]
 - Consults: [[Extravasation Injury (Consult)]] · [[Necrotizing Soft Tissue Infection (Consult)]] · [[Pressure Injury (Consult)]] · [[Wound Dehiscence (Consult)]]

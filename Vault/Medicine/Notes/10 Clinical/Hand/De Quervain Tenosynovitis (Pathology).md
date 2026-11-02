@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - hand/tendon
+long: "[[De Quervain Tenosynovitis (Pathology, Long Form)]]"
 ---
 ## Overview
 - Stenosing tenosynovitis of the **first dorsal compartment** (APL, EPB) over the radial styloid
@@ -159,6 +160,7 @@ tags:
 - No de Quervain's phrase is on file.
 
 ## Related
+- Long form: [[De Quervain Tenosynovitis (Pathology, Long Form)]]
 - Pathology: [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
 - Procedures: [[De Quervain Release (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Thumb CMC Arthroplasty (Procedure)]]
 - Pre-reorganization version: [[De Quervain Tenosynovitis (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]

@@ -18,6 +18,7 @@ source:
 attendings: []
 tags:
 - hand/nerve
+long: "[[Carpal Tunnel Syndrome (Pathology, Long Form)]]"
 ---
 ## Overview
 - Median nerve compression under the **transverse carpal ligament**; most common compressive neuropathy of the upper extremity
@@ -194,6 +195,7 @@ tags:
 - Hoppe; hand-attending op notes are summarized on [[Carpal Tunnel Release (Procedure)#Attending Preferences|Carpal Tunnel Release]].
 
 ## Related
+- Long form: [[Carpal Tunnel Syndrome (Pathology, Long Form)]]
 - Pathology: [[Cubital Tunnel Syndrome (Pathology)]] · [[Distal Radius Fracture (Pathology)]] · [[Rheumatoid Arthritis (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
 - Procedures: [[Carpal Tunnel Release (Procedure)]] · [[Cubital Tunnel Release (Procedure)]] · [[Hand Splinting (Procedure)]] · [[Hand Steroid Injection (Procedure)]]
 - Pre-reorganization version: [[Carpal Tunnel Syndrome (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]

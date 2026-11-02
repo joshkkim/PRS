@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - skin/lesion
+long: "[[Dermoid Cyst (Pathology, Long Form)]]"
 ---
 ## Overview
 - Congenital benign inclusion cyst at **embryologic fusion planes**
@@ -176,6 +177,7 @@ tags:
 - Periorbital (external angular) dermoids sit at the superolateral brow over the frontozygomatic suture[^neliganv3-33]
 
 ## Related
+- Long form: [[Dermoid Cyst (Pathology, Long Form)]]
 - Pathology: [[Craniofacial Clefts (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Cyst Excision (Procedure)]] · [[Dermoid Cyst Excision (Procedure)]] · [[Nevus Sebaceus Excision (Procedure)]] · [[Postauricular Mass Excision (Procedure)]]
 - Pre-reorganization version: [[Dermoid Cyst (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]

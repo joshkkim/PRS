@@ -17,6 +17,7 @@ source:
 attendings: []
 tags:
 - scar
+long: "[[Keloid (Pathology, Long Form)]]"
 ---
 ## Overview
 - Benign fibroproliferative scar that **grows beyond the original wound** and does not regress
@@ -166,6 +167,7 @@ tags:
 - Wound strength: ~3% at 1 week, ~30% at 3 weeks, ~80% (maximum) from 2 months onward; macrophages dominate at 2–3 days[^michigan1]
 
 ## Related
+- Long form: [[Keloid (Pathology, Long Form)]]
 - Pathology: [[Scar (Pathology)]]
 - Procedures: [[Congenital Nevus Excision (Procedure)]] · [[Earlobe Repair (Procedure)]] · [[Fat Grafting (Procedure)]] · [[Hand Steroid Injection (Procedure)]] · [[Z-Plasty (Procedure)]]
 - Pre-reorganization version: [[Keloid (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]

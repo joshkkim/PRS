@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - hand/trauma
+long: "[[Compartment Syndrome (Pathology, Long Form)]]"
 ---
 ## Overview
 - **Limb-threatening emergency:** compartment pressure exceeds capillary perfusion pressure → ischemia → capillary leak → more edema
@@ -285,6 +286,7 @@ tags:
 - Untreated forearm compartment syndrome leads to nerve deficit and Volkmann contracture[^optechp6-02]
 
 ## Related
+- Long form: [[Compartment Syndrome (Pathology, Long Form)]]
 - Pathology: [[Distal Radius Fracture (Pathology)]] · [[Metacarpal Fracture (Pathology)]] · [[Morel-Lavallée Lesion (Pathology)]]
 - Procedures: [[Fasciotomy (Procedure)]] · [[Local Anesthesia and Nerve Blocks (Procedure)]] · [[NSTI Debridement (Procedure)]] · [[Revision Amputation (Procedure)]]
 - Consults: [[Compartment Syndrome (Consult)]] · [[Extravasation Injury (Consult)]] · [[Extremity Ischemia (Consult)]] · [[Lower Extremity Coverage (Consult)]]

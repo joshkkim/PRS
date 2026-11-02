@@ -23,6 +23,7 @@ source:
 attendings: []
 tags:
 - hand/arthritis
+long: "[[Rheumatoid Arthritis (Pathology, Long Form)]]"
 ---
 ## Overview
 - Chronic symmetric **inflammatory synovitis**; pannus erodes cartilage, bone, capsule, ligament, tendon
@@ -266,6 +267,7 @@ tags:
 - RA affects 0.5–1% of adults; handle skin gently (disease and medications impair it); get PA, oblique, and lateral films[^optechp6-24]
 
 ## Related
+- Long form: [[Rheumatoid Arthritis (Pathology, Long Form)]]
 - Pathology: [[Boutonnière Deformity (Pathology)]] · [[Carpal Tunnel Syndrome (Pathology)]] · [[Swan-Neck Deformity (Pathology)]] · [[Thumb CMC Arthritis (Pathology)]] · [[Trigger Finger (Pathology)]]
 - Procedures: [[Hand Steroid Injection (Procedure)]]
 - Pre-reorganization version: [[Rheumatoid Arthritis (Pathology) (Pre-2026-11)|Pre-2026-11 copy]]
