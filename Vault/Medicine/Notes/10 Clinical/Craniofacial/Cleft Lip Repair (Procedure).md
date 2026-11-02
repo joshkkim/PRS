@@ -35,6 +35,7 @@ attendings:
 - Humphries
 tags:
 - cmf/cleft
+long: "[[Cleft Lip Repair (Procedure, Long Form)]]"
 ---
 ## Indications
 - Cleft of the primary palate (lip ± alveolus): unilateral or bilateral, microform to complete.
@@ -426,6 +427,7 @@ Protocol from `CLEFTPROTOCOL` / `HOPPEPATHWAYCLEFTLIP`.[^cleftprotocol]
 | Infection, bleeding | — | Standard care |
 
 ## Related
+- Long form: [[Cleft Lip Repair (Procedure, Long Form)]]
 - Pathology: [[Cleft Lip (Pathology)]]
 - Procedures: [[Alveolar Bone Graft (Procedure)]] · [[Cleft Palate Repair (Procedure)]] · [[Cleft Rhinoplasty (Procedure)]] · [[Velopharyngeal Insufficiency Surgery (Procedure)]]
 - Pre-reorganization version: [[Cleft Lip Repair (Procedure) (Pre-2026-11)|Pre-2026-11 copy]]
