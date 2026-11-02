@@ -21,6 +21,7 @@ source:
 attendings: []
 tags:
 - breast/aesthetic
+long: "[[Macromastia (Pathology, Long Form)]]"
 ---
 ## Overview
 - Breast enlargement causing physical symptoms; usually **normal estrogen levels** with an exaggerated tissue response[^janis54]
@@ -79,6 +80,7 @@ tags:
 - Normal female areola ~38–40 mm[^optechp4-07]
 
 ## Related
+- Long form: [[Macromastia (Pathology, Long Form)]]
 - Pathology: [[Gynecomastia (Pathology)]]
 - Procedures: [[Breast Reduction (Procedure)]] · [[Liposuction (Procedure)]] · [[Mastopexy (Procedure)]]
 - Consults: [[Breast Hematoma (Consult)]]

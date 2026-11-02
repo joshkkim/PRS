@@ -19,6 +19,7 @@ source:
 attendings: []
 tags:
 - breast/aesthetic
+long: "[[Gynecomastia (Pathology, Long Form)]]"
 ---
 ## Overview
 - Benign proliferation of male breast tissue from a high **free estrogen to androgen** ratio[^janis55]
@@ -100,6 +101,7 @@ tags:
 - Gynecomastia itself does not raise male breast cancer risk (Klinefelter is the exception); male NAC ~2–4 cm (mean 2.8) over the fourth interspace[^optechp4-10]
 
 ## Related
+- Long form: [[Gynecomastia (Pathology, Long Form)]]
 - Pathology: [[Macromastia (Pathology)]]
 - Procedures: [[Breast Reduction (Procedure)]] · [[Liposuction (Procedure)]]
 

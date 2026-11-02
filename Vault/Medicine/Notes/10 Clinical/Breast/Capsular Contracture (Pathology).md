@@ -20,6 +20,7 @@ source:
 attendings: []
 tags:
 - breast/aesthetic
+long: "[[Capsular Contracture (Pathology, Long Form)]]"
 ---
 ## Overview
 - Tightening of the fibrous capsule around a breast implant → firmness, distortion, pain[^janis51]
@@ -30,7 +31,7 @@ tags:
 #### Epidemiology
 - Historical: subglandular 32% vs subpectoral 12%; silicone 50% vs saline 16%; smooth 58% vs textured 11% (older devices)[^janis51]
 - 10-year core data, primary augmentation: Allergan **19.4%**, Mentor **10.9%**, Sientra 12.9%; higher in revision and reconstruction[^janis51]
-- Radiation markedly raises risk in reconstruction [verify]
+- Mastectomy tissue injury, secondary procedures, and therapeutic radiation all raise risk in reconstruction[^neliganv5-12]
 
 ## Presentation
 - Firm, high-riding, spherical breast; visible implant edges; pain in severe cases
@@ -57,15 +58,15 @@ tags:
 ## Management
 #### Prevention[^janis51]
 - Submuscular or dual-plane pocket; textured surfaces lower contracture subglandularly (but BIA-ALCL)
-- **Triple antibiotic irrigation**, minimal touch (Keller funnel), nipple shields, IMF incision to avoid ductal contamination [verify: nipple shields, Keller funnel listed in Janis]
+- **Triple antibiotic irrigation**, minimal touch (Keller funnel), nipple shields, IMF incision to avoid ductal contamination[^neliganv5-12]
 
 #### Treatment
 - Baker I–II: observe
-- Leukotriene antagonists (montelukast, zafirlukast) for early contracture [verify]
+- Leukotriene antagonists (montelukast, zafirlukast) for early contracture: some benefit, but use with caution (side effects); less effective once established[^neliganv5-7]
 - Baker III–IV: **capsulectomy** (total or anterior), new implant, **pocket change**[^janis51]
 	- Prior subpectoral: **neosubpectoral pocket** (between capsule and muscle) controls pocket size, low recurrence[^janis51]
 	- Prior subglandular: convert to subpectoral or dual plane
-	- ADM in revision and reconstruction [verify]
+	- ADM in the inferior pocket: very low recurrence, but expense limits routine use[^neliganv5-7]
 - Closed capsulotomy is abandoned (rupture, hematoma) [verify]
 - Implant removal without replacement for patient preference
 
@@ -85,6 +86,7 @@ tags:
 - Ruptured silicone: "linguine sign" on MRI; "snowstorm" on ultrasound with free silicone[^michigan36]
 
 ## Related
+- Long form: [[Capsular Contracture (Pathology, Long Form)]]
 - Pathology: [[BIA-ALCL (Pathology)]]
 - Procedures: [[Breast Augmentation (Procedure)]] · [[Implant-Based Breast Reconstruction (Procedure)]] · [[Tissue Expander Exchange (Procedure)]]
 - Consults: [[Breast Hematoma (Consult)]]
@@ -99,3 +101,4 @@ tags:
 [^neliganv5-7]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 7, Prevention and management of complications following breast augmentation and mastopexy.
 [^grabb62]: *Grabb and Smith's Plastic Surgery*, 9th ed. Ch. 62, Augmentation Mammoplasty, Mastopexy, and Augmentation Mastopexy.
 [^michigan36]: *Michigan Manual of Plastic Surgery*, 2nd ed. Ch. 36, Reduction Mammoplasty, Augmentation Mammoplasty, and Mastopexy.
+[^neliganv5-12]: *Plastic Surgery* (Neligan), 5th ed. Vol 5, Ch. 12, A critical analysis of irrigation solutions in breast surgery. Mastectomy injury and radiation as contracture risks; barriers (nipple shields, skin barriers, funnels) against contamination.
